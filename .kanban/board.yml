@@ -1,0 +1,27 @@
+# Contrato entre o idea-lab e o agent-board.
+# Schema: packages/kanban-contract/src/boardConfig.ts (agent-board).
+# Cada card é uma ideia; cada etapa grava um arquivo em ideas/<slug>/.
+version: 1
+name: idea-lab
+baseBranch: main
+protectedBranches: [main]
+branchPattern: idea/{slug}
+backlog: { source: manual }
+featuresDir: ideas
+specAuthoring:
+  command: /idea
+  agent: estrategista-produto
+  path: ideas/{slug}/idea.md
+stages:
+  - { key: triage,   column: Triagem,     command: /triage,   model: sonnet, approval: required }
+  - { key: market,   column: Mercado,     command: /market,   model: sonnet }
+  - { key: monetize, column: Monetização, command: /monetize, model: opus }
+  - { key: seo,      column: SEO,         command: /seo,      model: sonnet }
+  - { key: brand,    column: Marca,       command: /brand,    model: opus }
+  - { key: screens,  column: Telas,       command: /screens,  model: opus, approval: required }
+  - { key: decide,   column: Decisão,     command: /decide,   model: opus, approval: required }
+  - key: graduate
+    column: Graduação
+    command: /graduate
+    model: sonnet
+    pullRequest: { draft: false, mergeMethod: squash }
