@@ -12,10 +12,8 @@ as outras etapas não mexem aqui.
 | Ideia | Etapa | Nota | Veredito | Repositório | Lançamento |
 | --- | --- | --- | --- | --- | --- |
 
-## Gate da Fase 1
+## Resumo
 
-10 ideias em 30 dias, pelo menos 2 graduadas, no máximo 2 h de atenção do Guilherme por ideia.
-
-| Início | Ideias | Graduadas | Mortas |
+| Ideias | Graduadas | Mortas | Em andamento |
 | --- | --- | --- | --- |
-| | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |

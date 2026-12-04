@@ -37,6 +37,7 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
 inclusive nos argumentos dos scripts Python (ex.:
 `python3 .claude/skills/founder-cfo/unit_economics.py ideas/<slug>/founder/numbers.json --out ideas/<slug>/founder/cfo.md`).
+Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skills `founder-*`".
 
 ## Passo 1 — Custos da infra
 

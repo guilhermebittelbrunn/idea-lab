@@ -33,6 +33,7 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
    "ideia descartada em <etapa>".
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`.
+Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skills `founder-*`".
 
 Ainda não existe site: as skills de SEO entram aqui para **planejar**, não para auditar. Use os critérios
 delas para escolher termos e páginas.

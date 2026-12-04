@@ -39,7 +39,7 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
    (etapa onde morreu, nota, veredito `kill`, sem repositório) e termine com o resumo "ideia descartada em
    <etapa>".
 3. **Com `graduate`:** siga só se o card passou pela aprovação da coluna Decisão (modo board: a etapa
-   `decide` aparece aprovada no `get_card`; fora do board, pergunte se o Guilherme aprovou). Sem a
+   `decide` aparece aprovada no `get_card`; fora do board, pergunte se a Decisão foi aprovada). Sem a
    aprovação, pare com `failed`.
 4. Confira o ambiente: `gh auth status` com escopo `repo`, e o kit do agent-board num checkout da `main`
    (padrão `~/.worktrees/agent-board-main/kit/apply.mjs`; na nuvem, clone `agent-board` raso numa pasta

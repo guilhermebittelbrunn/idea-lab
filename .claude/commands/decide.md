@@ -19,7 +19,7 @@ ninguém no teclado**. Siga [`.claude/rules/board-mode.md`](../rules/board-mode.
 os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
-- Esta etapa **não pergunta**: o gate C é a aprovação da coluna, e o "sim" do Guilherme é essa aprovação.
+- Esta etapa **não pergunta**: o gate C é a aprovação da coluna, e o "sim" de quem decide é essa aprovação.
 - Termine com commit de `ideas/<slug>/decision.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
   `attach_artifact` do `decision.md` e `complete_stage(success)`, com o veredito e a nota na primeira linha
   do `summary`. `kill` também é `success`.
@@ -35,6 +35,7 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
 inclusive nos argumentos do `compile.py`.
+Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skills `founder-*`".
 
 ## Passo 1 — Plano
 
@@ -56,7 +57,7 @@ Confira os itens do gate C que dependem de você:
 - [ ] nota acima do corte e nenhum critério com 1.
 
 Tudo marcado: veredito `graduate`. Qualquer item falho: `kill`, com o motivo. O quarto item do gate, o
-"sim" do Guilherme, é a aprovação desta coluna; você não o marca.
+"sim" de quem decide, é a aprovação desta coluna; você não o marca.
 
 ## Passo 4 — Escrever `ideas/<slug>/decision.md`
 
@@ -81,7 +82,7 @@ Uma frase.
 - [ ] founder-plan: <Profitable / Not yet / Incomplete>
 - [ ] Margem por venda: <valor, com a infra>
 - [ ] Nota: <n>/25
-- [ ] "Sim" do Guilherme: aprovação da coluna Decisão
+- [ ] "Sim" de quem decide: aprovação da coluna Decisão
 
 ## Números
 Margem por venda, ponto de equilíbrio, ano 1 e CAC máximo, com o arquivo de onde vieram.

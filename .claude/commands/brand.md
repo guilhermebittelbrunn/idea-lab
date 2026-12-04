@@ -34,6 +34,7 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
    "ideia descartada em <etapa>".
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`.
+Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skills `founder-*`".
 
 ## Passo 1 — Nomes
 
