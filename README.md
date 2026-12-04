@@ -17,6 +17,7 @@ next-boilerplate, com o `/kickoff` já preenchido. As outras ficam no arquivo, c
 [🧭 Ecossistema](#-onde-ele-se-encaixa) ·
 [🔄 Pipeline](#-o-pipeline) ·
 [⚡ Começando](#-começando) ·
+[🐟 Simulação](#-simulação-com-mirofish) ·
 [⚖️ Política](#️-política) ·
 [📚 Documentação](#-documentação)
 
@@ -35,6 +36,7 @@ next-boilerplate, com o `/kickoff` já preenchido. As outras ficam no arquivo, c
 - [⚖️ Política](#️-política)
 - [🗂️ Estrutura](#️-estrutura)
 - [⚡ Começando](#-começando)
+- [🐟 Simulação com MiroFish](#-simulação-com-mirofish)
 - [🎓 Do idea-lab para o next-boilerplate](#-do-idea-lab-para-o-next-boilerplate)
 - [🔁 Sincronizar com o core](#-sincronizar-com-o-core)
 - [🌿 Branches e commits](#-branches-e-commits)
@@ -93,7 +95,8 @@ flowchart TD
   seo --> brand["🎨 Marca<br/>/brand"]
   brand --> screens["📱 Telas<br/>/screens"]
   screens --> gB{"Gate B"}
-  gB -- passa --> decide["⚖️ Decisão<br/>/decide"]
+  gB -- passa --> simulate["🐟 Simulação<br/>/simulate · quando vale"]
+  simulate --> decide["⚖️ Decisão<br/>/decide"]
   decide --> gC{"Gate C"}
   gC -- graduate --> graduate["🎓 Graduação<br/>/graduate"]
   graduate --> fork(["Fork do next-boilerplate"])
@@ -111,6 +114,7 @@ flowchart TD
 | 📈 SEO | `/seo` | `founder-marketing`, `seo-audit`, `ai-seo`, `copywriting` | `seo.md` | — |
 | 🎨 Marca | `/brand` | `founder-brand`, `frontend-design`, `ui-ux-pro-max` | `brand.md` | Escolha do nome |
 | 📱 Telas · gate B | `/screens` | Gerador do kickoff, Claude Design | `kickoff.json`, `SCREENS.md`, `DESIGN-PROMPT.md`, `screens/`, `screens-review.md` | As telas, até chegarem |
+| 🐟 Simulação | `/simulate` | MiroFish local, pelo `scripts/mirofish/simulate.mjs` | `simulation.md`, `simulation/` | — (pula quando a política manda) |
 | ⚖️ Decisão · gate C | `/decide` | `founder-plan`, `idea-policy.md` | `decision.md` | — |
 | 🎓 Graduação | `/graduate` | `gh`, kit do agent-board | Fork novo, `PORTFOLIO.md` | Nome e dono do repositório |
 
@@ -163,7 +167,9 @@ idea-lab/
 │  └─ skills/                 copiadas do core
 ├─ scripts/
 │  ├─ sync-skills.mjs         traz skills, regras e o gerador do kickoff do core
-│  └─ kickoff/                gerador do kickoff.json
+│  ├─ kickoff/                gerador do kickoff.json
+│  └─ mirofish/simulate.mjs   cliente do MiroFish usado pelo /simulate
+├─ tools/mirofish/            docker-compose.yml e .env.example do MiroFish local
 └─ ideas/
    ├─ PORTFOLIO.md            índice de todas as ideias
    └─ <slug>/                 dossiê de uma ideia
@@ -174,9 +180,10 @@ idea-lab/
 
 ```
 ideas/<slug>/
-├─ idea.md  triage.md  market.md  pricing.md  seo.md  brand.md  decision.md
+├─ idea.md  triage.md  market.md  pricing.md  seo.md  brand.md  simulation.md  decision.md
 ├─ kickoff.json  SCREENS.md  DESIGN-PROMPT.md  screens-review.md
 ├─ screens/      telas exportadas do Claude Design
+├─ simulation/   pergunta, relatório e ids da simulação do MiroFish
 ├─ founder/      saída das skills founder-* (painéis, números, plano)
 ├─ research/     notas de pesquisa, com fonte e data
 └─ board/        inbox.md e outbox.md do modo local
@@ -194,6 +201,7 @@ ideas/<slug>/
 | Node 22 | Gerador do `kickoff.json` |
 | Python 3 | Scripts das skills `founder-*` (só biblioteca padrão) |
 | `gh` com escopo `repo` | Só o `/graduate` |
+| Docker | Só o `/simulate`, que usa o MiroFish |
 | Checkout da `main` do next-boilerplate | Sync das skills e base do fork |
 
 ```bash
@@ -226,6 +234,60 @@ claude -p "/triage <slug> --board local"
 # e assim por diante, até /decide
 ```
 
+## 🐟 Simulação com MiroFish
+
+A etapa Simulação coloca a ideia diante de uma multidão de agentes do
+[MiroFish](https://github.com/666ghj/MiroFish), que reagem em redes simuladas parecidas com Twitter e
+Reddit. Do relatório saem as objeções mais repetidas, a reação ao preço e os segmentos que respondem
+melhor. Ela roda entre as Telas e a Decisão, só no runner local, e só quando a política diz que vale o
+custo: nota de triagem no limite, preço acima dos concorrentes ou categoria nova.
+
+> [!WARNING]
+> É simulação: mostra objeções e linguagem, não mede demanda. E é a única etapa paga: o MiroFish usa uma
+> chave de LLM cobrada por uso, à parte da assinatura do Claude, e a Zep na cota gratuita.
+
+```mermaid
+sequenceDiagram
+  participant S as /simulate
+  participant C as simulate.mjs
+  participant M as MiroFish (Docker)
+  S->>S: escreve simulation/requirement.md, em inglês
+  S->>C: node scripts/mirofish/simulate.mjs --idea slug
+  C->>M: dossiê como semente + pergunta
+  M-->>C: grafo, agentes e rodadas
+  C->>M: pede o relatório
+  M-->>C: relatório
+  C-->>S: simulation/report.md e run.json
+  S->>S: resume em simulation.md, em português
+```
+
+### Subir o MiroFish
+
+1. Instale o Docker.
+2. Copie `tools/mirofish/.env.example` para `tools/mirofish/.env` e preencha a chave de LLM e a da Zep. O
+   arquivo lista os provedores possíveis, inclusive um modelo local no Ollama, sem custo.
+3. Suba o serviço:
+
+   ```bash
+   docker compose -f tools/mirofish/docker-compose.yml up -d
+   curl http://localhost:5001/health   # {"status": "ok", ...}
+   ```
+
+| Porta | O que é |
+| --- | --- |
+| `5001` | API, usada pelo `simulate.mjs` |
+| `3020` | Interface do MiroFish. A `3000` fica livre para o agent-board e os apps do next-boilerplate |
+
+### Rodar
+
+- **Pelo board:** a coluna Simulação roda sozinha. Se o MiroFish estiver fora do ar, a etapa falha com a
+  instrução de como subir; depois é só clicar em Rodar de novo.
+- **No terminal:** `/simulate <slug>` decide se vale; `/simulate <slug> --force` simula mesmo assim.
+- **Só o script:** `node scripts/mirofish/simulate.mjs --idea <slug> --rounds 20` (precisa do
+  `ideas/<slug>/simulation/requirement.md`). Se parar no meio, `--resume` continua do último passo.
+
+O MiroFish é AGPL-3.0. Este repositório usa a imagem oficial dele e não copia o código.
+
 ## 🎓 Do idea-lab para o next-boilerplate
 
 Com veredito `graduate` e a Decisão aprovada, o `/graduate` cria o repositório do produto a partir da
@@ -237,7 +299,7 @@ já procuram:
 | `kickoff.json` | `docs/product/kickoff.json` | `pnpm kickoff` e `/kickoff` |
 | `screens/` | `docs/product/screens/` | `/kickoff`, que anota cada tela na spec dela |
 | `founder/` | `founder/` | As skills `founder-*` do fork |
-| `idea.md`, `triage.md`, `market.md`, `pricing.md`, `seo.md`, `brand.md`, `decision.md` | `docs/product/research/` | `/kickoff` e as specs da landing, do SEO, dos preços e da marca |
+| `idea.md`, `triage.md`, `market.md`, `pricing.md`, `seo.md`, `brand.md`, `simulation.md`, `decision.md` | `docs/product/research/` | `/kickoff` e as specs da landing, do SEO, dos preços e da marca |
 
 No fork, o `/kickoff --specs` gera o backlog do MVP, e o produto entra no agent-board como um board novo.
 A cópia do dossiê que fica aqui é o registro do momento da decisão; a do fork muda junto com o produto.
@@ -269,7 +331,8 @@ nelas.
 
 - Não cria repositório fora do `/graduate`, e no `/graduate` só com veredito `graduate` aprovado na
   Decisão.
-- Não usa Firebase, Vercel, domínio registrado nem serviço pago.
+- Não usa Firebase, Vercel, domínio registrado nem serviço pago. A exceção é o MiroFish do `/simulate`,
+  com a chave de LLM cobrada por uso.
 - Não escreve código de produto: isso começa no fork, com o `/kickoff --specs`.
 
 ## 📚 Documentação
@@ -280,4 +343,5 @@ nelas.
 | [`.claude/idea-policy.md`](.claude/idea-policy.md) | Scorecard, gates, veredito e o que os comandos decidem sozinhos |
 | [`.claude/commands/`](.claude/commands/) | Os nove comandos do pipeline |
 | [`.kanban/board.yml`](.kanban/board.yml) | Contrato com o agent-board |
+| [`tools/mirofish/`](tools/mirofish/) | Serviço local do MiroFish e o modelo do `.env` |
 | [`ideas/PORTFOLIO.md`](ideas/PORTFOLIO.md) | Índice de todas as ideias |
