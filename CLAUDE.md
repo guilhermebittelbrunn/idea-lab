@@ -24,7 +24,8 @@ sync. O que muda aqui fica neste arquivo, não nelas:
 - **Branch:** `idea/<slug>`, nomeada pelo board (`branchPattern`). Fora do board, use o mesmo padrão.
   Nenhum commit na `main`.
 - **Escopos de commit:** `ideas` (dossiês e `PORTFOLIO.md`), `claude` (comandos, skills, regras,
-  política), `scripts` (sync e kickoff), `kanban` (`.kanban/`). Ex.: `docs(ideas): add triage for <slug>`.
+  política), `scripts` (sync, kickoff e cliente do MiroFish), `tools` (`tools/mirofish/`), `kanban`
+  (`.kanban/`). Ex.: `docs(ideas): add triage for <slug>`.
 - **Agentes do core:** o `estrategista-produto` vem no sync só porque o `specAuthoring.agent` do
   `board.yml` precisa de um nome. O board mostra esse nome na linha do tempo do card, mas o runner não
   carrega o agente, e nenhum comando daqui o aciona: o `/idea` roda no loop principal. As regras dele
@@ -43,6 +44,7 @@ Cada card é uma ideia, cada coluna é uma etapa, e cada etapa grava um arquivo 
 | SEO | `/seo` | `seo.md` | nada |
 | Marca | `/brand` | `brand.md`, `kickoff.json` (`brand`) | escolha do nome |
 | Telas (gate B) | `/screens` | `kickoff.json` (domínio e telas), documentos gerados, `screens/`, `screens-review.md` | pede as telas até chegarem |
+| Simulação | `/simulate` | `simulation.md`, `simulation/` (pergunta, relatório e ids do MiroFish) | nada; pula quando a política manda |
 | Decisão (gate C) | `/decide` | `decision.md` | nada |
 | Graduação | `/graduate` | fork novo, `PORTFOLIO.md` | nome e dono do repositório |
 
@@ -59,6 +61,8 @@ trabalho.
 | `.claude/skills/` | Skills copiadas do core: `founder-*`, pesquisa, SEO, copy, design, `brainstorming`, `caveman` |
 | `scripts/sync-skills.mjs` | Traz skills, o agente, as regras e o `scripts/kickoff/` do core |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
+| `scripts/mirofish/simulate.mjs` | Cliente do MiroFish: manda o dossiê, roda a simulação e baixa o relatório |
+| `tools/mirofish/` | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` (MiroFish + Neo4j) e `.env.example`; o código do fork fica em `src/`, fora do git |
 | `ideas/<slug>/` | Dossiê de uma ideia |
 | `ideas/PORTFOLIO.md` | Índice de todas as ideias |
 
@@ -103,6 +107,9 @@ KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # re
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs            # formulário em localhost:3010
 node --test scripts/kickoff/__tests__/*.test.mjs     # testes do gerador
 claude -p "/triage <slug> --board local"             # roda uma etapa sem o board
+tools/mirofish/setup.sh                                       # baixa o fork e os modelos do Ollama
+docker compose -f tools/mirofish/docker-compose.yml up -d --build   # sobe MiroFish (API 5001, interface 3020) e Neo4j
+node scripts/mirofish/simulate.mjs --idea <slug> --rounds 10 # o que o /simulate roda
 ```
 
 ## Proibido aqui
