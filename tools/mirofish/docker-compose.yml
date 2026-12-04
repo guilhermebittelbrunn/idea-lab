@@ -1,0 +1,15 @@
+# MiroFish local, usado só pelo /simulate. A imagem é a oficial do projeto (AGPL-3.0): o código dele não
+# entra neste repositório.
+services:
+  mirofish:
+    image: ghcr.io/666ghj/mirofish:latest
+    container_name: idea-lab-mirofish
+    env_file:
+      - .env
+    ports:
+      # A interface sai na 3020 porque a 3000 é do agent-board e dos apps do next-boilerplate.
+      - "3020:3000"
+      - "5001:5001"
+    restart: unless-stopped
+    volumes:
+      - ./data/uploads:/app/backend/uploads
