@@ -1,0 +1,84 @@
+# idea-lab
+
+Motor de prototipação: leva uma ideia até um dossiê aprovado (validação, preço, nicho, SEO, mercados, marca
+e telas) antes de existir repositório. Não tem app, deploy nem Firebase: só comandos, skills, o
+`board.yml` e os dossiês. É importado no agent-board como mais um board.
+
+Responda em português. Arquivos em português normal; estilo comprimido (`caveman`) só na conversa.
+
+## Regras sempre em contexto
+
+- [`.claude/idea-policy.md`](.claude/idea-policy.md): scorecard, gates, veredito e ideia morta. O que
+  está lá não vira pergunta.
+- [`.claude/rules/board-mode.md`](.claude/rules/board-mode.md): vale quando o comando recebe
+  `--board <card-id>` ou `--board local`.
+- [`.claude/rules/git-commits.md`](.claude/rules/git-commits.md),
+  [`.claude/rules/code-comments.md`](.claude/rules/code-comments.md) e
+  [`.claude/rules/writing-skills.md`](.claude/rules/writing-skills.md), com os ajustes abaixo.
+
+### Ajustes às regras que vêm do core
+
+Essas três regras são copiadas do `next-boilerplate` pelo `scripts/sync-skills.mjs` e sobrescritas a cada
+sync. O que muda aqui fica neste arquivo, não nelas:
+
+- **Branch:** `idea/<slug>`, nomeada pelo board (`branchPattern`). Fora do board, use o mesmo padrão.
+  Nenhum commit na `main`.
+- **Escopos de commit:** `ideas` (dossiês e `PORTFOLIO.md`), `claude` (comandos, skills, regras,
+  política), `scripts` (sync e kickoff), `kanban` (`.kanban/`). Ex.: `docs(ideas): add triage for <slug>`.
+- **Agentes do core:** só o `estrategista-produto` existe aqui, e ele escreve ideias (`/idea`), não specs
+  do core. As regras dele sobre `specs/` e "genérico no core" não valem neste repositório.
+
+## Fluxo
+
+Cada card é uma ideia, cada coluna é uma etapa, e cada etapa grava um arquivo em `ideas/<slug>/`.
+
+| Coluna | Comando | Grava | Pergunta |
+| --- | --- | --- | --- |
+| Rascunhos | `/idea` | `idea.md` | nome visível, público ambíguo |
+| Triagem (gate A) | `/triage` | `triage.md`, `founder/` | nada |
+| Mercado | `/market` | `market.md`, `kickoff.json` (público) | países, se houver empate |
+| Monetização | `/monetize` | `pricing.md`, `founder/numbers.json`, `founder/cfo.md`, `kickoff.json` (cobrança) | modelo de cobrança |
+| SEO | `/seo` | `seo.md` | nada |
+| Marca | `/brand` | `brand.md`, `kickoff.json` (`brand`) | escolha do nome |
+| Telas (gate B) | `/screens` | `kickoff.json` (domínio e telas), documentos gerados, `screens/`, `screens-review.md` | pede as telas até chegarem |
+| Decisão (gate C) | `/decide` | `decision.md` | nada |
+| Graduação | `/graduate` | fork novo, `PORTFOLIO.md` | nome e dono do repositório |
+
+Todo comando lê primeiro o veredito mais recente do dossiê (política, seção 3). Ideia morta não gasta
+trabalho.
+
+## Onde fica cada coisa
+
+| Caminho | O que é |
+| --- | --- |
+| `.kanban/board.yml` | Contrato com o agent-board (schema em `packages/kanban-contract/src/boardConfig.ts` de lá) |
+| `.kanban/setup.sh` | Setup do ambiente de nuvem: só confere Node, Python e `gh` |
+| `.claude/commands/` | Os nove comandos e o `/resolve-conflicts` do kit |
+| `.claude/skills/` | Skills copiadas do core: `founder-*`, pesquisa, SEO, copy, design, `brainstorming`, `caveman` |
+| `scripts/sync-skills.mjs` | Traz skills, o agente, as regras e o `scripts/kickoff/` do core |
+| `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
+| `ideas/<slug>/` | Dossiê de uma ideia |
+| `ideas/PORTFOLIO.md` | Índice de todas as ideias |
+
+## Caminhos das skills `founder-*`
+
+Elas leem e gravam em `founder/` na raiz. Aqui a pasta é `ideas/<slug>/founder/`: onde a skill disser
+`founder/X`, use `ideas/<slug>/founder/X`, inclusive nos argumentos dos scripts Python. Os scripts só usam
+a biblioteca padrão do Python 3.
+
+## Comandos úteis
+
+```bash
+node scripts/sync-skills.mjs [caminho-do-core]       # padrão: ~/.worktrees/next-boilerplate-main
+KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # regenera os .md do kickoff
+KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs            # formulário em localhost:3010
+node --test scripts/kickoff/__tests__/*.test.mjs     # testes do gerador
+claude -p "/triage <slug> --board local"             # roda uma etapa sem o board
+```
+
+## Proibido aqui
+
+- Criar repositório fora do `/graduate`, ou nele sem veredito `graduate` e aprovação da Decisão.
+- Firebase, Vercel, domínio registrado ou qualquer serviço pago.
+- Editar as skills, o agente ou as regras copiadas do core: a mudança some no próximo sync. Mude no core,
+  ou registre o ajuste neste arquivo.
