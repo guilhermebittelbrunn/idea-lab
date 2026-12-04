@@ -19,9 +19,14 @@ stages:
   - { key: seo,      column: SEO,         command: /seo,      model: sonnet }
   - { key: brand,    column: Marca,       command: /brand,    model: opus }
   - { key: screens,  column: Telas,       command: /screens,  model: opus, approval: required }
+  - { key: simulate, column: Simulação,   command: /simulate, model: sonnet, runners: [local] }
   - { key: decide,   column: Decisão,     command: /decide,   model: opus, approval: required }
   - key: graduate
     column: Graduação
     command: /graduate
     model: sonnet
     pullRequest: { draft: false, mergeMethod: squash }
+
+limits:
+  # A simulação do MiroFish passa dos 45 minutos padrão de uma etapa.
+  stageTimeoutMinutes: 120
