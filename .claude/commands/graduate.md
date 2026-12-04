@@ -74,7 +74,8 @@ Se o repositório já existir, pare: não sobrescreva nada.
 | `kickoff.json` | `docs/product/kickoff.json` |
 | `screens/` | `docs/product/screens/` |
 | `founder/` | `founder/` na raiz |
-| `idea.md`, `triage.md`, `market.md`, `pricing.md`, `seo.md`, `brand.md`, `decision.md` | `docs/product/research/` |
+| `idea.md`, `triage.md`, `market.md`, `pricing.md`, `seo.md`, `brand.md`, `simulation.md`, `decision.md` | `docs/product/research/` |
+| `simulation/` (relatório do MiroFish, quando houver) | `docs/product/research/simulation/` |
 
 Não copie os `.md` gerados pelo kickoff (`PRODUCT.md`, `DOMAIN.md`, `SCREENS.md`, `DESIGN-PROMPT.md`):
 regenere no fork com `node scripts/kickoff/server.mjs --render` (o mesmo que `pnpm kickoff:render`, sem

@@ -29,7 +29,7 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 ## Passo 0 — Situar-se
 
 1. Slug = primeiro argumento. Leia o dossiê inteiro em `ideas/<slug>/`, inclusive `founder/`,
-   `kickoff.json` e `screens-review.md`.
+   `kickoff.json`, `screens-review.md` e o `simulation.md`, quando houver.
 2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
    "ideia descartada em <etapa>".
 
