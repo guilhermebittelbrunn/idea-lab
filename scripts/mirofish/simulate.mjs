@@ -2,7 +2,7 @@
 // Runs one MiroFish simulation for an idea and saves the raw report next to the dossier.
 //
 // Usage:
-//   node scripts/mirofish/simulate.mjs --idea <slug> [--rounds 20] [--timeout 100] [--resume]
+//   node scripts/mirofish/simulate.mjs --idea <slug> [--rounds 10] [--timeout 220] [--resume]
 //        [--url http://localhost:5001] [--lang en]
 //
 // Reads  ideas/<slug>/simulation/requirement.md (the question, written by /simulate) and the dossier.
@@ -27,8 +27,8 @@ const REPORT_CONFLICT_RETRIES = 12;
 
 const parseArgs = (argv) => {
     const args = {
-        rounds: 20,
-        timeout: 100,
+        rounds: 10,
+        timeout: 220,
         resume: false,
         url: process.env.MIROFISH_URL || "http://localhost:5001",
         lang: "en",
