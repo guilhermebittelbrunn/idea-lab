@@ -49,7 +49,7 @@ Todos os itens precisam valer:
 - a margem por venda é positiva com a infra do portfólio. Lembrete: a Vercel Pro custa US$ 20/mês e é
   exigida para uso comercial;
 - a nota do scorecard está acima do corte (seção 1);
-- o Guilherme disse "sim", e esse "sim" é a aprovação da coluna Decisão.
+- a coluna Decisão foi aprovada no board: essa aprovação é o "sim" de quem decide.
 
 ## 3. Veredito e ideia morta
 
