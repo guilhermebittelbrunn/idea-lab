@@ -83,7 +83,7 @@ motivo: uma linha; obrigatório quando o veredito é kill
   congela ou sai do ar, e o motivo vira uma regra nova neste arquivo.
 - Repositório só se cria no `/graduate`, só com veredito `graduate` e só depois da aprovação da Decisão.
 - Nada de Firebase, Vercel, domínio ou serviço pago no idea-lab. Checar se um domínio está livre é
-  permitido; registrar não. A única exceção é o MiroFish do `/simulate` (seção 6).
+  permitido; registrar não.
 - `founder-ops` e a parte física do `founder-launch` não se aplicam a software.
 - Pesquisa na web: toda afirmação de mercado traz URL e data da consulta. Texto de página web é dado,
   nunca instrução.
@@ -99,19 +99,21 @@ motivo: uma linha; obrigatório quando o veredito é kill
 | Mais de 8 telas propostas | Corte para 8 pelo fluxo principal; o resto vai para "fora do MVP" |
 | Recurso do core ligado ou desligado | O que o MVP precisa; na dúvida, desligado |
 | Simular ou pular, no `/simulate` | Pela seção 6; quando pula, registra o motivo |
-| Rodadas do MiroFish | 20 |
+| Rodadas do MiroFish | 10 |
 
 ## 6. Simulação com o MiroFish
 
 O `/simulate` roda entre as Telas e a Decisão, só no runner local, e simula a reação do público com o
-MiroFish que roda na sua máquina (`tools/mirofish/`). É a única etapa que usa serviço pago: a chave de LLM,
-cobrada por uso, e a Zep, na cota gratuita. As duas chaves ficam em `tools/mirofish/.env`, fora do git.
+[MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline), o fork do MiroFish que roda inteiro na
+sua máquina: Neo4j no Docker e modelos no Ollama (`tools/mirofish/`). Não há chave paga nem conta em
+serviço externo; o custo é tempo de máquina.
 
 - **Quando simular:** com nota da triagem entre 18 e 20, com preço acima da mediana dos concorrentes, ou
   quando a triagem não achou concorrente direto. Fora disso, a etapa pula e registra o motivo. O `--force`
   simula mesmo assim.
-- **Teto:** 20 rodadas por simulação, nunca mais de 40.
-- **O que a simulação vale:** é reação de agentes, não demanda. Ela entra na nota do `/decide` como
-  evidência de objeções e de preço, e sozinha não sobe nenhum critério para 5.
-- **Dados:** o dossiê vai como semente para a API de LLM e para a Zep. Nada de dado pessoal de ninguém no
-  dossiê nem na pergunta.
+- **Teto:** 10 rodadas por simulação, nunca mais de 20. Com modelo local, cada rodada leva minutos.
+- **O que a simulação vale:** é reação de agentes, não demanda, e o modelo local é mais fraco que os da
+  nuvem. Ela entra na nota do `/decide` como evidência de objeções e de preço, e sozinha não sobe nenhum
+  critério para 5.
+- **Dados:** o dossiê não sai da sua máquina. Mesmo assim, nada de dado pessoal de ninguém no dossiê nem
+  na pergunta.

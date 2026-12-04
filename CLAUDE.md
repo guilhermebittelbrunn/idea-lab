@@ -62,7 +62,7 @@ trabalho.
 | `scripts/sync-skills.mjs` | Traz skills, o agente, as regras e o `scripts/kickoff/` do core |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
 | `scripts/mirofish/simulate.mjs` | Cliente do MiroFish: manda o dossiê, roda a simulação e baixa o relatório |
-| `tools/mirofish/` | `docker-compose.yml` e `.env.example` do MiroFish local |
+| `tools/mirofish/` | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` (MiroFish + Neo4j) e `.env.example`; o código do fork fica em `src/`, fora do git |
 | `ideas/<slug>/` | Dossiê de uma ideia |
 | `ideas/PORTFOLIO.md` | Índice de todas as ideias |
 
@@ -107,14 +107,14 @@ KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # re
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs            # formulário em localhost:3010
 node --test scripts/kickoff/__tests__/*.test.mjs     # testes do gerador
 claude -p "/triage <slug> --board local"             # roda uma etapa sem o board
-docker compose -f tools/mirofish/docker-compose.yml up -d    # sobe o MiroFish (API na 5001, interface na 3020)
-node scripts/mirofish/simulate.mjs --idea <slug> --rounds 20 # o que o /simulate roda
+tools/mirofish/setup.sh                                       # baixa o fork e os modelos do Ollama
+docker compose -f tools/mirofish/docker-compose.yml up -d --build   # sobe MiroFish (API 5001, interface 3020) e Neo4j
+node scripts/mirofish/simulate.mjs --idea <slug> --rounds 10 # o que o /simulate roda
 ```
 
 ## Proibido aqui
 
 - Criar repositório fora do `/graduate`, ou nele sem veredito `graduate` e aprovação da Decisão.
-- Firebase, Vercel, domínio registrado ou qualquer serviço pago. A exceção é o MiroFish do `/simulate`
-  (política, seção 6).
+- Firebase, Vercel, domínio registrado ou qualquer serviço pago.
 - Editar as skills, o agente ou as regras copiadas do core: a mudança some no próximo sync. Mude no core,
   ou registre o ajuste neste arquivo.

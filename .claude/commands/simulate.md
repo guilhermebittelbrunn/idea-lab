@@ -1,5 +1,5 @@
 ---
-description: Simula a reação do público a uma ideia com o MiroFish, rodando na máquina local, entre as Telas e a Decisão. Decide pela política se a simulação vale o custo; quando vale, escreve a pergunta, roda o scripts/mirofish/simulate.mjs e resume o relatório em ideas/<slug>/simulation.md. Não pergunta nada.
+description: Simula a reação do público a uma ideia com o MiroFish, rodando na máquina local, entre as Telas e a Decisão. Decide pela política se a simulação vale o tempo; quando vale, escreve a pergunta, roda o scripts/mirofish/simulate.mjs e resume o relatório em ideas/<slug>/simulation.md. Não pergunta nada.
 argument-hint: "<slug> [--force] [--board <card-id>]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill
 ---
@@ -62,7 +62,7 @@ chinês. Até 200 palavras, sem dado pessoal de ninguém:
 ## Passo 3 — Rodar
 
 ```bash
-node scripts/mirofish/simulate.mjs --idea <slug> --rounds 20 --timeout 100
+node scripts/mirofish/simulate.mjs --idea <slug> --rounds 10 --timeout 220
 ```
 
 O script manda o dossiê como semente, monta o grafo, prepara os agentes, roda a simulação e baixa o
@@ -75,7 +75,8 @@ relatório para `ideas/<slug>/simulation/report.md`. Os ids ficam no `run.json`.
 | 2 | MiroFish fora do ar. Veja o modo board acima; fora do board, diga como subir e pare |
 | 3 | Entrada errada (slug ou `requirement.md`). Corrija e rode de novo |
 
-Nunca passe de 40 rodadas (política, seção 6).
+Nunca passe de 20 rodadas (política, seção 6). Com o modelo local a rodada leva minutos: o `--timeout`
+fica abaixo dos 240 minutos da etapa no board.
 
 ## Passo 4 — Escrever `ideas/<slug>/simulation.md`
 
