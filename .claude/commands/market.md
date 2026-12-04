@@ -37,6 +37,7 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
 inclusive nos argumentos dos scripts Python.
+Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skills `founder-*`".
 
 **`market-research`:** a skill foi escrita para o core e grava em `specs/reference/research/`. Aqui use o
 método dela (fontes, prevalência, data da consulta) e grave as notas em `ideas/<slug>/research/`.

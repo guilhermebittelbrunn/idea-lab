@@ -25,8 +25,10 @@ sync. O que muda aqui fica neste arquivo, não nelas:
   Nenhum commit na `main`.
 - **Escopos de commit:** `ideas` (dossiês e `PORTFOLIO.md`), `claude` (comandos, skills, regras,
   política), `scripts` (sync e kickoff), `kanban` (`.kanban/`). Ex.: `docs(ideas): add triage for <slug>`.
-- **Agentes do core:** só o `estrategista-produto` existe aqui, e ele escreve ideias (`/idea`), não specs
-  do core. As regras dele sobre `specs/` e "genérico no core" não valem neste repositório.
+- **Agentes do core:** o `estrategista-produto` vem no sync só porque o `specAuthoring.agent` do
+  `board.yml` precisa de um nome. O board mostra esse nome na linha do tempo do card, mas o runner não
+  carrega o agente, e nenhum comando daqui o aciona: o `/idea` roda no loop principal. As regras dele
+  sobre `specs/` e "genérico no core" não valem neste repositório.
 
 ## Fluxo
 
@@ -62,9 +64,36 @@ trabalho.
 
 ## Caminhos das skills `founder-*`
 
-Elas leem e gravam em `founder/` na raiz. Aqui a pasta é `ideas/<slug>/founder/`: onde a skill disser
-`founder/X`, use `ideas/<slug>/founder/X`, inclusive nos argumentos dos scripts Python. Os scripts só usam
-a biblioteca padrão do Python 3.
+As skills leem e gravam em `founder/` na raiz. Aqui a pasta de cada ideia é `ideas/<slug>/founder/`: onde a
+skill disser `founder/X`, use `ideas/<slug>/founder/X`. Rode os scripts sempre a partir da raiz do
+repositório e com o caminho inteiro. Os sub-agentes do painel gravam as respostas onde o `--dir` mandar,
+então esse caminho tem de partir da raiz. Os scripts só usam a biblioteca padrão do Python 3.
+
+```bash
+F=ideas/<slug>/founder
+S=.claude/skills
+
+# Painel rápido da triagem (20 compradores). O --dir vem antes do subcomando.
+python3 $S/founder-consumer/panel.py --dir $F/panel-quick init --customer $F/customer.json --pitch $F/pitch.md --n 20
+python3 $S/founder-consumer/panel.py --dir $F/panel-quick prompts
+python3 $S/founder-consumer/panel.py --dir $F/panel-quick check
+python3 $S/founder-consumer/panel.py --dir $F/panel-quick tally --out $F/panel-quick/results.md
+
+# Painel completo do /market (100 compradores), em outra pasta para não misturar respostas
+python3 $S/founder-consumer/panel.py --dir $F/panel init --customer $F/customer.json --pitch $F/pitch.md
+# ...depois prompts, check e tally com --dir $F/panel
+
+python3 $S/founder-pricing/van_westendorp.py $F/panel/answers --out $F/pricing-curve.md   # /monetize
+python3 $S/founder-cfo/unit_economics.py $F/numbers.json --out $F/cfo.md                  # /monetize
+python3 $S/founder-plan/compile.py --dir $F                                               # /decide
+```
+
+O painel rápido fica em `panel-quick/` porque o `init` de um painel novo na mesma pasta deixaria as
+respostas antigas lá, e o `tally` misturaria as duas rodadas. O `compile.py` e o `van_westendorp.py` leem
+o painel completo, em `panel/`.
+
+Antes do commit de qualquer etapa, confira se apareceu uma pasta `founder/` na raiz do repositório. Se
+apareceu, mova o conteúdo para `ideas/<slug>/founder/` e diga isso no relatório da etapa.
 
 ## Comandos úteis
 

@@ -36,6 +36,7 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 **Caminhos das skills `founder-*`:** elas usam `founder/` na raiz. Aqui a pasta é `ideas/<slug>/founder/`.
 Onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`, inclusive nos argumentos dos scripts
 Python delas.
+Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skills `founder-*`".
 
 ## Passo 1 — Preparar o `founder/`
 
@@ -49,8 +50,8 @@ Na ordem:
 1. `founder-board`: grava `founder/board.md` com o voto.
 2. `founder-competitors`: grava `founder/competitors.csv` e `founder/competitors.md`. Anote quem cobra e
    quanto.
-3. `founder-consumer --quick`: grava `founder/panel/` e `founder/customer.json`. O painel completo só vem
-   depois do gate A.
+3. `founder-consumer --quick`: grava `founder/panel-quick/` e `founder/customer.json`, com o `--dir` do
+   `CLAUDE.md`. O painel completo, em `founder/panel/`, só vem depois do gate A.
 
 ## Passo 3 — Demanda
 
