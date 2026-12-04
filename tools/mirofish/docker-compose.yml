@@ -1,15 +1,47 @@
-# MiroFish local, usado só pelo /simulate. A imagem é a oficial do projeto (AGPL-3.0): o código dele não
-# entra neste repositório.
+# MiroFish-Offline, usado só pelo /simulate: o fork do MiroFish que troca a Zep Cloud por Neo4j e as APIs de
+# LLM pelo Ollama, sem conta nem custo. O código do fork (AGPL-3.0) fica em ./src, fora do git, e o
+# setup.sh baixa uma versão fixa.
+#
+# O Ollama roda direto no macOS, fora do Docker: no Docker ele não usa a GPU do Mac e fica lento demais.
 services:
   mirofish:
-    image: ghcr.io/666ghj/mirofish:latest
+    build: ./src
     container_name: idea-lab-mirofish
     env_file:
       - .env
     ports:
       # A interface sai na 3020 porque a 3000 é do agent-board e dos apps do next-boilerplate.
-      - "3020:3000"
-      - "5001:5001"
+      - "127.0.0.1:3020:3000"
+      - "127.0.0.1:5001:5001"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     restart: unless-stopped
     volumes:
       - ./data/uploads:/app/backend/uploads
+    depends_on:
+      neo4j:
+        condition: service_healthy
+
+  neo4j:
+    image: neo4j:5.18-community
+    container_name: idea-lab-neo4j
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    environment:
+      - NEO4J_AUTH=${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:-mirofish}
+      - NEO4J_PLUGINS=["apoc"]
+      - NEO4J_server_memory_heap_initial__size=512m
+      - NEO4J_server_memory_heap_max__size=2g
+    volumes:
+      - neo4j_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:7474 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  neo4j_data:

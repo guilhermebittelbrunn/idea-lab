@@ -4,3 +4,4 @@ __pycache__/
 node_modules/
 tools/mirofish/.env
 tools/mirofish/data/
+tools/mirofish/src/
