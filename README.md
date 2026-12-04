@@ -169,7 +169,7 @@ idea-lab/
 │  ├─ sync-skills.mjs         traz skills, regras e o gerador do kickoff do core
 │  ├─ kickoff/                gerador do kickoff.json
 │  └─ mirofish/simulate.mjs   cliente do MiroFish usado pelo /simulate
-├─ tools/mirofish/            docker-compose.yml e .env.example do MiroFish local
+├─ tools/mirofish/            setup.sh, docker-compose.yml e .env.example do MiroFish-Offline
 └─ ideas/
    ├─ PORTFOLIO.md            índice de todas as ideias
    └─ <slug>/                 dossiê de uma ideia
@@ -201,7 +201,7 @@ ideas/<slug>/
 | Node 22 | Gerador do `kickoff.json` |
 | Python 3 | Scripts das skills `founder-*` (só biblioteca padrão) |
 | `gh` com escopo `repo` | Só o `/graduate` |
-| Docker | Só o `/simulate`, que usa o MiroFish |
+| Docker e Ollama | Só o `/simulate`, que usa o MiroFish-Offline (veja os requisitos de memória) |
 | Checkout da `main` do next-boilerplate | Sync das skills e base do fork |
 
 ```bash
@@ -237,39 +237,63 @@ claude -p "/triage <slug> --board local"
 ## 🐟 Simulação com MiroFish
 
 A etapa Simulação coloca a ideia diante de uma multidão de agentes do
-[MiroFish](https://github.com/666ghj/MiroFish), que reagem em redes simuladas parecidas com Twitter e
-Reddit. Do relatório saem as objeções mais repetidas, a reação ao preço e os segmentos que respondem
-melhor. Ela roda entre as Telas e a Decisão, só no runner local, e só quando a política diz que vale o
-custo: nota de triagem no limite, preço acima dos concorrentes ou categoria nova.
+[MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline), que reagem em redes simuladas parecidas
+com Twitter e Reddit. Do relatório saem as objeções mais repetidas, a reação ao preço e os segmentos que
+respondem melhor. Ela roda entre as Telas e a Decisão, só no runner local, e só quando a política diz que
+vale o tempo: nota de triagem no limite, preço acima dos concorrentes ou categoria nova.
+
+O MiroFish-Offline é o fork do [MiroFish](https://github.com/666ghj/MiroFish) que troca a Zep Cloud por
+Neo4j e as APIs de LLM pelo Ollama. Tudo roda na sua máquina: sem chave paga, sem conta e sem o dossiê sair
+dela.
 
 > [!WARNING]
-> É simulação: mostra objeções e linguagem, não mede demanda. E é a única etapa paga: o MiroFish usa uma
-> chave de LLM cobrada por uso, à parte da assinatura do Claude, e a Zep na cota gratuita.
+> É simulação: mostra objeções e linguagem, não mede demanda. Com modelo local, o resultado é mais fraco
+> que o de um modelo da nuvem e cada simulação leva de uma a algumas horas.
 
 ```mermaid
 sequenceDiagram
   participant S as /simulate
   participant C as simulate.mjs
-  participant M as MiroFish (Docker)
+  participant M as MiroFish-Offline (Docker)
+  participant O as Ollama (macOS)
   S->>S: escreve simulation/requirement.md, em inglês
   S->>C: node scripts/mirofish/simulate.mjs --idea slug
   C->>M: dossiê como semente + pergunta
-  M-->>C: grafo, agentes e rodadas
+  M->>O: grafo no Neo4j, agentes e rodadas
+  O-->>M: respostas do modelo local
   C->>M: pede o relatório
   M-->>C: relatório
   C-->>S: simulation/report.md e run.json
   S->>S: resume em simulation.md, em português
 ```
 
-### Subir o MiroFish
+### Requisitos
 
-1. Instale o Docker.
-2. Copie `tools/mirofish/.env.example` para `tools/mirofish/.env` e preencha a chave de LLM e a da Zep. O
-   arquivo lista os provedores possíveis, inclusive um modelo local no Ollama, sem custo.
-3. Suba o serviço:
+| Memória do Mac | Modelo (`LLM_MODEL_NAME`) |
+| --- | --- |
+| 16 GB | `qwen2.5:7b` |
+| 32 GB | `qwen2.5:14b` (padrão do `.env.example`) |
+| 64 GB ou mais | `qwen2.5:32b` |
+
+O Neo4j e o Docker usam mais uns 4 GB. Reserve uns 20 GB de disco para os modelos e a imagem.
+
+### Subir
+
+1. Instale o [Ollama](https://ollama.com/download) e o Docker. O Ollama roda direto no macOS, fora do
+   Docker, para usar a GPU do Mac.
+2. Aumente a janela de contexto do Ollama e reinicie o app dele. Sem isso, os agentes recebem prompts
+   cortados:
 
    ```bash
-   docker compose -f tools/mirofish/docker-compose.yml up -d
+   launchctl setenv OLLAMA_CONTEXT_LENGTH 16384
+   ```
+
+3. Prepare e suba. O `setup.sh` baixa o fork numa versão fixa para `tools/mirofish/src/` (fora do git), cria o
+   `.env` e baixa os modelos no Ollama:
+
+   ```bash
+   tools/mirofish/setup.sh
+   docker compose -f tools/mirofish/docker-compose.yml up -d --build
    curl http://localhost:5001/health   # {"status": "ok", ...}
    ```
 
@@ -277,16 +301,18 @@ sequenceDiagram
 | --- | --- |
 | `5001` | API, usada pelo `simulate.mjs` |
 | `3020` | Interface do MiroFish. A `3000` fica livre para o agent-board e os apps do next-boilerplate |
+| `7474` | Navegador do Neo4j |
 
 ### Rodar
 
-- **Pelo board:** a coluna Simulação roda sozinha. Se o MiroFish estiver fora do ar, a etapa falha com a
-  instrução de como subir; depois é só clicar em Rodar de novo.
+- **Pelo board:** a coluna Simulação roda sozinha, com até 4 horas de prazo. Se o MiroFish estiver fora do
+  ar, a etapa falha com a instrução de como subir; depois é só clicar em Rodar de novo.
 - **No terminal:** `/simulate <slug>` decide se vale; `/simulate <slug> --force` simula mesmo assim.
-- **Só o script:** `node scripts/mirofish/simulate.mjs --idea <slug> --rounds 20` (precisa do
+- **Só o script:** `node scripts/mirofish/simulate.mjs --idea <slug> --rounds 10` (precisa do
   `ideas/<slug>/simulation/requirement.md`). Se parar no meio, `--resume` continua do último passo.
 
-O MiroFish é AGPL-3.0. Este repositório usa a imagem oficial dele e não copia o código.
+O MiroFish e o MiroFish-Offline são AGPL-3.0. O código do fork é baixado para uma pasta ignorada pelo git e
+não entra neste repositório.
 
 ## 🎓 Do idea-lab para o next-boilerplate
 
@@ -331,8 +357,7 @@ nelas.
 
 - Não cria repositório fora do `/graduate`, e no `/graduate` só com veredito `graduate` aprovado na
   Decisão.
-- Não usa Firebase, Vercel, domínio registrado nem serviço pago. A exceção é o MiroFish do `/simulate`,
-  com a chave de LLM cobrada por uso.
+- Não usa Firebase, Vercel, domínio registrado nem serviço pago.
 - Não escreve código de produto: isso começa no fork, com o `/kickoff --specs`.
 
 ## 📚 Documentação
@@ -343,5 +368,5 @@ nelas.
 | [`.claude/idea-policy.md`](.claude/idea-policy.md) | Scorecard, gates, veredito e o que os comandos decidem sozinhos |
 | [`.claude/commands/`](.claude/commands/) | Os nove comandos do pipeline |
 | [`.kanban/board.yml`](.kanban/board.yml) | Contrato com o agent-board |
-| [`tools/mirofish/`](tools/mirofish/) | Serviço local do MiroFish e o modelo do `.env` |
+| [`tools/mirofish/`](tools/mirofish/) | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` e o modelo do `.env` |
 | [`ideas/PORTFOLIO.md`](ideas/PORTFOLIO.md) | Índice de todas as ideias |
