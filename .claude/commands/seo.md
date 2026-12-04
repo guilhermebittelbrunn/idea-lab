@@ -1,0 +1,97 @@
+---
+description: Planeja a aquisição orgânica de uma ideia. Levanta palavras-chave por idioma, as páginas da landing e o CAC máximo que os números permitem, e grava em ideas/<slug>/seo.md. Não pergunta nada.
+argument-hint: "<slug> [--board <card-id>]"
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, WebSearch, WebFetch
+---
+
+# /seo
+
+Entrada: **$ARGUMENTS**
+
+Você mostra como o cliente chega sem anúncio pago: o que ele busca, em que idioma, que páginas a landing
+precisa ter e quanto dá para gastar para trazer cada um. Política: [`idea-policy.md`](../idea-policy.md).
+
+<!-- board-mode:start -->
+## Modo board (`--board <card-id>`)
+
+Se `$ARGUMENTS` contiver `--board <card-id>`, esta execução foi disparada pelo agent-board e **não há
+ninguém no teclado**. Siga [`.claude/rules/board-mode.md`](../rules/board-mode.md): onde ela conflitar com
+os passos abaixo, ela vence. Nesta etapa, em resumo:
+
+- O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
+- Esta etapa **não pergunta**. Decida e registre em "Decisões tomadas sem você".
+- Termine com commit de `ideas/<slug>/seo.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
+  `attach_artifact` do `seo.md` e `complete_stage(success)`.
+- Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
+<!-- board-mode:end -->
+
+## Passo 0 — Situar-se
+
+1. Slug = primeiro argumento. Leia o dossiê até aqui: `idea.md`, `triage.md`, `market.md`, `pricing.md` e
+   o `founder/` da ideia.
+2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
+   "ideia descartada em <etapa>".
+
+**Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`.
+
+Ainda não existe site: as skills de SEO entram aqui para **planejar**, não para auditar. Use os critérios
+delas para escolher termos e páginas.
+
+## Passo 1 — Posicionamento
+
+`founder-marketing`: grava `founder/marketing.md` com a frase de posicionamento, o primeiro público e os
+canais. O CAC máximo sai do `founder/numbers.json` (valor do cliente), nunca de chute.
+
+## Passo 2 — Palavras-chave
+
+Para cada idioma de lançamento do `market.md`:
+
+- termos de problema ("como fazer X"), de solução ("app para X") e de comparação ("alternativa a <concorrente>");
+- intenção de cada termo e a página que responde a ele;
+- volume e dificuldade quando houver fonte pública; sem fonte, diga que não há e estime pela concorrência
+  nos resultados.
+
+Use a `seo-audit` (o que uma página precisa para ranquear) e a `ai-seo` (o que faz uma resposta de IA citar
+a página).
+
+## Passo 3 — Landing
+
+Liste as páginas do MVP da landing (home, preço, cada página de comparação, cada página de problema). Para
+a home, escreva com a `copywriting` o título, o subtítulo e a chamada principal em cada idioma de
+lançamento.
+
+## Passo 4 — Escrever `ideas/<slug>/seo.md`
+
+```markdown
+---
+etapa: seo
+veredito: continue | kill
+data: AAAA-MM-DD
+motivo: <só no kill>
+---
+
+# SEO: <nome de trabalho>
+
+## Posicionamento
+## Palavras-chave
+### <idioma>
+| Termo | Intenção | Volume (fonte) | Página |
+## Páginas da landing
+| Página | Rota | Termo principal | Objetivo |
+## Copy da home
+### <idioma>
+## CAC máximo
+Valor do cliente, CAC máximo e de onde veio cada número.
+## Canais além do SEO
+Comunidades e lugares do nicho, sem anúncio pago.
+## Decisões tomadas sem você
+```
+
+Se nenhum canal orgânico traz o cliente dentro do CAC máximo, o critério "aquisição barata" cai para 1 e
+o veredito é `kill`.
+
+Passe o `seo.md` pela `humanizer` antes de salvar, se ela existir.
+
+## Pronto quando
+
+Palavras-chave por idioma, páginas da landing e CAC máximo estão escritos.

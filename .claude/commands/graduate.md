@@ -1,0 +1,108 @@
+---
+description: Gradua uma ideia aprovada. Com veredito graduate, cria o repositório privado do produto a partir da main do next-boilerplate, copia o dossiê para docs/product/ e founder/, aplica o kit do agent-board, abre a PR do dossiê no fork e registra tudo em ideas/PORTFOLIO.md. Com kill, só atualiza o PORTFOLIO.md. Pergunta o nome e o dono do repositório.
+argument-hint: "<slug> [--board <card-id>]"
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash, AskUserQuestion
+---
+
+# /graduate
+
+Entrada: **$ARGUMENTS**
+
+Você leva uma ideia aprovada para fora do idea-lab: um repositório novo, privado, que nasce do core com o
+dossiê dentro e o `/kickoff` pronto para rodar. É a **única** etapa que cria repositório. Política:
+[`idea-policy.md`](../idea-policy.md), seção 4.
+
+<!-- board-mode:start -->
+## Modo board (`--board <card-id>`)
+
+Se `$ARGUMENTS` contiver `--board <card-id>`, esta execução foi disparada pelo agent-board e **não há
+ninguém no teclado**. Siga [`.claude/rules/board-mode.md`](../rules/board-mode.md): onde ela conflitar com
+os passos abaixo, ela vence. Nesta etapa, em resumo:
+
+- O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
+- As perguntas são o nome e o dono do repositório: uma chamada `ask` (nome sugerido no `decision.md` como
+  recomendado; dono entre conta pessoal e organizações do `gh`), `complete_stage(needs_input)` e pare. Só
+  pergunte se o `get_card` ainda não trouxer as respostas.
+- A PR desta etapa, a do idea-lab, quem abre é o board (`pullRequest` no `board.yml`). A PR do dossiê
+  **no fork** é sua (passo 5): é outro repositório.
+- Termine com commit de `ideas/PORTFOLIO.md` (`docs(ideas): ...`), push, `attach_artifact` do
+  `PORTFOLIO.md` e `complete_stage(success)`, com a URL do fork e a da PR no `summary`.
+- Se o `gh` não tiver permissão para criar repositório no dono escolhido, termine com `failed` e o motivo.
+- Com `--cycle <ciclo-id>`, siga a §2.1 da regra. Nome e dono são de produto: sem resposta, termine com
+  `needs_input`.
+<!-- board-mode:end -->
+
+## Passo 0 — Situar-se e conferir o portão
+
+1. Slug = primeiro argumento. Leia `ideas/<slug>/decision.md`.
+2. **Com `kill`** (em qualquer arquivo de etapa): só atualize a linha da ideia no `ideas/PORTFOLIO.md`
+   (etapa onde morreu, nota, veredito `kill`, sem repositório) e termine com o resumo "ideia descartada em
+   <etapa>".
+3. **Com `graduate`:** siga só se o card passou pela aprovação da coluna Decisão (modo board: a etapa
+   `decide` aparece aprovada no `get_card`; fora do board, pergunte se o Guilherme aprovou). Sem a
+   aprovação, pare com `failed`.
+4. Confira o ambiente: `gh auth status` com escopo `repo`, e o kit do agent-board num checkout da `main`
+   (padrão `~/.worktrees/agent-board-main/kit/apply.mjs`; na nuvem, clone `agent-board` raso numa pasta
+   temporária).
+
+## Passo 1 — Nome e dono
+
+Nome: o sugerido no `decision.md` (kebab-case do nome da marca). Dono: conta pessoal ou uma organização de
+`gh api user/orgs`. Pergunte os dois, com a recomendação, antes de criar qualquer coisa.
+
+## Passo 2 — Criar o repositório
+
+Siga a seção 1 do `docs/FORKING.md` do core, com o core como `upstream`. Numa pasta temporária fora do
+idea-lab:
+
+```bash
+gh repo create <dono>/<nome> --private
+git clone --branch main <url-do-next-boilerplate> <tmp>/<nome>
+cd <tmp>/<nome>
+git remote rename origin upstream
+git remote add origin https://github.com/<dono>/<nome>.git
+git push -u origin main
+git switch -c docs/product-dossier
+```
+
+Se o repositório já existir, pare: não sobrescreva nada.
+
+## Passo 3 — Copiar o dossiê
+
+| No idea-lab (`ideas/<slug>/`) | No fork |
+| --- | --- |
+| `kickoff.json` | `docs/product/kickoff.json` |
+| `screens/` | `docs/product/screens/` |
+| `founder/` | `founder/` na raiz |
+| `idea.md`, `triage.md`, `market.md`, `pricing.md`, `seo.md`, `brand.md`, `decision.md` | `docs/product/research/` |
+
+Não copie os `.md` gerados pelo kickoff (`PRODUCT.md`, `DOMAIN.md`, `SCREENS.md`, `DESIGN-PROMPT.md`):
+regenere no fork com `node scripts/kickoff/server.mjs --render` (o mesmo que `pnpm kickoff:render`, sem
+precisar instalar dependências).
+
+## Passo 4 — Kit do agent-board
+
+`node <agent-board>/kit/apply.mjs <tmp>/<nome>`. No `.kanban/board.yml` do fork, troque só o `name` se
+o `apply.mjs` não tiver usado o nome do repositório.
+
+## Passo 5 — PR do dossiê no fork
+
+Commits no fork, em inglês e no padrão do `git-commits.md` do core (ex.: `docs(product): add idea dossier`,
+`chore(claude): apply agent-board kit`). Depois:
+
+```bash
+git push -u origin docs/product-dossier
+gh pr create --base main --title "docs(product): import idea dossier" --body "<resumo do decision.md>"
+```
+
+## Passo 6 — Portfólio
+
+Atualize a linha da ideia em `ideas/PORTFOLIO.md`: etapa `graduate`, nota final, veredito `graduate`,
+repositório (URL) e PR (URL). Apague a pasta temporária.
+
+## Passo 7 — Próximos passos (diga no fim)
+
+1. Dar ao GitHub App do agent-board acesso ao repositório novo.
+2. Importar o fork no agent-board.
+3. Mergear a PR do dossiê e rodar `/kickoff --specs` no fork.
+4. Anotar a data de lançamento no `PORTFOLIO.md` quando acontecer: a regra dos 90 dias conta dali.

@@ -1,0 +1,103 @@
+---
+description: Decisão final de uma ideia (gate C). Lê o dossiê inteiro, compila o plano com founder-plan, revisa a nota do scorecard e grava o veredito graduate ou kill, com nota, motivo e riscos, em ideas/<slug>/decision.md. Não pergunta nada; o "sim" é a aprovação da coluna no board.
+argument-hint: "<slug> [--board <card-id>]"
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill
+---
+
+# /decide
+
+Entrada: **$ARGUMENTS**
+
+Você junta tudo e decide se a ideia vira repositório. É a última chance barata de dizer não: depois dela
+vem código, deploy e conta de infra. Política: [`idea-policy.md`](../idea-policy.md), seções 1, 2.C e 3.
+
+<!-- board-mode:start -->
+## Modo board (`--board <card-id>`)
+
+Se `$ARGUMENTS` contiver `--board <card-id>`, esta execução foi disparada pelo agent-board e **não há
+ninguém no teclado**. Siga [`.claude/rules/board-mode.md`](../rules/board-mode.md): onde ela conflitar com
+os passos abaixo, ela vence. Nesta etapa, em resumo:
+
+- O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
+- Esta etapa **não pergunta**: o gate C é a aprovação da coluna, e o "sim" do Guilherme é essa aprovação.
+- Termine com commit de `ideas/<slug>/decision.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
+  `attach_artifact` do `decision.md` e `complete_stage(success)`, com o veredito e a nota na primeira linha
+  do `summary`. `kill` também é `success`.
+- Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
+<!-- board-mode:end -->
+
+## Passo 0 — Situar-se
+
+1. Slug = primeiro argumento. Leia o dossiê inteiro em `ideas/<slug>/`, inclusive `founder/`,
+   `kickoff.json` e `screens-review.md`.
+2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
+   "ideia descartada em <etapa>".
+
+**Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
+inclusive nos argumentos do `compile.py`.
+
+## Passo 1 — Plano
+
+Rode a `founder-plan`. Ela compila `founder/business-plan.md`, `founder/summary.md` e
+`founder/one-pager.md`, e o veredito dela (Profitable, Not yet ou Incomplete) sai do `compile.py`, nunca à
+mão. "Incomplete" reprova o gate C: diga qual número falta e qual etapa deveria tê-lo produzido.
+
+## Passo 2 — Nota final
+
+Refaça o scorecard com tudo o que as etapas levantaram. Para cada critério, compare com a nota da triagem e
+diga o que mudou e por quê.
+
+## Passo 3 — Gate C e veredito
+
+Confira os itens do gate C que dependem de você:
+
+- [ ] `founder-plan` não saiu "Incomplete";
+- [ ] margem por venda positiva com a infra do portfólio (Vercel Pro incluída);
+- [ ] nota acima do corte e nenhum critério com 1.
+
+Tudo marcado: veredito `graduate`. Qualquer item falho: `kill`, com o motivo. O quarto item do gate, o
+"sim" do Guilherme, é a aprovação desta coluna; você não o marca.
+
+## Passo 4 — Escrever `ideas/<slug>/decision.md`
+
+```markdown
+---
+etapa: decide
+veredito: graduate | kill
+nota: <0-25>
+data: AAAA-MM-DD
+motivo: <uma linha>
+---
+
+# Decisão: <nome>
+
+## Veredito
+Uma frase.
+
+## Scorecard final
+| Critério | Triagem | Final | O que mudou |
+
+## Gate C
+- [ ] founder-plan: <Profitable / Not yet / Incomplete>
+- [ ] Margem por venda: <valor, com a infra>
+- [ ] Nota: <n>/25
+- [ ] "Sim" do Guilherme: aprovação da coluna Decisão
+
+## Números
+Margem por venda, ponto de equilíbrio, ano 1 e CAC máximo, com o arquivo de onde vieram.
+
+## Riscos
+Os três maiores, cada um com o que fazer e quando.
+
+## Se graduar
+Nome do repositório sugerido (kebab-case do nome escolhido) e o que o `/kickoff --specs` do fork vai receber.
+
+## Regra dos 90 dias
+Data-limite: 90 dias depois do lançamento sem venda, o app congela ou sai do ar.
+```
+
+Passe o arquivo pela `humanizer` antes de salvar, se ela existir.
+
+## Pronto quando
+
+O `decision.md` tem o veredito `graduate` ou `kill`, a nota, o motivo e os riscos.
