@@ -65,6 +65,8 @@ motivo: uma linha; obrigatório quando o veredito é kill
 ---
 ```
 
+- O `idea.md` leva também `id` (o slug do card), `title` e `status: proposed`: é o cabeçalho que o
+  agent-board exige para aprovar o rascunho. O formato está no `/idea`.
 - Arquivo de cada etapa: `idea.md`, `triage.md`, `market.md`, `pricing.md` (monetize), `seo.md`,
   `brand.md`, `screens-review.md` (screens; o `SCREENS.md` é gerado e não carrega veredito),
   `simulation.md` (simulate) e `decision.md`.
