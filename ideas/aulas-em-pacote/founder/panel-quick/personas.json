@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Diego",
+  "age": 52,
+  "segment": "Professor de idioma ou música",
+  "income": 6000,
+  "behaviour": "Caderno ou planilha",
+  "behaviour_how": "Controla as aulas à mão e acha que isso basta.",
+  "objection": "R$ 19,90 por mês é caro para quem ganha por aula",
+  "habit": "você já teve uma discussão sobre quantas aulas restavam"
+ },
+ {
+  "id": "P002",
+  "name": "Ines",
+  "age": 43,
+  "segment": "Personal trainer autônomo",
+  "income": 6000,
+  "behaviour": "Resiste a pagar por software",
+  "behaviour_how": "Só usa ferramenta grátis.",
+  "objection": "Minha planilha e o WhatsApp já resolvem",
+  "habit": "você combina o pacote por mensagem e o aluno paga por Pix"
+ },
+ {
+  "id": "P003",
+  "name": "Noor",
+  "age": 26,
+  "segment": "Personal trainer autônomo",
+  "income": 3000,
+  "behaviour": "Cresceu e perdeu o controle",
+  "behaviour_how": "Passou de 15 alunos e já esqueceu aulas e renovações.",
+  "objection": "Minha planilha e o WhatsApp já resolvem",
+  "habit": "você combina o pacote por mensagem e o aluno paga por Pix"
+ },
+ {
+  "id": "P004",
+  "name": "Jonah",
+  "age": 45,
+  "segment": "Professor de idioma ou música",
+  "income": 3000,
+  "behaviour": "Cobra por WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no WhatsApp e confere o extrato do banco.",
+  "objection": "R$ 19,90 por mês é caro para quem ganha por aula",
+  "habit": "você combina o pacote por mensagem e o aluno paga por Pix"
+ },
+ {
+  "id": "P005",
+  "name": "Poppy",
+  "age": 34,
+  "segment": "Personal trainer autônomo",
+  "income": 7000,
+  "behaviour": "Usa app de agenda",
+  "behaviour_how": "Já paga por um app de agenda ou de treino e compara com o que vê.",
+  "objection": "Meus alunos não vão abrir um link",
+  "habit": "você dá aula em horários espalhados pelo dia e responde aluno no WhatsApp entre uma e outra"
+ },
+ {
+  "id": "P006",
+  "name": "Selin",
+  "age": 25,
+  "segment": "Personal trainer autônomo",
+  "income": 6000,
+  "behaviour": "Caderno ou planilha",
+  "behaviour_how": "Controla as aulas à mão e acha que isso basta.",
+  "objection": "Minha planilha e o WhatsApp já resolvem",
+  "habit": "você já teve uma discussão sobre quantas aulas restavam"
+ },
+ {
+  "id": "P007",
+  "name": "Priya",
+  "age": 47,
+  "segment": "Personal trainer autônomo",
+  "income": 5000,
+  "behaviour": "Quer parecer profissional",
+  "behaviour_how": "Gosta de mostrar ao aluno algo organizado.",
+  "objection": "Vou esquecer de registrar a aula no app",
+  "habit": "você dá aula em horários espalhados pelo dia e responde aluno no WhatsApp entre uma e outra"
+ },
+ {
+  "id": "P008",
+  "name": "Maeve",
+  "age": 36,
+  "segment": "Professor de idioma ou música",
+  "income": 6000,
+  "behaviour": "Resiste a pagar por software",
+  "behaviour_how": "Só usa ferramenta grátis.",
+  "objection": "Já pago um app de agenda ou de treino",
+  "habit": "você já teve uma discussão sobre quantas aulas restavam"
+ },
+ {
+  "id": "P009",
+  "name": "Finn",
+  "age": 32,
+  "segment": "Professor de idioma ou música",
+  "income": 5000,
+  "behaviour": "Usa app de agenda",
+  "behaviour_how": "Já paga por um app de agenda ou de treino e compara com o que vê.",
+  "objection": "O aluno paga fora do app e eu ainda tenho de conferir o Pix",
+  "habit": "você combina o pacote por mensagem e o aluno paga por Pix"
+ },
+ {
+  "id": "P010",
+  "name": "Nico",
+  "age": 50,
+  "segment": "Professor de idioma ou música",
+  "income": 5000,
+  "behaviour": "Quer parecer profissional",
+  "behaviour_how": "Gosta de mostrar ao aluno algo organizado.",
+  "objection": "Já pago um app de agenda ou de treino",
+  "habit": "você dá aula em horários espalhados pelo dia e responde aluno no WhatsApp entre uma e outra"
+ },
+ {
+  "id": "P011",
+  "name": "Talia",
+  "age": 32,
+  "segment": "Professor de reforço escolar",
+  "income": 3000,
+  "behaviour": "Usa app de agenda",
+  "behaviour_how": "Já paga por um app de agenda ou de treino e compara com o que vê.",
+  "objection": "Vou esquecer de registrar a aula no app",
+  "habit": "você anota as aulas no caderno ou numa planilha"
+ },
+ {
+  "id": "P012",
+  "name": "Luca",
+  "age": 23,
+  "segment": "Professor de reforço escolar",
+  "income": 5000,
+  "behaviour": "Cresceu e perdeu o controle",
+  "behaviour_how": "Passou de 15 alunos e já esqueceu aulas e renovações.",
+  "objection": "Já pago um app de agenda ou de treino",
+  "habit": "você já teve uma discussão sobre quantas aulas restavam"
+ },
+ {
+  "id": "P013",
+  "name": "Ivy",
+  "age": 48,
+  "segment": "Professor de reforço escolar",
+  "income": 5000,
+  "behaviour": "Caderno ou planilha",
+  "behaviour_how": "Controla as aulas à mão e acha que isso basta.",
+  "objection": "Vou esquecer de registrar a aula no app",
+  "habit": "você combina o pacote por mensagem e o aluno paga por Pix"
+ },
+ {
+  "id": "P014",
+  "name": "Mateo",
+  "age": 27,
+  "segment": "Professor de idioma ou música",
+  "income": 4000,
+  "behaviour": "Cobra por WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no WhatsApp e confere o extrato do banco.",
+  "objection": "Minha planilha e o WhatsApp já resolvem",
+  "habit": "você combina o pacote por mensagem e o aluno paga por Pix"
+ },
+ {
+  "id": "P015",
+  "name": "Tariq",
+  "age": 30,
+  "segment": "Personal trainer autônomo",
+  "income": 4000,
+  "behaviour": "Resiste a pagar por software",
+  "behaviour_how": "Só usa ferramenta grátis.",
+  "objection": "R$ 19,90 por mês é caro para quem ganha por aula",
+  "habit": "você combina o pacote por mensagem e o aluno paga por Pix"
+ },
+ {
+  "id": "P016",
+  "name": "Victor",
+  "age": 22,
+  "segment": "Personal trainer autônomo",
+  "income": 4000,
+  "behaviour": "Cobra por WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no WhatsApp e confere o extrato do banco.",
+  "objection": "Minha planilha e o WhatsApp já resolvem",
+  "habit": "você dá aula em horários espalhados pelo dia e responde aluno no WhatsApp entre uma e outra"
+ },
+ {
+  "id": "P017",
+  "name": "Ravi",
+  "age": 40,
+  "segment": "Professor de idioma ou música",
+  "income": 6000,
+  "behaviour": "Caderno ou planilha",
+  "behaviour_how": "Controla as aulas à mão e acha que isso basta.",
+  "objection": "R$ 19,90 por mês é caro para quem ganha por aula",
+  "habit": "você já teve uma discussão sobre quantas aulas restavam"
+ },
+ {
+  "id": "P018",
+  "name": "Freya",
+  "age": 30,
+  "segment": "Personal trainer autônomo",
+  "income": 6000,
+  "behaviour": "Cobra por WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no WhatsApp e confere o extrato do banco.",
+  "objection": "O aluno paga fora do app e eu ainda tenho de conferir o Pix",
+  "habit": "você anota as aulas no caderno ou numa planilha"
+ },
+ {
+  "id": "P019",
+  "name": "Wes",
+  "age": 40,
+  "segment": "Professor de reforço escolar",
+  "income": 4000,
+  "behaviour": "Caderno ou planilha",
+  "behaviour_how": "Controla as aulas à mão e acha que isso basta.",
+  "objection": "Meus alunos não vão abrir um link",
+  "habit": "você anota as aulas no caderno ou numa planilha"
+ },
+ {
+  "id": "P020",
+  "name": "Beatriz",
+  "age": 31,
+  "segment": "Professor de reforço escolar",
+  "income": 2000,
+  "behaviour": "Cobra por WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no WhatsApp e confere o extrato do banco.",
+  "objection": "Meus alunos não vão abrir um link",
+  "habit": "você dá aula em horários espalhados pelo dia e responde aluno no WhatsApp entre uma e outra"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha e o WhatsApp já resolvem. Eu mando a chave Pix na mensagem e confiro no extrato, não preciso de outro app só pra isso.",
+  "objection": "Tenho mais de 5 alunos, então teria que pagar todo mês por algo que minha planilha faz de graça. E ensinar aluno a abrir link é mais uma coisa pra eu cuidar.",
+  "would_change_my_mind": "Se o plano pago fosse bem mais barato ou se o app confirmasse o Pix sozinho, sem eu conferir o extrato.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

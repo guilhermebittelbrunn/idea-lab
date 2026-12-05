@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha e o WhatsApp já resolvem, e eu cobro por Pix na mão mesmo. Ganho pouco, não vou pagar mensalidade de app pra isso.",
+  "objection": "Mais um app pra abrir entre uma aula e outra, e meus alunos já me respondem no WhatsApp. Se passar de 5 alunos eu pago 19,90 por algo que a planilha faz de graça.",
+  "would_change_my_mind": "Se o limite grátis fosse bem maior, tipo 15 alunos, ou se ele funcionasse direto dentro do WhatsApp sem eu abrir nada.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Passei de 15 alunos e já esqueci aula e renovação, então a planilha não está dando conta. A mensagem de renovação com Pix pronto e o aluno vendo o saldo por link me poupam cobrança chata. Com 15 alunos eu passo dos 5 grátis e pagaria o plano.",
+  "objection": "Minha planilha e o WhatsApp já resolvem, e eu ganho pouco. R$ 19,90 por mês pesa e não sei se vou largar o hábito de anotar do meu jeito.",
+  "would_change_my_mind": "Poder importar meus alunos e saldos da planilha sem digitar tudo de novo, e testar o plano pago por um mês antes de cobrar.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

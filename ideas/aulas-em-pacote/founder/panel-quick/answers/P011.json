@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu anoto as aulas no caderno e numa planilha e já funciona. Ia testar de graça, mas pagar R$ 19,90 por mês pra trocar um hábito que já tenho não faz sentido com o que eu ganho.",
+  "objection": "Vou esquecer de registrar a aula no app e aí o saldo fica errado e eu cobro o aluno errado. Aí vou ter que conferir no caderno de qualquer jeito.",
+  "would_change_my_mind": "Ficar grátis até uns 15 alunos, ou custar uns R$ 9 por mês, e dar pra registrar a aula em um toque pelo celular.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

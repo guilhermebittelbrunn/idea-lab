@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já combino o pacote por mensagem e anoto as aulas na minha agenda, e funciona. Pagar R$ 19,90 por mês para ter o que eu faço de graça com caderno e WhatsApp não fecha com o que eu ganho.",
+  "objection": "O aluno paga por Pix fora do app e eu ainda tenho de conferir se caiu. O app não resolve o que mais me incomoda e ainda cobra mensalidade.",
+  "would_change_my_mind": "Se a cobrança no Pix fosse confirmada sozinha, sem eu conferir o extrato, ou se o plano pago ficasse perto de R$ 10 por mês.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

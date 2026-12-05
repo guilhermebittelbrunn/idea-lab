@@ -1,0 +1,33 @@
+{
+  "business": "Aulas em Pacote (app web de saldo de aulas e cobrança de renovação por Pix)",
+  "target": "Professores particulares e personal trainers autônomos no Brasil com 5 a 40 alunos, que vendem pacotes de aulas ou mensalidade",
+  "where": "Brasil, aula presencial ou on-line",
+  "age": [22, 55],
+  "segments": [
+    {"name": "Professor de idioma ou música", "share": 0.35, "income": [2500, 7000]},
+    {"name": "Professor de reforço escolar", "share": 0.25, "income": [2000, 5500]},
+    {"name": "Personal trainer autônomo", "share": 0.40, "income": [3000, 9000]}
+  ],
+  "behaviours": [
+    {"name": "Caderno ou planilha", "share": 0.25, "how": "Controla as aulas à mão e acha que isso basta."},
+    {"name": "Usa app de agenda", "share": 0.15, "how": "Já paga por um app de agenda ou de treino e compara com o que vê."},
+    {"name": "Cobra por WhatsApp e Pix", "share": 0.25, "how": "Manda a chave Pix no WhatsApp e confere o extrato do banco."},
+    {"name": "Resiste a pagar por software", "share": 0.15, "how": "Só usa ferramenta grátis."},
+    {"name": "Cresceu e perdeu o controle", "share": 0.10, "how": "Passou de 15 alunos e já esqueceu aulas e renovações."},
+    {"name": "Quer parecer profissional", "share": 0.10, "how": "Gosta de mostrar ao aluno algo organizado."}
+  ],
+  "objections": [
+    "Minha planilha e o WhatsApp já resolvem",
+    "R$ 19,90 por mês é caro para quem ganha por aula",
+    "Vou esquecer de registrar a aula no app",
+    "Meus alunos não vão abrir um link",
+    "O aluno paga fora do app e eu ainda tenho de conferir o Pix",
+    "Já pago um app de agenda ou de treino"
+  ],
+  "habits": [
+    "você dá aula em horários espalhados pelo dia e responde aluno no WhatsApp entre uma e outra",
+    "você combina o pacote por mensagem e o aluno paga por Pix",
+    "você anota as aulas no caderno ou numa planilha",
+    "você já teve uma discussão sobre quantas aulas restavam"
+  ]
+}

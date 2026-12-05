@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já anoto tudo no caderno e na planilha e cobro no WhatsApp com a minha chave Pix, funciona. Pagar R$ 19,90 por mês pra trocar isso não compensa pra mim.",
+  "objection": "O aluno paga fora do app e eu ainda tenho de conferir o Pix no extrato e marcar como pago, então é um passo a mais, não a menos.",
+  "would_change_my_mind": "Se o app confirmasse o Pix sozinho, sem eu conferir o extrato, ou se o plano pago fosse bem mais barato.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

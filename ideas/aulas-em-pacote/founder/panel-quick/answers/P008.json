@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu só uso ferramenta grátis e já controlo as aulas na agenda e no WhatsApp. Com 5 alunos a versão grátis até serviria, mas eu não ia me dar ao trabalho de trocar o que já faço.",
+  "objection": "Já tenho um app de agenda e anoto o saldo de aulas de cabeça ou no caderno. Pagar R$ 19,90 por mês por algo que eu resolvo com uma mensagem no WhatsApp não faz sentido.",
+  "would_change_my_mind": "Se a versão grátis aguentasse mais alunos, uns 15, e o aluno visse o saldo sem eu ter de fazer nada além de marcar a aula.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Tenho mais de 15 alunos e já briguei com pai por causa de quantas aulas sobravam. O saldo por link e a mensagem de renovação com Pix resolvem exatamente o que eu esqueço. Por R$ 19,90 eu pagaria, depois de testar um tempo.",
+  "objection": "Já pago um app de agenda e não quero ter dois lugares para lançar aula. Se der trabalho a mais que meu caderno e o WhatsApp, eu largo.",
+  "would_change_my_mind": "Ver que lançar uma aula leva dois toques no celular e que dá para importar meus alunos de uma vez.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

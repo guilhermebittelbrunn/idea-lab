@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu caderno resolve, e o aluno ja me paga por Pix sem eu precisar de app. Vou esquecer de registrar a aula e ai o saldo fica errado, pior que o caderno.",
+  "objection": "Vou esquecer de registrar a aula no app e perder tempo com mais uma coisa. Pagar mensalidade por algo que o caderno ja faz de graca nao faz sentido para mim.",
+  "would_change_my_mind": "Se o app me lembrasse de registrar a aula sozinho, tipo uma mensagem no fim do horario, e continuasse gratis para a minha turma.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 30
+}
