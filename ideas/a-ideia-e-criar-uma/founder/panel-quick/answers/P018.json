@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu assino o que a imobiliária manda e raramente paro para ler. Se eu fosse pagar alguém, seria o advogado que eu já uso de vez em quando, não uma IA que pode errar.",
+  "objection": "E se a IA errar ou deixar passar uma cláusula e eu assinar mesmo assim? Não tem ninguém para eu cobrar, e ainda diz que não substitui advogado.",
+  "would_change_my_mind": "Ver reclamações resolvidas no Reclame Aqui e um aviso claro de que nenhuma cláusula crítica ficou de fora, ou uma revisão de advogado incluída no preço.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 90
+}

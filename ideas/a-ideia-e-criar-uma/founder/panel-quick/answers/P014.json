@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu testaria o grátis num trecho curto, mas pagar não. Já uso ChatGPT e, se for assinar algo importante, prefiro perguntar a um conhecido que entende de contrato.",
+  "objection": "E se a IA errar e eu assinar mesmo assim? Dizem que não substitui advogado, então quem responde se ela deixar passar uma cláusula ruim?",
+  "would_change_my_mind": "Ver que um advogado revisou o método, ou ter garantia de reembolso, ou exemplos reais de cláusulas que ele pegou num contrato igual ao meu.",
+  "price_too_cheap": 4,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 60
+}

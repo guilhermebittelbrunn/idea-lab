@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Daniel",
+  "age": 23,
+  "segment": "Profissional com renda média, assina contratos de serviço e PJ",
+  "income": 69000,
+  "behaviour": "Pergunta a conhecido ou parente",
+  "behaviour_how": "Pede opinião a um amigo ou familiar que entende de contrato.",
+  "objection": "Só assino contrato grande uma ou duas vezes na vida, não vale pagar",
+  "habit": "você consulta o Reclame Aqui antes de contratar serviço"
+ },
+ {
+  "id": "P002",
+  "name": "Mason",
+  "age": 37,
+  "segment": "Inquilino ou comprador de primeira viagem",
+  "income": 53000,
+  "behaviour": "Cauteloso",
+  "behaviour_how": "Lê tudo, pesquisa no Google e no Reclame Aqui antes de assinar.",
+  "objection": "Não confio em mandar meu contrato, com dados pessoais, para um site desconhecido",
+  "habit": "você consulta o Reclame Aqui antes de contratar serviço"
+ },
+ {
+  "id": "P003",
+  "name": "Jonah",
+  "age": 47,
+  "segment": "Inquilino ou comprador de primeira viagem",
+  "income": 49000,
+  "behaviour": "Usa ChatGPT para tudo",
+  "behaviour_how": "Cola texto no chatbot grátis antes de decidir qualquer coisa.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você já aceitou termos de app sem ler dezenas de vezes"
+ },
+ {
+  "id": "P004",
+  "name": "Tess",
+  "age": 44,
+  "segment": "Profissional com renda média, assina contratos de serviço e PJ",
+  "income": 86000,
+  "behaviour": "Usa ChatGPT para tudo",
+  "behaviour_how": "Cola texto no chatbot grátis antes de decidir qualquer coisa.",
+  "objection": "E se a IA errar e eu assinar mesmo assim?",
+  "habit": "você já aceitou termos de app sem ler dezenas de vezes"
+ },
+ {
+  "id": "P005",
+  "name": "Maya",
+  "age": 31,
+  "segment": "Inquilino ou comprador de primeira viagem",
+  "income": 42000,
+  "behaviour": "Assina sem ler",
+  "behaviour_how": "Confia na imobiliária ou na empresa e assina o que vier.",
+  "objection": "Não confio em mandar meu contrato, com dados pessoais, para um site desconhecido",
+  "habit": "você já aceitou termos de app sem ler dezenas de vezes"
+ },
+ {
+  "id": "P006",
+  "name": "Raj",
+  "age": 35,
+  "segment": "Inquilino ou comprador de primeira viagem",
+  "income": 44000,
+  "behaviour": "Caça preço",
+  "behaviour_how": "Só paga se for muito barato ou grátis.",
+  "objection": "Não confio em mandar meu contrato, com dados pessoais, para um site desconhecido",
+  "habit": "você consulta o Reclame Aqui antes de contratar serviço"
+ },
+ {
+  "id": "P007",
+  "name": "Jasper",
+  "age": 33,
+  "segment": "Profissional com renda média, assina contratos de serviço e PJ",
+  "income": 136000,
+  "behaviour": "Pergunta a conhecido ou parente",
+  "behaviour_how": "Pede opinião a um amigo ou familiar que entende de contrato.",
+  "objection": "Só assino contrato grande uma ou duas vezes na vida, não vale pagar",
+  "habit": "você está fechando um aluguel e a imobiliária mandou o contrato em PDF por WhatsApp"
+ },
+ {
+  "id": "P008",
+  "name": "Aisha",
+  "age": 37,
+  "segment": "Inquilino ou comprador de primeira viagem",
+  "income": 50000,
+  "behaviour": "Contrata advogado",
+  "behaviour_how": "Para valores altos paga consulta com advogado de confiança.",
+  "objection": "A imobiliária não vai mudar o contrato mesmo que eu aponte a cláusula",
+  "habit": "você já aceitou termos de app sem ler dezenas de vezes"
+ },
+ {
+  "id": "P009",
+  "name": "Freya",
+  "age": 49,
+  "segment": "Profissional com renda média, assina contratos de serviço e PJ",
+  "income": 127000,
+  "behaviour": "Caça preço",
+  "behaviour_how": "Só paga se for muito barato ou grátis.",
+  "objection": "Prefiro um advogado de verdade",
+  "habit": "você já aceitou termos de app sem ler dezenas de vezes"
+ },
+ {
+  "id": "P010",
+  "name": "Liam",
+  "age": 45,
+  "segment": "Renda alta, já paga advogado às vezes",
+  "income": 386000,
+  "behaviour": "Assina sem ler",
+  "behaviour_how": "Confia na imobiliária ou na empresa e assina o que vier.",
+  "objection": "A imobiliária não vai mudar o contrato mesmo que eu aponte a cláusula",
+  "habit": "você está fechando um aluguel e a imobiliária mandou o contrato em PDF por WhatsApp"
+ },
+ {
+  "id": "P011",
+  "name": "Kira",
+  "age": 41,
+  "segment": "Inquilino ou comprador de primeira viagem",
+  "income": 35000,
+  "behaviour": "Assina sem ler",
+  "behaviour_how": "Confia na imobiliária ou na empresa e assina o que vier.",
+  "objection": "Só assino contrato grande uma ou duas vezes na vida, não vale pagar",
+  "habit": "você está fechando um aluguel e a imobiliária mandou o contrato em PDF por WhatsApp"
+ },
+ {
+  "id": "P012",
+  "name": "Tomas",
+  "age": 24,
+  "segment": "Profissional com renda média, assina contratos de serviço e PJ",
+  "income": 89000,
+  "behaviour": "Cauteloso",
+  "behaviour_how": "Lê tudo, pesquisa no Google e no Reclame Aqui antes de assinar.",
+  "objection": "Só assino contrato grande uma ou duas vezes na vida, não vale pagar",
+  "habit": "você consulta o Reclame Aqui antes de contratar serviço"
+ },
+ {
+  "id": "P013",
+  "name": "Luca",
+  "age": 41,
+  "segment": "Profissional com renda média, assina contratos de serviço e PJ",
+  "income": 138000,
+  "behaviour": "Cauteloso",
+  "behaviour_how": "Lê tudo, pesquisa no Google e no Reclame Aqui antes de assinar.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você consulta o Reclame Aqui antes de contratar serviço"
+ },
+ {
+  "id": "P014",
+  "name": "Priya",
+  "age": 27,
+  "segment": "Profissional com renda média, assina contratos de serviço e PJ",
+  "income": 78000,
+  "behaviour": "Pergunta a conhecido ou parente",
+  "behaviour_how": "Pede opinião a um amigo ou familiar que entende de contrato.",
+  "objection": "E se a IA errar e eu assinar mesmo assim?",
+  "habit": "você usa ChatGPT ou Gemini no celular quase todo dia"
+ },
+ {
+  "id": "P015",
+  "name": "Omar",
+  "age": 23,
+  "segment": "Inquilino ou comprador de primeira viagem",
+  "income": 56000,
+  "behaviour": "Usa ChatGPT para tudo",
+  "behaviour_how": "Cola texto no chatbot grátis antes de decidir qualquer coisa.",
+  "objection": "E se a IA errar e eu assinar mesmo assim?",
+  "habit": "você usa ChatGPT ou Gemini no celular quase todo dia"
+ },
+ {
+  "id": "P016",
+  "name": "Lina",
+  "age": 46,
+  "segment": "Renda alta, já paga advogado às vezes",
+  "income": 245000,
+  "behaviour": "Usa ChatGPT para tudo",
+  "behaviour_how": "Cola texto no chatbot grátis antes de decidir qualquer coisa.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você já aceitou termos de app sem ler dezenas de vezes"
+ },
+ {
+  "id": "P017",
+  "name": "Sam",
+  "age": 25,
+  "segment": "Inquilino ou comprador de primeira viagem",
+  "income": 47000,
+  "behaviour": "Pergunta a conhecido ou parente",
+  "behaviour_how": "Pede opinião a um amigo ou familiar que entende de contrato.",
+  "objection": "Só assino contrato grande uma ou duas vezes na vida, não vale pagar",
+  "habit": "você usa ChatGPT ou Gemini no celular quase todo dia"
+ },
+ {
+  "id": "P018",
+  "name": "Dev",
+  "age": 22,
+  "segment": "Renda alta, já paga advogado às vezes",
+  "income": 167000,
+  "behaviour": "Assina sem ler",
+  "behaviour_how": "Confia na imobiliária ou na empresa e assina o que vier.",
+  "objection": "E se a IA errar e eu assinar mesmo assim?",
+  "habit": "você consulta o Reclame Aqui antes de contratar serviço"
+ },
+ {
+  "id": "P019",
+  "name": "Ava",
+  "age": 46,
+  "segment": "Profissional com renda média, assina contratos de serviço e PJ",
+  "income": 101000,
+  "behaviour": "Usa ChatGPT para tudo",
+  "behaviour_how": "Cola texto no chatbot grátis antes de decidir qualquer coisa.",
+  "objection": "E se a IA errar e eu assinar mesmo assim?",
+  "habit": "você usa ChatGPT ou Gemini no celular quase todo dia"
+ },
+ {
+  "id": "P020",
+  "name": "Keisha",
+  "age": 23,
+  "segment": "Renda alta, já paga advogado às vezes",
+  "income": 164000,
+  "behaviour": "Contrata advogado",
+  "behaviour_how": "Para valores altos paga consulta com advogado de confiança.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você já aceitou termos de app sem ler dezenas de vezes"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu confio na imobiliária e assino o que vier, nunca li contrato direito. Só assino contrato grande uma ou duas vezes na vida, então não vou pagar para ler.",
+  "objection": "A imobiliária já mandou o contrato, parece tudo padrão. Pagar para duvidar de quem eu confio e complicar o fechamento do aluguel não faz sentido para mim.",
+  "would_change_my_mind": "Se a parte grátis cobrisse o contrato inteiro de aluguel, ou se alguém de confiança me dissesse que a imobiliária costuma enfiar cláusula abusiva.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

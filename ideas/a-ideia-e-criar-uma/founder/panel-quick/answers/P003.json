@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já colo contrato no ChatGPT de graça e peço pra ele me explicar as cláusulas. Pagar R$ 14,90 por algo que eu já faço sem pagar não faz sentido pra mim.",
+  "objection": "O ChatGPT faz isso de graça, e eu não sei se esse site erra menos que ele. Ainda teria que mandar meu contrato pra um site que eu não conheço.",
+  "would_change_my_mind": "Ver um exemplo real mostrando que ele pega coisa que o ChatGPT deixa passar, ou alguma garantia de que erro de leitura seria reembolsado.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 40
+}

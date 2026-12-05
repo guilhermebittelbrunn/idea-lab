@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Se for contrato importante eu pago meu advogado de confiança, e pra coisa pequena eu jogo no ChatGPT de graça. Eu usaria as 5 páginas grátis pra testar, mas não vejo por que pagar.",
+  "objection": "O ChatGPT já faz isso de graça, e se a análise errar uma cláusula eu assino algo ruim sem ninguém responsável por isso.",
+  "would_change_my_mind": "Ver que o site pega coisas que o ChatGPT não pega, com citação da lei certa e algum tipo de garantia ou revisão por advogado de verdade.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 90
+}

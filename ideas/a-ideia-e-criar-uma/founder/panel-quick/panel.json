@@ -1,0 +1,86 @@
+{
+ "n": 20,
+ "seed": 532856,
+ "customer": {
+  "business": "Leitor de Cláusulas (análise de contrato por IA para pessoa física, no Brasil)",
+  "target": "Pessoa física no Brasil, 22 a 50 anos, prestes a assinar contrato de aluguel, compra de carro ou imóvel, prestação de serviço ou trabalho PJ, sem advogado à mão",
+  "where": "Brasil, online, em português",
+  "age": [
+   22,
+   50
+  ],
+  "segments": [
+   {
+    "name": "Inquilino ou comprador de primeira viagem",
+    "share": 0.4,
+    "income": [
+     24000,
+     60000
+    ]
+   },
+   {
+    "name": "Profissional com renda média, assina contratos de serviço e PJ",
+    "share": 0.4,
+    "income": [
+     60000,
+     140000
+    ]
+   },
+   {
+    "name": "Renda alta, já paga advogado às vezes",
+    "share": 0.2,
+    "income": [
+     140000,
+     400000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Usa ChatGPT para tudo",
+    "share": 0.25,
+    "how": "Cola texto no chatbot grátis antes de decidir qualquer coisa."
+   },
+   {
+    "name": "Pergunta a conhecido ou parente",
+    "share": 0.2,
+    "how": "Pede opinião a um amigo ou familiar que entende de contrato."
+   },
+   {
+    "name": "Assina sem ler",
+    "share": 0.2,
+    "how": "Confia na imobiliária ou na empresa e assina o que vier."
+   },
+   {
+    "name": "Cauteloso",
+    "share": 0.15,
+    "how": "Lê tudo, pesquisa no Google e no Reclame Aqui antes de assinar."
+   },
+   {
+    "name": "Contrata advogado",
+    "share": 0.1,
+    "how": "Para valores altos paga consulta com advogado de confiança."
+   },
+   {
+    "name": "Caça preço",
+    "share": 0.1,
+    "how": "Só paga se for muito barato ou grátis."
+   }
+  ],
+  "objections": [
+   "O ChatGPT faz isso de graça",
+   "Não confio em mandar meu contrato, com dados pessoais, para um site desconhecido",
+   "E se a IA errar e eu assinar mesmo assim?",
+   "Só assino contrato grande uma ou duas vezes na vida, não vale pagar",
+   "A imobiliária não vai mudar o contrato mesmo que eu aponte a cláusula",
+   "Prefiro um advogado de verdade"
+  ],
+  "habits": [
+   "você está fechando um aluguel e a imobiliária mandou o contrato em PDF por WhatsApp",
+   "você usa ChatGPT ou Gemini no celular quase todo dia",
+   "você já aceitou termos de app sem ler dezenas de vezes",
+   "você consulta o Reclame Aqui antes de contratar serviço"
+  ]
+ },
+ "pitch": "Leitor de Cláusulas: site em português que lê o seu contrato (PDF, Word, foto ou texto colado) e mostra as cláusulas que tiram direitos, criam custos ou permitem punições, explicadas em linguagem simples.\nVocê recebe o trecho original, o que significa, por que importa, o nível de atenção (alto, médio, baixo) e perguntas para fazer à outra parte antes de assinar.\nBaseado no Código de Defesa do Consumidor e na Lei do Inquilinato. Não substitui advogado.\nTexto colado ou até 5 páginas: grátis, uma vez por conta. Até 20 páginas: R$ 14,90. De 21 a 60 páginas: R$ 29,90. Acima de 60 páginas: R$ 49,90.\nPague só quando precisar, sem assinatura."
+}

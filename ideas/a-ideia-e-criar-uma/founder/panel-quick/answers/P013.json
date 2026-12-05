@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Se eu estiver prestes a assinar um contrato de prestação de serviço PJ, testo no grátis e, se o contrato for maior, pago uns R$ 15 a 30 por uma segunda leitura. É barato perto do risco de assinar sem advogado.",
+  "objection": "O ChatGPT faz isso de graça. E não sei se a análise é confiável, sem ninguém responsável por ela e sem reputação no Reclame Aqui.",
+  "would_change_my_mind": "Ver exemplo real de análise e prova de que a leitura é mais precisa que um chatbot genérico, além de política clara de privacidade dos meus documentos.",
+  "price_too_cheap": 4,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 80
+}

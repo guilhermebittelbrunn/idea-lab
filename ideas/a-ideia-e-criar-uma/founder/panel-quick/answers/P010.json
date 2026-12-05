@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu assino o que a imobiliária manda e, se preocupar de verdade, ligo pro meu advogado. Não vou subir PDF num site desconhecido pra descobrir cláusula que a imobiliária não vai mudar mesmo.",
+  "objection": "A imobiliária não vai mudar o contrato mesmo que eu aponte a cláusula, então o relatório não serve pra nada na prática. E não confio em mandar contrato com meus dados pra um site que não conheço.",
+  "would_change_my_mind": "Se um advogado de confiança ou a própria imobiliária indicasse a ferramenta, ou se ela mostrasse que consegue achar algo grave que realmente muda minha decisão de assinar.",
+  "price_too_cheap": 3,
+  "price_cheap": 10,
+  "price_expensive": 40,
+  "price_too_expensive": 100
+}
