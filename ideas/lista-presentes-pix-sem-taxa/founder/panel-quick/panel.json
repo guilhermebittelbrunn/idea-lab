@@ -1,0 +1,93 @@
+{
+ "n": 20,
+ "seed": 793229,
+ "customer": {
+  "business": "Site de casamento com lista de presentes por Pix direto, sem taxa (R$ 99 único)",
+  "target": "Casais brasileiros que casam nos próximos 12 meses, cerimônia pequena a média, e querem receber presentes em dinheiro",
+  "where": "Brasil, online",
+  "age": [
+   24,
+   40
+  ],
+  "segments": [
+   {
+    "name": "Casal de renda média, cerimônia enxuta",
+    "share": 0.45,
+    "income": [
+     36000,
+     90000
+    ]
+   },
+   {
+    "name": "Casal de renda média-alta, festa média",
+    "share": 0.4,
+    "income": [
+     90000,
+     180000
+    ]
+   },
+   {
+    "name": "Casal de renda alta, festa grande",
+    "share": 0.15,
+    "income": [
+     180000,
+     400000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Compara preço de tudo",
+    "share": 0.2,
+    "how": "Abre planilha com orçamento do casamento e corta qualquer taxa evitável."
+   },
+   {
+    "name": "Aceita o grátis",
+    "share": 0.18,
+    "how": "Usa o plano gratuito de qualquer site e não paga por algo que já existe de graça."
+   },
+   {
+    "name": "Quer tudo pronto",
+    "share": 0.15,
+    "how": "Prefere a plataforma conhecida, com muitos convidados já familiarizados."
+   },
+   {
+    "name": "Segue a indicação",
+    "share": 0.12,
+    "how": "Usa o que amigos que casaram recomendaram."
+   },
+   {
+    "name": "Pede só Pix",
+    "share": 0.15,
+    "how": "Já pretende pôr a chave Pix no convite e achar que basta."
+   },
+   {
+    "name": "Lê reclamações",
+    "share": 0.1,
+    "how": "Pesquisa o nome no Reclame Aqui antes de contratar qualquer serviço do casamento."
+   },
+   {
+    "name": "Cuida da experiência do convidado",
+    "share": 0.1,
+    "how": "Quer que a família mais velha consiga presentear sem dificuldade."
+   }
+  ],
+  "objections": [
+   "Existe plano grátis, por que pagar R$ 99?",
+   "E se o convidado pagar e o Pix não for confirmado?",
+   "Minha família mais velha não sabe usar QR Code",
+   "Não conheço o site, será que é confiável?",
+   "Eu mesmo teria de conferir cada Pix no meu banco",
+   "Quero que o convidado possa pagar com cartão parcelado",
+   "Já tenho lista em loja física ou em marketplace"
+  ],
+  "habits": [
+   "você está montando uma planilha de gastos do casamento",
+   "você já pagou entrada do buffet e do espaço",
+   "você conversa com amigos que casaram no ano passado",
+   "você manda o convite pelo WhatsApp para a família",
+   "você usa Pix todo dia para pagar quase tudo"
+  ]
+ },
+ "pitch": "Site de casamento com lista de presentes para o casal, a R$ 99 uma única vez, sem nenhuma taxa sobre os presentes.\nVocê monta a lista (jantar na lua de mel, panela, passagem) com foto, valor e cotas. O convidado escolhe um presente e paga por Pix, com QR Code e Pix copia e cola já com o valor, direto na sua conta, na hora.\nO dinheiro nunca passa pela gente: cai na sua chave Pix, sem espera e sem desconto. Você confirma no painel cada Pix recebido e vê quem deu o quê para agradecer. Inclui site do casal e confirmação de presença.\nVale até 3 meses depois do casamento. Não aceita cartão de crédito nem lista de loja."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu seguiria o que meus amigos que casaram usaram, e nunca ouvi falar disso. Ter que conferir cada Pix no meu banco e dar baixa no painel na mão me dá trabalho que eu não quero na semana do casamento.",
+  "objection": "Eu mesmo teria de conferir cada Pix no meu banco. Se o painel não bate sozinho com o que caiu na conta, vira planilha, e eu não conheço nem um casal que tenha usado.",
+  "would_change_my_mind": "Dois ou três amigos que casaram me dizerem que usaram e que o painel confirmava os Pix sozinho, sem eu conferir um por um.",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

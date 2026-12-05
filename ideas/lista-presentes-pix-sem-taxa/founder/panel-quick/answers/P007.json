@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Festa grande, quero tudo pronto e numa plataforma que meus convidados já conhecem. Já tenho lista em loja e marketplace, e trocar por um site novo que ninguém conhece não me atrai.",
+  "objection": "Meus convidados são muitos e não vão querer aprender um site que nunca viram. Ainda tenho que confirmar cada Pix na mão, e sem cartão perco quem prefere pagar assim.",
+  "would_change_my_mind": "Ver uma plataforma conhecida, com muitos casais usando, que confirme o Pix sozinha e ainda aceite cartão.",
+  "price_too_cheap": 20,
+  "price_cheap": 60,
+  "price_expensive": 250,
+  "price_too_expensive": 600
+}

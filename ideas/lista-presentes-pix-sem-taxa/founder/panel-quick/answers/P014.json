@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Já estou cortando toda taxa evitável do orçamento, e pagar R$ 99 uma vez sem % sobre os presentes sai bem mais barato que as listas que descontam. Como o Pix cai direto na minha chave, o risco de perder dinheiro é baixo.",
+  "objection": "Não conheço o site, será que é confiável? E sem cartão de crédito, será que os convidados vão achar ruim ter que pagar só no Pix?",
+  "would_change_my_mind": "Ver casais reais usando, um exemplo de página pronta e a garantia de que o prazo de 3 meses depois do casamento não derruba o site antes de eu receber tudo.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

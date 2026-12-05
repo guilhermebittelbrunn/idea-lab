@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Não conheço ninguém que tenha usado isso, e eu sigo o que amigos que casaram indicam. Pagar R$ 99 para uma coisa que um amigo não me recomendou, quando eu poderia só mandar minha chave Pix no grupo, não me convence agora.",
+  "objection": "Minha família mais velha não sabe usar QR Code, e sem cartão de crédito vai sobrar gente que não consegue dar o presente. Vou acabar passando minha chave Pix na mão de qualquer jeito.",
+  "would_change_my_mind": "Um casal amigo meu dizer que usou e que os parentes mais velhos conseguiram pagar sem ajuda.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

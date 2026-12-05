@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Corto taxa evitável do orçamento, e 99 reais uma vez só contra 5 a 10% de cada presente nos sites que eu comparei sai bem mais barato. O Pix cai direto na minha conta, então não tem repasse nem espera.",
+  "objection": "E se o convidado pagar e o Pix não for confirmado? Quem confirma sou eu no painel, então se algum Pix não aparecer ou o convidado disser que pagou e eu não achar, fico sem prova. Também não aceita cartão, e tem convidado que não vai querer pagar por Pix.",
+  "would_change_my_mind": "Ver como a confirmação funciona na prática, com um exemplo ou demonstração, e um jeito de conciliar o Pix recebido com o convidado, sem depender só do meu olho no extrato.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

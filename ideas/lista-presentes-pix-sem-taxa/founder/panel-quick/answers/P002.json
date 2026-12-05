@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Sempre uso o plano gratuito e já tem site de casamento de graça por aí. Pagar R$ 99 por algo que dá pra ter de graça não é a minha cara.",
+  "objection": "Eu mesmo teria de conferir cada Pix no meu banco, e ainda pago R$ 99 por isso. Se o gratuito já faz lista e site, não vejo por que pagar.",
+  "would_change_my_mind": "Conferência automática dos Pix, sem eu ter de olhar o extrato, ou um plano gratuito com o básico.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 89,
+  "price_too_expensive": 150
+}

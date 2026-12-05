@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Clara",
+  "age": 24,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 56000,
+  "behaviour": "Aceita o grátis",
+  "behaviour_how": "Usa o plano gratuito de qualquer site e não paga por algo que já existe de graça.",
+  "objection": "Não conheço o site, será que é confiável?",
+  "habit": "você já pagou entrada do buffet e do espaço"
+ },
+ {
+  "id": "P002",
+  "name": "Mei",
+  "age": 39,
+  "segment": "Casal de renda média-alta, festa média",
+  "income": 163000,
+  "behaviour": "Aceita o grátis",
+  "behaviour_how": "Usa o plano gratuito de qualquer site e não paga por algo que já existe de graça.",
+  "objection": "Eu mesmo teria de conferir cada Pix no meu banco",
+  "habit": "você conversa com amigos que casaram no ano passado"
+ },
+ {
+  "id": "P003",
+  "name": "Gabriel",
+  "age": 24,
+  "segment": "Casal de renda média-alta, festa média",
+  "income": 142000,
+  "behaviour": "Compara preço de tudo",
+  "behaviour_how": "Abre planilha com orçamento do casamento e corta qualquer taxa evitável.",
+  "objection": "E se o convidado pagar e o Pix não for confirmado?",
+  "habit": "você já pagou entrada do buffet e do espaço"
+ },
+ {
+  "id": "P004",
+  "name": "Ines",
+  "age": 24,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 71000,
+  "behaviour": "Lê reclamações",
+  "behaviour_how": "Pesquisa o nome no Reclame Aqui antes de contratar qualquer serviço do casamento.",
+  "objection": "Eu mesmo teria de conferir cada Pix no meu banco",
+  "habit": "você conversa com amigos que casaram no ano passado"
+ },
+ {
+  "id": "P005",
+  "name": "Noor",
+  "age": 28,
+  "segment": "Casal de renda média-alta, festa média",
+  "income": 130000,
+  "behaviour": "Cuida da experiência do convidado",
+  "behaviour_how": "Quer que a família mais velha consiga presentear sem dificuldade.",
+  "objection": "Quero que o convidado possa pagar com cartão parcelado",
+  "habit": "você usa Pix todo dia para pagar quase tudo"
+ },
+ {
+  "id": "P006",
+  "name": "Cole",
+  "age": 28,
+  "segment": "Casal de renda alta, festa grande",
+  "income": 238000,
+  "behaviour": "Aceita o grátis",
+  "behaviour_how": "Usa o plano gratuito de qualquer site e não paga por algo que já existe de graça.",
+  "objection": "Não conheço o site, será que é confiável?",
+  "habit": "você manda o convite pelo WhatsApp para a família"
+ },
+ {
+  "id": "P007",
+  "name": "Lucia",
+  "age": 39,
+  "segment": "Casal de renda alta, festa grande",
+  "income": 383000,
+  "behaviour": "Quer tudo pronto",
+  "behaviour_how": "Prefere a plataforma conhecida, com muitos convidados já familiarizados.",
+  "objection": "Já tenho lista em loja física ou em marketplace",
+  "habit": "você usa Pix todo dia para pagar quase tudo"
+ },
+ {
+  "id": "P008",
+  "name": "Eli",
+  "age": 31,
+  "segment": "Casal de renda alta, festa grande",
+  "income": 309000,
+  "behaviour": "Compara preço de tudo",
+  "behaviour_how": "Abre planilha com orçamento do casamento e corta qualquer taxa evitável.",
+  "objection": "Minha família mais velha não sabe usar QR Code",
+  "habit": "você já pagou entrada do buffet e do espaço"
+ },
+ {
+  "id": "P009",
+  "name": "Ben",
+  "age": 25,
+  "segment": "Casal de renda média-alta, festa média",
+  "income": 128000,
+  "behaviour": "Segue a indicação",
+  "behaviour_how": "Usa o que amigos que casaram recomendaram.",
+  "objection": "Minha família mais velha não sabe usar QR Code",
+  "habit": "você já pagou entrada do buffet e do espaço"
+ },
+ {
+  "id": "P010",
+  "name": "Seth",
+  "age": 33,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 68000,
+  "behaviour": "Quer tudo pronto",
+  "behaviour_how": "Prefere a plataforma conhecida, com muitos convidados já familiarizados.",
+  "objection": "Quero que o convidado possa pagar com cartão parcelado",
+  "habit": "você usa Pix todo dia para pagar quase tudo"
+ },
+ {
+  "id": "P011",
+  "name": "Poppy",
+  "age": 24,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 64000,
+  "behaviour": "Lê reclamações",
+  "behaviour_how": "Pesquisa o nome no Reclame Aqui antes de contratar qualquer serviço do casamento.",
+  "objection": "Não conheço o site, será que é confiável?",
+  "habit": "você usa Pix todo dia para pagar quase tudo"
+ },
+ {
+  "id": "P012",
+  "name": "Omar",
+  "age": 38,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 38000,
+  "behaviour": "Cuida da experiência do convidado",
+  "behaviour_how": "Quer que a família mais velha consiga presentear sem dificuldade.",
+  "objection": "Quero que o convidado possa pagar com cartão parcelado",
+  "habit": "você conversa com amigos que casaram no ano passado"
+ },
+ {
+  "id": "P013",
+  "name": "Kira",
+  "age": 28,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 36000,
+  "behaviour": "Pede só Pix",
+  "behaviour_how": "Já pretende pôr a chave Pix no convite e achar que basta.",
+  "objection": "Quero que o convidado possa pagar com cartão parcelado",
+  "habit": "você manda o convite pelo WhatsApp para a família"
+ },
+ {
+  "id": "P014",
+  "name": "Hugo",
+  "age": 24,
+  "segment": "Casal de renda média-alta, festa média",
+  "income": 167000,
+  "behaviour": "Compara preço de tudo",
+  "behaviour_how": "Abre planilha com orçamento do casamento e corta qualquer taxa evitável.",
+  "objection": "Não conheço o site, será que é confiável?",
+  "habit": "você já pagou entrada do buffet e do espaço"
+ },
+ {
+  "id": "P015",
+  "name": "Mateo",
+  "age": 36,
+  "segment": "Casal de renda média-alta, festa média",
+  "income": 174000,
+  "behaviour": "Segue a indicação",
+  "behaviour_how": "Usa o que amigos que casaram recomendaram.",
+  "objection": "Eu mesmo teria de conferir cada Pix no meu banco",
+  "habit": "você manda o convite pelo WhatsApp para a família"
+ },
+ {
+  "id": "P016",
+  "name": "Quinn",
+  "age": 28,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 75000,
+  "behaviour": "Compara preço de tudo",
+  "behaviour_how": "Abre planilha com orçamento do casamento e corta qualquer taxa evitável.",
+  "objection": "Quero que o convidado possa pagar com cartão parcelado",
+  "habit": "você manda o convite pelo WhatsApp para a família"
+ },
+ {
+  "id": "P017",
+  "name": "Luis",
+  "age": 25,
+  "segment": "Casal de renda média-alta, festa média",
+  "income": 124000,
+  "behaviour": "Aceita o grátis",
+  "behaviour_how": "Usa o plano gratuito de qualquer site e não paga por algo que já existe de graça.",
+  "objection": "Quero que o convidado possa pagar com cartão parcelado",
+  "habit": "você conversa com amigos que casaram no ano passado"
+ },
+ {
+  "id": "P018",
+  "name": "Emma",
+  "age": 29,
+  "segment": "Casal de renda média-alta, festa média",
+  "income": 127000,
+  "behaviour": "Pede só Pix",
+  "behaviour_how": "Já pretende pôr a chave Pix no convite e achar que basta.",
+  "objection": "E se o convidado pagar e o Pix não for confirmado?",
+  "habit": "você manda o convite pelo WhatsApp para a família"
+ },
+ {
+  "id": "P019",
+  "name": "Esme",
+  "age": 35,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 75000,
+  "behaviour": "Pede só Pix",
+  "behaviour_how": "Já pretende pôr a chave Pix no convite e achar que basta.",
+  "objection": "E se o convidado pagar e o Pix não for confirmado?",
+  "habit": "você já pagou entrada do buffet e do espaço"
+ },
+ {
+  "id": "P020",
+  "name": "Iris",
+  "age": 27,
+  "segment": "Casal de renda média, cerimônia enxuta",
+  "income": 72000,
+  "behaviour": "Quer tudo pronto",
+  "behaviour_how": "Prefere a plataforma conhecida, com muitos convidados já familiarizados.",
+  "objection": "Não conheço o site, será que é confiável?",
+  "habit": "você está montando uma planilha de gastos do casamento"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já vou pôr minha chave Pix no convite e acho que isso basta. Já paguei entrada de buffet e espaço, não quero gastar mais 99 reais com uma coisa que a minha chave já faz de graça.",
+  "objection": "E se o convidado pagar e o Pix não for confirmado? Eu confirmo na mão no painel, então é trabalho a mais, e a chave direta no convite já resolve.",
+  "would_change_my_mind": "Ver que o convidado de fato dá mais (ou dá em cotas) com a lista bonita do que só com a chave Pix, ou o site e a confirmação de presença virem de graça ou por menos de 50 reais.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 129
+}

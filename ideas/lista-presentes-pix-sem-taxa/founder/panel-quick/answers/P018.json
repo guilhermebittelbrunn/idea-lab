@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já vou botar minha chave Pix no convite do WhatsApp e acho que isso resolve. Pagar R$ 99 só pra ter uma lista com foto não me parece necessário.",
+  "objection": "E se o convidado pagar e o Pix não for confirmado? Aqui eu ainda tenho que conferir cada Pix na mão no painel, então não vejo o que muda em relação ao meu extrato do banco.",
+  "would_change_my_mind": "Ver que os convidados dão mais, ou mais fácil, com a lista do que com a chave solta, e que o painel confirma o Pix sozinho, sem eu conferir.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

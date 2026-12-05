@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Minha família mais velha quer pagar parcelado no cartão e muita gente não usa Pix com tranquilidade. Eu não quero que meu tio fique perdido na hora de presentear.",
+  "objection": "Não aceita cartão de crédito. Se o convidado não pode parcelar, vou perder presente, e a experiência do convidado é o que mais me importa.",
+  "would_change_my_mind": "Aceitar cartão parcelado, mesmo que com taxa só para quem paga com cartão.",
+  "price_too_cheap": 30,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

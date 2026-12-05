@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "R$ 99 uma vez e zero taxa me agrada, porque nas listas com cartão a taxa passa de 5% e eu corto isso na planilha. Pix direto na minha conta resolve o que eu quero, que é receber dinheiro sem desconto.",
+  "objection": "Sem cartão parcelado, parte dos convidados pode desistir de dar presente alto, ou dar menos. Também não sei se vale mais que um link de Pix no WhatsApp, que é grátis.",
+  "would_change_my_mind": "Ver um casal real usando e ver que convidado mais velho consegue pagar sem dificuldade.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço o site e teria que pagar R$ 99 antes de ver se funciona. Tem opção grátis por aí, então eu começaria por ela.",
+  "objection": "Não conheço o site, será que é confiável? Pagar adiantado por algo que nunca vi, com o dinheiro dos presentes ligado à minha chave Pix.",
+  "would_change_my_mind": "Poder montar a lista e o site de graça e só pagar quando eu publicar, ou ver casais reais que já usaram e deram certo.",
+  "price_too_cheap": 20,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 180
+}

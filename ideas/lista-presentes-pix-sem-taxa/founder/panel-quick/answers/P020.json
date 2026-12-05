@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço o site e prefiro uma plataforma que meus convidados já conheçam. Não aceitar cartão também afasta parte dos convidados, e eu quero tudo pronto sem ter que explicar Pix para a família.",
+  "objection": "Não conheço o site, será que é confiável? Se der problema, o convidado paga e eu não tenho como provar, porque eu mesma tenho que confirmar cada Pix no painel.",
+  "would_change_my_mind": "Ver casais reais que já usaram, com depoimento e foto, e saber que existe suporte humano e garantia de reembolso dos R$ 99.",
+  "price_too_cheap": 30,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}
