@@ -36,11 +36,15 @@ O pedido lista vários nichos com o mesmo mecanismo:
 - parentes juntando memórias para alguém próximo;
 - pessoas escrevendo metas e objetivos para o próprio futuro.
 
-Este rascunho parte de **presente para uma data especial em até alguns anos** (casamento, aniversário,
-aniversário de namoro, formatura): quem compra tem uma data certa, já está disposto a gastar com
-presente, e o prazo curto reduz o risco de a plataforma precisar existir por 18 anos para cumprir a
-promessa. Os nichos de prazo longo (filho aos 18) e de metas pessoais ficam como expansão. Qual nicho
-abre o produto é a pergunta 1 em "Perguntas em aberto".
+O produto abre com **presente para uma data especial em até alguns anos** (casamento, aniversário,
+aniversário de namoro, formatura), escolha confirmada no board em 2026-12-04. Quem compra tem uma data
+certa e já está disposto a gastar com presente, e o prazo curto reduz o risco de a plataforma precisar
+existir por 18 anos para cumprir a promessa. O comprador típico é um adulto que presenteia o parceiro,
+um amigo ou um parente nas datas marcantes do ano.
+
+Os nichos de prazo longo (filho aos 18), de memórias de família e de metas pessoais ficam como expansão,
+depois que o fluxo de presente estiver de pé. Eles usam o mesmo mecanismo, mas pedem prazos maiores e
+outra mensagem de venda.
 
 ## Solução
 
@@ -92,11 +96,3 @@ referência de preço vem dos apps citados acima: o MailToFuture lista faixas de
 cápsula, e o Vellum vende pacotes de três cápsulas de vídeo entre US$ 12,99 e US$ 149,99, conforme o prazo
 (App Store, consulta de 2026-12-04). O custo de guardar vídeo por anos entra na conta do `/monetize`, que
 valida preço, faixas e margem.
-
-## Perguntas em aberto
-
-1. **Qual nicho abre o produto?** Recomendação: presente para data especial em até alguns anos
-   (casamento, aniversário, namoro). As alternativas são família e marcos de longo prazo (filho aos 18),
-   metas pessoais para si mesmo, ou todos os nichos desde o lançamento. Dependem dela as seções
-   **Público** e **Solução** (o prazo máximo de 5 anos vale para a recomendação; o nicho de família
-   pediria prazos maiores) e a **Monetização hipotética** (faixas de prazo).
