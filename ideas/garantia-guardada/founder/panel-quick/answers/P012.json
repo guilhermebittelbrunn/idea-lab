@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A dor existe, as notas ficam perdidas no e-mail e acabei de comprar um monte de coisa. Mas não pagaria nada de cara para um app que não conheço; no máximo olho a parte grátis, e só se não pedir muito dado.",
+  "objection": "Não confio em colocar meus dados de compra e minhas notas fiscais em um app novo. Se eu já acho a nota no e-mail, por que ia entregar isso para outro lugar?",
+  "would_change_my_mind": "Poder importar a nota direto do e-mail sem enviar nada na mão, deixar claro o que é feito com meus dados, e usar o plano grátis por uns meses antes de pagar.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

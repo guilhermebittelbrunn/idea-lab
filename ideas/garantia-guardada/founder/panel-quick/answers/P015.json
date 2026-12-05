@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Até 10 produtos de graça já cobre o que eu tenho de nota guardada, então não vejo por que pagar. E ainda ia dar trabalho cadastrar tudo na mão, com foto da nota de cada coisa.",
+  "objection": "Cadastrar cada produto à mão dá trabalho e eu nunca ia manter isso em dia. Pagar R$ 29 só para ter um texto pronto de reclamação, que eu consigo achar de graça, não me economiza dinheiro claro.",
+  "would_change_my_mind": "Se o app lesse a nota fiscal sozinho (ou pelo WhatsApp) e eu visse que ele já me fez ganhar um conserto ou troca que eu teria perdido.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 60
+}
