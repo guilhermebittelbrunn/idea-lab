@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu ganho uns 500 reais por mês, pagar R$ 79 por uma ferramenta que meu cliente nem vê valor não fecha. Já controlo os vencimentos na minha planilha e no calendário do celular, de graça.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso, então o custo sairia do meu bolso, e a planilha que eu já tenho resolve o básico.",
+  "would_change_my_mind": "Um plano grátis de verdade para poucas empresas, ou um teste bem mais longo que 14 dias, para eu ver se o aviso por e-mail me poupa trabalho antes de pagar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}
