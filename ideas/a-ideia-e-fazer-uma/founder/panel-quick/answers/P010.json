@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia é bonita e combina comigo, mas eu ia subir vídeo e foto do meu casal num site que nunca vi. Sem saber quem está por trás, eu deixo para lá e mando pelo WhatsApp mesmo.",
+  "objection": "Não confio em guardar fotos íntimas num site que não conheço. E se o site some antes da data, ou vaza, ou o e-mail cai no spam e a pessoa nunca recebe?",
+  "would_change_my_mind": "Ver quem é a empresa, ter garantia de que o conteúdo é privado e criptografado, e poder testar com uma cápsula de teste ou ter reembolso se a entrega falhar.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

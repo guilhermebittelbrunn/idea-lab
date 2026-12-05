@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu lembro da data em cima da hora e resolvo mandando um vídeo no WhatsApp, que é grátis e chega na hora. Esse site pede que eu planeje com antecedência, e eu não funciono assim.",
+  "objection": "Para que pagar se eu mando o vídeo no WhatsApp de graça? E eu só lembro da data perto do dia, então não ia gravar nada com meses de antecedência.",
+  "would_change_my_mind": "Se desse para montar e pagar em poucos minutos no dia, com a entrega no mesmo dia, e o resultado parecesse um presente de verdade, não só um vídeo com link.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 59,
+  "price_too_expensive": 120
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já resolvo isso mandando vídeo e mensagem no WhatsApp, de graça e na hora. Pagar para um site guardar e entregar daqui a anos eu não vejo como necessário.",
+  "objection": "E se o site sair do ar antes da data? Eu paguei, gravei tudo e a pessoa nunca recebe, e eu nem fico sabendo.",
+  "would_change_my_mind": "Entrega pelo WhatsApp em vez de só e-mail, e uma garantia clara de reembolso ou de que o conteúdo fica salvo mesmo se o site fechar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 70
+}

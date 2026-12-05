@@ -1,0 +1,91 @@
+{
+ "n": 20,
+ "seed": 777477,
+ "customer": {
+  "business": "Cápsula do Tempo (plataforma web de presente com data marcada)",
+  "target": "Adultos brasileiros, 22 a 45 anos, que presenteiam parceiro, amigo ou parente em datas marcantes (casamento, aniversário, namoro, formatura)",
+  "where": "Brasil, online",
+  "age": [
+   22,
+   45
+  ],
+  "segments": [
+   {
+    "name": "Jovem adulto com renda de entrada",
+    "share": 0.4,
+    "income": [
+     24000,
+     60000
+    ]
+   },
+   {
+    "name": "Profissional estabelecido",
+    "share": 0.4,
+    "income": [
+     60000,
+     140000
+    ]
+   },
+   {
+    "name": "Renda alta",
+    "share": 0.2,
+    "income": [
+     140000,
+     300000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Romântico de datas",
+    "share": 0.2,
+    "how": "Gosta de surpreender o parceiro em aniversário de namoro e datas simbólicas."
+   },
+   {
+    "name": "Presente de última hora",
+    "share": 0.15,
+    "how": "Lembra da data perto do dia e procura algo que resolva rápido."
+   },
+   {
+    "name": "Caçador de preço",
+    "share": 0.15,
+    "how": "Compara opções e prefere o grátis ou o mais barato."
+   },
+   {
+    "name": "Noivo ou noiva em preparação",
+    "share": 0.12,
+    "how": "Está gastando com casamento e procura detalhes especiais."
+   },
+   {
+    "name": "Usa só o WhatsApp",
+    "share": 0.15,
+    "how": "Resolve tudo por mensagem e grava vídeo no celular para mandar direto."
+   },
+   {
+    "name": "Desconfia de site novo",
+    "share": 0.13,
+    "how": "Pesquisa se o site vai existir quando a data chegar antes de pagar."
+   },
+   {
+    "name": "Colecionador de lembranças",
+    "share": 0.1,
+    "how": "Guarda fotos, cartas e vídeos e valoriza ritual."
+   }
+  ],
+  "objections": [
+   "E se o site sair do ar antes da data?",
+   "Posso mandar o vídeo no WhatsApp de graça",
+   "R$ 49 é caro para um link",
+   "O e-mail da pessoa pode mudar até lá",
+   "Não sei se a pessoa vai abrir ou dar importância",
+   "Não confio em guardar fotos íntimas num site que não conheço"
+  ],
+  "habits": [
+   "você grava vídeo no celular várias vezes por semana",
+   "você usa Pix para quase tudo",
+   "você lembra de datas pelo lembrete do Instagram ou do calendário",
+   "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+  ]
+ },
+ "pitch": "Cápsula do Tempo: um site onde você grava hoje uma mensagem, fotos e vídeos para alguém e escolhe o dia e a hora em que chega.\nNa data, a pessoa recebe um e-mail com um link e vê a cápsula se abrindo na tela, com o seu conteúdo.\nTexto e fotos, abertura em até 1 ano: R$ 29. Com vídeo, abertura em até 5 anos: R$ 59. Pagamento único por cápsula, pago por Pix ou cartão.\nVocê pode editar o conteúdo até a data e recebe um aviso quando a entrega sair. O conteúdo fica disponível para ver e baixar."
+}

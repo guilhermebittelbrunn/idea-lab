@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu lembro da data em cima da hora e quero algo que resolva rapido, e agendar uma capsula com meses de antecedencia nao e o meu jeito de presentear. Alem disso nao confio em subir fotos pessoais num site que nao conheco.",
+  "objection": "Nao confio em guardar fotos intimas e videos num site que nao conheco, nao sei quem ve nem se o conteudo some.",
+  "would_change_my_mind": "Ver que o site e conhecido, com avaliacoes de gente real e garantia clara de privacidade, e poder testar gratis com uma capsula de exemplo antes de pagar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 70
+}

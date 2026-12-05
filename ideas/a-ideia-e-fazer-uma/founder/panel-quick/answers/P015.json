@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Eu gosto de ritual e de guardar lembranca, e a ideia de uma mensagem que chega sozinha numa data especial me pega. Por R$ 29 eu testaria uma vez, com texto e fotos que nao sao nada intimas.",
+  "objection": "Nao confio em guardar foto e video pessoal num site que eu nao conheco. Nao sei quem ve, nem se a cápsula ainda existe daqui a um ano.",
+  "would_change_my_mind": "Ver gente real usando, saber onde o conteudo fica guardado e quem tem acesso, e uma garantia de que o conteudo continua la ate a data (ou devolvem o dinheiro).",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 45,
+  "price_too_expensive": 90
+}

@@ -1,0 +1,8 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+FutureMe,direct,https://www.futureme.org/,web (inglês; coberto em pt-br pelo Tecnoblog e Canaltech),grátis para carta de texto; imagens, vídeos e arquivos só no Premium (preço não apurado),carta por e-mail com entrega de 6 meses a 10 anos,n/d,n/d,n/d,2026-12-04
+Cisne Love,direct,https://hotmart.com/pt-br/marketplace/produtos/presente-dia-dos-namorados-cisne-love/N105866262Q,Hotmart (pt-br),n/d (preço não aparece na página; cita plano vitalício),página animada de presente com fotos música e mensagem entregue por link ou QR Code (sem entrega agendada confirmada),n/d,n/d,n/d,2026-12-04
+Cápsula do Tempo Eventos,indirect,https://videorecados.capsuladotempo.com/,operadoras regionais (casamentos formaturas festas de 15 anos),anúncio de terceiro: de R$ 1.300 por R$ 797 (pacote de evento),recados em vídeo dos convidados guardados e liberados na data escolhida,n/d,n/d,n/d,2026-12-04
+Vellum: Time Capsule,direct,https://apps.apple.com/app/id6768291137,App Store (inglês),pacotes de 3 cápsulas de vídeo de US$ 12.99 a US$ 149.99,app de cápsula do tempo com vídeo e entrega agendada,n/d,n/d,n/d,2026-12-04
+MailToFuture,direct,https://apps.apple.com/us/app/mailtofuture/id6757543281,App Store (inglês),US$ 6.99 a US$ 14.99 por cápsula,mensagem agendada para o futuro,n/d,n/d,n/d,2026-12-04
+MessageFuture,direct,https://apps.apple.com/app/messagefuture/id6762098129,App Store (inglês),n/d,mensagens agendadas para o futuro,n/d,n/d,n/d,2026-12-04
+WhatsApp + Gmail agendado,substitute,https://www.whatsapp.com/,mensagem direta,grátis,vídeo e foto enviados na hora ou e-mail agendado,n/d,n/d,n/d,2026-12-04

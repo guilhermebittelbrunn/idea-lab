@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A ideia é bonita e combina comigo, mas eu gravaria vídeo, e o plano com vídeo custa R$ 59, que para mim é caro para um link. Eu mandaria o vídeo por WhatsApp de graça.",
+  "objection": "Pagar R$ 59 por um link que depende de um site que eu nem conheço. E se o site sumir antes da data, ou o e-mail cair no spam e ela nunca ver?",
+  "would_change_my_mind": "Vídeo incluído por uns R$ 35 a R$ 39, ou uma prova de que o site vai existir daqui a 5 anos e de que o e-mail chega.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Site novo que promete entregar daqui a 1 ou 5 anos. Eu pagaria hoje por algo que só acontece lá na frente, e não sei se o site vai existir. Por R$ 59 eu compro um presente de verdade na mão.",
+  "objection": "E se o site fechar antes da data? Eu já terei pago e a pessoa nunca recebe nada, e eu nem fico sabendo.",
+  "would_change_my_mind": "Garantia clara de reembolso se a entrega falhar, e prova de que a empresa existe e tem gente real por trás (CNPJ, avaliações de quem já recebeu uma cápsula).",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 90
+}

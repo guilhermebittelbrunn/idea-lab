@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Meu aniversario de namoro vem ai e R$ 29 e barato pra um presente diferente que nao e so mais uma caixa de chocolate. Eu gosto de surpreender, entao testaria uma vez com texto e fotos.",
+  "objection": "O e-mail da pessoa pode mudar ate la, e ai a cápsula chega pra ninguem. E se o site sumir em 5 anos, perco tudo.",
+  "would_change_my_mind": "Poder escolher entregar tambem por WhatsApp ou trocar o e-mail depois, e ver que a empresa vai continuar existindo.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}

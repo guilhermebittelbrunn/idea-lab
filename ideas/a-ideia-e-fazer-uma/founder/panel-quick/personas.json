@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Sana",
+  "age": 28,
+  "segment": "Jovem adulto com renda de entrada",
+  "income": 29000,
+  "behaviour": "Usa só o WhatsApp",
+  "behaviour_how": "Resolve tudo por mensagem e grava vídeo no celular para mandar direto.",
+  "objection": "E se o site sair do ar antes da data?",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ },
+ {
+  "id": "P002",
+  "name": "Gabriel",
+  "age": 34,
+  "segment": "Profissional estabelecido",
+  "income": 129000,
+  "behaviour": "Romântico de datas",
+  "behaviour_how": "Gosta de surpreender o parceiro em aniversário de namoro e datas simbólicas.",
+  "objection": "O e-mail da pessoa pode mudar até lá",
+  "habit": "você lembra de datas pelo lembrete do Instagram ou do calendário"
+ },
+ {
+  "id": "P003",
+  "name": "Declan",
+  "age": 45,
+  "segment": "Renda alta",
+  "income": 275000,
+  "behaviour": "Presente de última hora",
+  "behaviour_how": "Lembra da data perto do dia e procura algo que resolva rápido.",
+  "objection": "Posso mandar o vídeo no WhatsApp de graça",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ },
+ {
+  "id": "P004",
+  "name": "Nico",
+  "age": 34,
+  "segment": "Profissional estabelecido",
+  "income": 93000,
+  "behaviour": "Colecionador de lembranças",
+  "behaviour_how": "Guarda fotos, cartas e vídeos e valoriza ritual.",
+  "objection": "Posso mandar o vídeo no WhatsApp de graça",
+  "habit": "você usa Pix para quase tudo"
+ },
+ {
+  "id": "P005",
+  "name": "Pablo",
+  "age": 39,
+  "segment": "Renda alta",
+  "income": 254000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara opções e prefere o grátis ou o mais barato.",
+  "objection": "R$ 49 é caro para um link",
+  "habit": "você lembra de datas pelo lembrete do Instagram ou do calendário"
+ },
+ {
+  "id": "P006",
+  "name": "Finn",
+  "age": 31,
+  "segment": "Renda alta",
+  "income": 155000,
+  "behaviour": "Desconfia de site novo",
+  "behaviour_how": "Pesquisa se o site vai existir quando a data chegar antes de pagar.",
+  "objection": "O e-mail da pessoa pode mudar até lá",
+  "habit": "você lembra de datas pelo lembrete do Instagram ou do calendário"
+ },
+ {
+  "id": "P007",
+  "name": "Ivy",
+  "age": 39,
+  "segment": "Jovem adulto com renda de entrada",
+  "income": 52000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara opções e prefere o grátis ou o mais barato.",
+  "objection": "R$ 49 é caro para um link",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ },
+ {
+  "id": "P008",
+  "name": "Adrian",
+  "age": 24,
+  "segment": "Jovem adulto com renda de entrada",
+  "income": 53000,
+  "behaviour": "Presente de última hora",
+  "behaviour_how": "Lembra da data perto do dia e procura algo que resolva rápido.",
+  "objection": "Não confio em guardar fotos íntimas num site que não conheço",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ },
+ {
+  "id": "P009",
+  "name": "Freya",
+  "age": 26,
+  "segment": "Jovem adulto com renda de entrada",
+  "income": 53000,
+  "behaviour": "Romântico de datas",
+  "behaviour_how": "Gosta de surpreender o parceiro em aniversário de namoro e datas simbólicas.",
+  "objection": "R$ 49 é caro para um link",
+  "habit": "você grava vídeo no celular várias vezes por semana"
+ },
+ {
+  "id": "P010",
+  "name": "Fatima",
+  "age": 35,
+  "segment": "Profissional estabelecido",
+  "income": 99000,
+  "behaviour": "Romântico de datas",
+  "behaviour_how": "Gosta de surpreender o parceiro em aniversário de namoro e datas simbólicas.",
+  "objection": "Não confio em guardar fotos íntimas num site que não conheço",
+  "habit": "você grava vídeo no celular várias vezes por semana"
+ },
+ {
+  "id": "P011",
+  "name": "Oscar",
+  "age": 29,
+  "segment": "Jovem adulto com renda de entrada",
+  "income": 51000,
+  "behaviour": "Noivo ou noiva em preparação",
+  "behaviour_how": "Está gastando com casamento e procura detalhes especiais.",
+  "objection": "Não confio em guardar fotos íntimas num site que não conheço",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ },
+ {
+  "id": "P012",
+  "name": "Tess",
+  "age": 39,
+  "segment": "Profissional estabelecido",
+  "income": 112000,
+  "behaviour": "Usa só o WhatsApp",
+  "behaviour_how": "Resolve tudo por mensagem e grava vídeo no celular para mandar direto.",
+  "objection": "E se o site sair do ar antes da data?",
+  "habit": "você lembra de datas pelo lembrete do Instagram ou do calendário"
+ },
+ {
+  "id": "P013",
+  "name": "Sofia",
+  "age": 37,
+  "segment": "Jovem adulto com renda de entrada",
+  "income": 41000,
+  "behaviour": "Desconfia de site novo",
+  "behaviour_how": "Pesquisa se o site vai existir quando a data chegar antes de pagar.",
+  "objection": "E se o site sair do ar antes da data?",
+  "habit": "você grava vídeo no celular várias vezes por semana"
+ },
+ {
+  "id": "P014",
+  "name": "Emma",
+  "age": 27,
+  "segment": "Jovem adulto com renda de entrada",
+  "income": 53000,
+  "behaviour": "Presente de última hora",
+  "behaviour_how": "Lembra da data perto do dia e procura algo que resolva rápido.",
+  "objection": "Não sei se a pessoa vai abrir ou dar importância",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ },
+ {
+  "id": "P015",
+  "name": "Lena",
+  "age": 37,
+  "segment": "Profissional estabelecido",
+  "income": 84000,
+  "behaviour": "Colecionador de lembranças",
+  "behaviour_how": "Guarda fotos, cartas e vídeos e valoriza ritual.",
+  "objection": "Não confio em guardar fotos íntimas num site que não conheço",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ },
+ {
+  "id": "P016",
+  "name": "Nia",
+  "age": 38,
+  "segment": "Profissional estabelecido",
+  "income": 112000,
+  "behaviour": "Desconfia de site novo",
+  "behaviour_how": "Pesquisa se o site vai existir quando a data chegar antes de pagar.",
+  "objection": "R$ 49 é caro para um link",
+  "habit": "você lembra de datas pelo lembrete do Instagram ou do calendário"
+ },
+ {
+  "id": "P017",
+  "name": "Sol",
+  "age": 33,
+  "segment": "Jovem adulto com renda de entrada",
+  "income": 39000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara opções e prefere o grátis ou o mais barato.",
+  "objection": "R$ 49 é caro para um link",
+  "habit": "você lembra de datas pelo lembrete do Instagram ou do calendário"
+ },
+ {
+  "id": "P018",
+  "name": "Min",
+  "age": 31,
+  "segment": "Profissional estabelecido",
+  "income": 102000,
+  "behaviour": "Romântico de datas",
+  "behaviour_how": "Gosta de surpreender o parceiro em aniversário de namoro e datas simbólicas.",
+  "objection": "Não sei se a pessoa vai abrir ou dar importância",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ },
+ {
+  "id": "P019",
+  "name": "Rohan",
+  "age": 24,
+  "segment": "Renda alta",
+  "income": 180000,
+  "behaviour": "Noivo ou noiva em preparação",
+  "behaviour_how": "Está gastando com casamento e procura detalhes especiais.",
+  "objection": "O e-mail da pessoa pode mudar até lá",
+  "habit": "você grava vídeo no celular várias vezes por semana"
+ },
+ {
+  "id": "P020",
+  "name": "Mason",
+  "age": 30,
+  "segment": "Profissional estabelecido",
+  "income": 79000,
+  "behaviour": "Usa só o WhatsApp",
+  "behaviour_how": "Resolve tudo por mensagem e grava vídeo no celular para mandar direto.",
+  "objection": "R$ 49 é caro para um link",
+  "habit": "você já mandou mensagem de aniversário à meia-noite no WhatsApp"
+ }
+]

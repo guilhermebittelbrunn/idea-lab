@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Estou pagando casamento e olhando detalhe especial, mas nao vou subir foto e video do meu casal num site que nunca vi. Uma mensagem no WhatsApp na hora certa resolve do mesmo jeito e de graca.",
+  "objection": "Nao confio em guardar fotos intimas num site que nao conheco. E se o site sumir daqui a 3 anos e a capsula nunca chegar?",
+  "would_change_my_mind": "Ver gente real que ja usou, uma garantia de que o conteudo e privado e de que a entrega acontece mesmo (ou devolvem o dinheiro), e poder testar com uma capsula gratis so com texto.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 45,
+  "price_too_expensive": 80
+}

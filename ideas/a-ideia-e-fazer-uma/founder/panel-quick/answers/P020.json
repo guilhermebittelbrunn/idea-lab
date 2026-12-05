@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu resolvo tudo no WhatsApp: mando o vídeo direto, no horário que eu quiser, de graça. Pagar R$ 29 ou R$ 59 por um link que chega por e-mail não me convence, e e-mail eu mal abro.",
+  "objection": "R$ 59 é caro para um link. Posso agendar uma mensagem com vídeo no próprio WhatsApp sem pagar nada, e a pessoa vai ver na hora, não num e-mail que cai em spam.",
+  "would_change_my_mind": "Entrega pelo WhatsApp em vez de e-mail e um preço bem menor, perto de R$ 15, para a opção com vídeo.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}
