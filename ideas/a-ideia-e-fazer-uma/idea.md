@@ -1,4 +1,7 @@
 ---
+id: a-ideia-e-fazer-uma
+title: Cápsula do Tempo
+status: proposed
 etapa: idea
 veredito: continue
 data: 2026-12-04
