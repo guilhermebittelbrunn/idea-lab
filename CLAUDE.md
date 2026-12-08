@@ -62,6 +62,8 @@ fica neste arquivo:
   primeira linha do `summary` (até 300 caracteres): o `.kanban/board.yml` manda o card para a Graduação antes de
   Descartados (`discard.via: graduate`), o `/graduate` registra a lição e o portfólio, e a PR leva tudo para a
   `main`. Num ciclo, descarta direto e registra a decisão em "Para revisar". `pivot` continua `success`.
+  Arrastar ou aprovar um card depois de um `kill` vale como "Seguir mesmo assim": a etapa seguinte troca o
+  veredito e trabalha normalmente.
 
 ## Fluxo
 

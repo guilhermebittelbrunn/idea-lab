@@ -39,9 +39,12 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 1. Slug = primeiro argumento. Leia o dossiê até aqui: `idea.md`, `triage.md`, `market.md`, `pricing.md`,
    `seo.md`, `brand.md` e `screens-review.md`.
-2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
-   (política, seção 3).
+2. Leia o veredito mais recente (política, seção 3). Se for `kill` e uma pessoa disparou esta etapa
+   (`run.trigger` `drag` ou `approve` no `get_card`, ou a etapa rodada à mão fora do board), é "Seguir mesmo
+   assim": troque o veredito como manda a seção 3 da política, commite a troca e faça o trabalho desta etapa.
+   Com `kill` e o board avançando sozinho (`transition`), não faça nada: termine com o resumo "ideia
+   descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md` (política, seção
+   3).
 
 ## Passo 1 — Simular ou pular
 
