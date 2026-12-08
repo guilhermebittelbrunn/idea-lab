@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Há anos eu anoto no caderno e confio mais no papel. Tenho poucos clientes no fiado, então fico no grátis ou nem testo, e pagar mensalidade por isso eu não pago.",
+  "objection": "Já existem outros apps de fiado, eu não confio em app mais que no meu caderno, e ainda tenho que dar baixa à mão. Então é trabalho em dobro.",
+  "would_change_my_mind": "Alguém de confiança do bairro me mostrar usando e me ajudar a passar o caderno pro app, com o plano pago só se eu passar muito de 15 clientes.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}
