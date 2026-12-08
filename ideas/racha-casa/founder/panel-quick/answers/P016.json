@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "O app grátis até serve pra eu fazer a conta e mandar o Pix, mas pagar R$ 6,90 por lembrete automático não compensa: eu já cobro no grupo do WhatsApp e, de qualquer jeito, vou ter que conferir quem pagou.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro e confiro no meu extrato. O lembrete automático que eu pagaria não resolve a parte que me irrita.",
+  "would_change_my_mind": "Se o app marcasse quem pagou de verdade e cobrasse sozinho quem atrasou.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

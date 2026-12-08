@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu só uso app grátis e já uso Tricount quando a gente viaja. R$ 6,90 por mês é pouco, mas eu não pago assinatura de nada, e o plano grátis já me serviria se meus colegas entrassem.",
+  "objection": "Meus colegas não vão instalar nem entrar em mais um app. E o app nem confirma o Pix, então o pessoal que esquece de pagar continua esquecendo.",
+  "would_change_my_mind": "Se o rateio chegasse pro pessoal por link no WhatsApp, sem ninguém precisar criar conta, e o app avisasse quem não pagou de graça.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

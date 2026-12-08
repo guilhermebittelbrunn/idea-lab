@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já faço a conta na planilha e mando no grupo do WhatsApp, e funciona. Pagar R$ 6,90 por mês pra isso, com renda de estudante, não faz sentido; o grátis eu até testaria, mas não é compra.",
+  "objection": "Não resolve nada que a planilha com Pix no grupo já não resolva, e o app não confirma o Pix, então eu continuo cobrando o povo no braço.",
+  "would_change_my_mind": "Se o app confirmasse quem pagou e cobrasse os atrasados sozinho, e se o grupo todo já usasse sem eu ter que convencer ninguém.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

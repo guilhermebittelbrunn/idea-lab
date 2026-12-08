@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu uso o grupo do WhatsApp e já cobro de qualquer jeito. Se o app não confirma quem pagou, eu continuo correndo atrás do pessoal, então não pago R$ 6,90 por isso. A versão grátis eu até testo.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro. Com a minha renda, R$ 6,90 por mês por um rateio que eu faço na calculadora não compensa.",
+  "would_change_my_mind": "Mostrar quem já pagou e quem não pagou, e mandar a cobrança sozinho no WhatsApp.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 6,
+  "price_too_expensive": 10
+}

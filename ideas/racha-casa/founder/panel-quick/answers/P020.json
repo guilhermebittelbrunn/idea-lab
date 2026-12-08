@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O grátis me serviria pra fazer a conta, mas pagar R$ 6,90 por mês não faz sentido pra mim. Como o app não confirma quem pagou, eu ainda tenho que cobrar no grupo do WhatsApp do mesmo jeito.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro. O rateio eu faço na calculadora em dois minutos, e com a minha renda não pago mensalidade por isso.",
+  "would_change_my_mind": "Se o app marcasse sozinho quem pagou e eu parasse de cobrar um por um.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

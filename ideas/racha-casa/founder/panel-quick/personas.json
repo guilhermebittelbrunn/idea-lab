@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Levi",
+  "age": 25,
+  "segment": "Jovem adulto dividindo apartamento",
+  "income": 7000,
+  "behaviour": "Só usa app grátis",
+  "behaviour_how": "Não paga assinatura de nada; já usa Tricount ou similar nas viagens.",
+  "objection": "Já divido na planilha e no WhatsApp, funciona bem",
+  "habit": "alguém sempre esquece de pagar a sua parte do aluguel ou da internet"
+ },
+ {
+  "id": "P002",
+  "name": "Malik",
+  "age": 25,
+  "segment": "Estudante em república",
+  "income": 3000,
+  "behaviour": "Quem faz a conta todo mês",
+  "behaviour_how": "É quem monta a planilha ou o bloco de notas e manda no grupo do WhatsApp.",
+  "objection": "Já divido na planilha e no WhatsApp, funciona bem",
+  "habit": "você paga quase tudo pelo Pix no celular"
+ },
+ {
+  "id": "P003",
+  "name": "Aria",
+  "age": 31,
+  "segment": "Jovem adulto dividindo apartamento",
+  "income": 7000,
+  "behaviour": "Evita atrito",
+  "behaviour_how": "Prefere pagar a mais a ter de cobrar um amigo.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro",
+  "habit": "você paga quase tudo pelo Pix no celular"
+ },
+ {
+  "id": "P004",
+  "name": "Grace",
+  "age": 19,
+  "segment": "Casal que mora junto",
+  "income": 8000,
+  "behaviour": "Paga na última hora",
+  "behaviour_how": "Só paga quando é cobrado, e sempre pelo Pix.",
+  "objection": "O Tricount já faz isso de graça",
+  "habit": "o grupo da casa no WhatsApp é onde as contas são combinadas"
+ },
+ {
+  "id": "P005",
+  "name": "Noor",
+  "age": 28,
+  "segment": "Estudante em república",
+  "income": 2000,
+  "behaviour": "Quem faz a conta todo mês",
+  "behaviour_how": "É quem monta a planilha ou o bloco de notas e manda no grupo do WhatsApp.",
+  "objection": "O Tricount já faz isso de graça",
+  "habit": "a conta de luz muda de valor todo mês"
+ },
+ {
+  "id": "P006",
+  "name": "Rhys",
+  "age": 20,
+  "segment": "Estudante em república",
+  "income": 2000,
+  "behaviour": "Quem faz a conta todo mês",
+  "behaviour_how": "É quem monta a planilha ou o bloco de notas e manda no grupo do WhatsApp.",
+  "objection": "O Tricount já faz isso de graça",
+  "habit": "o grupo da casa no WhatsApp é onde as contas são combinadas"
+ },
+ {
+  "id": "P007",
+  "name": "Ana",
+  "age": 21,
+  "segment": "Casal que mora junto",
+  "income": 8000,
+  "behaviour": "Cobra no grupo",
+  "behaviour_how": "Manda lembrete no WhatsApp e se irrita com quem atrasa.",
+  "objection": "Já divido na planilha e no WhatsApp, funciona bem",
+  "habit": "o grupo da casa no WhatsApp é onde as contas são combinadas"
+ },
+ {
+  "id": "P008",
+  "name": "Julian",
+  "age": 30,
+  "segment": "Jovem adulto dividindo apartamento",
+  "income": 9000,
+  "behaviour": "Paga na última hora",
+  "behaviour_how": "Só paga quando é cobrado, e sempre pelo Pix.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço",
+  "habit": "o grupo da casa no WhatsApp é onde as contas são combinadas"
+ },
+ {
+  "id": "P009",
+  "name": "Sol",
+  "age": 29,
+  "segment": "Casal que mora junto",
+  "income": 10000,
+  "behaviour": "Paga na última hora",
+  "behaviour_how": "Só paga quando é cobrado, e sempre pelo Pix.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro",
+  "habit": "o grupo da casa no WhatsApp é onde as contas são combinadas"
+ },
+ {
+  "id": "P010",
+  "name": "Luis",
+  "age": 33,
+  "segment": "Estudante em república",
+  "income": 2000,
+  "behaviour": "Quem faz a conta todo mês",
+  "behaviour_how": "É quem monta a planilha ou o bloco de notas e manda no grupo do WhatsApp.",
+  "objection": "Não pago assinatura por uma coisa que o grupo usa uma vez por mês",
+  "habit": "alguém sempre esquece de pagar a sua parte do aluguel ou da internet"
+ },
+ {
+  "id": "P011",
+  "name": "Farah",
+  "age": 19,
+  "segment": "Casal que mora junto",
+  "income": 14000,
+  "behaviour": "Evita atrito",
+  "behaviour_how": "Prefere pagar a mais a ter de cobrar um amigo.",
+  "objection": "Não pago assinatura por uma coisa que o grupo usa uma vez por mês",
+  "habit": "o grupo da casa no WhatsApp é onde as contas são combinadas"
+ },
+ {
+  "id": "P012",
+  "name": "Nico",
+  "age": 24,
+  "segment": "Jovem adulto dividindo apartamento",
+  "income": 5000,
+  "behaviour": "Fã de planilha",
+  "behaviour_how": "Tem a planilha pronta e não vê motivo para trocar.",
+  "objection": "O Tricount já faz isso de graça",
+  "habit": "o grupo da casa no WhatsApp é onde as contas são combinadas"
+ },
+ {
+  "id": "P013",
+  "name": "Kira",
+  "age": 24,
+  "segment": "Estudante em república",
+  "income": 3000,
+  "behaviour": "Fã de planilha",
+  "behaviour_how": "Tem a planilha pronta e não vê motivo para trocar.",
+  "objection": "Já divido na planilha e no WhatsApp, funciona bem",
+  "habit": "alguém sempre esquece de pagar a sua parte do aluguel ou da internet"
+ },
+ {
+  "id": "P014",
+  "name": "Omar",
+  "age": 27,
+  "segment": "Estudante em república",
+  "income": 2000,
+  "behaviour": "Cobra no grupo",
+  "behaviour_how": "Manda lembrete no WhatsApp e se irrita com quem atrasa.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro",
+  "habit": "a conta de luz muda de valor todo mês"
+ },
+ {
+  "id": "P015",
+  "name": "Jonah",
+  "age": 30,
+  "segment": "Estudante em república",
+  "income": 2000,
+  "behaviour": "Só usa app grátis",
+  "behaviour_how": "Não paga assinatura de nada; já usa Tricount ou similar nas viagens.",
+  "objection": "Meus colegas não vão instalar nem entrar em mais um app",
+  "habit": "alguém sempre esquece de pagar a sua parte do aluguel ou da internet"
+ },
+ {
+  "id": "P016",
+  "name": "Beatriz",
+  "age": 31,
+  "segment": "Estudante em república",
+  "income": 2000,
+  "behaviour": "Cobra no grupo",
+  "behaviour_how": "Manda lembrete no WhatsApp e se irrita com quem atrasa.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro",
+  "habit": "você paga quase tudo pelo Pix no celular"
+ },
+ {
+  "id": "P017",
+  "name": "Sana",
+  "age": 31,
+  "segment": "Jovem adulto dividindo apartamento",
+  "income": 8000,
+  "behaviour": "Fã de planilha",
+  "behaviour_how": "Tem a planilha pronta e não vê motivo para trocar.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro",
+  "habit": "você paga quase tudo pelo Pix no celular"
+ },
+ {
+  "id": "P018",
+  "name": "Alma",
+  "age": 25,
+  "segment": "Jovem adulto dividindo apartamento",
+  "income": 5000,
+  "behaviour": "Quem faz a conta todo mês",
+  "behaviour_how": "É quem monta a planilha ou o bloco de notas e manda no grupo do WhatsApp.",
+  "objection": "Meus colegas não vão instalar nem entrar em mais um app",
+  "habit": "você paga quase tudo pelo Pix no celular"
+ },
+ {
+  "id": "P019",
+  "name": "Aisha",
+  "age": 31,
+  "segment": "Jovem adulto dividindo apartamento",
+  "income": 8000,
+  "behaviour": "Só usa app grátis",
+  "behaviour_how": "Não paga assinatura de nada; já usa Tricount ou similar nas viagens.",
+  "objection": "O Tricount já faz isso de graça",
+  "habit": "alguém sempre esquece de pagar a sua parte do aluguel ou da internet"
+ },
+ {
+  "id": "P020",
+  "name": "Selin",
+  "age": 26,
+  "segment": "Jovem adulto dividindo apartamento",
+  "income": 7000,
+  "behaviour": "Paga na última hora",
+  "behaviour_how": "Só paga quando é cobrado, e sempre pelo Pix.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro",
+  "habit": "você paga quase tudo pelo Pix no celular"
+ }
+]

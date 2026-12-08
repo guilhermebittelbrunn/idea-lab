@@ -1,0 +1,33 @@
+{
+  "business": "Racha Casa (nome de trabalho): app web que refaz o rateio das contas da casa todo mês e gera o Pix copia e cola de cada morador",
+  "target": "Quem organiza as contas de uma casa dividida no Brasil: república ou apartamento com 3 a 6 pessoas, ou casal que mora junto",
+  "where": "Brasil, online, em português",
+  "age": [18, 35],
+  "segments": [
+    {"name": "Estudante em república", "share": 0.40, "income": [1500, 3500]},
+    {"name": "Jovem adulto dividindo apartamento", "share": 0.40, "income": [3500, 9000]},
+    {"name": "Casal que mora junto", "share": 0.20, "income": [5000, 15000]}
+  ],
+  "behaviours": [
+    {"name": "Quem faz a conta todo mês", "share": 0.25, "how": "É quem monta a planilha ou o bloco de notas e manda no grupo do WhatsApp."},
+    {"name": "Cobra no grupo", "share": 0.15, "how": "Manda lembrete no WhatsApp e se irrita com quem atrasa."},
+    {"name": "Paga na última hora", "share": 0.20, "how": "Só paga quando é cobrado, e sempre pelo Pix."},
+    {"name": "Fã de planilha", "share": 0.15, "how": "Tem a planilha pronta e não vê motivo para trocar."},
+    {"name": "Só usa app grátis", "share": 0.15, "how": "Não paga assinatura de nada; já usa Tricount ou similar nas viagens."},
+    {"name": "Evita atrito", "share": 0.10, "how": "Prefere pagar a mais a ter de cobrar um amigo."}
+  ],
+  "objections": [
+    "Já divido na planilha e no WhatsApp, funciona bem",
+    "O Tricount já faz isso de graça",
+    "Não pago assinatura por uma coisa que o grupo usa uma vez por mês",
+    "Meus colegas não vão instalar nem entrar em mais um app",
+    "O app não confirma que o pessoal pagou, então eu ainda cobro",
+    "Não quero colocar minha chave Pix e minha renda num app que não conheço"
+  ],
+  "habits": [
+    "o grupo da casa no WhatsApp é onde as contas são combinadas",
+    "você paga quase tudo pelo Pix no celular",
+    "a conta de luz muda de valor todo mês",
+    "alguém sempre esquece de pagar a sua parte do aluguel ou da internet"
+  ]
+}

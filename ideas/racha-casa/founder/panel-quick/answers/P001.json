@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já divido na planilha e no WhatsApp e funciona bem, e só uso app grátis. Não pago assinatura de nada, então R$ 6,90 por mês pra isso não entra no meu mês.",
+  "objection": "O plano pago só dá histórico e lembrete, e eu consigo lembrar o pessoal no grupo do WhatsApp de graça. Ainda tem que todo mundo da casa instalar e lançar, e o app nem confirma o Pix.",
+  "would_change_my_mind": "Se a versão grátis já cobrasse o lembrete e o histórico, eu testaria com a casa.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

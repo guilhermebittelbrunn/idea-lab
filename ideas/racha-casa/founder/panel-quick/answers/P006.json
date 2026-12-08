@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já faço a conta na planilha e mando no grupo, e o Tricount já divide de graça. Pagar R$ 6,90 por mês com $2.000 por ano de renda não faz sentido pra mim.",
+  "objection": "O Tricount já faz isso de graça e o que eu preciso, o rateio do mês, o plano grátis já cobre. Não vejo por que pagar por histórico ou lembrete.",
+  "would_change_my_mind": "Se o lembrete automático de cobrança estivesse no plano grátis e o Pix copia e cola viesse pronto pra cada colega sem eu ter que fazer nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

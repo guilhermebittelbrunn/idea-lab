@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho minha planilha pronta e funcionando, não vejo motivo pra trocar. O plano grátis até serviria pra testar, mas pagar R$ 6,90 por algo que a planilha já faz eu não pago.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda vou ter que cobrar e conferir no extrato do mesmo jeito. Não resolve a parte chata.",
+  "would_change_my_mind": "Se ele confirmasse sozinho quem já pagou o Pix, aí eu trocaria a planilha.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}
