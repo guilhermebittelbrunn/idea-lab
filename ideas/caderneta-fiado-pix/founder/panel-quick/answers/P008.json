@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Com a loja cheia eu anoto no papel, é mais rápido que abrir o celular. Se eu fosse testar, ficava só no grátis e largava quando passasse de 15 clientes.",
+  "objection": "Abrir o celular e lançar cada compra no balcão com uma mão ocupada demora mais que a caderneta, e eu não pago mensalidade por isso.",
+  "would_change_my_mind": "Lançar em dois toques, sem login, e o plano grátis sem limite de clientes.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

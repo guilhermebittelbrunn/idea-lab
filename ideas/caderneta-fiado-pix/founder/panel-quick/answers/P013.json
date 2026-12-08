@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tentei planilha e WhatsApp e não pegou. Pagar mensalidade pra isso eu não pago, no máximo testava no grátis. E o Pix eu ainda tenho que dar baixa à mão, então não poupa trabalho.",
+  "objection": "Não quero pagar mensalidade por algo que o papel faz, e o app não confirma o Pix sozinho.",
+  "would_change_my_mind": "Dar baixa sozinho quando o Pix cai, ou o plano pago ser bem barato.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}
