@@ -48,8 +48,9 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
    `decide` aparece aprovada no `get_card`; fora do board, pergunte se a Decisão foi aprovada). Sem a
    aprovação, pare com `failed`.
 4. Confira o ambiente: `gh auth status` com escopo `repo`, e o kit do agent-board num checkout da `main`
-   (padrão `~/.worktrees/agent-board-main/kit/apply.mjs`; na nuvem, clone `agent-board` raso numa pasta
-   temporária).
+   (padrão `~/.worktrees/agent-board-main/kit/apply.mjs`). Se esse caminho não existir, na nuvem ou numa máquina
+   sem o checkout, clone o agent-board raso numa pasta temporária
+   (`gh repo clone guilhermebittelbrunn/agent-board <tmp> -- --depth 1`) e use o `kit/apply.mjs` de lá.
 
 ## Passo 1 — Nome e dono
 
