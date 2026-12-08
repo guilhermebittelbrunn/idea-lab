@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Owen",
+  "age": 36,
+  "segment": "Casal de renda média-baixa, casamento enxuto",
+  "income": 5000,
+  "behaviour": "Planilha e pesquisa",
+  "behaviour_how": "Compara taxa de cada site de casamento antes de decidir e faz a conta em reais.",
+  "objection": "Tenho que conferir o Pix no extrato e marcar um por um",
+  "habit": "vocês criaram uma planilha de convidados e de gastos do casamento"
+ },
+ {
+  "id": "P002",
+  "name": "Jordan",
+  "age": 25,
+  "segment": "Casal de renda média-baixa, casamento enxuto",
+  "income": 5000,
+  "behaviour": "Quer o grátis",
+  "behaviour_how": "Só usa o que não cobra nada na entrada, mesmo que tenha taxa depois.",
+  "objection": "R$ 99 antes de saber se os convidados vão usar",
+  "habit": "vocês criaram uma planilha de convidados e de gastos do casamento"
+ },
+ {
+  "id": "P003",
+  "name": "Poppy",
+  "age": 28,
+  "segment": "Casal de renda média-baixa, casamento enxuto",
+  "income": 7000,
+  "behaviour": "Resolve no Pix do convite",
+  "behaviour_how": "Acha que basta pôr a chave Pix no convite ou no grupo do WhatsApp.",
+  "objection": "Tenho que conferir o Pix no extrato e marcar um por um",
+  "habit": "vocês já pesquisaram a taxa da lista de presentes de pelo menos um site de casamento"
+ },
+ {
+  "id": "P004",
+  "name": "Luca",
+  "age": 34,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 15000,
+  "behaviour": "Quer o grátis",
+  "behaviour_how": "Só usa o que não cobra nada na entrada, mesmo que tenha taxa depois.",
+  "objection": "Já tem opção grátis (Quero de Casamento, plano básico do iCasei)",
+  "habit": "vocês já pesquisaram a taxa da lista de presentes de pelo menos um site de casamento"
+ },
+ {
+  "id": "P005",
+  "name": "Adrian",
+  "age": 40,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 9000,
+  "behaviour": "Segue a assessora",
+  "behaviour_how": "Usa o que a cerimonialista ou o buffet indicam.",
+  "objection": "Já tem opção grátis (Quero de Casamento, plano básico do iCasei)",
+  "habit": "vocês criaram uma planilha de convidados e de gastos do casamento"
+ },
+ {
+  "id": "P006",
+  "name": "Yara",
+  "age": 28,
+  "segment": "Casal de renda alta, casamento grande",
+  "income": 35000,
+  "behaviour": "Desconfia de site novo",
+  "behaviour_how": "Não passa a chave Pix para empresa que não conhece e procura avaliações.",
+  "objection": "Não conheço essa marca, nunca vi um casal usando",
+  "habit": "a família pergunta o que vocês querem de presente e vocês preferem dinheiro"
+ },
+ {
+  "id": "P007",
+  "name": "Rhys",
+  "age": 33,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 11000,
+  "behaviour": "Planilha e pesquisa",
+  "behaviour_how": "Compara taxa de cada site de casamento antes de decidir e faz a conta em reais.",
+  "objection": "R$ 99 antes de saber se os convidados vão usar",
+  "habit": "vocês já pesquisaram a taxa da lista de presentes de pelo menos um site de casamento"
+ },
+ {
+  "id": "P008",
+  "name": "Farah",
+  "age": 32,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 8000,
+  "behaviour": "Quer tudo num lugar só",
+  "behaviour_how": "Prefere uma plataforma conhecida com site, convite, lista e fornecedores.",
+  "objection": "Tenho que conferir o Pix no extrato e marcar um por um",
+  "habit": "a família pergunta o que vocês querem de presente e vocês preferem dinheiro"
+ },
+ {
+  "id": "P009",
+  "name": "Julian",
+  "age": 31,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 12000,
+  "behaviour": "Segue a assessora",
+  "behaviour_how": "Usa o que a cerimonialista ou o buffet indicam.",
+  "objection": "Só dá desconto se eu receber muito; com lista pequena a taxa dos outros seria menor que R$ 99",
+  "habit": "vocês já pesquisaram a taxa da lista de presentes de pelo menos um site de casamento"
+ },
+ {
+  "id": "P010",
+  "name": "Lina",
+  "age": 25,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 11000,
+  "behaviour": "Resolve no Pix do convite",
+  "behaviour_how": "Acha que basta pôr a chave Pix no convite ou no grupo do WhatsApp.",
+  "objection": "R$ 99 antes de saber se os convidados vão usar",
+  "habit": "vocês acompanham perfis de casamento no Instagram e no Pinterest"
+ },
+ {
+  "id": "P011",
+  "name": "Min",
+  "age": 28,
+  "segment": "Casal de renda média-baixa, casamento enxuto",
+  "income": 5000,
+  "behaviour": "Desconfia de site novo",
+  "behaviour_how": "Não passa a chave Pix para empresa que não conhece e procura avaliações.",
+  "objection": "Não conheço essa marca, nunca vi um casal usando",
+  "habit": "a família pergunta o que vocês querem de presente e vocês preferem dinheiro"
+ },
+ {
+  "id": "P012",
+  "name": "Zara",
+  "age": 32,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 15000,
+  "behaviour": "Resolve no Pix do convite",
+  "behaviour_how": "Acha que basta pôr a chave Pix no convite ou no grupo do WhatsApp.",
+  "objection": "Não conheço essa marca, nunca vi um casal usando",
+  "habit": "vocês já pesquisaram a taxa da lista de presentes de pelo menos um site de casamento"
+ },
+ {
+  "id": "P013",
+  "name": "Hana",
+  "age": 33,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 14000,
+  "behaviour": "Resolve no Pix do convite",
+  "behaviour_how": "Acha que basta pôr a chave Pix no convite ou no grupo do WhatsApp.",
+  "objection": "Tenho que conferir o Pix no extrato e marcar um por um",
+  "habit": "vocês acompanham perfis de casamento no Instagram e no Pinterest"
+ },
+ {
+  "id": "P014",
+  "name": "Mateo",
+  "age": 27,
+  "segment": "Casal de renda alta, casamento grande",
+  "income": 26000,
+  "behaviour": "Quer tudo num lugar só",
+  "behaviour_how": "Prefere uma plataforma conhecida com site, convite, lista e fornecedores.",
+  "objection": "Só dá desconto se eu receber muito; com lista pequena a taxa dos outros seria menor que R$ 99",
+  "habit": "vocês acompanham perfis de casamento no Instagram e no Pinterest"
+ },
+ {
+  "id": "P015",
+  "name": "Celine",
+  "age": 38,
+  "segment": "Casal de renda alta, casamento grande",
+  "income": 27000,
+  "behaviour": "Planilha e pesquisa",
+  "behaviour_how": "Compara taxa de cada site de casamento antes de decidir e faz a conta em reais.",
+  "objection": "Só dá desconto se eu receber muito; com lista pequena a taxa dos outros seria menor que R$ 99",
+  "habit": "vocês acompanham perfis de casamento no Instagram e no Pinterest"
+ },
+ {
+  "id": "P016",
+  "name": "Selin",
+  "age": 40,
+  "segment": "Casal de renda média-baixa, casamento enxuto",
+  "income": 5000,
+  "behaviour": "Segue a assessora",
+  "behaviour_how": "Usa o que a cerimonialista ou o buffet indicam.",
+  "objection": "Tenho que conferir o Pix no extrato e marcar um por um",
+  "habit": "vocês criaram uma planilha de convidados e de gastos do casamento"
+ },
+ {
+  "id": "P017",
+  "name": "Mira",
+  "age": 27,
+  "segment": "Casal de renda média, casamento de porte médio",
+  "income": 14000,
+  "behaviour": "Planilha e pesquisa",
+  "behaviour_how": "Compara taxa de cada site de casamento antes de decidir e faz a conta em reais.",
+  "objection": "Já tem opção grátis (Quero de Casamento, plano básico do iCasei)",
+  "habit": "a família pergunta o que vocês querem de presente e vocês preferem dinheiro"
+ },
+ {
+  "id": "P018",
+  "name": "Aisha",
+  "age": 33,
+  "segment": "Casal de renda alta, casamento grande",
+  "income": 17000,
+  "behaviour": "Desconfia de site novo",
+  "behaviour_how": "Não passa a chave Pix para empresa que não conhece e procura avaliações.",
+  "objection": "Meus convidados mais velhos não usam Pix",
+  "habit": "vocês acompanham perfis de casamento no Instagram e no Pinterest"
+ },
+ {
+  "id": "P019",
+  "name": "Jade",
+  "age": 26,
+  "segment": "Casal de renda média-baixa, casamento enxuto",
+  "income": 7000,
+  "behaviour": "Quer tudo num lugar só",
+  "behaviour_how": "Prefere uma plataforma conhecida com site, convite, lista e fornecedores.",
+  "objection": "Só dá desconto se eu receber muito; com lista pequena a taxa dos outros seria menor que R$ 99",
+  "habit": "vocês já pesquisaram a taxa da lista de presentes de pelo menos um site de casamento"
+ },
+ {
+  "id": "P020",
+  "name": "Nico",
+  "age": 32,
+  "segment": "Casal de renda média-baixa, casamento enxuto",
+  "income": 6000,
+  "behaviour": "Quer o grátis",
+  "behaviour_how": "Só usa o que não cobra nada na entrada, mesmo que tenha taxa depois.",
+  "objection": "R$ 99 antes de saber se os convidados vão usar",
+  "habit": "a família pergunta o que vocês querem de presente e vocês preferem dinheiro"
+ }
+]

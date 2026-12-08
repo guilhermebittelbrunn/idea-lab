@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já comparei e tem opção grátis (Quero de Casamento, iCasei básico) que também recebe em Pix ou dinheiro. Pagar R$ 99 adiantado, com a renda que temos, por algo que o gratuito já resolve, não fecha na minha planilha.",
+  "objection": "Por que pagar R$ 99 se tem plano grátis? Não vejo o que eu ganho a mais, e ainda tenho que conferir cada Pix no banco e marcar na mão.",
+  "would_change_my_mind": "Ver numa tabela que a taxa total do concorrente em reais, para o valor de presentes que eu espero receber, passa bem de R$ 99, e preço menor, perto de R$ 49.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 130
+}

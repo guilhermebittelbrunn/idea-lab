@@ -1,0 +1,147 @@
+{
+ "business": "Site de casamento com lista de presentes em Pix direto, sem taxa (R$ 99, pagamento único)",
+ "seed": 708488,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 5,
+ "passes": 15,
+ "buy_rate": 0.25,
+ "by_segment": [
+  [
+   "Casal de renda alta, casamento grande",
+   4,
+   0.5
+  ],
+  [
+   "Casal de renda média-baixa, casamento enxuto",
+   7,
+   0.2857142857142857
+  ],
+  [
+   "Casal de renda média, casamento de porte médio",
+   9,
+   0.1111111111111111
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Planilha e pesquisa",
+   4,
+   0.75
+  ],
+  [
+   "Quer tudo num lugar só",
+   3,
+   0.6666666666666666
+  ],
+  [
+   "Quer o grátis",
+   3,
+   0.0
+  ],
+  [
+   "Resolve no Pix do convite",
+   4,
+   0.0
+  ],
+  [
+   "Segue a assessora",
+   3,
+   0.0
+  ],
+  [
+   "Desconfia de site novo",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$7,000 to $14,000",
+   7,
+   0.2857142857142857
+  ],
+  [
+   "$14,000 and up",
+   8,
+   0.25
+  ],
+  [
+   "under $7,000",
+   5,
+   0.2
+  ]
+ ],
+ "why_not": [
+  [
+   "price",
+   6,
+   [
+    "Eu uso o que é grátis. R$ 99 é muito dinheiro pra gente que ganha pouco e está apertando o casamento, ainda mais antes de saber se os convidados vão usar.",
+    "Eu só uso o que é grátis na entrada. Já existe Quero de Casamento e o plano básico do iCasei sem cobrar nada para começar, então pagar R$ 99 adiantado não faz sentido para mim."
+   ],
+   [
+    "P002",
+    "P004"
+   ]
+  ],
+  [
+   "habit",
+   5,
+   [
+    "Nosso casamento é enxuto e eu resolvo com a chave Pix no convite e no grupo do WhatsApp, de graça. Pagar R$ 99 para fazer o que o Pix já faz não fecha na minha conta.",
+    "Eu uso o que a assessora ou o buffet indicam, e ninguém me indicou esse site. Sem uma indicação de quem já organiza o casamento, eu não ia trocar o que já pesquisei."
+   ],
+   [
+    "P003",
+    "P009"
+   ]
+  ],
+  [
+   "trust",
+   4,
+   [
+    "Não conheço essa marca e nunca vi nenhum casal usando. Com casamento grande, eu não passo minha chave Pix para um site novo sem ver avaliações.",
+    "Eu queria uma plataforma conhecida que resolvesse site, convite, lista e fornecedores num lugar só, e isso aqui é só site e lista. Não conheço a marca e ainda teria que conferir cada Pix no extrato e marcar na mão."
+   ],
+   [
+    "P006",
+    "P008"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "price",
+   5,
+   [
+    "Fiz a conta: R$ 99 uma vez e nenhuma taxa por presente sai mais barato que os sites que ficam com uma fatia de cada presente. E ver o site antes de pagar tira o risco.",
+    "Fiz a conta na planilha: se entrarem uns R$ 8 mil em presentes e o site que olhei cobra de 5% a 10%, são R$ 400 a R$ 800 de taxa. R$ 99 fixo fica bem abaixo, e como posso ver o site antes de pagar, o risco é pequeno."
+   ],
+   [
+    "P001",
+    "P007"
+   ]
+  ]
+ ],
+ "flip": [
+  "Poder publicar de graça e pagar só depois de receber os primeiros presentes, ou um plano grátis.",
+  "Se a confirmação do Pix fosse automática, sem eu conferir no extrato, ou se fosse gratuito ou bem mais barato, uns R$ 29.",
+  "Um plano grátis para montar e publicar, cobrando só quando eu receber presentes, ou um preço bem menor, tipo R$ 29.",
+  "A cerimonialista ou o buffet indicar o serviço, ou ele ter um plano grátis para montar e só cobrar se eu quiser recursos extras.",
+  "Avaliações reais de casais que já usaram, ou uma amiga minha recomendando e mostrando o site dela funcionando.",
+  "Conciliação automática do Pix (o presente aparecer como pago sozinho) e algum sinal de que é uma plataforma conhecida, com casais reais usando.",
+  "A assessora ou a cerimonialista indicar esse site, ou uma conta clara mostrando que eu economizo mesmo com uma lista de uns R$ 5 mil.",
+  "Pagar só depois de receber o primeiro presente, ou ver que casais parecidos com a gente tiveram convidados que realmente usaram o site em vez de mandar Pix direto.",
+  "Ver depoimentos de casais de verdade, ou uma versão grátis para publicar e só pagar depois de receber o primeiro presente.",
+  "Ver casais que eu conheço usando e os convidados achando bonito e fácil, ou um preço bem mais baixo, tipo R$ 39.",
+  "Ver que o painel confere os Pix sozinho, sem eu olhar o extrato, ou que o valor fosse bem menor, tipo R$ 29.",
+  "Se a assessora ou o buffet indicassem e ele conferisse o Pix sozinho, ou se fosse grátis até eu ver que funciona.",
+  "Ver numa tabela que a taxa total do concorrente em reais, para o valor de presentes que eu espero receber, passa bem de R$ 99, e preço menor, perto de R$ 49.",
+  "Avaliações reais de casais que já usaram, exemplos de sites no ar e uma forma do convidado pagar também por cartão ou boleto.",
+  "Versão grátis pra publicar o site e a lista, e cobrar só depois que entrar presente, ou um valor bem menor."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

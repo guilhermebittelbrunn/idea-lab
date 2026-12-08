@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Casamento grande, vou receber bastante em Pix, então pagar R$ 99 uma vez sai bem mais barato que a taxa de plataforma por presente. E posso montar e ver o site antes de pagar, então o risco é baixo.",
+  "objection": "Não é uma marca conhecida e não resolve convite e fornecedores num lugar só. Ter que conferir cada Pix no banco e marcar como recebido na mão vai dar trabalho com muitos convidados.",
+  "would_change_my_mind": "Ver convite e RSVP bem integrados, e algum nome ou caso de casamento grande que já usou e deu certo.",
+  "price_too_cheap": 30,
+  "price_cheap": 79,
+  "price_expensive": 199,
+  "price_too_expensive": 400
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu ia só colocar a chave Pix no convite e no grupo do WhatsApp, que é de graça e todo mundo já sabe usar. Pagar R$ 99 antes de saber se os convidados vão usar o site não me convence.",
+  "objection": "R$ 99 antes de saber se os convidados vão usar. Se eles acabarem mandando Pix direto pra minha chave mesmo, eu gastei à toa.",
+  "would_change_my_mind": "Pagar só depois de receber o primeiro presente, ou ver que casais parecidos com a gente tiveram convidados que realmente usaram o site em vez de mandar Pix direto.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 90,
+  "price_too_expensive": 150
+}

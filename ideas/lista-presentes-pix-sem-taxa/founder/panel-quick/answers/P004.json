@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu só uso o que é grátis na entrada. Já existe Quero de Casamento e o plano básico do iCasei sem cobrar nada para começar, então pagar R$ 99 adiantado não faz sentido para mim.",
+  "objection": "Por que eu vou pagar R$ 99 agora se tem site grátis? Mesmo que cobrem uma taxa depois, na entrada eu não gasto nada.",
+  "would_change_my_mind": "Um plano grátis para montar e publicar, cobrando só quando eu receber presentes, ou um preço bem menor, tipo R$ 29.",
+  "price_too_cheap": 10,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

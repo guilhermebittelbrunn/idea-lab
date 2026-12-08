@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu ponho a chave Pix no convite e no grupo do WhatsApp e pronto, de graça. Pagar R$ 99 por um site só para receber Pix eu não vejo necessidade.",
+  "objection": "Se o dinheiro cai direto na minha conta, eu ainda tenho que conferir no extrato e marcar um por um. Então qual a vantagem real sobre mandar a chave no grupo?",
+  "would_change_my_mind": "Ver que o painel confere os Pix sozinho, sem eu olhar o extrato, ou que o valor fosse bem menor, tipo R$ 29.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 70,
+  "price_too_expensive": 120
+}

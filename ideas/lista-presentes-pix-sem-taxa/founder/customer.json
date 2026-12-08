@@ -1,0 +1,33 @@
+{
+  "business": "Site de casamento com lista de presentes em Pix direto, sem taxa (R$ 99, pagamento único)",
+  "target": "Pessoa que vai casar nos próximos 12 meses no Brasil e quer receber os presentes em dinheiro",
+  "where": "Brasil, online, em português",
+  "age": [24, 40],
+  "segments": [
+    {"name": "Casal de renda média-baixa, casamento enxuto", "share": 0.35, "income": [3000, 7000]},
+    {"name": "Casal de renda média, casamento de porte médio", "share": 0.45, "income": [7000, 15000]},
+    {"name": "Casal de renda alta, casamento grande", "share": 0.20, "income": [15000, 35000]}
+  ],
+  "behaviours": [
+    {"name": "Planilha e pesquisa", "share": 0.20, "how": "Compara taxa de cada site de casamento antes de decidir e faz a conta em reais."},
+    {"name": "Resolve no Pix do convite", "share": 0.20, "how": "Acha que basta pôr a chave Pix no convite ou no grupo do WhatsApp."},
+    {"name": "Segue a assessora", "share": 0.15, "how": "Usa o que a cerimonialista ou o buffet indicam."},
+    {"name": "Quer o grátis", "share": 0.15, "how": "Só usa o que não cobra nada na entrada, mesmo que tenha taxa depois."},
+    {"name": "Quer tudo num lugar só", "share": 0.15, "how": "Prefere uma plataforma conhecida com site, convite, lista e fornecedores."},
+    {"name": "Desconfia de site novo", "share": 0.15, "how": "Não passa a chave Pix para empresa que não conhece e procura avaliações."}
+  ],
+  "objections": [
+    "Já tem opção grátis (Quero de Casamento, plano básico do iCasei)",
+    "Tenho que conferir o Pix no extrato e marcar um por um",
+    "Não conheço essa marca, nunca vi um casal usando",
+    "R$ 99 antes de saber se os convidados vão usar",
+    "Meus convidados mais velhos não usam Pix",
+    "Só dá desconto se eu receber muito; com lista pequena a taxa dos outros seria menor que R$ 99"
+  ],
+  "habits": [
+    "vocês criaram uma planilha de convidados e de gastos do casamento",
+    "vocês acompanham perfis de casamento no Instagram e no Pinterest",
+    "vocês já pesquisaram a taxa da lista de presentes de pelo menos um site de casamento",
+    "a família pergunta o que vocês querem de presente e vocês preferem dinheiro"
+  ]
+}

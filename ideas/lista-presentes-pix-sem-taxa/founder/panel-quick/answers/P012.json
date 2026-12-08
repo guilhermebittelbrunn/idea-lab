@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já resolvo no Pix do convite e no grupo do WhatsApp, de graça. Pagar R$ 99 por uma coisa que eu faço com a minha chave não me convence, ainda mais de uma marca que nunca vi um casal usando.",
+  "objection": "Não conheço essa marca e nunca vi casal usando. Por que eu pagaria R$ 99 se a minha chave Pix já faz o mesmo?",
+  "would_change_my_mind": "Ver casais que eu conheço usando e os convidados achando bonito e fácil, ou um preço bem mais baixo, tipo R$ 39.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 180
+}

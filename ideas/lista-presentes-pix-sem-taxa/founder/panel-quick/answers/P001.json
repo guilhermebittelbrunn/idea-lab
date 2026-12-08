@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Fiz a conta: R$ 99 uma vez e nenhuma taxa por presente sai mais barato que os sites que ficam com uma fatia de cada presente. E ver o site antes de pagar tira o risco.",
+  "objection": "Conferir o Pix no extrato e marcar um por um dá trabalho, e se o convidado pagar e esquecer de avisar eu perco a conta de quem deu o quê.",
+  "would_change_my_mind": "Se o site cobrasse qualquer taxa escondida ou se o painel não deixasse exportar a lista de quem deu o quê para a minha planilha.",
+  "price_too_cheap": 20,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 250
+}

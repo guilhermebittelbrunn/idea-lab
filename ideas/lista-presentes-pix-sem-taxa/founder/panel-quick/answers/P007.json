@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Fiz a conta na planilha: se entrarem uns R$ 8 mil em presentes e o site que olhei cobra de 5% a 10%, são R$ 400 a R$ 800 de taxa. R$ 99 fixo fica bem abaixo, e como posso ver o site antes de pagar, o risco é pequeno.",
+  "objection": "Pagar R$ 99 antes de saber se os convidados vão usar. Tenho medo de convidado achar estranho pagar Pix direto, sem cartão nem parcelado, e de eu ter que marcar cada Pix na mão.",
+  "would_change_my_mind": "Ver um exemplo real de casal que recebeu pela lista, ou garantia de devolução se poucos convidados usarem.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}
