@@ -22,15 +22,16 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
 - Esta etapa **não pergunta**. Decida pela política e registre em "Decisões tomadas sem você".
-  A única exceção é uma variante que passa antes de um `kill`: ela vira `ask`, como manda a seção 5 da
-  política.
+  As exceções são uma variante que passa antes de um `kill` e o próprio `kill`: os dois viram `ask`, como
+  mandam as seções 3 e 5 da política.
 - Ela roda só no runner local (`runners: [local]` no `.kanban/board.yml`), porque o MiroFish está na sua
   máquina.
 - Se o script sair com código 2 (MiroFish fora do ar), termine com `failed` e o motivo "MiroFish fora do
   ar: rode `docker compose -f tools/mirofish/docker-compose.yml up -d` e clique em Rodar de novo". Não suba
   o Docker por conta própria.
 - Termine com commit de `ideas/<slug>/simulation.md` e `ideas/<slug>/simulation/` (`docs(ideas): ...`),
-  push, `attach_artifact` do `simulation.md` e `complete_stage(success)`.
+  push, `attach_artifact` do `simulation.md` e `complete_stage(success)`; no `kill`, a
+  pergunta de decisão da seção 3 da política e `needs_input`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
@@ -38,9 +39,12 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 1. Slug = primeiro argumento. Leia o dossiê até aqui: `idea.md`, `triage.md`, `market.md`, `pricing.md`,
    `seo.md`, `brand.md` e `screens-review.md`.
-2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
-   (política, seção 3).
+2. Leia o veredito mais recente (política, seção 3). Se for `kill` e uma pessoa disparou esta etapa
+   (`run.trigger` `drag` ou `approve` no `get_card`, ou a etapa rodada à mão fora do board), é "Seguir mesmo
+   assim": troque o veredito como manda a seção 3 da política, commite a troca e faça o trabalho desta etapa.
+   Com `kill` e o board avançando sozinho (`transition`), não faça nada: termine com o resumo "ideia
+   descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md` (política, seção
+   3).
 
 ## Passo 1 — Simular ou pular
 
@@ -116,7 +120,8 @@ O veredito é `continue` quase sempre: quem revisa a nota é o `/decide`. `kill`
 principal recusa o preço planejado e nenhuma objeção dá para resolver dentro do MVP. Antes, teste variantes
 nos eixos "como cobra" e "o que soma" (política, seção 7) e grave o `variants.md`. Se uma variante passar, ela
 vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
-`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas. Com `kill` ou `pivot`,
+grave também o `lesson.md` (política, seção 9).
 
 Passe o `simulation.md` pela `humanizer` antes de salvar, se ela existir.
 
