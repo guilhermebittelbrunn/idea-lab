@@ -1,0 +1,55 @@
+{
+  "business": "Racha Casa, modelo organizador-mensal",
+  "unit": "casa pagante no mes",
+  "price": 6.9,
+  "variable": [
+    {
+      "label": "Stripe cartao nacional (3,99% + R$ 0,39)",
+      "cost": 0.665
+    },
+    {
+      "label": "Stripe Billing (0,7%)",
+      "cost": 0.048
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Vercel Pro (US$ 20 x R$ 5,01)",
+      "cost": 100.2
+    },
+    {
+      "label": "Dominio .com.br (R$ 40 por ano / 12)",
+      "cost": 3.33
+    },
+    {
+      "label": "Firebase Spark",
+      "cost": 0
+    },
+    {
+      "label": "Resend gratis (3.000 e-mails/mes)",
+      "cost": 0
+    }
+  ],
+  "startup": [
+    {
+      "label": "Registro do dominio, primeiro ano",
+      "cost": 40
+    }
+  ],
+  "days_per_month": 1,
+  "ramp_per_day": [
+    1,
+    3,
+    5,
+    8,
+    11,
+    14,
+    17,
+    20,
+    23,
+    26,
+    29,
+    32
+  ],
+  "plan_per_day": 32
+}

@@ -7,7 +7,7 @@
     "audience": "Quem organiza as contas de uma casa dividida no Brasil: o jovem de 18 a 35 anos que monta a planilha todo mês numa república ou apartamento com 3 a 6 pessoas. Persona: Bruna, 24, divide apartamento com 3 pessoas, é quem faz a conta e cobra no grupo.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "",
+    "pricing": "Grátis: um grupo, rateio igual, por porcentagem ou por renda, fechamento do mês corrente e Pix copia e cola de cada morador.\nCasa: R$ 9,90 por mês, assinado por quem organiza e lançado como conta fixa no rateio da casa; inclui marcar quem pagou, lembrete por WhatsApp (wa.me) e e-mail, histórico, exportação em CSV e mais de um grupo.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "Splitwise\nTricount\nSettle Up\nSplid\nSplitty\nDivideAe\nPlanilha e WhatsApp (substituto)",
@@ -15,7 +15,7 @@
   },
   "features": {
     "onboarding": true,
-    "payments": false,
+    "payments": true,
     "organizations": false,
     "notifications": true,
     "uploads": false,
