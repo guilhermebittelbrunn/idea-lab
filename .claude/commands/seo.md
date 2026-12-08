@@ -20,10 +20,11 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
 - Esta etapa **não pergunta**. Decida e registre em "Decisões tomadas sem você".
-  A única exceção é uma variante que passa antes de um `kill`: ela vira `ask`, como manda a seção 5 da
-  política.
+  As exceções são uma variante que passa antes de um `kill` e o próprio `kill`: os dois viram `ask`, como
+  mandam as seções 3 e 5 da política.
 - Termine com commit de `ideas/<slug>/seo.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
-  `attach_artifact` do `seo.md` e `complete_stage(success)`.
+  `attach_artifact` do `seo.md` e `complete_stage(success)`; no `kill`, a
+  pergunta de decisão da seção 3 da política e `needs_input`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 

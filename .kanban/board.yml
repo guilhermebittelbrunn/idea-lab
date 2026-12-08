@@ -30,3 +30,10 @@ stages:
 limits:
   # A simulação do MiroFish com modelo local passa das 2 horas; 240 é o máximo do board.
   stageTimeoutMinutes: 240
+
+# Ideia reprovada (veredito kill) encerra a etapa com outcome discarded. O board roda antes a Graduação, que
+# grava a lição no ideas/LESSONS.md e a linha do ideas/PORTFOLIO.md; a PR dessa coluna leva tudo para a main, e
+# no merge o card vai para Descartados.
+discard:
+  byAgent: true
+  via: graduate

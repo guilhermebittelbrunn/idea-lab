@@ -111,10 +111,23 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
   de testar as variantes do eixo que falhou (seção 7). O veredito `kill` fica no arquivo da etapa, junto com o
   motivo.
 - Todo `kill` e todo `pivot` gravam também o `ideas/<slug>/lesson.md`, no mesmo commit da etapa (seção 9).
-- Com uma ideia morta, as etapas seguintes leem o veredito e não fazem nenhum trabalho. Cada uma termina
-  com `success` e o resumo "ideia descartada em <etapa>". Só o `/graduate` grava algo: a linha da ideia no
-  `ideas/PORTFOLIO.md` e a lição dela no `ideas/LESSONS.md`. Para isso, leve o card da ideia morta até a coluna
-  Graduação: a PR dessa coluna é o que leva o dossiê e a lição para a `main`.
+- **Quem descarta é quem acompanha o board.** No board, o `kill` não descarta sozinho: vira uma pergunta, numa
+  chamada `ask`, com três opções: "Descartar" (a recomendada), "Seguir mesmo assim" e "Seguir com a variante
+  <id>" (a melhor do `variants.md`, quando houver uma). A etapa grava os arquivos dela com o veredito `kill`,
+  termina com `needs_input`, e o card fica na coluna da etapa esperando a resposta.
+- **Na rodada seguinte**, com a resposta no `get_card`, a etapa não refaz a análise; ela aplica a decisão:
+  - "Descartar": termina com `outcome: discarded` e o motivo na primeira linha do `summary`. O
+    `.kanban/board.yml` manda o card para a Graduação (`discard.via: graduate`): o `/graduate` grava a linha da
+    ideia no `ideas/PORTFOLIO.md` e a lição no `ideas/LESSONS.md`, a PR dessa coluna leva tudo para a `main` e,
+    no merge, o card vai para Descartados;
+  - "Seguir mesmo assim": muda o veredito do arquivo da etapa para `continue`, com `decisao:` (quem decidiu e a
+    data) no frontmatter, e termina com `success`;
+  - "Seguir com a variante": muda o veredito para `pivot`, com `variante: <id>`, e termina com `success`.
+- **Num ciclo** (`--cycle`), ninguém responde antes de o ciclo acabar: a etapa descarta direto (`discarded`) e
+  registra a decisão em `complete_stage.decisions` com `product: true`, para aparecer em "Para revisar".
+  "Reabrir", no board, traz a ideia de volta à etapa de onde saiu.
+- Se uma etapa rodar numa ideia já morta (fora do board, ou num card reaberto sem mudança), ela lê o veredito,
+  não faz nenhum trabalho e termina com `success` e o resumo "ideia descartada em <etapa>".
 
 ## 4. Outras regras
 
@@ -140,6 +153,7 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 | Recurso do core ligado ou desligado | O que o MVP precisa; na dúvida, desligado |
 | Simular ou pular, no `/simulate` | Pela seção 6; quando pula, registra o motivo |
 | Rodadas do MiroFish | 10 |
+| Veredito `kill` em qualquer etapa | Vira pergunta: Descartar (recomendado), Seguir mesmo assim ou Seguir com a variante (seção 3); num ciclo, descarta e registra em "Para revisar" |
 | Variante que passa no `/triage` | `pivot` direto; a aprovação da coluna Triagem é o "sim" |
 | Variante que passa em outra etapa | Vira pergunta, com a variante recomendada (é decisão de produto); num ciclo, decisão com `product: true` |
 | Mais de uma variante passa | A de maior nota; no empate, a de maior nota em Operação enxuta e depois em Potencial de receita |
