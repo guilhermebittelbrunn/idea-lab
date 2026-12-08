@@ -1,0 +1,155 @@
+{
+ "business": "Garantia Guardada (nome de trabalho): app web que guarda notas e prazos de garantia da casa",
+ "seed": 703597,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 2,
+ "passes": 18,
+ "buy_rate": 0.1,
+ "by_segment": [
+  [
+   "Família com filhos",
+   9,
+   0.2222222222222222
+  ],
+  [
+   "Solteiro ou casal sem filhos, compra online",
+   5,
+   0.0
+  ],
+  [
+   "Recém-mobiliou apartamento",
+   6,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Compra garantia estendida",
+   2,
+   0.5
+  ],
+  [
+   "Organizado",
+   3,
+   0.3333333333333333
+  ],
+  [
+   "Avesso a assinatura",
+   3,
+   0.0
+  ],
+  [
+   "Compra tudo online",
+   4,
+   0.0
+  ],
+  [
+   "Joga fora a nota",
+   4,
+   0.0
+  ],
+  [
+   "Resolve no WhatsApp da loja",
+   1,
+   0.0
+  ],
+  [
+   "Caçador de oferta",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$99,000 and up",
+   7,
+   0.2857142857142857
+  ],
+  [
+   "under $79,000",
+   6,
+   0.0
+  ],
+  [
+   "$79,000 to $99,000",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   13,
+   [
+    "A nota já fica no e-mail ou no app da loja, então não vejo por que cadastrar tudo de novo. Não quero mais um app nem mais uma mensalidade.",
+    "Até testaria o grátis, mas pagar por isso eu não pago. Eu já pago conserto sem lembrar da garantia, só que na prática a loja resolve do jeito dela, e eu não vou ficar cadastrando nota de cada coisa que comprei."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "trust",
+   3,
+   [
+    "Eu já joguei nota fora e já fiquei sem achar quando precisei, então o problema existe. Mas não vou colocar foto de nota e dados de compra num app novo que eu não conheço, e o plano grátis já me deixa sem pagar nada de qualquer jeito.",
+    "A dor existe, as notas ficam perdidas no e-mail e acabei de comprar um monte de coisa. Mas não pagaria nada de cara para um app que não conheço; no máximo olho a parte grátis, e só se não pedir muito dado."
+   ],
+   [
+    "P004",
+    "P012"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Já paguei conserto de aparelho que talvez ainda estivesse na garantia, então o problema é real. Mas eu compro pouca coisa grande por ano, a versão grátis até 10 produtos me basta e eu não pagaria R$ 29 por isso.",
+    "Compro eletrodoméstico ou celular uma vez a cada dois anos, então não vou pagar anuidade por isso. O plano grátis até 10 produtos já cobre o que eu tenho; no máximo eu instalo o grátis."
+   ],
+   [
+    "P011",
+    "P014"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   2,
+   [
+    "Já perdi nota fiscal e já paguei garantia estendida sem lembrar que tinha. O aviso antes do prazo acabar resolve isso, e R$ 29 por ano é pouco perto do que gasto em garantia de loja.",
+    "Já paguei conserto de aparelho que talvez ainda estivesse na garantia, então o aviso 30 dias antes me interessa. Com filhos e a casa cheia de coisa, passo de 10 produtos fácil, e R$ 29 por ano é pouco perto de um conserto."
+   ],
+   [
+    "P003",
+    "P006"
+   ]
+  ]
+ ],
+ "flip": [
+  "Importar as notas sozinho do e-mail ou das lojas, sem eu cadastrar nada, e continuar grátis para o básico.",
+  "Importar as notas sozinho do meu e-mail, sem eu cadastrar nada.",
+  "Ver que o app é de uma empresa conhecida ou ter gente que eu conheço usando, e poder cadastrar o produto sem enviar a nota na hora.",
+  "Se o app lesse sozinho as notas que chegam no meu e-mail, sem eu cadastrar nada, eu pagaria.",
+  "Cadastro automático, por exemplo importando a nota por e-mail ou QR code, sem eu digitar nada, e ficar de graça para uso da família.",
+  "Se o app puxasse a nota fiscal sozinho do e-mail ou do Mercado Livre, sem eu cadastrar nada, e ainda abrisse o chamado na loja por mim.",
+  "Se o app lesse a nota sozinho e preenchesse produto, loja e prazo, e se o texto de reclamação já viesse pronto no plano grátis.",
+  "Importar as notas sozinho, por e-mail ou pela nota fiscal eletrônica, e mostrar quanto dinheiro eu recupero em garantia.",
+  "Se o texto de reclamação já tivesse funcionado numa compra minha, ou se o app lesse a foto da nota e cadastrasse sozinho, sem digitação. Aí pagaria uma vez, no ano em que algo quebrasse.",
+  "Poder importar a nota direto do e-mail sem enviar nada na mão, deixar claro o que é feito com meus dados, e usar o plano grátis por uns meses antes de pagar.",
+  "Importar as notas sozinho do meu e-mail ou da loja, sem eu cadastrar nada, e já avisar do prazo.",
+  "Se o texto de reclamação fosse cobrado só uma vez, por caso (algo como R$ 9), em vez de assinatura anual.",
+  "Se o app lesse a nota fiscal sozinho (ou pelo WhatsApp) e eu visse que ele já me fez ganhar um conserto ou troca que eu teria perdido.",
+  "Ler a nota sozinho a partir da foto e preencher produto, loja e prazo, sem eu digitar nada. Ou importar as compras do Mercado Livre e da Amazon automaticamente.",
+  "Se o app puxasse a nota sozinho das compras do Mercado Livre, Amazon e Magalu, sem eu cadastrar nada.",
+  "Ler a nota direto do meu e-mail sem eu subir arquivo, e ver quem é a empresa por trás e o que ela faz com os meus dados.",
+  "Se o app lesse sozinho as notas do meu e-mail e cadastrasse os produtos sem eu fazer nada, eu pagaria uma vez por ano.",
+  "Cadastrar sozinho, por exemplo mandando a nota por WhatsApp ou encaminhando o e-mail da compra, sem digitar nada."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}
