@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Mateo",
+  "age": 42,
+  "segment": "Classe média estabelecida",
+  "income": 9000,
+  "behaviour": "Deixa para a última hora",
+  "behaviour_how": "Lembra da data poucos dias antes e quer algo rápido de resolver.",
+  "objection": "O e-mail da pessoa pode mudar até lá",
+  "habit": "você grava vídeos no celular e quase nunca revisita"
+ },
+ {
+  "id": "P002",
+  "name": "Idris",
+  "age": 33,
+  "segment": "Renda alta",
+  "income": 21000,
+  "behaviour": "Presenteador romântico",
+  "behaviour_how": "Capricha em datas do casal e procura algo que emocione.",
+  "objection": "E se o site fechar antes da data? Eu pago hoje e a entrega é daqui a anos",
+  "habit": "você usa WhatsApp o dia todo e paga contas pelo Pix"
+ },
+ {
+  "id": "P003",
+  "name": "Lina",
+  "age": 30,
+  "segment": "Início de carreira",
+  "income": 3000,
+  "behaviour": "Resolve com o que tem",
+  "behaviour_how": "Manda vídeo pelo WhatsApp ou e-mail em vez de pagar por serviço.",
+  "objection": "Não sei se o vídeo vai abrir bem no celular dela",
+  "habit": "você usa WhatsApp o dia todo e paga contas pelo Pix"
+ },
+ {
+  "id": "P004",
+  "name": "Emma",
+  "age": 28,
+  "segment": "Início de carreira",
+  "income": 3000,
+  "behaviour": "Lê todas as avaliações",
+  "behaviour_how": "Pesquisa a empresa e as opiniões antes de pagar online.",
+  "objection": "E se o site fechar antes da data? Eu pago hoje e a entrega é daqui a anos",
+  "habit": "você usa WhatsApp o dia todo e paga contas pelo Pix"
+ },
+ {
+  "id": "P005",
+  "name": "Farah",
+  "age": 27,
+  "segment": "Classe média estabelecida",
+  "income": 7000,
+  "behaviour": "Sentimental",
+  "behaviour_how": "Guarda cartas, fotos e lembranças e dá valor a datas.",
+  "objection": "E se o site fechar antes da data? Eu pago hoje e a entrega é daqui a anos",
+  "habit": "você já viu vídeos de casamento com mensagens de convidados"
+ },
+ {
+  "id": "P006",
+  "name": "Ezra",
+  "age": 36,
+  "segment": "Classe média estabelecida",
+  "income": 9000,
+  "behaviour": "Deixa para a última hora",
+  "behaviour_how": "Lembra da data poucos dias antes e quer algo rápido de resolver.",
+  "objection": "R$ 49 a R$ 79 é caro para um presente que eu nem vejo ficar pronto",
+  "habit": "você já viu vídeos de casamento com mensagens de convidados"
+ },
+ {
+  "id": "P007",
+  "name": "Jasper",
+  "age": 37,
+  "segment": "Classe média estabelecida",
+  "income": 10000,
+  "behaviour": "Resolve com o que tem",
+  "behaviour_how": "Manda vídeo pelo WhatsApp ou e-mail em vez de pagar por serviço.",
+  "objection": "Posso mandar o vídeo pelo WhatsApp de graça no dia",
+  "habit": "você já viu vídeos de casamento com mensagens de convidados"
+ },
+ {
+  "id": "P008",
+  "name": "Julian",
+  "age": 43,
+  "segment": "Início de carreira",
+  "income": 3000,
+  "behaviour": "Caçador de oferta",
+  "behaviour_how": "Compara preço e prefere o que for grátis ou muito barato.",
+  "objection": "R$ 49 a R$ 79 é caro para um presente que eu nem vejo ficar pronto",
+  "habit": "você já esqueceu uma data importante de alguém"
+ },
+ {
+  "id": "P009",
+  "name": "Noor",
+  "age": 34,
+  "segment": "Início de carreira",
+  "income": 4000,
+  "behaviour": "Lê todas as avaliações",
+  "behaviour_how": "Pesquisa a empresa e as opiniões antes de pagar online.",
+  "objection": "Não sei se o vídeo vai abrir bem no celular dela",
+  "habit": "você compra presentes online perto das datas"
+ },
+ {
+  "id": "P010",
+  "name": "Ines",
+  "age": 26,
+  "segment": "Início de carreira",
+  "income": 4000,
+  "behaviour": "Presenteador romântico",
+  "behaviour_how": "Capricha em datas do casal e procura algo que emocione.",
+  "objection": "Não confio em site novo para guardar fotos e vídeos íntimos",
+  "habit": "você já viu vídeos de casamento com mensagens de convidados"
+ },
+ {
+  "id": "P011",
+  "name": "Rafael",
+  "age": 40,
+  "segment": "Classe média estabelecida",
+  "income": 8000,
+  "behaviour": "Presenteador romântico",
+  "behaviour_how": "Capricha em datas do casal e procura algo que emocione.",
+  "objection": "O e-mail da pessoa pode mudar até lá",
+  "habit": "você usa WhatsApp o dia todo e paga contas pelo Pix"
+ },
+ {
+  "id": "P012",
+  "name": "Pablo",
+  "age": 29,
+  "segment": "Início de carreira",
+  "income": 3000,
+  "behaviour": "Resolve com o que tem",
+  "behaviour_how": "Manda vídeo pelo WhatsApp ou e-mail em vez de pagar por serviço.",
+  "objection": "R$ 49 a R$ 79 é caro para um presente que eu nem vejo ficar pronto",
+  "habit": "você já esqueceu uma data importante de alguém"
+ },
+ {
+  "id": "P013",
+  "name": "Elena",
+  "age": 25,
+  "segment": "Início de carreira",
+  "income": 3000,
+  "behaviour": "Caçador de oferta",
+  "behaviour_how": "Compara preço e prefere o que for grátis ou muito barato.",
+  "objection": "A pessoa pode ver o e-mail como spam ou golpe",
+  "habit": "você já esqueceu uma data importante de alguém"
+ },
+ {
+  "id": "P014",
+  "name": "Wes",
+  "age": 25,
+  "segment": "Início de carreira",
+  "income": 4000,
+  "behaviour": "Deixa para a última hora",
+  "behaviour_how": "Lembra da data poucos dias antes e quer algo rápido de resolver.",
+  "objection": "E se o site fechar antes da data? Eu pago hoje e a entrega é daqui a anos",
+  "habit": "você já viu vídeos de casamento com mensagens de convidados"
+ },
+ {
+  "id": "P015",
+  "name": "Daniel",
+  "age": 28,
+  "segment": "Renda alta",
+  "income": 21000,
+  "behaviour": "Deixa para a última hora",
+  "behaviour_how": "Lembra da data poucos dias antes e quer algo rápido de resolver.",
+  "objection": "Posso mandar o vídeo pelo WhatsApp de graça no dia",
+  "habit": "você já viu vídeos de casamento com mensagens de convidados"
+ },
+ {
+  "id": "P016",
+  "name": "Lena",
+  "age": 40,
+  "segment": "Renda alta",
+  "income": 28000,
+  "behaviour": "Desconfiado de site novo",
+  "behaviour_how": "Teme golpe e não digita cartão em marca desconhecida.",
+  "objection": "R$ 49 a R$ 79 é caro para um presente que eu nem vejo ficar pronto",
+  "habit": "você compra presentes online perto das datas"
+ },
+ {
+  "id": "P017",
+  "name": "Mira",
+  "age": 35,
+  "segment": "Classe média estabelecida",
+  "income": 9000,
+  "behaviour": "Presenteador romântico",
+  "behaviour_how": "Capricha em datas do casal e procura algo que emocione.",
+  "objection": "A pessoa pode ver o e-mail como spam ou golpe",
+  "habit": "você grava vídeos no celular e quase nunca revisita"
+ },
+ {
+  "id": "P018",
+  "name": "Tess",
+  "age": 44,
+  "segment": "Classe média estabelecida",
+  "income": 7000,
+  "behaviour": "Sentimental",
+  "behaviour_how": "Guarda cartas, fotos e lembranças e dá valor a datas.",
+  "objection": "R$ 49 a R$ 79 é caro para um presente que eu nem vejo ficar pronto",
+  "habit": "você grava vídeos no celular e quase nunca revisita"
+ },
+ {
+  "id": "P019",
+  "name": "Ravi",
+  "age": 43,
+  "segment": "Classe média estabelecida",
+  "income": 7000,
+  "behaviour": "Caçador de oferta",
+  "behaviour_how": "Compara preço e prefere o que for grátis ou muito barato.",
+  "objection": "Não confio em site novo para guardar fotos e vídeos íntimos",
+  "habit": "você usa WhatsApp o dia todo e paga contas pelo Pix"
+ },
+ {
+  "id": "P020",
+  "name": "Tariq",
+  "age": 25,
+  "segment": "Renda alta",
+  "income": 18000,
+  "behaviour": "Desconfiado de site novo",
+  "behaviour_how": "Teme golpe e não digita cartão em marca desconhecida.",
+  "objection": "O e-mail da pessoa pode mudar até lá",
+  "habit": "você compra presentes online perto das datas"
+ }
+]

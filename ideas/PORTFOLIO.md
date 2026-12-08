@@ -11,9 +11,10 @@ as outras etapas não mexem aqui.
 
 | Ideia | Etapa | Nota | Veredito | Repositório | Lançamento |
 | --- | --- | --- | --- | --- | --- |
+| Cápsula do Tempo (`a-ideia-e-fazer-uma`) | triage | 20 | `kill`: nota 20/35, melhor variante 22/35; painel rápido 0 de 20 | sem repositório | |
 
 ## Resumo
 
 | Ideias | Graduadas | Mortas | Em andamento |
 | --- | --- | --- | --- |
-| 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 0 |

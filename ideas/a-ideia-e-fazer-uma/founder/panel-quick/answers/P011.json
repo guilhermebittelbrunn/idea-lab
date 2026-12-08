@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu compro presente em data marcante, não numa semana comum. Nesta semana eu não tenho data nenhuma para essa mensagem, então não compro agora; e a ideia de confiar uma mensagem emocional a um e-mail me deixa com o pé atrás.",
+  "objection": "O e-mail da pessoa pode mudar até lá, e aí a cápsula nunca chega. Eu não teria como garantir que ela vai abrir no dia certo.",
+  "would_change_my_mind": "Uma garantia de entrega que chegue também pelo WhatsApp, com confirmação de que a pessoa recebeu.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 45,
+  "price_too_expensive": 80
+}
