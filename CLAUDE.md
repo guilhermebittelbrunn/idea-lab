@@ -96,6 +96,7 @@ trabalho.
 | `.claude/core-stack.md` | O que o core já entrega, o que se constrói e o que fica fora; base da nota de Tamanho do MVP |
 | `core/` | Cópia de `ARCHITECTURE.md`, `DESIGN.md` e `PAYMENTS.md` do core, com o commit em `core/COMMIT`; não edite, rode o sync |
 | `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core |
+| `scripts/check-ideas.mjs`, `.github/workflows/check.yml` | Check de toda PR; é o check que o agent-board espera para liberar o merge |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
 | `scripts/mirofish/simulate.mjs` | Cliente do MiroFish: manda o dossiê, roda a simulação e baixa o relatório |
 | `tools/mirofish/` | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` (MiroFish + Neo4j) e `.env.example`; o código do fork fica em `src/`, fora do git |
@@ -140,6 +141,7 @@ apareceu, mova o conteúdo para `ideas/<slug>/founder/` e diga isso no relatóri
 
 ```bash
 node scripts/sync-skills.mjs [caminho-do-core]       # padrão: ~/.worktrees/next-boilerplate-main
+node scripts/check-ideas.mjs                          # o mesmo check que roda em toda PR (links, JSON, lessons)
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # regenera os .md do kickoff
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs            # formulário em localhost:3010
 node --test scripts/kickoff/__tests__/*.test.mjs     # testes do gerador
