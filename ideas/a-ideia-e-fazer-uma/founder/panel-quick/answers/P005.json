@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu gosto da ideia de guardar lembrança para alguém, mas pagar hoje por algo que só chega daqui a anos, de um site que eu nunca vi, não me convence. Se ele sumir antes da data, eu perco o dinheiro e a mensagem junto.",
+  "objection": "E se o site fechar antes da data? Eu pago hoje e a entrega é daqui a anos, e não tenho como cobrar nada.",
+  "would_change_my_mind": "Uma marca que eu já conheço, com garantia clara de devolução do dinheiro e backup do conteúdo se a empresa fechar.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}
