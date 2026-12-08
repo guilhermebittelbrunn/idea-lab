@@ -1,0 +1,23 @@
+{
+  "business": "Lista de presentes de casamento com Pix direto, sem taxa (plano Essencial, pagamento único)",
+  "unit": "casal (compra única)",
+  "price": 99.00,
+  "variable": [
+    {"label": "Stripe, mistura 50% Pix (1,19%) e 50% cartão nacional (3,99% + R$ 0,39)", "cost": 2.76},
+    {"label": "Imposto, Simples Nacional anexo III, alíquota inicial de 6% (estimativa)", "cost": 5.94},
+    {"label": "Armazenamento das fotos do casal no Firebase Storage (estimativa)", "cost": 0.05}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro, US$ 20 a R$ 5,70", "cost": 114.00},
+    {"label": "Domínio .com.br, R$ 40 por ano (estimativa)", "cost": 3.33},
+    {"label": "Firebase Blaze, uso de MVP (estimativa)", "cost": 5.00},
+    {"label": "Resend, plano grátis (3.000 e-mails por mês)", "cost": 0.00}
+  ],
+  "startup": [
+    {"label": "Domínio .com.br, primeiro ano (estimativa)", "cost": 40},
+    {"label": "Teste de pré-venda com anúncio pequeno (estimativa)", "cost": 300}
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 2.0,
+  "ramp_per_day": [0.1, 0.2, 0.3, 0.4, 0.5, 0.7, 0.9, 1.1, 1.3, 1.5, 1.7, 2.0]
+}
