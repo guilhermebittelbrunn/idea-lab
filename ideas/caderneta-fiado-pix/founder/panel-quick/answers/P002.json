@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu só uso o que é grátis e já existem apps de fiado por aí. Com a loja cheia e uma mão ocupada, não vou ficar lançando tudo no celular, e caderneta de papel não me custa nada.",
+  "objection": "Tem Pindureta e Fiado Fácil, e a caderneta é de graça. Passou de 15 clientes eu travo e desisto, não vou pagar 19,90 por mês por algo que anoto no papel.",
+  "would_change_my_mind": "Grátis de verdade, sem limite de clientes, e lançar a venda em um ou dois toques.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}
