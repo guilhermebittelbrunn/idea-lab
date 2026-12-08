@@ -20,6 +20,10 @@ ninguém no teclado**. Siga [`.claude/rules/board-mode.md`](../rules/board-mode.
 os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
+- **Descarte:** com `run.trigger: "discard"` no `get_card`, o board trouxe um card descartado (`card.discard`
+  traz o motivo e a etapa). Siga o caminho do `kill` do passo 0 e termine com `success`, sem perguntas. Se
+  nenhum arquivo de etapa tem `kill` (quem descartou foi a pessoa, pelo menu do card), o motivo é o
+  `card.discard.reason`: grave com ele o `lesson.md` e a linha do `PORTFOLIO.md`.
 - As perguntas são o nome e o dono do repositório: uma chamada `ask` (nome sugerido no `decision.md` como
   recomendado; dono entre conta pessoal e organizações do `gh`), `complete_stage(needs_input)` e pare. Só
   pergunte se o `get_card` ainda não trouxer as respostas.

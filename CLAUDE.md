@@ -26,16 +26,44 @@ sync. O que muda aqui fica neste arquivo, não nelas:
 - **Escopos de commit:** `ideas` (dossiês e `PORTFOLIO.md`), `claude` (comandos, skills, regras,
   política), `scripts` (sync, kickoff e cliente do MiroFish), `tools` (`tools/mirofish/`), `kanban`
   (`.kanban/`). Ex.: `docs(ideas): add triage for <slug>`.
-- **`main` em toda etapa:** a [`board-mode.md`](.claude/rules/board-mode.md), que vem do kit do
-  agent-board, traz a base para a branch do card só no `/develop`, no `/review` e no `/test`. Aqui toda
-  etapa faz isso, logo depois do `git pull --ff-only`: `git fetch origin main` e `git merge --no-edit
-  origin/main`, com o mesmo tratamento de conflito da regra. É o que leva uma política nova às ideias que
-  já estão no board. O texto do comando é lido quando a sessão começa, então uma mudança no comando só vale
-  a partir da rodada seguinte.
 - **Agentes do core:** o `estrategista-produto` vem no sync só porque o `specAuthoring.agent` do
   `board.yml` precisa de um nome. O board mostra esse nome na linha do tempo do card, mas o runner não
   carrega o agente, e nenhum comando daqui o aciona: o `/idea` roda no loop principal. As regras dele
   sobre `specs/` e "genérico no core" não valem neste repositório.
+
+### Ajustes à regra do modo board
+
+A [`board-mode.md`](.claude/rules/board-mode.md) vem do kit do agent-board e é trocada inteira a cada
+`node kit/apply.mjs <idea-lab> --update`, por isso foi escrita para repositórios de software. O que muda aqui
+fica neste arquivo:
+
+- **Foco e validação local:** o argumento que sobra é o slug da ideia. Sem servidor `kanban`
+  (`claude -p "/triage <slug> --board local"`), respostas em `ideas/<slug>/board/inbox.md` e perguntas e relatório
+  em `ideas/<slug>/board/outbox.md`.
+- **Política:** onde a regra fala em `.claude/cycle-policy.md`, aqui vale a
+  [`idea-policy.md`](.claude/idea-policy.md), inclusive na escada de decisão dentro de um ciclo.
+- **Branch:** `idea/<slug>`, nomeada pelo board. Onde a regra diz "Análise", aqui são o `/idea` e o `/triage`
+  que criam a branch a partir da base quando ela ainda não existe.
+- **`main` em toda etapa:** a regra traz a base para a branch do card só no `/develop`, no `/review` e no
+  `/test`. Aqui toda etapa faz isso, logo depois do `git pull --ff-only`: `git fetch origin main` e
+  `git merge --no-edit origin/main`, com o mesmo tratamento de conflito da regra. É o que leva uma política nova
+  às ideias que já estão no board. O texto do comando é lido quando a sessão começa, então uma mudança no comando
+  só vale a partir da rodada seguinte.
+- **Conflito trivial:** os índices daqui são `ideas/PORTFOLIO.md` e `ideas/LESSONS.md`. Resolva mantendo as
+  entradas dos dois lados.
+- **Commits por etapa:** no lugar de "Análise, Develop, Review, Test", cada etapa commita os arquivos que grava
+  em `ideas/<slug>/` (tabela "Fluxo"), em `docs(ideas): ...`; correção de etapa anterior vai em commit novo. A
+  Graduação commita `ideas/PORTFOLIO.md` e `ideas/LESSONS.md`; o fork é outro repositório, com a PR dele.
+- **PR:** quem abre a PR é o board, na coluna Graduação (onde a regra diz "Aguardando PR"). No
+  `/resolve-conflicts`, "o comando principal da etapa" é o `/graduate`, não o `/observe`.
+- **Ideia reprovada:** o veredito `kill` vira a pergunta "Descartar, seguir mesmo assim ou seguir com a
+  variante" (`ask` e `needs_input`), e o card espera na coluna da etapa. Com a resposta, a etapa aplica a decisão
+  sem refazer a análise (política, seção 3). "Descartar" encerra com `outcome: discarded`, com o motivo na
+  primeira linha do `summary` (até 300 caracteres): o `.kanban/board.yml` manda o card para a Graduação antes de
+  Descartados (`discard.via: graduate`), o `/graduate` registra a lição e o portfólio, e a PR leva tudo para a
+  `main`. Num ciclo, descarta direto e registra a decisão em "Para revisar". `pivot` continua `success`.
+  Arrastar ou aprovar um card depois de um `kill` vale como "Seguir mesmo assim": a etapa seguinte troca o
+  veredito e trabalha normalmente.
 
 ## Fluxo
 
@@ -68,6 +96,7 @@ trabalho.
 | `.claude/core-stack.md` | O que o core já entrega, o que se constrói e o que fica fora; base da nota de Tamanho do MVP |
 | `core/` | Cópia de `ARCHITECTURE.md`, `DESIGN.md` e `PAYMENTS.md` do core, com o commit em `core/COMMIT`; não edite, rode o sync |
 | `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core |
+| `scripts/check-ideas.mjs`, `.github/workflows/check.yml` | Check de toda PR; é o check que o agent-board espera para liberar o merge |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
 | `scripts/mirofish/simulate.mjs` | Cliente do MiroFish: manda o dossiê, roda a simulação e baixa o relatório |
 | `tools/mirofish/` | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` (MiroFish + Neo4j) e `.env.example`; o código do fork fica em `src/`, fora do git |
@@ -112,6 +141,7 @@ apareceu, mova o conteúdo para `ideas/<slug>/founder/` e diga isso no relatóri
 
 ```bash
 node scripts/sync-skills.mjs [caminho-do-core]       # padrão: ~/.worktrees/next-boilerplate-main
+node scripts/check-ideas.mjs                          # o mesmo check que roda em toda PR (links, JSON, lessons)
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # regenera os .md do kickoff
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs            # formulário em localhost:3010
 node --test scripts/kickoff/__tests__/*.test.mjs     # testes do gerador

@@ -19,7 +19,7 @@ Esta execução foi disparada pelo agent-board e **não há ninguém no teclado*
 Nesta etapa, em resumo:
 
 - Não use `ask` nem termine com `needs_input`: a resposta a uma pergunta retomaria o comando principal da
-  etapa (`/graduate`), não este. O que não der para resolver termina com `failed` e o motivo no `summary`.
+  etapa (`/observe`), não este. O que não der para resolver termina com `failed` e o motivo no `summary`.
 - Commit e push na branch do card; o relatório vai para o card com `post_update` e `complete_stage`.
 <!-- board-mode:end -->
 
