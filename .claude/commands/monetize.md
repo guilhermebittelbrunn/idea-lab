@@ -49,7 +49,8 @@ Monte o custo variável e fixo por cliente com a stack do core ([`core-stack.md`
 custos, e [`core/docs/PAYMENTS.md`](../../core/docs/PAYMENTS.md) para os métodos de cobrança): Vercel Pro
 (US$ 20/mês, exigida para uso comercial), Firebase no plano Blaze, Stripe (taxa por transação do país de
 lançamento), Resend e o que mais o MVP usar. Cada preço com URL e data. O custo fixo da infra é dividido pelo
-portfólio só quando houver mais de um app no ar (`ideas/PORTFOLIO.md`); até lá, ele é todo desta ideia.
+portfólio só quando houver mais de um app no ar (`ideas/*/outcome.md` com `lancamento`); até lá, ele é todo
+desta ideia.
 
 ## Passo 2 — Preço e oferta
 
