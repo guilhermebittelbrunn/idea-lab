@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Eu deixo tudo para a última hora, e uma cápsula que só abre em uma data que eu escolho com antecedência não combina com isso. Se eu quiser mandar algo no dia, já mando pelo WhatsApp de graça.",
+  "objection": "Por que pagar R$ 29 ou R$ 69 se o vídeo ou as fotos eu consigo mandar de graça no WhatsApp na hora certa?",
+  "would_change_my_mind": "Se a mensagem tivesse um efeito de surpresa que o WhatsApp não tem, tipo chegar num horário marcado com um aviso bonito, e eu tivesse tempo de agendar com semanas de antecedência.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}
