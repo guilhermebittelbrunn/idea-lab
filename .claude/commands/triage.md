@@ -20,12 +20,16 @@ ninguém no teclado**. Siga [`.claude/rules/board-mode.md`](../rules/board-mode.
 os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). A ideia está em `ideas/<slug>/idea.md`, na branch do card.
-- Esta etapa **não pergunta**: o gate A é a aprovação da coluna. Use `post_update` depois do conselho e
-  depois do painel, porque são as partes longas.
+- Esta etapa só pergunta uma coisa: com veredito `kill`, se a ideia é descartada (política, seção 3). Fora
+  disso, o gate A é a aprovação da coluna. Use `post_update` depois do conselho e depois do painel, porque são as
+  partes longas.
+- **Resposta à decisão:** se o `get_card` trouxer a resposta a essa pergunta e o `triage.md` já tiver o `kill`
+  desta rodada, não refaça a triagem. Aplique a decisão como manda a seção 3 da política, commite o
+  `triage.md` alterado (quando mudar) e encerre.
 - Termine com commit de `ideas/<slug>/triage.md`, `ideas/<slug>/variants.md` e `ideas/<slug>/lesson.md` (quando
   houver) e `ideas/<slug>/founder/` (`docs(ideas): ...`), push, `attach_artifact` de cada um desses arquivos e
-  `complete_stage(success)`, com o veredito e a nota na primeira linha do `summary`. `kill` e `pivot` também
-  são `success`: a etapa cumpriu o papel dela.
+  `complete_stage`, com o veredito e a nota na primeira linha do `summary`. `continue` e `pivot` são
+  `success`. `kill` é a pergunta de decisão e `needs_input`; num ciclo, `outcome: discarded`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
