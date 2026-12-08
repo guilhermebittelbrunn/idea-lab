@@ -31,9 +31,12 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 1. Slug = primeiro argumento. Leia `idea.md`, `triage.md` e `market.md` em `ideas/<slug>/`, e o
    `founder/` da ideia.
-2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
-   (política, seção 3).
+2. Leia o veredito mais recente (política, seção 3). Se for `kill` e uma pessoa disparou esta etapa
+   (`run.trigger` `drag` ou `approve` no `get_card`, ou a etapa rodada à mão fora do board), é "Seguir mesmo
+   assim": troque o veredito como manda a seção 3 da política, commite a troca e faça o trabalho desta etapa.
+   Com `kill` e o board avançando sozinho (`transition`), não faça nada: termine com o resumo "ideia
+   descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md` (política, seção
+   3).
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
 inclusive nos argumentos dos scripts Python (ex.:
@@ -68,7 +71,8 @@ Margem por venda, ponto de equilíbrio e ano 1 saem do script, nunca à mão.
 Se a margem por venda não fica positiva em nenhum preço que o painel aceita, teste variantes no eixo "como
 cobra" (política, seção 7), usando os modelos do passo 2, e grave o `variants.md`. Se uma variante passar, ela
 vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
-`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas. Com `kill` ou `pivot`,
+grave também o `lesson.md` (política, seção 9).
 
 ## Passo 4 — Modelo de cobrança
 
