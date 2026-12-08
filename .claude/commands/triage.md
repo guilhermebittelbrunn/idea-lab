@@ -1,5 +1,5 @@
 ---
-description: Triagem de uma ideia (gate A). Roda o conselho, os concorrentes e o painel rápido de compradores, pesquisa demanda na web, dá a nota do scorecard e o veredito continue ou kill em ideas/<slug>/triage.md. Não pergunta nada; a aprovação do gate é no board.
+description: Triagem de uma ideia (gate A). Roda o conselho, os concorrentes e o painel rápido de compradores, pesquisa demanda, canal e área regulada, dá a nota do scorecard e, antes de reprovar, testa variantes. Grava o veredito continue, pivot ou kill em ideas/<slug>/triage.md e as variantes em variants.md. Não pergunta nada; a aprovação do gate é no board.
 argument-hint: "<slug> [--board <card-id>]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, Agent, WebSearch, WebFetch
 ---
@@ -9,7 +9,8 @@ allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, Agent, WebSearch, Web
 Entrada: **$ARGUMENTS**
 
 Você decide se a ideia merece as próximas etapas. É a etapa mais barata de matar uma ideia, então mate sem
-dó quando os números mandarem. Política: [`idea-policy.md`](../idea-policy.md), seções 1, 2.A e 3.
+dó quando os números mandarem, mas só depois de procurar a versão da ideia que passaria. Política:
+[`idea-policy.md`](../idea-policy.md), seções 1, 2.A, 3, 7 e 8.
 
 <!-- board-mode:start -->
 ## Modo board (`--board <card-id>`)
@@ -21,9 +22,10 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 - O foco é o slug do card (`get_card`). A ideia está em `ideas/<slug>/idea.md`, na branch do card.
 - Esta etapa **não pergunta**: o gate A é a aprovação da coluna. Use `post_update` depois do conselho e
   depois do painel, porque são as partes longas.
-- Termine com commit de `ideas/<slug>/triage.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
-  `attach_artifact` do `triage.md` e `complete_stage(success)`, com o veredito e a nota na primeira linha
-  do `summary`. `kill` também é `success`: a etapa cumpriu o papel dela.
+- Termine com commit de `ideas/<slug>/triage.md`, `ideas/<slug>/variants.md` (quando houver) e
+  `ideas/<slug>/founder/` (`docs(ideas): ...`), push, `attach_artifact` do `triage.md` e do `variants.md` e
+  `complete_stage(success)`, com o veredito e a nota na primeira linha do `summary`. `kill` e `pivot` também
+  são `success`: a etapa cumpriu o papel dela.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
@@ -41,7 +43,9 @@ Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skil
 ## Passo 1 — Preparar o `founder/`
 
 Escreva `ideas/<slug>/founder/idea.md` a partir do `idea.md` do dossiê, no formato que o passo 0 da
-`founder-board` pede. Não invente nada que não esteja no dossiê.
+`founder-board` pede. Não invente nada que não esteja no dossiê. O "Where and how" sai das seções
+"Primeiros clientes" e "Diferencial" do `idea.md`, quando existirem: o conselho precisa ver o canal e a cunha
+que a ideia propõe, em vez de supor que não há nenhum.
 
 ## Passo 2 — Conselho, concorrentes e painel rápido
 
@@ -53,33 +57,71 @@ Na ordem:
 3. `founder-consumer --quick`: grava `founder/panel-quick/` e `founder/customer.json`, com o `--dir` do
    `CLAUDE.md`. O painel completo, em `founder/panel/`, só vem depois do gate A.
 
-## Passo 3 — Demanda
+## Passo 3 — Demanda e canal
 
-Pesquise na web a demanda no idioma alvo: termos de busca, volume quando houver fonte pública, fóruns e
-comunidades onde o problema aparece. Cada achado com URL e data da consulta.
+Volume de busca com número raramente tem fonte pública gratuita, então junte os sinais que a política aceita
+(seção 1), cada um com URL e data da consulta:
 
-## Passo 4 — Nota e veredito
+- **Demanda:** quantas avaliações têm os concorrentes nas lojas de apps e no Google; reclamações no Reclame
+  Aqui; tutoriais e vídeos sobre o problema e quantas visualizações têm; perguntas em fóruns e grupos;
+  sugestões de busca e "pesquisas relacionadas" para os termos do problema; obrigação legal ou contratual que
+  força alguém a resolver.
+- **Canal:** se o produto tem loop (o que o cliente faz chega a quem não usa: link enviado, página pública,
+  convite); comunidades, diretórios e marketplaces onde o público está e se dá para entrar neles; para dois ou
+  três termos de cauda longa, quem ocupa a primeira página (fórum, blog pequeno ou site grande).
 
-1. Dê a nota de cada critério do scorecard, com a evidência ao lado. Nota sem evidência vale 1.
-2. Confira os três itens do gate A.
-3. Veredito `continue` só se a nota for 18 ou mais, nenhum critério tiver 1 e o gate A passar inteiro. Caso
-   contrário, `kill`, com o motivo em uma linha.
+Registre o que procurou e não achou: "sem volume público para X" é evidência de que a fonte não existe, não de
+que a demanda é zero.
 
-## Passo 5 — Escrever `ideas/<slug>/triage.md`
+## Passo 4 — Área regulada
+
+Se a ideia toca uma área da seção 8 da política (direito, saúde, finanças, investimentos, apostas, dados
+sensíveis, menores), pesquise as regras que se aplicam e preencha a seção "Área regulada" do `triage.md`: regra
+com fonte e data, o que o produto não pode prometer, se o modelo de cobrança e o canal são permitidos e o que o
+MVP precisa ter por causa disso. Fora dessas áreas, escreva "Não se aplica" e siga.
+
+## Passo 5 — Nota
+
+1. Dê a nota de cada um dos sete critérios, com a evidência ao lado. Nota sem evidência vale 1.
+   - **Tamanho do MVP:** a conta da [`core-stack.md`](../core-stack.md), escrita na evidência; o que o core já traz
+     pronto conta zero.
+   - **Potencial de receita:** preço vezes frequência no primeiro ano, mais a expansão com evidência, em reais.
+   - **Operação enxuta:** as horas por semana com 100 clientes pagantes, apontando cada passo manual do fluxo.
+   - **Disposição a pagar:** se existe substituto grátis, aplique o teste da seção 1 da política.
+2. Confira os quatro itens do gate A.
+3. Se a nota for 25 ou mais, nenhum critério tiver 1 e o gate A passar inteiro, o veredito é `continue`: pule o
+   passo 6.
+
+## Passo 6 — Variantes
+
+Com a ideia reprovada como está, procure a versão que passaria (seção 7 da política):
+
+1. Monte até quatro variantes, uma por eixo: quem paga, onde vende, como cobra e o que soma. Use primeiro o que o
+   dossiê já levantou: um concorrente "indireto" que cobra mais, um nicho que o painel destacou, uma condição do
+   conselho. Cada variante com pesquisa própria, URL e data.
+2. Dê a nota dos sete critérios a cada uma, pela mesma régua.
+3. Rode o `founder-board` de novo só para a melhor, numa pasta própria: onde a skill disser `founder/X`, use
+   `ideas/<slug>/founder/variant-<id>/X`, começando pelo `idea.md` reescrito para a variante.
+4. Se a melhor passar no corte e no gate A, o veredito é `pivot`, com `variante: <id>` no frontmatter. Se nenhuma
+   passar, o veredito é `kill`, e o motivo cita a original e a melhor variante.
+5. Grave o `ideas/<slug>/variants.md` no formato da seção 7 da política, nos dois casos.
+
+## Passo 7 — Escrever `ideas/<slug>/triage.md`
 
 ```markdown
 ---
 etapa: triage
-veredito: continue | kill
-nota: <0-25>
+veredito: continue | pivot | kill
+variante: <id, só no pivot>
+nota: <0-35>
 data: AAAA-MM-DD
-motivo: <uma linha, obrigatório no kill>
+motivo: <uma linha, obrigatório no kill e no pivot>
 ---
 
 # Triagem: <nome de trabalho>
 
 ## Veredito
-Uma frase: continue ou kill, e por quê.
+Uma frase: continue, pivot ou kill, e por quê. No pivot, a variante escolhida em uma linha.
 
 ## Scorecard
 | Critério | Nota | Evidência |
@@ -89,12 +131,20 @@ Uma frase: continue ou kill, e por quê.
 | Aquisição barata | | |
 | Tamanho do MVP | | |
 | Encaixe no portfólio | | |
-| **Total** | **/25** | |
+| Potencial de receita | | |
+| Operação enxuta | | |
+| **Total** | **/35** | |
+
+No pivot, esta tabela é a da variante escolhida; a da ideia original fica no `variants.md`.
 
 ## Gate A
-- [ ] Conselho não votou "pass": <voto e média>
+- [ ] Conselho não votou "pass" (maioria de PASS): <voto e média>
 - [ ] Concorrente cobrando ou demanda de busca: <qual, com fonte>
-- [ ] MVP cabe no core em até 3 semanas: <o que entra e quanto tempo>
+- [ ] MVP cabe no core em até 3 semanas: <o que entra e a conta da core-stack.md>
+- [ ] Área regulada: <não se aplica, ou modelo, canal e promessa permitidos>
+
+## Área regulada
+"Não se aplica", ou as regras com fonte, o que não se pode prometer e o que o MVP precisa ter.
 
 ## Conselho
 O voto e os riscos que mais de um membro levantou.
@@ -113,4 +163,5 @@ Passe o arquivo pela `humanizer` antes de salvar, se ela existir.
 
 ## Pronto quando
 
-O `triage.md` tem a nota, a evidência de cada critério e o veredito.
+O `triage.md` tem a nota, a evidência de cada critério e o veredito, e o `variants.md` existe sempre que a ideia
+original não passou.
