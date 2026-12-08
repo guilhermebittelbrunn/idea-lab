@@ -23,7 +23,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
   A única exceção é uma variante que passa antes de um `kill`: ela vira `ask`, como manda a seção 5 da
   política.
 - Termine com commit de `ideas/<slug>/seo.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
-  `attach_artifact` do `seo.md` e `complete_stage(success)`.
+  `attach_artifact` do `seo.md` e `complete_stage(success)`; no `kill`, `outcome: discarded` com o motivo na
+  primeira linha do `summary`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
