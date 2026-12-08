@@ -6,11 +6,11 @@ data: 2026-12-08
 
 # Monetização: Racha Casa
 
-A margem por venda é positiva nos quatro modelos testados, então o veredito segue `continue` e não houve variante nova. O que a etapa não resolve é a falta de comprador: o painel completo teve 0 compras em 100, e toda a conta de ano 1 abaixo depende de uma rampa estimada. A escolha do modelo foi para o board como pergunta; enquanto ela não volta, este arquivo e o `kickoff.json` trazem o modelo recomendado.
+A margem por venda é positiva nos quatro modelos testados, então o veredito segue `continue` e não houve variante nova. O que a etapa não resolve é a falta de comprador: o painel completo teve 0 compras em 100, e toda a conta de ano 1 abaixo depende de uma rampa estimada. O board escolheu em 2026-12-08 o modelo recomendado, e os planos abaixo estão fechados.
 
 ## Modelo de cobrança
 
-**Recomendado: plano da casa, R$ 9,90 por mês, assinado por quem organiza e rachado no próprio rateio.** O organizador paga a Stripe, e o app lança o plano como mais uma conta fixa da casa: numa casa de quatro, cada morador devolve R$ 2,48 no mesmo Pix do mês.
+**Escolhido: plano da casa, R$ 9,90 por mês, assinado por quem organiza e rachado no próprio rateio.** O organizador paga a Stripe, e o app lança o plano como mais uma conta fixa da casa: numa casa de quatro, cada morador devolve R$ 2,48 no mesmo Pix do mês.
 
 Por que este modelo:
 
@@ -18,7 +18,7 @@ Por que este modelo:
 - Responde à objeção de quem organiza. Em 15 das 100 respostas do painel, a condição para pagar era que o plano não saísse só do bolso dela. Rachado entre quatro, o custo por pessoa fica em R$ 2,48, perto do "pechincha" do painel (mediana R$ 2).
 - R$ 9,90 é o menor preço do Splitwise Pro na App Store BR. O plano não fica acima do líder.
 
-Escolha pendente no board. Com outra resposta, a próxima rodada troca os planos e o `kickoff.json`.
+Escolhido no board em 2026-12-08, entre as quatro opções da tabela abaixo.
 
 ## Modelos comparados
 
@@ -27,7 +27,7 @@ Receita por cliente no primeiro ano supõe 12 meses pagos, sem cancelamento.
 | Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 | --- | --- | --- | --- |
 | Plano do organizador, R$ 6,90 por mês (o do rascunho) | quem faz a conta, sozinho | R$ 82,80 | Splitwise Pro a partir de R$ 9,90 ([App Store BR](https://apps.apple.com/br/app/splitwise/id458023433)) |
-| Plano da casa, R$ 9,90 por mês, rachado no rateio (recomendado) | o organizador paga e a casa devolve no Pix do mês | R$ 118,80 | o mesmo preço de entrada do Splitwise Pro |
+| Plano da casa, R$ 9,90 por mês, rachado no rateio (escolhido) | o organizador paga e a casa devolve no Pix do mês | R$ 118,80 | o mesmo preço de entrada do Splitwise Pro |
 | Plano da casa anual, R$ 69,90 por ano | o organizador, uma vez por ano | R$ 69,90 | Settle Up Premium R$ 129,90 por ano ([App Store BR](https://apps.apple.com/br/app/settle-up-dividir-despesas/id737534985)) |
 | Fechamento avulso, R$ 4,90 por mês fechado, por Pix | quem fecha o mês, só no mês que quer | cerca de R$ 29,40 (6 fechamentos) | sem concorrente que cobre assim; uma resposta do painel pede "pago só nos meses que eu precisar" |
 
@@ -89,7 +89,6 @@ Nada aqui entra no MVP.
 
 ## Perguntas em aberto
 
-- Qual modelo de cobrança segue: a pergunta está no board, com o plano da casa rachado no rateio como recomendação.
 - A casa aceita pagar o plano como mais uma linha do rateio? É a hipótese que sustenta o preço de R$ 9,90; uma pré-venda com R$ 7,90 e R$ 9,90 responde.
 - A taxa da Stripe no Brasil saiu de páginas de terceiros. Conferir na conta antes do `/decide`, junto com o acesso ao Pix, que é só por convite.
 - A rampa de 32 casas pagantes no mês 12 não tem base no painel. Sem uma venda real, o ano 1 positivo é hipótese.
