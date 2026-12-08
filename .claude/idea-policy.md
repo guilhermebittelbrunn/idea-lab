@@ -123,11 +123,18 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
   - "Seguir mesmo assim": muda o veredito do arquivo da etapa para `continue`, com `decisao:` (quem decidiu e a
     data) no frontmatter, e termina com `success`;
   - "Seguir com a variante": muda o veredito para `pivot`, com `variante: <id>`, e termina com `success`.
+- **Avançar o card é seguir.** Quando uma pessoa leva adiante um card cuja ideia está com `kill` (arrasta para
+  uma coluna seguinte ou clica em "Aprovar e seguir": `run.trigger` `drag` ou `approve` no `get_card`), isso
+  vale como "Seguir mesmo assim". A etapa que começa troca o veredito do arquivo que deu o `kill` para
+  `continue`, com `decisao:` (quem disparou e a data), commita a troca e faz o trabalho dela normalmente. Fora do
+  board, rodar uma etapa à mão numa ideia com `kill` é a mesma decisão. Se o card pulou colunas, as etapas que
+  ficaram para trás não rodam sozinhas: o relatório diz quais arquivos o dossiê ainda não tem.
 - **Num ciclo** (`--cycle`), ninguém responde antes de o ciclo acabar: a etapa descarta direto (`discarded`) e
   registra a decisão em `complete_stage.decisions` com `product: true`, para aparecer em "Para revisar".
   "Reabrir", no board, traz a ideia de volta à etapa de onde saiu.
-- Se uma etapa rodar numa ideia já morta (fora do board, ou num card reaberto sem mudança), ela lê o veredito,
-  não faz nenhum trabalho e termina com `success` e o resumo "ideia descartada em <etapa>".
+- Se uma etapa rodar numa ideia já morta sem que uma pessoa a tenha disparado (o board avançou sozinho, com
+  `run.trigger` `transition`), ela lê o veredito, não faz nenhum trabalho e termina com `success` e o resumo
+  "ideia descartada em <etapa>".
 
 ## 4. Outras regras
 
