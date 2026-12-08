@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu deixo tudo para a última hora, então quero algo que eu possa resolver rápido e ver pronto. R$ 49 a R$ 79 por uma coisa que eu nem vejo ficar pronta é muito para mim.",
+  "objection": "Não dá para ver o resultado antes de pagar. Se a mensagem ficar sem graça, eu já paguei e não tem como voltar atrás.",
+  "would_change_my_mind": "Ver um exemplo da página que a pessoa recebe, ou ter a garantia de que pode cancelar ou refazer antes da data.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 60
+}
