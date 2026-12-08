@@ -1,5 +1,5 @@
 ---
-description: Desenha o MVP de uma ideia (gate B). Preenche domínio e telas no kickoff.json, gera os documentos do kickoff, desenha cada tela em HTML com a marca da ideia, tira um print de cada uma, manda os prints ao card e confere cada tela no gate de design do core. Não pede nada a quem acompanha.
+description: Desenha o MVP de uma ideia (gate B). Preenche domínio e telas no kickoff.json, gera os documentos do kickoff, desenha cada tela em HTML com a marca da ideia e as skills de design (hallmark, anti-ui-slop, design-taste-frontend), tira um print de cada uma, manda os prints ao card e confere cada tela no gate de design do core. Não pede nada a quem acompanha.
 argument-hint: "<slug> [--board <card-id>]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, AskUserQuestion
 ---
@@ -30,6 +30,9 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
   numa tela, refaça só as telas citadas, gere os prints de novo e mande ao card.
 - Sem navegador na máquina (o `capture.mjs` sai com código 2), termine com `failed` e o motivo "sem Chrome nesta
   máquina para tirar os prints das telas: instale o Google Chrome e rode de novo". Não peça as telas a ninguém.
+- **Design:** use as skills de design do passo 4 (`hallmark`, `anti-ui-slop`, `design-taste-frontend`,
+  `frontend-design`, `ui-ux-pro-max` e `web-design-guidelines`); elas são o que tira a cara padrão de IA das
+  telas.
 - Termine com commit de `ideas/<slug>/kickoff.json`, `SCREENS.md`, `DESIGN-PROMPT.md`, `PRODUCT.md`,
   `DOMAIN.md`, `screens/` e `screens-review.md` (`docs(ideas): ...`), push, `attach_artifact` do
   `screens-review.md` e `complete_stage(success)`; no `kill`, a pergunta de decisão da seção 3 da política e
@@ -94,16 +97,40 @@ telas ficam no idioma do primeiro mercado de lançamento (`product.defaultLocale
 
 ## Passo 4 — Desenhar as telas
 
-1. Para cada tela do `kickoff.json`, escreva `ideas/<slug>/screens/<rota-em-kebab>.html` a partir do
-   `DESIGN-PROMPT.md`, do bloco `brand` (cores, fonte, raio, estilo e voz) e do
-   [`core/docs/DESIGN.md`](../../core/docs/DESIGN.md), com a `frontend-design` e a `ui-ux-pro-max`:
-   - um arquivo autocontido: CSS no próprio arquivo, sem JavaScript, fonte do Google Fonts por `<link>`;
+As skills de design são as mesmas que o `desenvolvedor` e o `revisor-codigo` do agent-board usam. Elas existem
+para a tela sair com cara de produto feito para este nicho, e não com a cara padrão de IA: use todas, na ordem.
+
+1. **Direção:** rode a `hallmark` sobre a marca da ideia. O tema é o que a Marca escolheu (`brand.md`, seção
+   "Aparência", e o bloco `brand` do `kickoff.json`): ele dá a paleta, as fontes, o raio e as superfícies, e
+   nenhuma skill troca. Telas do painel (`app` e `admin`) seguem o escopo **App screens** da hallmark
+   (`references/flow.md`, seção App screens); a landing (`web`) segue o fluxo de página dela, com a
+   `design-taste-frontend` para a copy com voz própria. Sem ninguém no teclado, a hallmark não pergunta (passo 1
+   dela). O `scaffold` da hallmark grava `tokens.css` e `base.css` na pasta das telas:
+
+   ```bash
+   node .claude/skills/hallmark/scripts/theme.mjs scaffold --brand --scope app --dir ideas/<slug>/screens
+   ```
+
+   Depois, preencha todo `--color-*` e `--font-*` do `tokens.css` com a paleta e as fontes da marca. O log e o
+   preflight da hallmark ficam em `ideas/<slug>/screens/.hallmark/`, que o git ignora. Nada na raiz do
+   repositório: um arquivo ali seria disputado por todas as ideias.
+2. **Contrato:** com a `anti-ui-slop`, escreva o contrato de design de cada tela e os estados obrigatórios antes do
+   HTML. A `frontend-design` e a `ui-ux-pro-max` entram para layout, hierarquia e densidade, dentro do tema.
+3. **HTML:** para cada tela do `kickoff.json`, escreva `ideas/<slug>/screens/<rota-em-kebab>.html` a partir do
+   `DESIGN-PROMPT.md`, do contrato e do [`core/docs/DESIGN.md`](../../core/docs/DESIGN.md):
+   - sem JavaScript; `tokens.css` e `base.css` por `<link>` e o resto do CSS no próprio arquivo, começando pelo
+     carimbo da hallmark; fonte do Google Fonts por `<link>`;
+   - o chão da hallmark vale inteiro: cor e fonte só por token, foco visível, nenhuma etiqueta em caixa alta
+     espaçada, nenhum card dentro de card, nenhum número, depoimento ou logo inventado;
    - conteúdo real do nicho (nomes, valores, datas no idioma e na moeda do lançamento), nunca lorem ipsum;
-   - o estado principal da tela em cima e, abaixo, os outros estados dela (vazio, erro, carregando) em blocos
+   - o estado principal da tela em cima e, abaixo, os outros estados dela (carregando, vazio, erro) em blocos
      menores, cada um com o nome do estado;
    - a largura do público: `<meta name="capture" content="390x1400">` para tela que o público usa no celular,
      `1440x1600` para painel e landing no computador. Ajuste a altura ao conteúdo.
-2. Tire os prints de todas as telas:
+4. **Lint:** `node .claude/skills/hallmark/scripts/sloplint.mjs ideas/<slug>/screens/<rota>.html --scope app`
+   para as telas do painel e sem `--scope` para a landing. Corrija todo `FAIL`; um `REFLEX` se corrige ou se
+   justifica numa linha no `screens-review.md`.
+5. Tire os prints de todas as telas:
 
    ```bash
    node scripts/screens/capture.mjs ideas/<slug>/screens
@@ -111,9 +138,12 @@ telas ficam no idioma do primeiro mercado de lançamento (`product.defaultLocale
 
    O script grava `<rota>.png` ao lado de cada HTML com o Chrome, o Chromium, o Edge ou o Brave da máquina.
    Código 2 é máquina sem navegador (veja o modo board); print acima de 3 MiB pede uma altura menor.
-3. Abra cada PNG (Read) e confira se ficou como o HTML pretendia: texto cortado, fonte que não carregou ou bloco
-   fora do lugar é motivo para corrigir o HTML e tirar o print de novo.
-4. Ligue cada tela ao seu HTML no campo `design` do `kickoff.json` e rode o `--render` de novo.
+6. **Olhe os prints:** abra cada PNG com o Read (você vê a imagem) e confira se ficou como o HTML pretendia:
+   texto cortado, fonte que não carregou, bloco fora do lugar ou tela com cara de modelo genérico é motivo para
+   corrigir o HTML e tirar o print de novo.
+7. **Checagem final:** a checagem final da `anti-ui-slop` e a `web-design-guidelines` (acessibilidade, foco,
+   estados, contraste) sobre o HTML. O que não passa volta para o passo 3.
+8. Ligue cada tela ao seu HTML no campo `design` do `kickoff.json` e rode o `--render` de novo.
 
 ## Passo 5 — Conferir as telas
 
@@ -144,7 +174,9 @@ resumo: <uma ou duas frases, até 280 caracteres: o que a etapa concluiu e o nú
 
 | Tela | Arquivo | Print | Específico | Evidência | Estados | Conteúdo | Hierarquia | Limites | Resultado |
 
-Arquivo e Print são links relativos (`screens/<rota>.html`, `screens/<rota>.png`). Tela que reprova no gate é
+Arquivo e Print são links relativos (`screens/<rota>.html`, `screens/<rota>.png`). Abaixo da tabela, a seção
+"Design" diz, em uma linha por skill, o que cada uma decidiu: o tema, o contrato de estados, os `REFLEX`
+justificados e o que a checagem final mudou. Tela que reprova no gate é
 refeita na mesma rodada; só o que não tem conserto nesta etapa vira variante ou `kill`.
 ## Fora do MVP
 ```

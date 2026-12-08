@@ -69,7 +69,13 @@ ou mercado, refaça a checagem para ele e pergunte de novo (política, seção 5
 ## Passo 3 — Voz e aparência
 
 1. `founder-brand`: voz, promessa em uma linha e tagline, em cada idioma de lançamento e de expansão.
-2. `frontend-design` e `ui-ux-pro-max`: direção visual que combine com o nicho e a persona. Escolha cor
+2. **Tema da `hallmark`:** sorteie a direção visual com o passo 3 dela (`theme.mjs deal`, com o gênero que o
+   nicho pede e o pedido da ideia como `--prompt`, e `--log ideas/<slug>/.hallmark/log.json`). Escolha entre os
+   três temas o que combina com o nicho e a persona, e não repita o tema de outra ideia (seção "Aparência" dos
+   `ideas/*/brand.md`). O tema é o que tira a marca da cara padrão de IA; registre o nome e o slug dele no
+   `brand.md`. A `design-taste-frontend` entra para a voz e a copy: um sistema só, frases com voz própria, nada
+   de texto genérico.
+3. `frontend-design` e `ui-ux-pro-max`: direção visual dentro do tema, para o nicho e a persona. Escolha cor
    principal, cor de destaque, fonte (Google Fonts), raio e estilo. Confira o contraste das cores com o
    texto (WCAG AA).
 
@@ -101,7 +107,7 @@ Escolhido e por quê.
 ## Voz
 ## Promessa e tagline
 ## Aparência
-Cores (com contraste), fonte, raio, estilo e referências.
+Tema da hallmark (nome e slug), cores (com contraste), fonte, raio, estilo e referências.
 ## Perguntas em aberto
 ```
 
