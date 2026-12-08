@@ -19,10 +19,11 @@ ninguém no teclado**. Siga [`.claude/rules/board-mode.md`](../rules/board-mode.
 os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
-- Esta etapa **não pergunta**: o gate C é a aprovação da coluna, e o "sim" de quem decide é essa aprovação.
+- Esta etapa **não pergunta**: o gate C é a aprovação da coluna, e o "sim" de quem decide é essa aprovação. A
+  exceção é o `kill`, que vira a pergunta de decisão da seção 3 da política.
 - Termine com commit de `ideas/<slug>/decision.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
   `attach_artifact` do `decision.md` e `complete_stage`, com o veredito e a nota na primeira linha do
-  `summary`. `graduate` é `success`; `kill` é `outcome: discarded`, com o motivo na primeira linha.
+  `summary`. `graduate` é `success`; `kill` é a pergunta de decisão da seção 3 da política e `needs_input`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
