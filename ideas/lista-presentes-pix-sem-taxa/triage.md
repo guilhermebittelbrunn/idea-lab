@@ -1,6 +1,7 @@
 ---
 etapa: triage
-veredito: kill
+veredito: continue
+decisao: guilhermebittelbrunn arrastou o card depois do kill, em 2026-12-08 (seguir mesmo assim)
 nota: 22
 data: 2026-12-08
 motivo: Original e melhor variante (plano-completo) ficam em 22/35; receita de R$ 99 por casal e baixa manual do Pix travam Potencial de receita e Operação enxuta em 2.
@@ -9,7 +10,7 @@ motivo: Original e melhor variante (plano-completo) ficam em 22/35; receita de R
 # Triagem: lista de presentes de casamento com Pix direto, sem taxa
 
 ## Veredito
-Kill. A ideia original tem 22 de 35, abaixo do corte de 25, e nenhuma das quatro variantes passou (a melhor também tem 22). O problema é estrutural: o casal paga R$ 99 uma vez, e o fluxo depende de o casal conferir cada Pix no extrato.
+A triagem deu kill; o card foi levado adiante por decisão de guilhermebittelbrunn em 2026-12-08 (seguir mesmo assim), então vale `continue`. A análise abaixo não mudou: A ideia original tem 22 de 35, abaixo do corte de 25, e nenhuma das quatro variantes passou (a melhor também tem 22). O problema é estrutural: o casal paga R$ 99 uma vez, e o fluxo depende de o casal conferir cada Pix no extrato.
 
 ## Scorecard
 | Critério | Nota | Evidência |
