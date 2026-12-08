@@ -26,6 +26,12 @@ sync. O que muda aqui fica neste arquivo, não nelas:
 - **Escopos de commit:** `ideas` (dossiês e `PORTFOLIO.md`), `claude` (comandos, skills, regras,
   política), `scripts` (sync, kickoff e cliente do MiroFish), `tools` (`tools/mirofish/`), `kanban`
   (`.kanban/`). Ex.: `docs(ideas): add triage for <slug>`.
+- **`main` em toda etapa:** a [`board-mode.md`](.claude/rules/board-mode.md), que vem do kit do
+  agent-board, traz a base para a branch do card só no `/develop`, no `/review` e no `/test`. Aqui toda
+  etapa faz isso, logo depois do `git pull --ff-only`: `git fetch origin main` e `git merge --no-edit
+  origin/main`, com o mesmo tratamento de conflito da regra. É o que leva uma política nova às ideias que
+  já estão no board. O texto do comando é lido quando a sessão começa, então uma mudança no comando só vale
+  a partir da rodada seguinte.
 - **Agentes do core:** o `estrategista-produto` vem no sync só porque o `specAuthoring.agent` do
   `board.yml` precisa de um nome. O board mostra esse nome na linha do tempo do card, mas o runner não
   carrega o agente, e nenhum comando daqui o aciona: o `/idea` roda no loop principal. As regras dele
