@@ -11,10 +11,11 @@ as outras etapas não mexem aqui.
 
 | Ideia | Etapa | Nota | Veredito | Repositório | Lançamento |
 | --- | --- | --- | --- | --- | --- |
+| Leitor de Cláusulas (`a-ideia-e-criar-uma`) | market | 20 | `kill`: descartado na pessoa em Mercado, lucro baixo pelo risco e IA gratuita já faz; triage 20/35, painel rápido 1 de 20 | sem repositório | |
 | Cápsula do Tempo (`a-ideia-e-fazer-uma`) | triage | 20 | `kill`: nota 20/35, melhor variante 22/35; painel rápido 0 de 20 | sem repositório | |
 
 ## Resumo
 
 | Ideias | Graduadas | Mortas | Em andamento |
 | --- | --- | --- | --- |
-| 1 | 0 | 1 | 0 |
+| 2 | 0 | 2 | 0 |

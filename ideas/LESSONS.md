@@ -12,17 +12,17 @@ A contagem é de ideias com o padrão entre as lições abaixo.
 
 | Padrão | O que é | Ideias |
 | --- | --- | --- |
-| `substituto-gratis` | Um chatbot, uma planilha, o WhatsApp ou o plano grátis de um concorrente já resolve, e a ideia não mostra o que faz a mais | 1 |
+| `substituto-gratis` | Um chatbot, uma planilha, o WhatsApp ou o plano grátis de um concorrente já resolve, e a ideia não mostra o que faz a mais | 2 |
 | `so-preco` | A única diferença para o concorrente é cobrar menos | 0 |
-| `sem-canal` | Nenhum canal alcançável para os primeiros 100 clientes sem anúncio pago | 0 |
-| `ticket-baixo` | Receita por cliente no primeiro ano não paga a aquisição: compra única barata e sem motivo para voltar | 1 |
+| `sem-canal` | Nenhum canal alcançável para os primeiros 100 clientes sem anúncio pago | 1 |
+| `ticket-baixo` | Receita por cliente no primeiro ano não paga a aquisição: compra única barata e sem motivo para voltar | 2 |
 | `operacao-manual` | O fluxo depende de alguém conferir, aprovar, produzir ou vender à mão, do lado do app ou do cliente | 0 |
 | `area-regulada` | Uma regra de conselho profissional ou de lei proíbe o modelo, o canal ou a promessa | 0 |
 | `mvp-grande` | O fluxo principal passa de 3 semanas ou precisa de algo fora do core | 0 |
 | `sem-demanda` | Nenhum sinal de que alguém procura o problema | 0 |
 | `mercado-cheio` | Vários concorrentes estabelecidos fazem o mesmo, com avaliações boas | 0 |
-| `confianca` | O cliente paga hoje por algo que só entrega muito depois, ou entrega dado sensível a uma marca nova | 1 |
-| `copia-facil` | Qualquer concorrente com base instalada copia em semanas, e nada se acumula com o uso | 1 |
+| `confianca` | O cliente paga hoje por algo que só entrega muito depois, ou entrega dado sensível a uma marca nova | 2 |
+| `copia-facil` | Qualquer concorrente com base instalada copia em semanas, e nada se acumula com o uso | 2 |
 
 ## O que passou
 
@@ -33,6 +33,17 @@ _Nenhuma ainda._
 ## Lições
 
 Mais recente primeiro.
+
+### Leitor de Cláusulas (a-ideia-e-criar-uma)
+
+Análise de contrato por IA, cobrada por documento, perde para o chatbot grátis e não paga a aquisição.
+
+- **Etapa:** market (2026-12-08), descartado por quem criou o card depois de o triage reprovar.
+- **Padrões:** `substituto-gratis`, `ticket-baixo`, `confianca`, `copia-facil`, `sem-canal`.
+- **Por que falhou:** Potencial de receita 1 (cerca de R$ 25 a R$ 35 por cliente no primeiro ano, contrato assinado poucas vezes); Disposição a pagar 2 (o ChatGPT e o Claude fazem a leitura básica de graça e o dossiê só tinha hipótese do extra); Aquisição barata 2 (sem loop, e a primeira página de busca é de QuintoAndar e portais jurídicos). Nota 20/35. O painel deu 1 compra em 20, e 9 dos 20 passaram por desconfiança de mandar contrato com CPF a um site novo.
+- **Variantes testadas:** `freela-pj` (quem paga e como cobra, assinatura para freelancer e MEI): 22/35, Disposição a pagar e Aquisição em 2 e retenção sem evidência. `locacao-prazos` (o que soma, calendário de prazos do aluguel): 20/35, receita de R$ 35 por contrato, o mesmo teto. `pequeno-locador-b2b` (quem paga e onde vende, revisão do modelo de contrato do locador e do corretor): 20/35 e reprovada no gate A, porque o relatório a terceiros chega perto de consultoria jurídica privativa.
+- **O que teria mudado o resultado:** pré-venda com preço real mostrando retenção de mais de 4 meses numa assinatura, ou um teste cego com contratos reais em que o relatório vença o chatbot geral para um único tipo de contrato.
+- **Para a próxima ideia:** se o ChatGPT ou o Claude faz o núcleo do produto de graça com um texto colado, o preço por uso fica preso ao que as pessoas pagam por um favor, e quem compra uma vez por ano não paga a aquisição. Procure o evento que se repete (assinatura com motivo para renovar) ou o dado e o trabalho que o chatbot não tem, antes de escrever o rascunho.
 
 ### Cápsula do Tempo (a-ideia-e-fazer-uma)
 
