@@ -56,10 +56,12 @@ fica neste arquivo:
   Graduação commita `ideas/PORTFOLIO.md` e `ideas/LESSONS.md`; o fork é outro repositório, com a PR dele.
 - **PR:** quem abre a PR é o board, na coluna Graduação (onde a regra diz "Aguardando PR"). No
   `/resolve-conflicts`, "o comando principal da etapa" é o `/graduate`, não o `/observe`.
-- **Ideia reprovada:** o veredito `kill` encerra a etapa com `complete_stage` e `outcome: discarded`, com o
-  motivo na primeira linha do `summary` (até 300 caracteres). O `.kanban/board.yml` liga o descarte pelo agente
-  e manda o card para a Graduação antes de Descartados (`discard.via: graduate`): o `/graduate` registra a lição e
-  o portfólio, e a PR leva tudo para a `main`. `pivot` continua `success`.
+- **Ideia reprovada:** o veredito `kill` vira a pergunta "Descartar, seguir mesmo assim ou seguir com a
+  variante" (`ask` e `needs_input`), e o card espera na coluna da etapa. Com a resposta, a etapa aplica a decisão
+  sem refazer a análise (política, seção 3). "Descartar" encerra com `outcome: discarded`, com o motivo na
+  primeira linha do `summary` (até 300 caracteres): o `.kanban/board.yml` manda o card para a Graduação antes de
+  Descartados (`discard.via: graduate`), o `/graduate` registra a lição e o portfólio, e a PR leva tudo para a
+  `main`. Num ciclo, descarta direto e registra a decisão em "Para revisar". `pivot` continua `success`.
 
 ## Fluxo
 
