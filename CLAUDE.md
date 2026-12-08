@@ -59,7 +59,9 @@ trabalho.
 | `.kanban/setup.sh` | Setup do ambiente de nuvem: só confere Node, Python e `gh` |
 | `.claude/commands/` | Os nove comandos e o `/resolve-conflicts` do kit |
 | `.claude/skills/` | Skills copiadas do core: `founder-*`, pesquisa, SEO, copy, design, `brainstorming`, `caveman` |
-| `scripts/sync-skills.mjs` | Traz skills, o agente, as regras e o `scripts/kickoff/` do core |
+| `.claude/core-stack.md` | O que o core já entrega, o que se constrói e o que fica fora; base da nota de Tamanho do MVP |
+| `core/` | Cópia de `ARCHITECTURE.md`, `DESIGN.md` e `PAYMENTS.md` do core, com o commit em `core/COMMIT`; não edite, rode o sync |
+| `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
 | `scripts/mirofish/simulate.mjs` | Cliente do MiroFish: manda o dossiê, roda a simulação e baixa o relatório |
 | `tools/mirofish/` | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` (MiroFish + Neo4j) e `.env.example`; o código do fork fica em `src/`, fora do git |
