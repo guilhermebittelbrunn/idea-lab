@@ -130,21 +130,28 @@ resumo:
 
 **📊 Scorecard**
 
-Cinco critérios de 1 a 5. A ideia passa com **18 de 25** ou mais, sem nenhum critério em 1. Nota sem
-evidência (URL com data, número do painel ou arquivo do dossiê) vale 1.
+Sete critérios de 1 a 5. A ideia passa com **25 de 35** ou mais, sem nenhum critério em 1. Nota sem
+evidência (URL com data, número do painel ou arquivo do dossiê) vale 1. Sinais indiretos com fonte valem
+até 3, e o Tamanho do MVP sai da conta da [`core-stack.md`](.claude/core-stack.md).
 
 - Demanda
 - Disposição a pagar
 - Aquisição barata
 - Tamanho do MVP
 - Encaixe no portfólio
+- Potencial de receita
+- Operação enxuta
+
+Antes de reprovar, a etapa testa variantes (outro comprador, mercado, cobrança ou produto em volta) e grava
+o `variants.md`. Uma variante que passa vira `pivot`.
 
 </td><td valign="top" width="50%">
 
 **🚦 Gates**
 
-- **A · Triagem:** o conselho não vota "pass", alguém já cobra pelo problema ou há demanda de busca, e o MVP
-  cabe no core em até 3 semanas.
+- **A · Triagem:** a maioria do conselho não vota "pass", alguém já cobra pelo problema ou há demanda de
+  busca, o MVP cabe no core em até 3 semanas, e numa área regulada o modelo, o canal e a promessa são
+  permitidos.
 - **B · Telas:** até 8 telas, cada uma aprovada no gate de design do core.
 - **C · Decisão:** o plano não sai "Incomplete", a margem por venda é positiva e a nota passa do corte.
 
@@ -161,14 +168,16 @@ idea-lab/
 ├─ .kanban/board.yml          colunas, comandos e gates do board
 ├─ .claude/
 │  ├─ commands/               /idea /triage /market /monetize /seo /brand /screens /decide /graduate
-│  ├─ idea-policy.md          scorecard, gates, veredito
+│  ├─ idea-policy.md          scorecard, gates, veredito, variantes, área regulada
+│  ├─ core-stack.md           o que o core entrega; base do Tamanho do MVP
 │  ├─ rules/                  board-mode, commits, comentários, escrita
 │  ├─ agents/                 copiado do core
 │  └─ skills/                 copiadas do core
 ├─ scripts/
-│  ├─ sync-skills.mjs         traz skills, regras e o gerador do kickoff do core
+│  ├─ sync-skills.mjs         traz skills, regras, o gerador do kickoff e os docs do core
 │  ├─ kickoff/                gerador do kickoff.json
 │  └─ mirofish/simulate.mjs   cliente do MiroFish usado pelo /simulate
+├─ core/docs/                 cópia de ARCHITECTURE, DESIGN e PAYMENTS do core (commit em core/COMMIT)
 ├─ tools/mirofish/            setup.sh, docker-compose.yml e .env.example do MiroFish-Offline
 └─ ideas/
    ├─ PORTFOLIO.md            índice de todas as ideias
@@ -180,7 +189,7 @@ idea-lab/
 
 ```
 ideas/<slug>/
-├─ idea.md  triage.md  market.md  pricing.md  seo.md  brand.md  simulation.md  decision.md
+├─ idea.md  variants.md  triage.md  market.md  pricing.md  seo.md  brand.md  simulation.md  decision.md
 ├─ kickoff.json  SCREENS.md  DESIGN-PROMPT.md  screens-review.md
 ├─ screens/      telas exportadas do Claude Design
 ├─ simulation/   pergunta, relatório e ids da simulação do MiroFish

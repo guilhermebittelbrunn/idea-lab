@@ -5,7 +5,7 @@ as outras etapas não mexem aqui.
 
 - **Etapa:** a última que rodou (`idea`, `triage`, `market`, `monetize`, `seo`, `brand`, `screens`,
   `decide`, `graduate`).
-- **Nota:** a do scorecard mais recente, de 0 a 25 (corte em 18, nenhum critério com 1).
+- **Nota:** a do scorecard mais recente, de 0 a 35 (corte em 25, nenhum critério com 1).
 - **Veredito:** `continue`, `kill` (com o motivo) ou `graduate`.
 - **Lançamento:** data em que o app foi ao ar. A regra dos 90 dias conta a partir dela.
 
