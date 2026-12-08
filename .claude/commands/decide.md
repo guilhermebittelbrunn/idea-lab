@@ -19,10 +19,11 @@ ninguém no teclado**. Siga [`.claude/rules/board-mode.md`](../rules/board-mode.
 os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
-- Esta etapa **não pergunta**: o gate C é a aprovação da coluna, e o "sim" de quem decide é essa aprovação.
+- Esta etapa **não pergunta**: o gate C é a aprovação da coluna, e o "sim" de quem decide é essa aprovação. A
+  exceção é o `kill`, que vira a pergunta de decisão da seção 3 da política.
 - Termine com commit de `ideas/<slug>/decision.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
-  `attach_artifact` do `decision.md` e `complete_stage(success)`, com o veredito e a nota na primeira linha
-  do `summary`. `kill` também é `success`.
+  `attach_artifact` do `decision.md` e `complete_stage`, com o veredito e a nota na primeira linha do
+  `summary`. `graduate` é `success`; `kill` é a pergunta de decisão da seção 3 da política e `needs_input`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
@@ -30,9 +31,12 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 1. Slug = primeiro argumento. Leia o dossiê inteiro em `ideas/<slug>/`, inclusive `founder/`,
    `kickoff.json`, `screens-review.md` e o `simulation.md`, quando houver.
-2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
-   (política, seção 3).
+2. Leia o veredito mais recente (política, seção 3). Se for `kill` e uma pessoa disparou esta etapa
+   (`run.trigger` `drag` ou `approve` no `get_card`, ou a etapa rodada à mão fora do board), é "Seguir mesmo
+   assim": troque o veredito como manda a seção 3 da política, commite a troca e faça o trabalho desta etapa.
+   Com `kill` e o board avançando sozinho (`transition`), não faça nada: termine com o resumo "ideia
+   descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md` (política, seção
+   3).
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
 inclusive nos argumentos do `compile.py`.
@@ -59,8 +63,8 @@ Confira os itens do gate C que dependem de você:
 - [ ] margem por venda positiva com a infra do portfólio (Vercel Pro incluída);
 - [ ] nota acima do corte e nenhum critério com 1.
 
-Tudo marcado: veredito `graduate`. Qualquer item falho: `kill`, com o motivo. O quarto item do gate, o
-"sim" de quem decide, é a aprovação desta coluna; você não o marca.
+Tudo marcado: veredito `graduate`. Qualquer item falho: `kill`, com o motivo e o `lesson.md` (política, seção
+9). O quarto item do gate, o "sim" de quem decide, é a aprovação desta coluna; você não o marca.
 
 ## Passo 4 — Escrever `ideas/<slug>/decision.md`
 
