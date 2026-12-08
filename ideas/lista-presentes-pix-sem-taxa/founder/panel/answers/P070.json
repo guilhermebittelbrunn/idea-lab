@@ -1,0 +1,13 @@
+{
+  "id": "P070",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Eu já comparo a taxa de cada site de casamento na planilha, e essa não cobra por presente. Pagar R$ 99 uma vez e receber o dinheiro direto na minha conta faz sentido para quem vai casar em 12 meses, mas só se a conta fechar sem surpresa.",
+  "objection": "Meus convidados mais velhos não usam Pix, e eu não quero ficar cobrando parente por mensagem.",
+  "would_change_my_mind": "Se eu visse que quem não usa Pix consegue pagar de outro jeito, como cartão ou dinheiro anotado no painel.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 250
+}

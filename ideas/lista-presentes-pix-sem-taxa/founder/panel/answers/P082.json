@@ -1,0 +1,13 @@
+{
+  "id": "P082",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já tenho o Quero de Casamento ou o iCasei no plano grátis para montar a lista, e a ideia de pagar R$ 99 para fazer o mesmo só me faz perguntar o que o grátis cobra de taxa. Se eu não sei a conta, não pago.",
+  "objection": "Se o plano grátis já monta a lista, o que eu ganho pagando? Não está claro quanto o grátis cobra de taxa por presente, e sem essa comparação na minha planilha não fecha.",
+  "would_change_my_mind": "Uma tabela mostrando, lado a lado, a taxa total que eu pago no grátis e a que eu pagaria aqui, com a conta feita em reais.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 80
+}

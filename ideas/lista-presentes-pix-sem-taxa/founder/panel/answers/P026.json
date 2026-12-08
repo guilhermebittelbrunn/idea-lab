@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "A gente vai casar e não quer ficar cobrando presente de cada convidado nem pedindo conta de Pix pelo WhatsApp. Se tem site, lista e RSVP num lugar só, pago os R$ 99 sem pensar muito, desde que eu veja o site montado antes.",
+  "objection": "Meus convidados mais velhos não usam Pix. Minha tia vai querer dar um cheque ou mandar dinheiro na mão, e aí a lista vira só enfeite.",
+  "would_change_my_mind": "Ver que os convidados conseguem pagar sem Pix, por exemplo com cartão ou boleto, ou um exemplo real de casal com a mesma quantidade de convidados mais velhos que recebeu.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

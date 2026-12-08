@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia de receber o presente direto no Pix sem taxa me agrada, mas é uma empresa que eu não conheço, e eu teria que pagar R$ 99 para publicar antes de saber se os convidados vão usar. Prefiro uma plataforma conhecida que já tenha fornecedores e gente que use.",
+  "objection": "Quem garante que o Pix chega na minha conta e que o painel reflete o que realmente entrou? Marcar cada Pix como recebido, conferindo no banco, parece trabalho manual e sem respaldo de ninguém.",
+  "would_change_my_mind": "Ver casais reais que já receberam os presentes por essa plataforma, ou uma garantia de devolução se nenhum convidado pagar.",
+  "price_too_cheap": 10,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 80
+}

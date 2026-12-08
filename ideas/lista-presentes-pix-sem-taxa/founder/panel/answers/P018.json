@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu quero o que não cobra nada na entrada. Pagar R$ 99 antes de ver um convidado usar a lista é dinheiro saindo sem garantia de retorno, e a planilha da gente já faz o trabalho de organizar os gastos.",
+  "objection": "Meus convidados mais velhos não usam Pix, então metade da lista ficaria sem uso e eu teria pago para ter um site.",
+  "would_change_my_mind": "Ter um plano grátis que liste os presentes e receba Pix sem cobrança na entrada, ou pagar só depois de ver os primeiros convidados usando.",
+  "price_too_cheap": 5,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

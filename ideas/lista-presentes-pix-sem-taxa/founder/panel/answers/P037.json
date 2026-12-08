@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já resolvo com a chave Pix no convite ou no grupo do WhatsApp, de graça. Um site de R$ 99 para receber o mesmo dinheiro só faria sentido se eu precisasse de uma lista de presentes, e não preciso: quero dinheiro.",
+  "objection": "Tenho que conferir o Pix no extrato e marcar um por um. Pelo que está escrito, o trabalho de conciliar continua meu, e isso me incomoda mais do que pagar os R$ 99.",
+  "would_change_my_mind": "Se a marcação de Pix recebido fosse automática e eu não precisasse conferir no banco um por um",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 199
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu pagaria R$ 99 por um site que nunca vi funcionando, de uma empresa que não conheço, e ainda teria que mandar a gente para a chave Pix dela. Antes de pagar, quero ver avaliações de casais reais e saber quem está por trás.",
+  "objection": "Não sei quem é a empresa nem se o dinheiro dos convidados cai mesmo na minha conta. Se o site sumir depois do casamento, perdo os presentes e o dinheiro dos R$ 99.",
+  "would_change_my_mind": "Ver avaliações independentes de casais que usaram, com CNPJ visível e um exemplo de site publicado antes de pagar.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 60,
+  "price_too_expensive": 90
+}

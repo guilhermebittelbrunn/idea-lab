@@ -1,0 +1,13 @@
+{
+  "id": "P074",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho um jeito que funciona: a chave Pix no convite e no grupo do WhatsApp. Pagar R$ 99 por um site para fazer o mesmo, antes de saber se os convidados vão usar, não me convence.",
+  "objection": "R$ 99 antes de saber se os convidados vão usar. Se ninguém der presente pelo site, o dinheiro está perdido.",
+  "would_change_my_mind": "Ver um exemplo de casamento real com convidados já pagando pelo site, e poder testar o painel de graça antes de pagar.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 60,
+  "price_too_expensive": 99
+}

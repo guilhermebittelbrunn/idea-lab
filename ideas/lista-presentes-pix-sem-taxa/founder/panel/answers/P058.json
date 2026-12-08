@@ -1,0 +1,13 @@
+{
+  "id": "P058",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Se a taxa de verdade for zero e o dinheiro cair direto na minha conta, pago os R$ 99 na hora, porque hoje a gente perde uns 10% com as taxas dos sites de casamento. Só pago depois de ver o site pronto.",
+  "objection": "Conferir Pix por Pix no extrato e marcar um por um vai dar trabalho, e não confio que o site não some com algum presente se eu não conseguir exportar o relatório.",
+  "would_change_my_mind": "Ver um painel que mostre o Pix chegando na minha conta com data e valor, e poder exportar a lista de quem deu o quê para a planilha.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 249
+}

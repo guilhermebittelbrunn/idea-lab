@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A gente já tem o site grátis do Quero de Casamento e não pagaria R$ 99 só para publicar a lista. O grátis resolve o que a gente precisa, e cobrar na entrada me faz desconfiar do resto.",
+  "objection": "Por que pagar antes de publicar se o grátis faz quase a mesma coisa? E se os convidados pagarem e o dinheiro não aparecer direito na conta?",
+  "would_change_my_mind": "Se o plano grátis deixasse de existir ou se o site grátis cobrasse taxa por presente e a gente visse que aqui não cobra nada além do valor fixo.",
+  "price_too_cheap": 3,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

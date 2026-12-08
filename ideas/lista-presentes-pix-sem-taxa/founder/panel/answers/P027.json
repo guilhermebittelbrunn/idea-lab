@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Quero o grátis. Pagar R$ 99 antes de publicar já me faz desistir, e ainda ter que conferir cada Pix no extrato e marcar um por um é trabalho que eu não quero ter no meio do casamento.",
+  "objection": "Tenho que pagar antes de saber se vai funcionar para os convidados e se o Pix cai certinho na conta.",
+  "would_change_my_mind": "Se publicar fosse grátis e eu só pagasse quando já estivesse recebendo, sem ter que marcar cada Pix na mão.",
+  "price_too_cheap": 0,
+  "price_cheap": 20,
+  "price_expensive": 50,
+  "price_too_expensive": 80
+}

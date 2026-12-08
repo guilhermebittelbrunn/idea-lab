@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "A gente já compara taxa de cada site na planilha, e cobrar R$ 99 uma vez sem taxa por presente é mais previsível do que um percentual sobre tudo que entrar. Como dá para montar e ver o site antes de pagar, eu aceito pagar.",
+  "objection": "Se os convidados não pagarem pelo site, o R$ 99 foi pra nada. Quero ver que outros casais receberam presente por ali de verdade antes de confiar.",
+  "would_change_my_mind": "Ver um casal real com lista publicada e presentes já pagos por Pix, com o painel mostrando as cotas recebidas.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 300
+}

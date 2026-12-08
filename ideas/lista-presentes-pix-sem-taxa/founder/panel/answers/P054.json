@@ -1,0 +1,13 @@
+{
+  "id": "P054",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "A gente já tem a planilha de convidados e de gastos, e isso juntaria site, convite, RSVP e lista de presentes num lugar só. Pagar R$ 99 uma vez para ter isso parece barato, desde que o site fique bom quando eu montar.",
+  "objection": "Não conheço essa plataforma e vou estar entregando o endereço, a data e a lista de presentes para um site novo. Além disso, ter que conferir cada Pix no extrato e marcar um por um vai dar trabalho.",
+  "would_change_my_mind": "Ver exemplos reais de casais que usaram, com o painel funcionando e o dinheiro caindo direto na conta deles, e saber que dá para exportar a lista de quem pagou.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

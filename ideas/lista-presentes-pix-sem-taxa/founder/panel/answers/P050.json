@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço essa empresa e não vou passar a chave Pix do casal para um site novo sem ver avaliação de outro casal que já recebeu por ele. Além disso, R$ 99 para testar é dinheiro que a gente não tem sobrando no mês do casamento.",
+  "objection": "Quem garante que o dinheiro dos convidados chega na nossa conta e que essa empresa não some depois que a gente pagar?",
+  "would_change_my_mind": "Ver avaliações de casais que já receberam Pix pela plataforma e confirmar que a empresa tem nome e CNPJ verificáveis.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 80,
+  "price_too_expensive": 120
+}

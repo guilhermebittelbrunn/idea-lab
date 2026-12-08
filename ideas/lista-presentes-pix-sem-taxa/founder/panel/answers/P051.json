@@ -1,0 +1,13 @@
+{
+  "id": "P051",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A conta de taxa faz sentido, mas eu nunca vi essa marca e não vou pagar R$ 99 para um site que não conheço, com o dinheiro dos convidados caindo direto na minha conta sem intermediário. Antes eu testaria uma lista grátis e compararia com as que já existem.",
+  "objection": "Não conheço a marca e não vi nenhum casal usando; se der problema com os Pix, eu não tenho a quem reclamar.",
+  "would_change_my_mind": "Ver casais reais usando, com avaliações de quem já recebeu, e poder montar e testar o site antes de pagar, como o texto promete.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 90,
+  "price_too_expensive": 150
+}

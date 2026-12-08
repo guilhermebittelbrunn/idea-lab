@@ -1,0 +1,13 @@
+{
+  "id": "P069",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já tenho opção grátis, o plano básico do iCasei, e eu quero o grátis. Pagar R$ 99 antes de ver um convidado pagar qualquer coisa não faz sentido pra mim.",
+  "objection": "Por que pagar R$ 99 se o iCasei já deixa montar a lista de graça? Se eles cobram taxa depois, eu também não sei quanto seria.",
+  "would_change_my_mind": "Um plano grátis que aceite Pix sem taxa por presente, ou o pagamento só depois que os convidados já tiverem dado presentes.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 60
+}

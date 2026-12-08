@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu faço a conta antes de qualquer coisa. Sem taxa por presente é bom, mas R$ 99 fixos só compensam se a gente receber muitos presentes; com uma lista de 30 ou 40 itens, uma plataforma que cobra 5% por presente sairia mais barato. Não consigo ver o ganho sem números concretos.",
+  "objection": "Não sei se o R$ 99 vale a pena para o tamanho da nossa lista, e não tenho como comparar com o que os outros sites cobram sem fazer a planilha eu mesma.",
+  "would_change_my_mind": "Uma simulação com o valor real da nossa lista mostrando que economizamos mais do que os R$ 99 em relação a uma plataforma com taxa por presente.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 119,
+  "price_too_expensive": 150
+}

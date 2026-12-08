@@ -1,0 +1,13 @@
+{
+  "id": "P091",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Não pago R$ 99 para testar um site de casamento antes de saber se os convidados vão usar. Já tenho a planilha de convidados e de gastos, e ela custa zero.",
+  "objection": "Vou pagar R$ 99 e depois descobrir que meus convidados não usam o Pix, ou que dão pouco presente. Aí o dinheiro já foi.",
+  "would_change_my_mind": "Ver a lista publicada e os convidados pagando antes de desembolsar; ou ficar grátis até o primeiro presente chegar.",
+  "price_too_cheap": 10,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 90
+}

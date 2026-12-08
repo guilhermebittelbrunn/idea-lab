@@ -1,0 +1,13 @@
+{
+  "id": "P062",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Pagar R$ 99 por um site se já existe o Quero de Casamento de graça não faz sentido para mim. Eu só passo a chave Pix no convite ou no grupo do WhatsApp e resolve o presente.",
+  "objection": "Não vejo o que este site me dá que o grátis e a chave Pix no grupo não dão. Pelo que está escrito, o dinheiro ainda cai direto na minha conta, então a taxa zero é o que eu já tenho.",
+  "would_change_my_mind": "Se o grátis não tivesse lista de presentes e eu precisasse controlar quem pagou o quê de qualquer jeito, eu talvez pagasse.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 80
+}

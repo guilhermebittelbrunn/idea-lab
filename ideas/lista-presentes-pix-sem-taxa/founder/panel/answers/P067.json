@@ -1,0 +1,13 @@
+{
+  "id": "P067",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "A gente já comparou a taxa de vários sites e cada um come uma parte do que os convidados dão. Se o Pix vai direto para a minha conta e sem taxa por presente, R$ 99 uma vez é uma conta que eu consigo fazer na planilha e fecha. Eu compraria.",
+  "objection": "Meus convidados mais velhos não usam Pix. Se metade da família não consegue pagar pelo site, eu perco presente e fico com a lista cheia de coisa que ninguém comprou.",
+  "would_change_my_mind": "Ver que convidados mais velhos conseguem pagar sem ajuda, por QR Code ou copia e cola, ou ter outra forma de pagar que não exija Pix.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

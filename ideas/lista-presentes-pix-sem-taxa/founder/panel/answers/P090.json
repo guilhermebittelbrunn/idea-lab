@@ -1,0 +1,13 @@
+{
+  "id": "P090",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu quero tudo numa plataforma que eu já conheço, com fornecedores e convite junto. Isso aqui é um site de presentes em Pix de uma marca que eu nunca ouvi falar, e ainda tenho que marcar cada Pix no painel conferindo no banco. Para um casamento grande, isso me parece mais trabalho do que resolve.",
+  "objection": "Não tem fornecedores nem convite, então eu ainda vou precisar de outro lugar para o resto do casamento. E não sei se a empresa vai estar aí daqui a um ano.",
+  "would_change_my_mind": "Se a mesma plataforma tivesse fornecedores e convite junto, e eu conhecesse a marca ou alguém que já tenha usado.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P080",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Pago R$ 99 de uma vez só se a conta fechar: com a nossa lista pequena, os outros sites cobrariam menos que isso no total. Sem ver essa conta feita, não me parece vantagem.",
+  "objection": "Se a lista de presentes é pequena, eu pago um valor fixo e não ganho nada em relação aos outros. Ainda não sei se os convidados vão de fato usar o Pix pelo site.",
+  "would_change_my_mind": "Uma comparação mostrando que, com a minha quantidade de convidados, sai mais barato do que as alternativas que a assessora indica.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

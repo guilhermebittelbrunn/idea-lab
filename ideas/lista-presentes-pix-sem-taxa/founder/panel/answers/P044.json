@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já resolvo com a chave Pix no convite e no grupo do WhatsApp, e funciona. Pagar R$ 99 para montar um site antes de saber se os convidados vão usar me parece aposta, não economia.",
+  "objection": "Meus convidados vão mesmo abrir um site e pagar pelo QR Code? A maioria da família só manda Pix direto, e eu não quero pagar R$ 99 para descobrir isso depois.",
+  "would_change_my_mind": "Ver outros casais com convidados reais pagando pelo site, ou um teste grátis com a minha lista antes de pagar.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 150
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P089",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Sem taxa por presente e R$ 99 uma vez é conta que fecha na planilha: com umas 30 cotas já sai mais barato que a taxa dos outros sites. Se o site estiver pronto e eu vir o painel funcionando antes de pagar, eu pago.",
+  "objection": "Se o dinheiro vai direto para a minha conta e o site não guarda nada, o que acontece se alguém disser que pagou e não pagou? Não tenho como provar nada para ninguém além de conferir no banco.",
+  "would_change_my_mind": "Ver um exemplo real de site publicado e um comparativo de quanto eu pagaria em taxa nos concorrentes com 30 e 60 presentes.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

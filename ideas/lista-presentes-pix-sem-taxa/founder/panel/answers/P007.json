@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu consigo fazer isso de graça: é só mandar minha chave Pix no convite do casamento. Pagar R$ 99 para ter um site só para isso não me convence, ainda mais porque eu ainda ia ter que conferir cada Pix no extrato e marcar um por um.",
+  "objection": "Por que pagar se a minha chave Pix já resolve? E o trabalho de conferir e marcar cada presente vai cair em mim de novo.",
+  "would_change_my_mind": "Se a cerimonialista do meu buffet indicasse e já viesse com confirmação automática dos Pix, sem eu ter que marcar nada na mão.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 120,
+  "price_too_expensive": 180
+}

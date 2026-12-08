@@ -1,0 +1,13 @@
+{
+  "id": "P081",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Ja fiz a conta das taxas de cada site de casamento e a maioria cobra percentual por presente. Pagar R$ 99 uma vez e nao perder nada em cada Pix me parece a conta que faz sentido, desde que o site fique bonito e funcione.",
+  "objection": "Meus convidados mais velhos nao usam Pix. Vou ter que mandar o QR Code pelo WhatsApp e explicar para tia e avo, e nao sei se vai dar certo.",
+  "would_change_my_mind": "Ver um exemplo real de site pronto e saber que tem opcao para quem nao consegue pagar por Pix, tipo um numero de conta para transferencia.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

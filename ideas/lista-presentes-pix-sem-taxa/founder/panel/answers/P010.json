@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Site novo de lista de presentes com chave Pix de uma empresa que eu nunca ouvi falar? Não passo a chave para isso sem antes procurar avaliação e ver quem está por trás. Também não quero ficar conferindo Pix um por um no extrato.",
+  "objection": "Não sei quem é a empresa, não tem avaliação que eu possa ler, e o dinheiro dos convidados ficaria na conta de um site que eu não conheço.",
+  "would_change_my_mind": "Ver avaliações de casais que já usaram de verdade, com CNPJ e atendimento identificados, e poder testar o site antes de pagar.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

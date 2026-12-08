@@ -1,0 +1,13 @@
+{
+  "id": "P084",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não passo a chave Pix para um site que nunca ouvi falar. Antes de pagar R$ 99, quero ver gente real que já recebeu presente por ali, e não tenho como checar isso pela página.",
+  "objection": "Não sei quem está por trás do site. Se o dinheiro dos convidados não cair certo, quem eu aciono? E meus convidados mais velhos não usam Pix, então metade não vai conseguir pagar.",
+  "would_change_my_mind": "Ver avaliações de casais que já receberam o dinheiro por essa lista, com empresa identificada e um jeito fácil de reclamar se faltar valor.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 120
+}

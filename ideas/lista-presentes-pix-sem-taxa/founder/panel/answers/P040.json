@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já tenho o Quero de Casamento e o plano básico do iCasei, que são de graça. Não conheço esse site, e não vou pagar R$ 99 para um lugar que nunca ouvi falar só para mostrar a lista para a família.",
+  "objection": "Não sei quem está por trás do site. Se eu passar a chave Pix para essa empresa e o dinheiro dos convidados cair em algum lugar estranho, eu não tenho como reclamar. Quero ver avaliação de casal que já recebeu os presentes.",
+  "would_change_my_mind": "Ver casais reais, com nome e data de casamento, dizendo que receberam o dinheiro na conta deles sem problema, e uma empresa identificada com CNPJ e atendimento.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 120,
+  "price_too_expensive": 180
+}

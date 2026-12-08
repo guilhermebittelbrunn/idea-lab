@@ -1,0 +1,13 @@
+{
+  "id": "P071",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já tenho a planilha e o plano básico do iCasei é grátis. Pagar R$ 99 por um site só para usar a lista em Pix me parece dinheiro que eu não preciso gastar agora, a não ser que o grátis tenha uma limitação que me obrigue a pagar.",
+  "objection": "Se o plano grátis já aceita presente em Pix, eu não vejo o que os R$ 99 compram além de um site mais bonito. Também não sei se a plataforma existe há tempo suficiente para eu confiar que o dinheiro cai certo.",
+  "would_change_my_mind": "Ver que o plano grátis cobra taxa por presente ou não deixa receber em Pix direto, e que os R$ 99 eliminam essa taxa de forma comprovada.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 119,
+  "price_too_expensive": 179
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P083",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "A gente já tá montando a planilha de convidados e de gastos, e cada presente em dinheiro que cai direto na conta ajuda a pagar o casamento. Pagar R$ 99 uma vez e não ter taxa por presente faz sentido comparado ao que a lista de loja cobra.",
+  "objection": "Meus convidados mais velhos não usam Pix. Se metade da família não consegue pagar pelo QR Code, a lista vira uma coisa que só metade dos convidados usa, e eu ainda teria que cobrar os outros por fora.",
+  "would_change_my_mind": "Se a cerimonialista do buffet indicar outra forma de pagamento para quem não usa Pix, ou se o site aceitasse depósito e transferência comum junto com o Pix.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

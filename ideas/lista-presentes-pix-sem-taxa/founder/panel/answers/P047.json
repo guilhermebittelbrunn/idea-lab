@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não passo a chave Pix para um site que nunca ouvi falar. Antes de pagar R$ 99 para publicar, quero ver quem já usou e o que os convidados acharam, e aqui não tem nenhuma avaliação.",
+  "objection": "Não conheço a empresa, não sei quem está por trás e o dinheiro dos convidados vai direto para a conta, então qualquer problema cai em cima de nós dois.",
+  "would_change_my_mind": "Ver avaliações de casais que já casaram e receberam o dinheiro por esse site, ou uma marca que eu já conheça.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 250
+}

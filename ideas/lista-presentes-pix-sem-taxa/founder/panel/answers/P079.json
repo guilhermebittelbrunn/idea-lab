@@ -1,0 +1,13 @@
+{
+  "id": "P079",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já resolvo isso de graça: boto a chave Pix no convite e no grupo do WhatsApp e pronto. Pagar R$ 99 para fazer um site que eu mesma monto não me convence, ainda mais sem saber se os convidados vão usar.",
+  "objection": "Pagar R$ 99 antes de saber se os convidados vão usar a lista. Se ninguém pagar pelo site, o dinheiro fica perdido.",
+  "would_change_my_mind": "Ver que convidados de verdade pagaram pelo Pix na lista de teste, sem eu gastar nada antes.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

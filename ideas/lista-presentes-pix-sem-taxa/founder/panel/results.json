@@ -1,0 +1,261 @@
+{
+ "business": "Site de casamento com lista de presentes em Pix direto, sem taxa (R$ 99, pagamento único)",
+ "seed": 225481,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 19,
+ "passes": 81,
+ "buy_rate": 0.19,
+ "by_segment": [
+  [
+   "Casal de renda alta, casamento grande",
+   20,
+   0.25
+  ],
+  [
+   "Casal de renda média, casamento de porte médio",
+   45,
+   0.17777777777777778
+  ],
+  [
+   "Casal de renda média-baixa, casamento enxuto",
+   35,
+   0.17142857142857143
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Planilha e pesquisa",
+   20,
+   0.5
+  ],
+  [
+   "Segue a assessora",
+   15,
+   0.26666666666666666
+  ],
+  [
+   "Quer tudo num lugar só",
+   15,
+   0.26666666666666666
+  ],
+  [
+   "Resolve no Pix do convite",
+   20,
+   0.05
+  ],
+  [
+   "Desconfia de site novo",
+   15,
+   0.0
+  ],
+  [
+   "Quer o grátis",
+   15,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$12,000 and up",
+   40,
+   0.25
+  ],
+  [
+   "under $7,000",
+   31,
+   0.1935483870967742
+  ],
+  [
+   "$7,000 to $12,000",
+   29,
+   0.10344827586206896
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   35,
+   [
+    "Não conheço essa marca e nunca vi um casal usando. Pedir para a família entrar num site que eu não conheço, para dar Pix, é um risco que eu não quero assumir por R$ 99.",
+    "Não conheço essa marca e nunca vi um casal usando. Pago R$ 99 para confiar que o dinheiro dos convidados vai chegar até nós, e ainda tenho que conferir cada Pix no meu banco. Para quem faz a conta em reais, uma chave Pix e uma planilha resolvem de graça."
+   ],
+   [
+    "P003",
+    "P006"
+   ]
+  ],
+  [
+   "price",
+   29,
+   [
+    "R$ 99 só se paga se a lista for grande. A minha é pequena, e não sei se a economia de taxa compensa o valor. Antes de pagar, quero entender quanto eu realmente economizo.",
+    "Eu faço a conta antes de qualquer coisa. Sem taxa por presente é bom, mas R$ 99 fixos só compensam se a gente receber muitos presentes; com uma lista de 30 ou 40 itens, uma plataforma que cobra 5% por presente sairia mais barato. Não consigo ver o ganho sem números concretos."
+   ],
+   [
+    "P004",
+    "P012"
+   ]
+  ],
+  [
+   "habit",
+   11,
+   [
+    "A gente já resolve isso com a chave Pix no convite ou no grupo do WhatsApp e funciona. Pagar R$ 99 para ter um site que eu nem sei se os convidados vão usar não me parece necessário.",
+    "Já tenho um jeito grátis e funciona: a chave Pix no convite ou no grupo do WhatsApp. Não vejo motivo para pagar R$ 99 por um site só para receber o mesmo Pix."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "need",
+   4,
+   [
+    "Eu consigo fazer isso de graça: é só mandar minha chave Pix no convite do casamento. Pagar R$ 99 para ter um site só para isso não me convence, ainda mais porque eu ainda ia ter que conferir cada Pix no extrato e marcar um por um.",
+    "A gente já resolve com a chave Pix no convite ou no grupo do WhatsApp, e nossos convidados pagam sem problema. Pagar R$ 99 para montar um site e uma lista não me parece necessário para receber os presentes em dinheiro."
+   ],
+   [
+    "P007",
+    "P015"
+   ]
+  ],
+  [
+   "convenience",
+   2,
+   [
+    "Pra mim já resolve botar a chave Pix no convite ou no grupo do WhatsApp, de graça. Pagar R$ 99 por um site para fazer o que eu já faço não faz sentido pra gente, ainda mais com o orçamento apertado do casamento.",
+    "A gente já tem o Quero de Casamento no plano grátis, com site, convite e lista. Esse aqui cobre só site e lista de presentes, e eu quero tudo num lugar só, incluindo fornecedores, e ele não tem isso."
+   ],
+   [
+    "P022",
+    "P056"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "price",
+   11,
+   [
+    "Comparo a taxa de cada site antes de escolher, e aqui o dinheiro vai direto para a nossa conta e sem taxa por presente. R$ 99 uma vez, até 3 meses depois do casamento, cabe no orçamento e eu consigo fazer a conta em reais.",
+    "R$ 99 uma vez e sem taxa por presente é muito menos do que a lista do site de casamento cobra. Compro, mas só se ficar claro que o dinheiro cai direto na minha conta."
+   ],
+   [
+    "P005",
+    "P009"
+   ]
+  ],
+  [
+   "convenience",
+   6,
+   [
+    "A gente vai casar e não quer ficar cobrando presente de cada convidado nem pedindo conta de Pix pelo WhatsApp. Se tem site, lista e RSVP num lugar só, pago os R$ 99 sem pensar muito, desde que eu veja o site montado antes.",
+    "A gente já tem a planilha de convidados e de gastos, e ela está espalhada. Se o site reúne convite, lista, RSVP e os presentes em Pix num lugar só, eu pago os R$ 99 uma vez e paro de correr atrás de tudo."
+   ],
+   [
+    "P026",
+    "P034"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Quero o dinheiro do presente direto na conta e não ficar com panela repetida. Se o site for simples de montar e eu puder ver antes de pagar, R$ 99 uma vez me parece aceitável pelo que resolve.",
+    "A gente já tá montando a planilha de convidados e de gastos, e cada presente em dinheiro que cai direto na conta ajuda a pagar o casamento. Pagar R$ 99 uma vez e não ter taxa por presente faz sentido comparado ao que a lista de loja cobra."
+   ],
+   [
+    "P038",
+    "P083"
+   ]
+  ]
+ ],
+ "flip": [
+  "Ver um casamento de conhecido em que os convidados pagaram pelo site de verdade e o painel mostrou quem deu o quê sem trabalho extra.",
+  "Se a lista com cotas e a confirmação de presença fizessem falta de verdade, e o grátis não desse conta disso.",
+  "A cerimonialista ou o buffet indicarem a marca e eu ver um casal real que já recebeu os Pix por ali.",
+  "Ter uma versão grátis até certo número de presentes, ou a certeza de que a lista vai passar de 100 presentes.",
+  "Ver casais reais que já receberam presentes por essa lista, com depoimentos e tempo de mercado, e poder testar o site antes de pagar.",
+  "Se a cerimonialista do meu buffet indicasse e já viesse com confirmação automática dos Pix, sem eu ter que marcar nada na mão.",
+  "Ver depoimentos de casais reais que receberam o dinheiro pela plataforma, com a empresa identificada, e poder publicar um site de teste sem pagar.",
+  "Ver avaliações de casais que já usaram de verdade, com CNPJ e atendimento identificados, e poder testar o site antes de pagar.",
+  "Ver outros casais de verdade que já usaram e receberam os Pix sem problema, de preferência de uma marca que eu já conheça.",
+  "Uma simulação com o valor real da nossa lista mostrando que economizamos mais do que os R$ 99 em relação a uma plataforma com taxa por presente.",
+  "Ver avaliações de casais reais que já receberam Pix por esse site e comprovar que o dinheiro cai direto na minha conta, com a empresa identificada.",
+  "Ver avaliações independentes de casais que usaram, com CNPJ visível e um exemplo de site publicado antes de pagar.",
+  "Se os convidados já tivessem reclamado de não saber quanto dar ou para qual presente, e o site resolvesse isso de um jeito que o WhatsApp não resolve.",
+  "Ver uma plataforma conhecida ou a indicação de um casal que já usou, com o site publicado e o painel funcionando antes de eu pagar.",
+  "Uma lista grande de convidados, ou um pedido da família para ter um site com a lista.",
+  "Ter um plano grátis que liste os presentes e receba Pix sem cobrança na entrada, ou pagar só depois de ver os primeiros convidados usando.",
+  "Ver casais reais que já receberam os presentes por essa plataforma, ou uma garantia de devolução se nenhum convidado pagar.",
+  "Se o plano grátis cobrasse taxa por presente ou não tivesse Pix, e a comparação com o iCasei mostrasse que esse serviço faz algo que o grátis não faz.",
+  "A assessora ou o buffet indicar o site, ou uma conta mostrando que com lista pequena sai mais barato que a taxa dos concorrentes.",
+  "Se eu visse que os convidados mais velhos conseguem pagar sem ajuda e que o painel poupa mesmo trabalho de conferir quem deu o quê, talvez eu pagasse.",
+  "Ver uma marca conhecida, ou um casal que já casou usando e dizendo que funcionou, com o dinheiro chegando certinho.",
+  "Se o plano grátis deixasse de existir ou se o site grátis cobrasse taxa por presente e a gente visse que aqui não cobra nada além do valor fixo.",
+  "Uma indicação da minha cerimonialista ou do buffet, ou ver outros casais que já usaram e recebiam o dinheiro sem problema.",
+  "Se publicar fosse grátis e eu só pagasse quando já estivesse recebendo, sem ter que marcar cada Pix na mão.",
+  "Ver outros casais usando, com resultado comprovado, e uma prova clara de que o painel economiza trabalho de verdade em comparação com a chave Pix no grupo.",
+  "Ver um casal de verdade que já recebeu dinheiro por essa lista, ou a publicação ser grátis e o pagamento só depois de o site estar no ar e funcionando.",
+  "Se publicar fosse grátis e eu pagasse só quando o primeiro presente entrasse.",
+  "Ver casais de verdade que usaram o site, com o dinheiro recebido e uma forma clara de exportar os registros de quem pagou.",
+  "Ter o site e a lista prontos para ver de graça, pagando só quando eu decidir publicar com convidados de verdade e um prazo que faça sentido.",
+  "Ver convidados reais pagando pela lista e sem precisar que eu fique conferindo Pix um a um no banco; ou pagar só depois de ver o site pronto, com algum uso de teste.",
+  "Uma lista grande de convidados que me economizasse mais do que os R$ 99 em taxas, ou uma prova de que o site traz presentes que eu não conseguiria receber só com a chave Pix.",
+  "Se a marcação de Pix recebido fosse automática e eu não precisasse conferir no banco um por um",
+  "Ver o site e a lista de presentes prontos e funcionando, com convidados de verdade já pagando por Pix, antes de ter que pagar qualquer coisa.",
+  "Ver casais reais, com nome e data de casamento, dizendo que receberam o dinheiro na conta deles sem problema, e uma empresa identificada com CNPJ e atendimento.",
+  "Ver avaliações de casais reais que receberam os Pix pelo site, com a empresa identificada (CNPJ e contato), e poder testar a lista sem pagar.",
+  "Depoimentos de casais reais que já receberam os Pix, com nome e data, e uma forma de conferir a empresa antes de pagar.",
+  "Ver casais que já casaram dizendo que o site recebeu mais presentes e mais confirmações de presença do que o grupo do WhatsApp.",
+  "Ver outros casais com convidados reais pagando pelo site, ou um teste grátis com a minha lista antes de pagar.",
+  "Se a cerimonialista ou o buffet indicasse a ferramenta, ou se a marcação dos Pix fosse automática pelo banco.",
+  "Ver casais reais que já receberam os presentes por essa lista, com avaliações independentes e confirmação de que o Pix caiu na conta.",
+  "Ver avaliações de casais que já casaram e receberam o dinheiro por esse site, ou uma marca que eu já conheça.",
+  "Uma comparação clara, em reais, mostrando que o plano grátis cobra taxa por presente e que os R$ 99 saem mais barato no nosso casamento.",
+  "Ver avaliações de casais que já receberam Pix pela plataforma e confirmar que a empresa tem nome e CNPJ verificáveis.",
+  "Ver casais reais usando, com avaliações de quem já recebeu, e poder montar e testar o site antes de pagar, como o texto promete.",
+  "Ver avaliações de casais reais que já receberam os Pix pelo site, com prova de que o dinheiro caiu na conta deles.",
+  "Ver avaliações independentes de casais que já receberam os Pix de verdade, com empresa identificada e CNPJ, e um prazo claro de quando o dinheiro chega.",
+  "Ver avaliações de casais reais que receberam o Pix de verdade pela plataforma, de preferência com um caso parecido com a nossa lista.",
+  "Se incluísse fornecedores e convite no mesmo lugar, e a lista de presentes ficasse no pacote sem eu precisar pagar mais nada.",
+  "Se o plano for grátis para listas pequenas, ou se eu pudesse pagar só depois de ver que os presentes chegaram.",
+  "Ver casais reais que já receberam pelo site, e poder usar de graça até o primeiro Pix cair.",
+  "Ver casais reais que já receberam o dinheiro por esse site sem problema, com prova disso.",
+  "Se o grátis não tivesse lista de presentes e eu precisasse controlar quem pagou o quê de qualquer jeito, eu talvez pagasse.",
+  "Uma indicação da cerimonialista ou do buffet, ou ver outros casais usando e recebendo o dinheiro sem problema.",
+  "Se a conferência dos Pix fosse automática, direto do banco, sem eu precisar marcar nada.",
+  "Ver que convidados de casamentos anteriores pagaram presentes pela lista e que o dinheiro caiu certinho, sem eu ter que conferir tudo na mão.",
+  "Um plano grátis que aceite Pix sem taxa por presente, ou o pagamento só depois que os convidados já tiverem dado presentes.",
+  "Ver que o plano grátis cobra taxa por presente ou não deixa receber em Pix direto, e que os R$ 99 eliminam essa taxa de forma comprovada.",
+  "Ver um casal de verdade que já recebeu presentes por essa lista, ou indicação de alguém da família que usou.",
+  "Ver um exemplo de casamento real com convidados já pagando pelo site, e poder testar o painel de graça antes de pagar.",
+  "Uma versão grátis para começar, ou cobrança só depois que o dinheiro dos presentes já entrou.",
+  "Ver que, com uma lista grande, o painel me poupa trabalho de conferir cada Pix no banco.",
+  "Ter a opção de começar sem pagar nada e só pagar quando os presentes já estiverem entrando, ou uma lista de convidados grande o bastante para justificar o valor.",
+  "Uma conta mostrando que, com a nossa lista, o total pago em taxas nos outros sites passa de R$ 99.",
+  "Ver que convidados de verdade pagaram pelo Pix na lista de teste, sem eu gastar nada antes.",
+  "Uma comparação mostrando que, com a minha quantidade de convidados, sai mais barato do que as alternativas que a assessora indica.",
+  "Uma tabela mostrando, lado a lado, a taxa total que eu pago no grátis e a que eu pagaria aqui, com a conta feita em reais.",
+  "Ver avaliações de casais que já receberam o dinheiro por essa lista, com empresa identificada e um jeito fácil de reclamar se faltar valor.",
+  "Montar o site e a lista de graça, pagando só quando eu quiser publicar e receber de verdade.",
+  "Se a cerimonialista ou o buffet indicar a plataforma, ou se o preço cair para um valor que cubra com poucos presentes.",
+  "Ver que convidados de casamentos anteriores usaram sites assim e que o dinheiro chegou sem atrito, ou poder testar a lista de graça antes de pagar.",
+  "A cerimonialista ou o buffet indicar a ferramenta e mostrar que convidados mais velhos conseguem pagar sem ajuda, por QR Code ou copia e cola.",
+  "Se a mesma plataforma tivesse fornecedores e convite junto, e eu conhecesse a marca ou alguém que já tenha usado.",
+  "Ver a lista publicada e os convidados pagando antes de desembolsar; ou ficar grátis até o primeiro presente chegar.",
+  "Ver outro casal que já usou e recebeu presentes de verdade, ou poder publicar um site de teste sem pagar.",
+  "Ver avaliações reais de casais que já receberam o dinheiro por esse site, e saber que a chave Pix não fica guardada com eles.",
+  "Um exemplo real de casal que recebeu presentes em Pix pela plataforma, ou devolução do valor se nenhum convidado pagar.",
+  "Se o plano grátis não tivesse lista de presentes, ou se a plataforma mostrasse casamentos reais que já usaram e deram certo.",
+  "Se o plano grátis também tivesse o Pix sem taxa por presente, ou se eu pudesse ver e publicar o site inteiro antes de pagar e a conferência dos Pix fosse automática.",
+  "Uma forma de pagar o presente que não seja Pix, como cartão ou boleto, ou um jeito simples de registrar o presente dado em dinheiro na mão.",
+  "Ver avaliações de casais que já casaram com a plataforma e receberam os presentes, ou uma indicação de alguém de confiança que usou.",
+  "Ver casais reais que já receberam pelo site, ou ser indicado por alguém que usou e recebeu o dinheiro sem problema."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 100
+}

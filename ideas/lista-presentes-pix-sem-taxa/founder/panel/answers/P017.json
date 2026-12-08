@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já dá para pôr a chave Pix no convite ou no grupo do WhatsApp e receber de graça. Pagar R$ 99 por um site só faz sentido se a lista for grande, e a minha não é.",
+  "objection": "Com poucos convidados a taxa que eu economizaria não paga os R$ 99. Não vejo o ganho.",
+  "would_change_my_mind": "Uma lista grande de convidados, ou um pedido da família para ter um site com a lista.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 80
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu nem conheço essa marca e nunca vi um casal usando. Pagar R$ 99 antes de ver qualquer convidado pagando, num site que eu nunca ouvi falar, é um risco que eu não quero correr, principalmente porque eu quero o que é grátis na entrada.",
+  "objection": "Se eu pagar R$ 99 e a marca sumir ou o Pix não cair certo, perco o dinheiro e ainda fico sem os presentes. Não tem nenhum casal conhecido que tenha usado isso.",
+  "would_change_my_mind": "Ver um casal de verdade que já recebeu dinheiro por essa lista, ou a publicação ser grátis e o pagamento só depois de o site estar no ar e funcionando.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 150
+}

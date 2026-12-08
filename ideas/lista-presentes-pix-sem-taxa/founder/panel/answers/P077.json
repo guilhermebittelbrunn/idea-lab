@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Não pago R$ 99 de entrada para uma coisa que, com a lista pequena que a gente tem, não vai se pagar. Se a taxa dos outros é de presente em presente, com poucos convidados eles saem mais baratos, e prefiro usar algo que não cobra nada para começar.",
+  "objection": "Com uma lista de presentes pequena, os R$ 99 nunca voltam. Além disso, não sei se o convidado vai pagar mesmo pelo Pix, e não quero pagar para testar.",
+  "would_change_my_mind": "Ter a opção de começar sem pagar nada e só pagar quando os presentes já estiverem entrando, ou uma lista de convidados grande o bastante para justificar o valor.",
+  "price_too_cheap": 10,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 79
+}

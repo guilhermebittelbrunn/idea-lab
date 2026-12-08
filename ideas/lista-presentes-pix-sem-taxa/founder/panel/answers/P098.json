@@ -1,0 +1,13 @@
+{
+  "id": "P098",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu quero tudo num lugar só, com convite, lista e fornecedores, e isso aqui só cobre site, lista e RSVP. E meus convidados mais velhos não usam Pix, então não sei como eles pagariam o presente.",
+  "objection": "Meus convidados mais velhos não usam Pix, e um presente que só dá para pagar por Pix vai deixar parte da família de fora.",
+  "would_change_my_mind": "Uma forma de pagar o presente que não seja Pix, como cartão ou boleto, ou um jeito simples de registrar o presente dado em dinheiro na mão.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

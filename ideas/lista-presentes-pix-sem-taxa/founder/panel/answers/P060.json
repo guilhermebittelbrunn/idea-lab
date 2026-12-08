@@ -1,0 +1,13 @@
+{
+  "id": "P060",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu quero o grátis. Cobrar R$ 99 na entrada já me faz parar, mesmo que não tenha taxa por presente. E não conheço essa marca, então não vou pagar para testar.",
+  "objection": "Não conheço essa marca, nunca vi um casal usando. Quem garante que o dinheiro dos convidados cai na conta e que o site não some depois?",
+  "would_change_my_mind": "Ver casais reais que já receberam pelo site, e poder usar de graça até o primeiro Pix cair.",
+  "price_too_cheap": 10,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 49
+}

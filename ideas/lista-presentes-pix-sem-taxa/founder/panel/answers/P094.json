@@ -1,0 +1,13 @@
+{
+  "id": "P094",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Não quero ficar com jogo de panela que ninguém escolheu e ainda ter que devolver. Se é para ganhar presente, prefiro que cada um dê o valor e a gente compra o que precisa. Pelo preço, pago sem pensar muito.",
+  "objection": "Meus convidados mais velhos não usam Pix. Se a minha tia ou o meu sogro não conseguirem pagar, vou ter que pedir para a assessora explicar, e isso vira uma dor de cabeça no dia.",
+  "would_change_my_mind": "Se a cerimonialista disser que a maioria dos convidados não vai conseguir pagar por Pix, ou se não houver outra forma de dar presente (cartão, transferência, envelope) para quem não usa Pix.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

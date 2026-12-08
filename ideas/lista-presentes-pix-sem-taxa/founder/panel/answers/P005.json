@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Comparo a taxa de cada site antes de escolher, e aqui o dinheiro vai direto para a nossa conta e sem taxa por presente. R$ 99 uma vez, até 3 meses depois do casamento, cabe no orçamento e eu consigo fazer a conta em reais.",
+  "objection": "Meus convidados mais velhos não usam Pix. Se metade da família tiver que pedir ajuda para pagar, a lista perde o sentido.",
+  "would_change_my_mind": "Ver que os convidados conseguem pagar sem Pix, por cartão ou boleto, ou ter um número de casamentos que já usaram com convidados da minha faixa de idade.",
+  "price_too_cheap": 15,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

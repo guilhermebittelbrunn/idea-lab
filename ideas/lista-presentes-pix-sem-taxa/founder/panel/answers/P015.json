@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A gente já resolve com a chave Pix no convite ou no grupo do WhatsApp, e nossos convidados pagam sem problema. Pagar R$ 99 para montar um site e uma lista não me parece necessário para receber os presentes em dinheiro.",
+  "objection": "Não vejo o que o site faz que o convite com a chave Pix não faz. E ainda teria que marcar cada Pix como recebido na mão, conferindo no banco, então não economiza trabalho.",
+  "would_change_my_mind": "Se os convidados já tivessem reclamado de não saber quanto dar ou para qual presente, e o site resolvesse isso de um jeito que o WhatsApp não resolve.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 90
+}

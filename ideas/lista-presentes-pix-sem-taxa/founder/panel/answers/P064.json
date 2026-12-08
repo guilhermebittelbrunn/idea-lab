@@ -1,0 +1,13 @@
+{
+  "id": "P064",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "R$ 99 uma vez, sem taxa por presente, é a conta que eu faço na planilha: outros sites cobram comissão em cada presente e isso come o dinheiro. Se o site funciona, pago sem pensar muito.",
+  "objection": "Meus convidados mais velhos não usam Pix. Se metade da família não consegue pagar, a lista vira um problema e eu ainda vou ter que explicar.",
+  "would_change_my_mind": "Uma forma alternativa para quem não usa Pix, tipo transferência ou cartão, que eu consiga oferecer sem perder a taxa zero.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 250
+}

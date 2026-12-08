@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "R$ 99 uma vez e sem taxa por presente é muito menos do que a lista do site de casamento cobra. Compro, mas só se ficar claro que o dinheiro cai direto na minha conta.",
+  "objection": "Ter que conferir Pix no extrato e marcar um por um me irrita, e não vejo nada que diga que a conferência é automática. Também não vejo fornecedores aqui; quero tudo num lugar só.",
+  "would_change_my_mind": "Se a marcação de Pix recebido fosse automática, ou se tivesse fornecedores e convite no mesmo lugar.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 250
+}

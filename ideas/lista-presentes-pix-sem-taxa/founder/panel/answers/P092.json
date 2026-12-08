@@ -1,0 +1,13 @@
+{
+  "id": "P092",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "R$ 99 é o que eu pagaria antes de ter certeza de que algum convidado vai usar. Sem nenhum Pix de convidado confirmado, eu não pago para publicar um site que pode ficar vazio.",
+  "objection": "Os convidados vão pagar por Pix num site que eles não conhecem? E eu ainda tenho que conferir cada Pix no banco e marcar na mão.",
+  "would_change_my_mind": "Ver outro casal que já usou e recebeu presentes de verdade, ou poder publicar um site de teste sem pagar.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 179
+}

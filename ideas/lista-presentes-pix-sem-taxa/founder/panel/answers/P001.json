@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A gente já resolve isso com a chave Pix no convite ou no grupo do WhatsApp e funciona. Pagar R$ 99 para ter um site que eu nem sei se os convidados vão usar não me parece necessário.",
+  "objection": "R$ 99 antes de saber se os convidados vão usar. Se a maioria só pagar pelo WhatsApp mesmo, o site vira gasto sem retorno.",
+  "would_change_my_mind": "Ver um casamento de conhecido em que os convidados pagaram pelo site de verdade e o painel mostrou quem deu o quê sem trabalho extra.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 70,
+  "price_too_expensive": 85
+}

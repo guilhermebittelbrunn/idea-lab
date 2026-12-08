@@ -1,0 +1,13 @@
+{
+  "id": "P065",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já resolvo isso com a chave Pix no convite ou no grupo do WhatsApp, de graça. Pagar R$ 99 para organizar algo que eu faria em casa não me convence, e a parte de marcar Pix um por um continua sendo trabalho meu.",
+  "objection": "Se eu ainda tenho que conferir cada Pix no extrato e marcar na mão, o site só muda a aparência da lista. Não vejo o ganho que justifique R$ 99.",
+  "would_change_my_mind": "Se a conferência dos Pix fosse automática, direto do banco, sem eu precisar marcar nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 80
+}

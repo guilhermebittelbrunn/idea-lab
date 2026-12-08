@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu quero tudo num lugar que eu conheço. Um site de casamento de uma marca que nunca ouvi falar, com o dinheiro dos convidados passando pelo meu Pix, me deixa desconfiado. E ainda ter que marcar cada Pix no extrato à mão é trabalho que eu não quero.",
+  "objection": "E se o site sair do ar ou a empresa sumir depois do casamento, e eu perder o registro de quem deu o quê?",
+  "would_change_my_mind": "Ver uma plataforma conhecida ou a indicação de um casal que já usou, com o site publicado e o painel funcionando antes de eu pagar.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já tenho o site grátis do iCasei para montar a lista de presentes, e não pago R$ 99 para ter o mesmo tipo de coisa. Cobrar na entrada, antes de ver o site publicado, me faz desistir.",
+  "objection": "Por que pagar R$ 99 se o plano básico do iCasei já faz lista de presentes de graça? Não sei se a lista em Pix funciona direito com os convidados.",
+  "would_change_my_mind": "Ver o site e a lista de presentes prontos e funcionando, com convidados de verdade já pagando por Pix, antes de ter que pagar qualquer coisa.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

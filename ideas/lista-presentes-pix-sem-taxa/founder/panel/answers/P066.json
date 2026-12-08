@@ -1,0 +1,13 @@
+{
+  "id": "P066",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Já resolvo com a chave Pix no convite e no grupo do WhatsApp, e funciona. Pagar R$ 99 por um site que eu nem sei se os convidados vão usar me parece gasto à toa.",
+  "objection": "Pagar R$ 99 antes de saber se os convidados vão usar, e se eles vão mesmo pagar pela lista em vez de mandar Pix direto.",
+  "would_change_my_mind": "Ver que convidados de casamentos anteriores pagaram presentes pela lista e que o dinheiro caiu certinho, sem eu ter que conferir tudo na mão.",
+  "price_too_cheap": 19,
+  "price_cheap": 39,
+  "price_expensive": 69,
+  "price_too_expensive": 99
+}

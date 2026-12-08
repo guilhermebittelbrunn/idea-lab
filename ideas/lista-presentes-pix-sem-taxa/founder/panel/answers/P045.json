@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu organizo tudo numa planilha e sigo o que a cerimonialista indicar. Um site de R$ 99 que ninguém do buffet recomendou me parece um extra que eu não preciso agora.",
+  "objection": "Não é automático: eu ainda teria que conferir cada Pix no extrato e marcar um por um. Pago R$ 99 para ganhar um site bonito, mas o trabalho chato continua o mesmo.",
+  "would_change_my_mind": "Se a cerimonialista ou o buffet indicasse a ferramenta, ou se a marcação dos Pix fosse automática pelo banco.",
+  "price_too_cheap": 15,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

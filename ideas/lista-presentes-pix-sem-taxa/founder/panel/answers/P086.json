@@ -1,0 +1,13 @@
+{
+  "id": "P086",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Com lista pequena, a taxa dos outros sites seria menor que R$ 99, então pagar R$ 99 não compensa. Além disso, a cerimonialista já indica o que usar, e eu não vou pagar por fora dela sem certeza de que vale.",
+  "objection": "Será que minha lista vai ter convidados suficientes para o R$ 99 se pagar? Se for pouca gente dando presente, eu paguei à toa.",
+  "would_change_my_mind": "Se a cerimonialista ou o buffet indicar a plataforma, ou se o preço cair para um valor que cubra com poucos presentes.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 60,
+  "price_too_expensive": 90
+}

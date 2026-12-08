@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já existe o plano grátis do Quero de Casamento e do iCasei. Pagar R$ 99 por um site para receber Pix me parece caro se eu puder usar a opção de graça, e eu comparo as taxas antes de pagar qualquer coisa.",
+  "objection": "Se o básico grátis cobra pouca ou nenhuma taxa por presente, o que exatamente os R$ 99 me dão a mais?",
+  "would_change_my_mind": "Uma comparação clara, em reais, mostrando que o plano grátis cobra taxa por presente e que os R$ 99 saem mais barato no nosso casamento.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 90
+}

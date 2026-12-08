@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já tenho o plano grátis do Quero de Casamento ou do iCasei. Pagar R$ 99 por uma lista que parece a mesma, de uma marca que eu não conheço, não faz sentido para mim agora.",
+  "objection": "Por que pagar se já existe opção grátis e conhecida? Não sei se essa plataforma vai existir daqui a um ano.",
+  "would_change_my_mind": "Se o plano grátis não tivesse lista de presentes, ou se a plataforma mostrasse casamentos reais que já usaram e deram certo.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 80
+}

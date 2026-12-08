@@ -1,0 +1,13 @@
+{
+  "id": "P068",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Se a gente vai casar no ano que vem, a lista de presentes em Pix tira o trabalho de anotar quem deu o quê. Por R$ 99 uma vez, compensa mais do que ficar perdendo tempo no extrato.",
+  "objection": "Continua sendo eu que tenho que conferir cada Pix no banco e marcar um por um. Se eu não confiar que o convidado pagou de verdade, o painel não me poupa nada.",
+  "would_change_my_mind": "Se o painel não mostrasse com clareza o que já entrou na conta, eu não pagaria os R$ 99.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}
