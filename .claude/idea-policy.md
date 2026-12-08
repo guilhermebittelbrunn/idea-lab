@@ -75,6 +75,8 @@ Sem variante que passe, o veredito é `kill`.
 - O MVP tem no máximo 8 telas.
 - A própria etapa desenha as telas (HTML) e manda um print de cada uma ao card. Quem aprova a coluna vê as telas
   no board, sem abrir o repositório.
+- As telas usam o tema que a Marca escolheu e passam pelas skills de design (`hallmark`, `anti-ui-slop`,
+  `design-taste-frontend`) e pelo `sloplint` da hallmark sem `FAIL`: tela com cara padrão de IA não passa.
 - Cada tela passa no gate da seção 5 do [`core/docs/DESIGN.md`](../core/docs/DESIGN.md) (específico,
   evidência, estados, conteúdo, hierarquia, limites).
 
