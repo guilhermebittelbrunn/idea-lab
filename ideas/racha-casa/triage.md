@@ -1,14 +1,16 @@
 ---
 etapa: triage
-veredito: kill
+veredito: continue
 nota: 24
 data: 2026-12-08
+decisao: guilhermebittelbrunn arrastou o card após o kill (seguir mesmo assim), 2026-12-08
 motivo: 24/35 abaixo do corte de 25; a melhor variante (cobranca-fechada) fez 23, e o painel rápido teve 0 de 20 compras com o Tricount grátis e sem limite como substituto
 ---
 
 # Triagem: Racha Casa
 
 ## Veredito
+Decisão: o kill abaixo foi sobreposto por quem arrastou o card (seguir mesmo assim); a análise não mudou.
 Kill. A ideia original fez 24 de 35, um ponto abaixo do corte, e nenhuma das quatro variantes passou (a melhor, `cobranca-fechada`, fez 23). O gate A passa inteiro; o que derruba é a nota, em Disposição a pagar e Potencial de receita.
 
 ## Scorecard
