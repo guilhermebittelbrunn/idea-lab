@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 79 por mês pesa no meu bolso e meu cliente não vai pagar nada a mais por isso. Minha planilha ainda dá conta, mesmo estourando.",
+  "objection": "Pago do meu lucro, não repasso pro cliente. Se esquecer de atualizar a planilha o painel mente, e aí a responsabilidade continua sendo minha.",
+  "would_change_my_mind": "Um plano de uns R$ 39 até 10 empresas, ou ver o painel já funcionando com a minha planilha importada e economizando horas de verdade no mês da NR-1.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 70,
+  "price_too_expensive": 120
+}
