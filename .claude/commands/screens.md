@@ -60,7 +60,8 @@ escrever: se passar de 3 semanas ou entrar um item "fora do core" no fluxo princ
 "tamanho do MVP". Se ele cair para 1, teste antes um MVP menor no eixo "o que soma" (política, seção 7): o
 mesmo problema com menos telas, regras ou integrações. Grave o `variants.md`. Se uma variante passar, ela vira
 pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
-`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas. Com `kill` ou `pivot`,
+grave também o `lesson.md` (política, seção 9).
 
 ## Passo 2 — Telas
 
