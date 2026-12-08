@@ -1,50 +1,455 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Racha Casa",
-    "tagline": "Cada um com a sua parte. E o Pix pronto.",
-    "problem": "Quem divide a casa refaz o rateio todo mês numa planilha ou no bloco de notas, manda no grupo do WhatsApp e cobra quem esqueceu; a conta de luz muda e o Splitwise grátis limita as despesas por dia.",
-    "audience": "Quem organiza as contas de uma casa dividida no Brasil: o jovem de 18 a 35 anos que monta a planilha todo mês numa república ou apartamento com 3 a 6 pessoas. Persona: Bruna, 24, divide apartamento com 3 pessoas, é quem faz a conta e cobra no grupo.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Grátis: um grupo, rateio igual, por porcentagem ou por renda, fechamento do mês corrente e Pix copia e cola de cada morador.\nCasa: R$ 9,90 por mês, assinado por quem organiza e lançado como conta fixa no rateio da casa; inclui marcar quem pagou, lembrete por WhatsApp (wa.me) e e-mail, histórico, exportação em CSV e mais de um grupo.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Splitwise\nTricount\nSettle Up\nSplid\nSplitty\nDivideAe\nPlanilha e WhatsApp (substituto)",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Racha Casa",
+        "tagline": "Cada um com a sua parte. E o Pix pronto.",
+        "problem": "Quem divide a casa refaz o rateio todo mês numa planilha ou no bloco de notas, manda no grupo do WhatsApp e cobra quem esqueceu; a conta de luz muda e o Splitwise grátis limita as despesas por dia.",
+        "audience": "Quem organiza as contas de uma casa dividida no Brasil: o jovem de 18 a 35 anos que monta a planilha todo mês numa república ou apartamento com 3 a 6 pessoas. Persona: Bruna, 24, divide apartamento com 3 pessoas, é quem faz a conta e cobra no grupo.",
+        "valueProposition": "Lança as contas fixas uma vez, o rateio se refaz todo mês, e cada morador recebe um link com quanto deve, para quem e o Pix copia e cola pronto.",
+        "mode": "subscription",
+        "pricing": "Grátis: um grupo, rateio igual, por porcentagem ou por renda, fechamento do mês corrente e Pix copia e cola de cada morador.\nCasa: R$ 9,90 por mês, assinado por quem organiza e lançado como conta fixa no rateio da casa; inclui marcar quem pagou, lembrete por WhatsApp (wa.me) e e-mail, histórico, exportação em CSV e mais de um grupo.",
+        "successMetric": "Casas que fecham o segundo mês seguido no app, e a conversão delas para o plano Casa.",
+        "outOfScope": "Confirmar o Pix sozinho (exige um PSP; a baixa é manual)\nLembrete automático agendado e WhatsApp por API (o lembrete é um botão com link wa.me e e-mail)\nLeitura de nota fiscal ou de boleto por foto\nViagens e eventos com várias moedas\nApp nativo\nConta de login para cada morador (o morador usa o link)",
+        "competitors": "Splitwise\nTricount\nSettle Up\nSplid\nSplitty\nDivideAe\nPlanilha e WhatsApp (substituto)",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": false,
+        "uploads": false,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Organizador",
+            "description": "Cria a casa, cadastra os moradores, lança as contas, fecha o mês e assina o plano Casa. É o usuário com conta."
+        },
+        {
+            "name": "Morador",
+            "description": "Não tem conta: abre o link próprio, vê a parte dele no mês e copia o Pix de quem vai receber."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia usuários e acompanha assinaturas e operação."
+        }
+    ],
+    "rules": "Plano grátis: uma casa e só o mês aberto. O plano Casa (R$ 9,90/mês) libera histórico, exportação em CSV, marcar quem pagou, lembrete e mais de uma casa.\nAo assinar o plano Casa, o app lança uma conta fixa \"Plano Racha Casa\" de R$ 9,90, paga pelo organizador e rachada igual; o organizador pode tirar essa conta do rateio.\nConta fixa se repete: ao abrir um mês, o app copia as contas fixas ativas com o último valor; o organizador ajusta o valor quando a conta chega.\nConta variável vale só para o mês em que foi lançada.\nRateio igual divide o valor pelo número de moradores que participam da conta.\nRateio por porcentagem exige que as porcentagens dos participantes somem 100%.\nRateio por renda divide proporcional à renda informada; se algum participante não tem renda, o modo fica bloqueado até ela ser preenchida.\nExceção: o morador tirado de uma conta não paga nada dela, e a parte dele se redistribui entre os outros pelo mesmo modo.\nOs centavos que sobram do arredondamento ficam com quem pagou a conta.\nSaldo do morador no mês = o que ele pagou menos a parte que lhe cabe; a soma dos saldos é zero.\nFechar o mês gera o menor número de transferências que zera os saldos (no máximo moradores menos um), casando o maior devedor com o maior credor.\nCada transferência leva um Pix copia e cola estático (BR Code do Banco Central) com a chave de quem recebe e o valor; quem recebe sem chave Pix cadastrada gera transferência sem código e um aviso ao organizador.\nO app nunca confirma o Pix: a transferência só vira paga quando o organizador marca (plano Casa).\nMês fechado não aceita conta nova; reabrir apaga as transferências e as marcações daquele mês.\nO link do morador usa um código aleatório, não pede login, mostra só a parte dele e pode ser trocado pelo organizador; morador removido perde o link.\nUma casa tem de 2 a 12 moradores ativos.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "ex.: Apê da Augusta"
+                },
+                {
+                    "name": "divisaoPadrao",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "igual, porcentagem ou renda"
+                },
+                {
+                    "name": "mesAberto",
+                    "type": "data",
+                    "required": true,
+                    "notes": "competência do mês em aberto"
+                },
+                {
+                    "name": "plano",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "grátis ou casa; vem da assinatura da Stripe"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "morador",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "conta",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "fechamento",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "O grupo que divide as contas. Pertence ao organizador.",
+            "id": "casa",
+            "name": "Casa"
+        },
+        {
+            "fields": [
+                {
+                    "name": "nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "chavePix",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "CPF, celular, e-mail ou aleatória; sem chave, não recebe Pix"
+                },
+                {
+                    "name": "renda",
+                    "type": "dinheiro",
+                    "required": false,
+                    "notes": "só para o rateio por renda; o morador não vê a renda dos outros"
+                },
+                {
+                    "name": "porcentagem",
+                    "type": "número",
+                    "required": false,
+                    "notes": "só para o rateio por porcentagem"
+                },
+                {
+                    "name": "telefone",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "para o lembrete por wa.me"
+                },
+                {
+                    "name": "email",
+                    "type": "e-mail",
+                    "required": false,
+                    "notes": "para o lembrete por e-mail"
+                },
+                {
+                    "name": "codigoLink",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "aleatório, gerado pelo app"
+                },
+                {
+                    "name": "ativo",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": ""
+                }
+            ],
+            "relations": [
+                {
+                    "target": "casa",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Quem divide a casa. Não tem login; o organizador também é um morador.",
+            "id": "morador",
+            "name": "Morador"
+        },
+        {
+            "fields": [
+                {
+                    "name": "descricao",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "valor",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "tipo",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "fixa ou variável"
+                },
+                {
+                    "name": "competencia",
+                    "type": "data",
+                    "required": true,
+                    "notes": "mês a que a conta pertence"
+                },
+                {
+                    "name": "pagoPor",
+                    "type": "referência",
+                    "required": true,
+                    "notes": "morador que pagou a conta"
+                },
+                {
+                    "name": "divisao",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "padrão da casa, igual, porcentagem ou renda"
+                },
+                {
+                    "name": "excluidos",
+                    "type": "referência",
+                    "required": false,
+                    "notes": "moradores fora desta conta"
+                },
+                {
+                    "name": "ativa",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "fixa desativada para de se repetir"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "casa",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "morador",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Uma despesa da casa num mês: aluguel, luz, mercado. Fixa ou variável, paga por um morador.",
+            "id": "conta",
+            "name": "Conta"
+        },
+        {
+            "fields": [
+                {
+                    "name": "competencia",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "total",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "fechadoEm",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                }
+            ],
+            "relations": [
+                {
+                    "target": "casa",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "transferencia",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "O mês fechado de uma casa: total, saldos e transferências.",
+            "id": "fechamento",
+            "name": "Fechamento"
+        },
+        {
+            "fields": [
+                {
+                    "name": "de",
+                    "type": "referência",
+                    "required": true,
+                    "notes": "morador que paga"
+                },
+                {
+                    "name": "para",
+                    "type": "referência",
+                    "required": true,
+                    "notes": "morador que recebe"
+                },
+                {
+                    "name": "valor",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "pixCopiaECola",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "BR Code estático; vazio se quem recebe não tem chave"
+                },
+                {
+                    "name": "paga",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "marcada pelo organizador, plano Casa"
+                },
+                {
+                    "name": "pagaEm",
+                    "type": "data",
+                    "required": false,
+                    "notes": ""
+                }
+            ],
+            "relations": [
+                {
+                    "target": "fechamento",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "morador",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Quanto um morador paga a outro para zerar o mês, com o Pix pronto.",
+            "id": "transferencia",
+            "name": "Transferência"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeiro mês até a assinatura (gera a primeira venda)",
+            "steps": "Bruna vê a landing pela busca \"dividir contas de casa\" e cria a conta\nNo primeiro acesso cria a casa: nome e divisão padrão\nCadastra os moradores com nome, chave Pix e, se a divisão for por renda, a renda\nLança as contas fixas (aluguel, internet, condomínio) uma vez\nLança as variáveis do mês (luz, mercado), dizendo quem pagou e quem fica de fora\nFecha o mês: o app mostra o saldo de cada um e as transferências mínimas\nCopia o link de cada morador e manda no grupo do WhatsApp\nCada morador abre o link, vê quanto deve e para quem, copia o Pix e paga no banco\nNo segundo mês, para saber quem já pagou e mandar lembrete, Bruna assina o plano Casa\nO app lança os R$ 9,90 do plano como conta fixa rachada entre todos"
+        },
+        {
+            "name": "Virada do mês",
+            "steps": "Organizador abre o mês seguinte\nO app copia as contas fixas ativas com o último valor\nOrganizador ajusta o valor da luz quando a conta chega e lança as variáveis\nFecha o mês como no primeiro"
+        },
+        {
+            "name": "Cobrança de quem atrasou (plano Casa)",
+            "steps": "No fechamento, o organizador marca as transferências que já caíram na conta\nNas pendentes, toca em lembrar: abre o WhatsApp com a mensagem e o link do morador, ou manda o e-mail\nQuando o Pix cai, marca como paga"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "vazio",
+                "preenchendo",
+                "erro de validação",
+                "salvando",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Criar a casa",
+            "route": "/casa/nova",
+            "entityId": "casa",
+            "purpose": "Criar a casa no primeiro acesso: nome, divisão padrão e os moradores com chave Pix, num passo só",
+            "notes": "Logo depois do onboarding do core. Explica os três modos de divisão com um exemplo em reais. O organizador entra já como primeiro morador."
+        },
+        {
+            "states": [
+                "vazio (sem contas no mês)",
+                "carregando",
+                "com contas",
+                "mês fechado",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Painel do mês",
+            "route": "/casa",
+            "entityId": "casa",
+            "purpose": "Mostrar o mês aberto: total da casa, a parte e o saldo de cada morador e o atalho para lançar conta e fechar o mês",
+            "notes": "Número grande no total e no saldo de cada um. Saldo positivo = tem a receber, negativo = deve. Seletor de casa só no plano Casa."
+        },
+        {
+            "states": [
+                "vazio",
+                "carregando",
+                "com contas",
+                "fixa sem valor atualizado",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Contas do mês",
+            "route": "/casa/contas",
+            "entityId": "conta",
+            "purpose": "Listar as contas fixas e variáveis do mês com valor, quem pagou e quem ficou de fora",
+            "notes": "Fixas e variáveis em grupos separados. A fixa copiada do mês anterior mostra \"valor do mês passado\" até ser ajustada."
+        },
+        {
+            "states": [
+                "vazio",
+                "preenchendo",
+                "porcentagens não somam 100%",
+                "renda faltando",
+                "salvando",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Lançar conta",
+            "route": "/casa/contas/nova",
+            "entityId": "conta",
+            "purpose": "Lançar ou editar uma conta: descrição, valor, fixa ou variável, quem pagou, divisão e quem fica de fora",
+            "notes": "Prévia ao vivo da parte de cada morador enquanto preenche. Também abre como gaveta a partir do painel."
+        },
+        {
+            "states": [
+                "vazio",
+                "carregando",
+                "com moradores",
+                "morador sem chave Pix",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Moradores",
+            "route": "/casa/moradores",
+            "entityId": "morador",
+            "purpose": "Cadastrar e editar moradores, chave Pix, renda e porcentagem, e copiar ou trocar o link de cada um",
+            "notes": "A renda aparece só para o organizador. Aviso quando falta chave Pix em quem vai receber."
+        },
+        {
+            "states": [
+                "pronto para fechar",
+                "fechado com transferências",
+                "tudo pago",
+                "plano grátis (marcar pago bloqueado)",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Fechamento do mês",
+            "route": "/casa/fechamento",
+            "entityId": "fechamento",
+            "purpose": "Fechar o mês, ver as transferências mínimas e mandar o link e o lembrete de cada morador",
+            "notes": "Cada transferência: de quem, para quem, valor, copiar link, lembrar por WhatsApp (wa.me) ou e-mail, marcar paga. Marcar paga e lembrete pedem o plano Casa, com chamada para assinar R$ 9,90 \"R$ 2,48 por pessoa numa casa de quatro\"."
+        },
+        {
+            "states": [
+                "deve",
+                "tem a receber",
+                "nada a acertar",
+                "já pago",
+                "link inválido",
+                "mês ainda aberto"
+            ],
+            "panel": "web",
+            "name": "Parte do morador",
+            "route": "/m/[codigo]",
+            "entityId": "transferencia",
+            "purpose": "Página pública do morador, sem login: quanto deve no mês, para quem, a conta que gerou o valor e o Pix copia e cola",
+            "notes": "Mobile primeiro: abre a partir do WhatsApp. Botão grande de copiar o Pix. Nada de dados de outros moradores além do nome de quem recebe. Rodapé leve com o produto: é canal de aquisição."
+        },
+        {
+            "states": [
+                "vazio",
+                "carregando",
+                "com meses",
+                "plano grátis (bloqueado)",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Histórico",
+            "route": "/casa/historico",
+            "entityId": "fechamento",
+            "purpose": "Ver os meses fechados com total e transferências e exportar em CSV",
+            "notes": "No plano grátis mostra o mês anterior desfocado e a chamada para o plano Casa."
+        }
+    ],
+    "brand": {
+        "primaryColor": "#B54A2A",
+        "accentColor": "#F2B544",
+        "radius": "lg",
+        "font": "Plus Jakarta Sans",
+        "style": "friendly",
+        "tone": "Direta, leve e justa, como um colega de casa organizado: valor e prazo primeiro, a conta sempre à mostra, sem sermão e sem prometer que o Pix foi confirmado.",
+        "references": "Clareza de valores do Nubank e do Mercado Pago (número grande, uma ação por tela); terracota e amarelo sobre creme, longe do verde e do azul do nicho e do verde-água do Pix.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#B54A2A",
-    "accentColor": "#F2B544",
-    "radius": "lg",
-    "font": "Plus Jakarta Sans",
-    "style": "friendly",
-    "tone": "Direta, leve e justa, como um colega de casa organizado: valor e prazo primeiro, a conta sempre à mostra, sem sermão e sem prometer que o Pix foi confirmado.",
-    "references": "Clareza de valores do Nubank e do Mercado Pago (número grande, uma ação por tela); terracota e amarelo sobre creme, longe do verde e do azul do nicho e do verde-água do Pix.",
-    "logoUrl": ""
-  }
 }
