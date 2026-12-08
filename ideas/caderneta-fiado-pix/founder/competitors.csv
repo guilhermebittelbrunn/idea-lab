@@ -1,0 +1,7 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+Pindureta,direct,https://apps.apple.com/BR/app/id1584653275,App Store (Brasil),"PRO R$ 29,90/mês ou R$ 249,90/ano; 15 dias de PRO grátis","Fiado, parcelas, cobrança por WhatsApp, recebimento por Pix, catálogo digital",n/d,4.4,198,2026-12-05
+Fiado Fácil,direct,https://apps.apple.com/BR/app/id6477870794,App Store (Brasil) e versão web,"Planos de R$ 16,90 a R$ 64,90/mês (Intermediário R$ 16,90; Intermediário II R$ 25,90; Premium R$ 38,90; Diamante R$ 64,90); grátis até 10 clientes","Clientes, vendas, vencimentos, parcelas, alertas, mensagens por WhatsApp, uso offline","substituto do caderninho",4.9,241,2026-12-05
+Fiado (Play Store),direct,https://www.producthunt.com/products/fiado/launches,Google Play,n/d,"Controle de dívidas de clientes e cobrança por WhatsApp","simple app that helps small businesses control customer debts and send charges via WhatsApp",n/d,n/d,2026-12-05
+InfinitePay Gestão de Cobrança,indirect,https://www.infinitepay.io/gestao-de-cobranca,web,n/d,Lembretes automáticos por WhatsApp com Pix ou cartão,n/d,n/d,n/d,2026-12-05
+Caderneta de papel,substitute,https://virtual.febrace.org.br/2022/SOC/283/poster,balcão,grátis,Anotação manual do fiado,n/d,n/d,n/d,2026-12-05
+Planilha (Google Planilhas),substitute,https://www.mercadopago.com.br/blog/aplicativos-gratuitos-vendedores-organizar-negocio,web,grátis,Controle manual em planilha,n/d,n/d,n/d,2026-12-05
