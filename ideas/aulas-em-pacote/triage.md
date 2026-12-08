@@ -55,6 +55,15 @@ No personal trainer o mercado está cheio: MFIT (cerca de 22 mil avaliações, a
 
 0 de 20 comprariam. O número é teto, não previsão, e o modelo tende a concordar demais, então um zero pesa. Motivos: hábito (13, o caderno, o WhatsApp ou um app atual resolve), preço (4), confiança (2), necessidade (1). Objeções mais repetidas: baixa do Pix manual (7 citaram), "fico no plano grátis de 5", "o aluno não abre link", "já uso MFIT ou Tecnofit" e medo de passar dados de alunos a um app novo. Preços (medianas, R$ por mês): barato demais 3,50; pechincha 9; caro 19; caro demais 35. Evidência de fora do painel para o mesmo ponto: o Tecnofit mantém plano grátis sem teto e o Kayabyte já limita o grátis em 5 alunos, porque o plano grátis é o padrão do mercado.
 
+## Rodada de 2026-12-08: resposta à pergunta de descarte
+
+A pessoa que acompanha o card respondeu com uma proposta nova, em vez de uma das três opções: a plataforma retém o dinheiro do orçamento e só repassa ao prestador depois que as duas partes concordam, como o Mercado Livre faz. Testei como a variante `pagamento-protegido` (detalhe e fontes no [`variants.md`](variants.md)): 19 de 35, abaixo da original. O veredito continua `kill`.
+
+- Custódia de valor de terceiros é atividade de instituição de pagamento; só se contorna com o provedor autorizado segurando o valor, o que pede Stripe Connect, item "fora do core" sem contorno (Tamanho do MVP 1, 13,5 dias).
+- Disputa e estorno pedem mediação humana (Operação 2).
+- Não resolve a causa do kill: o ticket de quem vende aula continua baixo, e a garantia já existe em marketplaces com base própria (GetNinjas, Workana).
+- Se a pessoa quiser seguir com essa direção, ela é outra ideia (pagamento com garantia para prestadores de serviço com orçamento) e deve entrar como card novo, com público e preço próprios, depois de ler o texto oficial do BCB sobre custódia.
+
 ## Riscos para as próximas etapas
 
 A ideia morreu aqui. Para quem retomar: provar com professores reais que o saldo desatualizado é uma dor que eles pagam para resolver, registrar aula em um toque, baixa automática do Pix (que o painel pediu mais que qualquer outra coisa) e um corte de plano grátis acima de 5 alunos.

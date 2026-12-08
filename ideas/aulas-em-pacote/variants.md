@@ -7,8 +7,9 @@
 | escola-equipe | quem paga | escola ou estúdio pequeno de música e idiomas paga por equipe, R$ 79,90 por mês | 22/35 | não |
 | pix-automatico | como cobra | a mensalidade do aluno é cobrada por Pix Automático, com um provedor de pagamentos | 21/35 | não |
 | saldo-minimo | o que soma | MVP menor: só saldo, falta e página do aluno, sem cobrança e sem resumo | 22/35 | não |
+| pagamento-protegido | o que soma | o cliente paga o orçamento à plataforma, que segura o valor e só repassa ao prestador depois da confirmação das duas partes (proposta da pessoa que acompanha o card, em 2026-12-08) | 19/35 | não |
 
-Consultas feitas em 2026-12-08.
+Consultas feitas em 2026-12-08. A variante `pagamento-protegido` entrou na rodada seguinte à primeira pergunta de descarte, a partir da resposta da pessoa que acompanha o card.
 
 ## so-professor
 
@@ -70,6 +71,31 @@ MVP menor: só saldo, falta e página do aluno, sem Pix e sem resumo. A conta sa
 | Operação enxuta | 3 | Suporte de configuração e dos pais. |
 | **Total** | **22/35** | Abaixo do corte. |
 
+## pagamento-protegido
+
+A plataforma recebe o pagamento do orçamento ou do pacote, segura o valor e repassa ao prestador só depois que as duas partes confirmam, como o Mercado Livre faz com a venda. É variante do eixo "o que soma", e o produto deixa de ser só controle de saldo: passa a ser pagamento com garantia entre prestador e cliente, para qualquer serviço com orçamento.
+
+O que a pesquisa mostra (consultas em 2026-12-08):
+
+- **Já existe.** O [GetNinjas, no Preço Fechado](https://www.getninjas.com.br/precofechado/termos), segura o valor pago até a conclusão do serviço, devolve ao cliente se o profissional não aceita e media disputas. O [Workana](https://help.workana.com/hc/en-us/articles/360041401574) faz o mesmo em projeto de preço fixo e cobra comissão do freelancer (a tabela varia por fonte: 5% a 20%). A demanda por garantia existe, mas os dois são marketplaces com base própria de clientes.
+- **Quem segura o dinheiro.** Reter valor de terceiros é atividade de instituição de pagamento, regida pela [Resolução BCB 80/2021](https://www.normasbrasil.com.br/norma/resolucao-80-2021_411674.html), e o idea-lab não tem autorização. A via que contorna a regra é deixar o provedor autorizado segurar o valor. A busca não achou a regra consolidada do BCB sobre custódia por plataforma; o texto oficial precisa ser lido antes de qualquer decisão.
+- **Provedor.** O [Asaas diz no split](https://docs.asaas.com/docs/split-de-pagamento) para não usar o split quando o repasse depende de aprovação posterior: cria-se a cobrança sem split e transfere-se entre contas Asaas depois (todos com conta). Não achei escrow nativo documentado. A [Stripe Connect aceita cobranças e transferências separadas no Brasil](https://docs.stripe.com/connect/marketplace/tasks/accept-payment/separate-charges-and-transfers), só sem `on_behalf_of`, com repasse sempre automático e diário nas contas brasileiras; o prazo de liberação do saldo não apareceu na busca.
+
+| Critério | Nota | Evidência |
+| --- | --- | --- |
+| Demanda | 3 | GetNinjas e Workana mostram que a garantia é pedida em marketplace. Sem número para prestador autônomo que vende direto: não achei fonte pública. |
+| Disposição a pagar | 3 | Há quem cobre pelo mesmo problema (comissão do Workana). A garantia passa no teste do substituto grátis, porque o Pix direto não protege o cliente. Mas o prestador de aula que já tem o aluno não tem motivo para dividir a taxa, e o painel rápido não foi rodado para esta variante: o `/market` teria de medir. |
+| Aquisição barata | 4 | O link do orçamento vai ao cliente final, que paga por ali: loop de produto. O canal inicial (prestadores sem marketplace) não está nomeado. |
+| Tamanho do MVP | 1 | Divisão de pagamento e marketplace (Stripe Connect) está em "fora do core" e é o fluxo principal, sem contorno. Conta de referência: cadastro e verificação do prestador no provedor (3) + cobrança com saldo retido e repasse (4) + estado do orçamento e confirmação das duas partes (2) + estorno e disputa (3) + página pública do orçamento (1,5) = 13,5 dias, e o item fora do core põe a nota em 1. |
+| Encaixe no portfólio | 3 | Stack do core, pt-br e Brasil, mas área nova (pagamento regulado) e produto diferente do da ideia original. |
+| Potencial de receita | 3 | Comissão de 3% a 5% sobre um pacote de R$ 400 rende R$ 12 a R$ 20 por transação; a R$ 3.000 por ano por prestador seriam R$ 90 a R$ 150 de receita por cliente, abaixo do que a faixa 3 pede se o volume for de aula. Para orçamento de R$ 1.500 ou mais o valor sobe, mas não há evidência de que esse público venha pelo produto. Nota 3 por generosidade com a expansão. |
+| Operação enxuta | 2 | Disputa de "o serviço não foi feito", estorno, bloqueio de valor e atendimento de duas partes exigem mediação humana, e o fluxo depende de conferência manual quando as partes discordam. Cerca de 8 h por semana com 100 clientes. |
+| **Total** | **19/35** | Corte: 25, e a nota 1 em Tamanho do MVP reprova sozinha. |
+
+O que precisa ser verdade para dar certo: um provedor autorizado que segure o valor por orçamento sem o idea-lab custodiar nada (Stripe Connect em separate charges and transfers, ou o Asaas com contas), prestadores que aceitem pagar comissão sem ter marketplace trazendo cliente, e um escopo que não vire um marketplace de serviços.
+
 ## Escolha
 
 Nenhuma passou. A melhor foi `so-professor`, 23 de 35, empatada com a original; o conselho votou 2 pass e 1 fund if, então reprova o gate A. A original ficou em 23. O que mais separa a ideia do corte é o par Disposição a pagar e Receita: no painel, a mediana de "caro" é R$ 19 e a de "caro demais" é R$ 35, então R$ 19,90 já está no limite e rende menos de R$ 240 por cliente em um ano.
+
+O `pagamento-protegido`, testado depois, fechou em 19 de 35, pior que a original: a custódia exige a Stripe Connect (fora do core, nota 1 em Tamanho do MVP) e traz disputa com atendimento humano (Operação 2). Ele não resolve a causa do kill, que é o ticket baixo de quem vende aula, e troca o problema por outro de produto e de regulação.
