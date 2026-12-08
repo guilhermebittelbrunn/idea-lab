@@ -69,6 +69,7 @@ Com a `market-research` e a web:
    teste variantes nos eixos "quem paga" e "onde vende" (política, seção 7) e grave o `variants.md`.
    Se uma variante passar, ela vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o
    veredito é `pivot`, com `variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+   Com `kill` ou `pivot`, grave também o `lesson.md` (política, seção 9).
 
 ## Passo 4 — Escrever
 

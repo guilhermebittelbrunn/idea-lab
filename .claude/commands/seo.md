@@ -96,7 +96,8 @@ Se nenhum canal orgânico traz o cliente dentro do CAC máximo, o critério "aqu
 de reprovar, teste variantes no eixo "onde vende" (política, seção 7): loja de apps de uma plataforma que o
 público já usa, diretório de fornecedores, parceiro que revende ou outro país. Grave o `variants.md`. Se uma
 variante passar, ela vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito
-é `pivot`, com `variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+é `pivot`, com `variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas. Com `kill`
+ou `pivot`, grave também o `lesson.md` (política, seção 9).
 
 Passe o `seo.md` pela `humanizer` antes de salvar, se ela existir.
 
