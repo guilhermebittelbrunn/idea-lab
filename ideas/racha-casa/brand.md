@@ -4,7 +4,7 @@ veredito: continue
 data: 2026-12-08
 ---
 
-# Marca: Racha Casa (recomendado, aguardando a escolha do board)
+# Marca: Racha Casa
 
 A marca não mexe no scorecard, então o veredito segue `continue`. A triagem fechou em 24 de 35 e foi liberada por quem arrastou o card; o risco aberto continua sendo a falta de comprador (0 compras em 100 no painel completo, [`market.md`](market.md)), não o nome.
 
@@ -23,7 +23,32 @@ Gerei 24 nomes em português, entre descritivos ("Racha Casa", "Divide Lar", "Ra
 
 **Recomendado: Racha Casa.** É o único dos quatro que diz o que o produto faz na primeira leitura, com a palavra que o público usa ("rachar as contas da casa"), e isso ajuda nas buscas de cauda longa do [`seo.md`](seo.md) e na página do morador, que chega pelo WhatsApp de alguém que não conhece o app. Já é o nome de trabalho de todo o dossiê, então posicionamento, páginas e comparativos não mudam. O custo é o handle: `@rachacasa` está ocupado, e o perfil fica `@rachacasaapp`. A segunda opção é Acerta Casa, que tem todos os perfis exatos livres. Casa Quite brinca com "quite", mas a palavra soa formal para quem tem 24 anos. Tudo Acertado ficou por último porque sugere que o pagamento foi confirmado, e a triagem proíbe essa promessa: o produto gera o Pix, não confirma que ele caiu.
 
-A escolha final é do board. Se outro nome ganhar, o `kickoff.json` recebe o nome e o resto desta página continua valendo, porque voz e aparência não dependem dele.
+**Escolhido: Racha Casa** (board, 2026-12-08), com o perfil `@rachacasaapp` no Instagram e no X e `rachacasa` no LinkedIn. Na resposta veio uma pergunta: como o nome fica na versão em inglês e em espanhol. A resposta está na seção seguinte.
+
+### Inglês e espanhol
+
+O lançamento é só no Brasil e em pt-br ([`market.md`](market.md)), mas o core entrega a interface em pt-br, en e es desde o primeiro dia ([`.claude/core-stack.md`](../../.claude/core-stack.md)). Então o fork já nasce com as três línguas, mesmo sem vender fora.
+
+**O nome não se traduz.** "Racha Casa" é nome próprio e fica igual nos três idiomas, como Nubank ou Mercado Pago. O que muda por idioma é o texto em volta: a tagline, a descrição da loja e a interface, que vão para as chaves de tradução do `@repo/internationalization`. Traduzir a marca ("Split House", "Divide Casa") criaria três marcas para registrar, três handles e três domínios, e "Divide Casa" ainda esbarra no DivideAe, que já cortei acima.
+
+**Como o nome soa lá fora:**
+
+- **Espanhol:** "casa" é igual. "Racha" existe, mas quer dizer sequência ou rajada ("buena racha" é maré de sorte), não dividir; o verbo "rachar" não existe com esse sentido. Quem fala espanhol lê o nome sem entender o que o produto faz, mas sem nada negativo. Por isso o nome sempre aparece com uma frase descritiva ao lado.
+- **Inglês:** nenhuma das duas palavras tem sentido. O nome vira uma marca opaca e precisa da frase descritiva ainda mais.
+
+**Frase descritiva por idioma**, para usar junto do nome na loja, no `<title>` e na prévia do link:
+
+| Idioma | Tagline | Descritor curto |
+| --- | --- | --- |
+| pt-br | Cada um com a sua parte. E o Pix pronto. | Divida as contas da casa |
+| es | Cada quien con su parte. Y el pago listo. | Divide los gastos de la casa |
+| en | Everyone pays their share. Payment ready. | Split household bills |
+
+Em espanhol e inglês a tagline troca "Pix" por "pago"/"payment": o Pix só existe no Brasil, e prometer Pix a quem não tem não faz sentido. Fora do Brasil o produto perde o diferencial, que é o motivo de o `market.md` não recomendar um segundo país.
+
+**Se um dia houver segundo país:** `rachacasa.com` já serve de domínio global, e a busca do INPI só cobre o Brasil. Antes de investir lá, falta buscar a marca no registro local (IMPI no México, EUIPO na União Europeia, USPTO nos Estados Unidos) e decidir com dados se um nome local converte melhor que "Racha Casa" com descritor. Até lá, a recomendação é uma marca só.
+
+Voz e aparência valem para os três idiomas sem mudança.
 
 ## Voz
 
@@ -82,5 +107,5 @@ Taglines:
 
 ## Perguntas em aberto
 
-- Escolha do nome entre Racha Casa (recomendado), Acerta Casa, Casa Quite e Tudo Acertado: perguntada ao board nesta etapa.
+- Marca fora do Brasil (IMPI, EUIPO, USPTO) não foi buscada, porque o lançamento é só no Brasil. Busque antes de abrir qualquer país novo.
 - Antes de registrar qualquer coisa, quem for registrar deve confirmar a marca nas classes 9 e 42 com um especialista.
