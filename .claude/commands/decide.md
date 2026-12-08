@@ -59,8 +59,8 @@ Confira os itens do gate C que dependem de você:
 - [ ] margem por venda positiva com a infra do portfólio (Vercel Pro incluída);
 - [ ] nota acima do corte e nenhum critério com 1.
 
-Tudo marcado: veredito `graduate`. Qualquer item falho: `kill`, com o motivo. O quarto item do gate, o
-"sim" de quem decide, é a aprovação desta coluna; você não o marca.
+Tudo marcado: veredito `graduate`. Qualquer item falho: `kill`, com o motivo e o `lesson.md` (política, seção
+9). O quarto item do gate, o "sim" de quem decide, é a aprovação desta coluna; você não o marca.
 
 ## Passo 4 — Escrever `ideas/<slug>/decision.md`
 

@@ -43,7 +43,7 @@ Cada card é uma ideia, cada coluna é uma etapa, e cada etapa grava um arquivo 
 
 | Coluna | Comando | Grava | Pergunta |
 | --- | --- | --- | --- |
-| Rascunhos | `/idea` | `idea.md` | nome visível, público ambíguo |
+| Rascunhos | `/idea` | `idea.md` (sem slug, na aba Descobertas: propostas de ideias) | nome visível, público ambíguo |
 | Triagem (gate A) | `/triage` | `triage.md`, `founder/` | nada |
 | Mercado | `/market` | `market.md`, `kickoff.json` (público) | países, se houver empate |
 | Monetização | `/monetize` | `pricing.md`, `founder/numbers.json`, `founder/cfo.md`, `kickoff.json` (cobrança) | modelo de cobrança |
@@ -73,6 +73,7 @@ trabalho.
 | `tools/mirofish/` | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` (MiroFish + Neo4j) e `.env.example`; o código do fork fica em `src/`, fora do git |
 | `ideas/<slug>/` | Dossiê de uma ideia |
 | `ideas/PORTFOLIO.md` | Índice de todas as ideias |
+| `ideas/LESSONS.md` | Lições das ideias reprovadas e do que passou; o `/graduate` escreve, o `/idea` e a descoberta leem |
 
 ## Caminhos das skills `founder-*`
 

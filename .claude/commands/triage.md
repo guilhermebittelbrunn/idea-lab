@@ -22,8 +22,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 - O foco é o slug do card (`get_card`). A ideia está em `ideas/<slug>/idea.md`, na branch do card.
 - Esta etapa **não pergunta**: o gate A é a aprovação da coluna. Use `post_update` depois do conselho e
   depois do painel, porque são as partes longas.
-- Termine com commit de `ideas/<slug>/triage.md`, `ideas/<slug>/variants.md` (quando houver) e
-  `ideas/<slug>/founder/` (`docs(ideas): ...`), push, `attach_artifact` do `triage.md` e do `variants.md` e
+- Termine com commit de `ideas/<slug>/triage.md`, `ideas/<slug>/variants.md` e `ideas/<slug>/lesson.md` (quando
+  houver) e `ideas/<slug>/founder/` (`docs(ideas): ...`), push, `attach_artifact` de cada um desses arquivos e
   `complete_stage(success)`, com o veredito e a nota na primeira linha do `summary`. `kill` e `pivot` também
   são `success`: a etapa cumpriu o papel dela.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
@@ -159,9 +159,13 @@ Taxa de compra (é teto, não previsão) e as objeções mais repetidas.
 O que o /market e o /monetize precisam confirmar primeiro.
 ```
 
-Passe o arquivo pela `humanizer` antes de salvar, se ela existir.
+Com `kill` ou `pivot`, grave também o `ideas/<slug>/lesson.md`, no formato da seção 9 da política, usando os
+padrões do `ideas/LESSONS.md`. A lição é para quem vai ter a próxima ideia: diga o que fez esta falhar e o que
+teria mudado o resultado, sem repetir o `triage.md`.
+
+Passe os arquivos pela `humanizer` antes de salvar, se ela existir.
 
 ## Pronto quando
 
-O `triage.md` tem a nota, a evidência de cada critério e o veredito, e o `variants.md` existe sempre que a ideia
-original não passou.
+O `triage.md` tem a nota, a evidência de cada critério e o veredito; o `variants.md` existe sempre que a ideia
+original não passou; e o `lesson.md` existe em todo `kill` e `pivot`.
