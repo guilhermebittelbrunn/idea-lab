@@ -33,6 +33,8 @@ Continue por decisão de quem acompanha o board: o veredito da triagem era kill,
 O gate passa, mas a nota 22 reprova pelo corte.
 
 ## Área regulada
+**Nota da rodada de 2026-12-08, sobre o pedido do card:** a ideia como está continua fora da área regulada, mas a variante `garantia-repasse` (reter o pagamento até o cliente confirmar) entra nela. Guardar dinheiro de terceiros e repassar é serviço de pagamento, que exige autorização do Banco Central ([Resolução BCB 80/2021](https://www.legisweb.com.br/legislacao/?id=411674), consulta 2026-12-08), e só cabe por parceiro autorizado. Também cai em "Stripe Connect", item fora do core sem contorno (MVP nota 1). Nota 20/35 e detalhes em `variants.md`; não passa, e a conta não muda a nota da original.
+
 Não se aplica. O produto emite orçamento e recibo e mostra um código Pix estático do prestador; não guarda dinheiro, não faz cobrança integrada a banco, não trata dado sensível nem de menor. O recibo não pode afirmar pagamento que o app não confirma.
 
 ## Conselho
@@ -46,6 +48,9 @@ Offers 4 (fund if), Monopoly 3 (pass), Product 5 (fund if). Riscos que mais de u
 
 ## Painel rápido
 1 compra em 20 (5%), e é teto, não previsão (`founder/panel-quick/results.md`). Dezessete recusas por hábito: o WhatsApp com áudio, foto e Pix já resolve, ou já existe app grátis. Objeções repetidas: não ter tempo de cadastrar catálogo e dados; o cliente pessoa física pode não abrir link; mensalidade pesa em mês fraco; o Pix copia e cola não confirma pagamento. Três recusas dizem que cobrança só por orçamento aceito mudaria a resposta. Faixa de preço aceitável: R$ 9 a R$ 25, com R$ 40 como "caro demais"; o Pro de R$ 19,90 cabe, mas nenhum comprador o aceitou. Os quatro fotógrafos recusaram e disseram que orçamento de evento é pacote com data e sinal.
+
+## Pedido do card (2026-12-08): retenção do repasse
+Testei como variante `garantia-repasse`: 20 de 35, sem passar (MVP 1, Operação 2, parecer jurídico pendente). O veredito `continue` da rodada anterior não muda. Se a ideia seguir, a retenção é a melhor candidata a diferencial, mas só depois de: parecer sobre custódia, um parceiro que retenha e divida o valor, e prestador real dizendo que aceita receber depois. Uma versão sem custódia (sinal direto ao prestador, plataforma só registra a confirmação do cliente) não foi testada.
 
 ## Riscos para as próximas etapas
 Ideia descartada. Para reabrir, seria preciso evidência nova: um prestador real que pague por algo que o Fechou não faz, a taxa de aceite de clientes pessoa física pelo link, um canal com custo de aquisição conhecido e volume de busca real (Planejador de Palavras-chave). Estas lacunas não foram fechadas: Reddit, grupos de Facebook e comentários de YouTube não foram lidos, e os preços dos concorrentes vêm de páginas deles ou de agregadores.
