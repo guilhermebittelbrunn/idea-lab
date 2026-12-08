@@ -1,6 +1,7 @@
 ---
 etapa: triage
-veredito: kill
+veredito: continue
+decisao: guilhermebittelbrunn arrastou o card depois do kill (Seguir mesmo assim), 2026-12-08
 nota: 22
 data: 2026-12-08
 motivo: original com 22/35 e melhor variante (fotografo) com 20/35; o Fechou já entrega aceite, lembrete, Pix e recibo de graça até 30 orçamentos por mês, e o produto não faz nada a mais
@@ -9,7 +10,7 @@ motivo: original com 22/35 e melhor variante (fotografo) com 20/35; o Fechou já
 # Triagem: Orçamento por Link
 
 ## Veredito
-Kill. A ideia original fica em 22 de 35, abaixo do corte de 25. O espaço que ela apontava como livre já está ocupado: o Fechou junta aceite registrado, lembrete após 3 dias sem resposta, Pix e recibo, grátis até 30 orçamentos por mês. A melhor variante testada, o nicho de fotógrafo, tem 20 de 35 (`variants.md`).
+Continue por decisão de quem acompanha o board: o veredito da triagem era kill, e arrastar o card vale como "Seguir mesmo assim" (política, seção 3). A análise abaixo não mudou. A ideia original fica em 22 de 35, abaixo do corte de 25. O espaço que ela apontava como livre já está ocupado: o Fechou junta aceite registrado, lembrete após 3 dias sem resposta, Pix e recibo, grátis até 30 orçamentos por mês. A melhor variante testada, o nicho de fotógrafo, tem 20 de 35 (`variants.md`).
 
 ## Scorecard
 | Critério | Nota | Evidência |
