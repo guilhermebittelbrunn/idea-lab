@@ -1,7 +1,7 @@
 ---
-description: Simula a reação do público a uma ideia com o MiroFish, rodando na máquina local, entre as Telas e a Decisão. Decide pela política se a simulação vale o tempo; quando vale, escreve a pergunta, roda o scripts/mirofish/simulate.mjs e resume o relatório em ideas/<slug>/simulation.md. Não pergunta nada.
+description: Simula a reação do público a uma ideia com o MiroFish, rodando na máquina local, entre as Telas e a Decisão. Decide pela política se a simulação vale o tempo; quando vale, escreve a pergunta, roda o scripts/mirofish/simulate.mjs e resume o relatório em ideas/<slug>/simulation.md. Só pergunta quando uma variante salva a ideia de um kill.
 argument-hint: "<slug> [--force] [--board <card-id>]"
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, AskUserQuestion
 ---
 
 # /simulate
@@ -22,6 +22,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
 - Esta etapa **não pergunta**. Decida pela política e registre em "Decisões tomadas sem você".
+  A única exceção é uma variante que passa antes de um `kill`: ela vira `ask`, como manda a seção 5 da
+  política.
 - Ela roda só no runner local (`runners: [local]` no `.kanban/board.yml`), porque o MiroFish está na sua
   máquina.
 - Se o script sair com código 2 (MiroFish fora do ar), termine com `failed` e o motivo "MiroFish fora do
@@ -37,7 +39,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 1. Slug = primeiro argumento. Leia o dossiê até aqui: `idea.md`, `triage.md`, `market.md`, `pricing.md`,
    `seo.md`, `brand.md` e `screens-review.md`.
 2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>".
+   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
+   (política, seção 3).
 
 ## Passo 1 — Simular ou pular
 
@@ -85,7 +88,8 @@ Leia o `report.md` e escreva em português:
 ```markdown
 ---
 etapa: simulate
-veredito: continue | kill
+veredito: continue | pivot | kill
+variante: <id, só no pivot>
 simulada: sim | não
 data: AAAA-MM-DD
 motivo: <no kill, ou por que foi pulada>
@@ -108,8 +112,11 @@ Rodadas, ações e os ids do `run.json`.
 ## Decisões tomadas sem você
 ```
 
-O veredito é `continue` quase sempre: quem revisa a nota é o `/decide`. Use `kill` só quando a persona
-principal recusa o preço planejado e nenhuma objeção dá para resolver dentro do MVP, e diga por quê.
+O veredito é `continue` quase sempre: quem revisa a nota é o `/decide`. `kill` só cabe quando a persona
+principal recusa o preço planejado e nenhuma objeção dá para resolver dentro do MVP. Antes, teste variantes
+nos eixos "como cobra" e "o que soma" (política, seção 7) e grave o `variants.md`. Se uma variante passar, ela
+vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
 
 Passe o `simulation.md` pela `humanizer` antes de salvar, se ela existir.
 

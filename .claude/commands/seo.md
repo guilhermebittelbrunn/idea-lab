@@ -1,7 +1,7 @@
 ---
-description: Planeja a aquisição orgânica de uma ideia. Levanta palavras-chave por idioma, as páginas da landing e o CAC máximo que os números permitem, e grava em ideas/<slug>/seo.md. Não pergunta nada.
+description: Planeja a aquisição orgânica de uma ideia. Levanta palavras-chave por idioma, as páginas da landing e o CAC máximo que os números permitem, e grava em ideas/<slug>/seo.md. Só pergunta quando uma variante salva a ideia de um kill.
 argument-hint: "<slug> [--board <card-id>]"
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, WebSearch, WebFetch
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, WebSearch, WebFetch, AskUserQuestion
 ---
 
 # /seo
@@ -20,6 +20,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
 - Esta etapa **não pergunta**. Decida e registre em "Decisões tomadas sem você".
+  A única exceção é uma variante que passa antes de um `kill`: ela vira `ask`, como manda a seção 5 da
+  política.
 - Termine com commit de `ideas/<slug>/seo.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
   `attach_artifact` do `seo.md` e `complete_stage(success)`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
@@ -30,7 +32,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 1. Slug = primeiro argumento. Leia o dossiê até aqui: `idea.md`, `triage.md`, `market.md`, `pricing.md` e
    o `founder/` da ideia.
 2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>".
+   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
+   (política, seção 3).
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`.
 Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skills `founder-*`".
@@ -66,9 +69,10 @@ lançamento.
 ```markdown
 ---
 etapa: seo
-veredito: continue | kill
+veredito: continue | pivot | kill
+variante: <id, só no pivot>
 data: AAAA-MM-DD
-motivo: <só no kill>
+motivo: <só no kill e no pivot>
 ---
 
 # SEO: <nome de trabalho>
@@ -88,8 +92,11 @@ Comunidades e lugares do nicho, sem anúncio pago.
 ## Decisões tomadas sem você
 ```
 
-Se nenhum canal orgânico traz o cliente dentro do CAC máximo, o critério "aquisição barata" cai para 1 e
-o veredito é `kill`.
+Se nenhum canal orgânico traz o cliente dentro do CAC máximo, o critério "aquisição barata" cai para 1. Antes
+de reprovar, teste variantes no eixo "onde vende" (política, seção 7): loja de apps de uma plataforma que o
+público já usa, diretório de fornecedores, parceiro que revende ou outro país. Grave o `variants.md`. Se uma
+variante passar, ela vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito
+é `pivot`, com `variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
 
 Passe o `seo.md` pela `humanizer` antes de salvar, se ela existir.
 

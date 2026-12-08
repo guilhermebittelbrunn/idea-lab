@@ -31,7 +31,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 1. Slug = primeiro argumento. Leia o dossiê inteiro em `ideas/<slug>/`, inclusive `founder/`,
    `kickoff.json`, `screens-review.md` e o `simulation.md`, quando houver.
 2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>".
+   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
+   (política, seção 3).
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
 inclusive nos argumentos do `compile.py`.
@@ -45,8 +46,10 @@ mão. "Incomplete" reprova o gate C: diga qual número falta e qual etapa deveri
 
 ## Passo 2 — Nota final
 
-Refaça o scorecard com tudo o que as etapas levantaram. Para cada critério, compare com a nota da triagem e
-diga o que mudou e por quê.
+Refaça os sete critérios do scorecard com tudo o que as etapas levantaram. Para cada um, compare com a nota da
+triagem e diga o que mudou e por quê. Potencial de receita usa o modelo escolhido e a seção "Expansão" do
+`pricing.md`; Operação enxuta usa o fluxo do `kickoff.json`. Não teste variantes novas: se a ideia reprovar, diga
+no motivo qual eixo da seção 7 da política poderia salvá-la numa rodada nova.
 
 ## Passo 3 — Gate C e veredito
 
@@ -65,7 +68,8 @@ Tudo marcado: veredito `graduate`. Qualquer item falho: `kill`, com o motivo. O 
 ---
 etapa: decide
 veredito: graduate | kill
-nota: <0-25>
+variante: <id, quando a ideia passou por pivot>
+nota: <0-35>
 data: AAAA-MM-DD
 motivo: <uma linha>
 ---
@@ -81,7 +85,7 @@ Uma frase.
 ## Gate C
 - [ ] founder-plan: <Profitable / Not yet / Incomplete>
 - [ ] Margem por venda: <valor, com a infra>
-- [ ] Nota: <n>/25
+- [ ] Nota: <n>/35
 - [ ] "Sim" de quem decide: aprovação da coluna Decisão
 
 ## Números
@@ -92,6 +96,10 @@ Os três maiores, cada um com o que fazer e quando.
 
 ## Se graduar
 Nome do repositório sugerido (kebab-case do nome escolhido) e o que o `/kickoff --specs` do fork vai receber.
+
+## Expansão
+Os itens da seção "Expansão" do `pricing.md` que sobreviveram às etapas, em ordem de prioridade. São o começo do
+backlog do fork, depois do MVP.
 
 ## Regra dos 90 dias
 Data-limite: 90 dias depois do lançamento sem venda, o app congela ou sai do ar.

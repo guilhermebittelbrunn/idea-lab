@@ -37,7 +37,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 1. Slug = primeiro argumento. Leia o dossiê e o `ideas/<slug>/kickoff.json`. Sem `kickoff.json`, pare: as
    etapas anteriores não rodaram.
 2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>".
+   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
+   (política, seção 3).
 3. Veja se já existem telas em `ideas/<slug>/screens/`. Com telas, pule para o passo 4.
 
 ## Passo 1 — Domínio
@@ -53,8 +54,13 @@ Preencha no `kickoff.json`, no formato de `scripts/kickoff/documents.mjs`:
 - `flows`: `name` e `steps` (um passo por linha), começando pelo fluxo que gera a primeira venda.
 - `rules`: as regras de negócio, uma por linha.
 
-O MVP cabe no core: CRUD, auth e cobrança. Integração externa pesada é sinal de que o MVP cresceu demais;
-volte ao critério "tamanho do MVP" e, se ele cair para 1, o veredito é `kill`.
+Ligue só o que o fluxo principal precisa, conferindo na [`core-stack.md`](../core-stack.md) o que o core já
+traz pronto. Refaça a conta de tamanho da mesma tabela com as entidades, fluxos e regras que você acabou de
+escrever: se passar de 3 semanas ou entrar um item "fora do core" no fluxo principal, volte ao critério
+"tamanho do MVP". Se ele cair para 1, teste antes um MVP menor no eixo "o que soma" (política, seção 7): o
+mesmo problema com menos telas, regras ou integrações. Grave o `variants.md`. Se uma variante passar, ela vira
+pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
 
 ## Passo 2 — Telas
 
@@ -83,8 +89,9 @@ quando houver, `purpose`, `states` (dos estados do formulário: vazio, carregand
 
 1. Cada tela do `kickoff.json` tem um arquivo em `ideas/<slug>/screens/`. Ligue o arquivo à tela no campo
    `design` e rode o `--render` de novo.
-2. Abra cada tela e responda, em uma linha cada, o gate da seção 5 do `docs/DESIGN.md` do core:
-   específico, evidência, estados, conteúdo, hierarquia e limites. Um "não" reprova a tela.
+2. Abra cada tela e responda, em uma linha cada, o gate da seção 5 do
+   [`core/docs/DESIGN.md`](../../core/docs/DESIGN.md): específico, evidência, estados, conteúdo, hierarquia e
+   limites. Um "não" reprova a tela.
 3. Escreva o resultado em `ideas/<slug>/screens-review.md`, tela por tela. Ele é o arquivo da etapa e
    carrega o veredito, porque o `SCREENS.md` é regenerado a cada `--render`. (Não use `screens.md`: no macOS
    ele colide com o `SCREENS.md`.)
@@ -92,9 +99,10 @@ quando houver, `purpose`, `states` (dos estados do formulário: vazio, carregand
 ```markdown
 ---
 etapa: screens
-veredito: continue | kill
+veredito: continue | pivot | kill
+variante: <id, só no pivot>
 data: AAAA-MM-DD
-motivo: <só no kill>
+motivo: <só no kill e no pivot>
 ---
 
 # Gate B: <nome>

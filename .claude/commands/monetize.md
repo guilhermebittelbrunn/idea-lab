@@ -32,7 +32,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 1. Slug = primeiro argumento. Leia `idea.md`, `triage.md` e `market.md` em `ideas/<slug>/`, e o
    `founder/` da ideia.
 2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>".
+   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
+   (política, seção 3).
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
 inclusive nos argumentos dos scripts Python (ex.:
@@ -41,22 +42,33 @@ Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skil
 
 ## Passo 1 — Custos da infra
 
-Monte o custo variável e fixo por cliente com a stack do core: Vercel Pro (US$ 20/mês, exigida para uso
-comercial), Firebase no plano Blaze, Stripe (taxa por transação do país de lançamento), Resend e o que
-mais o MVP usar. Cada preço com URL e data. O custo fixo da infra é dividido pelo portfólio só quando
-houver mais de um app no ar (`ideas/PORTFOLIO.md`); até lá, ele é todo desta ideia.
+Monte o custo variável e fixo por cliente com a stack do core ([`core-stack.md`](../core-stack.md), seção de
+custos, e [`core/docs/PAYMENTS.md`](../../core/docs/PAYMENTS.md) para os métodos de cobrança): Vercel Pro
+(US$ 20/mês, exigida para uso comercial), Firebase no plano Blaze, Stripe (taxa por transação do país de
+lançamento), Resend e o que mais o MVP usar. Cada preço com URL e data. O custo fixo da infra é dividido pelo
+portfólio só quando houver mais de um app no ar (`ideas/PORTFOLIO.md`); até lá, ele é todo desta ideia.
 
 ## Passo 2 — Preço e oferta
 
 1. `founder-pricing`: faixa de preço a partir do painel (`founder/panel/answers`) e dos concorrentes.
-2. `founder-offer`: planos e o que entra em cada um, a partir das objeções do painel.
+2. **Três modelos de cobrança, pelo menos.** Além do que o rascunho supôs, compare dois outros entre avulso, por
+   evento, assinatura, pacote de créditos, atacado para quem revende e licença por turma ou equipe. Para cada um:
+   receita por cliente no primeiro ano, quem paga e o que o concorrente mais próximo faz. Esse número revisa o
+   critério Potencial de receita.
+3. `founder-offer`: planos e o que entra em cada um, a partir das objeções do painel e do modelo que ganhou.
+4. **Expansão:** o que o cliente compraria depois do MVP (plano maior, recurso pago, compra que se repete,
+   segundo público), cada item com a evidência de que alguém paga por ele. Não entra no MVP: vai para a seção
+   "Expansão" do `pricing.md`.
 
 ## Passo 3 — CFO
 
 `founder-cfo`: grava `founder/numbers.json` e roda o `unit_economics.py`, que grava `founder/cfo.md`.
 Margem por venda, ponto de equilíbrio e ano 1 saem do script, nunca à mão.
 
-Se a margem por venda não fica positiva em nenhum preço que o painel aceita, o veredito é `kill`.
+Se a margem por venda não fica positiva em nenhum preço que o painel aceita, teste variantes no eixo "como
+cobra" (política, seção 7), usando os modelos do passo 2, e grave o `variants.md`. Se uma variante passar, ela
+vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
 
 ## Passo 4 — Modelo de cobrança
 
@@ -70,14 +82,17 @@ board, siga o bloco acima. Com a resposta, feche os planos.
 ```markdown
 ---
 etapa: monetize
-veredito: continue | kill
+veredito: continue | pivot | kill
+variante: <id, só no pivot>
 data: AAAA-MM-DD
-motivo: <só no kill>
+motivo: <só no kill e no pivot>
 ---
 
 # Monetização: <nome de trabalho>
 
 ## Modelo de cobrança
+## Modelos comparados
+| Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 ## Planos
 | Plano | Preço | O que inclui | Para quem |
 ## Faixa de preço
@@ -86,6 +101,8 @@ De onde veio (painel, concorrentes) e o preço escolhido.
 Margem por venda, ponto de equilíbrio e ano 1, copiados do `founder/cfo.md`.
 ## Custos da infra
 | Item | Custo | Fonte |
+## Expansão
+| O que | Para quem | Evidência de que pagam |
 ## Perguntas em aberto
 ```
 
