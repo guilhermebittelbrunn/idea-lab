@@ -116,7 +116,8 @@ O veredito é `continue` quase sempre: quem revisa a nota é o `/decide`. `kill`
 principal recusa o preço planejado e nenhuma objeção dá para resolver dentro do MVP. Antes, teste variantes
 nos eixos "como cobra" e "o que soma" (política, seção 7) e grave o `variants.md`. Se uma variante passar, ela
 vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
-`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas. Com `kill` ou `pivot`,
+grave também o `lesson.md` (política, seção 9).
 
 Passe o `simulation.md` pela `humanizer` antes de salvar, se ela existir.
 

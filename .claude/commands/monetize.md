@@ -68,7 +68,8 @@ Margem por venda, ponto de equilíbrio e ano 1 saem do script, nunca à mão.
 Se a margem por venda não fica positiva em nenhum preço que o painel aceita, teste variantes no eixo "como
 cobra" (política, seção 7), usando os modelos do passo 2, e grave o `variants.md`. Se uma variante passar, ela
 vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
-`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas. Com `kill` ou `pivot`,
+grave também o `lesson.md` (política, seção 9).
 
 ## Passo 4 — Modelo de cobrança
 
