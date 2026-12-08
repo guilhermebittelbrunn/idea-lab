@@ -2,7 +2,7 @@
   "version": 1,
   "product": {
     "name": "",
-    "tagline": "",
+    "tagline": "Cada um com a sua parte. E o Pix pronto.",
     "problem": "Quem divide a casa refaz o rateio todo mês numa planilha ou no bloco de notas, manda no grupo do WhatsApp e cobra quem esqueceu; a conta de luz muda e o Splitwise grátis limita as despesas por dia.",
     "audience": "Quem organiza as contas de uma casa dividida no Brasil: o jovem de 18 a 35 anos que monta a planilha todo mês numa república ou apartamento com 3 a 6 pessoas. Persona: Bruna, 24, divide apartamento com 3 pessoas, é quem faz a conta e cobra no grupo.",
     "valueProposition": "",
@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
-    "radius": "md",
-    "font": "Geist",
-    "style": "minimal",
-    "tone": "",
-    "references": "",
+    "primaryColor": "#B54A2A",
+    "accentColor": "#F2B544",
+    "radius": "lg",
+    "font": "Plus Jakarta Sans",
+    "style": "friendly",
+    "tone": "Direta, leve e justa, como um colega de casa organizado: valor e prazo primeiro, a conta sempre à mostra, sem sermão e sem prometer que o Pix foi confirmado.",
+    "references": "Clareza de valores do Nubank e do Mercado Pago (número grande, uma ação por tela); terracota e amarelo sobre creme, longe do verde e do azul do nicho e do verde-água do Pix.",
     "logoUrl": ""
   }
 }
