@@ -1,0 +1,87 @@
+{
+ "n": 20,
+ "seed": 574815,
+ "customer": {
+  "business": "Fiado em Dia, app web de caderneta de fiado com extrato por link e cobrança por WhatsApp com Pix",
+  "target": "Donos de pequeno comércio de bairro no Brasil (mercadinho, padaria, açougue, lanchonete, salão, loja de roupa) que vendem fiado e anotam em caderneta, planilha ou WhatsApp",
+  "where": "Brasil, bairros de cidades pequenas e médias",
+  "age": [
+   25,
+   62
+  ],
+  "segments": [
+   {
+    "name": "Dono de mercadinho ou açougue",
+    "share": 0.35,
+    "income": [
+     3000,
+     9000
+    ]
+   },
+   {
+    "name": "Dono de padaria ou lanchonete",
+    "share": 0.3,
+    "income": [
+     3500,
+     10000
+    ]
+   },
+   {
+    "name": "Dono de salão ou loja de roupa",
+    "share": 0.35,
+    "income": [
+     2500,
+     8000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Caderneta fiel",
+    "share": 0.25,
+    "how": "Anota tudo no caderno há anos e confia mais no papel que em qualquer app."
+   },
+   {
+    "name": "Planilha ou WhatsApp",
+    "share": 0.2,
+    "how": "Já tentou controlar em planilha ou nas mensagens do WhatsApp."
+   },
+   {
+    "name": "Já testou app de fiado",
+    "share": 0.15,
+    "how": "Baixou um app de fiado, usou pouco e voltou ao papel."
+   },
+   {
+    "name": "Caçador de grátis",
+    "share": 0.15,
+    "how": "Só usa o que tem plano grátis e desiste se o limite apertar."
+   },
+   {
+    "name": "Inadimplência alta",
+    "share": 0.15,
+    "how": "Tem muito dinheiro parado no fiado e se incomoda de cobrar conhecidos."
+   },
+   {
+    "name": "Caixa lança, dono paga",
+    "share": 0.1,
+    "how": "Quem lança é o funcionário do caixa; o dono decide a assinatura."
+   }
+  ],
+  "objections": [
+   "Escrever no papel é mais rápido que abrir o celular com a loja cheia",
+   "Já uso caderneta ou planilha de graça",
+   "Existem apps de fiado como Pindureta e Fiado Fácil",
+   "Meu cliente não vai abrir link nenhum",
+   "Tenho que dar baixa no Pix à mão e vou esquecer",
+   "Não quero pagar mensalidade por algo que o papel faz",
+   "Cobrar por WhatsApp constrange o cliente conhecido"
+  ],
+  "habits": [
+   "você atende no balcão com a loja cheia e uma mão ocupada",
+   "você usa o WhatsApp o dia todo para falar com clientes e fornecedores",
+   "você recebe vários pagamentos por Pix na sua chave",
+   "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+  ]
+ },
+ "pitch": "Fiado em Dia, app no navegador do celular para quem vende fiado no comércio de bairro.\nVocê lança a compra e o pagamento de cada cliente, vê quanto cada um deve e há quanto tempo, e o cliente abre o próprio extrato por um link, sem cadastro.\nPara cobrar, um toque abre o seu WhatsApp com a mensagem pronta e o Pix copia e cola no valor do saldo. Você dá baixa à mão quando o Pix cai.\nGrátis até 15 clientes com saldo aberto. Plano da loja: R$ 19,90 por mês, com clientes ilimitados e relatório mensal."
+}

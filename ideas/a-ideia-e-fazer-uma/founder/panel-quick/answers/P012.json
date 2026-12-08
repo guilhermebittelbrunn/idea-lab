@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho pouco e R$ 29 a R$ 69 para mandar uma mensagem que eu já mando de graça pelo WhatsApp. Não vejo o presente pronto antes de pagar, e na dúvida prefiro resolver do meu jeito.",
+  "objection": "Não sei se a pessoa vai achar que valeu o dinheiro, já que o conteúdo fica guardado e só abre numa data. Se eu esquecer de algo, não tem como arrumar sem pagar de novo.",
+  "would_change_my_mind": "Ver um exemplo real de cápsula aberta por alguém, com a pessoa reagindo, e um preço de até R$ 15.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

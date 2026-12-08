@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não compro de site novo sem conhecer a marca. Ainda por cima ponho cartão ou Pix numa coisa que só existe depois que a pessoa recebe um e-mail, e não tenho como saber se essa página vai estar lá daqui a um ano.",
+  "objection": "O e-mail da pessoa pode mudar até lá, e aí a cápsula nunca chega. Também não sei quem está por trás disso nem o que acontece se a empresa sumir.",
+  "would_change_my_mind": "Uma marca conhecida, com avaliações de gente que já recebeu a cápsula, e a opção de pagar só depois de conferir o link de visualização.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 45
+}

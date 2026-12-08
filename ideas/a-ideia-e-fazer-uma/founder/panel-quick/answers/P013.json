@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não tenho um aniversário ou data marcante chegando agora e, se tivesse, ainda ia comparar com um cartão físico ou uma mensagem no WhatsApp, que são de graça. Pagar R$ 29 por um e-mail que vai chegar daqui a meses, de um site que nunca ouvi falar, não me parece uma troca boa.",
+  "objection": "Um e-mail com link de uma data no futuro parece coisa de spam ou golpe. Quem garante que a cápsula vai chegar e que o link não é uma armadilha?",
+  "would_change_my_mind": "Ver uma cápsula de exemplo aberta, com um teste grátis ou um jeito de conferir que a entrega funciona antes de pagar.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}
