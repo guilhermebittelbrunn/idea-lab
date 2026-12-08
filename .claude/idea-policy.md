@@ -110,9 +110,31 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 - Qualquer etapa pode matar a ideia quando o que levantou derruba um critério do scorecard ou um gate, depois
   de testar as variantes do eixo que falhou (seção 7). O veredito `kill` fica no arquivo da etapa, junto com o
   motivo.
-- Com uma ideia morta, as etapas seguintes leem o veredito e não fazem nenhum trabalho. Cada uma termina
-  com `success` e o resumo "ideia descartada em <etapa>". Só o `/graduate` grava algo: a linha da ideia no
-  `ideas/PORTFOLIO.md`.
+- Todo `kill` e todo `pivot` gravam também o `ideas/<slug>/lesson.md`, no mesmo commit da etapa (seção 9).
+- **Quem descarta é quem acompanha o board.** No board, o `kill` não descarta sozinho: vira uma pergunta, numa
+  chamada `ask`, com três opções: "Descartar" (a recomendada), "Seguir mesmo assim" e "Seguir com a variante
+  <id>" (a melhor do `variants.md`, quando houver uma). A etapa grava os arquivos dela com o veredito `kill`,
+  termina com `needs_input`, e o card fica na coluna da etapa esperando a resposta.
+- **Na rodada seguinte**, com a resposta no `get_card`, a etapa não refaz a análise; ela aplica a decisão:
+  - "Descartar": termina com `outcome: discarded` e o motivo na primeira linha do `summary`. O
+    `.kanban/board.yml` manda o card para a Graduação (`discard.via: graduate`): o `/graduate` grava a linha da
+    ideia no `ideas/PORTFOLIO.md` e a lição no `ideas/LESSONS.md`, a PR dessa coluna leva tudo para a `main` e,
+    no merge, o card vai para Descartados;
+  - "Seguir mesmo assim": muda o veredito do arquivo da etapa para `continue`, com `decisao:` (quem decidiu e a
+    data) no frontmatter, e termina com `success`;
+  - "Seguir com a variante": muda o veredito para `pivot`, com `variante: <id>`, e termina com `success`.
+- **Avançar o card é seguir.** Quando uma pessoa leva adiante um card cuja ideia está com `kill` (arrasta para
+  uma coluna seguinte ou clica em "Aprovar e seguir": `run.trigger` `drag` ou `approve` no `get_card`), isso
+  vale como "Seguir mesmo assim". A etapa que começa troca o veredito do arquivo que deu o `kill` para
+  `continue`, com `decisao:` (quem disparou e a data), commita a troca e faz o trabalho dela normalmente. Fora do
+  board, rodar uma etapa à mão numa ideia com `kill` é a mesma decisão. Se o card pulou colunas, as etapas que
+  ficaram para trás não rodam sozinhas: o relatório diz quais arquivos o dossiê ainda não tem.
+- **Num ciclo** (`--cycle`), ninguém responde antes de o ciclo acabar: a etapa descarta direto (`discarded`) e
+  registra a decisão em `complete_stage.decisions` com `product: true`, para aparecer em "Para revisar".
+  "Reabrir", no board, traz a ideia de volta à etapa de onde saiu.
+- Se uma etapa rodar numa ideia já morta sem que uma pessoa a tenha disparado (o board avançou sozinho, com
+  `run.trigger` `transition`), ela lê o veredito, não faz nenhum trabalho e termina com `success` e o resumo
+  "ideia descartada em <etapa>".
 
 ## 4. Outras regras
 
@@ -138,6 +160,7 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 | Recurso do core ligado ou desligado | O que o MVP precisa; na dúvida, desligado |
 | Simular ou pular, no `/simulate` | Pela seção 6; quando pula, registra o motivo |
 | Rodadas do MiroFish | 10 |
+| Veredito `kill` em qualquer etapa | Vira pergunta: Descartar (recomendado), Seguir mesmo assim ou Seguir com a variante (seção 3); num ciclo, descarta e registra em "Para revisar" |
 | Variante que passa no `/triage` | `pivot` direto; a aprovação da coluna Triagem é o "sim" |
 | Variante que passa em outra etapa | Vira pergunta, com a variante recomendada (é decisão de produto); num ciclo, decisão com `product: true` |
 | Mais de uma variante passa | A de maior nota; no empate, a de maior nota em Operação enxuta e depois em Potencial de receita |
@@ -215,3 +238,42 @@ dados de menores (LGPD), e produto para crianças. Quando a ideia toca uma delas
 
 Modelo, canal ou promessa proibidos fazem o item do gate A falhar. Variante que contorna a regra vale; variante
 que depende de interpretar a regra a favor não vale.
+
+## 9. Lições
+
+Cada ideia que reprova, ou que só passa com outra versão, ensina algo para a próxima. A lição é escrita na hora,
+pela etapa que deu o veredito, e chega à `main` pela PR da Graduação.
+
+**Na etapa:** com `kill` ou `pivot`, grave `ideas/<slug>/lesson.md` no mesmo commit da etapa e, no board, ligue o
+arquivo ao card com `attach_artifact`. Se a ideia já tem um `lesson.md` de uma etapa anterior (um `pivot` que
+depois morreu, por exemplo), acrescente uma seção nova em vez de apagar a antiga.
+
+```markdown
+---
+slug: <slug>
+nome: <nome de trabalho>
+etapa: triage
+veredito: kill | pivot
+data: AAAA-MM-DD
+padroes: [substituto-gratis, sem-canal]
+---
+
+# <nome>: <a lição em uma linha>
+
+- **Por que falhou:** os critérios que ficaram abaixo do necessário, com nota e evidência em uma linha cada.
+- **Variantes testadas:** id, eixo e por que não passou; no `pivot`, qual passou e por quê.
+- **O que teria mudado o resultado:** o sinal ou a condição que faria a ideia passar.
+- **Para a próxima ideia:** uma regra prática, escrita para quem está tendo uma ideia nova.
+```
+
+**Padrões.** `padroes` usa os ids da tabela de padrões do [`ideas/LESSONS.md`](../ideas/LESSONS.md). Um padrão
+novo entra com id em kebab-case e uma linha de descrição no próprio `lesson.md`; o `/graduate` o acrescenta à
+tabela.
+
+**Na `main`:** o `/graduate` de uma ideia morta junta o `lesson.md` ao `ideas/LESSONS.md` (uma entrada por
+ideia; se a ideia já tem entrada, ela é substituída) e recalcula a contagem de cada padrão. Uma ideia graduada
+entra na seção "O que passou", com os critérios que a fizeram passar. Quem lê o arquivo:
+
+- o `/idea`, ao escrever um rascunho, avisa quando a ideia repete um padrão que já reprovou;
+- a descoberta (o `/idea` disparado pela aba Descobertas, sem slug) usa o arquivo como base para não propor de
+  novo o que já falhou e para buscar ideias com os padrões que passaram.
