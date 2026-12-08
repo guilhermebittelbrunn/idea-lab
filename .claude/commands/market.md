@@ -33,7 +33,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 1. Slug = primeiro argumento. Leia `idea.md` e `triage.md` em `ideas/<slug>/`.
 2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>".
+   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
+   (política, seção 3).
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`,
 inclusive nos argumentos dos scripts Python.
@@ -51,8 +52,10 @@ rápido. Grava `founder/panel/` e `founder/pitch.md`.
 
 Com a `market-research` e a web:
 
-- tamanho do nicho em cada país candidato, com fonte;
-- onde o público já se reúne (comunidades, buscas, marketplaces);
+- países candidatos: o Brasil e pelo menos um de fora (Portugal, um país de língua espanhola ou os EUA). Compare
+  tamanho do nicho, concorrência, nível de preço e canal, cada um com fonte. O core tem pt-br, en e es, e a Stripe
+  cobra na moeda local ([`core/docs/PAYMENTS.md`](../../core/docs/PAYMENTS.md), moeda por região);
+- onde o público já se reúne (comunidades, buscas, marketplaces, diretórios, lojas de apps de plataformas);
 - idioma: onde o problema é buscado e em que idioma.
 
 ## Passo 3 — Escolher
@@ -63,7 +66,9 @@ Com a `market-research` e a web:
 4. **Países e idiomas de lançamento:** no máximo dois países no início. Se dois candidatos empatarem nos
    critérios (demanda, concorrência, idioma), é pergunta. Fora isso, decida.
 5. Se o mercado derrubar um critério do scorecard (ex.: a demanda some quando você olha o nicho de perto),
-   o veredito é `kill`, com o motivo.
+   teste variantes nos eixos "quem paga" e "onde vende" (política, seção 7) e grave o `variants.md`.
+   Se uma variante passar, ela vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o
+   veredito é `pivot`, com `variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
 
 ## Passo 4 — Escrever
 
@@ -72,9 +77,10 @@ Com a `market-research` e a web:
 ```markdown
 ---
 etapa: market
-veredito: continue | kill
+veredito: continue | pivot | kill
+variante: <id, só no pivot>
 data: AAAA-MM-DD
-motivo: <só no kill>
+motivo: <só no kill e no pivot>
 ---
 
 # Mercado: <nome de trabalho>

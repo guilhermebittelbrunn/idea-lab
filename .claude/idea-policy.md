@@ -6,19 +6,45 @@ deixar de servir, mude este arquivo num commit próprio e diga o motivo na mensa
 
 ## 1. Scorecard
 
-São cinco critérios, cada um com nota de 1 a 5. A ideia passa com **18 de 25 ou mais**, desde que **nenhum
+São sete critérios, cada um com nota de 1 a 5. A ideia passa com **25 de 35 ou mais**, desde que **nenhum
 critério tenha nota 1**.
 
-| Critério | 1 | 5 |
-| --- | --- | --- |
-| Demanda | Ninguém procura o problema | Busca recorrente no idioma alvo |
-| Disposição a pagar | Só há soluções grátis | Concorrentes cobram, e os clientes reclamam deles |
-| Aquisição barata | Só com anúncio pago | SEO ou comunidade do nicho trazem o cliente |
-| Tamanho do MVP | Mais de 3 semanas ou integração pesada | Cabe no core em até 1 semana |
-| Encaixe no portfólio | Stack, idioma e mercado novos | Reaproveita a stack e um mercado já atendido |
+A régua mede o que dá para mostrar antes de lançar. Volume de busca com número quase nunca tem fonte pública
+gratuita, e um canal de aquisição só se prova vendendo. Por isso a nota 3 aceita sinais indiretos, desde que cada
+um tenha fonte. As notas 2 e 4 ficam entre as colunas.
+
+| Critério | 1 | 3 | 5 |
+| --- | --- | --- | --- |
+| Demanda | Nenhum sinal de que alguém procura o problema | Sinais indiretos: concorrente com centenas de avaliações, tutoriais e vídeos sobre o problema, perguntas em fórum, sugestões de busca | Volume de busca com fonte, concorrente com milhares de avaliações, ou obrigação legal ou contratual que força o problema |
+| Disposição a pagar | Só há soluções grátis | Um concorrente cobra pelo mesmo problema | Concorrentes cobram e os clientes reclamam deles, ou não resolver custa dinheiro que dá para medir (multa, perda) |
+| Aquisição barata | Só com anúncio pago | Um canal nomeado e alcançável: comunidade do nicho, diretório, marketplace, loja de apps de uma plataforma, termo de cauda longa, parceiro | Loop do produto (o que o cliente faz chega a quem ainda não usa, como um link enviado ao cliente final) ou SEO com resultados fracos na primeira página |
+| Tamanho do MVP | Item "fora do core" sem contorno no fluxo principal | Até 3 semanas pela conta da [`core-stack.md`](core-stack.md) | Até 1 semana pela mesma conta |
+| Encaixe no portfólio | Stack, idioma e mercado novos | Stack do core com idioma ou mercado novo | Stack do core em pt-br e no Brasil, num mercado ou canal que um app do portfólio já atende |
+| Potencial de receita | Até R$ 50 por cliente no primeiro ano | De R$ 150 a R$ 400 por cliente no primeiro ano | Mais de R$ 1.000 por cliente no primeiro ano |
+| Operação enxuta | Trabalho humano todo dia: venda com demonstração, conferência manual de pagamento, moderação, conteúdo novo toda semana, atendimento em horário comercial | Algumas horas por semana: suporte por e-mail, configuração de conta, curadoria mensal | Autoatendimento: pagamento automático, nada a produzir, suporte raro |
+
+Encaixe 4 é a stack do core em pt-br e no Brasil sem app do portfólio no mesmo mercado. Enquanto o portfólio não
+tiver app no ar, essa é a nota máxima de todas as ideias, e o critério só separa quem foge da stack ou do mercado.
+
+**Potencial de receita** é a conta de preço vezes frequência no primeiro ano (compras, meses de assinatura,
+renovações), mais a expansão que tenha evidência: o que o cliente compra depois, como plano maior, abertura extra
+ou recurso pago. Notas 2 e 4 ficam em até R$ 150 e até R$ 1.000. Preço em outra moeda entra convertido em reais
+na data da consulta. É o critério que separa R$ 29 uma vez de R$ 300 por evento ou de uma assinatura.
+
+**Operação enxuta** estima as horas por semana que o app exige com 100 clientes pagantes, pelo fluxo desenhado.
+O portfólio busca apps que rodam com pouca atenção: um fluxo que depende de alguém conferir, aprovar, produzir
+ou vender à mão pesa contra, mesmo quando é o cliente que faz o trabalho manual e reclama dele.
 
 Cada nota vem acompanhada da evidência que a sustenta: uma URL com data, um número do painel de
 compradores ou um arquivo do dossiê. Nota sem evidência vale 1.
+
+O painel rápido simula vinte compradores com um modelo de linguagem. A taxa de compra dele não define nota: as
+objeções que se repetem entram como evidência, ao lado de uma fonte de fora do painel.
+
+**Teste do substituto grátis.** Quando o que a ideia entrega já sai de graça de outro lugar (um chatbot geral, uma
+planilha, o WhatsApp, o plano grátis de um concorrente), a evidência de Disposição a pagar precisa dizer o que o
+produto faz e o substituto não: dado próprio, integração, entrega no momento certo, garantia, trabalho que o
+cliente deixa de fazer. Sem essa diferença, Disposição a pagar fica em 2 no máximo.
 
 O `/triage` dá a primeira nota e o `/decide` revisa a nota com tudo o que as outras etapas levantaram. A
 nota que vale é a do arquivo mais recente.
@@ -29,17 +55,22 @@ nota que vale é a do arquivo mais recente.
 
 Todos os itens precisam valer:
 
-- o `founder-board` não vota "pass" (maioria de PASS, ou média abaixo de 5, conta como "pass");
+- o `founder-board` não vota "pass": só a maioria de PASS conta como "pass". A média vai para o `triage.md`,
+  mas não reprova sozinha, porque o Monopoly lens mede o fosso de uma empresa de risco e um app simples de
+  portfólio quase nunca tem fosso. As condições de cada FUND IF viram os riscos que o `/market` e o
+  `/monetize` testam primeiro;
 - existe concorrente cobrando pelo mesmo problema **ou** demanda de busca no idioma alvo, com fonte;
-- o MVP cabe no core (CRUD, auth e cobrança) em até 3 semanas.
+- o MVP cabe no core em até 3 semanas, pela conta da [`core-stack.md`](core-stack.md);
+- se a ideia toca uma área regulada, o modelo de cobrança, o canal e a promessa são permitidos (seção 8).
 
-Se algum item falhar, o veredito é `kill`.
+Se algum item falhar, ou a nota ficar abaixo do corte, a triagem procura variantes antes de reprovar (seção 7).
+Sem variante que passe, o veredito é `kill`.
 
 ### B. Telas (aprovação obrigatória no board)
 
 - O MVP tem no máximo 8 telas.
-- Cada tela passa no gate da seção 5 do `docs/DESIGN.md` do core (específico, evidência, estados, conteúdo,
-  hierarquia, limites).
+- Cada tela passa no gate da seção 5 do [`core/docs/DESIGN.md`](../core/docs/DESIGN.md) (específico,
+  evidência, estados, conteúdo, hierarquia, limites).
 
 ### C. Decisão (aprovação obrigatória no board)
 
@@ -58,10 +89,11 @@ Todo arquivo de etapa em `ideas/<slug>/` começa com um frontmatter que traz o v
 ```yaml
 ---
 etapa: triage          # idea, triage, market, monetize, seo, brand, screens, simulate, decide, graduate
-veredito: continue     # continue ou kill; no /decide, graduate ou kill
-nota: 19               # só no triage e no decide
+veredito: continue     # continue, pivot ou kill; no /decide, graduate ou kill
+variante: casamento    # só com pivot: o id da variante escolhida no variants.md
+nota: 27               # só no triage e no decide, de 0 a 35
 data: 2026-12-04
-motivo: uma linha; obrigatório quando o veredito é kill
+motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 ---
 ```
 
@@ -69,11 +101,15 @@ motivo: uma linha; obrigatório quando o veredito é kill
   agent-board exige para aprovar o rascunho. O formato está no `/idea`.
 - Arquivo de cada etapa: `idea.md`, `triage.md`, `market.md`, `pricing.md` (monetize), `seo.md`,
   `brand.md`, `screens-review.md` (screens; o `SCREENS.md` é gerado e não carrega veredito),
-  `simulation.md` (simulate) e `decision.md`.
+  `simulation.md` (simulate) e `decision.md`. O `variants.md` não é arquivo de etapa: guarda as variantes que
+  qualquer etapa testou (seção 7).
+- **Versão vigente da ideia:** o `idea.md`, ou a variante escolhida no `variants.md` quando houve `pivot`. As
+  etapas seguintes trabalham sobre a versão vigente, e o `pivot` conta como `continue` para quem lê o veredito.
 - **Veredito mais recente** é o do último arquivo de etapa que existe, nessa ordem, que é a do
   `.kanban/board.yml`. Um `kill` em qualquer arquivo mata a ideia, mesmo que um arquivo posterior exista.
-- Qualquer etapa pode matar a ideia quando o que levantou derruba um critério do scorecard ou um gate. O
-  veredito `kill` fica no arquivo da etapa, junto com o motivo.
+- Qualquer etapa pode matar a ideia quando o que levantou derruba um critério do scorecard ou um gate, depois
+  de testar as variantes do eixo que falhou (seção 7). O veredito `kill` fica no arquivo da etapa, junto com o
+  motivo.
 - Com uma ideia morta, as etapas seguintes leem o veredito e não fazem nenhum trabalho. Cada uma termina
   com `success` e o resumo "ideia descartada em <etapa>". Só o `/graduate` grava algo: a linha da ideia no
   `ideas/PORTFOLIO.md`.
@@ -102,6 +138,9 @@ motivo: uma linha; obrigatório quando o veredito é kill
 | Recurso do core ligado ou desligado | O que o MVP precisa; na dúvida, desligado |
 | Simular ou pular, no `/simulate` | Pela seção 6; quando pula, registra o motivo |
 | Rodadas do MiroFish | 10 |
+| Variante que passa no `/triage` | `pivot` direto; a aprovação da coluna Triagem é o "sim" |
+| Variante que passa em outra etapa | Vira pergunta, com a variante recomendada (é decisão de produto); num ciclo, decisão com `product: true` |
+| Mais de uma variante passa | A de maior nota; no empate, a de maior nota em Operação enxuta e depois em Potencial de receita |
 
 ## 6. Simulação com o MiroFish
 
@@ -110,7 +149,7 @@ O `/simulate` roda entre as Telas e a Decisão, só no runner local, e simula a 
 sua máquina: Neo4j no Docker e modelos no Ollama (`tools/mirofish/`). Não há chave paga nem conta em
 serviço externo; o custo é tempo de máquina.
 
-- **Quando simular:** com nota da triagem entre 18 e 20, com preço acima da mediana dos concorrentes, ou
+- **Quando simular:** com nota da triagem entre 25 e 28, com preço acima da mediana dos concorrentes, ou
   quando a triagem não achou concorrente direto. Fora disso, a etapa pula e registra o motivo. O `--force`
   simula mesmo assim.
 - **Teto:** 10 rodadas por simulação, nunca mais de 20. Com modelo local, cada rodada leva minutos.
@@ -119,3 +158,60 @@ serviço externo; o custo é tempo de máquina.
   critério para 5.
 - **Dados:** o dossiê não sai da sua máquina. Mesmo assim, nada de dado pessoal de ninguém no dossiê nem
   na pergunta.
+
+## 7. Variantes antes de reprovar
+
+Uma ideia pode falhar do jeito que foi escrita e passar com outro público, outro país, outra cobrança ou outro
+produto em volta. Antes de qualquer `kill`, a etapa testa variantes e grava o resultado em
+`ideas/<slug>/variants.md`, mesmo quando nenhuma passa: o registro evita que a mesma ideia volte sem evidência
+nova.
+
+| Eixo | O que muda | Exemplos |
+| --- | --- | --- |
+| Quem paga | O comprador | pessoa → casal, evento, escola, empresa, profissional que revende |
+| Onde vende | O mercado ou o canal | outro país (Portugal, país de língua espanhola, EUA); loja de apps de uma plataforma; diretório de fornecedores |
+| Como cobra | O modelo | avulso → por evento, assinatura, pacote de créditos, atacado para revendedor, licença por turma ou equipe |
+| O que soma | O produto em volta do núcleo | o que cria recorrência, loop ou ticket maior; ou um MVP menor, quando o problema é o tamanho |
+
+- **Na Triagem:** até quatro variantes, uma por eixo, cada uma com evidência e nota pela mesma régua. O
+  conselho roda de novo só para a melhor. Se ela passar no corte e no gate A, o veredito é `pivot`.
+- **No `/decide`:** não há variantes novas. Ele julga a versão vigente com tudo o que as etapas levantaram e, se
+  reprovar, diz no motivo qual eixo poderia salvar a ideia numa rodada nova.
+- **Nas outras etapas:** só o eixo que falhou. O Mercado tenta outro público ou país; a Monetização, outro modelo
+  de cobrança; o SEO, outro canal; as Telas e a Simulação, um MVP menor ou outra cobrança. A variante que passa
+  vira pergunta (seção 5).
+- Cada variante tem um `id` curto em kebab-case, uma frase do que muda, as notas com evidência e o total.
+- A etapa que grava ou atualiza o `variants.md` inclui o arquivo no commit dela e, no board, o liga ao card com
+  `attach_artifact`. Variantes de etapas diferentes se acumulam no mesmo arquivo, uma seção por etapa.
+- O `core` só tem pt-br, en e es; outro idioma conta como item "fora do core" no Tamanho do MVP.
+
+```markdown
+# Variantes: <nome de trabalho>
+
+| id | Eixo | O que muda | Nota | Passa? |
+| --- | --- | --- | --- | --- |
+| original | | a ideia como está no idea.md | 22/35 | não |
+| casamento | quem paga | o casal compra uma cápsula para os convidados, aberta no 1º aniversário | 27/35 | sim |
+
+## <id>
+O que muda, a nota de cada critério com a evidência e o que precisa ser verdade para dar certo.
+
+## Escolha
+A variante escolhida e por quê, ou "nenhuma passou" e o motivo de cada uma.
+```
+
+## 8. Área regulada
+
+Algumas áreas têm regra própria para o que se vende, como se cobra e o que se promete: direito (OAB), saúde
+(conselhos profissionais e Anvisa), finanças e investimentos (Banco Central e CVM), apostas, dados sensíveis e
+dados de menores (LGPD), e produto para crianças. Quando a ideia toca uma delas, o `triage.md` traz uma seção
+"Área regulada" com:
+
+- as regras que se aplicam, cada uma com fonte e data da consulta;
+- o que o produto não pode prometer (por exemplo, "substitui um advogado" ou "diagnostica");
+- se o modelo de cobrança e o canal são permitidos (por exemplo, indicar clientes a advogados é captação de
+  clientela para a OAB);
+- o que o MVP precisa ter por causa disso (aviso, consentimento, termo, revisão por profissional).
+
+Modelo, canal ou promessa proibidos fazem o item do gate A falhar. Variante que contorna a regra vale; variante
+que depende de interpretar a regra a favor não vale.

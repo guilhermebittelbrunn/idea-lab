@@ -1,5 +1,5 @@
 ---
-description: Escreve o rascunho de uma ideia (coluna Rascunhos) em ideas/<slug>/idea.md, a partir do pedido e dos anexos do card. Preenche problema, público, solução, por que agora e monetização hipotética; pergunta só o nome visível e o público quando ambíguos.
+description: Escreve o rascunho de uma ideia (coluna Rascunhos) em ideas/<slug>/idea.md, a partir do pedido e dos anexos do card. Preenche problema, público, solução, por que agora, diferencial, primeiros clientes e monetização hipotética; pergunta só o nome visível e o público quando ambíguos.
 argument-hint: "<slug> [descrição livre] [--board <card-id>]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, WebSearch, WebFetch, AskUserQuestion
 ---
@@ -80,6 +80,14 @@ O menor produto que resolve. O que fica de fora.
 ## Por que agora
 O que mudou (tecnologia, regra, comportamento) que torna isto possível ou urgente. Com fonte quando houver.
 
+## Diferencial
+Por que alguém troca o que usa hoje (o concorrente, a planilha, o caderno) por isto. Preço menor sozinho não
+é diferencial: diga o que o produto faz que a alternativa não faz, ou para quem ela não serve.
+
+## Primeiros clientes
+Como chegam os primeiros 100: a comunidade, o diretório ou o termo de busca onde o público está, ou o loop do
+produto (o que o cliente faz chega a quem ainda não usa). Se quem pediu tem acesso a um nicho, diga qual.
+
 ## Monetização hipotética
 Quem paga, quanto, com que frequência. É hipótese: o `/monetize` valida.
 
@@ -96,7 +104,9 @@ Prosa em português normal. Passe o arquivo pela skill `humanizer` antes de salv
 
 ## Pronto quando
 
-Problema, público, solução, por que agora e monetização hipotética estão preenchidos, sem "a definir".
+Problema, público, solução, por que agora, diferencial, primeiros clientes e monetização hipotética estão
+preenchidos, sem "a definir". Diferencial e primeiros clientes podem ser hipótese, mas precisam ser concretos:
+são os dois motivos mais comuns de reprovação na Triagem.
 
 ## O que vira pergunta
 
