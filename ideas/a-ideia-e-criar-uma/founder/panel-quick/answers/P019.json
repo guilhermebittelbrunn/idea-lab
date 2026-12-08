@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu testaria o grátis, porque colar o texto não custa nada e já uso o ChatGPT para dúvida. Pagar R$ 14,90 por algo que uma IA grátis faz parecido, sem saber se ela deixou passar uma cláusula, eu não pago.",
+  "objection": "Como sei que a IA não deixou passar uma cláusula importante? Se eu pago e ainda preciso reler o contrato inteiro, o relatório não serviu para nada.",
+  "would_change_my_mind": "Ver um exemplo de relatório de um contrato real, mostrando que pegou cláusulas que o ChatGPT grátis não pegou, ou alguma garantia de reembolso se faltar algo.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}
