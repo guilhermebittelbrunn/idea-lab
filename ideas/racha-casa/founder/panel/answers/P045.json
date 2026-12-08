@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já faço a conta numa planilha e mando no grupo do WhatsApp, e funciona. Até testaria o grátis, mas pagar R$ 6,90 por histórico e lembrete eu não pago, porque a cobrança eu mesma faço no grupo.",
+  "objection": "Meus colegas não vão instalar nem entrar em mais um app. Se só eu uso, viro eu lançando tudo igual na planilha, e ainda pagando.",
+  "would_change_my_mind": "Ver que os outros moradores recebem o valor e o Pix direto no WhatsApp, sem cadastro nem login, e que só eu preciso mexer no app.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P098",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já cobro no grupo do WhatsApp e todo mundo paga por Pix, funciona. Não vou pagar R$ 6,90 pra algo que meus colegas nem vão abrir.",
+  "objection": "Meus colegas não vão entrar em mais um app, nem no navegador. E o app não confirma o Pix, então eu ainda ia ter que cobrar no grupo do mesmo jeito.",
+  "would_change_my_mind": "Se o rateio chegasse direto no WhatsApp de cada um, sem ninguém precisar entrar em nada, e eu visse quem já pagou.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

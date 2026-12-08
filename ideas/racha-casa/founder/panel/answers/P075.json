@@ -1,0 +1,13 @@
+{
+  "id": "P075",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O grátis já resolve o que eu faço hoje na planilha, então eu testaria sem pagar. Pagar R$ 6,90 por mês pra república, sendo estudante, eu não pago, e ainda ia ter que convencer o pessoal a rachar isso.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro no grupo do mesmo jeito. Pagar mensalidade por algo que não tira esse trabalho não faz sentido.",
+  "would_change_my_mind": "Se o app confirmasse o pagamento de cada um e avisasse quem não pagou, sem eu precisar cobrar, e o plano saísse por uns R$ 3 pra casa toda.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 2,
+  "price_expensive": 4,
+  "price_too_expensive": 7
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já faço a planilha e mando no grupo, funciona e não me custa nada. A conta de luz muda todo mês, mas é só eu atualizar o número.",
+  "objection": "Ainda vou ter que cobrar o pessoal e conferir quem pagou, porque o app não confirma o Pix. Então não tira o trabalho que eu tenho hoje, e meus colegas teriam que entrar em mais um app.",
+  "would_change_my_mind": "Se o app confirmasse quem pagou e cobrasse os atrasados sozinho, no plano grátis.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

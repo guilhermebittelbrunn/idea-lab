@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu só uso app grátis e já uso Tricount nas viagens, então a versão grátis até serviria, mas pagar assinatura pra república não rola. Com R$ 3 mil por ano, R$ 6,90 por mês é dinheiro que eu não tiro por causa de histórico e exportação.",
+  "objection": "O Tricount já faz isso de graça. Não vejo por que pagar só pra ter lembrete de cobrança, que eu mando no grupo do WhatsApp.",
+  "would_change_my_mind": "Se o plano pago fosse dividido automaticamente entre os moradores ou se o lembrete automático cobrasse quem deve sem eu precisar pedir.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 4,
+  "price_too_expensive": 6.9
+}

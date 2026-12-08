@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Somos só eu e minha namorada, a gente combina as contas no WhatsApp e se acerta no Pix. O grátis até serviria, mas pagar R$ 6,90 por mês pra isso eu não pagaria.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro. Pra dois não faz diferença nenhuma.",
+  "would_change_my_mind": "Se confirmasse o pagamento sozinho e eu parasse de cobrar, talvez.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

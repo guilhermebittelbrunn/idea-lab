@@ -1,0 +1,13 @@
+{
+  "id": "P087",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já divido na planilha e no WhatsApp e funciona. Pagar R$ 6,90 por mês pra república sendo estudante não faz sentido, o lembrete eu mando de graça no grupo.",
+  "objection": "O app não confirma o Pix, então eu ainda ia ter que cobrar quem atrasa no grupo do mesmo jeito. Qual a vantagem sobre a planilha?",
+  "would_change_my_mind": "Confirmar quem pagou automaticamente e o lembrete automático liberado no plano grátis.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 10
+}

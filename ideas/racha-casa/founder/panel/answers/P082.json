@@ -1,0 +1,13 @@
+{
+  "id": "P082",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu uso o grupo do WhatsApp e uma planilha, e funciona. O grátis até me serviria, mas pagar R$ 6,90 por mês por histórico e lembrete eu não pago, e ainda não conheço o app.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço. Também não pago mensalidade pra algo que a planilha já faz.",
+  "would_change_my_mind": "Ver que o app não pede minha chave nem dados de renda, só os valores da casa, e que o grátis resolve sem eu ter que pagar nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

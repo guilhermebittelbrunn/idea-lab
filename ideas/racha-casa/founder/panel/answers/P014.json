@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O Tricount já faz isso de graça e meu grupo já cobra no WhatsApp. Usaria o grátis se o pessoal topasse, mas pagar R$ 6,90 por lembrete automático eu não pago, eu mesma mando a mensagem.",
+  "objection": "Não confirma o Pix, então eu ainda teria que conferir quem pagou e cobrar na mão. Qual a diferença pro Tricount, que não custa nada?",
+  "would_change_my_mind": "Confirmar sozinho quem pagou o Pix, ou ficar claramente melhor que o Tricount sem pagar nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 2.5,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

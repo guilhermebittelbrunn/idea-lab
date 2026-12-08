@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu uso de graça, mas não pago assinatura por uma coisa que a casa usa uma vez por mês. Com R$ 3.000 por ano, R$ 6,90 todo mês pesa, e quem ia me pagar a minha parte do plano ainda é o mesmo que esquece o aluguel.",
+  "objection": "O app não confirma o Pix, então eu continuo cobrando no grupo quem não pagou. O lembrete automático seria o que eu queria, mas está atrás de uma assinatura.",
+  "would_change_my_mind": "O lembrete automático de cobrança no plano grátis, ou o app confirmar quem pagou.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já cobro no grupo do WhatsApp e mando o Pix na mão, funciona. Meus colegas não vão entrar em mais um app só pra isso, e eu não pago R$ 6,90 por mês com o dinheiro que tenho.",
+  "objection": "Meus colegas não vão instalar nem entrar em mais um app, e aí eu fico lançando tudo sozinho do mesmo jeito.",
+  "would_change_my_mind": "Se cada um recebesse o valor e o Pix direto no WhatsApp, sem precisar entrar em nada, e a parte paga fosse de graça pra mim.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P059",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "O grátis já resolve o que eu faço hoje: lançar as contas e mandar o valor de cada um com o Pix. Pagar R$ 6,90 por mês só pra ter histórico e lembrete não me convence, eu já mando lembrete no grupo.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro e confiro na mão. Pagar por lembrete automático sem saber quem pagou de verdade não faz sentido.",
+  "would_change_my_mind": "Se o app mostrasse quem já pagou, mesmo marcando na mão, junto com o lembrete automático só pra quem deve.",
+  "price_too_cheap": 1.9,
+  "price_cheap": 3.9,
+  "price_expensive": 9.9,
+  "price_too_expensive": 15
+}

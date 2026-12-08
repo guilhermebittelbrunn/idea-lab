@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho a planilha pronta e o Tricount faz o rateio de graça. Pix copia e cola é legal, mas não me faz largar o que já funciona.",
+  "objection": "O Tricount já faz isso de graça e minha planilha resolve. Pagar R$ 6,90 por mês por histórico e lembrete não vale, o app nem confirma o Pix.",
+  "would_change_my_mind": "Confirmar o Pix automaticamente e importar minha planilha, tudo no plano grátis.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

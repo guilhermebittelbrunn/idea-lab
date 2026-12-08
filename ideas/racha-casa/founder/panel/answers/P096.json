@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O Tricount e o Splitwise ja racham conta de graca e a gente ja se vira no grupo do WhatsApp. Pagar R$ 6,90 por mes so pra ter lembrete de cobranca nao se justifica quando o gratis ja cobre o basico.",
+  "objection": "O app nao confirma o Pix, entao eu ainda tenho que conferir quem pagou e cobrar na mao. O lembrete automatico seria o unico motivo pra pagar e nao resolve o que me incomoda de verdade.",
+  "would_change_my_mind": "Se o app confirmasse sozinho que o Pix caiu e cobrasse o colega que atrasou sem eu precisar fazer nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

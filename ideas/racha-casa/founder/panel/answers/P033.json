@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso Tricount nas viagens e o grupo da casa combina as contas no WhatsApp, então não vou pagar assinatura por isso. A versão grátis até me serve, mas pagar R$ 6,90 não.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço, e eu só uso app grátis.",
+  "would_change_my_mind": "Se o plano pago fosse dividido entre todos da casa e custasse centavos por pessoa, ou se um colega já usasse e me mostrasse que funciona.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

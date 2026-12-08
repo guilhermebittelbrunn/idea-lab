@@ -1,0 +1,13 @@
+{
+  "id": "P083",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A gente já usa o Tricount de graça e, pro que sobra, eu mesmo mando o Pix e pronto. Pagar R$ 6,90 por mês pra ter lembrete automático não muda minha vida.",
+  "objection": "O Tricount já faz isso de graça, e o app nem confirma o Pix, então eu ainda ia ter que conferir quem pagou na mão.",
+  "would_change_my_mind": "Confirmar sozinho que o Pix caiu e cobrar o pessoal por mim, sem eu ter que lembrar ninguém.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

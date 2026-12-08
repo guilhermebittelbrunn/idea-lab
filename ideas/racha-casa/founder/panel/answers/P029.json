@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já faço a conta numa planilha e mando no grupo, funciona. O grátis até me serve, mas pagar R$ 6,90 por mês pra uma coisa que o grupo usa uma vez por mês eu não pago.",
+  "objection": "Não pago assinatura por uma coisa que o grupo usa uma vez por mês. E o app nem confirma o Pix, então eu ainda ia ter que cobrar todo mundo no grupo do mesmo jeito.",
+  "would_change_my_mind": "Confirmar sozinho quem já pagou, ou o plano pago ser só alguns reais por ano, sem mensalidade.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 4,
+  "price_too_expensive": 6
+}

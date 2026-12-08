@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A gente já tem uma planilha pronta que funciona, e a única coisa chata é a luz que muda todo mês, que eu digito em dez segundos. Não vejo motivo pra trocar e ainda dar meus dados num app que não conheço.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço, e minha planilha já resolve a divisão do casal.",
+  "would_change_my_mind": "Se não precisasse cadastrar chave Pix nem renda e puxasse sozinho o valor da conta de luz do mês, eu testaria o grátis.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

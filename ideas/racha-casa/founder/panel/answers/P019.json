@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já faço a conta na planilha e mando no grupo, e o Tricount resolve de graça. O Pix copia e cola é legal, mas não me faz pagar R$ 6,90 por mês.",
+  "objection": "O Tricount já faz isso de graça e minha planilha também. Pagar por histórico e lembrete eu não vejo necessidade, e o app nem confirma quem pagou.",
+  "would_change_my_mind": "Se confirmasse o Pix de cada morador sozinho, ou se o lembrete automático parasse de eu ter que cobrar o pessoal no grupo.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

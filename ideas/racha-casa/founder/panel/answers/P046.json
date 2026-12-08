@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho a planilha pronta e mando no WhatsApp, funciona. A conta de luz muda todo mês, mas é só eu digitar o valor novo na planilha.",
+  "objection": "Não vejo o que o app resolve que a planilha não resolve. E o Pix copia e cola eu mesmo já mando no zap.",
+  "would_change_my_mind": "Se os outros moradores já usassem e eu não precisasse montar nada, e o lembrete de cobrança funcionasse de graça.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

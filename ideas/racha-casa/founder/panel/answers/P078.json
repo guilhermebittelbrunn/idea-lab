@@ -1,0 +1,13 @@
+{
+  "id": "P078",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu uso o grátis se for bom, mas pagar assinatura por uma coisa que o grupo usa uma vez por mês não rola. Com $3.000 por ano cada real conta, e a planilha no WhatsApp já resolve.",
+  "objection": "R$ 6,90 por mês pra rachar conta é pagar por algo que eu faço de graça numa planilha. Ainda por cima o app nem confirma o Pix, então eu continuaria cobrando no grupo.",
+  "would_change_my_mind": "Se o grátis já desse o lembrete de cobrança e o histórico, ou se o plano saísse bem mais barato, tipo R$ 2 rachado entre todos.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

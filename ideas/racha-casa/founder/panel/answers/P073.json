@@ -1,0 +1,13 @@
+{
+  "id": "P073",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu uso a versão grátis se for fácil, mas pagar não. O app não confirma quem pagou, então eu continuo cobrando no grupo do WhatsApp, e é isso que me dá trabalho de verdade.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro. O lembrete automático ajuda pouco se eu não sei quem já pagou.",
+  "would_change_my_mind": "Mostrar quem já pagou, mesmo que seja marcação manual, e o lembrete só ir para quem deve.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

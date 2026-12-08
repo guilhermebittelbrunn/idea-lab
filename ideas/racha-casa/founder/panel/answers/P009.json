@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "O grátis já resolveria o rateio, mas o que me dói é cobrar o pessoal, e o app não confirma que pagaram. Eu ainda ia ter que olhar meu Pix e cobrar na mão, então pagar R$ 6,90 por lembrete não me convence.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro. Se eu tenho que conferir no meu banco de qualquer jeito, o plano pago não tira o trabalho que me incomoda.",
+  "would_change_my_mind": "Se o app mostrasse quem já pagou, sem eu precisar conferir no banco.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

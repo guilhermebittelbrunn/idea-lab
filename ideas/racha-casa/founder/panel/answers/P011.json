@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Somos só eu e meu namorado, a gente acerta as contas no grupo do WhatsApp e manda um Pix. A versão grátis até serve pra testar, mas pagar mensalidade por isso eu não pago.",
+  "objection": "Não pago assinatura por uma coisa que a gente usa uma vez por mês. Pra dois, um Pix no grupo já resolve.",
+  "would_change_my_mind": "Se o grátis cobrisse tudo que eu preciso e o pago fosse só para quem tem muita gente na casa, eu continuaria no grátis sem problema.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

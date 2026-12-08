@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meus colegas não vão instalar nem entrar em mais um app, e a gente já se vira com mensagem no grupo e Pix. Eu nunca ia pagar R$ 6,90 por mês para isso, ganho pouco.",
+  "objection": "Se os outros não entram, o app não serve pra nada, e como ele nem confirma o Pix eu ainda ia ter que cobrar todo mundo no grupo.",
+  "would_change_my_mind": "Os colegas poderem receber o Pix copia e cola por link ou WhatsApp, sem criar conta nem instalar nada, e continuar grátis.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

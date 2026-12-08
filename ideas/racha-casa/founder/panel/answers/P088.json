@@ -1,0 +1,13 @@
+{
+  "id": "P088",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho minha planilha pronta e funciona, não vejo motivo pra trocar. A conta de luz muda todo mês, mas eu só atualizo uma célula.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço, e a planilha já resolve de graça.",
+  "would_change_my_mind": "Se importasse a minha planilha e os colegas de casa já estivessem usando, sem eu precisar pôr dado pessoal.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

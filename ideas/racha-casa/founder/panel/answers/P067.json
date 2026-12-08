@@ -1,0 +1,13 @@
+{
+  "id": "P067",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu só uso app grátis e já uso Tricount nas viagens. Pagar assinatura por algo que eu e meu marido usamos uma vez por mês não faz sentido, o plano grátis já resolve o mês corrente.",
+  "objection": "Não pago assinatura por uma coisa que o grupo usa uma vez por mês. Somos só dois, não preciso de histórico nem de vários grupos.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

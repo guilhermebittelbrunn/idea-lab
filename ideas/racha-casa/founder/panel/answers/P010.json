@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já faço a conta numa planilha e mando no grupo, e funciona. Não vou pagar R$ 6,90 por mês por isso, e o grátis eu só testaria se não pedisse Pix nem renda.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço, e com minha grana apertada de estudante nem R$ 6,90 eu pago sozinha.",
+  "would_change_my_mind": "Os outros da república já usarem e me mandarem o link, sem eu precisar cadastrar nada sensível.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

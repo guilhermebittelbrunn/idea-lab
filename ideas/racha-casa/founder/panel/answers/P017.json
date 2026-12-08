@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho minha planilha pronta e o grupo do WhatsApp, funciona e é de graça. Pagar R$ 6,90 por mês pra trocar o que já funciona não faz sentido pra mim.",
+  "objection": "Minha planilha já faz isso e eu teria que convencer o resto da casa a largar o WhatsApp e usar outro app. O Pix copia e cola eu já mando na mão.",
+  "would_change_my_mind": "Se a casa toda já usasse e eu não tivesse que cobrar ninguém, talvez eu usasse o grátis. Pagar eu não pagaria.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

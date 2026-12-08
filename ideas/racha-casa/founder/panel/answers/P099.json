@@ -1,0 +1,13 @@
+{
+  "id": "P099",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Somos só eu e minha namorada, resolvo cobrando no WhatsApp e no grupo, então pagar pelo plano não faz sentido. Até testaria o grátis, mas colocar Pix e renda num app que não conheço me trava.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço, e com duas pessoas o WhatsApp já resolve.",
+  "would_change_my_mind": "Ver que dá para usar sem cadastrar chave Pix nem renda, e que o lembrete automático cobra por mim sem eu precisar ficar irritado no grupo.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

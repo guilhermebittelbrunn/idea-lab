@@ -1,0 +1,13 @@
+{
+  "id": "P061",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho a planilha pronta e o grupo do WhatsApp resolve. Pagar R$ 6,90 por mês pra trocar uma coisa que já funciona não faz sentido pra quem vive com R$ 3 mil por ano.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço, e a planilha já faz o que preciso.",
+  "would_change_my_mind": "Se o app não pedisse chave Pix nem renda pra usar e os colegas de casa já estivessem usando, eu testaria o plano grátis.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Usaria o grátis na hora, porque cobrar no grupo é problema meu e o Pix pronto ajuda. Mas pagar assinatura por uma coisa que a gente usa uma vez por mês, com renda de 3 mil por ano, não rola.",
+  "objection": "O app não confirma o Pix, então eu continuo tendo que cobrar no WhatsApp quem atrasa. O lembrete automático seria o que me interessaria, e isso está atrás de pagamento.",
+  "would_change_my_mind": "Lembrete automático e confirmação de quem pagou no plano grátis, ou o plano ser tão barato que eu rachasse com a casa sem ninguém reclamar.",
+  "price_too_cheap": 1,
+  "price_cheap": 2.5,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P093",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "O grátis até serve pra calcular a divisão, mas eu só pago quando sou cobrado e R$ 6,90 pra app que não confirma se o pessoal pagou não faz sentido pra mim. Eu ainda ia ter que cobrar no grupo do mesmo jeito.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro. Pagar pra ter lembrete automático não resolve o meu problema real, que é saber quem pagou.",
+  "would_change_my_mind": "Se o app marcasse sozinho quem pagou o Pix, ou se a casa inteira já usasse e outro morador pagasse o plano.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

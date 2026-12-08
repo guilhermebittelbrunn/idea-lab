@@ -1,0 +1,13 @@
+{
+  "id": "P076",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A versão grátis já bastaria pra calcular a divisão, mas o app não confirma quem pagou, então eu continuaria cobrando no grupo do mesmo jeito. Pagar R$ 6,90 por lembrete automático não resolve o que me irrita.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro.",
+  "would_change_my_mind": "Se o app mostrasse quem já pagou e quem está devendo, e mandasse a cobrança sozinho.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

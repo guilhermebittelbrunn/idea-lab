@@ -1,0 +1,224 @@
+{
+ "business": "Racha Casa (nome de trabalho): app web que refaz o rateio das contas da casa todo mês e gera o Pix copia e cola de cada morador",
+ "seed": 233957,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 0,
+ "passes": 100,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Jovem adulto dividindo apartamento",
+   40,
+   0.0
+  ],
+  [
+   "Casal que mora junto",
+   20,
+   0.0
+  ],
+  [
+   "Estudante em república",
+   40,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Cobra no grupo",
+   15,
+   0.0
+  ],
+  [
+   "Só usa app grátis",
+   15,
+   0.0
+  ],
+  [
+   "Evita atrito",
+   10,
+   0.0
+  ],
+  [
+   "Paga na última hora",
+   20,
+   0.0
+  ],
+  [
+   "Fã de planilha",
+   15,
+   0.0
+  ],
+  [
+   "Quem faz a conta todo mês",
+   25,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$3,000 to $7,000",
+   43,
+   0.0
+  ],
+  [
+   "$7,000 and up",
+   39,
+   0.0
+  ],
+  [
+   "under $3,000",
+   18,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   66,
+   [
+    "Eu já cobro todo mundo no grupo do WhatsApp e funciona. Meus colegas não vão entrar em mais um app só pra ver quanto devem, e eu não vou pagar pra ter lembrete se já mando mensagem de graça.",
+    "Eu só uso app grátis e já uso Tricount nas viagens, então não pago assinatura de nada. A versão grátis até serve pra testar, mas pagar R$ 6,90 pra dividir conta de casal eu não pago."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "need",
+   14,
+   [
+    "Na república a gente já resolve no grupo do WhatsApp e eu só pago quando me cobram. O app grátis eu até testava, mas pagar R$ 6,90 não faz sentido pra mim.",
+    "Somos só eu e minha companheira, a gente divide aluguel e luz pelo Pix e resolve numa conversa. Pagar mensalidade por isso não faz sentido, o grátis já cobriria e eu nem precisaria dele."
+   ],
+   [
+    "P005",
+    "P008"
+   ]
+  ],
+  [
+   "trust",
+   10,
+   [
+    "O Pix copia e cola é legal, mas se o app não confirma quem pagou eu continuo cobrando no grupo, então não resolvo meu problema de verdade. Pagar R$ 6,90 por lembrete eu ainda ia ter que conferir no banco.",
+    "Já faço a conta numa planilha e mando no grupo, e funciona. Não vou pagar R$ 6,90 por mês por isso, e o grátis eu só testaria se não pedisse Pix nem renda."
+   ],
+   [
+    "P004",
+    "P010"
+   ]
+  ],
+  [
+   "price",
+   10,
+   [
+    "Eu uso de graça, mas não pago assinatura por uma coisa que a casa usa uma vez por mês. Com R$ 3.000 por ano, R$ 6,90 todo mês pesa, e quem ia me pagar a minha parte do plano ainda é o mesmo que esquece o aluguel.",
+    "Usaria o grátis na hora, porque cobrar no grupo é problema meu e o Pix pronto ajuda. Mas pagar assinatura por uma coisa que a gente usa uma vez por mês, com renda de 3 mil por ano, não rola."
+   ],
+   [
+    "P007",
+    "P022"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Mandar o valor e o Pix direto pro grupo do WhatsApp, sem ninguém precisar entrar em nada, e mostrar quem já pagou.",
+  "Se confirmasse sozinho quem pagou, sem eu ter que cobrar ninguém, e mesmo assim eu não pagaria mais que uns R$ 3.",
+  "Se o lembrete de cobrança estivesse no grátis, ou se o app mostrasse quem já pagou sem eu precisar conferir um por um.",
+  "Mostrar quem já pagou de forma automática, sem eu precisar conferir extrato.",
+  "Se o app mostrasse quem já pagou e avisasse sozinho quem está devendo, sem eu precisar cobrar.",
+  "Confirmar o pagamento automaticamente e avisar quem esqueceu, sem ninguém precisar instalar ou criar conta.",
+  "O lembrete automático de cobrança no plano grátis, ou o app confirmar quem pagou.",
+  "Se o app mostrasse quem já pagou, sem eu precisar conferir no banco.",
+  "Os outros da república já usarem e me mandarem o link, sem eu precisar cadastrar nada sensível.",
+  "Se o grátis cobrisse tudo que eu preciso e o pago fosse só para quem tem muita gente na casa, eu continuaria no grátis sem problema.",
+  "Se o lembrete automático e a confirmação de quem pagou viessem no grátis, eu usaria sempre. Pagar, só se fosse bem baixo ou pago por pessoa só nos meses que eu precisar.",
+  "Se o app confirmasse sozinho quem já pagou e mandasse a cobrança pelo WhatsApp, e o plano pago continuasse sendo o colega que paga.",
+  "Confirmar sozinho quem pagou o Pix, ou ficar claramente melhor que o Tricount sem pagar nada.",
+  "Se não precisasse cadastrar chave Pix nem renda e puxasse sozinho o valor da conta de luz do mês, eu testaria o grátis.",
+  "Ver que o grupo funciona sem eu cadastrar renda, só com o nome e o valor, e que os outros moradores já usam, ou uma indicação de alguém que eu conheço.",
+  "Se a casa toda já usasse e eu não tivesse que cobrar ninguém, talvez eu usasse o grátis. Pagar eu não pagaria.",
+  "Se o app mostrasse quem já pagou, mesmo que marcado pelo próprio morador, e o plano fosse dividido entre a casa em vez de eu pagar sozinho.",
+  "Se confirmasse o Pix de cada morador sozinho, ou se o lembrete automático parasse de eu ter que cobrar o pessoal no grupo.",
+  "Confirmar sozinho quem já pagou e cobrar os atrasados sem eu precisar falar com ninguém.",
+  "Confirmar sozinho quem pagou e avisar quem está devendo, sem eu precisar cobrar ninguém.",
+  "Lembrete automático e confirmação de quem pagou no plano grátis, ou o plano ser tão barato que eu rachasse com a casa sem ninguém reclamar.",
+  "Se os colegas pudessem receber o Pix só por um link no WhatsApp, sem cadastro, e o grátis já bastasse pra casa toda.",
+  "Se o lembrete automático de cobrança estivesse no grátis e confirmasse quem pagou, eu usaria, mas continuaria sem pagar.",
+  "Se o app confirmasse quem pagou e cobrasse sozinho os atrasados, e o grupo dividisse os R$ 6,90, talvez eu considerasse.",
+  "Os colegas receberem o valor e o Pix por um link no WhatsApp, sem precisar criar conta nem entrar em nada.",
+  "Se confirmasse o pagamento sozinho e eu parasse de cobrar, talvez.",
+  "Confirmar sozinho quem já pagou, ou o plano pago ser só alguns reais por ano, sem mensalidade.",
+  "Se cada um recebesse o valor e o Pix direto no WhatsApp, sem precisar entrar em nada, e a parte paga fosse de graça pra mim.",
+  "Se o grupo todo já usasse e eu não precisasse montar nada, pelo grátis eu até testava.",
+  "Os colegas poderem receber o Pix copia e cola por link ou WhatsApp, sem criar conta nem instalar nada, e continuar grátis.",
+  "Se o plano pago fosse dividido entre todos da casa e custasse centavos por pessoa, ou se um colega já usasse e me mostrasse que funciona.",
+  "Se o lembrete automático de cobrança viesse no plano grátis e o app mostrasse quem já pagou.",
+  "Se o app avisasse quem já pagou e eu parasse de cobrar na mão, e se os outros moradores já usassem sem eu ter que convencer ninguém.",
+  "Se os outros moradores recebessem o valor e o Pix direto pelo WhatsApp, sem precisar cadastrar nada, eu testaria o grátis.",
+  "Se o plano pago fosse dividido automaticamente entre os moradores ou se o lembrete automático cobrasse quem deve sem eu precisar pedir.",
+  "Ver que uma amiga ou colega de casa já usa e que o app não pede minha chave Pix nem dado do banco, só gera o código copia e cola.",
+  "Se o grupo todo entrasse por um link sem cadastro e o app avisasse quem ainda não pagou, de graça.",
+  "Confirmar o Pix automaticamente e importar minha planilha, tudo no plano grátis.",
+  "Se o plano pago fosse bem mais barato ou o lembrete de cobrança automático viesse no grátis, porque cobrar o povo é a parte chata que eu faria questão de largar.",
+  "Se confirmasse sozinho quem pagou, ou se o grátis cobrisse tudo que eu uso, eu testava.",
+  "Se o lembrete automático cobrasse quem atrasa por mim e confirmasse quem pagou, eu pensaria em pagar, mas só se fosse bem barato ou uma taxa única.",
+  "Ver que os outros moradores recebem o valor e o Pix direto no WhatsApp, sem cadastro nem login, e que só eu preciso mexer no app.",
+  "Se os outros moradores já usassem e eu não precisasse montar nada, e o lembrete de cobrança funcionasse de graça.",
+  "Se o plano pago fosse grátis ou a casa toda dividisse e saísse uns R$ 1 por pessoa, e o grátis já tivesse o lembrete de cobrança.",
+  "Se o app confirmasse quem pagou e cobrasse os atrasados sozinho, no plano grátis.",
+  "Se meus colegas recebessem o valor e o Pix direto no WhatsApp, sem precisar abrir nada nem criar conta.",
+  "Se o plano pago fosse grátis ou um valor único bem baixo, e a conta de luz variável fosse tão simples de lançar que eu largasse o Tricount.",
+  "Se o lembrete automático de cobrança viesse no grátis, ou se o app mostrasse quem já pagou sem eu precisar perguntar.",
+  "Se a versão grátis desse tudo que eu preciso na república, sem pedir chave Pix nem cadastro pesado, eu até testaria. Pagar continua fora.",
+  "Se mandasse a cobrança sozinho pelo WhatsApp e confirmasse quando a pessoa pagou, sem o outro ter que criar conta.",
+  "Se o plano pago fosse bem mais barato e o grátis já cobrisse o lembrete de cobrança, que é o que dá trabalho de verdade.",
+  "Mostrar quem já pagou, e outro morador pagar o plano por mim.",
+  "Se o app confirmasse o pagamento de cada um e eu não precisasse cobrar ninguém na mão, e mesmo assim só se outro morador pagasse.",
+  "Marcar quem já pagou e avisar só quem está devendo.",
+  "Se o app mostrasse quem já pagou, mesmo marcando na mão, junto com o lembrete automático só pra quem deve.",
+  "Se o lembrete automático também avisasse quem já pagou, me poupando de cobrar os colegas.",
+  "Se o app não pedisse chave Pix nem renda pra usar e os colegas de casa já estivessem usando, eu testaria o plano grátis.",
+  "Se confirmasse o pagamento sozinho e o plano fosse dividido entre os moradores, sem eu pagar sozinha.",
+  "Ver que os colegas de apartamento já usam e que não pede chave Pix nem dado de renda pra montar o rateio.",
+  "Se ele marcasse sozinho quem já pagou, sem eu precisar conferir.",
+  "Se o app não pedisse chave Pix nem cadastro e a gente pudesse só usar de graça, eu até testaria o grátis. Pagar eu continuaria não pagando.",
+  "Se o lembrete automático de cobrança funcionasse de verdade e eu parasse de ter que cobrar a parte do aluguel, talvez eu pagasse uns R$ 3 por mês.",
+  "Alguém da casa já usar e me mandar o link, sem eu precisar cadastrar chave nem renda.",
+  "Confirmar o Pix automaticamente, ou o plano pago ser dividido sem eu ter que bancar sozinha.",
+  "Se o app confirmasse quem pagou de verdade e cobrasse os atrasados sozinho, sem eu ter que ficar atrás.",
+  "Se o app cobrasse os moradores sozinho e mostrasse quem pagou, de graça, sem eu precisar cobrar ninguém.",
+  "Se o app importasse minha planilha e os outros moradores pagassem sem eu ter que ficar cobrando.",
+  "Mostrar quem já pagou, mesmo que seja marcação manual, e o lembrete só ir para quem deve.",
+  "Se o outro morador só precisasse abrir um link no WhatsApp, sem cadastro, e o app puxasse o valor da luz sozinho.",
+  "Se o app confirmasse o pagamento de cada um e avisasse quem não pagou, sem eu precisar cobrar, e o plano saísse por uns R$ 3 pra casa toda.",
+  "Se o app mostrasse quem já pagou e quem está devendo, e mandasse a cobrança sozinho.",
+  "Ver que a casa toda já usa e que o app não pede a chave Pix de ninguém, só gera o valor.",
+  "Se o grátis já desse o lembrete de cobrança e o histórico, ou se o plano saísse bem mais barato, tipo R$ 2 rachado entre todos.",
+  "Se o app confirmasse o Pix de cada um e eu parasse de cobrar, e a conta de luz variável fosse fácil de ajustar todo mês.",
+  "Se o app confirmasse sozinho quem já pagou e cobrasse quem atrasou sem eu precisar falar nada, de graça.",
+  "Se o plano da casa fosse um valor bem baixo e rachado entre todos, ou se o lembrete automático cobrasse os atrasados por mim sem eu ter que pedir.",
+  "Ver que o app não pede minha chave nem dados de renda, só os valores da casa, e que o grátis resolve sem eu ter que pagar nada.",
+  "Confirmar sozinho que o Pix caiu e cobrar o pessoal por mim, sem eu ter que lembrar ninguém.",
+  "Se o plano pago fosse pago por outro morador e eu só usasse o grátis, aí eu usaria. Pagar eu mesma, só se o app confirmasse o Pix sozinho.",
+  "Se mostrasse quem já pagou e quem não pagou, e o lembrete automático estivesse no plano grátis.",
+  "Confirmar quem pagou automaticamente e o lembrete automático liberado no plano grátis.",
+  "Se importasse a minha planilha e os colegas de casa já estivessem usando, sem eu precisar pôr dado pessoal.",
+  "Se ele confirmasse sozinho que o Pix caiu e eu parasse de cobrar.",
+  "Se o app confirmasse sozinho quem pagou e o colega só precisasse abrir um link, sem cadastro, aí eu usaria o grátis.",
+  "Se ele mostrasse quem já pagou de verdade, sem eu precisar conferir no banco, e o lembrete funcionasse na versão grátis.",
+  "Se o app marcasse sozinho quem pagou o Pix, ou se a casa inteira já usasse e outro morador pagasse o plano.",
+  "Se o plano pago fosse de graça de verdade e puxasse o valor da conta de luz sozinho, sem eu digitar.",
+  "Se o app confirmasse que o Pix foi pago e o lembrete automático viesse no grátis, ou se o plano fosse anual por uns R$ 20.",
+  "Se o app confirmasse sozinho que o Pix caiu e cobrasse o colega que atrasou sem eu precisar fazer nada.",
+  "Os colegas receberem o valor e o Pix por link no WhatsApp, sem precisar criar conta, e o app avisar quem já pagou.",
+  "Se o rateio chegasse direto no WhatsApp de cada um, sem ninguém precisar entrar em nada, e eu visse quem já pagou.",
+  "Ver que dá para usar sem cadastrar chave Pix nem renda, e que o lembrete automático cobra por mim sem eu precisar ficar irritado no grupo.",
+  "Se o app confirmasse quem pagou e o lembrete cobrasse os atrasados no meu lugar, e cada morador dividisse o valor do plano."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 100
+}

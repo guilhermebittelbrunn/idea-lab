@@ -1,0 +1,13 @@
+{
+  "id": "P054",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A gente é só eu e meu namorado, a gente se acerta por Pix no WhatsApp e pronto. Não vou pagar nem instalar nada pra isso.",
+  "objection": "Preciso que a outra pessoa entre e use também, e ninguém vai querer entrar em mais um app. Além disso o app nem confirma o Pix, então no fim eu ainda teria que cobrar na mão.",
+  "would_change_my_mind": "Se mandasse a cobrança sozinho pelo WhatsApp e confirmasse quando a pessoa pagou, sem o outro ter que criar conta.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

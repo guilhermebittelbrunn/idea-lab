@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já faço a conta numa planilha e mando no grupo, e funciona. Não quero colocar minha chave Pix e os valores da casa num app que não conheço, e com R$ 3.000 por ano eu não pago nem R$ 6,90 por mês.",
+  "objection": "Não quero colocar minha chave Pix e minha renda num app que não conheço, e a planilha já resolve de graça.",
+  "would_change_my_mind": "Ver que a casa toda já usa e que o app não pede a chave Pix de ninguém, só gera o valor.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.5,
+  "price_expensive": 4,
+  "price_too_expensive": 6
+}

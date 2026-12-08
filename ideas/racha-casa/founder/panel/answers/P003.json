@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já divido na planilha e no WhatsApp e funciona. Talvez eu teste a versão grátis se alguém da casa mandar o link, mas pagar R$ 6,90 por mês eu não vou.",
+  "objection": "O app não confirma o Pix, então eu ainda vou ter que ir atrás de quem não pagou. O lembrete automático ajuda, mas é justamente a parte paga, e eu teria de convencer a casa a instalar mais uma coisa.",
+  "would_change_my_mind": "Se o lembrete de cobrança estivesse no grátis, ou se o app mostrasse quem já pagou sem eu precisar conferir um por um.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

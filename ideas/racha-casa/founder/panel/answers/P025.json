@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu uso o grátis, se for bom, mas pagar assinatura mensal por algo que o grupo usa uma vez por mês eu não pago. Ganho R$ 2 mil por ano, cada real conta.",
+  "objection": "O app não confirma o Pix, então continuo cobrando no grupo quem esqueceu de pagar. Pagar R$ 6,90 por mês por lembrete automático não resolve o que mais me irrita.",
+  "would_change_my_mind": "Se o app confirmasse quem pagou e cobrasse sozinho os atrasados, e o grupo dividisse os R$ 6,90, talvez eu considerasse.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

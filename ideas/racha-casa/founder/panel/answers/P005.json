@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Na república a gente já resolve no grupo do WhatsApp e eu só pago quando me cobram. O app grátis eu até testava, mas pagar R$ 6,90 não faz sentido pra mim.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro no grupo do mesmo jeito. Não tira o trabalho que eu já tenho.",
+  "would_change_my_mind": "Se o app mostrasse quem já pagou e avisasse sozinho quem está devendo, sem eu precisar cobrar.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu só uso app grátis e já divido conta no Tricount e no grupo do Zap. Pagar R$ 6,90 por mês pra casa de estudante não entra no meu orçamento.",
+  "objection": "Meus colegas não vão instalar nem entrar em mais um app, e o app nem confirma o Pix, então o problema de ninguém pagar a minha parte continua igual.",
+  "would_change_my_mind": "Se o grupo todo entrasse por um link sem cadastro e o app avisasse quem ainda não pagou, de graça.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

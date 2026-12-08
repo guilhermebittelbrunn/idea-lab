@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Uso o grupo do WhatsApp e cobro na mão, e o plano grátis já cobre o que eu preciso. Pagar assinatura por algo que a casa usa uma vez por mês não rola, ainda mais com $3.000 por ano.",
+  "objection": "Não pago assinatura por uma coisa que o grupo usa uma vez por mês, e o app nem confirma o Pix, então eu continuo tendo que cobrar na mão.",
+  "would_change_my_mind": "Se o lembrete automático de cobrança estivesse no grátis e confirmasse quem pagou, eu usaria, mas continuaria sem pagar.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

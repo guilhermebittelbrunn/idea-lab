@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu testaria a versão grátis porque já faço a conta no bloco de notas, mas pagar R$ 6,90 não, já que o app não resolve meu problema real, que é saber quem pagou. Lembrete automático eu mesmo mando no grupo.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro. Aí pago pra quê, se o chato continua sendo comigo?",
+  "would_change_my_mind": "Se o app mostrasse quem já pagou, mesmo que marcado pelo próprio morador, e o plano fosse dividido entre a casa em vez de eu pagar sozinho.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

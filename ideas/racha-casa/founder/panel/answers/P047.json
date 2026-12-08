@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso Tricount de graça e não pago assinatura de nada. O plano grátis até serve, mas pagar R$ 6,90 pra dividir conta de república eu não pago.",
+  "objection": "O Tricount já faz isso de graça. Pra mim o Pix pronto é legal, mas não vale assinatura.",
+  "would_change_my_mind": "Se o plano pago fosse grátis ou a casa toda dividisse e saísse uns R$ 1 por pessoa, e o grátis já tivesse o lembrete de cobrança.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.5,
+  "price_expensive": 4,
+  "price_too_expensive": 6
+}

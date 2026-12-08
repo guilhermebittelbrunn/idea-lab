@@ -1,0 +1,13 @@
+{
+  "id": "P097",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Na minha república o problema é meus colegas não entrarem em mais um app, então eu acabaria cobrando no grupo do WhatsApp igual já faço. Pagar R$ 6,90 não resolve isso, e no grátis já cabe o que eu preciso.",
+  "objection": "Meus colegas não vão instalar nem entrar em mais um app, e o app nem confirma quem pagou, então eu ainda teria que cobrar na mão.",
+  "would_change_my_mind": "Os colegas receberem o valor e o Pix por link no WhatsApp, sem precisar criar conta, e o app avisar quem já pagou.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P052",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O grátis já me serve: lanço o aluguel e a internet e pronto. Pagar assinatura por uma coisa que a casa usa uma vez por mês não faz sentido pra mim.",
+  "objection": "O app não confirma quem pagou, então o chato de cobrar continua comigo. O lembrete automático é o que me faria pagar, mas é justo o que está na parte paga.",
+  "would_change_my_mind": "Se o lembrete automático de cobrança viesse no grátis, ou se o app mostrasse quem já pagou sem eu precisar perguntar.",
+  "price_too_cheap": 1,
+  "price_cheap": 2.5,
+  "price_expensive": 6,
+  "price_too_expensive": 10
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P091",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já resolvo isso no grupo do WhatsApp e cada um manda o Pix quando eu cobro. Pagar R$ 6,90 por mês pra isso não faz sentido pra mim, o grátis eu até olho, mas não pago.",
+  "objection": "Meus colegas não vão entrar em mais um app, e eu vou acabar cobrando no zap do mesmo jeito. Ainda por cima o app não confirma o Pix, então eu continuo conferindo na mão.",
+  "would_change_my_mind": "Se o app confirmasse sozinho quem pagou e o colega só precisasse abrir um link, sem cadastro, aí eu usaria o grátis.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

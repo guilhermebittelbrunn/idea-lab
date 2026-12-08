@@ -1,0 +1,13 @@
+{
+  "id": "P100",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O plano grátis já resolve o que eu faço hoje na planilha, e ainda manda o Pix pronto. Pagar R$ 6,90 por mês por histórico e lembrete eu não pago, ganho 2 mil por ano e o grupo só usa uma vez por mês.",
+  "objection": "Não pago assinatura por uma coisa que o grupo usa uma vez por mês. E o app não confirma o Pix, então eu continuo cobrando no grupo de quem não pagou.",
+  "would_change_my_mind": "Se o app confirmasse quem pagou e o lembrete cobrasse os atrasados no meu lugar, e cada morador dividisse o valor do plano.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O Tricount já faz isso de graça e eu já uso. Pagar R$ 6,90 por mês por histórico e lembrete não vale o trabalho de migrar a casa inteira.",
+  "objection": "O app não confirma o Pix, então eu ainda teria de cobrar o pessoal na mão. Não me tira o atrito que eu pagaria para evitar.",
+  "would_change_my_mind": "Confirmar sozinho quem já pagou e cobrar os atrasados sem eu precisar falar com ninguém.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

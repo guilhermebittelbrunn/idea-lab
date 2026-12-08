@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O Pix copia e cola é legal, mas se o app não confirma quem pagou eu continuo cobrando no grupo, então não resolvo meu problema de verdade. Pagar R$ 6,90 por lembrete eu ainda ia ter que conferir no banco.",
+  "objection": "O app não confirma que o pessoal pagou, então eu ainda cobro. Pra mim o que dói é cobrar amigo, não calcular o rateio.",
+  "would_change_my_mind": "Mostrar quem já pagou de forma automática, sem eu precisar conferir extrato.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

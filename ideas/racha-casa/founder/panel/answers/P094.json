@@ -1,0 +1,13 @@
+{
+  "id": "P094",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho minha planilha pronta e o Tricount faz isso de graça. Não vou pagar pra trocar uma coisa que funciona.",
+  "objection": "O Tricount já faz isso de graça e minha planilha já resolve. A luz muda todo mês e eu preciso digitar de qualquer jeito, então o app não me poupa tanto assim.",
+  "would_change_my_mind": "Se o plano pago fosse de graça de verdade e puxasse o valor da conta de luz sozinho, sem eu digitar.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}
