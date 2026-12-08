@@ -19,17 +19,20 @@ um tenha fonte. As notas 2 e 4 ficam entre as colunas.
 | Disposição a pagar | Só há soluções grátis | Um concorrente cobra pelo mesmo problema | Concorrentes cobram e os clientes reclamam deles, ou não resolver custa dinheiro que dá para medir (multa, perda) |
 | Aquisição barata | Só com anúncio pago | Um canal nomeado e alcançável: comunidade do nicho, diretório, marketplace, loja de apps de uma plataforma, termo de cauda longa, parceiro | Loop do produto (o que o cliente faz chega a quem ainda não usa, como um link enviado ao cliente final) ou SEO com resultados fracos na primeira página |
 | Tamanho do MVP | Item "fora do core" sem contorno no fluxo principal | Até 3 semanas pela conta da [`core-stack.md`](core-stack.md) | Até 1 semana pela mesma conta |
-| Encaixe no portfólio | Stack, idioma e mercado novos | Stack do core com idioma ou mercado novo | Stack do core em pt-br e no Brasil, num mercado ou canal que um app do portfólio já atende |
-| Potencial de receita | Até R$ 50 por cliente no primeiro ano | De R$ 150 a R$ 400 por cliente no primeiro ano | Mais de R$ 1.000 por cliente no primeiro ano |
+| Encaixe no portfólio | Stack fora do core | Stack do core com idioma fora do core, ou cobrança que a Stripe não faz num mercado de lançamento | Stack do core, idiomas do core e cobrança pela Stripe nos mercados de lançamento, num mercado ou canal que um app do portfólio já atende |
+| Potencial de receita | Até US$ 10 por cliente no primeiro ano | De US$ 30 a US$ 80 por cliente no primeiro ano | Mais de US$ 200 por cliente no primeiro ano |
 | Operação enxuta | Trabalho humano todo dia: venda com demonstração, conferência manual de pagamento, moderação, conteúdo novo toda semana, atendimento em horário comercial | Algumas horas por semana: suporte por e-mail, configuração de conta, curadoria mensal | Autoatendimento: pagamento automático, nada a produzir, suporte raro |
 
-Encaixe 4 é a stack do core em pt-br e no Brasil sem app do portfólio no mesmo mercado. Enquanto o portfólio não
-tiver app no ar, essa é a nota máxima de todas as ideias, e o critério só separa quem foge da stack ou do mercado.
+Encaixe 4 é a stack do core, nos idiomas do core e com cobrança pela Stripe, sem app do portfólio no mesmo
+mercado. Enquanto o portfólio não tiver app no ar, essa é a nota máxima de todas as ideias. Vender fora do Brasil
+não tira ponto: o core já fala pt-br, en e es, e a Stripe cobra na moeda de cada país (seção 10).
 
 **Potencial de receita** é a conta de preço vezes frequência no primeiro ano (compras, meses de assinatura,
 renovações), mais a expansão que tenha evidência: o que o cliente compra depois, como plano maior, abertura extra
-ou recurso pago. Notas 2 e 4 ficam em até R$ 150 e até R$ 1.000. Preço em outra moeda entra convertido em reais
-na data da consulta. É o critério que separa R$ 29 uma vez de R$ 300 por evento ou de uma assinatura.
+ou recurso pago. Notas 2 e 4 ficam em até US$ 30 e até US$ 200. A conta é em dólar, com o valor em reais ao lado:
+preço em outra moeda entra convertido na data da consulta, com a fonte do câmbio. A nota usa o melhor mercado-alvo
+que tenha demanda e canal com fonte (seção 10); os outros mercados ficam na evidência. É o critério que separa
+US$ 5 uma vez de US$ 60 por evento ou de uma assinatura.
 
 **Operação enxuta** estima as horas por semana que o app exige com 100 clientes pagantes, pelo fluxo desenhado.
 O portfólio busca apps que rodam com pouca atenção: um fluxo que depende de alguém conferir, aprovar, produzir
@@ -59,7 +62,8 @@ Todos os itens precisam valer:
   mas não reprova sozinha, porque o Monopoly lens mede o fosso de uma empresa de risco e um app simples de
   portfólio quase nunca tem fosso. As condições de cada FUND IF viram os riscos que o `/market` e o
   `/monetize` testam primeiro;
-- existe concorrente cobrando pelo mesmo problema **ou** demanda de busca no idioma alvo, com fonte;
+- existe concorrente cobrando pelo mesmo problema **ou** demanda de busca, com fonte, em pelo menos um
+  mercado-alvo (seção 10);
 - o MVP cabe no core em até 3 semanas, pela conta da [`core-stack.md`](core-stack.md);
 - se a ideia toca uma área regulada, o modelo de cobrança, o canal e a promessa são permitidos (seção 8).
 
@@ -69,6 +73,8 @@ Sem variante que passe, o veredito é `kill`.
 ### B. Telas (aprovação obrigatória no board)
 
 - O MVP tem no máximo 8 telas.
+- A própria etapa desenha as telas (HTML) e manda um print de cada uma ao card. Quem aprova a coluna vê as telas
+  no board, sem abrir o repositório.
 - Cada tela passa no gate da seção 5 do [`core/docs/DESIGN.md`](../core/docs/DESIGN.md) (específico,
   evidência, estados, conteúdo, hierarquia, limites).
 
@@ -99,6 +105,7 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 
 - O `idea.md` leva também `id` (o slug do card), `title` e `status: proposed`: é o cabeçalho que o
   agent-board exige para aprovar o rascunho. O formato está no `/idea`.
+- O frontmatter traz também o `resumo`, e o arquivo abre com o bloco "Resumo" (seção 11).
 - Arquivo de cada etapa: `idea.md`, `triage.md`, `market.md`, `pricing.md` (monetize), `seo.md`,
   `brand.md`, `screens-review.md` (screens; o `SCREENS.md` é gerado e não carrega veredito),
   `simulation.md` (simulate) e `decision.md`. O `variants.md` não é arquivo de etapa: guarda as variantes que
@@ -152,13 +159,16 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 
 | Situação | Decisão |
 | --- | --- |
-| Idioma alvo não informado | O do pedido do card; na dúvida, pt-br |
-| Empate de países no `/market` | Vira pergunta (é de produto) |
+| Mercados-alvo não informados | Os da seção 10 (pt, en e es); o idioma do pedido vem primeiro |
+| Empate de mercados de lançamento no `/market` | Vira pergunta (é de produto) |
+| Nome que não funciona em todos os idiomas-alvo | Sai da lista, ou entra na pergunta como marca global com descritor por idioma (seção 10) |
 | Modelo de cobrança no `/monetize` | Vira pergunta, com a recomendação dos números |
 | Escolha do nome no `/brand` | Vira pergunta, com até 4 nomes que passaram na checagem |
 | Mais de 8 telas propostas | Corte para 8 pelo fluxo principal; o resto vai para "fora do MVP" |
 | Recurso do core ligado ou desligado | O que o MVP precisa; na dúvida, desligado |
 | Simular ou pular, no `/simulate` | Pela seção 6; quando pula, registra o motivo |
+| MiroFish fora do ar | Pula a simulação e registra o motivo; não falha a etapa (seção 6) |
+| Resposta escrita que pede algo além das opções | Faça o que ela pede nesta rodada (outro idioma, mais nomes, outro público) e, se ainda houver escolha, pergunte de novo; não trate como comentário |
 | Rodadas do MiroFish | 10 |
 | Veredito `kill` em qualquer etapa | Vira pergunta: Descartar (recomendado), Seguir mesmo assim ou Seguir com a variante (seção 3); num ciclo, descarta e registra em "Para revisar" |
 | Variante que passa no `/triage` | `pivot` direto; a aprovação da coluna Triagem é o "sim" |
@@ -179,6 +189,8 @@ serviço externo; o custo é tempo de máquina.
 - **O que a simulação vale:** é reação de agentes, não demanda, e o modelo local é mais fraco que os da
   nuvem. Ela entra na nota do `/decide` como evidência de objeções e de preço, e sozinha não sobe nenhum
   critério para 5.
+- **MiroFish fora do ar:** a etapa pula, escreve o motivo no `simulation.md` e termina com sucesso. A simulação é
+  evidência extra, e a falta dela não pode travar o card nem pedir a quem acompanha que suba o Docker.
 - **Dados:** o dossiê não sai da sua máquina. Mesmo assim, nada de dado pessoal de ninguém no dossiê nem
   na pergunta.
 
@@ -192,7 +204,7 @@ nova.
 | Eixo | O que muda | Exemplos |
 | --- | --- | --- |
 | Quem paga | O comprador | pessoa → casal, evento, escola, empresa, profissional que revende |
-| Onde vende | O mercado ou o canal | outro país (Portugal, país de língua espanhola, EUA); loja de apps de uma plataforma; diretório de fornecedores |
+| Onde vende | O mercado ou o canal | outro mercado-alvo onde o concorrente não atua ou onde o preço é maior (seção 10); loja de apps de uma plataforma; diretório de fornecedores |
 | Como cobra | O modelo | avulso → por evento, assinatura, pacote de créditos, atacado para revendedor, licença por turma ou equipe |
 | O que soma | O produto em volta do núcleo | o que cria recorrência, loop ou ticket maior; ou um MVP menor, quando o problema é o tamanho |
 
@@ -209,7 +221,17 @@ nova.
 - O `core` só tem pt-br, en e es; outro idioma conta como item "fora do core" no Tamanho do MVP.
 
 ```markdown
+---
+resumo: <quantas variantes, a melhor e a nota dela, e se alguma passou>
+---
+
 # Variantes: <nome de trabalho>
+
+> **Etapa:** <coluna que testou por último> (`/<comando>`) · **Veredito:** <da etapa> · <AAAA-MM-DD>
+>
+> <o resumo do frontmatter>
+>
+> **Próximo passo:** <a variante escolhida segue, ou o que faria uma nova rodada passar>
 
 | id | Eixo | O que muda | Nota | Passa? |
 | --- | --- | --- | --- | --- |
@@ -256,9 +278,16 @@ etapa: triage
 veredito: kill | pivot
 data: AAAA-MM-DD
 padroes: [substituto-gratis, sem-canal]
+resumo: <a lição em uma frase, para quem vai ter a próxima ideia>
 ---
 
 # <nome>: <a lição em uma linha>
+
+> **Etapa:** <coluna do board> (`/<comando>`) · **Veredito:** <kill ou pivot> · <AAAA-MM-DD>
+>
+> <o resumo do frontmatter>
+>
+> **Próximo passo:** <o que traria a ideia de volta, ou "a variante <id> segue">
 
 - **Por que falhou:** os critérios que ficaram abaixo do necessário, com nota e evidência em uma linha cada.
 - **Variantes testadas:** id, eixo e por que não passou; no `pivot`, qual passou e por quê.
@@ -279,3 +308,57 @@ Quem lê:
 - o `/idea`, ao escrever um rascunho, avisa quando a ideia repete um padrão que já reprovou;
 - a descoberta (o `/idea` disparado pela aba Descobertas, sem slug) usa as lições como base para não propor de
   novo o que já falhou e para buscar ideias com os padrões que passaram.
+
+## 10. Mercados e idiomas
+
+O portfólio vende para onde houver comprador, não só para o Brasil. Um concorrente forte num país pode não atuar
+no vizinho, e o mesmo app cobrado em dólar rende várias vezes o que rende em reais. Toda etapa olha os
+mercados-alvo da ideia, e não só o país de onde o pedido veio.
+
+- **Mercados-alvo:** por padrão, os três idiomas do core. Português: Brasil e Portugal. Inglês: EUA, Reino Unido,
+  Canadá e Austrália. Espanhol: México, Espanha, Colômbia, Argentina e Chile. O pedido pode tirar um idioma ou
+  pôr outro; idioma fora do core entra no Tamanho do MVP (seção 7). O `idea.md` registra os mercados-alvo, e o
+  `/market` escolhe por onde começar.
+- **Concorrência por mercado:** concorrente é por país, idioma e forma de pagamento. Antes de chamar um mercado
+  de cheio, confira se o concorrente atende aquele país, naquele idioma e com o meio de pagamento de lá. País
+  sem ninguém atendendo bem é oportunidade e entra no `market.md`.
+- **Diferencial local:** quando o diferencial depende de algo de um país (o Pix, uma lei, um órgão), procure o
+  equivalente nos outros mercados antes de descartá-los: Bizum na Espanha, MB Way em Portugal, SPEI e CoDi no
+  México, Venmo e Zelle nos EUA, por exemplo. Sem equivalente, o mercado sai com esse motivo escrito.
+- **Preço por mercado:** cada mercado tem o preço na moeda local e o valor em dólar, a partir do que os
+  concorrentes cobram ali e do método de pagamento que a Stripe oferece no país
+  ([`core/docs/PAYMENTS.md`](../core/docs/PAYMENTS.md)). Os números do `founder-cfo` saem em dólar, com reais ao
+  lado.
+- **Área regulada por mercado:** as regras da seção 8 valem para o Brasil; nos outros mercados de lançamento,
+  procure o equivalente (GDPR na Europa, por exemplo) com a mesma exigência de fonte.
+- **Marca global:** o nome precisa funcionar em todos os idiomas-alvo: fácil de dizer e de escrever, sem sentido
+  ruim ou estranho em nenhum deles, `.com` livre (ou alternativa forte), perfis livres e nenhuma marca igual nos
+  registros dos mercados de lançamento e de expansão. Quando o melhor nome local não viaja, a pergunta do nome
+  traz as duas saídas: uma marca global com descritor por idioma, ou um nome local para o lançamento com o
+  global já checado para a expansão.
+- **SEO por idioma:** termos, páginas e copy em cada idioma de lançamento; nos idiomas de expansão, os termos
+  principais e quem ocupa a primeira página.
+- **Ordem de entrada:** o `/market` define o lançamento (até dois países) e a ordem de expansão dos outros
+  mercados-alvo, cada um com o motivo. Nenhuma etapa descarta um mercado sem escrever por quê.
+
+## 11. Arquivos das etapas
+
+Quem acompanha pelo board lê os arquivos sem conhecer a estrutura do repositório, então cada um precisa dizer de
+onde veio e o que concluiu logo no começo. Todo arquivo que uma etapa grava para ser lido (o `.md` da etapa, o
+`variants.md` e o `lesson.md`) segue duas regras:
+
+- o frontmatter traz `resumo`: uma ou duas frases, até 280 caracteres, com o que a etapa concluiu e o número que
+  importa;
+- logo depois do título vem o bloco "Resumo", que é a primeira coisa que a pessoa lê:
+
+```markdown
+> **Etapa:** <coluna do board> (`/<comando>`) · **Veredito:** <continue, pivot ou kill> · <AAAA-MM-DD>
+>
+> <o resumo do frontmatter>
+>
+> **Próximo passo:** <o que a próxima etapa faz com isto, ou a pergunta em aberto>
+```
+
+Arquivos de apoio (`founder/`, JSON, `screens/`, os documentos gerados pelo kickoff) não levam o bloco. No board,
+a etapa liga com `attach_artifact` o arquivo dela e cada arquivo de apoio que a pessoa precisa ver para aprovar;
+quando a ferramenta aceitar um campo de resumo, mande o `resumo` nele.
