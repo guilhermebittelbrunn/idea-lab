@@ -102,10 +102,10 @@ trabalho.
 | `.kanban/board.yml` | Contrato com o agent-board (schema em `packages/kanban-contract/src/boardConfig.ts` de lá) |
 | `.kanban/setup.sh` | Setup do ambiente de nuvem: só confere Node, Python e `gh` |
 | `.claude/commands/` | Os nove comandos e o `/resolve-conflicts` do kit |
-| `.claude/skills/` | Skills copiadas do core: `founder-*`, pesquisa, SEO, copy, design, `brainstorming`, `caveman` |
+| `.claude/skills/` | Skills copiadas do core (`founder-*`, pesquisa, SEO, copy, `frontend-design`, `ui-ux-pro-max`, `brainstorming`, `caveman`) e as de design do agent-board (`hallmark`, `anti-ui-slop`, `design-taste-frontend`, `web-design-guidelines`) |
 | `.claude/core-stack.md` | O que o core já entrega, o que se constrói e o que fica fora; base da nota de Tamanho do MVP |
 | `core/` | Cópia de `ARCHITECTURE.md`, `DESIGN.md` e `PAYMENTS.md` do core, com o commit em `core/COMMIT`; não edite, rode o sync |
-| `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core |
+| `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core, e as skills de design do agent-board |
 | `scripts/check-ideas.mjs`, `.github/workflows/check.yml` | Check de toda PR; é o check que o agent-board espera para liberar o merge |
 | `scripts/ideas-index.mjs` | Junta o portfólio e as lições a partir das pastas das ideias; não grava nada |
 | `scripts/screens/capture.mjs` | Tira o print de cada tela HTML com o Chrome da máquina; o `/screens` usa |
@@ -153,7 +153,7 @@ apareceu, mova o conteúdo para `ideas/<slug>/founder/` e diga isso no relatóri
 ## Comandos úteis
 
 ```bash
-node scripts/sync-skills.mjs [caminho-do-core]       # padrão: ~/.worktrees/next-boilerplate-main
+node scripts/sync-skills.mjs [core] [--board agent-board]   # padrão: ~/.worktrees/<repo>-main
 node scripts/check-ideas.mjs                          # o mesmo check que roda em toda PR (links, JSON, lessons, outcomes)
 node scripts/ideas-index.mjs                          # portfólio e lições, juntados das pastas das ideias
 node scripts/screens/capture.mjs ideas/<slug>/screens # print de cada tela HTML, com o Chrome da máquina

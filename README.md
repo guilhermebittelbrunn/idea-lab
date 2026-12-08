@@ -176,9 +176,9 @@ idea-lab/
 │  ├─ core-stack.md           o que o core entrega; base do Tamanho do MVP
 │  ├─ rules/                  board-mode, commits, comentários, escrita
 │  ├─ agents/                 copiado do core
-│  └─ skills/                 copiadas do core
+│  └─ skills/                 do core, e as de design do agent-board
 ├─ scripts/
-│  ├─ sync-skills.mjs         traz skills, regras, o gerador do kickoff e os docs do core
+│  ├─ sync-skills.mjs         traz skills, regras, o gerador do kickoff e os docs do core (e as de design do board)
 │  ├─ ideas-index.mjs         portfólio e lições, juntados das pastas das ideias
 │  ├─ kickoff/                gerador do kickoff.json
 │  └─ mirofish/simulate.mjs   cliente do MiroFish usado pelo /simulate
@@ -352,6 +352,8 @@ recente:
 ```bash
 git -C ~/.worktrees/next-boilerplate-main fetch origin
 git -C ~/.worktrees/next-boilerplate-main checkout --detach origin/main
+git -C ~/.worktrees/agent-board-main fetch origin
+git -C ~/.worktrees/agent-board-main checkout --detach origin/main
 node scripts/sync-skills.mjs
 ```
 
