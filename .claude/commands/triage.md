@@ -24,8 +24,9 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
   depois do painel, porque são as partes longas.
 - Termine com commit de `ideas/<slug>/triage.md`, `ideas/<slug>/variants.md` e `ideas/<slug>/lesson.md` (quando
   houver) e `ideas/<slug>/founder/` (`docs(ideas): ...`), push, `attach_artifact` de cada um desses arquivos e
-  `complete_stage(success)`, com o veredito e a nota na primeira linha do `summary`. `kill` e `pivot` também
-  são `success`: a etapa cumpriu o papel dela.
+  `complete_stage`, com o veredito e a nota na primeira linha do `summary`. `continue` e `pivot` são
+  `success`. `kill` é `outcome: discarded`, com o motivo na primeira linha: o board leva o card à Graduação, que
+  registra a lição, e depois a Descartados.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
