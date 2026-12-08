@@ -12,17 +12,17 @@ A contagem é de ideias com o padrão entre as lições abaixo.
 
 | Padrão | O que é | Ideias |
 | --- | --- | --- |
-| `substituto-gratis` | Um chatbot, uma planilha, o WhatsApp ou o plano grátis de um concorrente já resolve, e a ideia não mostra o que faz a mais | 1 |
+| `substituto-gratis` | Um chatbot, uma planilha, o WhatsApp ou o plano grátis de um concorrente já resolve, e a ideia não mostra o que faz a mais | 2 |
 | `so-preco` | A única diferença para o concorrente é cobrar menos | 0 |
-| `sem-canal` | Nenhum canal alcançável para os primeiros 100 clientes sem anúncio pago | 0 |
-| `ticket-baixo` | Receita por cliente no primeiro ano não paga a aquisição: compra única barata e sem motivo para voltar | 1 |
+| `sem-canal` | Nenhum canal alcançável para os primeiros 100 clientes sem anúncio pago | 1 |
+| `ticket-baixo` | Receita por cliente no primeiro ano não paga a aquisição: compra única barata e sem motivo para voltar | 2 |
 | `operacao-manual` | O fluxo depende de alguém conferir, aprovar, produzir ou vender à mão, do lado do app ou do cliente | 0 |
 | `area-regulada` | Uma regra de conselho profissional ou de lei proíbe o modelo, o canal ou a promessa | 0 |
 | `mvp-grande` | O fluxo principal passa de 3 semanas ou precisa de algo fora do core | 0 |
 | `sem-demanda` | Nenhum sinal de que alguém procura o problema | 0 |
-| `mercado-cheio` | Vários concorrentes estabelecidos fazem o mesmo, com avaliações boas | 0 |
+| `mercado-cheio` | Vários concorrentes estabelecidos fazem o mesmo, com avaliações boas | 1 |
 | `confianca` | O cliente paga hoje por algo que só entrega muito depois, ou entrega dado sensível a uma marca nova | 1 |
-| `copia-facil` | Qualquer concorrente com base instalada copia em semanas, e nada se acumula com o uso | 1 |
+| `copia-facil` | Qualquer concorrente com base instalada copia em semanas, e nada se acumula com o uso | 2 |
 
 ## O que passou
 
@@ -33,6 +33,17 @@ _Nenhuma ainda._
 ## Lições
 
 Mais recente primeiro.
+
+### Assinaturas em Dia (assinaturas-em-dia)
+
+Dor real, mas o cliente digita tudo à mão e o substituto é grátis.
+
+- **Etapa:** triage (2026-12-08).
+- **Padrões:** `substituto-gratis`, `sem-canal`, `ticket-baixo`, `mercado-cheio`, `copia-facil`.
+- **Por que falhou:** nota 20 de 35. Disposição a pagar 2 (a lista da App Store e do Google Play, o Subby e o plano grátis até 5 já resolvem; 1 de 20 compradores simulados pagaria). Aquisição 2 (a busca "como cancelar" é das centrais de ajuda dos serviços e de veículos grandes, e quem busca quer sair, não controlar). Receita 2 (R$ 39 a R$ 59 por cliente no ano).
+- **Variantes testadas:** `saas-equipe` (22, sem canal B2B nomeado), `vencimentos-mei` (20, alerta grátis da certificadora) e `portugal` (20, mesmos substitutos grátis).
+- **O que teria mudado o resultado:** leitura automática da fatura ou do e-mail (17 de 20 compradores simulados pediram isso), ou uma prova de que o catálogo de cancelamento converte em cadastro.
+- **Para a próxima ideia:** se o cliente precisa cadastrar à mão o que o banco já mostra, o produto compete com a fatura de graça. Antes de nota, ache o canal que não passa pelas centrais de ajuda do serviço.
 
 ### Cápsula do Tempo (a-ideia-e-fazer-uma)
 
