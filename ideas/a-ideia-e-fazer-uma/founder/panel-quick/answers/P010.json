@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu até gosto da ideia de deixar uma mensagem para o meu namorado abrir daqui a um tempo, mas não confio em site novo para guardar fotos e vídeos nossos. Se vazar, não tem volta, e eu nem sei quem está por trás desse negócio.",
+  "objection": "Quem guarda essas fotos e vídeos íntimos, e o que acontece com elas se o site sair do ar ou for vendido?",
+  "would_change_my_mind": "Uma marca que eu já conheço, com política clara de privacidade e com gente de confiança falando que usou e que o conteúdo ficou seguro.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 69
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu mando vídeo pelo WhatsApp de graça e já resolve. Com a renda que tenho, pagar R$ 29 ou R$ 69 por uma coisa que eu faço de graça não cabe no mês.",
+  "objection": "Não sei se o vídeo vai abrir bem no celular dela. Se travar ou demorar, paguei por nada.",
+  "would_change_my_mind": "Ver que o vídeo abre rápido no celular de qualquer pessoa, com um exemplo real, e de graça para testar antes de pagar.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}
