@@ -111,10 +111,13 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
   de testar as variantes do eixo que falhou (seção 7). O veredito `kill` fica no arquivo da etapa, junto com o
   motivo.
 - Todo `kill` e todo `pivot` gravam também o `ideas/<slug>/lesson.md`, no mesmo commit da etapa (seção 9).
-- Com uma ideia morta, as etapas seguintes leem o veredito e não fazem nenhum trabalho. Cada uma termina
-  com `success` e o resumo "ideia descartada em <etapa>". Só o `/graduate` grava algo: a linha da ideia no
-  `ideas/PORTFOLIO.md` e a lição dela no `ideas/LESSONS.md`. Para isso, leve o card da ideia morta até a coluna
-  Graduação: a PR dessa coluna é o que leva o dossiê e a lição para a `main`.
+- No board, o `kill` encerra a etapa com `outcome: discarded`, e o motivo vai na primeira linha do `summary`. O
+  `.kanban/board.yml` manda o card descartado para a Graduação (`discard.via: graduate`): o `/graduate` grava a
+  linha da ideia no `ideas/PORTFOLIO.md` e a lição no `ideas/LESSONS.md`, a PR dessa coluna leva o dossiê e a
+  lição para a `main` e, no merge, o card vai para Descartados. "Reabrir", no board, traz a ideia de volta à
+  etapa de onde saiu.
+- Se uma etapa rodar numa ideia já morta (fora do board, ou num card reaberto sem mudança), ela lê o veredito,
+  não faz nenhum trabalho e termina com `success` e o resumo "ideia descartada em <etapa>".
 
 ## 4. Outras regras
 

@@ -27,7 +27,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
   Faltou tela ou alguma reprovou no gate: nova `ask` dizendo quais, e `needs_input` de novo.
 - Termine com commit de `ideas/<slug>/kickoff.json`, `SCREENS.md`, `DESIGN-PROMPT.md`, `PRODUCT.md`,
   `DOMAIN.md` e `screens/` e `screens-review.md` (`docs(ideas): ...`), push, `attach_artifact` do `screens-review.md` e
-  `complete_stage(success)` só quando todas as telas estiverem anexadas e aprovadas no gate.
+  `complete_stage(success)` só quando todas as telas estiverem anexadas e aprovadas no gate; no `kill`,
+  `outcome: discarded` com o motivo na primeira linha do `summary`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra: sem `ask`; se não houver telas, termine com
   `needs_input` e diga no `summary` que a etapa espera o design.
 <!-- board-mode:end -->

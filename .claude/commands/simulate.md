@@ -30,7 +30,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
   ar: rode `docker compose -f tools/mirofish/docker-compose.yml up -d` e clique em Rodar de novo". Não suba
   o Docker por conta própria.
 - Termine com commit de `ideas/<slug>/simulation.md` e `ideas/<slug>/simulation/` (`docs(ideas): ...`),
-  push, `attach_artifact` do `simulation.md` e `complete_stage(success)`.
+  push, `attach_artifact` do `simulation.md` e `complete_stage(success)`; no `kill`, `outcome: discarded` com o
+  motivo na primeira linha do `summary`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
