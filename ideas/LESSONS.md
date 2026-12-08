@@ -12,7 +12,7 @@ A contagem é de ideias com o padrão entre as lições abaixo.
 
 | Padrão | O que é | Ideias |
 | --- | --- | --- |
-| `substituto-gratis` | Um chatbot, uma planilha, o WhatsApp ou o plano grátis de um concorrente já resolve, e a ideia não mostra o que faz a mais | 1 |
+| `substituto-gratis` | Um chatbot, uma planilha, o WhatsApp ou o plano grátis de um concorrente já resolve, e a ideia não mostra o que faz a mais | 2 |
 | `so-preco` | A única diferença para o concorrente é cobrar menos | 0 |
 | `sem-canal` | Nenhum canal alcançável para os primeiros 100 clientes sem anúncio pago | 0 |
 | `ticket-baixo` | Receita por cliente no primeiro ano não paga a aquisição: compra única barata e sem motivo para voltar | 1 |
@@ -21,8 +21,8 @@ A contagem é de ideias com o padrão entre as lições abaixo.
 | `mvp-grande` | O fluxo principal passa de 3 semanas ou precisa de algo fora do core | 0 |
 | `sem-demanda` | Nenhum sinal de que alguém procura o problema | 0 |
 | `mercado-cheio` | Vários concorrentes estabelecidos fazem o mesmo, com avaliações boas | 0 |
-| `confianca` | O cliente paga hoje por algo que só entrega muito depois, ou entrega dado sensível a uma marca nova | 1 |
-| `copia-facil` | Qualquer concorrente com base instalada copia em semanas, e nada se acumula com o uso | 1 |
+| `confianca` | O cliente paga hoje por algo que só entrega muito depois, ou entrega dado sensível a uma marca nova | 2 |
+| `copia-facil` | Qualquer concorrente com base instalada copia em semanas, e nada se acumula com o uso | 2 |
 
 ## O que passou
 
@@ -33,6 +33,17 @@ _Nenhuma ainda._
 ## Lições
 
 Mais recente primeiro.
+
+### Controle de vencimentos de NR e ASO para consultor de SST (vencimentos-sst-consultor)
+
+O problema é real e exigido por lei, mas a planilha grátis e o sistema da clínica já resolvem, e o produto não mostra o que faz a mais.
+
+- **Etapa:** triage (2026-12-08).
+- **Padrões:** `substituto-gratis`, `confianca`, `copia-facil`.
+- **Por que falhou:** Disposição a pagar 2, porque a planilha própria e o sistema da clínica já avisam o vencimento e o produto não mostra o que faz a mais; o painel simulado deu 0 de 20 compras. Aquisição 3, sem loop e sem custo medido. Total 23 de 35, corte 25.
+- **Variantes testadas:** `empresa-direta` (quem paga), 22/35: sem canal e com suporte pesado. `hotmart` (onde vende), 24/35: preço baixo e sem prova de troca da planilha. `gratis-ate-2` (como cobra), 23/35: o grátis dilui a receita. `relatorio-com-marca` (o que soma), 24/35: o loop é fraco e ninguém prova que o dono da empresa pague.
+- **O que teria mudado o resultado:** uma pré-venda paga com consultores reais, ou uma fonte de preço de concorrente com reclamação de clientes, que provasse a lacuna para o autônomo.
+- **Para a próxima ideia:** obrigação legal prova que o problema existe, não que alguém paga por uma ferramenta nova quando a planilha grátis basta; antes de gastar uma triagem, ache o que o produto faz que a planilha não faz.
 
 ### Cápsula do Tempo (a-ideia-e-fazer-uma)
 
