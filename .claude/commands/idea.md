@@ -78,7 +78,12 @@ data: AAAA-MM-DD
 O que dói, para quem, com que frequência e quanto custa hoje (tempo, dinheiro, risco).
 
 ## Público
-Quem tem o problema e quem paga, se não for a mesma pessoa. Idioma e país de partida.
+Quem tem o problema e quem paga, se não for a mesma pessoa.
+
+## Mercados-alvo
+Os idiomas e países onde a ideia pode vender. O padrão é o da política (seção 10): pt, en e es, com o idioma do
+pedido primeiro. Diga se o problema existe igual nos outros mercados e o que muda em cada um (meio de pagamento,
+lei, concorrente local). Tirar um idioma pede motivo escrito.
 
 ## Solução
 O menor produto que resolve. O que fica de fora.
@@ -141,16 +146,18 @@ cada proposta aceita vira um rascunho em Rascunhos, escrito por este mesmo coman
 3. **Onde procurar**, conforme as fontes:
    - `code` e `backlog`: variantes de ideias já reprovadas que o `variants.md` ou a lição apontaram e ninguém
      testou; nichos e públicos que apareceram nos dossiês;
-   - `web` (só com a pesquisa ligada): concorrente pago com avaliações ruins nas lojas de apps ou no Reclame Aqui;
-     reclamação que se repete sobre um problema sem produto; obrigação legal nova com prazo; produto estrangeiro
-     sem versão em português; diretório de fornecedores ou loja de apps de uma plataforma onde alguém vende à mão
-     o que um app faria sozinho.
+   - `web` (só com a pesquisa ligada): concorrente pago com avaliações ruins nas lojas de apps, no Reclame Aqui
+     ou no Trustpilot; reclamação que se repete sobre um problema sem produto; obrigação legal nova com prazo;
+     produto que vende bem num mercado-alvo e não atende outro (sem versão em português ou espanhol, sem o meio de
+     pagamento local); diretório de fornecedores ou loja de apps de uma plataforma onde alguém vende à mão o que
+     um app faria sozinho.
 4. **Foco:** `balanced` mistura; `product` puxa para quem compra para si (consumidor); `dx` puxa para ferramentas
    de profissionais e pequenas empresas; `trust` puxa para segurança, privacidade e obrigações legais.
 5. **Filtro antes de propor:**
    - descarte o que repete uma ideia do portfólio, uma proposta desta descoberta ou uma decidida no board;
    - descarte o que cai num padrão do `LESSONS.md`, a não ser que a ideia resolva justamente aquilo, e diga como;
-   - estime a nota dos sete critérios e proponha só o que estima em 25 ou mais, sem nenhum 1.
+   - estime a nota dos sete critérios e proponha só o que estima em 25 ou mais, sem nenhum 1. O Potencial de
+     receita é em dólar, no melhor mercado-alvo (política, seções 1 e 10).
 6. **Cada proposta** com `propose_spec`:
    - `slug` em kebab-case a partir do nome da ideia, de 2 a 4 palavras, nunca do começo de uma frase;
    - `title`: o nome de trabalho e o público, em uma linha;
