@@ -11,9 +11,10 @@ as outras etapas não mexem aqui.
 
 | Ideia | Etapa | Nota | Veredito | Repositório | Lançamento |
 | --- | --- | --- | --- | --- | --- |
+| Racha Casa (`racha-casa`) | triage | 24 | `kill`: abaixo do corte de 25; Tricount grátis como substituto, painel rápido 0/20 | não | não |
 
 ## Resumo
 
 | Ideias | Graduadas | Mortas | Em andamento |
 | --- | --- | --- | --- |
-| 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 0 |
