@@ -1,6 +1,7 @@
 ---
 etapa: triage
-veredito: kill
+veredito: continue
+decisao: guilhermebittelbrunn arrastou o card depois do kill (seguir mesmo assim), 2026-12-08
 nota: 20
 data: 2026-12-08
 motivo: compra única de R$ 15 a R$ 50 não paga a aquisição (Potencial de receita 1), o ChatGPT grátis faz a leitura básica, e nenhuma das três variantes passou de 22/35.
