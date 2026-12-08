@@ -20,10 +20,11 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 - O foco é o slug do card (`get_card`). Faça `git switch <branch>`, `git pull --ff-only` e traga a base.
 - Esta etapa **não pergunta**. Decida e registre em "Decisões tomadas sem você".
-  A única exceção é uma variante que passa antes de um `kill`: ela vira `ask`, como manda a seção 5 da
-  política.
+  As exceções são uma variante que passa antes de um `kill` e o próprio `kill`: os dois viram `ask`, como
+  mandam as seções 3 e 5 da política.
 - Termine com commit de `ideas/<slug>/seo.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
-  `attach_artifact` do `seo.md` e `complete_stage(success)`.
+  `attach_artifact` do `seo.md` e `complete_stage(success)`; no `kill`, a
+  pergunta de decisão da seção 3 da política e `needs_input`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
@@ -31,9 +32,12 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 1. Slug = primeiro argumento. Leia o dossiê até aqui: `idea.md`, `triage.md`, `market.md`, `pricing.md` e
    o `founder/` da ideia.
-2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
-   (política, seção 3).
+2. Leia o veredito mais recente (política, seção 3). Se for `kill` e uma pessoa disparou esta etapa
+   (`run.trigger` `drag` ou `approve` no `get_card`, ou a etapa rodada à mão fora do board), é "Seguir mesmo
+   assim": troque o veredito como manda a seção 3 da política, commite a troca e faça o trabalho desta etapa.
+   Com `kill` e o board avançando sozinho (`transition`), não faça nada: termine com o resumo "ideia
+   descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md` (política, seção
+   3).
 
 **Caminhos das skills `founder-*`:** onde a skill disser `founder/X`, use `ideas/<slug>/founder/X`.
 Os comandos exatos dos scripts estão no `CLAUDE.md`, seção "Caminhos das skills `founder-*`".
@@ -96,7 +100,8 @@ Se nenhum canal orgânico traz o cliente dentro do CAC máximo, o critério "aqu
 de reprovar, teste variantes no eixo "onde vende" (política, seção 7): loja de apps de uma plataforma que o
 público já usa, diretório de fornecedores, parceiro que revende ou outro país. Grave o `variants.md`. Se uma
 variante passar, ela vira pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito
-é `pivot`, com `variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+é `pivot`, com `variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas. Com `kill`
+ou `pivot`, grave também o `lesson.md` (política, seção 9).
 
 Passe o `seo.md` pela `humanizer` antes de salvar, se ela existir.
 

@@ -27,7 +27,8 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
   Faltou tela ou alguma reprovou no gate: nova `ask` dizendo quais, e `needs_input` de novo.
 - Termine com commit de `ideas/<slug>/kickoff.json`, `SCREENS.md`, `DESIGN-PROMPT.md`, `PRODUCT.md`,
   `DOMAIN.md` e `screens/` e `screens-review.md` (`docs(ideas): ...`), push, `attach_artifact` do `screens-review.md` e
-  `complete_stage(success)` só quando todas as telas estiverem anexadas e aprovadas no gate.
+  `complete_stage(success)` só quando todas as telas estiverem anexadas e aprovadas no gate; no `kill`, a
+  pergunta de decisão da seção 3 da política e `needs_input`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra: sem `ask`; se não houver telas, termine com
   `needs_input` e diga no `summary` que a etapa espera o design.
 <!-- board-mode:end -->
@@ -36,9 +37,12 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 
 1. Slug = primeiro argumento. Leia o dossiê e o `ideas/<slug>/kickoff.json`. Sem `kickoff.json`, pare: as
    etapas anteriores não rodaram.
-2. Leia o veredito mais recente (política, seção 3). Se for `kill`, não faça nada: termine com o resumo
-   "ideia descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md`
-   (política, seção 3).
+2. Leia o veredito mais recente (política, seção 3). Se for `kill` e uma pessoa disparou esta etapa
+   (`run.trigger` `drag` ou `approve` no `get_card`, ou a etapa rodada à mão fora do board), é "Seguir mesmo
+   assim": troque o veredito como manda a seção 3 da política, commite a troca e faça o trabalho desta etapa.
+   Com `kill` e o board avançando sozinho (`transition`), não faça nada: termine com o resumo "ideia
+   descartada em <etapa>". Com `pivot`, trabalhe sobre a variante escolhida no `variants.md` (política, seção
+   3).
 3. Veja se já existem telas em `ideas/<slug>/screens/`. Com telas, pule para o passo 4.
 
 ## Passo 1 — Domínio
@@ -60,7 +64,8 @@ escrever: se passar de 3 semanas ou entrar um item "fora do core" no fluxo princ
 "tamanho do MVP". Se ele cair para 1, teste antes um MVP menor no eixo "o que soma" (política, seção 7): o
 mesmo problema com menos telas, regras ou integrações. Grave o `variants.md`. Se uma variante passar, ela vira
 pergunta, com a variante recomendada (política, seção 5); com a resposta, o veredito é `pivot`, com
-`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas.
+`variante: <id>`. Sem variante que passe, `kill`, e o motivo cita a melhor delas. Com `kill` ou `pivot`,
+grave também o `lesson.md` (política, seção 9).
 
 ## Passo 2 — Telas
 

@@ -143,7 +143,8 @@ até 3, e o Tamanho do MVP sai da conta da [`core-stack.md`](.claude/core-stack.
 - Operação enxuta
 
 Antes de reprovar, a etapa testa variantes (outro comprador, mercado, cobrança ou produto em volta) e grava
-o `variants.md`. Uma variante que passa vira `pivot`.
+o `variants.md`. Uma variante que passa vira `pivot`. Todo `kill` e `pivot` grava um `lesson.md`, e a
+Graduação junta a lição ao `ideas/LESSONS.md`, que o `/idea` e a aba Descobertas usam.
 
 </td><td valign="top" width="50%">
 
@@ -181,6 +182,7 @@ idea-lab/
 ├─ tools/mirofish/            setup.sh, docker-compose.yml e .env.example do MiroFish-Offline
 └─ ideas/
    ├─ PORTFOLIO.md            índice de todas as ideias
+   ├─ LESSONS.md              lições das ideias reprovadas; base da descoberta
    └─ <slug>/                 dossiê de uma ideia
 ```
 
@@ -189,7 +191,7 @@ idea-lab/
 
 ```
 ideas/<slug>/
-├─ idea.md  variants.md  triage.md  market.md  pricing.md  seo.md  brand.md  simulation.md  decision.md
+├─ idea.md  variants.md  lesson.md  triage.md  market.md  pricing.md  seo.md  brand.md  simulation.md  decision.md
 ├─ kickoff.json  SCREENS.md  DESIGN-PROMPT.md  screens-review.md
 ├─ screens/      telas exportadas do Claude Design
 ├─ simulation/   pergunta, relatório e ids da simulação do MiroFish
