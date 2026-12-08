@@ -12,10 +12,10 @@ A contagem é de ideias com o padrão entre as lições abaixo.
 
 | Padrão | O que é | Ideias |
 | --- | --- | --- |
-| `substituto-gratis` | Um chatbot, uma planilha, o WhatsApp ou o plano grátis de um concorrente já resolve, e a ideia não mostra o que faz a mais | 1 |
+| `substituto-gratis` | Um chatbot, uma planilha, o WhatsApp ou o plano grátis de um concorrente já resolve, e a ideia não mostra o que faz a mais | 2 |
 | `so-preco` | A única diferença para o concorrente é cobrar menos | 0 |
 | `sem-canal` | Nenhum canal alcançável para os primeiros 100 clientes sem anúncio pago | 0 |
-| `ticket-baixo` | Receita por cliente no primeiro ano não paga a aquisição: compra única barata e sem motivo para voltar | 1 |
+| `ticket-baixo` | Receita por cliente no primeiro ano não paga a aquisição: compra única barata e sem motivo para voltar | 2 |
 | `operacao-manual` | O fluxo depende de alguém conferir, aprovar, produzir ou vender à mão, do lado do app ou do cliente | 0 |
 | `area-regulada` | Uma regra de conselho profissional ou de lei proíbe o modelo, o canal ou a promessa | 0 |
 | `mvp-grande` | O fluxo principal passa de 3 semanas ou precisa de algo fora do core | 0 |
@@ -33,6 +33,17 @@ _Nenhuma ainda._
 ## Lições
 
 Mais recente primeiro.
+
+### Garantia Guardada (garantia-guardada)
+
+Assinatura barata de utilidade que só mostra valor quando algo quebra não fecha a conta, e o app grátis já lê a nota.
+
+- **Etapa:** triage (2026-12-08).
+- **Padrões:** `ticket-baixo`, `substituto-gratis`.
+- **Por que falhou:** Potencial de receita 1 (R$ 29 por ano, abaixo de R$ 50 por cliente) e Disposição a pagar 2 (o Novoto é grátis e lê a nota por IA; modelos de carta do Procon são gratuitos). Total 21 de 35. O painel mostrou 2 de 20 compradores, com 13 dizendo que a nota já está no e-mail.
+- **Variantes testadas:** `por-caso` (como cobra), 22/35; `manual-construtora` (quem paga), 19/35; `seguro-parceiro` (o que soma), 18/35.
+- **O que teria mudado o resultado:** um preço com evidência acima de R$ 50 por cliente no primeiro ano, ou importação automática da nota sem o concorrente gratuito já fazer o mesmo.
+- **Para a próxima ideia:** produto que só entrega valor num evento raro precisa ser cobrado no evento, com ticket que pague a aquisição, ou carregar um uso recorrente. Antes de pontuar, procure o app grátis na loja de apps.
 
 ### Cápsula do Tempo (a-ideia-e-fazer-uma)
 
