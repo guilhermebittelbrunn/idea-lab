@@ -110,9 +110,11 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 - Qualquer etapa pode matar a ideia quando o que levantou derruba um critério do scorecard ou um gate, depois
   de testar as variantes do eixo que falhou (seção 7). O veredito `kill` fica no arquivo da etapa, junto com o
   motivo.
+- Todo `kill` e todo `pivot` gravam também o `ideas/<slug>/lesson.md`, no mesmo commit da etapa (seção 9).
 - Com uma ideia morta, as etapas seguintes leem o veredito e não fazem nenhum trabalho. Cada uma termina
   com `success` e o resumo "ideia descartada em <etapa>". Só o `/graduate` grava algo: a linha da ideia no
-  `ideas/PORTFOLIO.md`.
+  `ideas/PORTFOLIO.md` e a lição dela no `ideas/LESSONS.md`. Para isso, leve o card da ideia morta até a coluna
+  Graduação: a PR dessa coluna é o que leva o dossiê e a lição para a `main`.
 
 ## 4. Outras regras
 
@@ -215,3 +217,42 @@ dados de menores (LGPD), e produto para crianças. Quando a ideia toca uma delas
 
 Modelo, canal ou promessa proibidos fazem o item do gate A falhar. Variante que contorna a regra vale; variante
 que depende de interpretar a regra a favor não vale.
+
+## 9. Lições
+
+Cada ideia que reprova, ou que só passa com outra versão, ensina algo para a próxima. A lição é escrita na hora,
+pela etapa que deu o veredito, e chega à `main` pela PR da Graduação.
+
+**Na etapa:** com `kill` ou `pivot`, grave `ideas/<slug>/lesson.md` no mesmo commit da etapa e, no board, ligue o
+arquivo ao card com `attach_artifact`. Se a ideia já tem um `lesson.md` de uma etapa anterior (um `pivot` que
+depois morreu, por exemplo), acrescente uma seção nova em vez de apagar a antiga.
+
+```markdown
+---
+slug: <slug>
+nome: <nome de trabalho>
+etapa: triage
+veredito: kill | pivot
+data: AAAA-MM-DD
+padroes: [substituto-gratis, sem-canal]
+---
+
+# <nome>: <a lição em uma linha>
+
+- **Por que falhou:** os critérios que ficaram abaixo do necessário, com nota e evidência em uma linha cada.
+- **Variantes testadas:** id, eixo e por que não passou; no `pivot`, qual passou e por quê.
+- **O que teria mudado o resultado:** o sinal ou a condição que faria a ideia passar.
+- **Para a próxima ideia:** uma regra prática, escrita para quem está tendo uma ideia nova.
+```
+
+**Padrões.** `padroes` usa os ids da tabela de padrões do [`ideas/LESSONS.md`](../ideas/LESSONS.md). Um padrão
+novo entra com id em kebab-case e uma linha de descrição no próprio `lesson.md`; o `/graduate` o acrescenta à
+tabela.
+
+**Na `main`:** o `/graduate` de uma ideia morta junta o `lesson.md` ao `ideas/LESSONS.md` (uma entrada por
+ideia; se a ideia já tem entrada, ela é substituída) e recalcula a contagem de cada padrão. Uma ideia graduada
+entra na seção "O que passou", com os critérios que a fizeram passar. Quem lê o arquivo:
+
+- o `/idea`, ao escrever um rascunho, avisa quando a ideia repete um padrão que já reprovou;
+- a descoberta (o `/idea` disparado pela aba Descobertas, sem slug) usa o arquivo como base para não propor de
+  novo o que já falhou e para buscar ideias com os padrões que passaram.
