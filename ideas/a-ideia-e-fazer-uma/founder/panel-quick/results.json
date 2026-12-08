@@ -1,0 +1,154 @@
+{
+ "business": "Cápsula do Tempo (nome de trabalho): serviço web de mensagem agendada com fotos e vídeo",
+ "seed": 181651,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Classe média estabelecida",
+   8,
+   0.0
+  ],
+  [
+   "Renda alta",
+   4,
+   0.0
+  ],
+  [
+   "Início de carreira",
+   8,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Deixa para a última hora",
+   4,
+   0.0
+  ],
+  [
+   "Presenteador romântico",
+   4,
+   0.0
+  ],
+  [
+   "Resolve com o que tem",
+   3,
+   0.0
+  ],
+  [
+   "Lê todas as avaliações",
+   2,
+   0.0
+  ],
+  [
+   "Sentimental",
+   2,
+   0.0
+  ],
+  [
+   "Caçador de oferta",
+   3,
+   0.0
+  ],
+  [
+   "Desconfiado de site novo",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$9,000 and up",
+   8,
+   0.0
+  ],
+  [
+   "under $4,000",
+   5,
+   0.0
+  ],
+  [
+   "$4,000 to $9,000",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   12,
+   [
+    "A ideia é boa e eu até pensei em usar numa data do casal, mas não confio que um site vai estar no ar daqui a anos para entregar a mensagem. Pagar hoje por uma entrega que só acontece depois de tanto tempo me deixa com medo de perder o dinheiro e a surpresa.",
+    "Eu pago hoje e a entrega é daqui a anos, e não vejo quem está por trás do site nem se ele vai existir quando a data chegar. Sem avaliações de gente real que já usou, não pago. Com o pouco que ganho, não vou deixar R$ 29 ou R$ 69 com uma empresa que não conheço."
+   ],
+   [
+    "P002",
+    "P004"
+   ]
+  ],
+  [
+   "price",
+   5,
+   [
+    "Eu mando vídeo pelo WhatsApp de graça e já resolve. Com a renda que tenho, pagar R$ 29 ou R$ 69 por uma coisa que eu faço de graça não cabe no mês.",
+    "Eu deixo tudo para a última hora, então quero algo que eu possa resolver rápido e ver pronto. R$ 49 a R$ 79 por uma coisa que eu nem vejo ficar pronta é muito para mim."
+   ],
+   [
+    "P003",
+    "P006"
+   ]
+  ],
+  [
+   "timing",
+   2,
+   [
+    "Eu esqueço as datas até uns dias antes, então um produto que precisa ser preparado com antecedência não encaixa na minha rotina. Eu também quase não reabro o que gravo, então pagar R$ 29 ou R$ 69 por algo que só vai aparecer no futuro não me parece valer a pena.",
+    "Eu deixo tudo para a última hora, e uma cápsula que só abre em uma data que eu escolho com antecedência não combina com isso. Se eu quiser mandar algo no dia, já mando pelo WhatsApp de graça."
+   ],
+   [
+    "P001",
+    "P015"
+   ]
+  ],
+  [
+   "habit",
+   1,
+   [
+    "Eu já mando vídeo e mensagem de casamento pelo WhatsApp e não pago por isso. Pagar R$ 29 ou R$ 69 para guardar uma coisa que já mando de graça me parece dinheiro jogado fora."
+   ],
+   [
+    "P007"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Se eu pudesse gravar e mandar na hora, ou agendar em cima da hora com entrega garantida, e se ficasse claro que a pessoa recebe mesmo que o e-mail mude.",
+  "Uma garantia clara de que a mensagem é entregue mesmo se o serviço fechar, por exemplo um arquivo que eu baixo na hora, ou um histórico de empresa que já existe há anos.",
+  "Ver que o vídeo abre rápido no celular de qualquer pessoa, com um exemplo real, e de graça para testar antes de pagar.",
+  "Ver avaliações de pessoas reais que receberam a cápsula, quem é a empresa, e uma garantia de devolução caso o site saia do ar antes da data.",
+  "Uma marca que eu já conheço, com garantia clara de devolução do dinheiro e backup do conteúdo se a empresa fechar.",
+  "Ver um exemplo da página que a pessoa recebe, ou ter a garantia de que pode cancelar ou refazer antes da data.",
+  "Se ela entregasse sozinha na data certa, sem eu precisar lembrar, e se o vídeo não ficasse limitado pelo tamanho do WhatsApp.",
+  "Uma prova de entrega: eu ver a cápsula aberta pelo destinatário antes de pagar, ou um teste grátis com a data mais próxima.",
+  "Ver avaliações de gente real que já mandou e recebeu, e poder testar um link antes de pagar, abrindo no celular.",
+  "Uma marca que eu já conheço, com política clara de privacidade e com gente de confiança falando que usou e que o conteúdo ficou seguro.",
+  "Uma garantia de entrega que chegue também pelo WhatsApp, com confirmação de que a pessoa recebeu.",
+  "Ver um exemplo real de cápsula aberta por alguém, com a pessoa reagindo, e um preço de até R$ 15.",
+  "Ver uma cápsula de exemplo aberta, com um teste grátis ou um jeito de conferir que a entrega funciona antes de pagar.",
+  "Uma prova de que o conteúdo fica guardado e chega na data mesmo se a empresa mudar, com um prazo de devolução do dinheiro se não chegar.",
+  "Se a mensagem tivesse um efeito de surpresa que o WhatsApp não tem, tipo chegar num horário marcado com um aviso bonito, e eu tivesse tempo de agendar com semanas de antecedência.",
+  "Ver gente conhecida que já recebeu uma cápsula e confirmou que abriu na data certa, ou pagar por Pix sem precisar digitar cartão.",
+  "Ver um exemplo de cápsula já entregue, com um e-mail real chegando na caixa de alguém, e garantia de que a pessoa recebe o aviso.",
+  "Ver uma amostra da cápsula já montada, com a página que a pessoa vai abrir, antes de pagar.",
+  "Uma empresa conhecida, com política de privacidade clara e possibilidade de apagar o conteúdo a qualquer momento.",
+  "Uma marca conhecida, com avaliações de gente que já recebeu a cápsula, e a opção de pagar só depois de conferir o link de visualização."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}
