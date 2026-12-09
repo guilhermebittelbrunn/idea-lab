@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu esqueço as assinaturas justamente porque não fico pensando nelas, então dificilmente vou lembrar de cadastrar uma por uma e abrir mais um painel. Se tiver só umas 3 ou 4, o grátis já me serviria e eu não pagaria mensalidade para controlar mensalidades.",
+  "objection": "Cadastrar tudo à mão dá trabalho e eu sou do tipo que esquece. Se eu esquecer de cadastrar, o aviso nunca chega, e ainda pagaria por isso.",
+  "would_change_my_mind": "Se ele puxasse as assinaturas sozinho da fatura do cartão, sem eu ter que digitar nada, e me avisasse mesmo assim.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 6,
+  "price_too_expensive": 12
+}

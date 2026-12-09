@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu uso o plano grátis no máximo, se tanto. Pago assinatura da família toda e perco a conta, então o painel me interessa, mas cadastrar tudo à mão me dá preguiça e eu não ia manter atualizado.",
+  "objection": "Cadastrar tudo à mão. Se eu esquecer de lançar uma assinatura nova, o painel mente e o aviso por e-mail não serve de nada. O app do banco já mostra o que cobraram.",
+  "would_change_my_mind": "Importar as assinaturas sozinho da fatura do cartão ou do e-mail, sem eu digitar nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}
