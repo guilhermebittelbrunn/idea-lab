@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu tenho só umas três assinaturas e já ia cair no grátis, então não pago nada. E eu esqueço de tudo: ia cadastrar duas e nunca mais abrir o painel.",
+  "objection": "Preciso cadastrar tudo à mão e dá preguiça. Se eu não vou lembrar de abrir o painel, o aviso por e-mail só funciona para o que eu cadastrei.",
+  "would_change_my_mind": "Que ele puxasse as assinaturas sozinho da fatura do cartão, sem eu digitar nada.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}
