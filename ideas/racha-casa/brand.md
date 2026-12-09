@@ -1,58 +1,63 @@
 ---
 etapa: brand
 veredito: continue
-data: 2026-12-08
+data: 2026-12-09
+resumo: "Racha Casa" é o melhor nome em pt-br, mas não diz nada em inglês e só se lê em espanhol. Falta decidir a marca global: Racha Casa com descritor por idioma (recomendado) ou CasaPartes, já checado, na expansão ou desde já.
 ---
 
-# Marca: Racha Casa
+# Marca: Racha Casa (nome em decisão)
 
-A marca não mexe no scorecard, então o veredito segue `continue`. A triagem fechou em 24 de 35 e foi liberada por quem arrastou o card; o risco aberto continua sendo a falta de comprador (0 compras em 100 no painel completo, [`market.md`](market.md)), não o nome.
+> **Etapa:** Marca (`/brand`) · **Veredito:** continue · 2026-12-09
+>
+> "Racha Casa" é o melhor nome em pt-br, mas não diz nada em inglês e só se lê em espanhol. Falta decidir a marca global: Racha Casa com descritor por idioma (recomendado) ou CasaPartes, já checado, na expansão ou desde já.
+>
+> **Próximo passo:** a pergunta do nome está no card. Voz, cores, fonte e tema não dependem dela e já estão no `kickoff.json`; as Telas seguem com o nome escolhido.
+
+A marca não mexe no scorecard, então o veredito segue `continue`. A triagem fechou em 24 de 35 e foi liberada por quem arrastou o card. O risco aberto continua sendo a falta de comprador (0 compras em 100 no painel completo, [`market.md`](market.md)), e o nome não resolve isso.
+
+Esta versão refaz a etapa pela seção 10 da política: o nome precisa funcionar em pt, en e es, e não só no Brasil. Ela também responde à pergunta escrita no card em 2026-12-08 ("Racha Casa é um ótimo nome, porém como consideramos isso para a aplicação publicada em inglês e espanhol?"). A resposta curta: Racha Casa funciona como marca global só com uma frase descritiva ao lado, e por isso a escolha volta ao card com as duas saídas que a política prevê.
 
 ## Nome
 
-Gerei 24 nomes em português, entre descritivos ("Racha Casa", "Divide Lar", "Rateio Casa"), de resultado ("Tudo Acertado", "Casa Quite") e curtos ("Rateia", "Rachei", "Racha"). Primeiro filtro: `.com` e `.com.br` livres. Ficaram dez: rachacasa, rateiacasa, casaconta, acertacasa, dividelar, contaacerto, tudoacertado, dividecasa, rateiocasa e casaquite. Cortei os que ficam perto de um concorrente do [`founder/competitors.md`](founder/competitors.md) (Divide Lar e Divide Casa lembram o DivideAe), o que tem perfil ocupado com o mesmo nome (Casa Conta) e os que soam fracos em voz alta (Conta Acerto, Rateia Casa, Rateio Casa). Os quatro abaixo passaram.
+Mercados-alvo, pelo [`market.md`](market.md): lançamento no Brasil (pt-br); expansão na Espanha e no México (es), depois EUA, Reino Unido, Canadá e Austrália (en) e Portugal. A interface sai em pt-br, en e es desde o primeiro dia.
 
-| Nome | Marca (INPI) | Domínio | Perfis | Confusão | Resultado |
-| --- | --- | --- | --- | --- | --- |
-| **Racha Casa** | Sem pedido para "RACHA CASA" (busca exata e por radical). "RACHA" só traz marcas sem relação: Racha Cuca, Vai ou Racha, Racha Panela | `rachacasa.com` e `rachacasa.com.br` livres | `@rachacasa` ocupado no Instagram (conta pessoal) e no X; `@rachacasaapp` livre nos dois; LinkedIn `rachacasa` livre | Existe um app iOS "Racha a Conta", de conta de restaurante, fora do `competitors.md`. "Rachar a conta" é expressão comum, então não vira exclusividade | Passa, com o handle `@rachacasaapp` |
-| **Acerta Casa** | Sem pedido para "ACERTA CASA". O mais próximo é "ACERTA! CASA DO CRÉDITO", classe 36, pedido indeferido | `acertacasa.com` e `.com.br` livres | `@acertacasa` livre no Instagram e no X; LinkedIn livre | Nenhum app com esse nome nas buscas | Passa |
-| **Casa Quite** | Sem pedido para "CASA QUITE" nem marca relevante com "QUITE" | `casaquite.com` e `.com.br` livres | `@casaquite` ocupado no Instagram (conta sem nome); `@casaquiteapp` livre no Instagram e no X; LinkedIn livre | Nenhum app com esse nome | Passa, com o handle `@casaquiteapp` |
-| **Tudo Acertado** | Sem pedido para "TUDO ACERTADO" | `tudoacertado.com` e `.com.br` livres | `@tudoacertado` livre no Instagram e no X; LinkedIn livre | Nenhum app com esse nome | Passa na checagem, mas promete o que o produto não faz (abaixo) |
+Da rodada de 2026-12-08 ficaram quatro nomes em português (Racha Casa, Acerta Casa, Casa Quite, Tudo Acertado), todos opacos fora do português. Nesta rodada procurei nomes que se leiam nos três idiomas. "Casa" é a âncora óbvia: é a mesma palavra em pt e es, e o inglês a conhece. Testei 30 combinações e cortei pelo `.com`: Reparte, Partes, Casa Parte, Tu Parte, Mitades e Dividi já têm `.com` registrado. Casa Mitad tem `.com` livre, mas "mitad" não quer dizer nada em português. Os dois que sobraram estão na tabela, ao lado de Racha Casa e Acerta Casa.
 
-**Como chequei (2026-12-08).** Marca: busca de marcas do INPI (pePI), exata e por radical, sem filtro de classe; olhei as classes 9, 35, 36 e 42 no resultado. Não consultei registro fora do Brasil porque o lançamento é só no Brasil ([`market.md`](market.md)). A busca pública não substitui o parecer de quem trabalha com marcas, e nada foi registrado. Domínio: RDAP da Verisign (`.com`) e do Registro.br (`.com.br`); "livre" quer dizer que o registro respondeu "não encontrado", sem nenhum registro feito (política, seção 4). Instagram: título da página pública do perfil, que traz o nome da conta quando ela existe. X: o endpoint público de disponibilidade de nome de usuário. LinkedIn: página de empresa. Não deu para checar TikTok, que devolve a mesma página com ou sem conta.
+| Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Racha Casa** | Diz o que o produto faz, com a palavra que o público usa ("rachar as contas da casa") | Opaco: nenhuma palavra tem sentido. Quem ouve "rácha" não sabe escrever (tende a "Rasha") | Lê-se, mas "racha" é sequência ou rajada ("buena racha"), não dividir. Sem sentido ruim | INPI: sem pedido igual (busca de 2026-12-08). USPTO, EUIPO, IMPI e WIPO não consultados (abaixo) | `rachacasa.com`, `.com.br` e `.app` livres; `.es` e `.mx` não consultados | `@rachacasa` ocupado no Instagram e no X; `@rachacasaapp` livre nos dois; LinkedIn `rachacasa` livre | Nenhum app com esse nome. Existe "Racha a Conta" (iOS, conta de restaurante) | **Passa no Brasil.** Fora dele, só com descritor |
+| **CasaPartes** | "As partes da casa": diz o rateio | "Casa" é conhecida; "partes" lembra "parts". Fácil de dizer e de escrever ouvindo | Mesmo sentido do português ("las partes de la casa") | USPTO, EUIPO, IMPI, WIPO e INPI não consultados | `casapartes.com`, `.com.br` e `.app` livres; `getcasapartes.com` livre | Instagram `@casapartes` aparentemente livre; no X, `@casapartes` foi recusado pelo filtro de nomes, e `@casapartesapp` está livre; LinkedIn livre | "CreaPartes" (manutenção, Espanha) e "Casa" (manutenção de casa, EUA) só dividem uma das palavras, em outro serviço | **Passa nos três idiomas**, com a busca de marca ainda por fazer |
+| **Acerta Casa** | "Acertar as contas" | Opaco | "Acerta" não existe (seria "acierta") | INPI: sem pedido igual (2026-12-08) | `.com` e `.com.br` livres | Perfis exatos livres | Nenhum | Passa só em pt; fora da pergunta |
+| **Casa Quite** | "Quite" soa formal para quem tem 24 anos | "Quite" é "bastante": vira "casa bastante" | "Quite" lembra "quitar", tirar | INPI: sem pedido igual (2026-12-08) | `.com` e `.com.br` livres | `@casaquiteapp` livre | Nenhum | Sentido estranho em en e es; fora |
 
-**Recomendado: Racha Casa.** É o único dos quatro que diz o que o produto faz na primeira leitura, com a palavra que o público usa ("rachar as contas da casa"), e isso ajuda nas buscas de cauda longa do [`seo.md`](seo.md) e na página do morador, que chega pelo WhatsApp de alguém que não conhece o app. Já é o nome de trabalho de todo o dossiê, então posicionamento, páginas e comparativos não mudam. O custo é o handle: `@rachacasa` está ocupado, e o perfil fica `@rachacasaapp`. A segunda opção é Acerta Casa, que tem todos os perfis exatos livres. Casa Quite brinca com "quite", mas a palavra soa formal para quem tem 24 anos. Tudo Acertado ficou por último porque sugere que o pagamento foi confirmado, e a triagem proíbe essa promessa: o produto gera o Pix, não confirma que ele caiu.
+Tudo Acertado já tinha saído da rodada anterior: sugere que o pagamento foi confirmado, e o produto não confirma o Pix ([`triage.md`](triage.md)).
 
-**Escolhido: Racha Casa** (board, 2026-12-08), com o perfil `@rachacasaapp` no Instagram e no X e `rachacasa` no LinkedIn. Na resposta veio uma pergunta: como o nome fica na versão em inglês e em espanhol. A resposta está na seção seguinte.
+**Como chequei (2026-12-09).** Domínio: RDAP da Verisign (`.com`), do Registro.br (`.com.br`) e do Google Registry (`.app`); "livre" quer dizer que o registro respondeu "não encontrado", e nada foi registrado (política, seção 4). O `whois` do `.es` não respondeu, e o RDAP do `.mx` recusou a conexão, então os domínios da Espanha e do México ficaram sem checagem. X: o endpoint público de disponibilidade de nome de usuário. Instagram: o título da página pública do perfil. Ele traz o nome da conta quando ela existe; quando volta só "Instagram", pode ser perfil livre ou a tela de login, por isso escrevi "aparentemente livre". LinkedIn: a página de empresa respondeu 404. Confusão: busca na web por cada nome em lojas de apps ([busca por "Racha Casa"](https://apps.apple.com/app/id6504832346), [CreaPartes](https://apps.apple.com/py/app/creapartes/id6447677463), consultas em 2026-12-09).
 
-### Inglês e espanhol
+**Marca: o que não consegui consultar.** A busca do INPI de Racha Casa é da rodada anterior. Desta vez a sessão do pePI voltou vazia, e a busca de marcas do USPTO, do EUIPO, do IMPI e da WIPO (Global Brand Database) só abre em navegador, não por chamada direta. Nenhum dos dois nomes foi buscado nesses registros. A busca nas lojas não achou app com nenhum dos dois nomes, mas isso não substitui a busca de marca. Antes de qualquer registro, alguém precisa fazê-la nas classes 9 e 42, nos registros dos mercados de lançamento e de expansão.
 
-O lançamento é só no Brasil e em pt-br ([`market.md`](market.md)), mas o core entrega a interface em pt-br, en e es desde o primeiro dia ([`.claude/core-stack.md`](../../.claude/core-stack.md)). Então o fork já nasce com as três línguas, mesmo sem vender fora.
+### A escolha
 
-**O nome não se traduz.** "Racha Casa" é nome próprio e fica igual nos três idiomas, como Nubank ou Mercado Pago. O que muda por idioma é o texto em volta: a tagline, a descrição da loja e a interface, que vão para as chaves de tradução do `@repo/internationalization`. Traduzir a marca ("Split House", "Divide Casa") criaria três marcas para registrar, três handles e três domínios, e "Divide Casa" ainda esbarra no DivideAe, que já cortei acima.
+**Recomendado: Racha Casa como marca global, com descritor por idioma.** O motivo é a ordem de entrada do [`market.md`](market.md): só o Brasil tem o diferencial (o Pix copia e cola), e a expansão depende de provar cobrança aqui e de um teste de preço em euros ou dólares. É no Brasil que o nome tem de vender agora, e Racha Casa é o único que diz o que o produto faz na primeira leitura. Isso ajuda nas buscas de cauda longa do [`seo.md`](seo.md) e na página do morador, que chega pelo WhatsApp de alguém que não conhece o app. Em espanhol o nome se lê sem sentido ruim, e em inglês fica uma marca opaca; nos dois casos o descritor ao lado ("Divide los gastos de la casa", "Split household bills") explica o produto. Uma marca só evita um segundo domínio, um segundo conjunto de perfis e uma troca de nome no meio do caminho.
 
-**Como o nome soa lá fora:**
+As outras duas saídas:
 
-- **Espanhol:** "casa" é igual. "Racha" existe, mas quer dizer sequência ou rajada ("buena racha" é maré de sorte), não dividir; o verbo "rachar" não existe com esse sentido. Quem fala espanhol lê o nome sem entender o que o produto faz, mas sem nada negativo. Por isso o nome sempre aparece com uma frase descritiva ao lado.
-- **Inglês:** nenhuma das duas palavras tem sentido. O nome vira uma marca opaca e precisa da frase descritiva ainda mais.
+- **Racha Casa no Brasil, CasaPartes na expansão.** O nome local fica no lançamento, e CasaPartes, já checado, entra quando um mercado em es ou en abrir. É a melhor saída se a expansão vier logo, porque CasaPartes se lê nos três idiomas. O custo são duas marcas para cuidar e uma troca de nome se o Brasil migrar depois.
+- **CasaPartes desde o lançamento.** Uma marca só, que funciona nos três idiomas. Perde a palavra "racha", que o público brasileiro usa e procura, e o dossiê inteiro, da landing aos comparativos, ainda usa Racha Casa.
 
-**Frase descritiva por idioma**, para usar junto do nome na loja, no `<title>` e na prévia do link:
+## Por idioma
 
-| Idioma | Tagline | Descritor curto |
-| --- | --- | --- |
-| pt-br | Cada um com a sua parte. E o Pix pronto. | Divida as contas da casa |
-| es | Cada quien con su parte. Y el pago listo. | Divide los gastos de la casa |
-| en | Everyone pays their share. Payment ready. | Split household bills |
+| Idioma | Como se diz | Tagline | Descritor |
+| --- | --- | --- | --- |
+| pt-br | "RRÁ-cha CÁ-za" | Cada um com a sua parte. E o Pix pronto. | Divida as contas da casa |
+| es | "RRÁ-cha CÁ-sa" (o "ch" soa como em "chico") | Cada quien con su parte. Y el pago listo. | Divide los gastos de la casa |
+| en | "RAH-cha KAH-sah" | Everyone pays their share. Payment ready. | Split household bills |
 
-Em espanhol e inglês a tagline troca "Pix" por "pago"/"payment": o Pix só existe no Brasil, e prometer Pix a quem não tem não faz sentido. Fora do Brasil o produto perde o diferencial, que é o motivo de o `market.md` não recomendar um segundo país.
-
-**Se um dia houver segundo país:** `rachacasa.com` já serve de domínio global, e a busca do INPI só cobre o Brasil. Antes de investir lá, falta buscar a marca no registro local (IMPI no México, EUIPO na União Europeia, USPTO nos Estados Unidos) e decidir com dados se um nome local converte melhor que "Racha Casa" com descritor. Até lá, a recomendação é uma marca só.
-
-Voz e aparência valem para os três idiomas sem mudança.
+Em es e en o descritor vai junto do nome na loja, no `<title>` e na prévia do link. A tagline troca "Pix" por "pago"/"payment": o Pix só existe no Brasil, e no México e na Espanha o app mostra o rateio e o saldo, sem gerar o código de pagamento ([`market.md`](market.md)). Com CasaPartes, as taglines e os descritores ficam iguais, e o descritor passa a ser opcional.
 
 ## Voz
 
-Quem lê é a Bruna, que faz a conta e cobra no grupo. A voz é a de um colega de casa organizado que resolve sem sermão.
+Quem lê é a Bruna, que faz a conta e cobra no grupo. A voz é a de um colega de casa organizado que resolve sem sermão. Vale para os três idiomas.
 
 | Traço | Faça | Não faça |
 | --- | --- | --- |
@@ -65,11 +70,16 @@ Antes e depois, com a segunda linha do [`founder/pitch.md`](founder/pitch.md):
 - Antes: "Cada morador recebe o quanto deve com um Pix copia e cola pronto, sem limite de lançamentos."
 - Depois: "Todo mês, cada um recebe a parte dele e o Pix pronto pra pagar. Lança quanto quiser."
 
+Em espanhol, o tom é o de "compañeros de piso" (Espanha) e "roomies" (México): tratamento por "tú", sem "usted". Em inglês, "housemates" e "roommates", frases curtas.
+
 ## Promessa e tagline
 
 **Promessa:** todo mês, cada morador recebe o valor certo da parte dele e um Pix pronto, sem você refazer a conta.
 
-Taglines:
+- es: cada mes, cada compañero recibe lo que le toca, sin que tú rehagas la cuenta.
+- en: every month, each housemate gets their exact share, and you never redo the math.
+
+Taglines em pt-br:
 
 1. **Cada um com a sua parte. E o Pix pronto.** (escolhida: diz o rateio e o diferencial em sete palavras, sem prometer confirmação)
 2. A conta da casa, rachada todo mês.
@@ -77,35 +87,43 @@ Taglines:
 
 ## Aparência
 
-**Direção:** casa, não banco. O nicho tem verde e azul-petróleo de sobra (Splitwise é verde, Tricount é azul, a marca do Pix é verde-água) e fala como app de finanças. Aqui o tom é de cozinha de república: terracota quente, amarelo de destaque, fundo creme, números grandes. Estilo `friendly`.
+**Tema da hallmark: Werkstatt (`werkstatt`), colorido `putty`.** Sorteio `app-friendly-para-quem-e853·cfcf525a·2026-12-09·r0`, gênero `playful`, escolhido em 1 de 3. A primeira rodada, no gênero `editorial`, deu Sport, Formwork e Studio: concreto frio e papel de prova de gráfica, longe da casa. A segunda deu Werkstatt, Piste e Overprint. Werkstatt ficou porque já tem o que a marca pedia: fundo massa quente, vermelhão e amarelo chapados e números grandes em células com fio preto, como uma tabela de contas presa na geladeira. Nenhuma outra ideia do repositório tem tema registrado, então não há repetição.
 
-**Cores**, com contraste medido pela fórmula do WCAG 2.1:
+O tema muda a direção da rodada anterior. Saem o terracota sobre creme, a Plus Jakarta Sans e o raio grande, que eram a cara padrão de app amigável. Entram cantos retos, fios de 2 e 3 px e os valores em caixa alta. A ideia continua sendo casa e não banco: o nicho é verde e azul-petróleo (Splitwise verde, Tricount azul, a marca do Pix verde-água), e aqui o tom é vermelho e amarelo.
+
+**Cores**, com contraste medido pela fórmula do WCAG 2.1 a partir dos tokens do tema:
 
 | Papel | Hex | Uso | Contraste |
 | --- | --- | --- | --- |
-| Primária (terracota) | `#B54A2A` | botões, links, valor principal | branco sobre ela: 5,28:1 (AA); ela sobre o fundo creme: 5,12:1 (AA) |
-| Destaque (amarelo) | `#F2B544` | selo "pago", realce do saldo, fundo de chamada | texto `#1F1A17` sobre ela: 9,41:1 (AAA). Não usar como cor de texto sobre fundo claro |
-| Texto | `#1F1A17` | texto corrido | sobre o fundo creme: 16,72:1 |
-| Fundo | `#FFFBF5` | fundo claro | — |
-| Fundo escuro | `#1A1614` | tema escuro | texto `#F5EFE8`: 15,74:1; destaque: 9,81:1; primária clareada `#E07A55` para links: 6,06:1 |
+| Primária (vermelhão) | `#B71C07` | botões, valor principal, links | texto `#F6F1E9` sobre ela: 5,87:1 (AA); ela sobre o poço `#E2DCCF`: 4,83:1 (AA); sobre o fundo `#D2C9B9`: 4,02:1, só texto grande (AA de 18 px ou 14 px negrito) |
+| Destaque (amarelo) | `#F4C929` | selo "pago", realce do saldo, célula de chamada | texto `#14110E` sobre ela: 11,85:1 (AAA). Nunca como cor de texto sobre fundo claro |
+| Terceira (ultramar) | `#1949C5` | foco e um campo azul por página, no máximo | texto `#F6F1E9` sobre ela: 6,67:1 (AA) |
+| Texto | `#14110E` | texto corrido | sobre o fundo: 11,46:1; sobre o poço: 13,77:1 |
+| Texto secundário | `#4B433E` | legendas e rótulos | sobre o fundo: 5,89:1 (AA) |
+| Fundo | `#D2C9B9` | fundo massa | — |
+| Poço | `#E2DCCF` | área de leitura dentro de uma célula (formulários, tabela de rateio) | — |
+| Fundo escuro | `#1A1512` | tema escuro (colorido `blackboard`) | texto `#EDE7DD`: 14,72:1; amarelo: 11,41:1; vermelhão clareado `#EE6A4A` para links: 5,86:1 |
 
-**Fonte:** Plus Jakarta Sans (Google Fonts, licença OFL), da mesma família em títulos e texto. Ela tem algarismos tabulares, o que mantém os valores alinhados nas tabelas de rateio.
+**Fonte:** Jost 700 em caixa alta para títulos, valores e datas, com algarismos tabulares, e Karla para o texto, os rótulos e os preços pequenos. As duas estão no Google Fonts, com licença OFL. Os valores do rateio ficam alinhados na tabela por causa dos algarismos tabulares.
 
-**Raio:** `lg`. Cantos arredondados combinam com o tom leve e funcionam bem nos cartões de cada morador.
+**Raio:** `none`. O tema tem canto zero e sombra zero; a célula é o que o fio fecha.
 
-**Logo (brief, sem conceito gerado):** uma casa simples dividida ao meio por uma linha diagonal, como um "racha" que separa as partes, em terracota. Tem de ler a 32 px como ícone de app e na pré-visualização do link no WhatsApp. Evitar losango ou qualquer forma que lembre o símbolo do Pix, cifrão e moeda.
+**Estilo:** `bold`. Caixa alta, fios pretos e três cores chapadas, cada uma com uma função.
 
-**Referências:** a clareza de valores do Nubank e do app do Mercado Pago (número grande, uma ação por tela), o calor de cores de apps de receita e de casa. Nada copiado de concorrente direto.
+**Logo (brief, sem conceito gerado):** uma casa simples, em traço reto de 3 px, dividida por uma linha diagonal, como um "racha" que separa as partes, com uma das metades em vermelhão chapado. Tem de ler a 32 px como ícone e na prévia do link no WhatsApp. Evitar losango ou qualquer forma que lembre o símbolo do Pix, cifrão ou moeda. Com CasaPartes, o mesmo desenho serve.
+
+**Referências:** a clareza de valores do Nubank e do Mercado Pago (número grande, uma ação por tela) e o quadro de avisos de uma república: tabela de quem deve quanto, presa com fita. Nada copiado de concorrente direto.
 
 **Primeiros pontos de contato:**
 
-1. Página inicial: "Cada um com a sua parte. E o Pix pronto." e um exemplo de rateio de quatro pessoas com os valores.
-2. Página do morador (vem pelo WhatsApp): nome da casa, valor dele em destaque, botão "Copiar Pix" e a conta aberta logo abaixo.
+1. Página inicial: "Cada um com a sua parte. E o Pix pronto." e uma tabela de rateio de quatro pessoas, com os valores em Jost grande dentro das células.
+2. Página do morador (chega pelo WhatsApp): nome da casa, valor dele em destaque, botão "Copiar Pix" e a conta aberta logo abaixo.
 3. Mensagem de cobrança pronta: "Oi! Sua parte das contas de dezembro deu R$ 412,30. O Pix tá aqui: <link>".
 4. Primeiro post: "Quem viajou metade do mês paga o mercado?" com a resposta da calculadora.
 5. Resposta à primeira reclamação: reconhece, explica a conta e diz o que muda, sem jargão.
 
 ## Perguntas em aberto
 
-- Marca fora do Brasil (IMPI, EUIPO, USPTO) não foi buscada, porque o lançamento é só no Brasil. Busque antes de abrir qualquer país novo.
-- Antes de registrar qualquer coisa, quem for registrar deve confirmar a marca nas classes 9 e 42 com um especialista.
+- **Nome** (no card): Racha Casa global com descritor, Racha Casa no Brasil com CasaPartes na expansão, ou CasaPartes desde já.
+- A busca de marca no USPTO, no EUIPO, no IMPI e na WIPO não foi feita para nenhum dos dois nomes, e CasaPartes também falta no INPI. Ela precisa ser feita no navegador, nas classes 9 e 42, antes de registrar qualquer coisa ou abrir um país novo, e um especialista em marcas deve confirmar o resultado.
+- Os domínios `.es` e `.mx` não foram checados.
