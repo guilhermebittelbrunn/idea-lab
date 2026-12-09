@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Quando algo quebra eu mando mensagem no WhatsApp da loja e resolvo assim, nunca precisei de texto pronto. Até guardar a nota eu guardaria no grátis, mas pagar por isso não faz sentido pra mim.",
+  "objection": "A loja resolve do jeito dela de qualquer forma, então um texto citando o CDC não muda nada na prática. E dar trabalho de cadastrar cada produto com foto da nota.",
+  "would_change_my_mind": "Se o app puxasse a nota fiscal sozinho do e-mail ou do Mercado Livre, sem eu cadastrar nada, e ainda abrisse o chamado na loja por mim.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 50
+}

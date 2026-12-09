@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Yusuf",
+  "age": 24,
+  "segment": "Profissional estabelecido",
+  "income": 95000,
+  "behaviour": "Pai ou mãe que paga tudo",
+  "behaviour_how": "Paga assinaturas da família inteira e perde a conta.",
+  "objection": "Não conheço a marca e não sei se vou lembrar de abrir",
+  "habit": "você tem Netflix, Spotify e algum plano de nuvem no cartão"
+ },
+ {
+  "id": "P002",
+  "name": "Hamza",
+  "age": 33,
+  "segment": "Responsável pelas contas da casa",
+  "income": 93000,
+  "behaviour": "Contra mais um app",
+  "behaviour_how": "Evita cadastrar dados em apps novos e pagar mensalidade.",
+  "objection": "Não quero pagar mensalidade para controlar mensalidades",
+  "habit": "você já foi cobrado por um teste grátis que esqueceu de cancelar"
+ },
+ {
+  "id": "P003",
+  "name": "Rafael",
+  "age": 47,
+  "segment": "Jovem profissional",
+  "income": 40000,
+  "behaviour": "Só confia na fatura",
+  "behaviour_how": "Olha o app do banco e o cartão, não instala mais nada.",
+  "objection": "Já vejo tudo na fatura do cartão ou no app do banco",
+  "habit": "você já foi cobrado por um teste grátis que esqueceu de cancelar"
+ },
+ {
+  "id": "P004",
+  "name": "Eli",
+  "age": 43,
+  "segment": "Profissional estabelecido",
+  "income": 101000,
+  "behaviour": "Só confia na fatura",
+  "behaviour_how": "Olha o app do banco e o cartão, não instala mais nada.",
+  "objection": "Já vejo tudo na fatura do cartão ou no app do banco",
+  "habit": "você lê e-mail no celular, mas deixa muita coisa sem abrir"
+ },
+ {
+  "id": "P005",
+  "name": "Iris",
+  "age": 44,
+  "segment": "Jovem profissional",
+  "income": 43000,
+  "behaviour": "Esquecido",
+  "behaviour_how": "Assina, esquece e só vê na fatura.",
+  "objection": "Preciso cadastrar tudo à mão, dá preguiça",
+  "habit": "você tem Netflix, Spotify e algum plano de nuvem no cartão"
+ },
+ {
+  "id": "P006",
+  "name": "Alma",
+  "age": 51,
+  "segment": "Jovem profissional",
+  "income": 34000,
+  "behaviour": "Organizado de planilha",
+  "behaviour_how": "Já controla gastos numa planilha ou app de finanças.",
+  "objection": "Já vejo tudo na fatura do cartão ou no app do banco",
+  "habit": "você já foi cobrado por um teste grátis que esqueceu de cancelar"
+ },
+ {
+  "id": "P007",
+  "name": "Noor",
+  "age": 46,
+  "segment": "Jovem profissional",
+  "income": 56000,
+  "behaviour": "Pai ou mãe que paga tudo",
+  "behaviour_how": "Paga assinaturas da família inteira e perde a conta.",
+  "objection": "Preciso cadastrar tudo à mão, dá preguiça",
+  "habit": "você usa o app do banco todo dia para ver o saldo"
+ },
+ {
+  "id": "P008",
+  "name": "Marcus",
+  "age": 52,
+  "segment": "Profissional estabelecido",
+  "income": 64000,
+  "behaviour": "Contra mais um app",
+  "behaviour_how": "Evita cadastrar dados em apps novos e pagar mensalidade.",
+  "objection": "Não quero pagar mensalidade para controlar mensalidades",
+  "habit": "você usa o app do banco todo dia para ver o saldo"
+ },
+ {
+  "id": "P009",
+  "name": "Tess",
+  "age": 31,
+  "segment": "Profissional estabelecido",
+  "income": 90000,
+  "behaviour": "Contra mais um app",
+  "behaviour_how": "Evita cadastrar dados em apps novos e pagar mensalidade.",
+  "objection": "Não quero pagar mensalidade para controlar mensalidades",
+  "habit": "você usa o app do banco todo dia para ver o saldo"
+ },
+ {
+  "id": "P010",
+  "name": "Mateo",
+  "age": 22,
+  "segment": "Profissional estabelecido",
+  "income": 110000,
+  "behaviour": "Esquecido",
+  "behaviour_how": "Assina, esquece e só vê na fatura.",
+  "objection": "Não quero pagar mensalidade para controlar mensalidades",
+  "habit": "você lê e-mail no celular, mas deixa muita coisa sem abrir"
+ },
+ {
+  "id": "P011",
+  "name": "Marco",
+  "age": 37,
+  "segment": "Profissional estabelecido",
+  "income": 62000,
+  "behaviour": "Esquecido",
+  "behaviour_how": "Assina, esquece e só vê na fatura.",
+  "objection": "Não quero pagar mensalidade para controlar mensalidades",
+  "habit": "você usa o app do banco todo dia para ver o saldo"
+ },
+ {
+  "id": "P012",
+  "name": "Lina",
+  "age": 44,
+  "segment": "Responsável pelas contas da casa",
+  "income": 69000,
+  "behaviour": "Caçador de teste grátis",
+  "behaviour_how": "Aproveita testes grátis e promete cancelar a tempo.",
+  "objection": "Não conheço a marca e não sei se vou lembrar de abrir",
+  "habit": "você já foi cobrado por um teste grátis que esqueceu de cancelar"
+ },
+ {
+  "id": "P013",
+  "name": "Pablo",
+  "age": 47,
+  "segment": "Jovem profissional",
+  "income": 32000,
+  "behaviour": "Organizado de planilha",
+  "behaviour_how": "Já controla gastos numa planilha ou app de finanças.",
+  "objection": "Já vejo tudo na fatura do cartão ou no app do banco",
+  "habit": "você tem Netflix, Spotify e algum plano de nuvem no cartão"
+ },
+ {
+  "id": "P014",
+  "name": "Declan",
+  "age": 45,
+  "segment": "Jovem profissional",
+  "income": 51000,
+  "behaviour": "Só confia na fatura",
+  "behaviour_how": "Olha o app do banco e o cartão, não instala mais nada.",
+  "objection": "Preciso cadastrar tudo à mão, dá preguiça",
+  "habit": "você tem Netflix, Spotify e algum plano de nuvem no cartão"
+ },
+ {
+  "id": "P015",
+  "name": "Bilal",
+  "age": 38,
+  "segment": "Profissional estabelecido",
+  "income": 117000,
+  "behaviour": "Caçador de teste grátis",
+  "behaviour_how": "Aproveita testes grátis e promete cancelar a tempo.",
+  "objection": "O aviso por e-mail vai cair em spam ou eu não vejo",
+  "habit": "você já foi cobrado por um teste grátis que esqueceu de cancelar"
+ },
+ {
+  "id": "P016",
+  "name": "Sara",
+  "age": 42,
+  "segment": "Responsável pelas contas da casa",
+  "income": 68000,
+  "behaviour": "Esquecido",
+  "behaviour_how": "Assina, esquece e só vê na fatura.",
+  "objection": "Não quero pagar mensalidade para controlar mensalidades",
+  "habit": "você usa o app do banco todo dia para ver o saldo"
+ },
+ {
+  "id": "P017",
+  "name": "Nora",
+  "age": 37,
+  "segment": "Profissional estabelecido",
+  "income": 126000,
+  "behaviour": "Caçador de teste grátis",
+  "behaviour_how": "Aproveita testes grátis e promete cancelar a tempo.",
+  "objection": "Já tem app grátis que faz isso",
+  "habit": "você tem Netflix, Spotify e algum plano de nuvem no cartão"
+ },
+ {
+  "id": "P018",
+  "name": "Kenji",
+  "age": 46,
+  "segment": "Jovem profissional",
+  "income": 46000,
+  "behaviour": "Só confia na fatura",
+  "behaviour_how": "Olha o app do banco e o cartão, não instala mais nada.",
+  "objection": "Já tem app grátis que faz isso",
+  "habit": "você tem Netflix, Spotify e algum plano de nuvem no cartão"
+ },
+ {
+  "id": "P019",
+  "name": "Rohan",
+  "age": 28,
+  "segment": "Jovem profissional",
+  "income": 27000,
+  "behaviour": "Pai ou mãe que paga tudo",
+  "behaviour_how": "Paga assinaturas da família inteira e perde a conta.",
+  "objection": "Já vejo tudo na fatura do cartão ou no app do banco",
+  "habit": "você já foi cobrado por um teste grátis que esqueceu de cancelar"
+ },
+ {
+  "id": "P020",
+  "name": "Celine",
+  "age": 39,
+  "segment": "Responsável pelas contas da casa",
+  "income": 81000,
+  "behaviour": "Organizado de planilha",
+  "behaviour_how": "Já controla gastos numa planilha ou app de finanças.",
+  "objection": "Já vejo tudo na fatura do cartão ou no app do banco",
+  "habit": "você lê e-mail no celular, mas deixa muita coisa sem abrir"
+ }
+]

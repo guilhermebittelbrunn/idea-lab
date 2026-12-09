@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tiro foto da nota e deixo no celular, e o e-mail das compras online já guarda tudo. Testaria o grátis se tivesse tempo, mas pagar R$ 29 por ano não me convence.",
+  "objection": "Vou ter que cadastrar produto por produto, e eu não tenho tempo nem disciplina para isso. Vira mais um app que esqueço. E 10 produtos grátis já cobrem o que eu cadastraria.",
+  "would_change_my_mind": "Se o app lesse sozinho as notas que chegam no meu e-mail, sem eu cadastrar nada, eu pagaria.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}

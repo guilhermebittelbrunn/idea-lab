@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já joguei nota fora e já fiquei sem achar quando precisei, então o problema existe. Mas não vou colocar foto de nota e dados de compra num app novo que eu não conheço, e o plano grátis já me deixa sem pagar nada de qualquer jeito.",
+  "objection": "Não confio em colocar meus dados de compra num app novo, e daria trabalho fotografar nota de tudo que eu tenho em casa.",
+  "would_change_my_mind": "Ver que o app é de uma empresa conhecida ou ter gente que eu conheço usando, e poder cadastrar o produto sem enviar a nota na hora.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}
