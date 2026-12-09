@@ -362,5 +362,5 @@ onde veio e o que concluiu logo no começo. Todo arquivo que uma etapa grava par
 ```
 
 Arquivos de apoio (`founder/`, JSON, `screens/`, os documentos gerados pelo kickoff) não levam o bloco. No board,
-a etapa liga com `attach_artifact` o arquivo dela e cada arquivo de apoio que a pessoa precisa ver para aprovar;
-quando a ferramenta aceitar um campo de resumo, mande o `resumo` nele.
+a etapa liga com `attach_artifact` o arquivo dela e cada arquivo de apoio que a pessoa precisa ver para aprovar,
+com o `resumo` no campo `summary`: é a frase que o board mostra ao lado do arquivo, no grupo da etapa.
