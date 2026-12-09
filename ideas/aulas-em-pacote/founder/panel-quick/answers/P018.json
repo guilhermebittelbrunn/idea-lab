@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já controlo no caderno e numa planilha, de graça, e funciona. Já dei uma aula a mais uma vez, mas foi descuido meu, não falta de ferramenta, e não vou pagar mensalidade por isso.",
+  "objection": "Tenho que lançar cada aula no app todo dia, e isso dá o mesmo trabalho do caderno. Não sei se vale pagar por algo que a planilha já resolve, e não conheço a marca nem li avaliação de quem usa.",
+  "would_change_my_mind": "Ver avaliações de outros professores dizendo que o aviso de renovação e o link para os pais fizeram os alunos renovarem mais rápido, e poder testar com todos os meus alunos antes de pagar.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

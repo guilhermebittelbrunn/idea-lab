@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 19,90 por mês pesa para quem tem poucos alunos. Eu testaria no plano grátis de 5 e ficaria nele, porque hoje controlo no caderno e no WhatsApp e recebo por Pix.",
+  "objection": "Pagar mensalidade de software para fazer o que o caderno e o WhatsApp já fazem. Não sei se o aluno ou os pais vão mesmo abrir o link.",
+  "would_change_my_mind": "Ter mais de 8 ou 10 alunos e ver outros professores usando e elogiando; ou um plano mais barato, perto de R$ 9, para quem passa um pouco dos 5 alunos.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}
