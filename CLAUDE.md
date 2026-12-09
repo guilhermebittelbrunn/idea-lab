@@ -65,7 +65,7 @@ fica neste arquivo:
   novo (política, seção 5).
 - **Arquivos das etapas:** todo `.md` de etapa abre com o bloco "Resumo" e traz `resumo` no frontmatter
   (política, seção 11). A etapa liga com `attach_artifact` o arquivo dela e os de apoio que a pessoa precisa ver
-  para aprovar.
+  para aprovar, com o `resumo` no `summary`.
 - **Ideia reprovada:** o veredito `kill` vira a pergunta "Descartar, seguir mesmo assim ou seguir com a
   variante" (`ask` e `needs_input`), e o card espera na coluna da etapa. Com a resposta, a etapa aplica a decisão
   sem refazer a análise (política, seção 3). "Descartar" encerra com `outcome: discarded`, com o motivo na
@@ -106,7 +106,7 @@ trabalho.
 | `.claude/core-stack.md` | O que o core já entrega, o que se constrói e o que fica fora; base da nota de Tamanho do MVP |
 | `core/` | Cópia de `ARCHITECTURE.md`, `DESIGN.md` e `PAYMENTS.md` do core, com o commit em `core/COMMIT`; não edite, rode o sync |
 | `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core, e as skills de design do agent-board |
-| `scripts/check-ideas.mjs`, `.github/workflows/check.yml` | Check de toda PR; é o check que o agent-board espera para liberar o merge |
+| `scripts/check-ideas.mjs` | Confere links, JSON, lições e resultados; roda à mão, porque o repositório não tem CI (o board mergeia sem check: `requireChecks: false`) |
 | `scripts/ideas-index.mjs` | Junta o portfólio e as lições a partir das pastas das ideias; não grava nada |
 | `scripts/screens/capture.mjs` | Tira o print de cada tela HTML com o Chrome da máquina; o `/screens` usa |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
@@ -154,7 +154,7 @@ apareceu, mova o conteúdo para `ideas/<slug>/founder/` e diga isso no relatóri
 
 ```bash
 node scripts/sync-skills.mjs [core] [--board agent-board]   # padrão: ~/.worktrees/<repo>-main
-node scripts/check-ideas.mjs                          # o mesmo check que roda em toda PR (links, JSON, lessons, outcomes)
+node scripts/check-ideas.mjs                          # links, JSON, lições e resultados; rode antes de uma PR
 node scripts/ideas-index.mjs                          # portfólio e lições, juntados das pastas das ideias
 node scripts/screens/capture.mjs ideas/<slug>/screens # print de cada tela HTML, com o Chrome da máquina
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # regenera os .md do kickoff
