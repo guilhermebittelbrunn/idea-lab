@@ -1,35 +1,35 @@
 {
   "business": "Racha Casa, modelo fechamento-avulso",
   "unit": "casa pagante no mes",
-  "price": 4.9,
+  "price": 0.8627,
   "variable": [
     {
       "label": "Stripe Pix (1,19%, minimo R$ 0,50)",
-      "cost": 0.5
+      "cost": 0.088
     }
   ],
   "fixed_monthly": [
     {
-      "label": "Vercel Pro (US$ 20 x R$ 5,01)",
-      "cost": 100.2
+      "label": "Vercel Pro (US$ 20)",
+      "cost": 20
     },
     {
       "label": "Dominio .com.br (R$ 40 por ano / 12)",
-      "cost": 3.33
+      "cost": 0.5863
     },
     {
       "label": "Firebase Spark",
-      "cost": 0
+      "cost": 0.0
     },
     {
       "label": "Resend gratis (3.000 e-mails/mes)",
-      "cost": 0
+      "cost": 0.0
     }
   ],
   "startup": [
     {
       "label": "Registro do dominio, primeiro ano",
-      "cost": 40
+      "cost": 7.0423
     }
   ],
   "days_per_month": 1,
@@ -47,5 +47,7 @@
     44,
     48
   ],
-  "plan_per_day": 48
+  "plan_per_day": 48,
+  "currency": "USD",
+  "fx_brl_per_usd": 5.68
 }
