@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu mando o contrato para o meu contador ou para um amigo que entende, sempre fiz assim e é de graça. Assino contrato de vez em quando, então pagar R$ 15 a R$ 50 por uma leitura de site não compensa para mim.",
+  "objection": "Não sei se um relatório automático pega o que importa no meu contrato, e se erra eu fico com falsa segurança. Prefiro a opinião de uma pessoa que eu conheço.",
+  "would_change_my_mind": "Ver que pegou um problema real num contrato parecido com o meu, ou o relatório sair grátis até umas 20 páginas.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 60
+}

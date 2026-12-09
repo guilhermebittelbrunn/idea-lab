@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu colaria o contrato no ChatGPT de graça e pediria pra apontar as cláusulas ruins. Pagar por isso, sem saber se é melhor que o chatbot, não me convence.",
+  "objection": "A imobiliária não vai mudar o contrato mesmo que eu aponte a cláusula, então pra que pagar pra saber o que está errado? E o chatbot grátis já faz parecido.",
+  "would_change_my_mind": "Ver um exemplo de relatório real mostrando algo que o ChatGPT não pegaria, ou ter a parte grátis cobrindo meu contrato inteiro.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 45
+}

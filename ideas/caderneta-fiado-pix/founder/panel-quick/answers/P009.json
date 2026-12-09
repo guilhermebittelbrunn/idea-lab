@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu só uso o que é grátis. Se passar de 15 clientes eu paro, e minha caderneta tem mais que isso. Pagar R$ 19,90 por mês pra anotar fiado eu não pago, a caderneta de papel é de graça.",
+  "objection": "Limite de 15 clientes é pouco, aí já tenho que pagar. E já existem outros apps de fiado, tipo Pindureta e Fiado Fácil, que posso testar de graça.",
+  "would_change_my_mind": "Grátis de verdade com mais clientes, uns 50 ou 100, sem pagar mensalidade.",
+  "price_too_cheap": 3,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

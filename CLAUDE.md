@@ -23,7 +23,7 @@ sync. O que muda aqui fica neste arquivo, não nelas:
 
 - **Branch:** `idea/<slug>`, nomeada pelo board (`branchPattern`). Fora do board, use o mesmo padrão.
   Nenhum commit na `main`.
-- **Escopos de commit:** `ideas` (dossiês e `PORTFOLIO.md`), `claude` (comandos, skills, regras,
+- **Escopos de commit:** `ideas` (dossiês), `claude` (comandos, skills, regras,
   política), `scripts` (sync, kickoff e cliente do MiroFish), `tools` (`tools/mirofish/`), `kanban`
   (`.kanban/`). Ex.: `docs(ideas): add triage for <slug>`.
 - **Agentes do core:** o `estrategista-produto` vem no sync só porque o `specAuthoring.agent` do
@@ -49,18 +49,20 @@ fica neste arquivo:
   `git merge --no-edit origin/main`, com o mesmo tratamento de conflito da regra. É o que leva uma política nova
   às ideias que já estão no board. O texto do comando é lido quando a sessão começa, então uma mudança no comando
   só vale a partir da rodada seguinte.
-- **Conflito trivial:** os índices daqui são `ideas/PORTFOLIO.md` e `ideas/LESSONS.md`. Resolva mantendo as
-  entradas dos dois lados.
+- **Conflito trivial:** não há índice compartilhado. Cada etapa só grava em `ideas/<slug>/`, então duas ideias
+  nunca disputam um arquivo. Conflito em `ideas/PORTFOLIO.md` ou `ideas/LESSONS.md` vem de uma branch anterior a
+  essa regra: fique com a versão da `main`, apague o `PORTFOLIO.md` e passe a linha da ideia para o
+  `ideas/<slug>/outcome.md` (formato no passo 6 do `/graduate`).
 - **Commits por etapa:** no lugar de "Análise, Develop, Review, Test", cada etapa commita os arquivos que grava
   em `ideas/<slug>/` (tabela "Fluxo"), em `docs(ideas): ...`; correção de etapa anterior vai em commit novo. A
-  Graduação commita `ideas/PORTFOLIO.md` e `ideas/LESSONS.md`; o fork é outro repositório, com a PR dele.
+  Graduação commita o `ideas/<slug>/outcome.md`; o fork é outro repositório, com a PR dele.
 - **PR:** quem abre a PR é o board, na coluna Graduação (onde a regra diz "Aguardando PR"). No
   `/resolve-conflicts`, "o comando principal da etapa" é o `/graduate`, não o `/observe`.
 - **Ideia reprovada:** o veredito `kill` vira a pergunta "Descartar, seguir mesmo assim ou seguir com a
   variante" (`ask` e `needs_input`), e o card espera na coluna da etapa. Com a resposta, a etapa aplica a decisão
   sem refazer a análise (política, seção 3). "Descartar" encerra com `outcome: discarded`, com o motivo na
   primeira linha do `summary` (até 300 caracteres): o `.kanban/board.yml` manda o card para a Graduação antes de
-  Descartados (`discard.via: graduate`), o `/graduate` registra a lição e o portfólio, e a PR leva tudo para a
+  Descartados (`discard.via: graduate`), o `/graduate` grava o `outcome.md` e confere a lição, e a PR leva tudo para a
   `main`. Num ciclo, descarta direto e registra a decisão em "Para revisar". `pivot` continua `success`.
   Arrastar ou aprovar um card depois de um `kill` vale como "Seguir mesmo assim": a etapa seguinte troca o
   veredito e trabalha normalmente.
@@ -80,7 +82,7 @@ Cada card é uma ideia, cada coluna é uma etapa, e cada etapa grava um arquivo 
 | Telas (gate B) | `/screens` | `kickoff.json` (domínio e telas), documentos gerados, `screens/`, `screens-review.md` | pede as telas até chegarem |
 | Simulação | `/simulate` | `simulation.md`, `simulation/` (pergunta, relatório e ids do MiroFish) | nada; pula quando a política manda |
 | Decisão (gate C) | `/decide` | `decision.md` | nada |
-| Graduação | `/graduate` | fork novo, `PORTFOLIO.md` | nome e dono do repositório |
+| Graduação | `/graduate` | fork novo, `outcome.md` | nome e dono do repositório |
 
 Todo comando lê primeiro o veredito mais recente do dossiê (política, seção 3). Ideia morta não gasta
 trabalho.
@@ -97,12 +99,14 @@ trabalho.
 | `core/` | Cópia de `ARCHITECTURE.md`, `DESIGN.md` e `PAYMENTS.md` do core, com o commit em `core/COMMIT`; não edite, rode o sync |
 | `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core |
 | `scripts/check-ideas.mjs`, `.github/workflows/check.yml` | Check de toda PR; é o check que o agent-board espera para liberar o merge |
+| `scripts/ideas-index.mjs` | Junta o portfólio e as lições a partir das pastas das ideias; não grava nada |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
 | `scripts/mirofish/simulate.mjs` | Cliente do MiroFish: manda o dossiê, roda a simulação e baixa o relatório |
 | `tools/mirofish/` | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` (MiroFish + Neo4j) e `.env.example`; o código do fork fica em `src/`, fora do git |
 | `ideas/<slug>/` | Dossiê de uma ideia |
-| `ideas/PORTFOLIO.md` | Índice de todas as ideias |
-| `ideas/LESSONS.md` | Lições das ideias reprovadas e do que passou; o `/graduate` escreve, o `/idea` e a descoberta leem |
+| `ideas/<slug>/outcome.md` | Resultado da ideia (a linha dela no portfólio); o `/graduate` grava |
+| `ideas/<slug>/lesson.md` | Lição de uma ideia que reprovou ou virou `pivot`; a etapa do veredito grava |
+| `ideas/LESSONS.md` | Tabela de padrões das lições; nenhuma etapa edita, muda só numa PR própria |
 
 ## Caminhos das skills `founder-*`
 
@@ -141,7 +145,8 @@ apareceu, mova o conteúdo para `ideas/<slug>/founder/` e diga isso no relatóri
 
 ```bash
 node scripts/sync-skills.mjs [caminho-do-core]       # padrão: ~/.worktrees/next-boilerplate-main
-node scripts/check-ideas.mjs                          # o mesmo check que roda em toda PR (links, JSON, lessons)
+node scripts/check-ideas.mjs                          # o mesmo check que roda em toda PR (links, JSON, lessons, outcomes)
+node scripts/ideas-index.mjs                          # portfólio e lições, juntados das pastas das ideias
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # regenera os .md do kickoff
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs            # formulário em localhost:3010
 node --test scripts/kickoff/__tests__/*.test.mjs     # testes do gerador
