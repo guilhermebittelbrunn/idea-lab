@@ -52,9 +52,11 @@ canais. O CAC máximo sai do `founder/numbers.json` (valor do cliente), nunca de
 
 ## Passo 2 — Palavras-chave
 
-Para cada idioma de lançamento do `market.md`:
+Para cada idioma de lançamento do `market.md` (nos idiomas de expansão, só os termos principais e quem ocupa a
+primeira página; política, seção 10):
 
 - termos de problema ("como fazer X"), de solução ("app para X") e de comparação ("alternativa a <concorrente>");
+- termos em que o concorrente forte de um mercado não aparece no outro: é onde a página nova ranqueia primeiro;
 - intenção de cada termo e a página que responde a ele;
 - volume e dificuldade quando houver fonte pública; sem fonte, diga que não há e estime pela concorrência
   nos resultados.
@@ -77,9 +79,16 @@ veredito: continue | pivot | kill
 variante: <id, só no pivot>
 data: AAAA-MM-DD
 motivo: <só no kill e no pivot>
+resumo: <uma ou duas frases, até 280 caracteres: o que a etapa concluiu e o número que importa>
 ---
 
 # SEO: <nome de trabalho>
+
+> **Etapa:** SEO (`/seo`) · **Veredito:** <continue, pivot ou kill> · <AAAA-MM-DD>
+>
+> <o resumo do frontmatter>
+>
+> **Próximo passo:** <o que a próxima etapa faz com isto, ou a pergunta em aberto>
 
 ## Posicionamento
 ## Palavras-chave
@@ -91,8 +100,10 @@ motivo: <só no kill e no pivot>
 ### <idioma>
 ## CAC máximo
 Valor do cliente, CAC máximo e de onde veio cada número.
+## Idiomas de expansão
+| Idioma | Termo principal | Quem ocupa a primeira página | Abertura |
 ## Canais além do SEO
-Comunidades e lugares do nicho, sem anúncio pago.
+Comunidades e lugares do nicho em cada mercado de lançamento, sem anúncio pago.
 ## Decisões tomadas sem você
 ```
 

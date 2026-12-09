@@ -26,9 +26,9 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
   mandam as seções 3 e 5 da política.
 - Ela roda só no runner local (`runners: [local]` no `.kanban/board.yml`), porque o MiroFish está na sua
   máquina.
-- Se o script sair com código 2 (MiroFish fora do ar), termine com `failed` e o motivo "MiroFish fora do
-  ar: rode `docker compose -f tools/mirofish/docker-compose.yml up -d` e clique em Rodar de novo". Não suba
-  o Docker por conta própria.
+- Se o script sair com código 2 (MiroFish fora do ar), pule a simulação: escreva o `simulation.md` com
+  `simulada: não` e o motivo "MiroFish fora do ar nesta máquina", e termine com `success` (política, seção 6).
+  Não suba o Docker por conta própria e não peça a ninguém que suba: a simulação é evidência extra.
 - Termine com commit de `ideas/<slug>/simulation.md` e `ideas/<slug>/simulation/` (`docs(ideas): ...`),
   push, `attach_artifact` do `simulation.md` e `complete_stage(success)`; no `kill`, a
   pergunta de decisão da seção 3 da política e `needs_input`.
@@ -61,7 +61,7 @@ Fora desses casos, pule: escreva o `simulation.md` com `simulada: não` e o moti
 Escreva `ideas/<slug>/simulation/requirement.md` **em inglês**, porque o MiroFish só responde em inglês ou
 chinês. Até 200 palavras, sem dado pessoal de ninguém:
 
-- quem: a persona e o país de lançamento do `market.md`;
+- quem: a persona e o primeiro mercado de lançamento do `market.md`;
 - o quê: o produto em um parágrafo, a promessa do `brand.md` e o preço do `pricing.md`;
 - as perguntas: adotariam e pagariam esse preço? Quais objeções aparecem mais? Que segmento reage melhor?
   O que faria um "não" virar "sim"?
@@ -79,7 +79,7 @@ relatório para `ideas/<slug>/simulation/report.md`. Os ids ficam no `run.json`.
 | --- | --- |
 | 0 | Siga para o passo 4 |
 | 1 | Falha no meio. Rode de novo com `--resume`, uma vez; se falhar de novo, termine com `failed` e a mensagem do script |
-| 2 | MiroFish fora do ar. Veja o modo board acima; fora do board, diga como subir e pare |
+| 2 | MiroFish fora do ar. Pule a simulação com esse motivo (veja o modo board acima); fora do board, diga também como subir: `docker compose -f tools/mirofish/docker-compose.yml up -d` |
 | 3 | Entrada errada (slug ou `requirement.md`). Corrija e rode de novo |
 
 Nunca passe de 20 rodadas (política, seção 6). Com o modelo local a rodada leva minutos: o `--timeout`
@@ -97,9 +97,16 @@ variante: <id, só no pivot>
 simulada: sim | não
 data: AAAA-MM-DD
 motivo: <no kill, ou por que foi pulada>
+resumo: <uma ou duas frases, até 280 caracteres: o que a etapa concluiu e o número que importa>
 ---
 
 # Simulação: <nome de trabalho>
+
+> **Etapa:** Simulação (`/simulate`) · **Veredito:** <continue, pivot ou kill> · <AAAA-MM-DD>
+>
+> <o resumo do frontmatter>
+>
+> **Próximo passo:** <o que a próxima etapa faz com isto, ou a pergunta em aberto>
 
 > Reação de agentes simulados pelo MiroFish. Não mede demanda: use para objeções e linguagem.
 
