@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já baixei um app de fiado, usei pouco e voltei pro caderno. Lançar cada compra no celular com o balcão cheio dá mais trabalho que anotar no papel.",
+  "objection": "Cobrar por WhatsApp constrange o cliente conhecido, e eu teria que lançar tudo à mão e dar baixa à mão também, igual ao caderno.",
+  "would_change_my_mind": "Se lançar uma venda levasse dois toques e a cobrança saísse sozinha, sem eu ter que mandar mensagem pro vizinho.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

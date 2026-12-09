@@ -117,8 +117,8 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
   termina com `needs_input`, e o card fica na coluna da etapa esperando a resposta.
 - **Na rodada seguinte**, com a resposta no `get_card`, a etapa não refaz a análise; ela aplica a decisão:
   - "Descartar": termina com `outcome: discarded` e o motivo na primeira linha do `summary`. O
-    `.kanban/board.yml` manda o card para a Graduação (`discard.via: graduate`): o `/graduate` grava a linha da
-    ideia no `ideas/PORTFOLIO.md` e a lição no `ideas/LESSONS.md`, a PR dessa coluna leva tudo para a `main` e,
+    `.kanban/board.yml` manda o card para a Graduação (`discard.via: graduate`): o `/graduate` grava o resultado
+    em `ideas/<slug>/outcome.md` e confere o `lesson.md`, a PR dessa coluna leva a pasta da ideia para a `main` e,
     no merge, o card vai para Descartados;
   - "Seguir mesmo assim": muda o veredito do arquivo da etapa para `continue`, com `decisao:` (quem decidiu e a
     data) no frontmatter, e termina com `success`;
@@ -266,14 +266,16 @@ padroes: [substituto-gratis, sem-canal]
 - **Para a próxima ideia:** uma regra prática, escrita para quem está tendo uma ideia nova.
 ```
 
-**Padrões.** `padroes` usa os ids da tabela de padrões do [`ideas/LESSONS.md`](../ideas/LESSONS.md). Um padrão
-novo entra com id em kebab-case e uma linha de descrição no próprio `lesson.md`; o `/graduate` o acrescenta à
-tabela.
+**Padrões.** `padroes` usa os ids da tabela do [`ideas/LESSONS.md`](../ideas/LESSONS.md). Um padrão novo entra
+com id em kebab-case e uma linha de descrição no próprio `lesson.md`. A tabela só muda numa PR própria, fora de
+qualquer card; o `node scripts/ideas-index.mjs` lista os ids que ainda não estão nela.
 
-**Na `main`:** o `/graduate` de uma ideia morta junta o `lesson.md` ao `ideas/LESSONS.md` (uma entrada por
-ideia; se a ideia já tem entrada, ela é substituída) e recalcula a contagem de cada padrão. Uma ideia graduada
-entra na seção "O que passou", com os critérios que a fizeram passar. Quem lê o arquivo:
+**Na `main`:** cada ideia guarda a própria lição (`ideas/<slug>/lesson.md`) e o próprio resultado
+(`ideas/<slug>/outcome.md`, que o `/graduate` grava nos dois vereditos). Nenhuma etapa grava fora da pasta da
+ideia, por isso as PRs de ideias diferentes não entram em conflito entre si. O `node scripts/ideas-index.mjs`
+junta tudo: portfólio, contagem de cada padrão, o que passou e as lições, da mais recente para a mais antiga.
+Quem lê:
 
 - o `/idea`, ao escrever um rascunho, avisa quando a ideia repete um padrão que já reprovou;
-- a descoberta (o `/idea` disparado pela aba Descobertas, sem slug) usa o arquivo como base para não propor de
+- a descoberta (o `/idea` disparado pela aba Descobertas, sem slug) usa as lições como base para não propor de
   novo o que já falhou e para buscar ideias com os padrões que passaram.
