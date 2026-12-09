@@ -1,0 +1,34 @@
+{
+  "business": "Garantia Guardada (nome de trabalho): app web que guarda notas e prazos de garantia da casa",
+  "target": "Adultos brasileiros de 25 a 55 anos que cuidam das compras da casa e compram eletrodoméstico, celular ou móvel",
+  "where": "Brasil, online",
+  "age": [25, 55],
+  "segments": [
+    {"name": "Recém-mobiliou apartamento", "share": 0.30, "income": [36000, 96000]},
+    {"name": "Família com filhos", "share": 0.45, "income": [48000, 150000]},
+    {"name": "Solteiro ou casal sem filhos, compra online", "share": 0.25, "income": [36000, 120000]}
+  ],
+  "behaviours": [
+    {"name": "Organizado", "share": 0.15, "how": "Guarda notas em pasta ou no Drive e usa planilha ou app de finanças."},
+    {"name": "Joga fora a nota", "share": 0.20, "how": "Acha que a garantia vale sem nota e descarta o papel."},
+    {"name": "Compra tudo online", "share": 0.20, "how": "A nota chega por e-mail e fica perdida entre dezenas de mensagens."},
+    {"name": "Caçador de oferta", "share": 0.15, "how": "Só paga assinatura se economizar dinheiro claro."},
+    {"name": "Avesso a assinatura", "share": 0.15, "how": "Evita mais um app e mais uma mensalidade."},
+    {"name": "Compra garantia estendida", "share": 0.08, "how": "Paga a garantia estendida da loja e quer lembrar que tem."},
+    {"name": "Resolve no WhatsApp da loja", "share": 0.07, "how": "Costuma ligar ou mandar mensagem para a loja e resolve assim."}
+  ],
+  "objections": [
+    "Tiro foto da nota no celular e pronto",
+    "Só preciso disso uma vez a cada dois anos, não vale mensalidade",
+    "Dar trabalho cadastrar cada produto à mão",
+    "A nota fica no e-mail ou no app da loja, já tenho",
+    "Não confio em colocar meus dados de compra em um app novo",
+    "A loja resolve do jeito dela de qualquer forma"
+  ],
+  "habits": [
+    "você compra por Mercado Livre, Amazon ou Magalu pelo menos uma vez por mês",
+    "você já procurou uma nota fiscal em casa e não achou",
+    "você usa WhatsApp para falar com lojas",
+    "você já pagou conserto de um aparelho que talvez ainda estivesse na garantia"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Já paguei conserto de aparelho que talvez ainda estivesse na garantia, então o problema é real. Mas eu compro pouca coisa grande por ano, a versão grátis até 10 produtos me basta e eu não pagaria R$ 29 por isso.",
+  "objection": "Vou lembrar de cadastrar cada compra? Eu já jogo a nota fora e acho que a garantia vale sem ela. Se eu não cadastrar na hora, o app não serve de nada e eu paguei à toa.",
+  "would_change_my_mind": "Se o texto de reclamação já tivesse funcionado numa compra minha, ou se o app lesse a foto da nota e cadastrasse sozinho, sem digitação. Aí pagaria uma vez, no ano em que algo quebrasse.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 50
+}

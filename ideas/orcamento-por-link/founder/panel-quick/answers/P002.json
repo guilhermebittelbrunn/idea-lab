@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já mando áudio e foto no WhatsApp e o cliente já me paga no Pix, então pra mim já resolve. Talvez eu olhasse o grátis, mas pagar mensalidade por isso eu não pago.",
+  "objection": "Mensalidade pesa quando o mês é fraco, e eu faço poucos orçamentos pra pagar todo mês por algo que o WhatsApp já faz.",
+  "would_change_my_mind": "Se o grátis desse conta do que eu preciso e eu só pagasse quando usasse muito, ou se o cliente pedisse esse link pra fechar comigo.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

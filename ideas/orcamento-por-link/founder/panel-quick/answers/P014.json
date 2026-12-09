@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu cliente é pessoa física, quer saber o preço no zap e fechar na conversa. Não vejo ele abrindo link e tocando em aceitar. Já mando orçamento por mensagem e PDF e resolvo assim.",
+  "objection": "Pessoa física não vai abrir link nem assinar nada, vai só responder 'ok' ou sumir. Mais um app para eu abrir não resolve o cliente que não me responde.",
+  "would_change_my_mind": "Ver que o cliente aceita mesmo pelo link, sem fricção, e que o lembrete me faz fechar mais serviços. Um mês grátis do Pro para testar com cliente real.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

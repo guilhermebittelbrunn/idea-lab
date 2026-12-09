@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já guardo nota e foto no Drive e numa planilha, e isso funciona. Talvez eu teste o plano grátis, mas pagar R$ 29 por ano por algo que minha pasta já faz não me convence agora.",
+  "objection": "Não vejo o que o app faz que minha pasta e a planilha não fazem. O aviso por e-mail ajuda, mas eu poderia pôr um lembrete no calendário. E não sei se vão guardar minhas notas com segurança.",
+  "would_change_my_mind": "Ler a nota sozinho a partir da foto e preencher produto, loja e prazo, sem eu digitar nada. Ou importar as compras do Mercado Livre e da Amazon automaticamente.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}
