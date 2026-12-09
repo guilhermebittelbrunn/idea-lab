@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já vejo tudo na fatura do cartão e no app do banco, e não quero mais um cadastro para manter à mão. Tenho umas 5 ou 6 assinaturas e sei o que são.",
+  "objection": "Cadastrar tudo à mão dá trabalho e fica desatualizado. A fatura já é a fonte certa, então isso é um segundo lugar para conferir.",
+  "would_change_my_mind": "Puxar as assinaturas sozinho, sem digitar nada, e de forma segura. Só pagaria se evitasse uma cobrança que eu esqueci.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

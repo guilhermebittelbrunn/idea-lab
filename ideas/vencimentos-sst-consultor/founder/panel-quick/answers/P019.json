@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já tenho uma planilha e meu cliente não paga nada a mais por isso, então o R$ 79 sai do meu bolso. Até testo os 14 dias, mas assinar eu não assino.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso, e eu já controlo os vencimentos na planilha que tenho.",
+  "would_change_my_mind": "Uma versão gratuita para poucos clientes, ou um plano bem mais barato, que eu pudesse usar de verdade antes de pagar.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}
