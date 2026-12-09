@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Mandar mensagem pronta no WhatsApp não tira o constrangimento de cobrar quem eu conheço, só muda o jeito. E ainda ia ter que lançar cada compra no celular no balcão, com a fila andando, e minha caderneta já funciona.",
+  "objection": "Cobrar por WhatsApp constrange o cliente conhecido, e o app não faz o devedor pagar. Só me dá mais um trabalho de digitar tudo.",
+  "would_change_my_mind": "Ver um dono de padaria como eu recuperando de verdade o fiado atrasado com isso, e um jeito de lançar a venda em dois toques, sem digitar.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

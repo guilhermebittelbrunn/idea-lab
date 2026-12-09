@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Com a padaria cheia, escrever no caderno é mais rápido que abrir o celular e lançar. Meu problema é cobrar conhecido, e a mensagem pronta ajuda, mas não o bastante para eu largar o papel.",
+  "objection": "Lançar cada compra no celular com fila no balcão não dá. E o cliente fiado é gente que eu conheço, mandar cobrança com Pix ainda me deixa sem graça.",
+  "would_change_my_mind": "Lançar uma compra em um toque, mais rápido que o caderno, e o cliente receber o lembrete sozinho, sem eu precisar mandar.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 20,
+  "price_too_expensive": 40
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já baixei app de fiado, usei pouco e voltei pro caderno. O caderno não custa nada e eu já sei mexer. Pagar R$ 19,90 por mês pra repetir o que já tentei não me convence.",
+  "objection": "Cobrar por WhatsApp constrange o cliente conhecido, e eu ainda teria que dar baixa à mão. No fim vou largar o app de novo.",
+  "would_change_my_mind": "Se o cliente pagasse o Pix e a baixa fosse automática, e eu tivesse uns 15 clientes de graça pra testar sem compromisso por um bom tempo.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}
