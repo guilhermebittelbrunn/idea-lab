@@ -58,6 +58,14 @@ fica neste arquivo:
   Graduação commita o `ideas/<slug>/outcome.md`; o fork é outro repositório, com a PR dele.
 - **PR:** quem abre a PR é o board, na coluna Graduação (onde a regra diz "Aguardando PR"). No
   `/resolve-conflicts`, "o comando principal da etapa" é o `/graduate`, não o `/observe`.
+- **Mercados:** toda etapa olha os mercados-alvo da ideia (pt, en e es por padrão), não só o Brasil, e a
+  receita sai em dólar com reais ao lado (política, seção 10).
+- **Respostas escritas:** uma resposta escrita no board que pede algo além das opções (outro idioma, mais nomes,
+  outro público) é instrução: a etapa faz o que ela pede nesta rodada e, se ainda houver escolha, pergunta de
+  novo (política, seção 5).
+- **Arquivos das etapas:** todo `.md` de etapa abre com o bloco "Resumo" e traz `resumo` no frontmatter
+  (política, seção 11). A etapa liga com `attach_artifact` o arquivo dela e os de apoio que a pessoa precisa ver
+  para aprovar, com o `resumo` no `summary`.
 - **Ideia reprovada:** o veredito `kill` vira a pergunta "Descartar, seguir mesmo assim ou seguir com a
   variante" (`ask` e `needs_input`), e o card espera na coluna da etapa. Com a resposta, a etapa aplica a decisão
   sem refazer a análise (política, seção 3). "Descartar" encerra com `outcome: discarded`, com o motivo na
@@ -75,11 +83,11 @@ Cada card é uma ideia, cada coluna é uma etapa, e cada etapa grava um arquivo 
 | --- | --- | --- | --- |
 | Rascunhos | `/idea` | `idea.md` (sem slug, na aba Descobertas: propostas de ideias) | nome visível, público ambíguo |
 | Triagem (gate A) | `/triage` | `triage.md`, `founder/` | nada |
-| Mercado | `/market` | `market.md`, `kickoff.json` (público) | países, se houver empate |
+| Mercado | `/market` | `market.md`, `kickoff.json` (público) | mercados de lançamento, se houver empate |
 | Monetização | `/monetize` | `pricing.md`, `founder/numbers.json`, `founder/cfo.md`, `kickoff.json` (cobrança) | modelo de cobrança |
 | SEO | `/seo` | `seo.md` | nada |
 | Marca | `/brand` | `brand.md`, `kickoff.json` (`brand`) | escolha do nome |
-| Telas (gate B) | `/screens` | `kickoff.json` (domínio e telas), documentos gerados, `screens/`, `screens-review.md` | pede as telas até chegarem |
+| Telas (gate B) | `/screens` | `kickoff.json` (domínio e telas), documentos gerados, `screens/` (HTML e print de cada tela), `screens-review.md` | nada; manda os prints ao card |
 | Simulação | `/simulate` | `simulation.md`, `simulation/` (pergunta, relatório e ids do MiroFish) | nada; pula quando a política manda |
 | Decisão (gate C) | `/decide` | `decision.md` | nada |
 | Graduação | `/graduate` | fork novo, `outcome.md` | nome e dono do repositório |
@@ -94,12 +102,13 @@ trabalho.
 | `.kanban/board.yml` | Contrato com o agent-board (schema em `packages/kanban-contract/src/boardConfig.ts` de lá) |
 | `.kanban/setup.sh` | Setup do ambiente de nuvem: só confere Node, Python e `gh` |
 | `.claude/commands/` | Os nove comandos e o `/resolve-conflicts` do kit |
-| `.claude/skills/` | Skills copiadas do core: `founder-*`, pesquisa, SEO, copy, design, `brainstorming`, `caveman` |
+| `.claude/skills/` | Skills copiadas do core (`founder-*`, pesquisa, SEO, copy, `frontend-design`, `ui-ux-pro-max`, `brainstorming`, `caveman`) e as de design do agent-board (`hallmark`, `anti-ui-slop`, `design-taste-frontend`, `web-design-guidelines`) |
 | `.claude/core-stack.md` | O que o core já entrega, o que se constrói e o que fica fora; base da nota de Tamanho do MVP |
 | `core/` | Cópia de `ARCHITECTURE.md`, `DESIGN.md` e `PAYMENTS.md` do core, com o commit em `core/COMMIT`; não edite, rode o sync |
-| `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core |
-| `scripts/check-ideas.mjs`, `.github/workflows/check.yml` | Check de toda PR; é o check que o agent-board espera para liberar o merge |
+| `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core, e as skills de design do agent-board |
+| `scripts/check-ideas.mjs` | Confere links, JSON, lições e resultados; roda à mão, porque o repositório não tem CI (o board mergeia sem check: `requireChecks: false`) |
 | `scripts/ideas-index.mjs` | Junta o portfólio e as lições a partir das pastas das ideias; não grava nada |
+| `scripts/screens/capture.mjs` | Tira o print de cada tela HTML com o Chrome da máquina; o `/screens` usa |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
 | `scripts/mirofish/simulate.mjs` | Cliente do MiroFish: manda o dossiê, roda a simulação e baixa o relatório |
 | `tools/mirofish/` | MiroFish-Offline local: `setup.sh`, `docker-compose.yml` (MiroFish + Neo4j) e `.env.example`; o código do fork fica em `src/`, fora do git |
@@ -144,9 +153,10 @@ apareceu, mova o conteúdo para `ideas/<slug>/founder/` e diga isso no relatóri
 ## Comandos úteis
 
 ```bash
-node scripts/sync-skills.mjs [caminho-do-core]       # padrão: ~/.worktrees/next-boilerplate-main
-node scripts/check-ideas.mjs                          # o mesmo check que roda em toda PR (links, JSON, lessons, outcomes)
+node scripts/sync-skills.mjs [core] [--board agent-board]   # padrão: ~/.worktrees/<repo>-main
+node scripts/check-ideas.mjs                          # links, JSON, lições e resultados; rode antes de uma PR
 node scripts/ideas-index.mjs                          # portfólio e lições, juntados das pastas das ideias
+node scripts/screens/capture.mjs ideas/<slug>/screens # print de cada tela HTML, com o Chrome da máquina
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # regenera os .md do kickoff
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs            # formulário em localhost:3010
 node --test scripts/kickoff/__tests__/*.test.mjs     # testes do gerador
