@@ -1,12 +1,19 @@
 ---
 etapa: market
 veredito: continue
-data: 2026-12-08
+data: 2026-12-09
+resumo: Nicho é o organizador de casa dividida com 3+ pessoas. Lança só no Brasil (pt-br), único mercado com código de pagamento instantâneo que o app pode gerar; expansão em es (Espanha, México), depois en e Portugal. 0 de 100 compras no painel (só Brasil).
 ---
 
 # Mercado: Racha Casa
 
-O mercado não derrubou nenhum critério novo do scorecard, então o veredito segue `continue`. A triagem já tinha ficado em 24 de 35 e foi liberada por quem arrastou o card; esta etapa não muda essa nota. O que mudou é o tamanho do risco: o painel completo de 100 compradores simulados deu 0 compras, e a leitura disso está em "O que o painel completo mudou em relação à triagem".
+> **Etapa:** Mercado (`/market`) · **Veredito:** continue · 2026-12-09
+>
+> Nicho é o organizador de casa dividida com 3+ pessoas. Lança só no Brasil (pt-br), único mercado com código de pagamento instantâneo que o app pode gerar; expansão em es (Espanha, México), depois en e Portugal. 0 de 100 compras no painel (só Brasil).
+>
+> **Próximo passo:** o `/monetize` já rodou sobre este mercado; a Marca e as Telas seguem em pt-br com en e es na interface. Falta o teste de preço fora do Brasil antes de abrir a expansão.
+
+O mercado não derrubou nenhum critério novo do scorecard, então o veredito segue `continue`. A triagem ficou em 24 de 35 e foi liberada por quem arrastou o card; esta etapa não muda essa nota. Esta versão refaz a seção de mercados pela política da seção 10 (todos os mercados-alvo, com o equivalente local do Pix); o painel completo da rodada anterior foi mantido.
 
 ## Nicho
 
@@ -37,19 +44,26 @@ Contagem sobre as 100 respostas do painel completo, por tema na objeção ou no 
 | Não pago assinatura por algo que a casa usa uma vez por mês | 33 | Responde em parte: grupo grátis com tudo do mês corrente, e o plano só para quem quer histórico e lembrete. O preço aceito é baixo (ver abaixo). |
 | Não quero pôr chave Pix e renda num app que não conheço | 16 | Responde: rateio igual ou por porcentagem sem informar renda, renda visível só ao organizador, política de privacidade, e chave Pix só de quem recebe. |
 
-## Países e idiomas de lançamento
+## Mercados
 
-| País | Idioma | Por que | Fonte |
-| --- | --- | --- | --- |
-| Brasil | pt-br | O diferencial é o Pix copia e cola estático (BR Code, padrão público do Banco Central). O grupo que se reúne no WhatsApp e já usa Pix para quase tudo é o público da persona. O core tem pt-br, e a Stripe cobra em reais. | [Mercado Pago, guia de república](https://www.mercadopago.com.br/blog/dividir-contas-republica-sem-brigas) e [Canaltech](https://canaltech.com.br/apps/4-apps-para-dividir-contas-de-casa-que-voce-precisa-conhecer/), consultas em 2026-12-08 |
+Mercados-alvo: os padrões do core, porque o `idea.md` não restringe (pt: Brasil e Portugal; en: EUA, Reino Unido, Canadá, Austrália; es: México, Espanha, Colômbia, Argentina, Chile). O diferencial do produto é gerar, para cada morador, um código de pagamento instantâneo pronto. No Brasil esse código é o Pix copia e cola (BR Code, texto aberto, sem integração com banco). Nos outros países procurei o equivalente: o que importa é se um app de terceiros consegue gerar o código ou o link, ou se o pagamento só nasce dentro do app do banco.
 
-Um país só no início. Os outros candidatos que comparei:
+| Mercado | Idioma | Concorrentes que atuam | Preço de referência (local e US$) | Pagamento | Papel | Por que | Fonte |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brasil | pt-br | Splitwise, Tricount, Settle Up, Splid, DivideAe (corridas), planilha e WhatsApp | Splitwise Pro a partir de R$ 9,90 (cerca de US$ 2); Settle Up R$ 24,90 por mês (cerca de US$ 5); plano Casa deste produto R$ 9,90 | Pix e cartão; a Stripe cobra em reais, com Boleto e Pix, e o Pix para empresa é "invite only" ([`PAYMENTS.md`](../../core/docs/PAYMENTS.md)) | **Lançamento** | Único mercado onde o app gera o código de pagamento sozinho (Pix copia e cola) e onde o grupo já combina tudo no WhatsApp. Nenhum concorrente cobra por isso. | [triagem](triage.md), [Mercado Pago](https://www.mercadopago.com.br/blog/dividir-contas-republica-sem-brigas), consultas em 2026-12-08 |
+| Espanha | es | Tricount (grátis, sem anúncio, sem limite), Splid (sem conta), Settle Up, Kittysplit, Splitwise; BBVA e Revolut dividem gasto dentro do banco; Flatify e OurFlat (tarefas e compras do piso) | Splitwise Pro US$ 4,99 por mês; os outros, grátis; preço em euros não achei | Cartão, SEPA e Bizum; a Stripe lista o Bizum para a Espanha, mas não confirmei se vale para assinatura | **Expansão 1** | É o mercado com mais cultura de piso compartilhado e o equivalente mais próximo do Pix (Bizum, instantâneo, por telefone). Mas o Bizum cobra só dentro do app do banco, com limite de 1.000 € por operação, e o app não gera um link de Bizum a partir de fora. O que o produto entrega lá é o rateio e o saldo, sem código pronto; o Tricount grátis cobre isso. Entra quando houver prova de cobrança no Brasil e um teste de preço em euros. | [BBVA](https://www.bbva.com/es/salud-financiera/como-compartir-los-gastos-en-grupo-con-las-mejores-aplicaciones-del-mercado/), [OCU](https://www.ocu.org/vivienda-y-energia/comprar-vender-alquilar/noticias/apps-para-pisos-compartidos), [dineo](https://www.dineo.es/blog/mejores-app-compartir-gastos/), [Stripe Bizum](https://stripe.com/es/payment-method/bizum), consultas em 2026-12-09 |
+| México | es | Splitwise (ficha mexicana fala em "compañeros de cuarto"), Tricount, Splid, Settle Up; Revolut chegou ao país; Mercado Pago tem divisão de gastos na Argentina | Splitwise Pro US$ 4,99 (opção de US$ 2,99 na ficha de outros países); em pesos não achei | Cartão, SPEI e OXXO; a Stripe lista OXXO e SPEI para o México, e não confirmei assinatura por eles | **Expansão 2** | O app pode mostrar a CLABE e o valor de cada morador (texto, como no Pix), o que dá uma versão parcial do diferencial; falta o código que abre o app do banco. Não achei concorrente local forte nem dado de preço ou reclamação. Fica atrás da Espanha porque não há sinal de demanda além das fichas das lojas. | [App Store MX](https://apps.apple.com/MX/app/id458023433), [BBVA](https://www.bbva.com/es/salud-financiera/como-compartir-los-gastos-en-grupo-con-las-mejores-aplicaciones-del-mercado/), [Stripe](https://docs.stripe.com/payments/payment-methods/payment-method-support), consultas em 2026-12-09 |
+| EUA | en | Splitwise (origem), Venmo Groups, Zelle, Tricount, Settle Up | Splitwise Pro US$ 4,99 por mês ou cerca de US$ 40 por ano; grátis com limite de 3 a 5 despesas por dia | Cartão e ACH | **Expansão 3** | A maior base de pagantes e o maior preço aceito (US$ 4,99 contra R$ 9,90), então a receita por casa é cerca de 2,5 vezes a do Brasil. Mas o Splitwise joga em casa e o Venmo liquida no próprio app; o app não gera pagamento que o Venmo ou o Zelle aceitem, e não confirmei se há link de pagamento do Venmo com valor. Sem diferencial, é concorrência de frente. | [Money Crashers](https://www.moneycrashers.com/splitwise-review/), [getfinny](https://getfinny.app/blog/splitwise-pricing-2026), consultas em 2026-12-09 |
+| Reino Unido | en | Splitwise, Tricount, Settle Up, acasa (contas da casa), Housemate (NatWest), Monzo Split e Revolut | Grátis em quase tudo; Splitwise em libras não achei | Cartão e débito direto | **Expansão 4** | Mercado de "house share" grande, mas o banco resolve: o Monzo Split tem modo contínuo para contas da casa com lembrete, e o Revolut divide no app. O app de terceiros perde para o que o morador já tem no banco. | [Which?](https://www.which.co.uk/news/article/monzo-launches-bill-splitting-feature-aHhw80T1YDyN), [finder](https://finder.com/uk/bill-splitting-apps), [lovemoney](https://www.lovemoney.com/news/85624/best-free-bill-splitting-apps-tricount-splid-settle-up-acasa-splitwise), consultas em 2026-12-09 |
+| Portugal | pt (pt-PT fora do core) | MB Way "Dividir Conta" (grátis, parte igual, sem acerto de saldos, até cerca de 15 pessoas), Revolut, Tricount | Tudo grátis | Cartão; MB Way não achei na Stripe | **Expansão 5** | O equivalente existe (MB Way), mas o próprio MB Way já divide a conta, e o idioma pt-PT não está no core. Já pontuou 17 de 35 como variante na triagem. | [Cofidis](https://contasconnosco.cofidis.pt/dinheiro/mb-way-pedir-dinheiro-ou-dividir-a-conta-do-almoco-pela-app), [4gnews](https://4gnews.pt/o-revolut-e-muito-superior-ao-mb-way-neste-aspeto-importante/), [variants.md](variants.md), consultas em 2026-12-09 |
+| Canadá, Austrália | en | Não pesquisei concorrente local | Não pesquisei | Cartão; os equivalentes seriam Interac e PayID, que não verifiquei | Expansão tardia (junto do en) | Entram sem custo extra de idioma quando os EUA entrarem, mas não tenho dado de demanda, concorrência nem preço. Não é recusa, é falta de pesquisa. | n/d |
+| Colômbia, Argentina, Chile | es | Não pesquisei concorrente local; uma matéria de [iProfesional](https://www.iprofesional.com/actualidad/346971-cuentas-claras-6-aplicaciones-para-dividir-gastos) diz que o Mercado Pago passou a dividir gastos no app | Não pesquisei | A Stripe não apareceu para Argentina e Chile na busca; não confirmei | Expansão tardia (junto do es) | O Mercado Pago pode já cobrir a Argentina; sem dado de Colômbia e Chile. Mesmo motivo: pesquisa a fazer só se a Espanha ou o México funcionarem. | [iProfesional](https://www.iprofesional.com/actualidad/346971-cuentas-claras-6-aplicaciones-para-dividir-gastos), consulta em 2026-12-09 |
 
-- **Portugal:** já testado na triagem como variante `portugal` (17 de 35). Sem Pix, o produto compete com o "Dividir Conta" do MB Way e com o Tricount, que são grátis ([`variants.md`](variants.md)). Idioma pt-PT e acerto por MB Way ficam fora do core.
-- **México (es):** o core tem espanhol, mas o único diferencial real do produto é o Pix, e aqui não há equivalente que eu tenha achado integrado a um app de rateio. O mercado já tem Splitwise, Splid e Tricount como as opções citadas em guias, e o BBVA México oferece "Grupo de gastos" no próprio app, grátis, convidando por telefone mesmo sem conta no banco ([BBVA](https://www.bbva.com/es/salud-financiera/como-compartir-los-gastos-en-grupo-con-las-mejores-aplicaciones-del-mercado/) e [Xataka Móvil](https://www.xatakamovil.com/aplicaciones/apps-compartir-gastos-dividir-cuenta), consultas em 2026-12-08). Não achei dado de preço ou de reclamação que mostre disposição a pagar lá.
-- **EUA (en):** é o mercado de origem do Splitwise, e o Venmo Groups já registra despesas compartilhadas e liquida no próprio app, para até 30 pessoas ([thedroidguy](https://thedroidguy.com/split-bills-apps-1295620), consulta em 2026-12-08). Sem diferencial de pagamento, concorre de frente com o líder.
+**Lançamento: Brasil, em pt-br.** Não houve empate, então não há pergunta. O Brasil não ganhou por ser o país de origem: ganhou porque é o único onde o diferencial existe de ponta a ponta. Nos outros países o app só rateia, e o rateio grátis já existe (Tricount, Splid, banco). Um segundo país no lançamento não tem evidência.
 
-Não houve empate: o Brasil é o único candidato onde o diferencial existe, então não há pergunta de países. Idioma de lançamento: pt-br. Não recomendo um segundo país antes de uma venda no Brasil.
+**O que isso significa para a interface.** O core entrega pt-br, en e es de graça, então o fork já sai com as três línguas, sem vender fora. Em en e es o texto troca "Pix" por "pago" (ver [`brand.md`](brand.md)).
+
+**O preço lá fora é a hipótese mais fraca.** O ganho de expandir está no preço em dólar: o Splitwise Pro cobra US$ 4,99, e o plano Casa custa R$ 9,90 (cerca de US$ 2). Mas quem cobra isso lá oferece o que o grátis não faz, e o painel completo, só no Brasil, já mostrou 0 compras a R$ 6,90. Antes de abrir qualquer mercado fora, o teste é o mesmo do Brasil: uma landing com preço em euros ou dólares e a contagem de quem clica em assinar.
 
 ## O que o painel completo mudou em relação à triagem
 
@@ -63,6 +77,7 @@ Nada disso é demanda medida. Quem decide se há compra é uma pré-venda ou uma
 
 ## Perguntas em aberto
 
+- O painel de 100 compradores foi todo no Brasil. A etapa pede dividir entre os dois mercados mais promissores, mas só há um com o diferencial, então não rodei um painel em espanhol. Se a Espanha ou o México entrar, o painel dele vem antes do preço.
 - Um plano que só marca "pago" à mão e manda a cobrança por link do WhatsApp convence alguém a pagar mais que R$ 5 por mês? É o teste da variante `cobranca-fechada`, e é a primeira coisa a validar no `/monetize`.
 - O organizador paga sozinho ou a casa divide o plano? 15 respostas pedem que outro morador pague, e a escolha muda o preço aceitável e a tela de cobrança.
 - Quantas pessoas de 18 a 34 anos dividem casa com não parentes no Brasil. Sem esse número, o tamanho do nicho segue em aberto; o Censo 2022 (microdados) ou a PNAD Contínua podem responder.
