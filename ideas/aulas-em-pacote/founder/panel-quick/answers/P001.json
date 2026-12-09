@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso o MFIT e meus alunos já estão lá. Só troco se ganhar algo claro, e aqui eu ainda marco o pago na mão depois de conferir o extrato.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão. E migrar todos os alunos para outro app dá trabalho.",
+  "would_change_my_mind": "O Pix cair e o pacote ser baixado como pago sozinho, sem eu conferir nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 45
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu anoto no caderno e meu aluno só pergunta no WhatsApp, ele não vai abrir link nenhum. Posso até testar o grátis, mas pagar R$ 19,90 por mês eu não pago.",
+  "objection": "Meu aluno não vai abrir um link para ver o saldo, ele só pergunta no WhatsApp. E eu tenho vergonha de cobrar, mensagem pronta de renovação não resolve isso.",
+  "would_change_my_mind": "Ver que o app me avisa e manda sozinho a mensagem no WhatsApp do aluno, sem eu precisar abrir nada, e que fica grátis para a minha quantidade de alunos.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

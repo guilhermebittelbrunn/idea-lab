@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já fui cobrado por teste grátis que esqueci de cancelar, e vivo com mais de 5 assinaturas e testes rodando, então o limite do grátis estoura rápido. Por R$ 4,90 não dói, pago o mensal para ver se o aviso funciona.",
+  "objection": "O aviso por e-mail vai cair em spam ou eu não vejo, e aí o app não serviu para nada no dia em que importa. Também tenho que cadastrar tudo à mão.",
+  "would_change_my_mind": "Aviso também por push, WhatsApp ou evento no calendário, e não só por e-mail.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 25
+}

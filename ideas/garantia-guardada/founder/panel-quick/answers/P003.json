@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já perdi nota fiscal e já paguei garantia estendida sem lembrar que tinha. O aviso antes do prazo acabar resolve isso, e R$ 29 por ano é pouco perto do que gasto em garantia de loja.",
+  "objection": "Dar trabalho cadastrar cada produto à mão. Se eu não tirar a foto da nota na hora da compra, o app fica vazio e eu esqueço dele.",
+  "would_change_my_mind": "Cadastro mais rápido, por exemplo importar a nota pelo e-mail ou ler o QR code da nota, sem digitar nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 50,
+  "price_too_expensive": 100
+}

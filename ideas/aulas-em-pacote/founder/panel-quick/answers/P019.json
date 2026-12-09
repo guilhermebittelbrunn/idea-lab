@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu me viro bem com a planilha e o caderno, e R$ 19,90 por mês pesa para quem tem poucos alunos. Se eu testasse, ficaria no plano grátis de 5 e não pagaria nada.",
+  "objection": "Pagar mensalidade por algo que minha planilha já resolve, com a renda que eu tenho.",
+  "would_change_my_mind": "Ter bem mais alunos e ver que o aviso de renovação com o Pix me faz receber mais pacotes em dia, a ponto de o app se pagar.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 20
+}

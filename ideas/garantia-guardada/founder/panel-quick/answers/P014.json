@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Compro eletrodoméstico ou celular uma vez a cada dois anos, então não vou pagar anuidade por isso. O plano grátis até 10 produtos já cobre o que eu tenho; no máximo eu instalo o grátis.",
+  "objection": "Não vale pagar todo ano por algo que uso uma ou duas vezes. Uma pasta no e-mail ou no celular com foto da nota faz quase o mesmo de graça.",
+  "would_change_my_mind": "Se o texto de reclamação fosse cobrado só uma vez, por caso (algo como R$ 9), em vez de assinatura anual.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

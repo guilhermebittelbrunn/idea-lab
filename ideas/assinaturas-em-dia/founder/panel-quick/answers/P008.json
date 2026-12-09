@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Não quero mais um app para cadastrar dados e muito menos pagar mensalidade para controlar mensalidades. Eu olho o extrato do banco, que já mostra o que foi cobrado.",
+  "objection": "Ter que cadastrar tudo à mão em mais um lugar e ainda pagar por isso. Vou esquecer de atualizar em duas semanas.",
+  "would_change_my_mind": "Se o banco ou o cartão já me mostrasse isso sozinho, sem cadastro e sem cobrança.",
+  "price_too_cheap": 2,
+  "price_cheap": 3,
+  "price_expensive": 6,
+  "price_too_expensive": 10
+}
