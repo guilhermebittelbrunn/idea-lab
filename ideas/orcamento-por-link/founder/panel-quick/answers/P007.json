@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Cinco orçamentos grátis por mês me atendem, e mês fraco eu nem passo disso. Pagar mensalidade pra isso eu não pago, mando o áudio e o PDF do jeito que já faço.",
+  "objection": "Mensalidade pesa quando o mês é fraco, e o grátis já dá pro que eu mando. Também não sei se o cliente vai abrir link em vez de só responder no zap.",
+  "would_change_my_mind": "Se o lembrete de cliente que não respondeu estivesse no grátis, ou se eu pagasse só no mês em que usar mais de 5.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}
