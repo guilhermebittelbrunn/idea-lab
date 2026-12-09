@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Contrato grande eu passo para advogado, e contrato pequeno eu assino uma vez so e leio sozinho. Pagar R$ 15 a R$ 50 por uma leitura de IA nao compensa; no maximo eu testaria o gratis.",
+  "objection": "Nao sei se uma IA acerta o que importa num contrato. Se o valor e alto eu quero advogado de verdade, e se e baixo nao vale pagar.",
+  "would_change_my_mind": "Ver o relatorio de um contrato de exemplo mostrando que ele pega uma clausula que eu nao pegaria sozinho, e o preco ficar em torno de R$ 10.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 29,
+  "price_too_expensive": 59
+}
