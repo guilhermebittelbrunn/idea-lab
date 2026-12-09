@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Vou assinar esse contrato uma vez só, pagar R$ 15 a R$ 50 não compensa. Se o contrato for curto eu uso a parte grátis, e se for longo eu pergunto pra alguém ou leio por conta.",
+  "objection": "Ter que mandar contrato com CPF e endereço para um site novo que eu não conheço, e pagar por uma leitura que nem substitui advogado.",
+  "would_change_my_mind": "Ver que o site é conhecido e seguro, com garantia de que apaga o documento, e uma amostra grátis de relatório mostrando que acha algo que eu não achei sozinha.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

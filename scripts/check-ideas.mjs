@@ -1,16 +1,17 @@
 #!/usr/bin/env node
-// Checks run on every pull request. They also give the agent-board a passing check to wait for: the board only
-// enables "Fazer merge" after the head commit has at least one successful check.
+// Checks the docs links, the JSON under ideas/, every lesson.md and outcome.md, and that the shared portfolio did
+// not come back. There is no CI: run it before opening a pull request.
 //
 // Usage: node scripts/check-ideas.mjs
 
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import { dirname, join, normalize, relative, resolve } from "node:path";
+import { basename, dirname, join, normalize, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DOCS = ["README.md", "CLAUDE.md", ".claude/idea-policy.md", ".claude/core-stack.md", ".claude/commands"];
 const LESSON_VERDICTS = new Set(["kill", "pivot"]);
+const OUTCOME_VERDICTS = new Set(["kill", "graduate"]);
 const errors = [];
 
 function walk(dir, keep) {
@@ -86,6 +87,21 @@ function checkLesson(file) {
     }
 }
 
+function checkOutcome(file) {
+    const fields = frontmatter(readFileSync(file, "utf8"));
+    const name = relative(ROOT, file);
+    if (fields === null) {
+        errors.push(`${name}: missing frontmatter`);
+        return;
+    }
+    if (fields.slug !== basename(dirname(file))) {
+        errors.push(`${name}: slug must be the folder name, found "${fields.slug ?? ""}"`);
+    }
+    if (!OUTCOME_VERDICTS.has(fields.veredito)) {
+        errors.push(`${name}: veredito must be kill or graduate, found "${fields.veredito ?? ""}"`);
+    }
+}
+
 const docs = docFiles();
 docs.forEach(checkLinks);
 const ideas = join(ROOT, "ideas");
@@ -93,11 +109,17 @@ const jsonFiles = walk(ideas, (file) => file.endsWith(".json"));
 jsonFiles.forEach(checkJson);
 const lessons = walk(ideas, (file) => file.endsWith(`${join("/", "lesson.md")}`));
 lessons.forEach(checkLesson);
+const outcomes = walk(ideas, (file) => file.endsWith(`${join("/", "outcome.md")}`));
+outcomes.forEach(checkOutcome);
+if (existsSync(join(ideas, "PORTFOLIO.md"))) {
+    errors.push("ideas/PORTFOLIO.md is back: each idea records its result in ideas/<slug>/outcome.md");
+}
 if (!existsSync(join(ROOT, ".kanban", "board.yml"))) {
     errors.push(".kanban/board.yml is missing");
 }
 
-console.info(`${docs.length} docs, ${jsonFiles.length} JSON files, ${lessons.length} lessons checked.`);
+const counts = `${lessons.length} lessons, ${outcomes.length} outcomes`;
+console.info(`${docs.length} docs, ${jsonFiles.length} JSON files, ${counts} checked.`);
 if (errors.length > 0) {
     for (const error of errors) {
         console.error(error);
