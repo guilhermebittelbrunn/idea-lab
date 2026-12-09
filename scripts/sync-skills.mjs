@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Brings skills, the strategist agent, rules, the kickoff generator and the core docs the stages read
-// from a checkout of the core (next-boilerplate main). Copies over what came from the core and never
-// deletes a file that only exists here.
+// from a checkout of the core (next-boilerplate main), and the design skills from a checkout of the
+// agent-board main, where the develop and review agents use them. Copies over what came from those
+// checkouts and never deletes a file that only exists here.
 //
-// Usage: node scripts/sync-skills.mjs [path-to-core-checkout]
-// Default path: ~/.worktrees/next-boilerplate-main
+// Usage: node scripts/sync-skills.mjs [path-to-core-checkout] [--board path-to-agent-board-checkout]
+// Default paths: ~/.worktrees/next-boilerplate-main and ~/.worktrees/agent-board-main
 
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -15,6 +16,7 @@ import { fileURLToPath } from "node:url";
 
 const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_CORE = join(homedir(), ".worktrees", "next-boilerplate-main");
+const DEFAULT_BOARD = join(homedir(), ".worktrees", "agent-board-main");
 
 const SKILLS = [
     "market-research",
@@ -27,6 +29,7 @@ const SKILLS = [
     "caveman",
 ];
 const SKILL_PREFIXES = ["founder-"];
+const BOARD_SKILLS = ["hallmark", "anti-ui-slop", "design-taste-frontend", "web-design-guidelines"];
 const AGENTS = ["estrategista-produto.md"];
 const RULES = ["git-commits.md", "code-comments.md", "writing-skills.md"];
 const DIRECTORIES = [join("scripts", "kickoff")];
@@ -114,8 +117,36 @@ async function resolveSkills(coreSkillsDir) {
     return { skills: [...new Set([...prefixed, ...SKILLS])], missing };
 }
 
+function parseArgs(argv) {
+    const boardIndex = argv.indexOf("--board");
+    const board = boardIndex === -1 ? DEFAULT_BOARD : argv[boardIndex + 1];
+    const positional = argv.filter((_, index) => index !== boardIndex && index !== boardIndex + 1);
+    return { core: resolve(positional[0] ?? DEFAULT_CORE), board: board ? resolve(board) : null };
+}
+
+async function syncBoardSkills(board, changes) {
+    if (board === null || !(await exists(join(board, ".claude", "skills")))) {
+        console.warn(
+            `Agent-board checkout not found at ${board}: design skills not synced. Create it with:\n` +
+                "  git -C ~/agent-board worktree add --detach ~/.worktrees/agent-board-main origin/main"
+        );
+        return [];
+    }
+    const missing = [];
+    for (const name of BOARD_SKILLS) {
+        const path = join(".claude", "skills", name);
+        const source = join(board, path);
+        if (!(await exists(source))) {
+            missing.push(name);
+            continue;
+        }
+        await syncTree(source, join(REPO_ROOT, path), changes);
+    }
+    return missing;
+}
+
 async function main() {
-    const core = resolve(process.argv[2] ?? DEFAULT_CORE);
+    const { core, board } = parseArgs(process.argv.slice(2));
     if (!(await exists(join(core, ".claude", "skills")))) {
         console.error(
             `Core checkout not found at ${core}. Create it with:\n` +
@@ -156,8 +187,10 @@ async function main() {
         await syncTree(source, join(REPO_ROOT, CORE_DOCS_TARGET, name), changes);
     }
     await recordCoreCommit(core, changes);
+    const missingInBoard = await syncBoardSkills(board, changes);
 
     console.info(`Core: ${core}`);
+    console.info(`Agent-board: ${board}`);
     if (changes.length === 0) {
         console.info("Nothing changed.");
     } else {
@@ -168,6 +201,9 @@ async function main() {
     }
     if (missing.length > 0) {
         console.warn(`Not found in the core: ${missing.join(", ")}`);
+    }
+    if (missingInBoard.length > 0) {
+        console.warn(`Not found in the agent-board: ${missingInBoard.join(", ")}`);
     }
 }
 

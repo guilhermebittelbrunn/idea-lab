@@ -1,5 +1,5 @@
 ---
-description: Gradua uma ideia aprovada. Com veredito graduate, cria o repositório privado do produto a partir da main do next-boilerplate, copia o dossiê para docs/product/ e founder/, aplica o kit do agent-board, abre a PR do dossiê no fork e registra tudo em ideas/PORTFOLIO.md e ideas/LESSONS.md. Com kill, não cria repositório: atualiza o PORTFOLIO.md e junta a lição da ideia ao LESSONS.md. Pergunta o nome e o dono do repositório.
+description: Gradua uma ideia aprovada. Com veredito graduate, cria o repositório privado do produto a partir da main do next-boilerplate, copia o dossiê para docs/product/ e founder/, aplica o kit do agent-board, abre a PR do dossiê no fork e registra o resultado em ideas/<slug>/outcome.md. Com kill, não cria repositório: grava o outcome.md e confere o lesson.md da ideia. Nada fora de ideas/<slug>/. Pergunta o nome e o dono do repositório.
 argument-hint: "<slug> [--board <card-id>]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, AskUserQuestion
 ---
@@ -23,15 +23,16 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 - **Descarte:** com `run.trigger: "discard"` no `get_card`, o board trouxe um card descartado (`card.discard`
   traz o motivo e a etapa). Siga o caminho do `kill` do passo 0 e termine com `success`, sem perguntas. Se
   nenhum arquivo de etapa tem `kill` (quem descartou foi a pessoa, pelo menu do card), o motivo é o
-  `card.discard.reason`: grave com ele o `lesson.md` e a linha do `PORTFOLIO.md`.
+  `card.discard.reason`: grave com ele o `lesson.md` e o `outcome.md`.
 - As perguntas são o nome e o dono do repositório: uma chamada `ask` (nome sugerido no `decision.md` como
   recomendado; dono entre conta pessoal e organizações do `gh`), `complete_stage(needs_input)` e pare. Só
   pergunte se o `get_card` ainda não trouxer as respostas.
 - A PR desta etapa, a do idea-lab, quem abre é o board (`pullRequest` no `board.yml`). A PR do dossiê
   **no fork** é sua (passo 5): é outro repositório.
-- Termine com commit de `ideas/PORTFOLIO.md` e `ideas/LESSONS.md` (`docs(ideas): ...`), push,
-  `attach_artifact` dos dois e `complete_stage(success)`, com a URL do fork e a da PR no `summary` (no `kill`,
-  sem fork).
+- Termine com commit do `ideas/<slug>/outcome.md` (e do `lesson.md`, se você o escreveu) em `docs(ideas): ...`,
+  push, `attach_artifact` do `outcome.md` e `complete_stage(success)`, com a URL do fork e a da PR no `summary`
+  (no `kill`, sem fork). Não grave nada fora de `ideas/<slug>/`: é o que impede as PRs de ideias diferentes de
+  entrarem em conflito.
 - Se o `gh` não tiver permissão para criar repositório no dono escolhido, termine com `failed` e o motivo.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra. Nome e dono são de produto: sem resposta, termine com
   `needs_input`.
@@ -40,16 +41,16 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 ## Passo 0 — Situar-se e conferir o portão
 
 1. Slug = primeiro argumento. Leia `ideas/<slug>/decision.md`.
-2. **Com `kill`** (em qualquer arquivo de etapa): não crie repositório. Atualize a linha da ideia no
-   `ideas/PORTFOLIO.md` (etapa onde morreu, nota, veredito `kill`, sem repositório), junte a lição ao
-   `ideas/LESSONS.md` (passo 7) e termine com o resumo "ideia descartada em <etapa>". A PR desta coluna leva o
-   dossiê e a lição para a `main`.
+2. **Com `kill`** (em qualquer arquivo de etapa): não crie repositório. Grave o `ideas/<slug>/outcome.md` (passo
+   6: etapa onde morreu, nota, veredito `kill`, motivo, sem repositório), confira o `lesson.md` (passo 7) e
+   termine com o resumo "ideia descartada em <etapa>". A PR desta coluna leva o dossiê e a lição para a `main`.
 3. **Com `graduate`:** siga só se o card passou pela aprovação da coluna Decisão (modo board: a etapa
    `decide` aparece aprovada no `get_card`; fora do board, pergunte se a Decisão foi aprovada). Sem a
    aprovação, pare com `failed`.
 4. Confira o ambiente: `gh auth status` com escopo `repo`, e o kit do agent-board num checkout da `main`
-   (padrão `~/.worktrees/agent-board-main/kit/apply.mjs`; na nuvem, clone `agent-board` raso numa pasta
-   temporária).
+   (padrão `~/.worktrees/agent-board-main/kit/apply.mjs`). Se esse caminho não existir, na nuvem ou numa máquina
+   sem o checkout, clone o agent-board raso numa pasta temporária
+   (`gh repo clone guilhermebittelbrunn/agent-board <tmp> -- --depth 1`) e use o `kit/apply.mjs` de lá.
 
 ## Passo 1 — Nome e dono
 
@@ -102,29 +103,50 @@ git push -u origin docs/product-dossier
 gh pr create --base main --title "docs(product): import idea dossier" --body "<resumo do decision.md>"
 ```
 
-## Passo 6 — Portfólio
+## Passo 6 — Resultado
 
-Atualize a linha da ideia em `ideas/PORTFOLIO.md`: etapa `graduate`, nota final, veredito `graduate`,
-repositório (URL) e PR (URL). Apague a pasta temporária.
+Grave o `ideas/<slug>/outcome.md`: é a linha da ideia no portfólio. Não existe índice compartilhado para editar;
+o `node scripts/ideas-index.mjs` junta os `outcome.md` de todas as ideias. Se o arquivo já existe (o card voltou à
+Graduação), sobrescreva.
+
+```markdown
+---
+slug: <slug>
+nome: <nome da ideia>
+etapa: <a última que rodou: triage, market, monetize, seo, brand, screens, simulate, decide ou graduate>
+nota: <a do scorecard mais recente, 0 a 35>
+veredito: kill | graduate
+motivo: "<no kill, por que morreu, em uma linha; no graduate, null>"
+repositorio: <URL do fork, ou null>
+pr: <URL da PR do dossiê no fork, ou null>
+lancamento: null
+data: AAAA-MM-DD
+---
+
+# <nome da ideia>
+
+<kill: "Descartada em <etapa>. A lição está em `lesson.md`.", com o link para o arquivo.>
+
+<graduate: a seção "## O que passou", com a nota final, os critérios com 4 ou 5 que fizeram a ideia passar e, se
+ela passou por `pivot`, de que versão para qual.>
+```
+
+No `graduate`, apague a pasta temporária.
 
 ## Passo 7 — Lições
 
-Atualize o `ideas/LESSONS.md` (política, seção 9) nos dois vereditos:
+A lição fica na pasta da ideia (política, seção 9). Não edite o `ideas/LESSONS.md`: ele só define os padrões.
 
-- **`kill`:** leia o `ideas/<slug>/lesson.md`. Sem ele, escreva-o agora a partir do arquivo da etapa que matou a
-  ideia. Ponha a entrada no topo de "Lições" (título `### <nome> (<slug>)`, a linha da lição, etapa, data,
-  padrões e os quatro itens do `lesson.md`), substituindo a entrada antiga da mesma ideia, se houver.
-- **`graduate`:** entrada curta em "O que passou": nome, nota final e os critérios com 4 ou 5 que fizeram a ideia
-  passar. Se ela passou por `pivot`, diga de que versão para qual.
-- Padrão novo citado num `lesson.md` entra na tabela "Padrões". Recalcule a coluna "Ideias" contando as entradas
-  de "Lições" que citam cada padrão.
-
-O `ideas/LESSONS.md` entra no commit da etapa junto com o `ideas/PORTFOLIO.md`. Num conflito de merge nesses dois
-arquivos, mantenha as entradas dos dois lados: são índices.
+- **`kill`:** confira o `ideas/<slug>/lesson.md`. Sem ele, escreva-o agora a partir do arquivo da etapa que matou a
+  ideia, ou do `card.discard.reason` quando quem descartou foi a pessoa.
+- **`graduate`:** a seção "O que passou" do `outcome.md` faz esse papel.
+- Padrão que não está na tabela do `ideas/LESSONS.md` fica só no `lesson.md`, com a descrição de uma linha. O
+  `node scripts/ideas-index.mjs` lista esses padrões, e a tabela muda numa PR própria, fora do card.
 
 ## Passo 8 — Próximos passos (diga no fim)
 
 1. Dar ao GitHub App do agent-board acesso ao repositório novo.
 2. Importar o fork no agent-board.
 3. Mergear a PR do dossiê e rodar `/kickoff --specs` no fork.
-4. Anotar a data de lançamento no `PORTFOLIO.md` quando acontecer: a regra dos 90 dias conta dali.
+4. Anotar a data de lançamento no `lancamento` do `ideas/<slug>/outcome.md` quando acontecer: a regra dos 90
+   dias conta dali.

@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu geralmente assino o que a imobiliária manda, confiando. E se eu quisesse entender, jogava o contrato no ChatGPT, que é de graça.",
+  "objection": "O ChatGPT faz isso de graça, então por que eu ia pagar para ler um contrato que eu nem costumo ler?",
+  "would_change_my_mind": "Se a imobiliária ou a empresa já indicasse a ferramenta, ou se eu soubesse de alguém que perdeu dinheiro por causa de uma cláusula e ela tivesse pegado.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 45
+}
