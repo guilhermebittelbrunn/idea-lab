@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já controlo tudo numa planilha e vejo as cobranças na fatura e no app do banco. Cadastrar tudo à mão de novo é trabalho que já faço, e o plano grátis até 5 já cobriria o que eu quisesse testar.",
+  "objection": "Não vejo o que ele me dá que a minha planilha não dá, e ainda teria de manter tudo atualizado à mão.",
+  "would_change_my_mind": "Importar as assinaturas sozinho a partir da fatura, sem acesso direto ao cartão, ou avisos de aumento de preço que a minha planilha não pega.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}
