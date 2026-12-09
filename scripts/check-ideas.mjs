@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Checks run on every pull request. They also give the agent-board a passing check to wait for: the board only
-// enables "Fazer merge" after the head commit has at least one successful check.
+// Checks the docs links, the JSON under ideas/, every lesson.md and outcome.md, and that the shared portfolio did
+// not come back. There is no CI: run it before opening a pull request.
 //
 // Usage: node scripts/check-ideas.mjs
 
