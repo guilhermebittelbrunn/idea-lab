@@ -56,8 +56,8 @@ que a ideia propõe, em vez de supor que não há nenhum.
 Na ordem:
 
 1. `founder-board`: grava `founder/board.md` com o voto.
-2. `founder-competitors`: grava `founder/competitors.csv` e `founder/competitors.md`. Anote quem cobra e
-   quanto.
+2. `founder-competitors`: grava `founder/competitors.csv` e `founder/competitors.md`. Anote quem cobra,
+   quanto, e em que mercados atua: país, idioma e meio de pagamento (política, seção 10).
 3. `founder-consumer --quick`: grava `founder/panel-quick/` e `founder/customer.json`, com o `--dir` do
    `CLAUDE.md`. O painel completo, em `founder/panel/`, só vem depois do gate A.
 
@@ -67,9 +67,13 @@ Volume de busca com número raramente tem fonte pública gratuita, então junte 
 (seção 1), cada um com URL e data da consulta:
 
 - **Demanda:** quantas avaliações têm os concorrentes nas lojas de apps e no Google; reclamações no Reclame
-  Aqui; tutoriais e vídeos sobre o problema e quantas visualizações têm; perguntas em fóruns e grupos;
-  sugestões de busca e "pesquisas relacionadas" para os termos do problema; obrigação legal ou contratual que
-  força alguém a resolver.
+  Aqui, no Trustpilot ou no equivalente de cada país; tutoriais e vídeos sobre o problema e quantas
+  visualizações têm; perguntas em fóruns e grupos; sugestões de busca e "pesquisas relacionadas" para os termos
+  do problema; obrigação legal ou contratual que força alguém a resolver.
+- **Mercados:** repita a busca de demanda e de concorrentes em cada mercado-alvo do `idea.md` (política, seção
+  10), com um termo principal por idioma. Marque onde o concorrente principal não atua, o preço de referência em
+  moeda local e em dólar, e o equivalente local do diferencial (o Pix, por exemplo) quando ele depende de um
+  país.
 - **Canal:** se o produto tem loop (o que o cliente faz chega a quem não usa: link enviado, página pública,
   convite); comunidades, diretórios e marketplaces onde o público está e se dá para entrar neles; para dois ou
   três termos de cauda longa, quem ocupa a primeira página (fórum, blog pequeno ou site grande).
@@ -89,7 +93,9 @@ MVP precisa ter por causa disso. Fora dessas áreas, escreva "Não se aplica" e 
 1. Dê a nota de cada um dos sete critérios, com a evidência ao lado. Nota sem evidência vale 1.
    - **Tamanho do MVP:** a conta da [`core-stack.md`](../core-stack.md), escrita na evidência; o que o core já traz
      pronto conta zero.
-   - **Potencial de receita:** preço vezes frequência no primeiro ano, mais a expansão com evidência, em reais.
+   - **Potencial de receita:** preço vezes frequência no primeiro ano, mais a expansão com evidência, em dólar e
+     com reais ao lado, no melhor mercado-alvo que tenha demanda e canal com fonte. Diga qual mercado é e cite os
+     outros.
    - **Operação enxuta:** as horas por semana com 100 clientes pagantes, apontando cada passo manual do fluxo.
    - **Disposição a pagar:** se existe substituto grátis, aplique o teste da seção 1 da política.
 2. Confira os quatro itens do gate A.
@@ -120,9 +126,16 @@ variante: <id, só no pivot>
 nota: <0-35>
 data: AAAA-MM-DD
 motivo: <uma linha, obrigatório no kill e no pivot>
+resumo: <uma ou duas frases, até 280 caracteres: o que a etapa concluiu e o número que importa>
 ---
 
 # Triagem: <nome de trabalho>
+
+> **Etapa:** Triagem (`/triage`) · **Veredito:** <continue, pivot ou kill> · <AAAA-MM-DD>
+>
+> <o resumo do frontmatter>
+>
+> **Próximo passo:** <o que a próxima etapa faz com isto, ou a pergunta em aberto>
 
 ## Veredito
 Uma frase: continue, pivot ou kill, e por quê. No pivot, a variante escolhida em uma linha.
@@ -155,6 +168,12 @@ O voto e os riscos que mais de um membro levantou.
 
 ## Concorrentes
 Quem resolve hoje, quanto cobra, do que os clientes reclamam.
+
+## Mercados
+| Mercado | Idioma | Concorrentes que atuam | Preço de referência (local e US$) | Sinal de demanda | Fonte |
+| --- | --- | --- | --- | --- | --- |
+
+Onde o concorrente principal não atua e o que isso abre.
 
 ## Painel rápido
 Taxa de compra (é teto, não previsão) e as objeções mais repetidas.

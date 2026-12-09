@@ -52,7 +52,8 @@ mão. "Incomplete" reprova o gate C: diga qual número falta e qual etapa deveri
 
 Refaça os sete critérios do scorecard com tudo o que as etapas levantaram. Para cada um, compare com a nota da
 triagem e diga o que mudou e por quê. Potencial de receita usa o modelo escolhido e a seção "Expansão" do
-`pricing.md`; Operação enxuta usa o fluxo do `kickoff.json`. Não teste variantes novas: se a ideia reprovar, diga
+`pricing.md`, em dólar, no melhor mercado de lançamento (política, seções 1 e 10); Operação enxuta usa o fluxo do
+`kickoff.json`. Não teste variantes novas: se a ideia reprovar, diga
 no motivo qual eixo da seção 7 da política poderia salvá-la numa rodada nova.
 
 ## Passo 3 — Gate C e veredito
@@ -76,9 +77,16 @@ variante: <id, quando a ideia passou por pivot>
 nota: <0-35>
 data: AAAA-MM-DD
 motivo: <uma linha>
+resumo: <uma ou duas frases, até 280 caracteres: o que a etapa concluiu e o número que importa>
 ---
 
 # Decisão: <nome>
+
+> **Etapa:** Decisão (`/decide`) · **Veredito:** <graduate ou kill> · <AAAA-MM-DD>
+>
+> <o resumo do frontmatter>
+>
+> **Próximo passo:** <o que a próxima etapa faz com isto, ou a pergunta em aberto>
 
 ## Veredito
 Uma frase.
@@ -93,7 +101,11 @@ Uma frase.
 - [ ] "Sim" de quem decide: aprovação da coluna Decisão
 
 ## Números
-Margem por venda, ponto de equilíbrio, ano 1 e CAC máximo, com o arquivo de onde vieram.
+Margem por venda, ponto de equilíbrio, ano 1 e CAC máximo, em dólar e com reais ao lado, com o arquivo de onde
+vieram.
+
+## Mercados
+Lançamento e ordem de expansão do `market.md`, com a receita por cliente em dólar de cada um.
 
 ## Riscos
 Os três maiores, cada um com o que fazer e quando.
