@@ -113,7 +113,7 @@ flowchart TD
 | 💰 Monetização | `/monetize` | `founder-pricing`, `founder-offer`, `founder-cfo` | `pricing.md`, `founder/numbers.json`, `founder/cfo.md` | Modelo de cobrança |
 | 📈 SEO | `/seo` | `founder-marketing`, `seo-audit`, `ai-seo`, `copywriting` | `seo.md` | — |
 | 🎨 Marca | `/brand` | `founder-brand`, `frontend-design`, `ui-ux-pro-max` | `brand.md` | Escolha do nome |
-| 📱 Telas · gate B | `/screens` | Gerador do kickoff, Claude Design | `kickoff.json`, `SCREENS.md`, `DESIGN-PROMPT.md`, `screens/`, `screens-review.md` | As telas, até chegarem |
+| 📱 Telas · gate B | `/screens` | Gerador do kickoff, `frontend-design`, Chrome da máquina | `kickoff.json`, `SCREENS.md`, `DESIGN-PROMPT.md`, `screens/`, `screens-review.md` | — (desenha as telas e manda os prints ao card) |
 | 🐟 Simulação | `/simulate` | MiroFish local, pelo `scripts/mirofish/simulate.mjs` | `simulation.md`, `simulation/` | — (pula quando a política manda) |
 | ⚖️ Decisão · gate C | `/decide` | `founder-plan`, `idea-policy.md` | `decision.md` | — |
 | 🎓 Graduação | `/graduate` | `gh`, kit do agent-board | Fork novo, `outcome.md` | Nome e dono do repositório |
@@ -146,6 +146,9 @@ Antes de reprovar, a etapa testa variantes (outro comprador, mercado, cobrança 
 o `variants.md`. Uma variante que passa vira `pivot`. Todo `kill` e `pivot` grava um `lesson.md`, que o
 `/idea` e a aba Descobertas leem, e a Graduação grava o `outcome.md`. Nenhuma etapa grava fora da pasta da ideia.
 
+Toda ideia é avaliada para os mercados-alvo, não só para o Brasil: pt, en e es por padrão. Concorrência, preço,
+SEO e marca saem por mercado, e a receita é contada em dólar, com reais ao lado.
+
 </td><td valign="top" width="50%">
 
 **🚦 Gates**
@@ -173,9 +176,9 @@ idea-lab/
 │  ├─ core-stack.md           o que o core entrega; base do Tamanho do MVP
 │  ├─ rules/                  board-mode, commits, comentários, escrita
 │  ├─ agents/                 copiado do core
-│  └─ skills/                 copiadas do core
+│  └─ skills/                 do core, e as de design do agent-board
 ├─ scripts/
-│  ├─ sync-skills.mjs         traz skills, regras, o gerador do kickoff e os docs do core
+│  ├─ sync-skills.mjs         traz skills, regras, o gerador do kickoff e os docs do core (e as de design do board)
 │  ├─ ideas-index.mjs         portfólio e lições, juntados das pastas das ideias
 │  ├─ kickoff/                gerador do kickoff.json
 │  └─ mirofish/simulate.mjs   cliente do MiroFish usado pelo /simulate
@@ -193,7 +196,7 @@ idea-lab/
 ideas/<slug>/
 ├─ idea.md  variants.md  lesson.md  triage.md  market.md  pricing.md  seo.md  brand.md  simulation.md  decision.md  outcome.md
 ├─ kickoff.json  SCREENS.md  DESIGN-PROMPT.md  screens-review.md
-├─ screens/      telas exportadas do Claude Design
+├─ screens/      HTML e print de cada tela, desenhados pelo /screens
 ├─ simulation/   pergunta, relatório e ids da simulação do MiroFish
 ├─ founder/      saída das skills founder-* (painéis, números, plano)
 ├─ research/     notas de pesquisa, com fonte e data
@@ -349,6 +352,8 @@ recente:
 ```bash
 git -C ~/.worktrees/next-boilerplate-main fetch origin
 git -C ~/.worktrees/next-boilerplate-main checkout --detach origin/main
+git -C ~/.worktrees/agent-board-main fetch origin
+git -C ~/.worktrees/agent-board-main checkout --detach origin/main
 node scripts/sync-skills.mjs
 ```
 
