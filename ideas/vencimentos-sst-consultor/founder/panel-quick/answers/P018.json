@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho uma planilha por cliente, feita do meu jeito, e confio nela. Já perdi um prazo de NR-35 e isso doeu, mas não sei se importar planilhas diferentes vai funcionar sem eu digitar tudo de novo.",
+  "objection": "Cada planilha minha tem um formato. Se a importação não pegar direito, vou ter que digitar tudo de novo por cliente, e aí fico com a ferramenta e a planilha ao mesmo tempo.",
+  "would_change_my_mind": "Testar de graça com uma planilha minha de verdade e ver os vencimentos entrarem certos, sem eu corrigir nada à mão.",
+  "price_too_cheap": 25,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}
