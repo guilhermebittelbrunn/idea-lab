@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu jogo a nota fora e acho que a garantia vale sem ela. Se eu precisasse, tirava foto da nota no celular e pronto, não vou pagar por app pra isso.",
+  "objection": "Já resolvo com foto no celular. Não vejo por que pagar R$ 29 por ano pra guardar o que a galeria já guarda de graça.",
+  "would_change_my_mind": "Se o app puxasse a nota sozinho das compras do Mercado Livre, Amazon e Magalu, sem eu cadastrar nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}
