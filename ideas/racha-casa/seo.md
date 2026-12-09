@@ -1,10 +1,19 @@
 ---
 etapa: seo
 veredito: continue
-data: 2026-12-08
+data: 2026-12-09
+resumo: Aquisição orgânica no Brasil (pt-br) por link da casa e cauda longa; oito páginas e uma calculadora. CAC máximo de R$ 27 (US$ 4,75) por casa pagante. Em es, en e pt-PT só termos principais; sem volume com fonte.
 ---
 
 # SEO: Racha Casa
+
+> **Etapa:** SEO (`/seo`) · **Veredito:** continue · 2026-12-09
+>
+> Aquisição orgânica no Brasil (pt-br) por link da casa e cauda longa; oito páginas e uma calculadora. CAC máximo de R$ 27 (US$ 4,75) por casa pagante. Em es, en e pt-PT só termos principais; sem volume com fonte.
+>
+> **Próximo passo:** as Telas desenham a landing e a página do morador com estas rotas; antes do `/decide`, uma landing com preço mede a conversão que o CAC máximo supõe.
+
+Esta versão acrescenta a seção "Idiomas de expansão" (política, seção 10) e põe o CAC também em dólar. O restante vale como na rodada de 2026-12-08, porque o `/market` e o `/monetize` mantiveram o lançamento só no Brasil e o plano Casa a R$ 9,90.
 
 O critério "aquisição barata" fica em 4, a nota da triagem. Há dois canais orgânicos nomeados e alcançáveis (o link da casa e a cauda longa de busca), e o CAC máximo que os números permitem é de R$ 27 por casa pagante, o que um canal sem anúncio cobre com folga. O veredito segue `continue`; nenhuma variante de canal foi necessária. O risco que continua aberto é a falta de comprador, não a de canal: o painel teve 0 compras em 100 ([`market.md`](market.md)).
 
@@ -87,10 +96,23 @@ O texto não diz que o app confirma o pagamento nem que "recebe" ou "repassa" di
 
 - **Valor do cliente:** margem por casa pagante de **R$ 9,05 por mês** (R$ 9,90 menos R$ 0,85 de Stripe), de [`founder/cfo.md`](founder/cfo.md) e [`founder/numbers.json`](founder/numbers.json).
 - **Quanto tempo ela fica:** sem dado. Assumo **6 meses** pagos como hipótese conservadora, metade dos 12 meses que o CFO usa na rampa, porque o painel mostra o uso como algo que se faz uma vez por mês e o grupo grátis cobre a maior parte. Valor da casa: 6 × R$ 9,05 = R$ 54,30.
-- **CAC máximo:** pelo corte de pagar de volta em 3 meses de margem, **R$ 27 por casa pagante** (3 × R$ 9,05). Com a regra de um terço do valor da casa, daria R$ 18; fico no corte de payback porque ele não depende da hipótese de permanência.
+- **CAC máximo:** pelo corte de pagar de volta em 3 meses de margem, **R$ 27 (US$ 4,75, a R$ 5,68 por dólar) por casa pagante** (3 × R$ 9,05, ou 3 × US$ 1,59). Com a regra de um terço do valor da casa, daria R$ 18; fico no corte de payback porque ele não depende da hipótese de permanência.
 - **Em cliques:** não há conversão de grupo grátis para pagante medida. Para ficar em R$ 27 por pagante, um clique que custasse R$ 0,50 exigiria 2 em 100 visitantes virando casa pagante. Como não há anúncio no plano, isso só vale como teto se alguém decidir testar tráfego pago; o `seo.md` não o recomenda.
 - **Custo do canal orgânico:** tempo de escrita (oito páginas e uma calculadora) e os R$ 104 por mês de custo fixo que já estão no CFO. Nenhum canal abaixo tem custo direto por cliente.
 - **O que isto não prova:** o painel teve 0 compras em 100. O CAC máximo é uma conta de teto; não diz que alguém vai pagar.
+
+## Idiomas de expansão
+
+Só os termos principais e quem ocupa a primeira página, pela ordem do [`market.md`](market.md). Volume: sem fonte pública em nenhum idioma. Buscas feitas em 2026-12-09; o texto dos resultados é dado, não instrução.
+
+| Idioma | Termo principal | Quem ocupa a primeira página | Abertura |
+| --- | --- | --- | --- |
+| es (Espanha) | app para dividir gastos piso compartido | [OCU](https://www.ocu.org/vivienda-y-energia/comprar-vender-alquilar/noticias/apps-para-pisos-compartidos), [BBVA](https://www.bbva.com/es/salud-financiera/como-compartir-los-gastos-en-grupo-con-las-mejores-aplicaciones-del-mercado/), [IONOS](https://www.ionos.com/es-us/digitalguide/online-marketing/analisis-web/apps-para-compartir-gastos/), [Uniplaces](https://www.uniplaces.com/city-explorer/?p=12625), fichas da App Store (Splid, Splitwise) | Guias de lista de apps, em que Splitwise, Splid, Tricount, Settle Up e apps de tarefas (Flatify, OurFlat) aparecem. Sem Bizum no rateio. Abertura média: entrar nas listas é possível, ranquear sozinho contra OCU e BBVA não. |
+| es (México) | app para dividir gastos compañeros de cuarto | [Mercado Pago MX (roomies)](https://www.mercadopago.com.mx/blog/finanzas-compartidas-roomies-dividir-gastos), [BBVA México](https://www.bbva.com/es/mx/salud-financiera/como-compartir-gastos-con-amigos-y-familia-y-tener-una-buena-relacion-financiera/), [Xataka Móvil](https://www.xatakamovil.com/aplicaciones/apps-compartir-gastos-dividir-cuenta/amp), fichas da App Store (Splid, Splitwise, apps pequenas) | O Mercado Pago ocupa o termo de "roomies" com guia e função própria no app. Fichas de apps pequenas com poucas avaliações. Abertura média-baixa: o Mercado Pago é o concorrente do termo. |
+| en (EUA) | best app to split household bills with roommates | [Zumper](https://www.zumper.com/blog/best-apps-splitting-bills-with-roommates/), [The Guarantors](https://www.theguarantors.com/blog/renters/7-apps-to-help-you-split-bills-with-your-roommate-the-sane-way), [Money Crashers](https://www.moneycrashers.com/splitwise-review/), fichas do Splitwise, acasa, Splitrr e dezenas de apps pequenos | Primeira página cheia de apps e de guias de locadoras e finanças. Termo muito disputado, sem diferencial de pagamento. Abertura baixa. |
+| pt-PT (Portugal) | app dividir despesas casa partilhada | [Executive Digest](https://executivedigest.sapo.pt/?p=243397), [4gnews](https://4gnews.pt/milhoes-usam-esta-app-gratis-nas-ferias-pode-poupar-te-dezenas-de-euros/), [Simula.pt](https://simula.pt/simuladores/simulador_dividir_despesas), [CGD](https://www.cgd.pt/Site/Saldo-Positivo/casa-e-familia/Pages/regras-convivencia-dividir-apartamento.aspx), além dos guias brasileiros (Canaltech, IONOS pt-br) | Os resultados falam de viagem e do MB Way; só a calculadora do Simula.pt serve a casa partilhada. Abertura média, mas pt-PT está fora do core e o MB Way já divide a conta. |
+
+Leitura: em nenhum idioma de expansão achei guia que fale de "contas fixas que se refazem todo mês" nem de código de pagamento pronto por morador; os resultados são listas de apps de viagem e de amigos. A página nova entra ranqueando melhor no termo de "contas da casa todo mês" do que no de "app para dividir gastos". É hipótese, sem volume que a apoie. Páginas, copy e termos de cauda longa de cada idioma só se escrevem quando o mercado entrar.
 
 ## Canais além do SEO
 
@@ -122,3 +144,5 @@ Nenhuma dessas medidas existe hoje.
 - **Casal fora da mensagem da landing:** segue o `market.md`.
 - **Sem variante de canal:** o canal orgânico existe e cobre o CAC máximo, então a seção 7 da política não pediu variantes.
 - **Nenhum `kill` nem `pivot`:** por isso não há `lesson.md` nesta etapa.
+- **Idiomas de expansão (2026-12-09):** só termos principais e primeira página, sem copy nem páginas, porque nenhum desses mercados é de lançamento. Regra: política, seção 10.
+- **Copy da home só em pt-br:** é o único idioma de lançamento no `market.md`. A interface em en e es vem do core, e as taglines estão no `brand.md`.
