@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Não conheço a marca e não confio que vou lembrar de abrir um painel onde preciso cadastrar tudo à mão. Já tenho pouca paciência pra isso e a versão grátis até 5 não cobre as assinaturas da família toda, mas eu nem chegaria a pagar antes de ver se uso.",
+  "objection": "Cadastrar tudo na mão e depender de eu lembrar de entrar. Se não for automático, vira mais uma coisa abandonada.",
+  "would_change_my_mind": "Importar as assinaturas automaticamente da fatura do cartão ou do e-mail, e um aviso que chegue sem eu precisar abrir nada.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}
