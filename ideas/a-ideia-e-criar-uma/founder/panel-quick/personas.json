@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Mason",
+  "age": 33,
+  "segment": "Locatário ou comprador de primeira viagem",
+  "income": 39000,
+  "behaviour": "Pede ajuda a conhecido",
+  "behaviour_how": "Mostra o contrato a um parente, amigo ou contador.",
+  "objection": "A imobiliária não vai mudar o contrato mesmo que eu aponte a cláusula",
+  "habit": "você recebe o contrato em PDF por WhatsApp ou e-mail um ou dois dias antes de assinar"
+ },
+ {
+  "id": "P002",
+  "name": "Finn",
+  "age": 34,
+  "segment": "Família de renda média fechando serviço ou compra grande",
+  "income": 133000,
+  "behaviour": "Cuidadoso que lê tudo",
+  "behaviour_how": "Lê o contrato inteiro e pesquisa termos no Google.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você usa Pix e cartão no celular para quase tudo"
+ },
+ {
+  "id": "P003",
+  "name": "Fatima",
+  "age": 39,
+  "segment": "Profissional PJ ou freelancer",
+  "income": 132000,
+  "behaviour": "Assina sem ler",
+  "behaviour_how": "Aceita o que a imobiliária ou a empresa manda, confiando.",
+  "objection": "Não substitui advogado, então para que pagar?",
+  "habit": "você pesquisa no Google antes de decidir qualquer compra grande"
+ },
+ {
+  "id": "P004",
+  "name": "Gabriel",
+  "age": 45,
+  "segment": "Locatário ou comprador de primeira viagem",
+  "income": 27000,
+  "behaviour": "Desconfiado de enviar documento",
+  "behaviour_how": "Receia mandar contrato com CPF e endereço a um site novo.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você recebe o contrato em PDF por WhatsApp ou e-mail um ou dois dias antes de assinar"
+ },
+ {
+  "id": "P005",
+  "name": "Yara",
+  "age": 28,
+  "segment": "Locatário ou comprador de primeira viagem",
+  "income": 51000,
+  "behaviour": "Assina sem ler",
+  "behaviour_how": "Aceita o que a imobiliária ou a empresa manda, confiando.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você usa Pix e cartão no celular para quase tudo"
+ },
+ {
+  "id": "P006",
+  "name": "Elena",
+  "age": 51,
+  "segment": "Profissional PJ ou freelancer",
+  "income": 85000,
+  "behaviour": "Pede ajuda a conhecido",
+  "behaviour_how": "Mostra o contrato a um parente, amigo ou contador.",
+  "objection": "Vou assinar esse contrato uma vez só, pagar R$ 15 a R$ 50 não compensa",
+  "habit": "você recebe o contrato em PDF por WhatsApp ou e-mail um ou dois dias antes de assinar"
+ },
+ {
+  "id": "P007",
+  "name": "Lucia",
+  "age": 41,
+  "segment": "Locatário ou comprador de primeira viagem",
+  "income": 61000,
+  "behaviour": "Cuidadoso que lê tudo",
+  "behaviour_how": "Lê o contrato inteiro e pesquisa termos no Google.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você pesquisa no Google antes de decidir qualquer compra grande"
+ },
+ {
+  "id": "P008",
+  "name": "Anya",
+  "age": 44,
+  "segment": "Família de renda média fechando serviço ou compra grande",
+  "income": 74000,
+  "behaviour": "Desconfiado de enviar documento",
+  "behaviour_how": "Receia mandar contrato com CPF e endereço a um site novo.",
+  "objection": "A imobiliária não vai mudar o contrato mesmo que eu aponte a cláusula",
+  "habit": "você já usou o ChatGPT para tirar uma dúvida"
+ },
+ {
+  "id": "P009",
+  "name": "Zara",
+  "age": 32,
+  "segment": "Locatário ou comprador de primeira viagem",
+  "income": 41000,
+  "behaviour": "Pergunta ao ChatGPT primeiro",
+  "behaviour_how": "Já cola texto em chatbot grátis para tirar dúvida.",
+  "objection": "Vou assinar esse contrato uma vez só, pagar R$ 15 a R$ 50 não compensa",
+  "habit": "você recebe o contrato em PDF por WhatsApp ou e-mail um ou dois dias antes de assinar"
+ },
+ {
+  "id": "P010",
+  "name": "Iris",
+  "age": 50,
+  "segment": "Profissional PJ ou freelancer",
+  "income": 74000,
+  "behaviour": "Pergunta ao ChatGPT primeiro",
+  "behaviour_how": "Já cola texto em chatbot grátis para tirar dúvida.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você usa Pix e cartão no celular para quase tudo"
+ },
+ {
+  "id": "P011",
+  "name": "Yusuf",
+  "age": 52,
+  "segment": "Família de renda média fechando serviço ou compra grande",
+  "income": 151000,
+  "behaviour": "Pergunta ao ChatGPT primeiro",
+  "behaviour_how": "Já cola texto em chatbot grátis para tirar dúvida.",
+  "objection": "Não confio em mandar meu contrato com CPF e endereço para um site que não conheço",
+  "habit": "você já usou o ChatGPT para tirar uma dúvida"
+ },
+ {
+  "id": "P012",
+  "name": "Omar",
+  "age": 29,
+  "segment": "Profissional PJ ou freelancer",
+  "income": 135000,
+  "behaviour": "Contrata advogado quando o valor é alto",
+  "behaviour_how": "Paga revisão só em compra de imóvel ou contrato grande.",
+  "objection": "O ChatGPT faz isso de graça",
+  "habit": "você já usou o ChatGPT para tirar uma dúvida"
+ },
+ {
+  "id": "P013",
+  "name": "Nora",
+  "age": 26,
+  "segment": "Família de renda média fechando serviço ou compra grande",
+  "income": 168000,
+  "behaviour": "Pergunta ao ChatGPT primeiro",
+  "behaviour_how": "Já cola texto em chatbot grátis para tirar dúvida.",
+  "objection": "Vou assinar esse contrato uma vez só, pagar R$ 15 a R$ 50 não compensa",
+  "habit": "você pesquisa no Google antes de decidir qualquer compra grande"
+ },
+ {
+  "id": "P014",
+  "name": "Grace",
+  "age": 32,
+  "segment": "Família de renda média fechando serviço ou compra grande",
+  "income": 114000,
+  "behaviour": "Pergunta ao ChatGPT primeiro",
+  "behaviour_how": "Já cola texto em chatbot grátis para tirar dúvida.",
+  "objection": "A imobiliária não vai mudar o contrato mesmo que eu aponte a cláusula",
+  "habit": "você pesquisa no Google antes de decidir qualquer compra grande"
+ },
+ {
+  "id": "P015",
+  "name": "Caleb",
+  "age": 40,
+  "segment": "Profissional PJ ou freelancer",
+  "income": 121000,
+  "behaviour": "Contrata advogado quando o valor é alto",
+  "behaviour_how": "Paga revisão só em compra de imóvel ou contrato grande.",
+  "objection": "Vou assinar esse contrato uma vez só, pagar R$ 15 a R$ 50 não compensa",
+  "habit": "você já usou o ChatGPT para tirar uma dúvida"
+ },
+ {
+  "id": "P016",
+  "name": "Olivia",
+  "age": 52,
+  "segment": "Locatário ou comprador de primeira viagem",
+  "income": 52000,
+  "behaviour": "Assina sem ler",
+  "behaviour_how": "Aceita o que a imobiliária ou a empresa manda, confiando.",
+  "objection": "Não substitui advogado, então para que pagar?",
+  "habit": "você recebe o contrato em PDF por WhatsApp ou e-mail um ou dois dias antes de assinar"
+ },
+ {
+  "id": "P017",
+  "name": "Ruby",
+  "age": 27,
+  "segment": "Locatário ou comprador de primeira viagem",
+  "income": 40000,
+  "behaviour": "Desconfiado de enviar documento",
+  "behaviour_how": "Receia mandar contrato com CPF e endereço a um site novo.",
+  "objection": "Vou assinar esse contrato uma vez só, pagar R$ 15 a R$ 50 não compensa",
+  "habit": "você pesquisa no Google antes de decidir qualquer compra grande"
+ },
+ {
+  "id": "P018",
+  "name": "Ines",
+  "age": 52,
+  "segment": "Locatário ou comprador de primeira viagem",
+  "income": 26000,
+  "behaviour": "Pede ajuda a conhecido",
+  "behaviour_how": "Mostra o contrato a um parente, amigo ou contador.",
+  "objection": "Como sei que a IA não deixou passar uma cláusula importante?",
+  "habit": "você já usou o ChatGPT para tirar uma dúvida"
+ },
+ {
+  "id": "P019",
+  "name": "Lena",
+  "age": 46,
+  "segment": "Profissional PJ ou freelancer",
+  "income": 54000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Só paga se não houver alternativa grátis.",
+  "objection": "Como sei que a IA não deixou passar uma cláusula importante?",
+  "habit": "você já usou o ChatGPT para tirar uma dúvida"
+ },
+ {
+  "id": "P020",
+  "name": "Kofi",
+  "age": 50,
+  "segment": "Família de renda média fechando serviço ou compra grande",
+  "income": 105000,
+  "behaviour": "Assina sem ler",
+  "behaviour_how": "Aceita o que a imobiliária ou a empresa manda, confiando.",
+  "objection": "Não confio em mandar meu contrato com CPF e endereço para um site que não conheço",
+  "habit": "você pesquisa no Google antes de decidir qualquer compra grande"
+ }
+]
