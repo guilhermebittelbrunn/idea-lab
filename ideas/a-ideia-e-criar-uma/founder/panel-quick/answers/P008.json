@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu teria que mandar meu contrato, com CPF e endereço, para um site que eu nunca ouvi falar. E mesmo que ele aponte a cláusula, a imobiliária não vai mudar nada, então pagar não resolve meu problema.",
+  "objection": "Não sei o que fazem com o PDF do meu contrato depois que eu envio, e de nada adianta saber da cláusula se a outra parte não negocia.",
+  "would_change_my_mind": "Ver escrito que o documento é apagado logo depois e não é guardado nem usado por terceiros, e ver um exemplo de relatório real antes de pagar.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 60
+}
