@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu mostraria o contrato pra um parente ou amigo, que é de graça. E mesmo se achasse uma cláusula ruim, a imobiliária não vai mudar o contrato. Talvez eu testasse a parte grátis, mas pagar eu não pagaria.",
+  "objection": "De que adianta o relatório apontar a cláusula se a imobiliária não vai mudar nada? E um contrato de aluguel passa de 5 páginas, então o grátis não serviria e eu teria que pagar por algo que não sei se acerta.",
+  "would_change_my_mind": "Ver que o relatório traz argumentos e frases prontas que fazem a outra parte ceder, ou um caso real de alguém que conseguiu mudar uma cláusula com ele.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

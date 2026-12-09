@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu pago hoje e a mensagem só chega daqui a anos, num site que pode nem existir nessa época. Pra quem deixa tudo pra última hora, isso não resolve o meu problema, que é algo rápido. E com R$ 29 a R$ 69 eu teria que confiar numa coisa que eu não consigo testar antes.",
+  "objection": "E se o site fechar antes da data? Eu pago hoje e a entrega é daqui a anos, e não tem como eu ver que o conteúdo vai continuar guardado.",
+  "would_change_my_mind": "Uma prova de que o conteúdo fica guardado e chega na data mesmo se a empresa mudar, com um prazo de devolução do dinheiro se não chegar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}
