@@ -1,0 +1,7 @@
+# Orçamento por Link, cobrado por orçamento aceito (variante)
+
+- What it is: web app responsivo em que o prestador autônomo monta o orçamento no celular, manda um link pelo WhatsApp, o cliente aceita na página (nome, data e hora) e o recibo com Pix copia e cola estático e PDF sai do orçamento aceito.
+- Who it is for: prestadores autônomos e MEIs que atendem pessoa física em casa (eletricista, pintor, técnico, marceneiro, limpeza especializada, fotógrafo). Quem usa é quem paga; o cliente final só abre o link.
+- What it sells, at what price: sem mensalidade e sem limite de orçamentos. Criar, enviar e acompanhar orçamento é grátis. O prestador paga R$ 2,90 só quando o cliente aceita um orçamento (cobrado por Pix ou cartão via Stripe, em lote mensal, e o lembrete e o recibo vêm incluídos no aceite). Sem renovação automática.
+- Where and how: Brasil, português, online. Cadastro mínimo (nome, chave Pix, logo opcional); o primeiro orçamento sai em poucos minutos; lembrete para o prestador voltar a falar com quem não respondeu.
+- Budget and constraints: MVP sobre o core, até 3 semanas, mais cobrança por uso (Stripe, medido por aceite). Fora do MVP: nota fiscal, ordem de serviço, agenda, financeiro, equipe, cobrança integrada a banco, app nativo. Concorrentes: Fechou (grátis 30 por mês, Pro R$ 39,90), Fazer Orçamento (R$ 39), Meu Ajudante (R$ 34,90), Orçafy (R$ 39,90), Orçamento Perfeito (a partir de R$ 29,99).

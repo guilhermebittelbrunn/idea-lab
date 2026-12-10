@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Sou iniciante, tenho poucos alunos e já resolvo no WhatsApp com Pix. Não vou passar nome de aluno e dados dos pais para um app que não conheço, e cadastrar todo mundo dá trabalho.",
+  "objection": "Não conheço a empresa e teria que colocar os dados dos meus alunos lá. Cadastrar todos os alunos e pacotes dá trabalho para o que eu ganho.",
+  "would_change_my_mind": "Um professor que eu conheço usando e me dizendo que é seguro, mais um jeito de começar sem cadastrar dados pessoais (só apelido do aluno).",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

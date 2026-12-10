@@ -142,8 +142,10 @@ até 3, e o Tamanho do MVP sai da conta da [`core-stack.md`](.claude/core-stack.
 - Potencial de receita
 - Operação enxuta
 
-Antes de reprovar, a etapa testa variantes (outro comprador, mercado, cobrança ou produto em volta) e grava
-o `variants.md`. Uma variante que passa vira `pivot`. Todo `kill` e `pivot` grava um `lesson.md`, que o
+Antes de reprovar, a etapa testa variantes (outro comprador, mercado, cobrança ou produto em volta, e uma que
+combina os dois melhores) e grava o `variants.md`. Uma variante que passa vira `pivot`. Uma ideia que reprova na
+Triagem com nota de 21 a 24 pode ser lapidada: a etapa procura evidência e versões que subam os dois critérios
+mais baixos, grava o `refine.md` e tria de novo. Todo `kill` e `pivot` grava um `lesson.md`, que o
 `/idea` e a aba Descobertas leem, e a Graduação grava o `outcome.md`. Nenhuma etapa grava fora da pasta da ideia.
 
 Toda ideia é avaliada para os mercados-alvo, não só para o Brasil: pt, en e es por padrão. Concorrência, preço,
@@ -162,8 +164,16 @@ SEO e marca saem por mercado, e a receita é contada em dólar, com reais ao lad
 </td></tr>
 </table>
 
-Cada arquivo de etapa começa com um frontmatter com o veredito (`continue`, `kill` ou `graduate`). Um
-`kill` em qualquer etapa encerra a ideia.
+Cada arquivo de etapa começa com um frontmatter com o veredito (`continue`, `pivot`, `kill` ou `graduate`). Um
+`kill` em qualquer etapa encerra a ideia. No board, o resultado aparece em palavras:
+
+| Frontmatter | No board |
+| --- | --- |
+| `continue` | Aprovada |
+| `pivot` | Aprovada com ajuste (segue uma versão alternativa) |
+| `kill` | Reprovada |
+| `graduate` | Aprovada para virar produto |
+| FUND, FUND IF, PASS (conselho) | investiria, investiria com condições, não investiria |
 
 ## 🗂️ Estrutura
 
@@ -171,7 +181,7 @@ Cada arquivo de etapa começa com um frontmatter com o veredito (`continue`, `ki
 idea-lab/
 ├─ .kanban/board.yml          colunas, comandos e gates do board
 ├─ .claude/
-│  ├─ commands/               /idea /triage /market /monetize /seo /brand /screens /decide /graduate
+│  ├─ commands/               /idea /triage /refine /market /monetize /seo /brand /screens /decide /graduate
 │  ├─ idea-policy.md          scorecard, gates, veredito, variantes, área regulada
 │  ├─ core-stack.md           o que o core entrega; base do Tamanho do MVP
 │  ├─ rules/                  board-mode, commits, comentários, escrita

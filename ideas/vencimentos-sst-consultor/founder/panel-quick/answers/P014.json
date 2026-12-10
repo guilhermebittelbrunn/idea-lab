@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu ganho pouco e já tenho minha planilha funcionando de graça. Pagar R$ 79 por mês para fazer o que a planilha faz, e meu cliente não paga nada a mais por isso, não fecha a conta.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso, então o custo sai do meu bolso e a planilha já resolve.",
+  "would_change_my_mind": "Um plano grátis de verdade para poucos clientes, ou um teste bem mais longo que 14 dias.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}

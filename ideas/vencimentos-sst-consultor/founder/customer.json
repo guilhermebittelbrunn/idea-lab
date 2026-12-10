@@ -1,0 +1,33 @@
+{
+  "business": "Painel de vencimentos de NR e ASO para consultor de SST (web app, assinatura mensal)",
+  "target": "Técnico de segurança do trabalho autônomo ou dono de consultoria de SST com até 5 pessoas, que atende de 5 a 50 empresas pequenas no Brasil",
+  "where": "Brasil, online",
+  "age": [25, 58],
+  "segments": [
+    {"name": "Técnico autônomo", "share": 0.50, "income": [3500, 9000]},
+    {"name": "Consultoria pequena (2 a 5 pessoas)", "share": 0.35, "income": [8000, 22000]},
+    {"name": "Engenheiro de segurança com carteira de clientes", "share": 0.15, "income": [9000, 25000]}
+  ],
+  "behaviours": [
+    {"name": "Planilha raiz", "share": 0.25, "how": "Tem uma planilha por cliente, montada por ele, e confia nela."},
+    {"name": "Já usa sistema grande", "share": 0.15, "how": "Usa o sistema de uma clínica parceira ou um SOC/RSData pago pelo cliente."},
+    {"name": "Caçador de gratuito", "share": 0.20, "how": "Só testa ferramenta grátis ou com teste longo; paga só depois de ver valor."},
+    {"name": "Cuidadoso com dados", "share": 0.10, "how": "Teme subir dado de funcionário e ASO em ferramenta de terceiro."},
+    {"name": "Cresce a carteira", "share": 0.15, "how": "Está pegando clientes novos por causa da NR-1 e sente a planilha estourar."},
+    {"name": "Recomendado por colega", "share": 0.15, "how": "Só adota o que colega de grupo de WhatsApp ou LinkedIn recomenda."}
+  ],
+  "objections": [
+    "Minha planilha resolve e é de graça",
+    "Vou ter que digitar tudo de novo para cada cliente",
+    "Não quero subir dado de ASO de funcionário em ferramenta nova",
+    "O sistema que o cliente ou a clínica já usa faz isso",
+    "Meu cliente não vai pagar nada a mais por isso",
+    "Não sei se esse produto vai existir daqui a um ano"
+  ],
+  "habits": [
+    "você visita de três a cinco clientes por semana e confere as validades no fim da semana",
+    "você recebe os certificados em PDF por WhatsApp e e-mail dos clientes",
+    "você participa de grupos de segurança do trabalho no WhatsApp e no LinkedIn",
+    "você já perdeu um prazo de reciclagem de NR-35 de um funcionário de um cliente"
+  ]
+}

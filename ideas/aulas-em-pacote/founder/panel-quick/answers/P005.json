@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu ainda tenho poucos alunos e já controlo no caderno de graça, então não vou pagar R$ 19,90. Até daria uma olhada no plano grátis por causa da mensagem de renovação, que me tira o constrangimento de cobrar, mas pagar não.",
+  "objection": "Já controlo no caderno ou planilha de graça e funciona, e com R$ 4 mil por ano eu não assino mais uma mensalidade se o grátis ou o caderno resolve.",
+  "would_change_my_mind": "Passar de 5 alunos ativos e ter dificuldade real de cobrar a renovação, ou um plano mais barato, uns R$ 9 por mês.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}
