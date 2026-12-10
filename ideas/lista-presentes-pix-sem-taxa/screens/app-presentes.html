@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Painel do Cotamor: a lista de presentes do casal, com cotas e valores.">
+<meta name="capture" content="1440x1600">
+<title>Presentes, Cotamor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: solstice (by request) · light: long-light
+ * paper: oklch(94% 0.03 80) · accent: oklch(54% 0.20 24) · display: Yeseva One · body: Archivo
+ * nav: top bar, five destinations · signature: the gift ledger, each row with its cotas counted on a hairline and the money already promised · states: lista, carregando, vazia, editando, excluir bloqueado, erro
+ * axes: light/high-contrast-serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, a CRUD table, so the totals line reads as the couple's own sum and the cotas get the hairline */
+.bar { border-bottom: var(--rule-bar) solid var(--color-ink); }
+.bar .in { max-width: 1280px; margin-inline: auto; padding: 0 var(--space-xl); display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; }
+.mark { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); text-decoration: none; }
+.nav { display: flex; gap: var(--space-lg); flex: 1; }
+.nav a { font: 500 0.9375rem/1 var(--font-body); color: var(--color-ink-2); text-decoration: none; padding-block: var(--space-md); border-bottom: var(--rule-bar) solid transparent; display: inline-flex; gap: var(--space-xs); align-items: center; }
+.nav a:hover { color: var(--color-ink); border-bottom-color: var(--color-gold); }
+.nav a[aria-current="page"] { color: var(--color-ink); border-bottom-color: var(--color-ink); }
+.nav a:focus-visible, .who a:focus-visible, td a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.count { font: 600 0.75rem/1 var(--font-outlier); background: var(--color-ink); color: var(--color-paper); padding: var(--space-2xs) var(--space-xs); border-radius: var(--radius-pill); font-variant-numeric: tabular-nums; }
+.who { display: flex; gap: var(--space-lg); align-items: center; font-size: 0.9375rem; color: var(--color-ink-2); }
+.who a { color: var(--color-ink); }
+.page { max-width: 1280px; margin-inline: auto; padding: var(--space-xl); }
+.head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-lg); }
+.head h1 { font-size: 2rem; }
+.btn { display: inline-flex; justify-content: center; align-items: center; min-height: 40px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font: 600 0.9375rem/1 var(--font-outlier); text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.credits { margin-top: var(--space-2xl); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); font: 600 0.8125rem/1.4 var(--font-outlier); color: var(--color-muted); }
+.credits a { color: var(--color-ink-2); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
+.btn--ghost { background: none; color: var(--color-ink); border: var(--rule-hair) solid var(--color-ink); }
+.btn--ghost:hover { background: var(--color-paper-3); }
+.sum { display: flex; gap: var(--space-2xl); margin-top: var(--space-lg); padding-block: var(--space-md); border-block: var(--rule-hair) solid var(--color-rule); }
+.sum div { display: grid; gap: var(--space-2xs); }
+.sum dt { font: 600 0.8125rem/1.2 var(--font-outlier); color: var(--color-muted); }
+.sum dd { margin: 0; font-family: var(--font-display); font-size: 1.75rem; line-height: 1; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+table { width: 100%; border-collapse: collapse; margin-top: var(--space-lg); }
+th { text-align: left; font: 500 0.8125rem/1.2 var(--font-body); color: var(--color-muted); padding: var(--space-xs) var(--space-sm); border-bottom: var(--rule-bar) solid var(--color-ink); }
+th.r, td.r { text-align: right; }
+td { padding: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; color: var(--color-ink-2); font-variant-numeric: tabular-nums; }
+tbody tr { transition: background-color var(--dur-micro) var(--ease-out); }
+tbody tr:hover { background: var(--color-paper-2); }
+.g { display: flex; align-items: center; gap: var(--space-md); }
+.thumb { width: 56px; height: 56px; flex: none; }
+.thumb img { outline: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 10%, transparent); outline-offset: -1px; }
+.g b { font-family: var(--font-display); font-weight: 400; font-size: 1.125rem; color: var(--color-ink); display: block; }
+.g small { font-size: 0.8125rem; color: var(--color-muted); }
+.cotas { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: var(--space-2xs); width: 140px; margin-top: var(--space-2xs); }
+.cotas i { height: 4px; background: var(--color-rule); }
+.cotas i.on { background: var(--color-ink); }
+.cotas i.wait { background: var(--color-gold); }
+.ct { font-size: 0.875rem; color: var(--color-ink); }
+.tag { font: 600 0.8125rem/1 var(--font-outlier); color: var(--color-ink); }
+td a { color: var(--color-ink); font-weight: 500; }
+.legend { display: flex; gap: var(--space-lg); margin-top: var(--space-sm); font-size: 0.8125rem; color: var(--color-muted); }
+.legend span { display: inline-flex; align-items: center; gap: var(--space-xs); }
+.legend i { width: 16px; height: 4px; background: var(--color-ink); display: inline-block; }
+.legend i.wait { background: var(--color-gold); }
+.legend i.free { background: var(--color-rule); }
+.states { margin-top: var(--space-3xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-lg); }
+.states > h2 { font-size: 1.375rem; }
+.sgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-lg); }
+.state.wide { grid-column: span 2; }
+.state h3 { font: 600 0.875rem/1.3 var(--font-outlier); color: var(--color-muted); margin-bottom: var(--space-sm); }
+.panel { border: var(--rule-hair) solid var(--color-ink); background: var(--color-paper-2); padding: var(--space-md); }
+.panel strong { display: block; font-weight: 500; color: var(--color-ink); margin-bottom: var(--space-2xs); }
+.panel p { color: var(--color-ink-2); font-size: 0.9375rem; }
+.panel .btn { margin-top: var(--space-md); }
+.panel.error { border-color: var(--color-error); }
+.panel.error strong { color: var(--color-error); }
+.fields { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-md); }
+.fields .span { grid-column: 1 / -1; }
+label { display: block; font: 500 0.875rem/1.3 var(--font-body); color: var(--color-ink); margin-bottom: var(--space-xs); }
+.input { display: block; width: 100%; min-height: 40px; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-ink); background: var(--color-paper); color: var(--color-ink); border-radius: 0; font-variant-numeric: tabular-nums; }
+.input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.hint { margin-top: var(--space-2xs); font-size: 0.8125rem; color: var(--color-muted); }
+.row { display: flex; gap: var(--space-sm); margin-top: var(--space-md); }
+.row .btn { margin-top: 0; }
+.sk { display: grid; gap: var(--space-sm); }
+.sk div { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--space-md); align-items: center; }
+.sk i { display: block; height: 12px; background: var(--color-paper-3); }
+.sk i.ph { height: 56px; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="in">
+    <a class="mark" href="#painel">Cotamor</a>
+    <nav class="nav" aria-label="Painel">
+      <a href="#site">Meu site</a>
+      <a href="#presentes" aria-current="page">Presentes</a>
+      <a href="#recebidos">Recebidos <span class="count">3</span></a>
+      <a href="#presencas">Presenças</a>
+    </nav>
+    <div class="who"><span>Lívia e Rafael</span><a href="#conta">Conta</a></div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="head">
+    <h1>Presentes</h1>
+    <a class="btn btn--primary" href="#novo">Adicionar presente</a>
+  </div>
+
+  <dl class="sum">
+    <div><dt>Na lista</dt><dd>R$ 3.260</dd></div>
+    <div><dt>Já recebido</dt><dd>R$ 1.270</dd></div>
+    <div><dt>Esperando conferência</dt><dd>R$ 400</dd></div>
+    <div><dt>Cotas livres</dt><dd>16 de 36</dd></div>
+  </dl>
+
+  <table>
+    <thead>
+      <tr><th scope="col">Presente</th><th scope="col" class="r">Valor da cota</th><th scope="col">Cotas</th><th scope="col" class="r">Recebido</th><th scope="col"><span class="visually-hidden">Ações</span></th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><div class="g"><div class="thumb" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Close-up_of_red_wine_being_poured_into_a_glass_with_a_blurred_outdoor_backdrop.jpg/960px-Close-up_of_red_wine_being_poured_into_a_glass_with_a_blurred_outdoor_backdrop.jpg" width="960" height="1443" alt=""></div><div><b>Jantar da lua de mel</b></div></div></td>
+        <td class="r">R$ 150,00</td>
+        <td><span class="ct">3 de 4 dadas</span><div class="cotas" style="--n:4"><i class="on"></i><i class="on"></i><i class="wait"></i><i></i></div></td>
+        <td class="r">R$ 300,00</td>
+        <td class="r"><a href="#editar">Editar</a></td>
+      </tr>
+      <tr>
+        <td><div class="g"><div class="thumb" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg/960px-Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg" width="960" height="723" alt=""></div><div><b>Café da manhã na pousada</b><small>Completo</small></div></div></td>
+        <td class="r">R$ 60,00</td>
+        <td><span class="ct">6 de 6 dadas</span><div class="cotas" style="--n:6"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></td>
+        <td class="r">R$ 360,00</td>
+        <td class="r"><a href="#editar">Editar</a></td>
+      </tr>
+      <tr>
+        <td><div class="g"><div class="thumb" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Tram_in_K%C3%A4rntner_Ring%2C_at_twilight_%28Vienna%2C_Austria%29.jpg/960px-Tram_in_K%C3%A4rntner_Ring%2C_at_twilight_%28Vienna%2C_Austria%29.jpg" width="960" height="1456" alt=""></div><div><b>Passeio de bonde ao entardecer</b></div></div></td>
+        <td class="r">R$ 80,00</td>
+        <td><span class="ct">2 de 5 dadas</span><div class="cotas" style="--n:5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></td>
+        <td class="r">R$ 160,00</td>
+        <td class="r"><a href="#editar">Editar</a></td>
+      </tr>
+      <tr>
+        <td><div class="g"><div class="thumb" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Two_fried_eggs.jpg/960px-Two_fried_eggs.jpg" width="960" height="736" alt=""></div><div><b>Jogo de panelas de ferro</b></div></div></td>
+        <td class="r">R$ 100,00</td>
+        <td><span class="ct">5 de 8 dadas</span><div class="cotas" style="--n:8"><i class="on"></i><i class="on"></i><i class="on"></i><i class="wait"></i><i class="wait"></i><i></i><i></i><i></i></div></td>
+        <td class="r">R$ 300,00</td>
+        <td class="r"><a href="#editar">Editar</a></td>
+      </tr>
+      <tr>
+        <td><div class="g"><div class="thumb" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Florist_working_on_a_bouquet_of_flowers.jpg/960px-Florist_working_on_a_bouquet_of_flowers.jpg" width="960" height="640" alt=""></div><div><b>Flores da cerimônia</b></div></div></td>
+        <td class="r">R$ 50,00</td>
+        <td><span class="ct">4 de 10 dadas</span><div class="cotas" style="--n:10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="wait"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></td>
+        <td class="r">R$ 150,00</td>
+        <td class="r"><a href="#editar">Editar</a></td>
+      </tr>
+      <tr>
+        <td><div class="g"><div class="thumb" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg/960px-Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg" width="960" height="650" alt=""></div><div><b>Uma noite na cidade antiga</b></div></div></td>
+        <td class="r">R$ 200,00</td>
+        <td><span class="ct">0 de 3 dadas</span><div class="cotas" style="--n:3"><i></i><i></i><i></i></div></td>
+        <td class="r">R$ 0,00</td>
+        <td class="r"><a href="#editar">Editar</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="legend"><span><i></i>recebida</span><span><i class="wait"></i>esperando conferência</span><span><i class="free"></i>livre</span></p>
+
+  <section class="states" aria-labelledby="states-title">
+    <h2 id="states-title">Outros estados desta tela</h2>
+    <div class="sgrid">
+      <div class="state wide" id="novo">
+        <h3>Novo presente</h3>
+        <form class="panel" action="#salvar" method="post">
+          <div class="fields">
+            <div><label for="g-nome">Nome do presente</label><input id="g-nome" class="input" value="Aula de dança para os noivos"></div>
+            <div><label for="g-valor">Valor da cota</label><input id="g-valor" class="input" value="R$ 120,00"><p class="hint">Mínimo R$ 10,00.</p></div>
+            <div><label for="g-cotas">Número de cotas</label><input id="g-cotas" class="input" value="4"><p class="hint">Total: R$ 480,00.</p></div>
+          </div>
+          <div class="row"><button class="btn btn--ghost" type="submit">Salvar presente</button><button class="btn btn--ghost" type="button">Enviar foto</button></div>
+        </form>
+      </div>
+      <div class="state">
+        <h3>Lista vazia</h3>
+        <div class="panel">
+          <strong>Nenhum presente ainda.</strong>
+          <p>Comece com três: um grande, como a viagem, um médio e um que caiba em qualquer bolso.</p>
+          <a class="btn btn--ghost" href="#novo">Adicionar o primeiro</a>
+        </div>
+      </div>
+      <div class="state">
+        <h3>Carregando</h3>
+        <div class="panel sk" aria-busy="true" aria-label="Carregando presentes…">
+          <div><i class="ph"></i><i></i></div>
+          <div><i class="ph"></i><i></i></div>
+        </div>
+      </div>
+      <div class="state">
+        <h3>Excluir presente com cotas dadas</h3>
+        <div class="panel">
+          <strong>O Jantar da lua de mel já tem 3 cotas dadas.</strong>
+          <p>Para não perder quem deu, ele sai do site mas continua em Recebidos.</p>
+          <div class="row"><button class="btn btn--ghost" type="button">Tirar do site</button><button class="btn btn--ghost" type="button">Cancelar</button></div>
+        </div>
+      </div>
+      <div class="state">
+        <h3>Erro</h3>
+        <div class="panel error" role="alert">
+          <strong>Não conseguimos carregar a lista.</strong>
+          <p>Nada foi perdido. Tente de novo.</p>
+          <button class="btn btn--ghost" type="button">Tentar de novo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="credits">Fotos de exemplo: <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_red_wine_being_poured_into_a_glass_with_a_blurred_outdoor_backdrop.jpg">Bhullargraphic</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg">Andy Li</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Tram_in_K%C3%A4rntner_Ring,_at_twilight_(Vienna,_Austria).jpg">Jules Verne Times Two</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Two_fried_eggs.jpg">Balise42</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Florist_working_on_a_bouquet_of_flowers.jpg">direct2Florist</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg">Pudelek</a> (CC BY-SA 4.0), via Wikimedia Commons.</p>
+</main>
+</body>
+</html>

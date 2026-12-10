@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Painel do Cotamor no celular: os Pix que os convidados avisaram, para o casal conferir no banco.">
+<meta name="capture" content="390x2520">
+<title>Recebidos, Cotamor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: solstice (by request) · light: long-light
+ * paper: oklch(94% 0.03 80) · accent: oklch(54% 0.20 24) · display: Yeseva One · body: Archivo
+ * nav: compact top bar with a menu, used beside the bank app · signature: the conference queue, each Pix with amount, name and identifier set to match the bank statement line · states: para conferir, carregando, vazio, não recebido com desfazer, erro, para agradecer
+ * axes: light/high-contrast-serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E5 S5 R4 V4 · weakest: R, the manual check is the product's weak spot, so every row carries exactly what the statement shows and two big answers */
+.bar { border-bottom: var(--rule-bar) solid var(--color-ink); }
+.bar .in { padding: 0 var(--space-md); display: flex; align-items: center; justify-content: space-between; min-height: 56px; }
+.mark { font-family: var(--font-display); font-size: 1.375rem; color: var(--color-ink); text-decoration: none; }
+.menu { min-height: 44px; display: inline-flex; align-items: center; font: 600 0.9375rem/1 var(--font-outlier); color: var(--color-ink); background: none; border: 0; cursor: pointer; padding: 0; }
+.mark:focus-visible, .menu:focus-visible, .tabs a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.page { max-width: 430px; margin-inline: auto; padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+h1 { font-size: 2rem; }
+.lead { margin-top: var(--space-xs); color: var(--color-ink-2); font-size: 0.9375rem; }
+.total { margin-top: var(--space-lg); display: flex; justify-content: space-between; align-items: baseline; padding-block: var(--space-sm); border-block: var(--rule-hair) solid var(--color-rule); }
+.total span { font-size: 0.9375rem; color: var(--color-ink-2); }
+.total b { font-family: var(--font-display); font-weight: 400; font-size: 1.75rem; line-height: 1; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.tabs { display: flex; gap: var(--space-lg); margin-top: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.tabs a { min-height: 44px; display: inline-flex; align-items: center; gap: var(--space-2xs); font: 500 0.9375rem/1 var(--font-body); color: var(--color-ink-2); text-decoration: none; border-bottom: var(--rule-bar) solid transparent; margin-bottom: -1px; font-variant-numeric: tabular-nums; }
+.tabs a:hover { color: var(--color-ink); border-bottom-color: var(--color-gold); }
+.tabs a[aria-current="page"] { color: var(--color-ink); border-bottom-color: var(--color-ink); }
+.queue { list-style: none; margin: 0; padding: 0; }
+.pix { padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.pix .top { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); }
+.pix .who { font-weight: 500; color: var(--color-ink); font-size: 1.0625rem; }
+.pix .val { font-family: var(--font-display); font-size: 1.625rem; line-height: 1; color: var(--color-ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pix dl { margin: var(--space-sm) 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-3xs) var(--space-md); font-size: 0.9375rem; }
+.pix dt { font: 600 0.8125rem/1.6 var(--font-outlier); color: var(--color-muted); }
+.pix dd { margin: 0; color: var(--color-ink-2); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.pix .id { font-weight: 500; color: var(--color-ink); letter-spacing: 0.02em; }
+.pix blockquote { margin: var(--space-sm) 0 0; padding-left: var(--space-sm); border-left: var(--rule-bar) solid var(--color-gold); color: var(--color-ink-2); font-size: 0.9375rem; }
+.pix .do { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--space-sm); margin-top: var(--space-md); }
+.btn { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-pill); font: 600 0.9375rem/1 var(--font-outlier); text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn--ink { background: var(--color-ink); color: var(--color-paper); }
+.btn--ink:hover { background: var(--color-ink-2); }
+.btn--ghost { background: none; color: var(--color-ink); border: var(--rule-hair) solid var(--color-ink); }
+.btn--ghost:hover { background: var(--color-paper-3); }
+.tip { margin-top: var(--space-lg); padding: var(--space-md); background: var(--color-paper-2); border-left: var(--rule-bar) solid var(--color-gold); font-size: 0.9375rem; color: var(--color-ink-2); }
+.thanks { margin-top: var(--space-2xl); }
+.thanks h2 { font-size: 1.375rem; }
+.thanks p.lead { margin-top: var(--space-2xs); }
+.thanks ul { list-style: none; margin: var(--space-md) 0 0; padding: 0; }
+.thanks li { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); padding-block: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
+.thanks li span { color: var(--color-ink-2); font-size: 0.9375rem; }
+.thanks li b { display: block; font-weight: 500; color: var(--color-ink); }
+.thanks .btn { min-height: 40px; font-size: 0.875rem; white-space: nowrap; }
+.states { margin-top: var(--space-3xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-lg); }
+.states > h2 { font-size: 1.25rem; }
+.state { margin-top: var(--space-xl); }
+.state h3 { font: 600 0.875rem/1.3 var(--font-outlier); color: var(--color-muted); margin-bottom: var(--space-sm); }
+.panel { border: var(--rule-hair) solid var(--color-ink); background: var(--color-paper-2); padding: var(--space-md); }
+.panel strong { display: block; font-weight: 500; color: var(--color-ink); margin-bottom: var(--space-2xs); }
+.panel p { color: var(--color-ink-2); font-size: 0.9375rem; }
+.panel .btn { margin-top: var(--space-md); }
+.panel.error { border-color: var(--color-error); }
+.panel.error strong { color: var(--color-error); }
+.toast { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); padding: var(--space-sm) var(--space-md); background: var(--color-ink); color: var(--color-paper); font-size: 0.9375rem; }
+.toast button { background: none; border: 0; color: var(--color-paper); font: 600 0.9375rem/1 var(--font-outlier); text-decoration: underline; text-decoration-color: var(--color-gold); text-underline-offset: 0.25em; min-height: 44px; cursor: pointer; }
+.toast button:focus-visible { outline: 2px solid var(--color-paper); outline-offset: 2px; }
+.sk { display: grid; gap: var(--space-sm); }
+.sk i { display: block; height: 12px; background: var(--color-paper-3); }
+.sk i.big { height: 28px; width: 60%; }
+.sk i.half { width: 45%; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="in">
+    <a class="mark" href="#painel">Cotamor</a>
+    <button class="menu" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main class="page">
+  <h1>Recebidos</h1>
+  <p class="lead">Abra o extrato do banco ao lado. Cada Pix traz o identificador abaixo na descrição.</p>
+
+  <div class="total"><span>3 Pix para conferir</span><b>R$ 400,00</b></div>
+
+  <nav class="tabs" aria-label="Filtrar">
+    <a href="#conferir" aria-current="page">Para conferir 3</a>
+    <a href="#recebidos">Recebidos 9</a>
+    <a href="#nao">Não chegaram 1</a>
+  </nav>
+
+  <ul class="queue">
+    <li class="pix">
+      <div class="top"><span class="who">Marcos e Júlia</span><span class="val">R$ 150,00</span></div>
+      <dl>
+        <dt>Presente</dt><dd>Jantar da lua de mel, 1 cota</dd>
+        <dt>Avisou</dt><dd>hoje, 14:02</dd>
+        <dt>Identificador</dt><dd class="id">CTMLIVIARAFAEL0041</dd>
+      </dl>
+      <blockquote>Brindem por nós no primeiro jantar!</blockquote>
+      <div class="do"><button class="btn btn--ink" type="button">Recebi</button><button class="btn btn--ghost" type="button">Não chegou</button></div>
+    </li>
+    <li class="pix">
+      <div class="top"><span class="who">Vó Neusa</span><span class="val">R$ 200,00</span></div>
+      <dl>
+        <dt>Presente</dt><dd>Jogo de panelas de ferro, 2 cotas</dd>
+        <dt>Avisou</dt><dd>hoje, 09:15</dd>
+        <dt>Identificador</dt><dd class="id">CTMLIVIARAFAEL0040</dd>
+      </dl>
+      <blockquote>Para fazer o feijão de domingo. Com amor, vó.</blockquote>
+      <div class="do"><button class="btn btn--ink" type="button">Recebi</button><button class="btn btn--ghost" type="button">Não chegou</button></div>
+    </li>
+    <li class="pix">
+      <div class="top"><span class="who">Diego Souza</span><span class="val">R$ 50,00</span></div>
+      <dl>
+        <dt>Presente</dt><dd>Flores da cerimônia, 1 cota</dd>
+        <dt>Avisou</dt><dd>ontem, 22:48</dd>
+        <dt>Identificador</dt><dd class="id">CTMLIVIARAFAEL0039</dd>
+      </dl>
+      <div class="do"><button class="btn btn--ink" type="button">Recebi</button><button class="btn btn--ghost" type="button">Não chegou</button></div>
+    </li>
+  </ul>
+
+  <p class="tip">Não achou no extrato? Alguns bancos mostram só o nome de quem pagou. Espere até o fim do dia antes de marcar que não chegou.</p>
+
+  <section class="thanks" aria-labelledby="h-thanks">
+    <h2 id="h-thanks">Para agradecer</h2>
+    <p class="lead">Recebidos que vocês ainda não marcaram como agradecidos.</p>
+    <ul>
+      <li><span><b>Tia Cida</b>Café da manhã, R$ 180,00</span><button class="btn btn--ghost" type="button">Agradeci</button></li>
+      <li><span><b>Beatriz Andrade</b>Jantar da lua de mel, R$ 300,00</span><button class="btn btn--ghost" type="button">Agradeci</button></li>
+      <li><span><b>Gustavo Lima</b>Passeio de bonde, R$ 160,00</span><button class="btn btn--ghost" type="button">Agradeci</button></li>
+    </ul>
+  </section>
+
+  <section class="states" aria-labelledby="states-title">
+    <h2 id="states-title">Outros estados desta tela</h2>
+
+    <div class="state">
+      <h3>Depois de marcar que não chegou</h3>
+      <div class="toast" role="status"><span>Cota de Diego Souza liberada.</span><button type="button">Desfazer</button></div>
+    </div>
+
+    <div class="state">
+      <h3>Nada para conferir</h3>
+      <div class="panel">
+        <strong>Nenhum Pix esperando vocês.</strong>
+        <p>Quando um convidado tocar em “Já fiz o Pix”, ele aparece aqui e no e-mail de vocês.</p>
+        <a class="btn btn--ghost" href="#site">Copiar link do site</a>
+      </div>
+    </div>
+
+    <div class="state">
+      <h3>Carregando</h3>
+      <div class="panel sk" aria-busy="true" aria-label="Carregando recebidos…"><i class="big"></i><i></i><i class="half"></i></div>
+    </div>
+
+    <div class="state">
+      <h3>Erro</h3>
+      <div class="panel error" role="alert">
+        <strong>Não conseguimos salvar “Recebi”.</strong>
+        <p>O Pix de Marcos e Júlia continua para conferir. Tente de novo.</p>
+        <button class="btn btn--ghost" type="button">Tentar de novo</button>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

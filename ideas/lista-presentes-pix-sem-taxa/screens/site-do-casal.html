@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Site do casamento de Lívia e Rafael, com a lista de presentes no Pix e a confirmação de presença.">
+<meta name="capture" content="390x3330">
+<title>Lívia e Rafael, 18 de abril de 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: guest screen (mobile), invitation then list · genre: editorial · theme: solstice (by request) · light: long-light
+ * paper: oklch(94% 0.03 80) · accent: oklch(54% 0.20 24) · display: Yeseva One · body: Archivo
+ * nav: the couple's names and three anchors · signature: the gift list read like a printed menu, each gift with its cotas counted on a hairline · states: lista, carregando, vazia, encerrado, erro
+ * axes: light/high-contrast-serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V5 · weakest: S, six photos in a column could read as a shop, so rows stay ruled like a menu and prices sit in Yeseva */
+:root { --text-names: 3.25rem; }
+.shell { max-width: 430px; margin-inline: auto; padding: 0 var(--space-md) var(--space-2xl); }
+.invite { padding-block: var(--space-2xl) var(--space-xl); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.invite h1 { font-size: var(--text-names); line-height: 0.95; max-width: 8ch; }
+.invite .when { margin-top: var(--space-lg); padding-top: var(--space-sm); border-top: var(--rule-hair) solid var(--color-gold); display: grid; gap: var(--space-2xs); }
+.invite .when p { color: var(--color-ink-2); }
+.invite .when strong { color: var(--color-ink); font-weight: 500; }
+.anchors { display: flex; gap: var(--space-lg); margin-top: var(--space-lg); }
+.anchors a { font: 600 0.9375rem/1 var(--font-outlier); color: var(--color-ink); min-height: 44px; display: inline-flex; align-items: center; text-decoration: underline; text-decoration-color: var(--color-gold); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.anchors a:hover { text-decoration-color: var(--color-accent); }
+.story { padding-block: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.story h2, .gifts h2 { font-size: 1.5rem; }
+.story p { margin-top: var(--space-sm); color: var(--color-ink-2); }
+.gifts { padding-top: var(--space-xl); }
+.gifts .lead { margin-top: var(--space-xs); color: var(--color-ink-2); font-size: 0.9375rem; }
+.list { list-style: none; margin: var(--space-lg) 0 0; padding: 0; }
+.item { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
+.item:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.item .photo { aspect-ratio: 1; }
+.item .photo img { outline: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 10%, transparent); outline-offset: -1px; }
+.item h3 { font-family: var(--font-display); font-size: 1.1875rem; line-height: 1.1; color: var(--color-ink); max-width: none; }
+.price { margin-top: var(--space-2xs); color: var(--color-ink-2); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.price b { font-family: var(--font-display); font-weight: 400; font-size: 1.0625rem; color: var(--color-ink); }
+.cotas { margin-top: var(--space-xs); display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: var(--space-2xs); }
+.cotas i { height: 4px; background: var(--color-rule); }
+.cotas i.on { background: var(--color-ink); }
+.meta { display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm); margin-top: var(--space-xs); }
+.small { font: 600 0.8125rem/1.35 var(--font-outlier); color: var(--color-muted); }
+.give { display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--space-md); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-pill); font: 600 0.875rem/1 var(--font-outlier); color: var(--color-ink); text-decoration: none; background: var(--color-paper-2); transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.give:hover { background: var(--color-gold-2); }
+.give:active, .btn:active { transform: translateY(1px); }
+.give:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.full .small { color: var(--color-ink); }
+.full h3, .full .price { opacity: 0.6; }
+.pix-note { margin-top: var(--space-lg); padding: var(--space-md); background: var(--color-paper-2); border-left: var(--rule-bar) solid var(--color-gold); color: var(--color-ink-2); font-size: 0.9375rem; }
+.rsvp { margin-top: var(--space-xl); padding: var(--space-xl) var(--space-lg); background: var(--color-ink); color: var(--color-paper); }
+.rsvp h2 { font-size: 1.625rem; color: var(--color-paper); }
+.rsvp p { margin-top: var(--space-xs); color: var(--color-paper-3); }
+.btn { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: var(--space-sm) var(--space-xl); border: 0; border-radius: var(--radius-pill); font: 600 1rem/1 var(--font-outlier); background: var(--color-accent); color: var(--color-accent-ink); text-decoration: none; margin-top: var(--space-lg); transition: background-color var(--dur-short) var(--ease-out); }
+.btn:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
+.btn:focus-visible { outline: 2px solid var(--color-paper); outline-offset: 3px; }
+.btn--ghost { background: none; color: var(--color-ink); border: var(--rule-bar) solid var(--color-ink); margin-top: var(--space-md); }
+.btn--ghost:hover { background: var(--color-paper-3); }
+.btn--ghost:focus-visible { outline-color: var(--color-focus); }
+.states { margin-top: var(--space-3xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-lg); }
+.states > h2 { font-size: 1.25rem; }
+.state { margin-top: var(--space-xl); }
+.state h3 { font: 600 0.875rem/1.3 var(--font-outlier); color: var(--color-muted); margin-bottom: var(--space-sm); }
+.panel { border: var(--rule-hair) solid var(--color-ink); background: var(--color-paper-2); padding: var(--space-md); }
+.panel strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; color: var(--color-ink); margin-bottom: var(--space-xs); }
+.panel p { color: var(--color-ink-2); }
+.panel.error { border-color: var(--color-error); }
+.panel.error strong { font-family: var(--font-body); font-weight: 500; font-size: 1rem; color: var(--color-error); }
+.sk { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-sm); }
+.sk .ph { aspect-ratio: 1; background: var(--color-paper-3); }
+.sk .ln { display: grid; gap: var(--space-xs); align-content: start; }
+.sk .ln i { display: block; height: 12px; background: var(--color-paper-3); }
+.sk .ln i:last-child { width: 50%; }
+.foot { margin-top: var(--space-2xl); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
+.foot p + p { margin-top: var(--space-xs); }
+.foot a { color: var(--color-ink-2); }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="invite">
+    <h1>Lívia e Rafael</h1>
+    <div class="when">
+      <p><strong>Sábado, 18 de abril de 2027, às 16h</strong></p>
+      <p>Sítio das Paineiras, Nova Lima (MG)</p>
+    </div>
+    <nav class="anchors" aria-label="Seções do site">
+      <a href="#historia">Nossa história</a>
+      <a href="#presentes">Presentes</a>
+      <a href="#presenca">Presença</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="story" id="historia" aria-labelledby="h-historia">
+      <h2 id="h-historia">Nossa história</h2>
+      <p>A gente se conheceu numa fila de show em 2019 e nunca mais parou de conversar. Agora queremos vocês junto na festa.</p>
+    </section>
+
+    <section class="gifts" id="presentes" aria-labelledby="h-presentes">
+      <h2 id="h-presentes">Lista de presentes</h2>
+      <p class="lead">Escolha um presente e quantas cotas quiser dar. O Pix vai direto para a nossa conta.</p>
+
+      <ul class="list">
+        <li class="item">
+          <div class="photo" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Close-up_of_red_wine_being_poured_into_a_glass_with_a_blurred_outdoor_backdrop.jpg/960px-Close-up_of_red_wine_being_poured_into_a_glass_with_a_blurred_outdoor_backdrop.jpg" width="960" height="1443" alt="Vinho tinto sendo servido na taça" loading="lazy"></div>
+          <div>
+            <h3>Jantar da lua de mel</h3>
+            <p class="price"><b>R$ 150</b> a cota</p>
+            <div class="cotas" style="--n:4" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+            <div class="meta"><span class="small">1 de 4 cotas livre</span><a class="give" href="#dar-jantar">Dar presente</a></div>
+          </div>
+        </li>
+        <li class="item full">
+          <div class="photo" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg/960px-Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg" width="960" height="723" alt="Croissant de amêndoas num prato sobre a mesa do café" loading="lazy"></div>
+          <div>
+            <h3>Café da manhã na pousada</h3>
+            <p class="price"><b>R$ 60</b> a cota</p>
+            <div class="cotas" style="--n:6" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+            <div class="meta"><span class="small">Completo, obrigado!</span></div>
+          </div>
+        </li>
+        <li class="item">
+          <div class="photo" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Tram_in_K%C3%A4rntner_Ring%2C_at_twilight_%28Vienna%2C_Austria%29.jpg/960px-Tram_in_K%C3%A4rntner_Ring%2C_at_twilight_%28Vienna%2C_Austria%29.jpg" width="960" height="1456" alt="Bonde chegando ao entardecer" loading="lazy"></div>
+          <div>
+            <h3>Passeio de bonde ao entardecer</h3>
+            <p class="price"><b>R$ 80</b> a cota</p>
+            <div class="cotas" style="--n:5" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+            <div class="meta"><span class="small">3 de 5 cotas livres</span><a class="give" href="#dar-bonde">Dar presente</a></div>
+          </div>
+        </li>
+        <li class="item">
+          <div class="photo" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Two_fried_eggs.jpg/960px-Two_fried_eggs.jpg" width="960" height="736" alt="Dois ovos fritos numa frigideira de ferro" loading="lazy"></div>
+          <div>
+            <h3>Jogo de panelas de ferro</h3>
+            <p class="price"><b>R$ 100</b> a cota</p>
+            <div class="cotas" style="--n:8" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+            <div class="meta"><span class="small">3 de 8 cotas livres</span><a class="give" href="#dar-panelas">Dar presente</a></div>
+          </div>
+        </li>
+        <li class="item">
+          <div class="photo" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Florist_working_on_a_bouquet_of_flowers.jpg/960px-Florist_working_on_a_bouquet_of_flowers.jpg" width="960" height="640" alt="Florista montando um buquê de lírios e orquídeas" loading="lazy" style="object-position: 40% 50%"></div>
+          <div>
+            <h3>Flores da cerimônia</h3>
+            <p class="price"><b>R$ 50</b> a cota</p>
+            <div class="cotas" style="--n:10" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="meta"><span class="small">6 de 10 cotas livres</span><a class="give" href="#dar-flores">Dar presente</a></div>
+          </div>
+        </li>
+        <li class="item">
+          <div class="photo" data-slot><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg/960px-Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg" width="960" height="650" alt="Rua antiga iluminada por lampiões à noite" loading="lazy"></div>
+          <div>
+            <h3>Uma noite na cidade antiga</h3>
+            <p class="price"><b>R$ 200</b> a cota</p>
+            <div class="cotas" style="--n:3" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="meta"><span class="small">3 de 3 cotas livres</span><a class="give" href="#dar-noite">Dar presente</a></div>
+          </div>
+        </li>
+      </ul>
+
+      <p class="pix-note">Cada presente é um Pix para a chave da Lívia, com o valor já preenchido. Sem taxa: chega inteiro.</p>
+    </section>
+
+    <section class="rsvp" id="presenca" aria-labelledby="h-presenca">
+      <h2 id="h-presenca">Você vem?</h2>
+      <p>Confirme até 18 de março para a gente fechar o buffet.</p>
+      <a class="btn" href="#rsvp">Confirmar presença</a>
+    </section>
+
+    <section class="states" aria-labelledby="states-title">
+      <h2 id="states-title">Outros estados desta tela</h2>
+
+      <div class="state">
+        <h3>Carregando a lista</h3>
+        <div aria-busy="true" aria-label="Carregando presentes…">
+          <div class="sk"><div class="ph"></div><div class="ln"><i></i><i></i></div></div>
+          <div class="sk"><div class="ph"></div><div class="ln"><i></i><i></i></div></div>
+        </div>
+      </div>
+
+      <div class="state">
+        <h3>Lista vazia</h3>
+        <div class="panel">
+          <strong>A lista ainda está sendo montada.</strong>
+          <p>Volte em alguns dias. Enquanto isso, já dá para confirmar presença.</p>
+          <a class="btn btn--ghost" href="#presenca">Confirmar presença</a>
+        </div>
+      </div>
+
+      <div class="state">
+        <h3>Site encerrado</h3>
+        <div class="panel">
+          <strong>Este site ficou no ar até 17 de julho de 2027.</strong>
+          <p>A Lívia e o Rafael já casaram. Para mandar um presente agora, fale direto com eles.</p>
+        </div>
+      </div>
+
+      <div class="state">
+        <h3>Erro</h3>
+        <div class="panel error" role="alert">
+          <strong>Não conseguimos carregar a lista.</strong>
+          <p>Confira a internet e tente de novo.</p>
+          <a class="btn btn--ghost" href="#presentes">Tentar de novo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="small">Feito com <a href="#cotamor">Cotamor</a>. Quer uma lista assim, sem taxa? Monte a sua.</p>
+    <p class="small">Fotos: <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_red_wine_being_poured_into_a_glass_with_a_blurred_outdoor_backdrop.jpg">Bhullargraphic</a>, <a href="https://commons.wikimedia.org/wiki/File:Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg">Andy Li</a>, <a href="https://commons.wikimedia.org/wiki/File:Tram_in_K%C3%A4rntner_Ring,_at_twilight_(Vienna,_Austria).jpg">Jules Verne Times Two</a>, <a href="https://commons.wikimedia.org/wiki/File:Two_fried_eggs.jpg">Balise42</a>, <a href="https://commons.wikimedia.org/wiki/File:Florist_working_on_a_bouquet_of_flowers.jpg">direct2Florist</a>, <a href="https://commons.wikimedia.org/wiki/File:Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg">Pudelek</a>, via Wikimedia Commons.</p>
+  </footer>
+</div>
+</body>
+</html>

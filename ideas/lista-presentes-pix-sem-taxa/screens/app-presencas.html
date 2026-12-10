@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Painel do Cotamor: as respostas de presença dos convidados.">
+<meta name="capture" content="1440x1340">
+<title>Presenças, Cotamor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: solstice (by request) · light: long-light
+ * paper: oklch(94% 0.03 80) · accent: oklch(54% 0.20 24) · display: Yeseva One · body: Archivo
+ * nav: top bar, five destinations · signature: the head count for the buffet, set big, over the reply table · states: lista, carregando, vazia, erro
+ * axes: light/high-contrast-serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, a reply table, so the one number the couple needs (people for the buffet) leads */
+.bar { border-bottom: var(--rule-bar) solid var(--color-ink); }
+.bar .in { max-width: 1280px; margin-inline: auto; padding: 0 var(--space-xl); display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; }
+.mark { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); text-decoration: none; }
+.nav { display: flex; gap: var(--space-lg); flex: 1; }
+.nav a { font: 500 0.9375rem/1 var(--font-body); color: var(--color-ink-2); text-decoration: none; padding-block: var(--space-md); border-bottom: var(--rule-bar) solid transparent; display: inline-flex; gap: var(--space-xs); align-items: center; }
+.nav a:hover { color: var(--color-ink); border-bottom-color: var(--color-gold); }
+.nav a[aria-current="page"] { color: var(--color-ink); border-bottom-color: var(--color-ink); }
+.nav a:focus-visible, .who a:focus-visible, .tabs a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.count { font: 600 0.75rem/1 var(--font-outlier); background: var(--color-ink); color: var(--color-paper); padding: var(--space-2xs) var(--space-xs); border-radius: var(--radius-pill); font-variant-numeric: tabular-nums; }
+.who { display: flex; gap: var(--space-lg); align-items: center; font-size: 0.9375rem; color: var(--color-ink-2); }
+.who a { color: var(--color-ink); }
+.page { max-width: 1280px; margin-inline: auto; padding: var(--space-xl); }
+.head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-lg); }
+.head h1 { font-size: 2rem; }
+.head p { margin-top: var(--space-2xs); color: var(--color-muted); }
+.btn { display: inline-flex; justify-content: center; align-items: center; min-height: 40px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font: 600 0.9375rem/1 var(--font-outlier); text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn--ink { background: var(--color-ink); color: var(--color-paper); }
+.btn--ink:hover { background: var(--color-ink-2); }
+.btn--ghost { background: none; color: var(--color-ink); border: var(--rule-hair) solid var(--color-ink); }
+.btn--ghost:hover { background: var(--color-paper-3); }
+.count-big { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-2xl); align-items: end; margin-top: var(--space-lg); padding-block: var(--space-lg); border-block: var(--rule-hair) solid var(--color-rule); }
+.count-big .n { font-family: var(--font-display); font-size: 4.5rem; line-height: 0.9; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.count-big .n small { display: block; margin-top: var(--space-xs); font: 400 1rem/1.3 var(--font-body); color: var(--color-ink-2); }
+.count-big dl { display: flex; gap: var(--space-2xl); margin: 0; }
+.count-big dl div { display: grid; gap: var(--space-2xs); }
+.count-big dt { font: 600 0.8125rem/1.2 var(--font-outlier); color: var(--color-muted); }
+.count-big dd { margin: 0; font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.tabs { display: flex; gap: var(--space-lg); margin-top: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.tabs a { min-height: 44px; display: inline-flex; align-items: center; font: 500 0.9375rem/1 var(--font-body); color: var(--color-ink-2); text-decoration: none; border-bottom: var(--rule-bar) solid transparent; margin-bottom: -1px; font-variant-numeric: tabular-nums; }
+.tabs a:hover { color: var(--color-ink); border-bottom-color: var(--color-gold); }
+.tabs a[aria-current="page"] { color: var(--color-ink); border-bottom-color: var(--color-ink); }
+table { width: 100%; border-collapse: collapse; margin-top: var(--space-sm); }
+th { text-align: left; font: 500 0.8125rem/1.2 var(--font-body); color: var(--color-muted); padding: var(--space-xs) var(--space-sm); border-bottom: var(--rule-bar) solid var(--color-ink); }
+td { padding: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); vertical-align: top; font-variant-numeric: tabular-nums; }
+td:first-child { color: var(--color-ink); font-weight: 500; }
+td.msg { max-width: 38ch; }
+th.r, td.r { text-align: right; }
+tbody tr { transition: background-color var(--dur-micro) var(--ease-out); }
+tbody tr:hover { background: var(--color-paper-2); }
+.no { color: var(--color-muted); }
+.more { display: flex; justify-content: space-between; align-items: center; margin-top: var(--space-md); color: var(--color-muted); font-size: 0.875rem; }
+.states { margin-top: var(--space-3xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-lg); }
+.states > h2 { font-size: 1.375rem; }
+.sgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-lg); }
+.state h3 { font: 600 0.875rem/1.3 var(--font-outlier); color: var(--color-muted); margin-bottom: var(--space-sm); }
+.panel { border: var(--rule-hair) solid var(--color-ink); background: var(--color-paper-2); padding: var(--space-md); }
+.panel strong { display: block; font-weight: 500; color: var(--color-ink); margin-bottom: var(--space-2xs); }
+.panel p { color: var(--color-ink-2); font-size: 0.9375rem; }
+.panel .btn { margin-top: var(--space-md); }
+.panel.error { border-color: var(--color-error); }
+.panel.error strong { color: var(--color-error); }
+.sk { display: grid; gap: var(--space-sm); }
+.sk i { display: block; height: 12px; background: var(--color-paper-3); }
+.sk i.big { height: 40px; width: 30%; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="in">
+    <a class="mark" href="#painel">Cotamor</a>
+    <nav class="nav" aria-label="Painel">
+      <a href="#site">Meu site</a>
+      <a href="#presentes">Presentes</a>
+      <a href="#recebidos">Recebidos <span class="count">3</span></a>
+      <a href="#presencas" aria-current="page">Presenças</a>
+    </nav>
+    <div class="who"><span>Lívia e Rafael</span><a href="#conta">Conta</a></div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="head">
+    <div>
+      <h1>Presenças</h1>
+      <p>Respostas até 18 de março de 2027.</p>
+    </div>
+    <button class="btn btn--ink" type="button">Copiar link de presença</button>
+  </div>
+
+  <div class="count-big">
+    <p class="n">41<small>pessoas para o buffet</small></p>
+    <dl>
+      <div><dt>Respostas sim</dt><dd>26</dd></div>
+      <div><dt>Acompanhantes</dt><dd>15</dd></div>
+      <div><dt>Não vêm</dt><dd>6</dd></div>
+      <div><dt>Com restrição alimentar</dt><dd>5</dd></div>
+    </dl>
+  </div>
+
+  <nav class="tabs" aria-label="Filtrar respostas">
+    <a href="#todas" aria-current="page">Todas 32</a>
+    <a href="#vem">Vêm 26</a>
+    <a href="#nao">Não vêm 6</a>
+    <a href="#restricao">Com restrição 5</a>
+  </nav>
+
+  <table>
+    <thead><tr><th scope="col">Nome</th><th scope="col">Resposta</th><th scope="col" class="r">Acompanhantes</th><th scope="col">Restrição</th><th scope="col">Recado</th><th scope="col" class="r">Respondeu</th></tr></thead>
+    <tbody>
+      <tr><td>Carol Teixeira</td><td>Vem</td><td class="r">1</td><td>Vegetariana</td><td class="msg no">sem recado</td><td class="r">hoje</td></tr>
+      <tr><td>Marcos e Júlia</td><td>Vêm</td><td class="r">0</td><td class="no">nenhuma</td><td class="msg">Já estamos treinando a valsa.</td><td class="r">hoje</td></tr>
+      <tr><td>Vó Neusa</td><td>Vem</td><td class="r">1</td><td>Sem açúcar</td><td class="msg">O Zé vai me levar.</td><td class="r">ontem</td></tr>
+      <tr><td>Paulo Henrique</td><td class="no">Não vem</td><td class="r">0</td><td class="no">nenhuma</td><td class="msg">Vou estar em Recife a trabalho, mas mandei o café.</td><td class="r">7 dez</td></tr>
+      <tr><td>Beatriz Andrade</td><td>Vem</td><td class="r">2</td><td>Sem glúten</td><td class="msg no">sem recado</td><td class="r">5 dez</td></tr>
+      <tr><td>Gustavo Lima</td><td>Vem</td><td class="r">1</td><td class="no">nenhuma</td><td class="msg">Contem comigo na pista.</td><td class="r">5 dez</td></tr>
+      <tr><td>Tia Cida</td><td>Vem</td><td class="r">2</td><td class="no">nenhuma</td><td class="msg no">sem recado</td><td class="r">3 dez</td></tr>
+      <tr><td>Renata Prado</td><td class="no">Não vem</td><td class="r">0</td><td class="no">nenhuma</td><td class="msg">Felicidades aos dois!</td><td class="r">2 dez</td></tr>
+    </tbody>
+  </table>
+  <div class="more"><span>Mostrando 8 de 32 respostas</span><a class="btn btn--ghost" href="#pagina-2">Ver mais respostas</a></div>
+
+  <section class="states" aria-labelledby="states-title">
+    <h2 id="states-title">Outros estados desta tela</h2>
+    <div class="sgrid">
+      <div class="state">
+        <h3>Nenhuma resposta</h3>
+        <div class="panel">
+          <strong>Ninguém respondeu ainda.</strong>
+          <p>Mande o link de presença junto com o convite. As respostas aparecem aqui.</p>
+          <button class="btn btn--ghost" type="button">Copiar link de presença</button>
+        </div>
+      </div>
+      <div class="state">
+        <h3>Carregando</h3>
+        <div class="panel sk" aria-busy="true" aria-label="Carregando presenças…"><i class="big"></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="state">
+        <h3>Erro</h3>
+        <div class="panel error" role="alert">
+          <strong>Não conseguimos carregar as respostas.</strong>
+          <p>Nenhuma resposta foi perdida. Tente de novo.</p>
+          <button class="btn btn--ghost" type="button">Tentar de novo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cotamor: lista de presentes de casamento no Pix, direto na conta dos noivos, sem taxa por presente. R$ 99 uma vez.">
+<meta name="capture" content="1440x3480">
+<title>Cotamor, lista de presentes de casamento no Pix sem taxa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: Stage, then a ledger · genre: editorial · theme: solstice (by request) · light: long-light
+ * paper: oklch(94% 0.03 80) · accent: oklch(54% 0.20 24) · display: Yeseva One · body: Archivo
+ * nav: edge-aligned wordmark, three links and one action · footer: the wordmark over the links, with the photo credit · hero: Stage, head on the left, the guest's Pix screen on the right
+ * signature: the bill for R$ 10 mil in gifts, each site's fee against R$ 99 · sections: hero, a conta, sem letras miúdas, preço, perguntas, rodapé
+ * axes: light/high-contrast-serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E5 S5 R4 V5 · weakest: R, the honest catch (manual check) could scare, so it has its own section in plain words instead of hiding in the FAQ */
+:root { --container: 1240px; --text-hero: clamp(3rem, 5.2vw, 4.75rem); --text-h2: clamp(2rem, 3vw, 2.75rem); }
+
+.nav { display: flex; align-items: center; gap: var(--space-xl); min-height: 80px; border-bottom: var(--rule-bar) solid var(--color-ink); }
+.mark { font-family: var(--font-display); font-size: 1.75rem; color: var(--color-ink); text-decoration: none; margin-right: auto; }
+.nav a:not(.mark):not(.btn) { font: 500 1rem/1 var(--font-body); color: var(--color-ink-2); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.nav a:not(.mark):not(.btn):hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
+.mark:focus-visible, .nav a:focus-visible, .foot a:focus-visible, summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 0 var(--space-xl); border: 0; border-radius: var(--radius-pill); font: 600 1rem/1 var(--font-outlier); text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
+.btn--line { background: none; color: var(--color-ink); padding: 0; border-radius: 0; border-bottom: var(--rule-bar) solid var(--color-ink); min-height: 44px; }
+.btn--line:hover { color: var(--color-accent); border-bottom-color: var(--color-accent); }
+.btn--small { min-height: 40px; padding: 0 var(--space-lg); font-size: 0.9375rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; padding-block: var(--space-2xl) var(--space-3xl); }
+.hero h1 { font-size: var(--text-hero); line-height: 0.98; max-width: 11ch; }
+.hero .lead { margin-top: var(--space-lg); font-size: 1.25rem; color: var(--color-ink-2); max-width: 34ch; }
+.hero .acts { display: flex; gap: var(--space-xl); align-items: center; margin-top: var(--space-xl); }
+.hero .fine { margin-top: var(--space-md); font: 600 0.875rem/1.4 var(--font-outlier); color: var(--color-muted); }
+.shot { justify-self: end; width: 360px; }
+.shot .frame { aspect-ratio: 390 / 760; border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
+.shot .frame img { object-position: 50% 0; }
+.shot figcaption { margin-top: var(--space-sm); font: 600 0.8125rem/1.4 var(--font-outlier); color: var(--color-muted); }
+section.block { padding-block: var(--space-3xl); border-top: var(--rule-bar) solid var(--color-ink); }
+.block h2 { font-size: var(--text-h2); max-width: 18ch; }
+.split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
+.split > div > p { margin-top: var(--space-md); color: var(--color-ink-2); font-size: 1.0625rem; max-width: 46ch; }
+.bill { background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); outline: var(--rule-hair) solid var(--color-gold); outline-offset: -7px; box-shadow: var(--shadow-card); padding: var(--space-xl); }
+.bill table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.bill caption { text-align: left; font: 600 0.875rem/1.4 var(--font-outlier); color: var(--color-muted); padding-bottom: var(--space-sm); }
+.bill th { text-align: left; font: 500 0.875rem/1.2 var(--font-body); color: var(--color-muted); padding: var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-ink); }
+.bill th.r, .bill td.r { text-align: right; }
+.bill td { padding: var(--space-sm) 0; border-bottom: var(--rule-hair) dotted var(--color-gold); color: var(--color-ink-2); }
+.bill td.val { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); }
+.bill tr.us td { border-bottom: 0; padding-top: var(--space-md); }
+.bill tr.us td:first-child { font-weight: 500; color: var(--color-ink); }
+.bill tr.us td.val { font-size: 2.5rem; }
+.bill .src { margin-top: var(--space-md); font-size: 0.8125rem; color: var(--color-muted); }
+.facts { list-style: none; margin: 0; padding: 0; }
+.facts li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-xl); padding-block: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.facts li:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.facts b { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; line-height: 1.1; color: var(--color-ink); }
+.facts span { color: var(--color-ink-2); font-size: 1.0625rem; }
+.price { background: var(--color-ink); color: var(--color-paper); }
+.price section.block { border-top: 0; }
+.price h2 { color: var(--color-paper); }
+.price .figure { font-family: var(--font-display); font-size: 7rem; line-height: 0.9; color: var(--color-paper); font-variant-numeric: tabular-nums; }
+.price .figure small { display: block; margin-top: var(--space-sm); font: 400 1.125rem/1.4 var(--font-body); color: var(--color-paper-3); }
+.price ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: var(--space-xl); }
+.price li { break-inside: avoid; padding-block: var(--space-sm); border-top: var(--rule-hair) solid color-mix(in oklab, var(--color-gold) 60%, transparent); color: var(--color-paper-2); }
+.price .btn--primary { margin-top: var(--space-xl); }
+.price .btn--primary:focus-visible { outline-color: var(--color-paper); }
+.price .note { margin-top: var(--space-md); color: var(--color-paper-3); font-size: 0.9375rem; }
+details { border-top: var(--rule-hair) solid var(--color-rule); }
+details:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+summary { cursor: pointer; list-style: none; padding-block: var(--space-lg); font-family: var(--font-display); font-size: 1.375rem; color: var(--color-ink); min-height: 44px; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { color: var(--color-accent); }
+details p { padding-bottom: var(--space-lg); color: var(--color-ink-2); font-size: 1.0625rem; max-width: 60ch; }
+.foot { border-top: var(--rule-bar) solid var(--color-ink); padding-block: var(--space-2xl) var(--space-xl); }
+.foot .mark { display: inline-block; font-size: 2.5rem; }
+.foot nav { display: flex; gap: var(--space-xl); margin-top: var(--space-lg); }
+.foot a { color: var(--color-ink-2); }
+.foot p { margin-top: var(--space-lg); font: 600 0.8125rem/1.4 var(--font-outlier); color: var(--color-muted); }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="nav">
+    <a class="mark" href="#inicio">Cotamor</a>
+    <a href="#conta">A conta</a>
+    <a href="#preco">Preço</a>
+    <a href="#perguntas">Perguntas</a>
+    <a href="#entrar">Entrar</a>
+    <a class="btn btn--primary btn--small" href="#cadastro">Montar nosso site</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="h-hero">
+      <div>
+        <h1 id="h-hero">R$ 99 uma vez. O resto é presente.</h1>
+        <p class="lead">Lista de presentes no Pix, direto na conta de vocês, sem taxa.</p>
+        <div class="acts">
+          <a class="btn btn--primary" href="#cadastro">Montar nosso site grátis</a>
+          <a class="btn btn--line" href="#exemplo">Ver um site de exemplo</a>
+        </div>
+        <p class="fine">Montem e vejam a prévia de graça. Paguem só para publicar.</p>
+      </div>
+      <figure class="shot">
+        <div class="frame" data-slot><img src="./presente-pix.png" width="390" height="3360" alt="Tela do convidado: o presente Passeio de bonde, R$ 160,00, com QR Code e Pix copia e cola"></div>
+        <figcaption>O que o convidado vê: o QR Code já com o valor.</figcaption>
+      </figure>
+    </section>
+
+    <section class="block" id="conta" aria-labelledby="h-conta">
+      <div class="split">
+        <div>
+          <h2 id="h-conta">A conta que a gente fez por vocês</h2>
+          <p>Os outros sites ficam com uma parte de cada presente. Aqui o Pix vai do banco do convidado para o de vocês.</p>
+        </div>
+        <div class="bill">
+          <table>
+            <caption>Em R$ 10 mil de presentes, quanto fica com o site</caption>
+            <thead><tr><th scope="col">Site</th><th scope="col" class="r">Taxa</th><th scope="col" class="r">Custo</th></tr></thead>
+            <tbody>
+              <tr><td>Casar.com</td><td class="r">3,89% por presente</td><td class="r val">R$ 389</td></tr>
+              <tr><td>Lejour</td><td class="r">3,89% por presente</td><td class="r val">R$ 389</td></tr>
+              <tr><td>iCasei</td><td class="r">até 3,69% por presente</td><td class="r val">até R$ 369</td></tr>
+              <tr class="us"><td>Cotamor</td><td class="r">valor fixo</td><td class="r val">R$ 99</td></tr>
+            </tbody>
+          </table>
+          <p class="src">Taxas publicadas pelos próprios sites, consultadas em dezembro de 2026.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="h-miudas">
+      <div class="split">
+        <h2 id="h-miudas">Sem letras miúdas</h2>
+        <ul class="facts">
+          <li><b>O dinheiro cai na hora</b><span>O convidado paga no app do banco dele. Não existe saque nem prazo de liberação.</span></li>
+          <li><b>Vocês conferem no extrato</b><span>A gente não vê a conta de vocês. Cada Pix chega com um código, e vocês marcam o que recebeu.</span></li>
+          <li><b>Vocês sabem quem deu o quê</b><span>Nome, presente e recado de cada convidado, numa lista pronta para agradecer.</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="price" id="preco">
+  <div class="container">
+    <section class="block split" aria-labelledby="h-preco">
+      <div>
+        <h2 id="h-preco">Um preço, uma vez</h2>
+        <p class="figure">R$ 99<small>no Pix ou no cartão</small></p>
+      </div>
+      <div>
+        <ul>
+          <li>Site com o nome de vocês</li>
+          <li>Lista com cotas e fotos</li>
+          <li>QR Code com valor em cada presente</li>
+          <li>Recados dos convidados</li>
+          <li>Confirmação de presença</li>
+          <li>No ar até 90 dias depois do casamento</li>
+        </ul>
+        <a class="btn btn--primary" href="#cadastro">Montar nosso site grátis</a>
+        <p class="note">Com R$ 10 mil em presentes, sobram R$ 9.901 para vocês.</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="container">
+  <section class="block" id="perguntas" aria-labelledby="h-faq">
+    <div class="split">
+      <h2 id="h-faq">Perguntas de quem vai casar</h2>
+      <div>
+        <details open><summary>O dinheiro passa pelo Cotamor?</summary><p>Não. O QR Code é gerado com a chave Pix de vocês. O convidado paga direto, e a gente nunca toca no dinheiro.</p></details>
+        <details><summary>E se alguém disser que pagou e não pagou?</summary><p>O presente fica esperando até vocês conferirem. Se não chegou, vocês marcam e as cotas voltam para a lista.</p></details>
+        <details><summary>Minha chave Pix fica exposta?</summary><p>Ela aparece no copia e cola. Por isso a gente recomenda a chave aleatória, que não mostra CPF nem telefone.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <a class="mark" href="#inicio">Cotamor</a>
+    <nav aria-label="Rodapé">
+      <a href="#conta">A conta</a>
+      <a href="#preco">Preço</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="#contato">Contato</a>
+      <a href="#privacidade">Privacidade</a>
+    </nav>
+    <p>Foto na tela de exemplo: <a href="https://commons.wikimedia.org/wiki/File:Tram_in_K%C3%A4rntner_Ring,_at_twilight_(Vienna,_Austria).jpg">Jules Verne Times Two</a> (CC BY-SA 4.0, Wikimedia Commons).</p>
+  </footer>
+</div>
+</body>
+</html>
