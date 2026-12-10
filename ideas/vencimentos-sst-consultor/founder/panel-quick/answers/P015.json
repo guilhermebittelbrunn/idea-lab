@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Minha planilha já faz isso e é de graça. Subir ASO e dado de funcionário dos meus clientes numa ferramenta de terceiro me preocupa, e R$ 79 por mês pesa no meu faturamento.",
+  "objection": "Onde ficam os dados dos funcionários e o ASO, quem acessa e como fica a LGPD se vazar? Se eu errar com dado de cliente, a culpa é minha.",
+  "would_change_my_mind": "Teste grátis sem precisar subir nome de funcionário (só matrícula ou iniciais), garantia clara de LGPD e de onde ficam os dados, e um plano mais barato, perto de R$ 29.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}
