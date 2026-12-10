@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já cobro o recado do time pelo WhatsApp e não pago por isso. Para uma ocasião só, R$ 19 é dinheiro que eu teria que justificar no financeiro, e o que o mural acrescenta (página para guardar e PDF) não me faz falta.",
+  "objection": "O grupo do WhatsApp já faz isso de graça, e eu não tenho como explicar ao financeiro por que pagar R$ 19 por algo que a gente já tem.",
+  "would_change_my_mind": "Se a empresa inteira precisasse de aniversários e admissões automáticos e o financeiro aprovasse o plano anual de RH, eu consideraria o plano de equipe.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

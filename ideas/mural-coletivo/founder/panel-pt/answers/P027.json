@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Pra organizar um recado do time eu já uso a planilha e o e-mail, e o grátis com dez recados dá conta da maioria das vezes. R$ 19 por um mural que fica aberto um dia não me parece valer a pena, principalmente quando a conta é por ocasião.",
+  "objection": "Por que pagar por uma coisa que o time esquece no dia seguinte? O recado vai pro e-mail e some, e eu não vejo o ganho que justifique o valor.",
+  "would_change_my_mind": "Se o RH do meu trabalho já pagasse e eu não precisasse tirar do meu bolso, ou se o grátis deixasse de dar conta do tamanho do time.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

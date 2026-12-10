@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already get farewell and birthday cards done for free in Slides or Padlet, and I chase people in Slack anyway. Paying $7 for a card that does the same job is hard to justify, and I don't want a new site holding my staff's birthdays and emails.",
+  "objection": "An offensive note or a wrong photo goes out to the whole team, and everyone will think I sent it.",
+  "would_change_my_mind": "Seeing every note before it's delivered, plus a clear answer on where the birthday and email data is stored and who can see it.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu organizo o recado de despedida no WhatsApp e isso já resolve; o grátis de até 10 recados cobre quase todo mundo que sai do time. Pagar R$ 19 do meu bolso por um recado de colega não me parece coisa que eu faça.",
+  "objection": "Se o recado é do time, quem deveria pagar é a empresa, e eu não vou usar meu cartão para isso. Também não sei se o pessoal vai escrever de verdade ou só deixar para depois.",
+  "would_change_my_mind": "Se a empresa pagar o plano de equipe de R$ 590 por ano e eu não precisar lembrar de nenhuma data.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

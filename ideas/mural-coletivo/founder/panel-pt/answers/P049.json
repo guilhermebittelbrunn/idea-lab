@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Na próxima despedida o mural do time vai passar de 10 recados, então o grátis não cobre. Pago R$ 19 uma vez por aquela ocasião, sem assinatura, mas só se eu já tiver testado o grátis e visto que os colegas escrevem.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um. Já tentei juntar recado por e-mail e poucos respondem.",
+  "would_change_my_mind": "Ver, no mural grátis de uma ocasião pequena, que pelo menos metade do time escreve sem eu lembrar ninguém.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}

@@ -1,0 +1,226 @@
+{
+ "business": "Mural Coletivo (working name): one shared link where a whole team writes notes and adds photos for one person, delivered together at a set date and time",
+ "seed": 687816,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 10,
+ "passes": 40,
+ "buy_rate": 0.2,
+ "by_segment": [
+  [
+   "HR director, head of people or small company owner who controls the tool budget",
+   12,
+   0.25
+  ],
+  [
+   "Coworker or team lead who organizes the card",
+   20,
+   0.2
+  ],
+  [
+   "HR, People Ops or office coordinator at a 20 to 500 person company",
+   18,
+   0.16666666666666666
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Culture first",
+   5,
+   0.8
+  ],
+  [
+   "Last-minute organizer",
+   8,
+   0.5
+  ],
+  [
+   "Spreadsheet calendar keeper",
+   8,
+   0.125
+  ],
+  [
+   "Free tools first",
+   10,
+   0.1
+  ],
+  [
+   "Already pays for a recognition tool",
+   5,
+   0.0
+  ],
+  [
+   "Quitter",
+   5,
+   0.0
+  ],
+  [
+   "Privacy skeptic",
+   2,
+   0.0
+  ],
+  [
+   "Procurement wary",
+   7,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$109,000 and up",
+   17,
+   0.23529411764705882
+  ],
+  [
+   "$79,000 to $109,000",
+   18,
+   0.2222222222222222
+  ],
+  [
+   "under $79,000",
+   15,
+   0.13333333333333333
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   23,
+   [
+    "We already have Bonusly and the HRIS celebrations, so a new tool for the same job needs a clear reason. The free board with 10 text notes covers a small farewell, and I would not pay $7 for a card the team fills in anyway.",
+    "I already run birthdays and farewells from a sheet and a Slack channel, and a Slack thread or a Padlet gets a group card done for free. Paying per occasion for something my team does without thinking about it doesn't make sense to me."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "trust",
+   10,
+   [
+    "I'm the one who would be on the hook if a note went out wrong. A link where anyone on the team writes anything, with a photo, and it all lands in one email to the person leaving is a risk I'd have to babysit, and I don't have time to babysit it.",
+    "The card idea is fine, but I'd be uploading our employees' birthdays and emails to a site I've never heard of, and the team plan needs budget approval from my boss for $149 a year. I'd try the free board at the next farewell and see whether people actually write."
+   ],
+   [
+    "P007",
+    "P009"
+   ]
+  ],
+  [
+   "price",
+   5,
+   [
+    "Em um mês normal eu não pagaria os US$ 149 por ano. Um cartão de aniversário ou de despedida me custa dez minutos e nenhum dinheiro, e eu já tenho o hábito de fazer isso no grupo do RH. A parte de planilha que automatiza as datas me interessa, mas não o bastante para pagar por ela agora.",
+    "I already have Bonusly and the HRIS sends a birthday reminder, so the value is mostly a nicer page. A group card takes me ten minutes in a shared doc, and I would not pay $149 a year to automate something that is already close to free for me."
+   ],
+   [
+    "P003",
+    "P018"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "My HRIS and recognition tool already cover birthdays and anniversaries, so I don't see a gap for a group card tool. Any new vendor means a security review and budget approval, and I won't start that for a feature I can mostly get elsewhere.",
+    "I organize the cards already and the company's HRIS or recognition tool handles birthdays and anniversaries. Another link to send around and another account to explain is more work, and I would probably let the occasion pass like I usually do."
+   ],
+   [
+    "P016",
+    "P047"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "convenience",
+   6,
+   [
+    "Once a year I end up running a farewell card the same afternoon someone gives notice. The free board covers a small team, but the $7 board is what I'd pay for when it's a big send-off with photos, and the reminder is the part that saves me from chasing people on Slack.",
+    "I already run a birthday and anniversary sheet and send a generic message by hand, so a link that collects notes and delivers them on the right day would save me the chasing. For a farewell I would pay $7 to not be the one stuck collecting cards."
+   ],
+   [
+    "P010",
+    "P019"
+   ]
+  ],
+  [
+   "values",
+   2,
+   [
+    "Somebody on the team is leaving and I hate that the card ends up with three people signing it while everyone else forgets. For seven dollars I would rather pay than chase people for messages, so I would try a full board for the next farewell, but only after the free board shows that the link actually gets used.",
+    "I organize the cards anyway, and a $7 full board with photos and a PDF to keep is a small cost to make someone's last day feel seen. I would start with the free board to see whether people write at all."
+   ],
+   [
+    "P012",
+    "P050"
+   ]
+  ],
+  [
+   "trust",
+   1,
+   [
+    "The next time someone leaves, I'll probably pay the $7 once because I'm already the one scrambling and it's cheaper than a gift card. I won't move the team to a new tool until I've seen it work on a real farewell."
+   ],
+   [
+    "P026"
+   ]
+  ],
+  [
+   "need",
+   1,
+   [
+    "Someone leaves about every month or two and I end up chasing people for their messages. A link that anyone can use with no account, plus a reminder of who is missing, would save me that chasing, and US$ 7 for a farewell is small enough that I would not argue about it. I would start with the free board to see if people actually write."
+   ],
+   [
+    "P033"
+   ]
+  ]
+ ],
+ "flip": [
+  "If the team plan replaced the chasing, with the birthdays and start dates loaded once and the boards and invitations going out on their own, I would look at the $149 plan seriously.",
+  "If the people I'm asked to send cards for would actually write a note with the same link, and the automated HR list removed the work of remembering dates, I'd test the Team plan on one year of birthdays.",
+  "Ver em teste, com minha própria planilha de funcionários, que o convite sai sozinho na data certa e que ninguém precisa lembrar de nada, sem eu ter que cuidar de nada.",
+  "If the reminders actually got people to write and I had a farewell coming up that the free board could not cover.",
+  "If HR already sends me the birthdays and start dates and the board is created on its own, without me having to remember anything, so I don't have to chase people for notes.",
+  "If our HR or People Ops lead already pays for it and it replaces the spreadsheet, the team plan would be worth a look.",
+  "Moderation before delivery, with me approving the whole board before it goes out, plus a way to show it to the team first.",
+  "If our current tool could not do photos or a card for someone leaving, and IT had already approved the vendor, I would pay the $7 for one occasion.",
+  "A written data processing statement with a deletion date, plus a trial of the team plan on one real month of birthdays that shows people actually write.",
+  "If the company's HR tool didn't handle farewells and I had to nag people for messages every time, paying once for a clean collection page with photos and a PDF might make sense.",
+  "Every note and photo is held for my approval before the email goes out, with a clear record of who wrote what.",
+  "A real farewell on the free board where most of the team writes without me nudging them, with the reminder doing the work. Then the Team plan's birthday automation at US$ 149 a year would look worth it.",
+  "If it removed the chasing completely for big farewells, I would pay the seven dollars for that one occasion.",
+  "If the team keeps asking for farewell cards that our HRIS can't collect, and the free board shows people actually write in it.",
+  "If the company's current tool clearly failed to send birthday and farewell reminders and nobody could fix it, I'd try the free board once.",
+  "If my company stopped covering the tools and leadership asked me to run farewells for the whole team every month, a team plan that saves that time could make sense.",
+  "If my company already has a budget for an HR tool and my manager wants birthdays automated, so I stop being the one who has to remember.",
+  "If the company paid for the team plan so I could drop the birthday and start-date chasing entirely, I would try it that week.",
+  "A team that sends photos and a PDF to the person leaving, with the birthday automation running for the whole company without me chasing people, and a clear sample of the delivered page from a real team.",
+  "A big occasion, such as a retirement with 40 or more people writing, where the free plan's 10-note limit would actually block the card and the photos matter.",
+  "A free trial of the team plan that my manager can approve in one look, with clear data handling for employee dates and emails, and proof that the reminders save me real chasing time.",
+  "If HR signed off on a company-wide birthday and start-date automation that my manager already approved, and the vendor passed our security review.",
+  "A month where I actually forgot birthdays or farewells and the team noticed, so the automation clearly fixes a real miss rather than a ten-minute chore.",
+  "Um contrato de tratamento de dados pronto, com hospedagem explicada e a opção de eu mesma subir só o primeiro nome e o mês do aniversário, sem e-mail.",
+  "A written data processing agreement and a clear answer on where the employee data is stored, plus proof that the team plan replaces a tool we already pay for.",
+  "If my company already approved a vendor and the Team plan replaced the birthday reminders HR sends by hand, I would look at it again.",
+  "A signed DPA, a clear data retention and deletion policy, and a way to run it without sending personal data (for example, the person adds their own delivery email through the link).",
+  "If my company already pays for a birthday or recognition tool and this replaced it at a lower total cost, or if my boss was willing to expense it for the whole year.",
+  "A farewell with 30 or more people where I need photos and a PDF, and my manager already approves tools like this one. Then I'd pay the $7 once.",
+  "If my boss asked me to stop chasing people for birthday notes, and the team plan's automatic invites and reminders got that work off my plate, I'd look at the US$ 149 a year plan seriously.",
+  "Seeing that a board I created with two clicks actually got notes from most of the team with no follow-up from me, for a real birthday, in the first month.",
+  "Um contrato de tratamento de dados e uma resposta clara da segurança sobre onde os dados ficam e por quanto tempo, sem exigir que eu suba a planilha inteira.",
+  "If my manager or HR already pays for a team tool and the spreadsheet upload fixes the birthday reminders for everyone, I would try it at no cost to me.",
+  "Seeing the full board working for one real farewell, with the reminders chasing people for me, before I have to spend anything.",
+  "A data processing agreement and a clear statement that the spreadsheet is deleted after import, plus a security review already done by someone else.",
+  "A proof that it plugs into our HRIS and removes the chasing for notes, so I would not have to run the collection myself and the vendor review would be a one-time cost.",
+  "Um teste gratuito da versão com planilha e lembretes automáticos, sem cadastro de fornecedor, que me mostre que eu deixo de lembrar aniversários e despedidas.",
+  "If our HRIS did not send birthday or farewell reminders at all and someone else asked me to run the card every time.",
+  "A short data processing note I can forward to IT, plus a company card payment path so the US$ 7 is a normal approved expense and not a new vendor.",
+  "Seeing every note before it's delivered, plus a clear answer on where the birthday and email data is stored and who can see it."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 50
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Não organizo essas coisas. Quando tem vaquinha de despedida ou aniversário eu deixo passar em branco, e pagar R$ 19 por um mural eu não faria, nem para um colega que eu gosto.",
+  "objection": "Acho que o RH já cuida dos aniversariantes do mês e eu não preciso de mais um link para mandar para o time. E pode ser mais uma coisa para eu esquecer no meio da semana.",
+  "would_change_my_mind": "Se alguém da equipe já deixasse tudo pronto e eu só tivesse que escrever um recado em um minuto, sem precisar cobrar ninguém.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

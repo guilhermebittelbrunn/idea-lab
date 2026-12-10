@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already run these cards in Google Slides or Padlet for free and just nag people in Slack. Paying seven dollars every time someone leaves or has a birthday is hard to justify when the free version does most of the job.",
+  "objection": "My HRIS or recognition tool already handles birthdays and anniversaries, so why would I pay for a separate place to collect notes?",
+  "would_change_my_mind": "If it removed the chasing completely for big farewells, I would pay the seven dollars for that one occasion.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 12
+}

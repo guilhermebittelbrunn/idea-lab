@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 19 por um mural que dura um dia não me convence. Quando junto recado de despedida no WhatsApp eu faço de graça, e o grátis de 10 recados já cobre a maioria das vezes que eu organizo algo.",
+  "objection": "Pagar R$ 19 para o recado ficar pronto num dia, quando o WhatsApp já resolve, me parece gasto sem retorno.",
+  "would_change_my_mind": "Se o time passasse de 10 recados e eu precisasse de foto ou PDF pra entregar algo bonito na despedida de alguém importante.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 15
+}

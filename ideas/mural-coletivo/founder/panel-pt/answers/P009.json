@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não vou subir nome, e-mail e data de aniversário dos colegas numa ferramenta nova, ainda mais com LGPD no meio. Para um recado de despedida eu ainda usaria o grupo do WhatsApp do time, que já existe e não pede dado de ninguém.",
+  "objection": "Quem garante o que acontece com os dados dos funcionários depois que eu subo a planilha? Não tenho como responder isso pela página.",
+  "would_change_my_mind": "Se o financeiro aprovasse a compra e a empresa tivesse um termo de tratamento de dados claro, com a política de retenção e exclusão descrita.",
+  "price_too_cheap": 2,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already get farewell cards done in Google Slides or Padlet for free, and people write in them without anyone signing up. Paying $7 each time for a link that does roughly the same thing is hard to justify when the budget is tight.",
+  "objection": "Why pay per card when the free tool already gets the messages collected? The delivery-on-a-date part sounds nice, but I have not had a problem with timing that a calendar reminder doesn't fix.",
+  "would_change_my_mind": "If the company paid for the team plan so I could drop the birthday and start-date chasing entirely, I would try it that week.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

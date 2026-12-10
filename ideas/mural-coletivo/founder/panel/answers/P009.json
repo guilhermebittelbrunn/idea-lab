@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The card idea is fine, but I'd be uploading our employees' birthdays and emails to a site I've never heard of, and the team plan needs budget approval from my boss for $149 a year. I'd try the free board at the next farewell and see whether people actually write.",
+  "objection": "Who holds our staff's birthdays and emails, and what happens to them if this company disappears or changes hands?",
+  "would_change_my_mind": "A written data processing statement with a deletion date, plus a trial of the team plan on one real month of birthdays that shows people actually write.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 25
+}

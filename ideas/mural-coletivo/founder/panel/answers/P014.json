@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I would start on the free board with the 10 text notes and see whether people actually write. I pay for a tool only after a free one has failed me, and I have not had that failure yet with a Google Slides card.",
+  "objection": "Coworkers still will not write unless I chase each one. A reminder tells me who is missing, but I still have to do the chasing, and that is the part I am paid to avoid.",
+  "would_change_my_mind": "A real farewell on the free board where most of the team writes without me nudging them, with the reminder doing the work. Then the Team plan's birthday automation at US$ 149 a year would look worth it.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu deixo esse tipo de recado passar em branco quase sempre. Mesmo que a página seja bonita, eu não vou lembrar de abrir o link, nem de cobrar os colegas, e R$ 19 por ocasião é dinheiro que eu não gastaria por algo que eu não organizo.",
+  "objection": "Se eu pagar e ninguém escrever, o dinheiro fica perdido. E eu é que teria que ficar cobrando um por um, que é justamente o trabalho que eu queria evitar.",
+  "would_change_my_mind": "Se a empresa mandasse o plano de equipe e o mural saísse sozinho antes de cada data, sem eu precisar lembrar de nada.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu deixo passar em branco quando alguém sai ou faz aniversário, e não organizo nada disso. Pagar R$ 19 para montar um mural só me faz pensar que ainda vou ter que cobrar cada colega um por um, e isso é o que me faz desistir.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um, então o link vira mais uma coisa para eu correr atrás.",
+  "would_change_my_mind": "Se o RH pagasse o plano de equipe e o próprio sistema cobrasse o time, sem eu precisar lembrar ninguém.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

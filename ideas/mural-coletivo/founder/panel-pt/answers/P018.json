@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 19 por um mural que dura um dia não me convence. Eu já monto o cartão no Canva de graça e cobro cada colega por mensagem; pagar para ter um link é pagar para não fazer uma coisa que já faço.",
+  "objection": "Quem recebe vê tudo de uma vez, sem ter visto nada antes. Parece impessoal, e não sei se o time vai de fato escrever.",
+  "would_change_my_mind": "Um plano de RH que crie o mural sozinho nas datas, sem eu subir nada toda vez, com um preço que caiba no orçamento do ano.",
+  "price_too_cheap": 2,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

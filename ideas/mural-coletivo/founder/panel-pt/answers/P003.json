@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Hoje eu cubro o recado de aniversário e de despedida na mão, cobrando um por um no grupo do WhatsApp. Se a planilha dispara o mural sozinha uma semana antes, eu pago o plano de equipe sem pensar duas vezes, porque tira um trabalho que é meu todo mês.",
+  "objection": "Não sei o que acontece com a planilha de nomes, e-mails e datas de admissão do meu time depois que eu subo. Antes de passar isso para uma ferramenta de fora, eu preciso entender onde esses dados ficam e quem tem acesso.",
+  "would_change_my_mind": "Uma resposta clara sobre a guarda dos dados do time (onde ficam, por quanto tempo e quem acessa), e a garantia de que o convite chega ao e-mail de cada pessoa sem cair no spam.",
+  "price_too_cheap": 150,
+  "price_cheap": 390,
+  "price_expensive": 790,
+  "price_too_expensive": 1500
+}

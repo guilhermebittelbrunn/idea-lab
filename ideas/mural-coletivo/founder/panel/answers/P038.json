@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already have Bonusly and the celebrations in our HRIS, so I'd have to explain to my boss why we pay for a second tool. The free board covers a small card, and I wouldn't pay $7 for a farewell card when the free one does the job.",
+  "objection": "A wrong photo or an offensive note going out to the whole team by email, with my name on the card as the organizer. I'd have to read every note before delivery, and that's more work than the tool saves me.",
+  "would_change_my_mind": "A farewell with 30 or more people where I need photos and a PDF, and my manager already approves tools like this one. Then I'd pay the $7 once.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

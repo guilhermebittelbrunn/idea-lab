@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O grupo do WhatsApp do time já junta recado de despedida e aniversário de graça, e todo mundo já sabe usar. Pagar R$ 19 por uma coisa que o grupo faz não faz sentido para mim.",
+  "objection": "Subir nome, e-mail e data de aniversário de funcionário numa ferramenta nova me deixa desconfiado. Não sei quem guarda esses dados nem o que eles fazem com isso.",
+  "would_change_my_mind": "Se o RH da empresa precisasse de um lembrete automático de aniversários e admissões que o WhatsApp não dá, e a política de dados fosse clara antes de subir a planilha.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

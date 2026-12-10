@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Em um mês normal eu não pagaria os US$ 149 por ano. Um cartão de aniversário ou de despedida me custa dez minutos e nenhum dinheiro, e eu já tenho o hábito de fazer isso no grupo do RH. A parte de planilha que automatiza as datas me interessa, mas não o bastante para pagar por ela agora.",
+  "objection": "Não vejo o que o plano de RH faz que eu não consiga fazer com uma planilha e um lembrete no calendário. Se o mural não entregar mais do que isso, o preço não se justifica.",
+  "would_change_my_mind": "Ver em teste, com minha própria planilha de funcionários, que o convite sai sozinho na data certa e que ninguém precisa lembrar de nada, sem eu ter que cuidar de nada.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 120
+}

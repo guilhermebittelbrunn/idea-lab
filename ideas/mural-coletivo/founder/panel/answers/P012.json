@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Somebody on the team is leaving and I hate that the card ends up with three people signing it while everyone else forgets. For seven dollars I would rather pay than chase people for messages, so I would try a full board for the next farewell, but only after the free board shows that the link actually gets used.",
+  "objection": "I do not want to upload employee names, emails and birthdays to a vendor I have never heard of. GDPR and our security review would stop the team plan before it started, and I do not want to be the one who asked for it.",
+  "would_change_my_mind": "A clear data processing agreement and a way to load only first names and dates, with the spreadsheet deleted after each occasion, plus a note that the vendor is not training on our data.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 12,
+  "price_too_expensive": 25
+}

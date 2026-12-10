@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Hoje eu monto o cartão no Canva e ainda cobro cada colega por mensagem para juntar os recados. Se R$ 19 me poupam essa correria numa ocasião, eu pago sem pensar muito. O mural grátis de 10 recados só texto não resolve a minha vaquinha de equipe, então o pago é o que me interessa.",
+  "objection": "Se um recado ofensivo ou uma foto errada sair no dia, quem vai responder sou eu. Preciso confiar que dá para revisar tudo antes de chegar ao aniversariante.",
+  "would_change_my_mind": "Se não houvesse como apagar ou revisar os recados antes do envio, eu não pagaria.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 45
+}

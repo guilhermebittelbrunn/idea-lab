@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Um cartão de despedida é coisa pequena, mas o plano de RH pede nome, e-mail e aniversário de todo mundo para um fornecedor novo. Antes de subir isso eu teria que passar pela revisão de segurança e pela LGPD/GDPR, e não tenho tempo para isso numa semana normal. Continuo com a minha planilha e o e-mail genérico.",
+  "objection": "Estou jogando dados de funcionários (nome, e-mail, data de aniversário) numa empresa que eu não conheço. Quem garante onde isso fica, por quanto tempo e quem acessa?",
+  "would_change_my_mind": "Um contrato de tratamento de dados e uma resposta clara da segurança sobre onde os dados ficam e por quanto tempo, sem exigir que eu suba a planilha inteira.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

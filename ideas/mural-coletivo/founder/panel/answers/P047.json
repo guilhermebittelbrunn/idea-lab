@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I organize the cards already and the company's HRIS or recognition tool handles birthdays and anniversaries. Another link to send around and another account to explain is more work, and I would probably let the occasion pass like I usually do.",
+  "objection": "Why pay or set up a second tool when the HRIS already sends the birthday reminders and we already have a Slack channel for it?",
+  "would_change_my_mind": "If our HRIS did not send birthday or farewell reminders at all and someone else asked me to run the card every time.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 10
+}

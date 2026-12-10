@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "I'm the one who ends up collecting cards the day before someone leaves, so a link the team fills in on its own and a page that arrives all at once on the right day would save me the Slack chasing. US$ 7 once is less than a coffee for each of the two or three farewells a year I'd actually bother with.",
+  "objection": "I don't know this brand and I'd be paying by card into a site I've never heard of. Kudoboard is the name everyone already recognizes, and I'd have to trust that the notes and the email really get delivered on the day.",
+  "would_change_my_mind": "A clear track record or a recommendation from someone at a company I know, showing the delivery actually works and that the notes stay private until the day.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

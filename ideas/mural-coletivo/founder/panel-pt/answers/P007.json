@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Recado de despedida ou aniversário eu junto de graça num grupo ou num documento compartilhado, e o sistema de RH já avisa os aniversariantes do mês. Não vejo um problema grande o bastante para pedir aprovação do financeiro por R$ 19 por ocasião.",
+  "objection": "Se eu pedir R$ 19 para o financeiro, a primeira pergunta vai ser por que não usamos o que já temos, e eu não teria uma boa resposta além de que ficou mais bonito.",
+  "would_change_my_mind": "Se a empresa tiver muitas saídas por mês e eu precisar de um mural por semana, sem ter que lembrar ninguém, aí o plano de equipe faria sentido e eu levaria para aprovação.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "The next time someone leaves, I'll probably pay the $7 once because I'm already the one scrambling and it's cheaper than a gift card. I won't move the team to a new tool until I've seen it work on a real farewell.",
+  "objection": "Kudoboard and GroupGreeting are the names people already know, so why switch? I'd also be uploading employees' birthdays and emails into a tool I've never used, and I'd need to be sure HR data is handled properly before I put it there.",
+  "would_change_my_mind": "A real farewell run where the note page arrives on time, the reminders work, and there's a clear written answer on how employee data is stored and deleted.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

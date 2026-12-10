@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O grupo do WhatsApp já faz esse recado de graça, e eu não pago R$ 19 para repetir o que o time já faz. Se eu fosse pagar, seria para algo que o grupo não resolve.",
+  "objection": "Por que eu pagaria se o grupo do WhatsApp já junta as mensagens de despedida e de aniversário sem custo nenhum?",
+  "would_change_my_mind": "Se o grupo do WhatsApp deixasse de dar conta, por exemplo se as mensagens se perdessem no meio das conversas ou se o time crescesse a ponto de ninguém mais conseguir juntar tudo.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 39,
+  "price_too_expensive": 79
+}

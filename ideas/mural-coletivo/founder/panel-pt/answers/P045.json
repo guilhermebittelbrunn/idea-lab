@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Hoje eu junto os recados no grupo do WhatsApp e monto o cartão no Canva cobrando um por um; um link que o time preenche sozinho e um PDF no fim já me economizariam umas duas horas por despedida. Para uma ocasião só, R$ 19 eu pago sem pensar muito.",
+  "objection": "Se alguém escrever uma bobagem ou subir uma foto errada, o recado sai de uma vez para a pessoa homenageada e eu não tenho como ver tudo antes do envio.",
+  "would_change_my_mind": "Uma prévia do mural inteiro, com a possibilidade de apagar ou revisar cada recado antes do dia marcado.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

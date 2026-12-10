@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Saída de gente aqui é toda hora, e juntar recado de um time de 50 ou 100 pessoas no WhatsApp é uma bagunça. Se o grátis não cobrir, eu pago os R$ 19 numa despedida, sem pensar muito.",
+  "objection": "Não vou subir nome, e-mail e aniversário dos funcionários numa ferramenta nova. Pelo que está escrito, o plano de equipe pede exatamente esses dados, e eu não sei para onde eles vão nem por quanto tempo ficam guardados (LGPD).",
+  "would_change_my_mind": "Uma política clara de que os dados da planilha são usados só para disparar os murais, são apagados depois e nunca vão para outro uso, com a empresa dona do dado podendo pedir a exclusão.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

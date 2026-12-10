@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu faço isso no Canva ou no Padlet sem pagar. Pagar R$ 19 por um recado que um link gratuito resolve não faz sentido para mim, e como eu deixo passar em branco, nem chego a organizar a coleta.",
+  "objection": "Por que pagar se o Padlet ou o Canva já fazem o mesmo de graça? O que vocês entregam além disso eu não vejo.",
+  "would_change_my_mind": "Se o RH da empresa pagasse e cobrasse de todo mundo o prazo, para eu não precisar lembrar de nada.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 15
+}

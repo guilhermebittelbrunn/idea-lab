@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não vou subir nome, e-mail e aniversário dos funcionários numa ferramenta nova. Isso é dado pessoal, e na empresa eu respondo pela LGPD. Para um recado de despedida eu não pago isso, e o plano de equipe pede exatamente esses dados.",
+  "objection": "Quem guarda essas planilhas, por quanto tempo, e se alguém de fora consegue ver. Não encontro essa resposta na oferta.",
+  "would_change_my_mind": "Um contrato ou política de privacidade que diga como os dados são guardados e apagados, e a opção de usar o mural sem subir a planilha de funcionários.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The free board covers a farewell card, so I would start there and not pay. A link anyone can write to with no account is exactly how an offensive note or a wrong photo ends up in front of the whole team, and I would be the one who answers for it.",
+  "objection": "Anonymous notes with photos going out to the whole company, and nobody on my side approving them before they arrive.",
+  "would_change_my_mind": "Every note and photo is held for my approval before the email goes out, with a clear record of who wrote what.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

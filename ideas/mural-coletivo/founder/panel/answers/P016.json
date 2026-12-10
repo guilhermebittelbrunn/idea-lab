@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My HRIS and recognition tool already cover birthdays and anniversaries, so I don't see a gap for a group card tool. Any new vendor means a security review and budget approval, and I won't start that for a feature I can mostly get elsewhere.",
+  "objection": "Employee names, emails and birthdays going into one more outside tool, and a vendor I have to justify to procurement when the HRIS is already paid for.",
+  "would_change_my_mind": "If the team keeps asking for farewell cards that our HRIS can't collect, and the free board shows people actually write in it.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

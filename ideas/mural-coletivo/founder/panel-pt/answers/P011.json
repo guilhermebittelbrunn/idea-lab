@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Organizo o recado de despedida quase todo mes e cansa correr atras de cada um no grupo. Pagar R$ 19 pra juntar tudo num lugar so e facil de justificar quando o mural passa de 10 recados, que e o que acontece em time grande.",
+  "objection": "Nao gosto de subir nada da equipe numa ferramenta nova. Pra quem e so um link, ta ok, mas quero ver de onde sai o nome e quem tem acesso aos recados.",
+  "would_change_my_mind": "Uma frase clara dizendo que o mural nao guarda dados pessoais alem dos recados, e que apaga tudo depois da entrega.",
+  "price_too_cheap": 3,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already run farewells and birthdays with a sheet and a generic email, and it takes me ten minutes. I would not hand names, emails and birthdays of our employees to a vendor I have never used without going through GDPR and the security review, and that review takes weeks. The free board is fine for a test, but the team plan is the one that matters to me, and I would not sign it.",
+  "objection": "Uploading employee personal data (name, email, birthday) to a new vendor, and whether we can justify it under GDPR and pass security review.",
+  "would_change_my_mind": "A data processing agreement and a clear statement that the spreadsheet is deleted after import, plus a security review already done by someone else.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

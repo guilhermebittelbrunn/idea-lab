@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Eu sou quem junta o recado de despedida no WhatsApp no dia, e isso tira de mim a cobrança um por um. R$ 19 uma vez, por ocasião, passa sem eu precisar pedir aprovação do financeiro.",
+  "objection": "Se os colegas não abrirem o link, eu continuo cobrando do mesmo jeito, só que agora por um site. Não tenho certeza de que o lembrete resolve a parte em que eu tenho que insistir.",
+  "would_change_my_mind": "Se o lembrete de quem ainda não escreveu não chegar de verdade aos colegas, eu não pago e volto ao WhatsApp.",
+  "price_too_cheap": 3,
+  "price_cheap": 10,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

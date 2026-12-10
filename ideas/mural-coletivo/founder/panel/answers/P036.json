@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The card only works if the vendor knows who is leaving and has their email to deliver the envelope. I would be sending employee names, emails and birthdays to a company I have never heard of, and that is a GDPR and security review I do not want to start for a $7 card.",
+  "objection": "Where does the employee data go, who stores it, and can I get it deleted? I cannot answer that for a new vendor, so I would not upload anyone.",
+  "would_change_my_mind": "A signed DPA, a clear data retention and deletion policy, and a way to run it without sending personal data (for example, the person adds their own delivery email through the link).",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already run these farewell and birthday threads in a Slack channel or a shared Google Slides deck, and it costs nothing. Paying US$ 7 every time someone has a birthday feels absurd when the free way works fine, even if it's a bit more manual.",
+  "objection": "A Slack thread or Google Slides already does this for free, and I'd still have to chase people to write. Why would I pay for something that only changes how the note gets collected?",
+  "would_change_my_mind": "If my boss asked me to stop chasing people for birthday notes, and the team plan's automatic invites and reminders got that work off my plate, I'd look at the US$ 149 a year plan seriously.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 4,
+  "price_too_expensive": 6
+}

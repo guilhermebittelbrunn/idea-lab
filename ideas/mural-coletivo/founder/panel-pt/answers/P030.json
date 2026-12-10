@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu até entendo a ideia, mas não vou subir nome, e-mail e aniversário dos funcionários numa ferramenta nova. Para um recado de despedida, o WhatsApp do time já resolve e não tenho motivo para pagar R$ 19 por isso.",
+  "objection": "Estar guardando dados pessoais de colegas (nome, e-mail, data de aniversário) numa ferramenta que eu não conheço, e a LGPD em cima disso.",
+  "would_change_my_mind": "Se eu pudesse juntar os recados sem cadastrar ninguém e a empresa já tivesse o time usando a ferramenta, sem eu precisar subir planilha nenhuma.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

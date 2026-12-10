@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I collect cards for people leaving and birthdays at the last minute, and a Slack thread or a paper card gets the job done for free. Paying US$ 7 for a card that the whole team is supposed to fill in feels like paying for something I already do for nothing.",
+  "objection": "Why would I switch from the free Slack thread or paper card that everyone already knows, when I'd be paying US$ 7 just to get a page that looks nicer?",
+  "would_change_my_mind": "If HR already sends me the birthdays and start dates and the board is created on its own, without me having to remember anything, so I don't have to chase people for notes.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 6
+}

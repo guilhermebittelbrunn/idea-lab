@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already run birthdays and farewells from a sheet and a Slack channel, and a Slack thread or a Padlet gets a group card done for free. Paying per occasion for something my team does without thinking about it doesn't make sense to me.",
+  "objection": "Why would I pay when a Slack thread or a Google Slides deck already collects messages for nothing? I'd also have to get my team to switch habits for a card that's a nice-to-have.",
+  "would_change_my_mind": "If the people I'm asked to send cards for would actually write a note with the same link, and the automated HR list removed the work of remembering dates, I'd test the Team plan on one year of birthdays.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 12,
+  "price_too_expensive": 15
+}

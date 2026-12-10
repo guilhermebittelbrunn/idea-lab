@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Our HRIS already sends birthday and anniversary reminders, and I already run farewell cards through people who sign up for the work. Another tool means another vendor to review, another login, and one more place where employee birthdays and emails sit.",
+  "objection": "Uploading a spreadsheet of employee names, emails, birthdays and start dates to a new vendor needs a security and privacy review before I can sign anything, and I would have to explain why our HRIS is not enough.",
+  "would_change_my_mind": "A written data processing agreement and a clear answer on where the employee data is stored, plus proof that the team plan replaces a tool we already pay for.",
+  "price_too_cheap": 1,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 25
+}

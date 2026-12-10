@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A card costs me ten minutes and the free board already covers a small farewell. Paying for a new vendor means a security review and a reason to my manager, and this doesn't justify that for a card.",
+  "objection": "Who gets the birthdays and emails of my people, and is this worth a security review and a new vendor when I can just run a group chat or a shared doc?",
+  "would_change_my_mind": "If HR signed off on a company-wide birthday and start-date automation that my manager already approved, and the vendor passed our security review.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 10,
+  "price_too_expensive": 20
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "We already have Bonusly and the HRIS sends its celebrations, so I would have to justify a second tool to my boss. I would try the free board for the next farewell first and only pay if the free one clearly fails.",
+  "objection": "Coworkers will not write unless I chase each one, and a link does not fix that. The reminder helps, but I still end up pinging people myself.",
+  "would_change_my_mind": "If the reminders actually got people to write and I had a farewell coming up that the free board could not cover.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

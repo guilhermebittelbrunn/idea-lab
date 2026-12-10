@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already keep a birthday and anniversary sheet and send a message in Slack, and it costs me nothing. For the free version I would just use a shared link, but the photos, the PDF and the scheduled delivery are what I would need for a card, and that is US$ 7 I would have to justify to myself every time someone leaves.",
+  "objection": "Kudoboard and GroupGreeting are the names people already know, and I do not see why a new tool would be better for collecting messages from my team.",
+  "would_change_my_mind": "If my manager or HR already pays for a team tool and the spreadsheet upload fixes the birthday reminders for everyone, I would try it at no cost to me.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

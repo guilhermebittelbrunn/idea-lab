@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already have Kudos and our HRIS sends birthday reminders, so a new tool for the same job is one more login to explain to the team. I would try the free board for a farewell card, but I would not pay for it when the thing I already use covers it.",
+  "objection": "Why another tool when Kudos already does cards? And I am not uploading names, emails and birthdays of employees to a new vendor without a security review, that is a GDPR and IT headache I do not want.",
+  "would_change_my_mind": "If our current tool could not do photos or a card for someone leaving, and IT had already approved the vendor, I would pay the $7 for one occasion.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

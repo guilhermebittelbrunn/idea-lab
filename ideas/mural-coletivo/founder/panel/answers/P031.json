@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "I'm usually the one who remembers a farewell the day before, and chasing people for messages is the part I hate. A link with no accounts and a single delivery email would save me that, so I'd try it once on the next farewell before committing any budget.",
+  "objection": "Why switch from Kudoboard or GroupGreeting, which everybody already knows? I don't want to put a new brand in front of my whole team on a farewell.",
+  "would_change_my_mind": "If a colleague I trust told me it worked well on a real farewell, with photos and the PDF arriving on time.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

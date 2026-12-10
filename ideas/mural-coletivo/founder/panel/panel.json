@@ -1,0 +1,98 @@
+{
+ "n": 50,
+ "seed": 687816,
+ "customer": {
+  "business": "Mural Coletivo (working name): one shared link where a whole team writes notes and adds photos for one person, delivered together at a set date and time",
+  "target": "People who organize or pay for group cards at work: the coworker or manager who collects farewell and birthday messages, and the HR or People Ops lead at a 20 to 500 person hybrid or remote company in the US, UK, Canada or Australia",
+  "where": "United States, United Kingdom, Canada and Australia, hybrid or remote teams",
+  "age": [
+   25,
+   55
+  ],
+  "segments": [
+   {
+    "name": "Coworker or team lead who organizes the card",
+    "share": 0.4,
+    "income": [
+     55000,
+     120000
+    ]
+   },
+   {
+    "name": "HR, People Ops or office coordinator at a 20 to 500 person company",
+    "share": 0.35,
+    "income": [
+     60000,
+     110000
+    ]
+   },
+   {
+    "name": "HR director, head of people or small company owner who controls the tool budget",
+    "share": 0.25,
+    "income": [
+     110000,
+     250000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Last-minute organizer",
+    "share": 0.15,
+    "how": "Only remembers when the coworker is already leaving and passes a Slack thread or a paper card around the same day."
+   },
+   {
+    "name": "Free tools first",
+    "share": 0.2,
+    "how": "Builds the card in Google Slides, Padlet or Canva and nags each person for a message."
+   },
+   {
+    "name": "Quitter",
+    "share": 0.1,
+    "how": "Finds it too much work and lets the occasion pass with nothing."
+   },
+   {
+    "name": "Spreadsheet calendar keeper",
+    "share": 0.15,
+    "how": "Keeps a birthday and anniversary sheet and sends a generic email or Slack message."
+   },
+   {
+    "name": "Already pays for a recognition tool",
+    "share": 0.1,
+    "how": "Has Bonusly, Kudos or an HRIS with celebrations and asks why another tool."
+   },
+   {
+    "name": "Procurement wary",
+    "share": 0.15,
+    "how": "Any new vendor needs a security review, a reason and budget approval."
+   },
+   {
+    "name": "Culture first",
+    "share": 0.1,
+    "how": "Cares that nobody on the team is forgotten and will spend small amounts to make it happen."
+   },
+   {
+    "name": "Privacy skeptic",
+    "share": 0.05,
+    "how": "Does not want to upload employee names, emails and birthdays to a vendor they do not know."
+   }
+  ],
+  "objections": [
+   "A Slack thread, Google Slides or Padlet already does this for free",
+   "Kudoboard or GroupGreeting is the known name, so why switch",
+   "My HRIS or recognition tool already handles birthdays and anniversaries",
+   "I will not upload employee names, emails and birthdays to a new vendor (GDPR, security review)",
+   "Coworkers will not write unless I chase each one",
+   "An offensive note or wrong photo could go out in public",
+   "$149 a year is hard to justify when a card costs me ten minutes"
+  ],
+  "habits": [
+   "you work three days a week from home and see the team on Zoom or Teams",
+   "there is a Slack channel for everything, including birthdays",
+   "HR sends a generic birthday email each month",
+   "someone leaves the company every month or two",
+   "software spend over a few hundred dollars goes through a manager"
+  ]
+ },
+ "pitch": "Mural Coletivo: one link for the whole team to write a note (and add a photo) for someone leaving, celebrating a birthday or retiring, no account needed. The person receiving sees nothing early: everything arrives together, on the day and hour you set, in an email with a page they can keep or download as a PDF. You get a reminder of who has not written yet and can delete any note before delivery.\nFree for one board with up to 10 notes, text only. Full board (unlimited notes, photos, PDF, themes, reminders): US$ 7 per occasion, paid once by card.\nTeam plan for HR, US$ 149 per year: upload a spreadsheet with name, email, birthday (day and month) and start date, and one week before each date the person's board is created and the team is invited, with nobody having to remember. Kudoboard's Business plan is US$ 299 per year and only automates this above 500 employees."
+}

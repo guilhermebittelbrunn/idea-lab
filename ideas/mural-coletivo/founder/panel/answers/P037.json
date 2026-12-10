@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I can build a farewell card in Google Slides or Canva in about ten minutes for free, and I already nag people for messages anyway. Paying $149 a year to automate a reminder I can set in my calendar in thirty seconds is hard to justify, even if the birthday part is nice.",
+  "objection": "A free tool does the job. The reminders and the team's birthday list are things I can handle with a shared calendar and a spreadsheet, so I don't see what the $149 buys that I don't already have.",
+  "would_change_my_mind": "If my company already pays for a birthday or recognition tool and this replaced it at a lower total cost, or if my boss was willing to expense it for the whole year.",
+  "price_too_cheap": 5,
+  "price_cheap": 20,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

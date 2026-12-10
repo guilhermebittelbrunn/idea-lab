@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu organizo recado de despedida de vez em quando e faço no Canva ou no Padlet sem pagar. Pagar R$ 19 por um mural que eu já consigo montar de graça não faz sentido para mim.",
+  "objection": "Por que eu pagaria se o Padlet ou um grupo de WhatsApp já resolvem? A foto e o PDF bonito parecem um extra que eu não preciso.",
+  "would_change_my_mind": "Se o RH da minha empresa passasse a pagar e eu não precisasse lembrar ninguém de escrever, aí o plano de equipe talvez fizesse sentido.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 19,
+  "price_too_expensive": 30
+}

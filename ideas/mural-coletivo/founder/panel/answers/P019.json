@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "I already run a birthday and anniversary sheet and send a generic message by hand, so a link that collects notes and delivers them on the right day would save me the chasing. For a farewell I would pay $7 to not be the one stuck collecting cards.",
+  "objection": "Kudoboard is the name people recognize, so I would have to explain to my team why they should write on a new link. I would also worry that the note-writers never open the link at all.",
+  "would_change_my_mind": "Seeing that the team plan actually handles the birthday list for my whole company without me touching it, at a price clearly below Kudoboard's.",
+  "price_too_cheap": 1,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

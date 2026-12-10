@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não subo nome, e-mail e aniversário dos funcionários numa ferramenta nova sem saber onde isso fica guardado. Mesmo que o mural seja barato, quem assina por mim é a empresa, e ela pede aprovação do financeiro e motivo claro para qualquer gasto novo.",
+  "objection": "Estou jogando dados pessoais de gente que não consentiu numa ferramenta que não conheço (LGPD). Se vazar ou se a empresa cobrar, a responsabilidade cai em mim.",
+  "would_change_my_mind": "Um contrato de tratamento de dados com a LGPD explicada em português, com prazo de exclusão, e a opção de usar só o primeiro nome e sem data de nascimento.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

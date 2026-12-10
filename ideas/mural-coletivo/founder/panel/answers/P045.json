@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Our HRIS already sends birthday and anniversary reminders, and we already collect farewell notes in a shared doc or a Teams card. A new vendor would mean a security review and budget approval for something that mostly repeats what we do.",
+  "objection": "Another vendor holding employee names, emails and birthdays, when the HRIS already does that and procurement would have to review it first.",
+  "would_change_my_mind": "A proof that it plugs into our HRIS and removes the chasing for notes, so I would not have to run the collection myself and the vendor review would be a one-time cost.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

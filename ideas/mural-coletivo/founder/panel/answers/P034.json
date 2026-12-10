@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "I already spend my week chasing people for birthdays and farewells, so a link that collects notes and delivers them on the day would save me real time. The team plan at $149 a year, if it actually reminds me of every birthday, is the part I would pay for.",
+  "objection": "Kudoboard and GroupGreeting are the names people already know, so I would have to explain a new tool to the team and convince them the cards still look good. I also doubt that an unknown product will reliably send the emails on time.",
+  "would_change_my_mind": "A clear track record: a sample board I can see in full before paying, and confirmation that the delivery email lands in people's inboxes and not in spam.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

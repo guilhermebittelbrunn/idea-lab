@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não subo nome, e-mail e data de aniversário dos funcionários numa ferramenta nova. Sem um contrato claro sobre onde esses dados ficam e como são apagados, não passa pela LGPD na minha cabeça, e o plano de equipe é justamente o que pede essa planilha.",
+  "objection": "Estar pedindo a planilha inteira de funcionários para uma startup que eu não conheço, e ter que explicar isso para o jurídico.",
+  "would_change_my_mind": "Um documento de tratamento de dados (DPA) em português, com armazenamento no Brasil e apagamento automático depois da data.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

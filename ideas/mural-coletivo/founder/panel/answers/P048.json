@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I would start with the free board for the next farewell and see if people actually write. Anything paid goes through procurement: a new vendor needs a security review and budget approval, and I am not doing that for a card service with employee birthdays and emails in it.",
+  "objection": "Who gets the birthday and start-date spreadsheet, where is it stored, and how long before a security review clears it? That is the first thing my manager and IT will ask.",
+  "would_change_my_mind": "A short data processing note I can forward to IT, plus a company card payment path so the US$ 7 is a normal approved expense and not a new vendor.",
+  "price_too_cheap": 1,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 25
+}

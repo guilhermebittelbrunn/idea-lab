@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "We already have Bonusly and the HRIS celebrations, so a new tool for the same job needs a clear reason. The free board with 10 text notes covers a small farewell, and I would not pay $7 for a card the team fills in anyway.",
+  "objection": "Coworkers will not write unless I chase each one, and the $7 card does nothing about that. The reminder helps a little, but I still end up in their inbox.",
+  "would_change_my_mind": "If the team plan replaced the chasing, with the birthdays and start dates loaded once and the boards and invitations going out on their own, I would look at the $149 plan seriously.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

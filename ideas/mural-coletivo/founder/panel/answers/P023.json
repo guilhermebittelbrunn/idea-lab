@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Chasing people for a farewell message is the part of my job I hate, and the free board caps at 10 notes, which a real team blows past in a day. Paying seven dollars for the occasion that matters, with photos and the PDF, is less than the time I'd lose otherwise.",
+  "objection": "Whatever goes out goes out under my name. I'd need to see the notes before delivery, not just be able to delete the ones I notice.",
+  "would_change_my_mind": "A preview of the full email and the PDF before it goes out, so I can check every note and photo myself.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

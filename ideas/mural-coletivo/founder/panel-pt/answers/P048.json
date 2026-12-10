@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Sou eu que corro atrás de todo mundo no WhatsApp na última hora. Se o link junta os recados sozinho e ainda chega tudo de uma vez no dia, pago os R$ 19 sem pensar, porque isso me poupa umas duas horas de cobrança.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um. Um link a mais no grupo vira mais uma coisa esquecida.",
+  "would_change_my_mind": "Se o time não respondesse sem eu cobrar, eu não pagaria: o valor está em alguém escrever de fato.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

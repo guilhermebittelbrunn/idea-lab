@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I already have Bonusly and the HRIS sends a birthday reminder, so the value is mostly a nicer page. A group card takes me ten minutes in a shared doc, and I would not pay $149 a year to automate something that is already close to free for me.",
+  "objection": "Why pay anything when the card I already send costs me ten minutes and the company tools cover the reminders?",
+  "would_change_my_mind": "If my company stopped covering the tools and leadership asked me to run farewells for the whole team every month, a team plan that saves that time could make sense.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 6,
+  "price_too_expensive": 10
+}
