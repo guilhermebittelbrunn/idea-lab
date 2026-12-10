@@ -2,20 +2,20 @@
 etapa: monetize
 veredito: continue
 data: 2026-12-10
-resumo: Recomendo pagamento único de R$ 179 (US$ 31,44) quando a tolerância acaba, com garantia de devolução. Cada carta deixa US$ 26,85 (85%) e o ano 1 fecha com US$ 2.169 de lucro. A R$ 149, a receita fica em US$ 26 e a nota de Receita em 2.
+resumo: Aprovada: nota 26 de 35 (mínimo 25). Cobrança escolhida: pagamento único de R$ 179 (US$ 31,44) quando a tolerância acaba, com garantia de 30 dias. Cada carta deixa US$ 26,85 (85%) e o ano 1 fecha com US$ 2.169 de lucro.
 ---
 
 # Monetização: Obra na Planta
 
-> **Etapa:** Monetização (`/monetize`) · **Veredito:** continue · 2026-12-10
+> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada, nota 26 de 35 (mínimo 25) · 2026-12-10
 >
-> Recomendo pagamento único de R$ 179 (US$ 31,44) quando a tolerância acaba, com garantia de devolução. Cada carta deixa US$ 26,85 (85%) e o ano 1 fecha com US$ 2.169 de lucro. A R$ 149, a receita fica em US$ 26 e a nota de Receita em 2.
+> Aprovada: nota 26 de 35 (mínimo 25). Cobrança escolhida: pagamento único de R$ 179 (US$ 31,44) quando a tolerância acaba, com garantia de 30 dias. Cada carta deixa US$ 26,85 (85%) e o ano 1 fecha com US$ 2.169 de lucro.
 >
-> **Próximo passo:** pergunta em aberto no board: o modelo de cobrança (recomendado: pagamento único de R$ 179 com garantia). Com a resposta, os planos se fecham e o `/seo` usa o preço para calcular o CAC máximo.
+> **Próximo passo:** o `/seo` usa os US$ 26,85 por carta para calcular o CAC máximo.
 
 ## Modelo de cobrança
 
-**Recomendado, à espera da resposta no board:** acompanhamento grátis e pagamento único de **R$ 179** quando o prazo
+**Escolhido no board em 2026-12-10, como recomendado:** acompanhamento grátis e pagamento único de **R$ 179** quando o prazo
 de entrega e a tolerância de 180 dias acabam. O pagamento libera a conta da indenização do art. 43-A mês a mês e a
 carta de notificação em PDF, atualizadas enquanto durar o atraso. Quem pagar tem garantia de devolução de 30 dias
 se a conta não bater com o contrato que digitou.
@@ -42,7 +42,7 @@ Receita por cliente no primeiro ano, no Brasil (único mercado de lançamento), 
 
 | Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 | --- | --- | --- | --- |
-| Pagamento único de R$ 179 no atraso, com garantia (recomendado) | O comprador, quando a tolerância acaba | US$ 31,44 (R$ 179) | Ninguém cobra pela conta e pela carta. O substituto pago é o advogado que cobra só no êxito (52 de 100 citam) |
+| Pagamento único de R$ 179 no atraso, com garantia (escolhido) | O comprador, quando a tolerância acaba | US$ 31,44 (R$ 179) | Ninguém cobra pela conta e pela carta. O substituto pago é o advogado que cobra só no êxito (52 de 100 citam) |
 | Pagamento único de R$ 149 no atraso (o da triagem) | O comprador, quando a tolerância acaba | US$ 26,17 (R$ 149) | Igual ao de cima; fica dentro da faixa aceitável do painel (R$ 29,53 a R$ 149) |
 | Assinatura de R$ 19,90 por mês enquanto durar o atraso | O comprador, do fim da tolerância até a entrega | US$ 20,98 (R$ 119,40) se o atraso pago durar 6 meses (estimativa) | Calculadoras grátis (Banco Central, MySide, Partnr) não cobram. Painel rápido: 0 de 20 |
 | Êxito: 10% da indenização quando a construtora pagar | O comprador, na entrega das chaves | Perto de US$ 0 no 1º ano: a indenização só é paga na entrega. Depois, US$ 79 (R$ 450) no exemplo de R$ 75 mil pagos e 6 meses de atraso | É o modelo do advogado. 4 de 100 pedem "só se a construtora pagar" |
@@ -56,7 +56,7 @@ O êxito parece o mais rentável, mas não serve aqui:
 
 ## Planos
 
-Fechados com o modelo recomendado. Mudam se a resposta for outra.
+Fechados com o modelo escolhido no board.
 
 | Plano | O que inclui | Para quem |
 | --- | --- | --- |
@@ -88,6 +88,12 @@ condição do conselho que continua aberta.
 
 Um preço convertido do Brasil não serviria ao México nem à Espanha. Nos dois, o produto perde a conta do INCC e
 do art. 43-A, e o preço sai de uma pesquisa própria quando a expansão for decidida.
+
+## Nota
+
+O critério Potencial de receita sobe de 2 para 3: R$ 179 dá US$ 31,44 por cliente no primeiro ano, acima de
+US$ 30. A nota da triagem passa de 25 para 26 de 35 (mínimo 25). Ela volta a 25 se o dólar passar de R$ 5,96 ou
+se o teste com compradores reais obrigar a descer para R$ 149.
 
 ## Faixa de preço
 
@@ -159,8 +165,7 @@ Nenhum item de expansão tem prova de pagamento, então a nota de Receita conta 
 
 ## Perguntas em aberto
 
-1. **No board:** o modelo de cobrança. Recomendado: pagamento único de R$ 179 com garantia de 30 dias.
-2. Teste de preço com compradores reais, de preferência num prédio já atrasado: R$ 149 contra R$ 179 e a taxa real
+1. Teste de preço com compradores reais, de preferência num prédio já atrasado: R$ 149 contra R$ 179 e a taxa real
    de reembolso. Nenhum painel simulado responde isso.
-3. Orçamento real da revisão jurídica da carta e da página de garantia.
-4. Se a Stripe libera o Pix na conta. Sem Pix, o comprador paga com cartão ou Boleto.
+2. Orçamento real da revisão jurídica da carta e da página de garantia.
+3. Se a Stripe libera o Pix na conta. Sem Pix, o comprador paga com cartão ou Boleto.
