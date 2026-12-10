@@ -111,7 +111,7 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 - Arquivo de cada etapa: `idea.md`, `triage.md`, `market.md`, `pricing.md` (monetize), `seo.md`,
   `brand.md`, `screens-review.md` (screens; o `SCREENS.md` é gerado e não carrega veredito),
   `simulation.md` (simulate) e `decision.md`. O `variants.md` não é arquivo de etapa: guarda as variantes que
-  qualquer etapa testou (seção 7).
+  qualquer etapa testou (seção 7). O `refine.md` também não: guarda a lapidação (seção 13).
 - **Versão vigente da ideia:** o `idea.md`, ou a variante escolhida no `variants.md` quando houve `pivot`. As
   etapas seguintes trabalham sobre a versão vigente, e o `pivot` conta como `continue` para quem lê o veredito.
 - **Veredito mais recente** é o do último arquivo de etapa que existe, nessa ordem, que é a do
@@ -121,9 +121,11 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
   motivo.
 - Todo `kill` e todo `pivot` gravam também o `ideas/<slug>/lesson.md`, no mesmo commit da etapa (seção 9).
 - **Quem descarta é quem acompanha o board.** No board, o `kill` não descarta sozinho: vira uma pergunta, numa
-  chamada `ask`, com três opções: "Descartar" (a recomendada), "Seguir mesmo assim" e "Seguir com a variante
-  <id>" (a melhor do `variants.md`, quando houver uma). A etapa grava os arquivos dela com o veredito `kill`,
-  termina com `needs_input`, e o card fica na coluna da etapa esperando a resposta.
+  chamada `ask`, com as opções "Descartar", "Lapidar e triar de novo" (só na Triagem, com nota 21 ou mais e sem
+  lapidação anterior; seção 13), "Seguir mesmo assim" e "Seguir com a versão <nome>" (a melhor do
+  `variants.md`, quando houver uma). A recomendada é "Lapidar e triar de novo" quando ela aparece, e "Descartar"
+  nos outros casos. A etapa grava os arquivos dela com o veredito `kill`, termina com `needs_input`, e o card fica
+  na coluna da etapa esperando a resposta.
 - **Na rodada seguinte**, com a resposta no `get_card`, a etapa não refaz a análise; ela aplica a decisão:
   - "Descartar": termina com `outcome: discarded` e o motivo na primeira linha do `summary`. O
     `.kanban/board.yml` manda o card para a Graduação (`discard.via: graduate`): o `/graduate` grava o resultado
@@ -131,7 +133,9 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
     no merge, o card vai para Descartados;
   - "Seguir mesmo assim": muda o veredito do arquivo da etapa para `continue`, com `decisao:` (quem decidiu e a
     data) no frontmatter, e termina com `success`;
-  - "Seguir com a variante": muda o veredito para `pivot`, com `variante: <id>`, e termina com `success`.
+  - "Seguir com a versão": muda o veredito para `pivot`, com `variante: <id>`, e termina com `success`;
+  - "Lapidar e triar de novo": a Triagem roda a lapidação (seção 13) e, em seguida, a triagem inteira sobre a
+    versão lapidada, na mesma rodada.
 - **Avançar o card é seguir.** Quando uma pessoa leva adiante um card cuja ideia está com `kill` (arrasta para
   uma coluna seguinte ou clica em "Aprovar e seguir": `run.trigger` `drag` ou `approve` no `get_card`), isso
   vale como "Seguir mesmo assim". A etapa que começa troca o veredito do arquivo que deu o `kill` para
@@ -144,6 +148,10 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 - Se uma etapa rodar numa ideia já morta sem que uma pessoa a tenha disparado (o board avançou sozinho, com
   `run.trigger` `transition`), ela lê o veredito, não faz nenhum trabalho e termina com `success` e o resumo
   "ideia descartada em <etapa>".
+- **Voltar para a Triagem é lapidar.** Quando uma pessoa leva de volta para a Triagem uma ideia cuja última
+  triagem ficou abaixo do corte (reprovada, ou seguida mesmo assim) com nota 21 ou mais, a Triagem lapida antes de
+  triar de novo, sem perguntar (seção 13). Uma ideia descartada volta pelo "Reabrir" do card e pelo arraste de
+  Tarefas para a Triagem.
 
 ## 4. Outras regras
 
@@ -172,7 +180,8 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 | MiroFish fora do ar | Pula a simulação e registra o motivo; não falha a etapa (seção 6) |
 | Resposta escrita que pede algo além das opções | Faça o que ela pede nesta rodada (outro idioma, mais nomes, outro público) e, se ainda houver escolha, pergunte de novo; não trate como comentário |
 | Rodadas do MiroFish | 10 |
-| Veredito `kill` em qualquer etapa | Vira pergunta: Descartar (recomendado), Seguir mesmo assim ou Seguir com a variante (seção 3); num ciclo, descarta e registra em "Para revisar" |
+| Veredito `kill` em qualquer etapa | Vira pergunta: Descartar, Lapidar e triar de novo (Triagem com nota 21 ou mais), Seguir mesmo assim ou Seguir com a versão (seção 3); num ciclo, descarta e registra em "Para revisar" |
+| Lapidar ou descartar | Lapidar é a recomendada com nota de 21 a 24 na Triagem e sem lapidação anterior; nos outros casos, Descartar |
 | Variante que passa no `/triage` | `pivot` direto; a aprovação da coluna Triagem é o "sim" |
 | Variante que passa em outra etapa | Vira pergunta, com a variante recomendada (é decisão de produto); num ciclo, decisão com `product: true` |
 | Mais de uma variante passa | A de maior nota; no empate, a de maior nota em Operação enxuta e depois em Potencial de receita |
@@ -210,7 +219,9 @@ nova.
 | Como cobra | O modelo | avulso → por evento, assinatura, pacote de créditos, atacado para revendedor, licença por turma ou equipe |
 | O que soma | O produto em volta do núcleo | o que cria recorrência, loop ou ticket maior; ou um MVP menor, quando o problema é o tamanho |
 
-- **Na Triagem:** até quatro variantes, uma por eixo, cada uma com evidência e nota pela mesma régua. O
+- **Na Triagem:** até quatro variantes, uma por eixo, cada uma com evidência e nota pela mesma régua. Depois, uma
+  **variante combinada**: as mudanças dos dois eixos que mais subiram a nota, juntas, com pesquisa e nota
+  próprias. Um eixo sozinho raramente resolve dois critérios baixos; a combinação concorre com as outras. O
   conselho roda de novo só para a melhor. Se ela passar no corte e no gate A, o veredito é `pivot`.
 - **No `/decide`:** não há variantes novas. Ele julga a versão vigente com tudo o que as etapas levantaram e, se
   reprovar, diz no motivo qual eixo poderia salvar a ideia numa rodada nova.
@@ -229,16 +240,17 @@ resumo: <quantas variantes, a melhor e a nota dela, e se alguma passou>
 
 # Variantes: <nome de trabalho>
 
-> **Etapa:** <coluna que testou por último> (`/<comando>`) · **Veredito:** <da etapa> · <AAAA-MM-DD>
+> **Etapa:** <coluna que testou por último> (`/<comando>`) · **Resultado:** <da etapa, em palavras> · <AAAA-MM-DD>
 >
 > <o resumo do frontmatter>
 >
-> **Próximo passo:** <a variante escolhida segue, ou o que faria uma nova rodada passar>
+> **Próximo passo:** <a versão escolhida segue, ou o que faria uma nova rodada passar>
 
-| id | Eixo | O que muda | Nota | Passa? |
+| id | Eixo | O que muda | Nota (mínimo 25) | Passa? |
 | --- | --- | --- | --- | --- |
-| original | | a ideia como está no idea.md | 22/35 | não |
-| casamento | quem paga | o casal compra uma cápsula para os convidados, aberta no 1º aniversário | 27/35 | sim |
+| original | | a ideia como está no idea.md | 22 de 35 | não |
+| casamento | quem paga | o casal compra uma cápsula para os convidados, aberta no 1º aniversário | 24 de 35 | não |
+| casamento-pacote | combinada: quem paga + como cobra | a cápsula do casal vendida em pacote por convidado | 26 de 35 | sim |
 
 ## <id>
 O que muda, a nota de cada critério com a evidência e o que precisa ser verdade para dar certo.
@@ -285,7 +297,7 @@ resumo: <a lição em uma frase, para quem vai ter a próxima ideia>
 
 # <nome>: <a lição em uma linha>
 
-> **Etapa:** <coluna do board> (`/<comando>`) · **Veredito:** <kill ou pivot> · <AAAA-MM-DD>
+> **Etapa:** <coluna do board> (`/<comando>`) · **Resultado:** <Reprovada ou Aprovada com ajuste> · <AAAA-MM-DD>
 >
 > <o resumo do frontmatter>
 >
@@ -349,12 +361,12 @@ Quem acompanha pelo board lê os arquivos sem conhecer a estrutura do repositór
 onde veio e o que concluiu logo no começo. Todo arquivo que uma etapa grava para ser lido (o `.md` da etapa, o
 `variants.md` e o `lesson.md`) segue duas regras:
 
-- o frontmatter traz `resumo`: uma ou duas frases, até 280 caracteres, com o que a etapa concluiu e o número que
-  importa;
+- o frontmatter traz `resumo`: uma ou duas frases, até 280 caracteres, que começam pelo resultado em palavras e
+  pela nota (seção 14) e dizem o número que importa;
 - logo depois do título vem o bloco "Resumo", que é a primeira coisa que a pessoa lê:
 
 ```markdown
-> **Etapa:** <coluna do board> (`/<comando>`) · **Veredito:** <continue, pivot ou kill> · <AAAA-MM-DD>
+> **Etapa:** <coluna do board> (`/<comando>`) · **Resultado:** <Aprovada, Aprovada com ajuste ou Reprovada> · <AAAA-MM-DD>
 >
 > <o resumo do frontmatter>
 >
@@ -364,3 +376,91 @@ onde veio e o que concluiu logo no começo. Todo arquivo que uma etapa grava par
 Arquivos de apoio (`founder/`, JSON, `screens/`, os documentos gerados pelo kickoff) não levam o bloco. No board,
 a etapa liga com `attach_artifact` o arquivo dela e cada arquivo de apoio que a pessoa precisa ver para aprovar,
 com o `resumo` no campo `summary`: é a frase que o board mostra ao lado do arquivo, no grupo da etapa.
+
+## 12. De onde vêm as ideias
+
+As primeiras ideias reprovaram quase todas pelo mesmo motivo: app pequeno para consumidor ou autônomo, com uma
+alternativa grátis e ticket baixo, o que derruba Disposição a pagar e Potencial de receita. As que passaram
+cobravam em dólar de quem já paga um concorrente. Por isso a descoberta e o rascunho começam de onde o dinheiro
+já circula.
+
+- **Fontes, da melhor para a pior:**
+  1. concorrente que cobra e tem clientes reclamando (avaliações nas lojas, Reclame Aqui, Trustpilot, fóruns):
+     a régua já dá 4 ou 5 em Disposição a pagar;
+  2. produto que vende num mercado-alvo e não atende outro: sem português ou espanhol, ou sem o meio de pagamento
+     local (seção 10);
+  3. obrigação com multa ou prazo (lei, norma, contrato) num nicho de empresas ou profissionais;
+  4. loja de apps de uma plataforma (Shopify, Chrome, Notion, HubSpot, Slack, Atlassian), onde a própria loja é
+     o canal;
+  5. trabalho que um profissional faz à mão e cobra, e que o app faria sozinho.
+- **O que precisa de resposta no rascunho:** se um substituto grátis entrega o núcleo da ideia (padrão
+  `substituto-gratis`), o rascunho diz o que o produto faz que ele não faz; se a cobrança é uma compra única
+  abaixo de US$ 30, diz por que o cliente paga de novo (padrão `ticket-baixo`). Sem essas respostas, a triagem
+  limita as notas, como a seção 1 manda.
+- **Piso da descoberta:** a descoberta só propõe uma ideia com fonte para Disposição a pagar 3 ou mais e para
+  Potencial de receita 3 ou mais (em dólar, no melhor mercado-alvo), e põe na proposta a nota estimada das duas
+  e de onde ela veio.
+- **Vantagem de quem faz:** o `idea.md` registra se quem pediu tem acesso a um nicho, a um canal, a uma base de
+  clientes ou a um conhecimento difícil de copiar. Com o que for verificável, isso entra como evidência de
+  Aquisição barata.
+
+## 13. Lapidação
+
+Uma ideia que reprova perto do corte costuma ter um ou dois critérios baixos que mudam com outra versão: outro
+comprador, outro mercado, outra cobrança ou uma peça a mais no produto. A lapidação procura essa versão antes de a
+ideia ir para o arquivo. Quem lapida é a Triagem (`/triage <slug> --refine`, ou no board pela resposta "Lapidar e
+triar de novo" e pela volta do card à Triagem, seção 3).
+
+- **Quando:** nota de 21 a 24 na última triagem (a original ou a melhor variante) e nenhum `refine.md` na pasta.
+  Uma ideia já lapidada só lapida de novo com fato novo: um comentário no card, uma resposta escrita ou um
+  `idea.md` editado depois da lapidação.
+- **Como:**
+  1. Liste os critérios abaixo de 4 e, para cada um, o que faria a nota subir: a evidência que falta (e onde
+     procurar) ou a mudança no produto, no comprador, no mercado ou na cobrança.
+  2. Monte até três versões que combinem mudanças de eixos diferentes (seção 7), cada uma atacando os dois
+     critérios mais baixos ao mesmo tempo, com pesquisa própria (URL e data).
+  3. Dê a nota de cada versão. Um critério só sobe com evidência nova, citada ao lado; argumento sem fonte não
+     sobe nota.
+  4. Até três rodadas, cada uma partindo da melhor versão da anterior. Pare quando uma versão passar no corte e
+     no gate A, ou quando a rodada subir menos de 1 ponto.
+  5. A melhor versão vira o novo `idea.md` (a anterior fica no git e no `refine.md`), e a triagem roda de novo,
+     inteira, sobre ela: conselho, concorrentes, painel rápido e nota. A nota que vale é a dessa triagem, não a
+     da lapidação.
+- **Registro:** `ideas/<slug>/refine.md` com a escada de notas (rodada, versão, nota, o que mudou e a fonte de
+  cada subida), no formato do `/triage`.
+- **Ideia que estava no arquivo:** ao voltar a andar, o `outcome.md` antigo sai (o git guarda), e o `lesson.md`
+  continua; se ela reprovar de novo, ganha uma seção nova.
+- **Ideia que já tinha passado da Triagem** (seguida mesmo assim abaixo do corte): os arquivos das etapas
+  seguintes saem no mesmo commit da lapidação (o git guarda). Eles analisaram a versão anterior, e a ideia refaz
+  essas etapas.
+
+## 14. Linguagem do board
+
+Quem acompanha pelo board não precisa conhecer os termos do motor. Os valores do frontmatter continuam os mesmos
+(`continue`, `pivot`, `kill`), porque os comandos leem esses valores. Todo texto que uma pessoa lê (o `summary`, o
+`resumo`, o bloco "Resumo", as perguntas e as seções dos arquivos) usa as palavras da segunda coluna.
+
+| Termo do motor | Para quem lê |
+| --- | --- |
+| `continue` | Aprovada |
+| `pivot` | Aprovada com ajuste: segue a versão "<nome da variante>" |
+| `kill` | Reprovada |
+| `graduate` | Aprovada para virar produto |
+| nota 25/35 | nota 25 de 35 (mínimo 25) |
+| gate A, B e C | checagem da Triagem, das Telas e da Decisão |
+| FUND (conselho) | investiria |
+| FUND IF (conselho) | investiria, com condições |
+| PASS (conselho) | não investiria |
+| variante | versão alternativa |
+| painel rápido e painel completo | 20 e 100 compradores simulados |
+| scorecard | notas por critério |
+| lapidação | ajuste da ideia para tentar passar |
+
+**Resultado na primeira linha.** O `summary` de toda etapa que dá veredito abre com:
+
+`### <Etapa> — <Aprovada | Aprovada com ajuste | Reprovada>: nota <n> de 35 (mínimo 25)`
+
+Nas etapas sem nota, sem a parte da nota. A linha seguinte é "Por quê:", com os dois critérios que decidiram, em
+palavras ("a planilha grátis já resolve: Disposição a pagar 2 de 5"). O `resumo` do arquivo começa com o mesmo
+resultado. Quando o board aceitar um campo de resultado no `complete_stage`, mande nele o rótulo curto
+("Reprovada · 23/35").
