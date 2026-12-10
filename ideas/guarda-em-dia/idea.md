@@ -5,7 +5,7 @@ status: proposed
 etapa: idea
 veredito: continue
 data: 2026-12-10
-resumo: App de coparentalidade para pais separados (calendário com trocas, despesas com comprovante e saldo, recados que ninguém apaga, relatório em PDF), lançado em espanhol. Risco principal: o OurFamilyWizard ganhou app em espanhol em fevereiro de 2026.
+resumo: "App de coparentalidade para pais separados (calendário com trocas, despesas com comprovante e saldo, recados que ninguém apaga, relatório em PDF), lançado em espanhol. Risco principal: o OurFamilyWizard ganhou app em espanhol em fevereiro de 2026."
 ---
 
 # Guarda em Dia
