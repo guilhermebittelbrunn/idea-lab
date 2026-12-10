@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1620">
+<title>Criar a casa | Racha Casa</title>
+<meta name="description" content="Racha Casa divide as contas da casa e entrega o Pix pronto de cada morador.">
+<meta name="theme-color" content="#D2C9B9">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: playful · theme: brand (werkstatt: putty, from brand.md)
+ * paper: #D2C9B9 · accent: #B71C07 · display: Jost · body: Karla
+ * nav: top bar with the wordmark only, first visit · signature: the three split modes, each explained with rent in reais · states: empty, validation error, saving, success
+ * axes: mid/geometric-sans/chromatic-red · posture: full-palette · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the figures are a sample house, labelled as such in the review */
+
+h1, h2, h3 { text-transform: uppercase; }
+.wrap { max-width: 1200px; margin-inline: auto; padding-inline: var(--space-xl); }
+.topbar { border-bottom: var(--rule-bar) solid var(--color-ink); }
+.topbar .wrap { display: flex; align-items: center; gap: var(--space-lg); min-height: 64px; }
+.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; text-decoration: none; color: var(--color-ink); }
+.house { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); cursor: pointer; }
+.house:hover { background: var(--color-paper-3); }
+.nav { display: flex; gap: var(--space-xs); margin: 0; padding: 0; list-style: none; }
+.nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-sm); font-weight: 600; font-size: var(--text-sm); text-decoration: none; color: var(--color-ink); }
+.nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.account { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); }
+.plan { font-weight: 600; color: var(--color-muted); }
+.avatar { display: inline-grid; place-items: center; width: 40px; height: 40px; border: var(--rule-bar) solid var(--color-ink); background: var(--color-accent-2); color: var(--color-ink); font: 700 var(--text-sm)/1 var(--font-display); cursor: pointer; }
+main { padding-block: var(--space-xl) var(--space-2xl); }
+.head { display: flex; align-items: end; justify-content: space-between; gap: var(--space-lg); padding-bottom: var(--space-lg); border-bottom: var(--rule-box) solid var(--color-ink); }
+.head h1 { font-size: var(--text-3xl); max-width: none; }
+.head p { color: var(--color-muted); margin-top: var(--space-xs); }
+.actions { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-lg); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); text-transform: uppercase; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn[aria-busy="true"] { cursor: progress; }
+.btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
+.btn--small { min-height: 36px; padding: 0 var(--space-sm); font-size: var(--text-xs); }
+a:hover { text-decoration-thickness: 3px; }
+.figure { font: 700 var(--text-3xl)/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.label { font-weight: 600; font-size: var(--text-sm); color: var(--color-muted); }
+.muted { color: var(--color-muted); }
+table { width: 100%; border-collapse: collapse; border-top: var(--rule-bar) solid var(--color-ink); font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 600; font-size: var(--text-sm); color: var(--color-muted); padding: var(--space-sm) var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); }
+td { padding: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+.tag { display: inline-block; padding: var(--space-3xs) var(--space-xs); font-weight: 600; font-size: var(--text-xs); border: var(--rule-hair) solid var(--color-ink); }
+.tag--owes { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.tag--paid { background: var(--color-accent-2); border-color: var(--color-accent-2); color: var(--color-ink); }
+.states { margin-top: var(--space-2xl); }
+.states > h2 { max-width: none; font-size: var(--text-xl); padding-bottom: var(--space-sm); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.state-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-left: var(--rule-bar) solid var(--color-ink); }
+.state { padding: var(--space-lg); border-right: var(--rule-bar) solid var(--color-ink); border-bottom: var(--rule-bar) solid var(--color-ink); display: grid; gap: var(--space-sm); align-content: start; min-width: 0; }
+.state h3 { font-size: var(--text-md); }
+.state-name { font-weight: 600; font-size: var(--text-sm); color: var(--color-muted); }
+.skel { display: block; height: 14px; background: var(--color-paper-2); }
+.skel--lg { height: 36px; width: 60%; }
+.well { background: var(--color-paper-3); padding: var(--space-md); }
+.alert { padding: var(--space-md); border: var(--rule-bar) solid var(--color-accent); background: var(--color-paper-3); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field legend { font-weight: 600; font-size: var(--text-sm); }
+.input { min-height: 44px; width: 100%; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); border-radius: 0; background: var(--color-paper-3); color: var(--color-ink); }
+.input:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 0; }
+.input[aria-invalid="true"] { border-color: var(--color-accent); }
+.error-text { color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; }
+.error-text::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: var(--space-xs); background: var(--color-accent); }
+.hint { font-size: var(--text-sm); color: var(--color-muted); }
+.seg { display: flex; flex-wrap: wrap; border: 0; padding: 0; margin: 0; gap: 0; }
+.seg legend { margin-bottom: var(--space-2xs); }
+.seg input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.seg label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-md); border: var(--rule-bar) solid var(--color-ink); margin-right: calc(-1 * var(--space-3xs)); font-weight: 600; font-size: var(--text-sm); cursor: pointer; background: var(--color-paper-3); }
+.seg input:checked + label { background: var(--color-ink); color: var(--color-paper); }
+.seg input:focus-visible + label { outline: 3px solid var(--color-focus); outline-offset: 2px; position: relative; }
+.req { color: var(--color-ink); }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); padding: var(--space-xs) var(--space-sm); background: var(--color-ink); color: var(--color-paper); z-index: var(--z-toast); }
+.skip:focus-visible { top: var(--space-md); }
+body { touch-action: manipulation; }
+
+.intro { max-width: 60ch; }
+.sheet { margin-top: var(--space-lg); border: var(--rule-box) solid var(--color-ink); max-width: 56rem; }
+.block { padding: var(--space-lg); display: grid; gap: var(--space-md); }
+.block + .block { border-top: var(--rule-bar) solid var(--color-ink); }
+.block h2 { font-size: var(--text-xl); }
+.modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 0; padding: 0; margin: 0; }
+.modes legend { margin-bottom: var(--space-xs); }
+.modes input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.modes label { display: grid; gap: var(--space-2xs); padding: var(--space-md); border: var(--rule-bar) solid var(--color-ink); margin-right: calc(-1 * var(--space-3xs)); cursor: pointer; background: var(--color-paper-3); min-height: 100%; }
+.modes label strong { font-weight: 600; font-size: var(--text-md); }
+.modes label span { font-size: var(--text-sm); }
+.modes input:checked + label { background: var(--color-ink); color: var(--color-paper); }
+.modes input:focus-visible + label { outline: 3px solid var(--color-focus); outline-offset: 2px; position: relative; }
+.mates { display: grid; gap: var(--space-xs); }
+.mate { display: grid; grid-template-columns: 2rem minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--space-sm); align-items: center; }
+.mate .n { font: 700 var(--text-lg)/1 var(--font-display); }
+.bar { display: flex; justify-content: space-between; align-items: center; padding: var(--space-md) var(--space-lg); border-top: var(--rule-box) solid var(--color-ink); }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="casa.html" translate="no">Racha Casa</a><div class="account"><button class="avatar" type="button" aria-label="Conta de Bruna">B</button></div></div></header>
+<main class="wrap" id="conteudo">
+<div class="head"><div><h1>Monte a sua casa</h1><p class="intro">Um passo só: nome, como vocês dividem e quem mora junto. Dá para mudar tudo depois.</p></div></div>
+<form class="sheet" action="#" method="post">
+<div class="block"><div class="field"><label for="nome">Nome da casa <span class="req" aria-hidden="true">*</span></label><input class="input" id="nome" name="nome" autocomplete="off" value="Apê da Augusta" required></div></div>
+<div class="block"><fieldset class="modes"><legend class="label">Como vocês dividem, na maior parte das contas</legend>
+<input type="radio" name="modo" id="m1" checked><label for="m1"><strong>Igual</strong><span>Aluguel de R$ 3.200 entre 4: R$ 800 para cada.</span></label>
+<input type="radio" name="modo" id="m2"><label for="m2"><strong>Porcentagem</strong><span>Quarto maior paga 30%: R$ 960 do aluguel.</span></label>
+<input type="radio" name="modo" id="m3"><label for="m3"><strong>Pela renda</strong><span>Quem ganha R$ 6.000 de R$ 15.000 paga 40%: R$ 1.280.</span></label>
+</fieldset><p class="hint">Cada conta pode ter a própria divisão e tirar quem não participa.</p></div>
+<div class="block"><h2>Quem mora junto</h2><div class="mates"><div class="mate"><span class="n">1</span><input class="input" aria-label="Nome do morador 1" name="morador1" autocomplete="off" value="Bruna (você)"><input class="input" aria-label="Chave Pix do morador 1" placeholder="CPF, celular, e-mail ou chave aleatória…" spellcheck="false" autocomplete="off" name="chave1" value="7d9f0c2e-4b1a-4e8f-9c3d-2a6b5e1f8c40"></div><div class="mate"><span class="n">2</span><input class="input" aria-label="Nome do morador 2" name="morador2" autocomplete="off" value="Caio"><input class="input" aria-label="Chave Pix do morador 2" placeholder="CPF, celular, e-mail ou chave aleatória…" spellcheck="false" autocomplete="off" name="chave2" value="c41e8a90-3f27-4d6b-b8e2-91f0d5a7c316"></div><div class="mate"><span class="n">3</span><input class="input" aria-label="Nome do morador 3" name="morador3" autocomplete="off" value="Júlia"><input class="input" aria-label="Chave Pix do morador 3" placeholder="CPF, celular, e-mail ou chave aleatória…" spellcheck="false" autocomplete="off" name="chave3" value=""></div><div class="mate"><span class="n">4</span><input class="input" aria-label="Nome do morador 4" name="morador4" autocomplete="off" value="Rafael"><input class="input" aria-label="Chave Pix do morador 4" placeholder="CPF, celular, e-mail ou chave aleatória…" spellcheck="false" autocomplete="off" name="chave4" value=""></div></div>
+<div><button class="btn btn--small" type="button">Adicionar morador</button></div>
+<p class="hint">Sem chave Pix, a pessoa paga, mas não recebe pelo app. De 2 a 12 moradores.</p></div>
+<div class="bar"><span class="hint">4 moradores</span><button class="btn btn--primary" type="submit">Criar a casa</button></div>
+</form>
+<section class="states" aria-labelledby="outros"><h2 id="outros">Outros estados</h2><div class="state-grid">
+<div class="state"><span class="state-name">Vazio</span><p>Nome em branco e um morador só, você. O botão de criar pede pelo menos mais uma pessoa.</p><div><button class="btn btn--primary btn--small" type="button" aria-disabled="true">Criar a casa</button></div></div>
+<div class="state"><span class="state-name">Erro de validação</span><div class="field"><label for="e1">Nome da casa</label><input class="input" id="e1" aria-invalid="true" aria-describedby="e1m"></div><p class="error-text" id="e1m" aria-live="polite">Dê um nome para a casa, como o que vocês usam no grupo.</p></div>
+<div class="state"><span class="state-name">Salvando</span><div><button class="btn btn--primary btn--small" type="button" aria-busy="true" disabled>Criando a casa…</button></div></div>
+<div class="state"><span class="state-name">Sucesso</span><h3>Apê da Augusta criado</h3><p>Agora lance o aluguel e as outras contas fixas uma vez.</p><div><a class="btn btn--primary btn--small" href="casa-contas-nova.html">Lançar a primeira conta</a></div></div>
+</div></section>
+</main>
+</body>
+</html>

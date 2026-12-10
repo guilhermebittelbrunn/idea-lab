@@ -21,7 +21,7 @@
 - Estados a desenhar: vazio, preenchendo, erro de validação, salvando, sucesso
 - Observações: Logo depois do onboarding do core. Explica os três modos de divisão com um exemplo em reais. O organizador entra já como primeiro morador.
 
-Design: _ainda não anexado._
+![Criar a casa](screens/casa-nova.html)
 
 ### Painel do mês
 
@@ -31,7 +31,7 @@ Design: _ainda não anexado._
 - Estados a desenhar: vazio (sem contas no mês), carregando, com contas, mês fechado, erro
 - Observações: Número grande no total e no saldo de cada um. Saldo positivo = tem a receber, negativo = deve. Seletor de casa só no plano Casa.
 
-Design: _ainda não anexado._
+![Painel do mês](screens/casa.html)
 
 ### Contas do mês
 
@@ -41,7 +41,7 @@ Design: _ainda não anexado._
 - Estados a desenhar: vazio, carregando, com contas, fixa sem valor atualizado, erro
 - Observações: Fixas e variáveis em grupos separados. A fixa copiada do mês anterior mostra "valor do mês passado" até ser ajustada.
 
-Design: _ainda não anexado._
+![Contas do mês](screens/casa-contas.html)
 
 ### Lançar conta
 
@@ -51,7 +51,7 @@ Design: _ainda não anexado._
 - Estados a desenhar: vazio, preenchendo, porcentagens não somam 100%, renda faltando, salvando, sucesso
 - Observações: Prévia ao vivo da parte de cada morador enquanto preenche. Também abre como gaveta a partir do painel.
 
-Design: _ainda não anexado._
+![Lançar conta](screens/casa-contas-nova.html)
 
 ### Moradores
 
@@ -61,7 +61,7 @@ Design: _ainda não anexado._
 - Estados a desenhar: vazio, carregando, com moradores, morador sem chave Pix, erro
 - Observações: A renda aparece só para o organizador. Aviso quando falta chave Pix em quem vai receber.
 
-Design: _ainda não anexado._
+![Moradores](screens/casa-moradores.html)
 
 ### Fechamento do mês
 
@@ -71,7 +71,7 @@ Design: _ainda não anexado._
 - Estados a desenhar: pronto para fechar, fechado com transferências, tudo pago, plano grátis (marcar pago bloqueado), erro
 - Observações: Cada transferência: de quem, para quem, valor, copiar link, lembrar por WhatsApp (wa.me) ou e-mail, marcar paga. Marcar paga e lembrete pedem o plano Casa, com chamada para assinar R$ 9,90 "R$ 2,48 por pessoa numa casa de quatro".
 
-Design: _ainda não anexado._
+![Fechamento do mês](screens/casa-fechamento.html)
 
 ### Parte do morador
 
@@ -81,7 +81,7 @@ Design: _ainda não anexado._
 - Estados a desenhar: deve, tem a receber, nada a acertar, já pago, link inválido, mês ainda aberto
 - Observações: Mobile primeiro: abre a partir do WhatsApp. Botão grande de copiar o Pix. Nada de dados de outros moradores além do nome de quem recebe. Rodapé leve com o produto: é canal de aquisição.
 
-Design: _ainda não anexado._
+![Parte do morador](screens/m-codigo.html)
 
 ### Histórico
 
@@ -91,4 +91,4 @@ Design: _ainda não anexado._
 - Estados a desenhar: vazio, carregando, com meses, plano grátis (bloqueado), erro
 - Observações: No plano grátis mostra o mês anterior desfocado e a chamada para o plano Casa.
 
-Design: _ainda não anexado._
+![Histórico](screens/casa-historico.html)

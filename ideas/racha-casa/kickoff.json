@@ -332,7 +332,8 @@
             "route": "/casa/nova",
             "entityId": "casa",
             "purpose": "Criar a casa no primeiro acesso: nome, divisão padrão e os moradores com chave Pix, num passo só",
-            "notes": "Logo depois do onboarding do core. Explica os três modos de divisão com um exemplo em reais. O organizador entra já como primeiro morador."
+            "notes": "Logo depois do onboarding do core. Explica os três modos de divisão com um exemplo em reais. O organizador entra já como primeiro morador.",
+            "design": "casa-nova.html"
         },
         {
             "states": [
@@ -347,7 +348,8 @@
             "route": "/casa",
             "entityId": "casa",
             "purpose": "Mostrar o mês aberto: total da casa, a parte e o saldo de cada morador e o atalho para lançar conta e fechar o mês",
-            "notes": "Número grande no total e no saldo de cada um. Saldo positivo = tem a receber, negativo = deve. Seletor de casa só no plano Casa."
+            "notes": "Número grande no total e no saldo de cada um. Saldo positivo = tem a receber, negativo = deve. Seletor de casa só no plano Casa.",
+            "design": "casa.html"
         },
         {
             "states": [
@@ -362,7 +364,8 @@
             "route": "/casa/contas",
             "entityId": "conta",
             "purpose": "Listar as contas fixas e variáveis do mês com valor, quem pagou e quem ficou de fora",
-            "notes": "Fixas e variáveis em grupos separados. A fixa copiada do mês anterior mostra \"valor do mês passado\" até ser ajustada."
+            "notes": "Fixas e variáveis em grupos separados. A fixa copiada do mês anterior mostra \"valor do mês passado\" até ser ajustada.",
+            "design": "casa-contas.html"
         },
         {
             "states": [
@@ -378,7 +381,8 @@
             "route": "/casa/contas/nova",
             "entityId": "conta",
             "purpose": "Lançar ou editar uma conta: descrição, valor, fixa ou variável, quem pagou, divisão e quem fica de fora",
-            "notes": "Prévia ao vivo da parte de cada morador enquanto preenche. Também abre como gaveta a partir do painel."
+            "notes": "Prévia ao vivo da parte de cada morador enquanto preenche. Também abre como gaveta a partir do painel.",
+            "design": "casa-contas-nova.html"
         },
         {
             "states": [
@@ -393,7 +397,8 @@
             "route": "/casa/moradores",
             "entityId": "morador",
             "purpose": "Cadastrar e editar moradores, chave Pix, renda e porcentagem, e copiar ou trocar o link de cada um",
-            "notes": "A renda aparece só para o organizador. Aviso quando falta chave Pix em quem vai receber."
+            "notes": "A renda aparece só para o organizador. Aviso quando falta chave Pix em quem vai receber.",
+            "design": "casa-moradores.html"
         },
         {
             "states": [
@@ -408,7 +413,8 @@
             "route": "/casa/fechamento",
             "entityId": "fechamento",
             "purpose": "Fechar o mês, ver as transferências mínimas e mandar o link e o lembrete de cada morador",
-            "notes": "Cada transferência: de quem, para quem, valor, copiar link, lembrar por WhatsApp (wa.me) ou e-mail, marcar paga. Marcar paga e lembrete pedem o plano Casa, com chamada para assinar R$ 9,90 \"R$ 2,48 por pessoa numa casa de quatro\"."
+            "notes": "Cada transferência: de quem, para quem, valor, copiar link, lembrar por WhatsApp (wa.me) ou e-mail, marcar paga. Marcar paga e lembrete pedem o plano Casa, com chamada para assinar R$ 9,90 \"R$ 2,48 por pessoa numa casa de quatro\".",
+            "design": "casa-fechamento.html"
         },
         {
             "states": [
@@ -424,7 +430,8 @@
             "route": "/m/[codigo]",
             "entityId": "transferencia",
             "purpose": "Página pública do morador, sem login: quanto deve no mês, para quem, a conta que gerou o valor e o Pix copia e cola",
-            "notes": "Mobile primeiro: abre a partir do WhatsApp. Botão grande de copiar o Pix. Nada de dados de outros moradores além do nome de quem recebe. Rodapé leve com o produto: é canal de aquisição."
+            "notes": "Mobile primeiro: abre a partir do WhatsApp. Botão grande de copiar o Pix. Nada de dados de outros moradores além do nome de quem recebe. Rodapé leve com o produto: é canal de aquisição.",
+            "design": "m-codigo.html"
         },
         {
             "states": [
@@ -439,7 +446,8 @@
             "route": "/casa/historico",
             "entityId": "fechamento",
             "purpose": "Ver os meses fechados com total e transferências e exportar em CSV",
-            "notes": "No plano grátis mostra o mês anterior desfocado e a chamada para o plano Casa."
+            "notes": "No plano grátis mostra o mês anterior desfocado e a chamada para o plano Casa.",
+            "design": "casa-historico.html"
         }
     ],
     "brand": {

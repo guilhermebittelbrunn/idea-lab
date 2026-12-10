@@ -12,7 +12,7 @@
 | Para quem | Quem organiza as contas de uma casa dividida no Brasil: o jovem de 18 a 35 anos que monta a planilha todo mês numa república ou apartamento com 3 a 6 pessoas. Persona: Bruna, 24, divide apartamento com 3 pessoas, é quem faz a conta e cobra no grupo. |
 | Proposta de valor | Lança as contas fixas uma vez, o rateio se refaz todo mês, e cada morador recebe um link com quanto deve, para quem e o Pix copia e cola pronto. |
 | Modo do produto | `subscription` (`NEXT_PUBLIC_PRODUCT_MODE`) |
-| Cobrança | Grátis: um grupo, rateio igual, por porcentagem ou por renda, fechamento do mês corrente e Pix copia e cola de cada morador. Casa: R$ 9,90 por mês, assinado por quem organiza e lançado como conta fixa no rateio da casa; inclui marcar quem pagou, lembrete por WhatsApp (wa.me) e e-mail, histórico, exportação em CSV e mais de um grupo. |
+| Cobrança | Brasil (lançamento), em reais: Grátis: um grupo, rateio igual, por porcentagem ou por renda, fechamento do mês corrente e Pix copia e cola de cada morador. Casa: R$ 9,90 (cerca de US$ 1,74) por mês, assinado por quem organiza e lançado como conta fixa no rateio da casa; inclui marcar quem pagou, lembrete por WhatsApp (wa.me) e e-mail, histórico, exportação em CSV e mais de um grupo. |
 | Métrica de sucesso | Casas que fecham o segundo mês seguido no app, e a conversão delas para o plano Casa. |
 | Idioma padrão | `pt-br` (`NEXT_PUBLIC_DEFAULT_LOCALE`) |
 
