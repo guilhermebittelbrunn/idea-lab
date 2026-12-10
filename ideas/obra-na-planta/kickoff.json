@@ -2,7 +2,7 @@
   "version": 1,
   "product": {
     "name": "",
-    "tagline": "",
+    "tagline": "A conta da sua obra, conferida.",
     "problem": "Quem comprou imóvel na planta paga parcelas corrigidas pelo INCC durante 2 a 3 anos sem conseguir conferir o boleto, e quando a entrega passa da tolerância de 180 dias não sabe quanto a construtora deve (1% ao mês do valor pago, Lei 13.786/2018) nem como cobrar.",
     "audience": "Comprador pessoa física de médio padrão (e pequeno investidor) que paga parcelas direto à construtora, a menos de um ano da entrega ou já dentro da tolerância; Rafael, 34, analista, apartamento de R$ 420 mil comprado em 2023, atento ao grupo de WhatsApp do prédio.",
     "valueProposition": "",
@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
-    "radius": "md",
-    "font": "Geist",
-    "style": "minimal",
-    "tone": "",
-    "references": "",
+    "primaryColor": "#111114",
+    "accentColor": "#f65311",
+    "radius": "none",
+    "font": "Archivo",
+    "style": "bold",
+    "tone": "Exata e calma, do lado do comprador: mostra o número, a data e o artigo da lei, sem prometer processo nem resultado.",
+    "references": "Tema Formwork da hallmark (versão cast): papel cinza concreto #adaaa5, títulos em Oswald 700 caixa alta, números em Archivo Narrow tabular, sombras duras sem desfoque, laranja de sinalização só no botão principal e no número da indenização; texto escuro sobre o laranja (branco não passa AA). Fotos de concreto em preto e branco.",
     "logoUrl": ""
   }
 }
