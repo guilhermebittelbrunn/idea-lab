@@ -1,0 +1,21 @@
+{
+  "business": "Livro de Memórias, Brasil (presente anual cobrado depois da 3a resposta do contador; R$ 219 a R$ 5,68 por US$)",
+  "unit": "presente",
+  "price": 38.56,
+  "variable": [
+    {"label": "Stripe, cartão nacional (3,99% + R$ 0,39 sobre R$ 219)", "cost": 1.61},
+    {"label": "Reserva de reembolso proporcional até a semana 12 (estimativa: 10% pedem, em média na semana 8, 44/52 do preço)", "cost": 3.26},
+    {"label": "Imposto sobre a receita (estimativa: Simples Nacional, Anexo III, 6%)", "cost": 2.31}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro (exigida para uso comercial e para o Vercel Cron)", "cost": 20},
+    {"label": "Resend Pro (o plano grátis trava em 100 e-mails por dia)", "cost": 20},
+    {"label": "Firebase Blaze (foto anexada à resposta; estimativa)", "cost": 2}
+  ],
+  "startup": [
+    {"label": "Domínio .com no primeiro ano (estimativa)", "cost": 15}
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 0.5,
+  "ramp_per_day": [0.05, 0.1, 0.15, 0.3, 0.15, 0.15, 0.35, 0.2, 0.2, 0.25, 0.35, 0.7]
+}

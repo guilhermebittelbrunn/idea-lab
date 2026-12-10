@@ -7,7 +7,7 @@
     "audience": "Nicho: filhos e filhas de 35 a 55 anos, de renda média-alta, com pai ou mãe de 70 anos ou mais que usa WhatsApp e mora em outra cidade, comprando presente de data. Persona: Carla, 43, analista em São Paulo, pai viúvo de 76 anos em Londrina, que manda áudio e nunca digitou; ela decide a compra e consulta os irmãos.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "",
+    "pricing": "Brasil (lançamento): Teste grátis com as 3 primeiras perguntas; Livro de um ano por R$ 219 (US$ 38,56), pagamento único cobrado depois da 3ª resposta do contador, com 52 perguntas, leitores por link, PDF a qualquer momento e reembolso proporcional até a semana 12. Cartão pela Stripe; Pix se a Stripe liberar. Expansão: Espanha € 37, Portugal € 35.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "MyHeritage MyStories (US$ 99 por ano, perguntas em pt-BR e es)\nStoryworth (US$ 59 a 199 por ano, página em es, cobra em dólar)\nWeera (R$ 399,90 por ano, app no Brasil)\nLivros de perguntas impressos (R$ 49,90 a R$ 89,90; € 15,90 na Espanha)\nÁudio no WhatsApp (grátis)",
@@ -15,7 +15,7 @@
   },
   "features": {
     "onboarding": true,
-    "payments": false,
+    "payments": true,
     "organizations": false,
     "notifications": true,
     "uploads": false,
