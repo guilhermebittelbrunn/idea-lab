@@ -2,16 +2,17 @@
 etapa: brand
 veredito: continue
 data: 2026-12-10
-resumo: Nome em aberto. Quatro nomes passaram na checagem; o recomendado é ObraLupa, que se diz igual em português e espanhol e tem .com, .com.br e .com.mx livres. Voz, cores (laranja #f65311 sobre tinta #111114) e fontes já estão definidas.
+resumo: Aprovada. O nome é ObraLupa, que se diz e se escreve igual em português e espanhol, com .com, .com.br e .com.mx livres. Tema Formwork, tinta #111114 e laranja #f65311, Archivo e Oswald, sem raio.
 ---
 
-# Marca: Obra na Planta (nome em aberto)
+# Marca: ObraLupa
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-10
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-10
 >
-> Nome em aberto. Quatro nomes passaram na checagem; o recomendado é ObraLupa, que se diz igual em português e espanhol e tem .com, .com.br e .com.mx livres. Voz, cores (laranja #f65311 sobre tinta #111114) e fontes já estão definidas.
+> Aprovada. O nome é ObraLupa, que se diz e se escreve igual em português e espanhol, com .com, .com.br e .com.mx livres. Tema Formwork, tinta #111114 e laranja #f65311, Archivo e Oswald, sem raio.
 >
-> **Próximo passo:** escolher o nome no board. Com a resposta, esta etapa grava o nome no `kickoff.json` e as Telas desenham com ele.
+> **Próximo passo:** as Telas desenham o MVP com o nome ObraLupa e esta aparência. Antes do `/graduate`, conferir
+> USPTO, EUIPO, IMPI, WIPO e os perfis com o nome.
 
 ## Nome
 
@@ -50,7 +51,7 @@ Os quatro que passaram:
   então não servem de prova. A busca na web não achou perfil com nenhum dos quatro nomes. A conferência fica para
   quem abrir os perfis.
 
-**Recomendado: ObraLupa.** É o único dos quatro que se diz e se escreve igual em português e espanhol e quer dizer
+**Escolhido no board em 2026-12-10: ObraLupa**, o recomendado. É o único dos quatro que se diz e se escreve igual em português e espanhol e quer dizer
 a mesma coisa nas duas línguas, com os três domínios livres. "Lupa" responde à objeção que mais pesa no painel, a de
 confiança (37 de 100): o produto confere a conta, não promete processo. E o nome serve ao que o produto faz durante
 toda a obra (conferir parcelas e prazo), não só ao atraso. O risco é o "LUPA" já registrado por terceiros em outros
@@ -58,7 +59,7 @@ ramos e o ObraLink no Chile.
 
 ## Por idioma
 
-Com o nome recomendado:
+Com o nome escolhido:
 
 | Idioma | Como se diz | Tagline | Descritor |
 | --- | --- | --- | --- |
@@ -133,6 +134,6 @@ casinha, chave ou martelo.
 
 ## Perguntas em aberto
 
-1. **Nome** (no board): ObraLupa, Obramarco, Prazobra ou Chave no Dia. Recomendado: ObraLupa.
-2. Antes do `/graduate`: conferir USPTO, EUIPO, IMPI e WIPO, o domínio `.es` e os perfis no Instagram, X e
-   LinkedIn com o nome escolhido.
+1. Antes do `/graduate`: conferir "ObraLupa" no USPTO, EUIPO, IMPI e WIPO, o domínio `obralupa.es` e os perfis
+   `@obralupa` no Instagram, X e LinkedIn. Se algum estiver tomado, Obramarco e Prazobra já passaram na mesma
+   checagem e ficam de reserva.
