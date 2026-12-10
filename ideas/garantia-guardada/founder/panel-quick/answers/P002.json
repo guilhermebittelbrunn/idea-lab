@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Até testaria o grátis, mas pagar por isso eu não pago. Eu já pago conserto sem lembrar da garantia, só que na prática a loja resolve do jeito dela, e eu não vou ficar cadastrando nota de cada coisa que comprei.",
+  "objection": "Dar trabalho de cadastrar cada produto com foto da nota e, na hora do defeito, a loja fazer do jeito dela de qualquer forma. Pagar R$ 29 por um texto de reclamação me parece pouco útil.",
+  "would_change_my_mind": "Importar as notas sozinho do meu e-mail, sem eu cadastrar nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}

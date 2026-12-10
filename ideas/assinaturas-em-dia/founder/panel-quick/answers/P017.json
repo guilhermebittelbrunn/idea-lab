@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu tenho poucas assinaturas e já sei quais são, o app do cartão e uma planilha dão conta. O grátis até 5 cobriria o meu caso, então não pagaria nada.",
+  "objection": "Já tem app grátis que faz isso, e cadastrar tudo à mão dá preguiça: vou cadastrar uma vez e esquecer de atualizar.",
+  "would_change_my_mind": "Ler o e-mail da fatura ou o cartão sozinho para detectar as assinaturas e os testes grátis, sem eu cadastrar nada.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,86 @@
+{
+ "n": 20,
+ "seed": 197763,
+ "customer": {
+  "business": "Assinaturas em Dia (web app que avisa antes de cada renovação de assinatura)",
+  "target": "Adultos brasileiros de 22 a 55 anos com cartão de crédito e 3 ou mais assinaturas digitais",
+  "where": "Brasil, grandes e médias cidades",
+  "age": [
+   22,
+   55
+  ],
+  "segments": [
+   {
+    "name": "Jovem profissional",
+    "share": 0.4,
+    "income": [
+     24000,
+     60000
+    ]
+   },
+   {
+    "name": "Profissional estabelecido",
+    "share": 0.4,
+    "income": [
+     60000,
+     140000
+    ]
+   },
+   {
+    "name": "Responsável pelas contas da casa",
+    "share": 0.2,
+    "income": [
+     48000,
+     120000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Esquecido",
+    "share": 0.22,
+    "how": "Assina, esquece e só vê na fatura."
+   },
+   {
+    "name": "Caçador de teste grátis",
+    "share": 0.15,
+    "how": "Aproveita testes grátis e promete cancelar a tempo."
+   },
+   {
+    "name": "Organizado de planilha",
+    "share": 0.15,
+    "how": "Já controla gastos numa planilha ou app de finanças."
+   },
+   {
+    "name": "Só confia na fatura",
+    "share": 0.18,
+    "how": "Olha o app do banco e o cartão, não instala mais nada."
+   },
+   {
+    "name": "Contra mais um app",
+    "share": 0.15,
+    "how": "Evita cadastrar dados em apps novos e pagar mensalidade."
+   },
+   {
+    "name": "Pai ou mãe que paga tudo",
+    "share": 0.15,
+    "how": "Paga assinaturas da família inteira e perde a conta."
+   }
+  ],
+  "objections": [
+   "Já vejo tudo na fatura do cartão ou no app do banco",
+   "Preciso cadastrar tudo à mão, dá preguiça",
+   "Já tem app grátis que faz isso",
+   "Não quero pagar mensalidade para controlar mensalidades",
+   "Não conheço a marca e não sei se vou lembrar de abrir",
+   "O aviso por e-mail vai cair em spam ou eu não vejo"
+  ],
+  "habits": [
+   "você usa o app do banco todo dia para ver o saldo",
+   "você tem Netflix, Spotify e algum plano de nuvem no cartão",
+   "você já foi cobrado por um teste grátis que esqueceu de cancelar",
+   "você lê e-mail no celular, mas deixa muita coisa sem abrir"
+  ]
+ },
+ "pitch": "Assinaturas em Dia: um painel em português com todas as suas assinaturas (Netflix, Spotify, nuvem, apps, testes grátis).\nVocê cadastra cada uma em poucos toques, a partir de um catálogo com o preço de tabela já preenchido, e vê o total por mês e por ano.\nMandamos um e-mail alguns dias antes de cada renovação e um ou dois dias antes de cada teste grátis acabar, com o link direto para cancelar.\nGrátis até 5 assinaturas. Plano completo por R$ 4,90 por mês ou R$ 39 por ano, com assinaturas ilimitadas e a família na mesma conta.\nFunciona no navegador do celular ou do computador. Você cadastra à mão; não pedimos acesso ao banco nem ao cartão."
+}

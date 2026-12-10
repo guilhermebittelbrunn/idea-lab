@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já uso o sistema da clínica parceira e o SOC, e não quero subir dado de ASO de funcionário numa ferramenta nova que eu não conheço. Meus certificados chegam em PDF por WhatsApp e e-mail, então ainda ia ter que digitar ou montar planilha antes de importar.",
+  "objection": "Dado de saúde de funcionário dos meus clientes numa ferramenta nova: se vazar, a responsabilidade é minha. E eu teria de alimentar mais um sistema além do que já pago.",
+  "would_change_my_mind": "Poder usar sem subir ASO, só com data de vencimento e nome da função, e ver como o dado é protegido (LGPD). Ou entrar direto do SOC que eu já uso.",
+  "price_too_cheap": 29,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

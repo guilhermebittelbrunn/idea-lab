@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu ja uso o sistema da clinica parceira e o SOC/RSData que o cliente paga, e meu controle de vencimento esta na planilha que funciona. Nao vou botar minha carteira de clientes num produto novo sem saber se ele existe daqui a um ano.",
+  "objection": "Nao sei se esse produto vai existir daqui a um ano. Se acabar, perco o que importei e volto pra planilha.",
+  "would_change_my_mind": "Ver gente que eu conheco do grupo de SST usando ha mais de um ano, e poder exportar tudo de volta pra planilha a qualquer hora.",
+  "price_too_cheap": 20,
+  "price_cheap": 40,
+  "price_expensive": 90,
+  "price_too_expensive": 150
+}

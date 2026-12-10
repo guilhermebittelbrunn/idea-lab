@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho uma planilha por cliente que eu mesmo montei e confio nela. Pagar R$ 79 por mês para refazer isso em outro lugar não me convence.",
+  "objection": "Vou ter que digitar tudo de novo para cada cliente. Minha planilha é cada uma de um jeito, não sei se importa direito, e ainda ficar pagando todo mês por algo que a planilha já faz de graça.",
+  "would_change_my_mind": "Importar minhas planilhas do jeito que estão, sem ajustar nada, e eu ver funcionando com 2 clientes meus no teste grátis.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

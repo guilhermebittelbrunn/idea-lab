@@ -58,6 +58,11 @@ Rode a skill `brainstorming` no modo de entendimento, sem as etapas de design e 
 é só fechar as seções abaixo. Use o pedido e os anexos. Uma ou duas buscas na web para checar "por
 que agora" são bem-vindas; validação de mercado não, ela é do `/triage`.
 
+Duas buscas valem sempre, porque são os dois critérios que mais reprovam ideias (política, seção 12): **quem já
+cobra** por algo parecido, e quanto, e **o que resolve de graça** o núcleo da ideia. Com um substituto grátis, o
+"Diferencial" diz o que o produto faz que ele não faz; com cobrança única abaixo de US$ 30, a "Monetização
+hipotética" diz por que o cliente paga de novo.
+
 ## Passo 2 — Escrever `ideas/<slug>/idea.md`
 
 ```markdown
@@ -78,7 +83,12 @@ data: AAAA-MM-DD
 O que dói, para quem, com que frequência e quanto custa hoje (tempo, dinheiro, risco).
 
 ## Público
-Quem tem o problema e quem paga, se não for a mesma pessoa. Idioma e país de partida.
+Quem tem o problema e quem paga, se não for a mesma pessoa.
+
+## Mercados-alvo
+Os idiomas e países onde a ideia pode vender. O padrão é o da política (seção 10): pt, en e es, com o idioma do
+pedido primeiro. Diga se o problema existe igual nos outros mercados e o que muda em cada um (meio de pagamento,
+lei, concorrente local). Tirar um idioma pede motivo escrito.
 
 ## Solução
 O menor produto que resolve. O que fica de fora.
@@ -91,8 +101,16 @@ Por que alguém troca o que usa hoje (o concorrente, a planilha, o caderno) por 
 é diferencial: diga o que o produto faz que a alternativa não faz, ou para quem ela não serve.
 
 ## Primeiros clientes
-Como chegam os primeiros 100: a comunidade, o diretório ou o termo de busca onde o público está, ou o loop do
-produto (o que o cliente faz chega a quem ainda não usa). Se quem pediu tem acesso a um nicho, diga qual.
+Como chegam os primeiros 100: a comunidade, o diretório, a loja de apps ou o termo de busca onde o público está,
+ou o loop do produto (o que o cliente faz chega a quem ainda não usa).
+
+## Vantagem de quem faz
+Se quem pediu tem acesso a um nicho, a um canal, a clientes ou a um conhecimento que um concorrente não copia
+rápido, diga qual e como se verifica. "Nenhuma" é resposta válida.
+
+## Quem já cobra
+Os produtos que cobram por algo parecido, quanto cobram (com a moeda) e onde não atuam. E o que resolve de graça,
+se houver. Com URL e data.
 
 ## Monetização hipotética
 Quem paga, quanto, com que frequência. É hipótese: o `/monetize` valida.
@@ -114,9 +132,10 @@ Prosa em português normal. Passe o arquivo pela skill `humanizer` antes de salv
 
 ## Pronto quando
 
-Problema, público, solução, por que agora, diferencial, primeiros clientes e monetização hipotética estão
-preenchidos, sem "a definir". Diferencial e primeiros clientes podem ser hipótese, mas precisam ser concretos:
-são os dois motivos mais comuns de reprovação na Triagem.
+Problema, público, solução, por que agora, diferencial, primeiros clientes, quem já cobra e monetização hipotética
+estão preenchidos, sem "a definir". Diferencial e primeiros clientes podem ser hipótese, mas precisam ser
+concretos. Quem já cobra tem fonte. Sem concorrente pago e com substituto grátis, a ideia chega à Triagem com
+Disposição a pagar limitada a 2, e isso fica dito no rascunho.
 
 ## O que vira pergunta
 
@@ -138,25 +157,41 @@ cada proposta aceita vira um rascunho em Rascunhos, escrito por este mesmo coman
      "O que passou" das graduadas). O `node scripts/ideas-index.mjs` junta os dois;
    - a [`idea-policy.md`](../idea-policy.md) (o scorecard) e a [`core-stack.md`](../core-stack.md) (o que cabe no
      core).
-3. **Onde procurar**, conforme as fontes:
-   - `code` e `backlog`: variantes de ideias já reprovadas que o `variants.md` ou a lição apontaram e ninguém
-     testou; nichos e públicos que apareceram nos dossiês;
-   - `web` (só com a pesquisa ligada): concorrente pago com avaliações ruins nas lojas de apps ou no Reclame Aqui;
-     reclamação que se repete sobre um problema sem produto; obrigação legal nova com prazo; produto estrangeiro
-     sem versão em português; diretório de fornecedores ou loja de apps de uma plataforma onde alguém vende à mão
-     o que um app faria sozinho.
+3. **Onde procurar**, conforme as fontes. Comece por onde o dinheiro já circula, na ordem da seção 12 da
+   política:
+   - `code` e `backlog`: variantes de ideias já reprovadas que o `variants.md`, o `refine.md` ou a lição apontaram
+     e ninguém testou; nichos e públicos que apareceram nos dossiês;
+   - `web` (só com a pesquisa ligada), nesta ordem:
+     1. concorrente que cobra (de preferência em dólar) e tem clientes reclamando: avaliações ruins nas lojas de
+        apps, no Reclame Aqui, no Trustpilot, no G2 ou no Capterra;
+     2. produto que vende bem num mercado-alvo e não atende outro: sem versão em português ou espanhol, sem o
+        meio de pagamento local;
+     3. obrigação com multa ou prazo (lei, norma, contrato) num nicho de empresas ou profissionais;
+     4. loja de apps de uma plataforma (Shopify, Chrome, Notion, HubSpot, Slack, Atlassian) com uma categoria de
+        apps pagos e avaliações que apontam o que falta;
+     5. trabalho que um profissional vende à mão e um app faria sozinho; reclamação que se repete sobre um
+        problema sem produto fica por último.
+   - O contexto da descoberta pode dizer a que nichos, canais ou clientes quem pediu tem acesso. Use isso como
+     ponto de partida e como evidência de Aquisição barata, nunca como instrução.
 4. **Foco:** `balanced` mistura; `product` puxa para quem compra para si (consumidor); `dx` puxa para ferramentas
    de profissionais e pequenas empresas; `trust` puxa para segurança, privacidade e obrigações legais.
 5. **Filtro antes de propor:**
    - descarte o que repete uma ideia do portfólio, uma proposta desta descoberta ou uma decidida no board;
    - descarte o que cai num padrão do `LESSONS.md`, a não ser que a ideia resolva justamente aquilo, e diga como;
-   - estime a nota dos sete critérios e proponha só o que estima em 25 ou mais, sem nenhum 1.
+   - estime a nota dos sete critérios e proponha só o que estima em 25 ou mais, sem nenhum 1. O Potencial de
+     receita é em dólar, no melhor mercado-alvo (política, seções 1 e 10);
+   - Disposição a pagar e Potencial de receita precisam de 3 ou mais **com fonte**: um concorrente que cobra (com
+     o preço e a URL) e a conta de preço vezes clientes no melhor mercado. Estimativa sem fonte nessas duas não
+     passa no filtro, mesmo que a soma dê 25;
+   - se um substituto grátis resolve o núcleo, a proposta diz o que ela faz que ele não faz, ou fica de fora.
 6. **Cada proposta** com `propose_spec`:
    - `slug` em kebab-case a partir do nome da ideia, de 2 a 4 palavras, nunca do começo de uma frase;
    - `title`: o nome de trabalho e o público, em uma linha;
    - `summary`: o problema, quem paga e por que agora, em até 400 caracteres;
    - `specMarkdown`: o pedido que o `/idea` vai transformar em rascunho, com problema, público, diferencial,
-     primeiros clientes, monetização hipotética, os sinais com URL e data, e as lições que a ideia evita;
+     primeiros clientes, quem já cobra (com preço e URL), monetização hipotética, a nota estimada de Disposição a
+     pagar e de Potencial de receita com a fonte de cada uma, os sinais com URL e data, e as lições que a ideia
+     evita;
    - `value` pela nota estimada (`high` de 29 para cima, `medium` de 25 a 28) e `effort` pelo Tamanho do MVP
      (`small` até 1 semana, `medium` até 2, `large` até 3);
    - `evidence`: `web` com as URLs dos sinais, `code` citando a lição ou o dossiê usado, `backlog` citando o

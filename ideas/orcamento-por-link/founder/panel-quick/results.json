@@ -1,0 +1,145 @@
+{
+ "business": "Orçamento por Link (web app de orçamento, aceite e recibo com Pix para prestador autônomo)",
+ "seed": 285497,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 1,
+ "passes": 19,
+ "buy_rate": 0.05,
+ "by_segment": [
+  [
+   "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+   11,
+   0.09090909090909091
+  ],
+  [
+   "Fotógrafo e prestador de eventos",
+   4,
+   0.0
+  ],
+  [
+   "Técnico de manutenção e limpeza especializada",
+   5,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Quer parecer profissional",
+   3,
+   0.3333333333333333
+  ],
+  [
+   "Tudo no WhatsApp",
+   5,
+   0.0
+  ],
+  [
+   "Já usa app de orçamento grátis",
+   3,
+   0.0
+  ],
+  [
+   "Indicado por colega",
+   3,
+   0.0
+  ],
+  [
+   "Perde cliente por não retornar",
+   3,
+   0.0
+  ],
+  [
+   "Desconfia de assinatura mensal",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $49,000",
+   6,
+   0.16666666666666666
+  ],
+  [
+   "$60,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "$49,000 to $60,000",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   17,
+   [
+    "Eu já resolvo tudo no WhatsApp com áudio e foto, e cobro por Pix mandando o comprovante. Pagar mensalidade por uma coisa que o zap já faz de graça não faz sentido pra mim.",
+    "Eu já mando áudio e foto no WhatsApp e o cliente já me paga no Pix, então pra mim já resolve. Talvez eu olhasse o grátis, mas pagar mensalidade por isso eu não pago."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "price",
+   1,
+   [
+    "Cinco orçamentos grátis por mês me atendem, e mês fraco eu nem passo disso. Pagar mensalidade pra isso eu não pago, mando o áudio e o PDF do jeito que já faço."
+   ],
+   [
+    "P007"
+   ]
+  ],
+  [
+   "trust",
+   1,
+   [
+    "O grátis até 5 eu até testava, mas pagar mensalidade eu não pago antes de ver o serviço fechando por causa disso. Já fui cobrado por app que nem usava, e mês fraco mensalidade pesa."
+   ],
+   [
+    "P015"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "quality",
+   1,
+   [
+    "Eu quero parecer profissional e hoje faço no Word ou Canva, que dá trabalho. Se o logo sai no documento e o cliente aceita direto pelo link, eu pago R$ 19,90, mas só depois de testar no grátis."
+   ],
+   [
+    "P018"
+   ]
+  ]
+ ],
+ "flip": [
+  "Ver um colega do meu ramo fechando mais serviço com isso, ou o plano grátis cobrir meus orçamentos do mês sem limite.",
+  "Se o grátis desse conta do que eu preciso e eu só pagasse quando usasse muito, ou se o cliente pedisse esse link pra fechar comigo.",
+  "Ver que o plano grátis cobre meu volume de eventos no mês e que meus clientes realmente aceitam por link sem reclamar.",
+  "Montar o orçamento em um minuto sem cadastro prévio, com meu logo já no plano grátis.",
+  "Se eu pudesse mandar o orçamento pronto em menos de um minuto, só falando ou tirando foto, sem cadastrar nada antes.",
+  "Um colega da mesma área me mostrar que fechou mais serviço com isso, ou o app confirmar o Pix sozinho.",
+  "Se o lembrete de cliente que não respondeu estivesse no grátis, ou se eu pagasse só no mês em que usar mais de 5.",
+  "Cobrar só quando o orçamento for aceito, ou um plano que eu possa pausar nos meses fracos.",
+  "Se eu conseguisse montar o orçamento em menos de um minuto, sem cadastrar nada antes, e um cliente meu dissesse que prefere receber assim.",
+  "Um limite grátis maior que o do app que eu uso, ou ver que o link com aceite me fecha serviço mais rápido, a ponto de eu ter perdido menos clientes.",
+  "Ficar de graça de verdade para o que eu uso, ou cobrar só por orçamento aceito, sem mensalidade, e cancelar com um toque.",
+  "Ver que o logo e o documento bonito já vêm no grátis e que o cliente consegue aceitar só respondendo no WhatsApp, sem abrir página.",
+  "Ver um colega da minha área usando e fechando serviço com isso, ou o limite grátis ser maior que 5 por mês.",
+  "Ver que o cliente aceita mesmo pelo link, sem fricção, e que o lembrete me faz fechar mais serviços. Um mês grátis do Pro para testar com cliente real.",
+  "Poder pagar só quando usar, sem renovar sozinho, ou ver o cliente aceitando pelo link no grátis e eu fechando serviço mais rápido.",
+  "Um colega fotógrafo me mostrar que usa e fecha mais contratos com isso, e o plano grátis ter uns 30 orçamentos por mês.",
+  "Ver que o orçamento sai em menos de dois minutos, sem cadastro de catálogo, e que o grátis resolve meu mês sem pedir cartão.",
+  "Se o plano grátis desse uns 15 orçamentos por mês e eu montasse o primeiro em dois minutos sem cadastrar nada, eu testaria.",
+  "Se o app confirmasse o pagamento sozinho e eu visse um cliente meu aceitando o orçamento pelo link sem eu precisar insistir."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}
