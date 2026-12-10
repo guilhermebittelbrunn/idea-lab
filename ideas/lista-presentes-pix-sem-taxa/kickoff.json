@@ -1,50 +1,442 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Cotamor",
-    "tagline": "O presente cai inteiro na conta de vocês.",
-    "problem": "Quem vai casar quer receber presentes em dinheiro, mas os sites de lista ficam com 3% a 3,89% de cada presente e liberam o saldo dias depois, enquanto a chave Pix no convite não tem lista nem controle de quem deu o quê.",
-    "audience": "Casais brasileiros que casam nos próximos 12 meses e preferem dinheiro; a persona é a noiva ou o noivo que faz planilha de gastos, compara taxa antes de contratar e decide a compra em conjunto com o parceiro.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Brasil: pagamento único de R$ 99 (cerca de US$ 17) pelo casal, plano único, no Stripe Checkout com Pix ou cartão. Inclui site do casal, lista com cotas, QR Code e Pix copia e cola com valor, recados, painel de presentes e RSVP, no ar até 90 dias depois do casamento. O casal monta e vê o site de graça; o pagamento libera a publicação.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "iCasei (até 3,69% por presente; plano Basic grátis)\nCasar.com (3,89%)\nLejour (3,89%)\nFesteggiare (3%)\nZankyou (cerca de 3,75%)\nQuero de Casamento, do Magalu (grátis, vira crédito na loja)\nChave Pix no convite (grátis, sem lista)",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Cotamor",
+        "tagline": "O presente cai inteiro na conta de vocês.",
+        "problem": "Quem vai casar quer receber presentes em dinheiro, mas os sites de lista ficam com 3% a 3,89% de cada presente e liberam o saldo dias depois, enquanto a chave Pix no convite não tem lista nem controle de quem deu o quê.",
+        "audience": "Casais brasileiros que casam nos próximos 12 meses e preferem dinheiro; a persona é a noiva ou o noivo que faz planilha de gastos, compara taxa antes de contratar e decide a compra em conjunto com o parceiro.",
+        "valueProposition": "Lista de presentes em que cada presente é um Pix direto na chave do casal, com o valor já preenchido no QR Code: nenhuma taxa por presente, nada de saque, e o casal sabe quem deu o quê.",
+        "mode": "subscription",
+        "pricing": "Brasil: pagamento único de R$ 99 (cerca de US$ 17) pelo casal, plano único, no Stripe Checkout com Pix ou cartão. Inclui site do casal, lista com cotas, QR Code e Pix copia e cola com valor, recados, painel de presentes e RSVP, no ar até 90 dias depois do casamento. O casal monta e vê o site de graça; o pagamento libera a publicação.",
+        "successMetric": "Casais que pagam os R$ 99 depois de montar a prévia; meta do primeiro trimestre: 1,4 casal por mês, o ponto de equilíbrio do cfo.md.",
+        "outOfScope": "Lista vinculada a lojas\nPagamento por cartão para o convidado\nConciliação automática do Pix (exige PSP e intermediar dinheiro)\nConvite digital e impresso\nDomínio próprio do casal\nLembrete agendado por e-mail",
+        "competitors": "iCasei (até 3,69% por presente; plano Basic grátis)\nCasar.com (3,89%)\nLejour (3,89%)\nFesteggiare (3%)\nZankyou (cerca de 3,75%)\nQuero de Casamento, do Magalu (grátis, vira crédito na loja)\nChave Pix no convite (grátis, sem lista)",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": true,
+        "uploads": true,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Casal",
+            "description": "Quem compra: monta o site, a lista e a chave Pix, confere os Pix no banco e vê recados e presenças. Uma conta por casamento; o parceiro entra com a mesma conta."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia usuários e acompanha as vendas no admin do core."
+        }
+    ],
+    "rules": "O dinheiro dos presentes nunca passa pelo Cotamor: o QR Code é um BR Code estático gerado a partir da chave do casal.\nO BR Code leva o valor (cotas vezes valor da cota) e um identificador único da contribuição, que o banco do casal mostra no extrato.\nNenhum texto promete confirmação automática nem recebimento garantido; a conferência é do casal, no banco.\nO casal monta tudo e vê a prévia de graça; publicar exige o pagamento único de R$ 99 (Stripe, Pix ou cartão).\nO site fica no ar até 90 dias depois da data do casamento; a situação encerrado é calculada na leitura, sem tarefa agendada.\nCotas reservadas são as das contribuições aguardando conferência ou recebidas; presente sem cota livre aparece como completo e não aceita nova contribuição.\nContribuição marcada como não recebida libera as cotas.\nChave Pix de CPF ou telefone mostra aviso de que fica visível no copia e cola; a recomendação é a chave aleatória.\nRecados e presenças só o casal vê; o site público mostra só o quanto de cada presente já foi dado.\nO endereço do site é único e não muda depois de publicado.\nO rodapé do site do casal sempre mostra \"feito com Cotamor\" com link para a landing.\nPresente com cotas dadas não é apagado: sai do site e continua em Recebidos.\nO teste de R$ 1,00 gera um BR Code para a própria chave do casal, para ele conferir no banco antes de publicar.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "Nomes do casal",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "como aparece no site, ex.: Lívia e Rafael"
+                },
+                {
+                    "name": "Endereço do site",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "único, minúsculas e hífen; vira cotamor.com.br/<endereço>"
+                },
+                {
+                    "name": "Data do casamento",
+                    "type": "data",
+                    "required": true,
+                    "notes": "define até quando o site fica no ar"
+                },
+                {
+                    "name": "Local",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "nome do lugar e cidade"
+                },
+                {
+                    "name": "História",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "até 600 caracteres"
+                },
+                {
+                    "name": "Foto de capa",
+                    "type": "arquivo",
+                    "required": false,
+                    "notes": "uma foto do casal"
+                },
+                {
+                    "name": "Tipo da chave Pix",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "aleatória (recomendada), e-mail, telefone, CPF"
+                },
+                {
+                    "name": "Chave Pix",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "validada pelo formato do tipo"
+                },
+                {
+                    "name": "Nome de quem recebe",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "titular da chave, até 25 caracteres no BR Code"
+                },
+                {
+                    "name": "Cidade de quem recebe",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "exigida no BR Code, até 15 caracteres"
+                },
+                {
+                    "name": "Situação",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "rascunho, publicado, encerrado"
+                },
+                {
+                    "name": "Pago em",
+                    "type": "data",
+                    "required": false,
+                    "notes": "preenchido pelo webhook da Stripe"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "presente",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "contribuicao",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "presenca",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "O site do casal: nomes, data, local, história, foto, endereço público e a chave Pix que recebe os presentes.",
+            "id": "casamento",
+            "name": "Casamento"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "ex.: Jantar em Lisboa"
+                },
+                {
+                    "name": "Foto",
+                    "type": "arquivo",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Descrição",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "uma frase"
+                },
+                {
+                    "name": "Valor da cota",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": "em reais, mínimo R$ 10"
+                },
+                {
+                    "name": "Número de cotas",
+                    "type": "número",
+                    "required": true,
+                    "notes": "1 a 50"
+                },
+                {
+                    "name": "Ordem",
+                    "type": "número",
+                    "required": false,
+                    "notes": "posição na lista"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "casamento",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "contribuicao",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Um item simbólico da lista (jantar na lua de mel, panela, passagem), dividido em cotas de valor fixo.",
+            "id": "presente",
+            "name": "Presente"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Presente",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Nome do convidado",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Recado",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "até 400 caracteres; só o casal vê"
+                },
+                {
+                    "name": "Cotas",
+                    "type": "número",
+                    "required": true,
+                    "notes": "até as cotas que restam"
+                },
+                {
+                    "name": "Valor",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": "cotas vezes valor da cota, gravado na criação"
+                },
+                {
+                    "name": "Identificador do Pix",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "txid do BR Code, 25 caracteres, aparece na descrição do Pix no extrato"
+                },
+                {
+                    "name": "Situação",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "aguardando conferência, recebido, não recebido"
+                },
+                {
+                    "name": "Agradecido",
+                    "type": "sim/não",
+                    "required": false,
+                    "notes": "o casal marca depois de agradecer"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "presente",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "casamento",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "public",
+            "role": "O Pix que um convidado diz ter feito para um presente, com nome e recado, esperando o casal conferir no banco.",
+            "id": "contribuicao",
+            "name": "Contribuição"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Vai?",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Acompanhantes",
+                    "type": "número",
+                    "required": false,
+                    "notes": "0 a 5; o casal define o máximo"
+                },
+                {
+                    "name": "Restrição alimentar",
+                    "type": "texto",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Recado",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": ""
+                }
+            ],
+            "relations": [
+                {
+                    "target": "casamento",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "public",
+            "role": "A resposta de um convidado ao RSVP.",
+            "id": "presenca",
+            "name": "Presença"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeira venda: o casal monta e publica",
+            "steps": "Casal chega pela busca ou pelo rodapé \"feito com Cotamor\" de outro casamento e cria a conta\nNo primeiro acesso, preenche nomes, data e o endereço do site\nCadastra a chave Pix (a tela recomenda a chave aleatória) e o nome e a cidade de quem recebe\nMonta a lista: nome, foto, valor da cota e número de cotas de cada presente\nVê a prévia do site como o convidado verá, com o QR Code de teste\nToca em Publicar por R$ 99 e paga no Stripe Checkout, com Pix ou cartão\nO webhook marca o casamento como publicado e o site vai ao ar em cotamor.com.br/<endereço>"
+        },
+        {
+            "name": "O convidado dá um presente",
+            "steps": "Abre o link do site do casal no celular\nEscolhe um presente e quantas cotas quer dar\nEscreve o nome e um recado\nVê o QR Code e o Pix copia e cola com o valor e o identificador já preenchidos\nPaga no app do próprio banco, direto na chave do casal\nToca em \"Já fiz o Pix\": a contribuição fica aguardando conferência e as cotas ficam reservadas\nO casal recebe e-mail e aviso no sino"
+        },
+        {
+            "name": "O casal confere os Pix",
+            "steps": "Abre Recebidos no painel, de preferência ao lado do app do banco\nCompara valor, nome e identificador com o extrato\nMarca recebido ou não recebido; não recebido libera as cotas de volta\nDepois de agradecer, marca a linha como agradecida"
+        },
+        {
+            "name": "O convidado confirma presença",
+            "steps": "Abre Presença no site do casal\nDiz se vai, quantos acompanhantes e alguma restrição alimentar\nO casal vê a lista e o total de pessoas em Presenças"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Início",
+            "route": "/",
+            "purpose": "Vender os R$ 99 com a conta da taxa: quanto fica com cada site em R$ 10 mil de presentes, e o que o produto não faz (conferência manual)",
+            "notes": "Hero com a tela real do convidado; tabela de taxas com fonte; faixa de preço; três perguntas.",
+            "design": "inicio.png"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "encerrado",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "web",
+            "name": "Site do casal",
+            "route": "/[endereco]",
+            "entityId": "casamento",
+            "purpose": "O convidado vê nomes, data, local, história e a lista de presentes com as cotas livres de cada um",
+            "notes": "Celular. Rodapé \"feito com Cotamor\" é o canal de indicação.",
+            "design": "site-do-casal.png"
+        },
+        {
+            "states": [
+                "vazio",
+                "carregando",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "web",
+            "name": "Presente e Pix",
+            "route": "/[endereco]/presente/[id]",
+            "entityId": "contribuicao",
+            "purpose": "O convidado escolhe as cotas, deixa nome e recado e recebe o QR Code e o copia e cola com o valor; avisa que pagou",
+            "notes": "Celular. Estado de presente completo quando outra pessoa pega as últimas cotas.",
+            "design": "presente-pix.png"
+        },
+        {
+            "states": [
+                "vazio",
+                "carregando",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "web",
+            "name": "Confirmar presença",
+            "route": "/[endereco]/presenca",
+            "entityId": "presenca",
+            "purpose": "O convidado diz se vai, com acompanhantes e restrição alimentar",
+            "notes": "Celular. Estado de prazo encerrado.",
+            "design": "presenca.png"
+        },
+        {
+            "states": [
+                "carregando",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Meu site",
+            "route": "/app/site",
+            "entityId": "casamento",
+            "purpose": "O casal preenche os dados do casamento e a chave Pix e publica pagando R$ 99",
+            "notes": "Aviso de CPF como chave; teste com Pix de R$ 1,00; pagamento em processamento; no ar.",
+            "design": "app-site.png"
+        },
+        {
+            "states": [
+                "vazio",
+                "carregando",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Presentes",
+            "route": "/app/presentes",
+            "entityId": "presente",
+            "purpose": "O casal monta e edita a lista e vê quanto já recebeu e quanto espera conferência",
+            "notes": "Exclusão de presente com cotas dadas tira do site sem apagar.",
+            "design": "app-presentes.png"
+        },
+        {
+            "states": [
+                "vazio",
+                "carregando",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Recebidos",
+            "route": "/app/recebidos",
+            "entityId": "contribuicao",
+            "purpose": "O casal confere cada Pix avisado contra o extrato e marca recebido ou não chegou; depois marca quem já agradeceu",
+            "notes": "Desenhada para o celular, ao lado do app do banco. Não chegou libera as cotas, com desfazer.",
+            "design": "app-recebidos.png"
+        },
+        {
+            "states": [
+                "vazio",
+                "carregando",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Presenças",
+            "route": "/app/presencas",
+            "entityId": "presenca",
+            "purpose": "O casal vê quantas pessoas vêm para o buffet e as respostas com restrição e recado",
+            "notes": "",
+            "design": "app-presencas.png"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#3a1e0e",
+        "accentColor": "#c9212e",
+        "radius": "none",
+        "font": "Archivo",
+        "style": "friendly",
+        "tone": "Direta e calorosa, como uma amiga organizada que já casou: mostra a conta, explica o Pix sem jargão e não promete o que o produto não faz.",
+        "references": "Tema Solstice da hallmark (luz long-light): papel creme #f6e9d5, tinta marrom, títulos em Yeseva One, filetes dourados #de9c31 só como linha, um sinal vermelhão por tela, cartões retos com sombra dura e botões em pílula. Convites impressos em papel creme com serifa.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#3a1e0e",
-    "accentColor": "#c9212e",
-    "radius": "none",
-    "font": "Archivo",
-    "style": "friendly",
-    "tone": "Direta e calorosa, como uma amiga organizada que já casou: mostra a conta, explica o Pix sem jargão e não promete o que o produto não faz.",
-    "references": "Tema Solstice da hallmark (luz long-light): papel creme #f6e9d5, tinta marrom, títulos em Yeseva One, filetes dourados #de9c31 só como linha, um sinal vermelhão por tela, cartões retos com sombra dura e botões em pílula. Convites impressos em papel creme com serifa.",
-    "logoUrl": ""
-  }
 }
