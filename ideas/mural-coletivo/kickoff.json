@@ -2,7 +2,7 @@
   "version": 1,
   "product": {
     "name": "",
-    "tagline": "",
+    "tagline": "Everyone's note, delivered at once.",
     "problem": "Juntar recados de despedida e aniversário de um time híbrido hoje é cobrar cada colega por Slack ou e-mail e montar tudo à mão num Google Slides ou num cartão de papel; quando ninguém organiza, a pessoa fica sem nada.",
     "audience": "Nicho: empresas híbridas de 50 a 200 funcionários nos EUA e no Canadá sem ferramenta de reconhecimento paga. Persona: a pessoa de People Ops ou o líder que organiza o cartão, com a gerente de operações aprovando gasto novo.",
     "valueProposition": "",
@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
+    "primaryColor": "#bb3d31",
+    "accentColor": "#ef8b7b",
     "radius": "md",
-    "font": "Geist",
-    "style": "minimal",
-    "tone": "",
-    "references": "",
+    "font": "Hanken Grotesk",
+    "style": "friendly",
+    "tone": "Warm, direct and short, like a colleague who organizes well without fuss; it talks about people and occasions, and lowers the tone for farewells and grief.",
+    "references": "Hallmark theme Coral (stationery on a felt desk, coral pressed into the paper for the delivered state); Paperless Post for the envelope reveal; avoid Kudoboard-style confetti and GIF walls.",
     "logoUrl": ""
   }
 }
