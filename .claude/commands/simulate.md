@@ -33,6 +33,9 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
   push, `attach_artifact` do `simulation.md` e `complete_stage(success)`; no `kill`, a
   pergunta de decisão da seção 3 da política e `needs_input`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
+- O `summary` do `complete_stage` e o `resumo` do arquivo abrem com o resultado em palavras e, quando a etapa
+  dá nota, a nota de 35 com o mínimo (seção 14 da política). Os termos do motor (`continue`, `pivot`, `kill`,
+  FUND, PASS) ficam só no frontmatter.
 <!-- board-mode:end -->
 
 ## Passo 0 — Situar-se
@@ -102,7 +105,7 @@ resumo: <uma ou duas frases, até 280 caracteres: o que a etapa concluiu e o nú
 
 # Simulação: <nome de trabalho>
 
-> **Etapa:** Simulação (`/simulate`) · **Veredito:** <continue, pivot ou kill> · <AAAA-MM-DD>
+> **Etapa:** Simulação (`/simulate`) · **Resultado:** <Aprovada, Aprovada com ajuste ou Reprovada> · <AAAA-MM-DD>
 >
 > <o resumo do frontmatter>
 >
