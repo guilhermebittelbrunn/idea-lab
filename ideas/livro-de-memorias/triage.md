@@ -1,23 +1,25 @@
 ---
 etapa: triage
-veredito: kill
+veredito: pivot
+variante: teste-3-respostas
 nota: 24
 data: 2026-12-10
+decisao: guilhermebittelbrunn escolheu seguir com a variante teste-3-respostas em 2026-12-10
 motivo: A original tira 24/35, um ponto abaixo do corte, e a melhor variante (teste-3-respostas) também tira 24; compra única de US$ 38, loop sem conversão medida e o MyStories já cobre pt-BR.
 resumo: Nota 24/35, um ponto abaixo do corte de 25, com o gate A inteiro verde. As quatro variantes não passam (melhor, 24). O MyStories já funciona em pt-BR; no painel, 2 de 20 compram, e 11 dos 18 que passam temem pagar adiantado.
 ---
 
 # Triagem: Livro de Memórias
 
-> **Etapa:** Triagem (`/triage`) · **Veredito:** kill · 2026-12-10
+> **Etapa:** Triagem (`/triage`) · **Veredito:** pivot (variante `teste-3-respostas`, por decisão no board) · 2026-12-10
 >
 > Nota 24/35, um ponto abaixo do corte de 25, com o gate A inteiro verde. As quatro variantes não passam (melhor, 24). O MyStories já funciona em pt-BR; no painel, 2 de 20 compram, e 11 dos 18 que passam temem pagar adiantado.
 >
-> **Próximo passo:** a pergunta do board: descartar, seguir mesmo assim ou seguir com a variante `teste-3-respostas`. Se seguir, o `/market` e o `/monetize` testam primeiro a taxa de resposta do contador e o teste grátis.
+> **Próximo passo:** o board aprovou seguir com a variante `teste-3-respostas`. O `/market` e o `/monetize` testam primeiro a taxa de resposta do contador e o teste grátis.
 
 ## Veredito
 
-Kill por um ponto: 24 de 35 contra o corte de 25, sem critério em 1 e com o gate A inteiro verde. Nenhuma das quatro variantes passa; a melhor, `teste-3-respostas`, também fica em 24. É uma reprovação apertada, e por isso vai ao board como pergunta, não como descarte automático.
+Reprovada por um ponto (veredito original `kill`, trocado para `pivot` pela decisão do board em 2026-12-10, que escolheu seguir com a variante): 24 de 35 contra o corte de 25, sem critério em 1 e com o gate A inteiro verde. Nenhuma das quatro variantes passa; a melhor, `teste-3-respostas`, também fica em 24. É uma reprovação apertada, e por isso vai ao board como pergunta, não como descarte automático.
 
 ## Scorecard
 

@@ -4,11 +4,11 @@ resumo: Quatro variantes testadas (teste de 3 respostas, Portugal primeiro, livr
 
 # Variantes: Livro de Memórias
 
-> **Etapa:** Triagem (`/triage`) · **Veredito:** kill · 2026-12-10
+> **Etapa:** Triagem (`/triage`) · **Veredito:** pivot · 2026-12-10
 >
 > Quatro variantes testadas (teste de 3 respostas, Portugal primeiro, livro impresso, casas de repouso). A melhor, teste-3-respostas, tira 24/35, como a original; nenhuma chega a 25.
 >
-> **Próximo passo:** a pergunta do board (descartar, seguir mesmo assim ou seguir com a variante teste-3-respostas). O que faria uma nova rodada passar é um dado de taxa de resposta de contadores reais, que a triagem não consegue medir.
+> **Próximo passo:** o board escolheu seguir com a variante teste-3-respostas. O que faria uma nova rodada passar é um dado de taxa de resposta de contadores reais, que a triagem não consegue medir.
 
 | id | Eixo | O que muda | Nota | Passa? |
 | --- | --- | --- | --- | --- |
