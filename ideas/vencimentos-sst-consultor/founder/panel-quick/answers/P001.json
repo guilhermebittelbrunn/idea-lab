@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já controlo as validades na planilha e confiro no fim da semana, e boa parte dos clientes tem o sistema da clínica que já avisa. Nunca ouvi nenhum colega do grupo falar desse painel, então não ponho meus clientes num sistema desconhecido.",
+  "objection": "Meu cliente ou a clínica já usa um sistema que faz isso, e eu não conheço ninguém que use este. Se a data estiver errada, a responsabilidade é minha.",
+  "would_change_my_mind": "Um colega do meu grupo de WhatsApp dizer que usa e que a importação da planilha funciona sem dor de cabeça.",
+  "price_too_cheap": 25,
+  "price_cheap": 45,
+  "price_expensive": 90,
+  "price_too_expensive": 140
+}

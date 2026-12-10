@@ -1,0 +1,36 @@
+{
+  "business": "Aulas em Pacote (nome de trabalho): app web que controla o saldo de aulas de cada aluno e cobra a renovação por Pix",
+  "target": "Professor particular (idioma, música, reforço escolar) ou personal trainer autônomo no Brasil, com 5 a 40 alunos, que vende pacotes de aulas ou mensalidades",
+  "where": "Brasil, online",
+  "age": [24, 55],
+  "segments": [
+    {"name": "Professor particular iniciante", "share": 0.35, "income": [1800, 4000]},
+    {"name": "Professor ou personal estabelecido", "share": 0.45, "income": [4000, 9000]},
+    {"name": "Personal ou professor com muitos alunos", "share": 0.20, "income": [9000, 20000]}
+  ],
+  "behaviours": [
+    {"name": "Controla no caderno ou planilha", "share": 0.22, "how": "Anota aula dada à mão ou numa planilha e se vira bem assim."},
+    {"name": "Já usa app de gestão", "share": 0.15, "how": "Usa MFIT, Tecnofit ou iProfe e só troca se ganhar algo claro."},
+    {"name": "Cobra pelo WhatsApp e Pix", "share": 0.20, "how": "Manda a chave Pix no grupo do aluno e confere o extrato do banco."},
+    {"name": "Evita cobrança", "share": 0.12, "how": "Tem vergonha de cobrar e deixa o pacote passar do fim."},
+    {"name": "Caçador de plano grátis", "share": 0.13, "how": "Só usa ferramenta grátis e abandona quando pede cartão."},
+    {"name": "Lê avaliações antes de assinar", "share": 0.10, "how": "Pesquisa a marca e opiniões antes de pagar por software."},
+    {"name": "Desconfiado de app novo", "share": 0.08, "how": "Não passa dados de alunos a uma empresa desconhecida."}
+  ],
+  "objections": [
+    "Já controlo no caderno ou planilha de graça e funciona",
+    "Meu aluno não vai abrir um link para ver o saldo, ele só pergunta no WhatsApp",
+    "R$ 19,90 por mês é caro para quem tem poucos alunos; ficaria no plano grátis de 5",
+    "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão",
+    "Já uso MFIT ou Tecnofit e eles fazem boa parte disso",
+    "Ter que cadastrar todos os alunos e pacotes dá trabalho",
+    "Não sei se meus dados e os dos alunos ficam seguros num app novo"
+  ],
+  "habits": [
+    "você combina as aulas pelo WhatsApp e recebe por Pix",
+    "você já deu uma aula a mais porque ninguém lembrava quantas faltavam",
+    "você já ficou sem graça de cobrar a renovação",
+    "você anota as aulas numa planilha ou no caderno",
+    "você tem alunos que faltam avisando de última hora"
+  ]
+}

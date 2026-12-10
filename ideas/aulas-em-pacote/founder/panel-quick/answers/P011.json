@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Tenho poucos alunos e já controlo no caderno e no Pix do grupo, de graça. Se eu fosse testar seria só o plano grátis, mas pagar mensalidade com a minha renda de agora não rola.",
+  "objection": "Meu caderno já funciona e não custa nada. Pagar R$ 19,90 por mês pesa no meu orçamento, e meus alunos ainda faltam e remarcam de última hora, então tenho medo de ficar mais trabalho registrar tudo no app.",
+  "would_change_my_mind": "Se o grátis cobrisse até uns 10 alunos e eu visse que o aviso de renovação com Pix já pronto me faz receber mais rápido, eu usaria.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}
