@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Owen",
+  "age": 38,
+  "segment": "Operador de passeio de aventura ou escola de surfe e escalada",
+  "income": 11000,
+  "behaviour": "Segue o conselho do advogado ou da seguradora",
+  "behaviour_how": "Faz o que o advogado ou a seguradora pedirem, e paga se eles indicarem.",
+  "objection": "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando",
+  "habit": "você já teve um acidente ou um quase acidente no espaço"
+ },
+ {
+  "id": "P002",
+  "name": "Jasper",
+  "age": 27,
+  "segment": "Operador de passeio de aventura ou escola de surfe e escalada",
+  "income": 12000,
+  "behaviour": "Já usa sistema de gestão com contrato digital",
+  "behaviour_how": "Usa EVO, Tecnofit ou Next Fit e acha que o contrato já cobre o termo.",
+  "objection": "Dados de saúde e de menores num app novo me preocupam (LGPD)",
+  "habit": "você já teve um acidente ou um quase acidente no espaço"
+ },
+ {
+  "id": "P003",
+  "name": "Daniel",
+  "age": 30,
+  "segment": "Operador de passeio de aventura ou escola de surfe e escalada",
+  "income": 15000,
+  "behaviour": "Usa termo em papel",
+  "behaviour_how": "Imprime o termo, o participante assina na prancheta e a pasta fica na gaveta.",
+  "objection": "R$ 59 por mês é caro para um problema que só aparece quando alguém se machuca",
+  "habit": "alguns clientes entram sem assinar e você corrige depois"
+ },
+ {
+  "id": "P004",
+  "name": "Julian",
+  "age": 37,
+  "segment": "Parque de trampolim ou estúdio de tatuagem",
+  "income": 18000,
+  "behaviour": "Nunca sofreu acidente e acha desnecessário pagar",
+  "behaviour_how": "Só pensa no termo quando alguém se machuca.",
+  "objection": "R$ 59 por mês é caro para um problema que só aparece quando alguém se machuca",
+  "habit": "você já teve um acidente ou um quase acidente no espaço"
+ },
+ {
+  "id": "P005",
+  "name": "Alma",
+  "age": 55,
+  "segment": "Dono de box, academia pequena ou escola de luta",
+  "income": 9000,
+  "behaviour": "Usa termo em papel",
+  "behaviour_how": "Imprime o termo, o participante assina na prancheta e a pasta fica na gaveta.",
+  "objection": "Dados de saúde e de menores num app novo me preocupam (LGPD)",
+  "habit": "você tem uma pasta de termos que ninguém consulta"
+ },
+ {
+  "id": "P006",
+  "name": "Lina",
+  "age": 44,
+  "segment": "Dono de box, academia pequena ou escola de luta",
+  "income": 11000,
+  "behaviour": "Nunca sofreu acidente e acha desnecessário pagar",
+  "behaviour_how": "Só pensa no termo quando alguém se machuca.",
+  "objection": "R$ 59 por mês é caro para um problema que só aparece quando alguém se machuca",
+  "habit": "você já perdeu um termo que precisava mostrar"
+ },
+ {
+  "id": "P007",
+  "name": "Sana",
+  "age": 40,
+  "segment": "Operador de passeio de aventura ou escola de surfe e escalada",
+  "income": 13000,
+  "behaviour": "Nunca sofreu acidente e acha desnecessário pagar",
+  "behaviour_how": "Só pensa no termo quando alguém se machuca.",
+  "objection": "Ter que cadastrar o termo e ensinar o atendente dá trabalho",
+  "habit": "alguns clientes entram sem assinar e você corrige depois"
+ },
+ {
+  "id": "P008",
+  "name": "Diego",
+  "age": 27,
+  "segment": "Parque de trampolim ou estúdio de tatuagem",
+  "income": 14000,
+  "behaviour": "Usa Google Forms ou Jotform",
+  "behaviour_how": "Montou um formulário grátis e confere as respostas na planilha quando precisa.",
+  "objection": "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando",
+  "habit": "alguns clientes entram sem assinar e você corrige depois"
+ },
+ {
+  "id": "P009",
+  "name": "Kira",
+  "age": 31,
+  "segment": "Parque de trampolim ou estúdio de tatuagem",
+  "income": 12000,
+  "behaviour": "Já usa sistema de gestão com contrato digital",
+  "behaviour_how": "Usa EVO, Tecnofit ou Next Fit e acha que o contrato já cobre o termo.",
+  "objection": "O Google Forms grátis já coleta o aceito e funciona",
+  "habit": "você tem menores que vêm com o responsável ou sozinhos"
+ },
+ {
+  "id": "P010",
+  "name": "Harper",
+  "age": 32,
+  "segment": "Dono de box, academia pequena ou escola de luta",
+  "income": 5000,
+  "behaviour": "Desconfiado de app novo com dados de clientes",
+  "behaviour_how": "Não passa dados de saúde e de menores a uma empresa desconhecida.",
+  "objection": "O Google Forms grátis já coleta o aceito e funciona",
+  "habit": "você tem menores que vêm com o responsável ou sozinhos"
+ },
+ {
+  "id": "P011",
+  "name": "Ravi",
+  "age": 48,
+  "segment": "Dono de box, academia pequena ou escola de luta",
+  "income": 10000,
+  "behaviour": "Usa Google Forms ou Jotform",
+  "behaviour_how": "Montou um formulário grátis e confere as respostas na planilha quando precisa.",
+  "objection": "O Google Forms grátis já coleta o aceito e funciona",
+  "habit": "você tem uma pasta de termos que ninguém consulta"
+ },
+ {
+  "id": "P012",
+  "name": "Quinn",
+  "age": 26,
+  "segment": "Parque de trampolim ou estúdio de tatuagem",
+  "income": 10000,
+  "behaviour": "Já usa sistema de gestão com contrato digital",
+  "behaviour_how": "Usa EVO, Tecnofit ou Next Fit e acha que o contrato já cobre o termo.",
+  "objection": "O sistema de gestão da academia já tem contrato digital",
+  "habit": "você tem uma pasta de termos que ninguém consulta"
+ },
+ {
+  "id": "P013",
+  "name": "Nora",
+  "age": 41,
+  "segment": "Operador de passeio de aventura ou escola de surfe e escalada",
+  "income": 9000,
+  "behaviour": "Usa termo em papel",
+  "behaviour_how": "Imprime o termo, o participante assina na prancheta e a pasta fica na gaveta.",
+  "objection": "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando",
+  "habit": "você já perdeu um termo que precisava mostrar"
+ },
+ {
+  "id": "P014",
+  "name": "Leah",
+  "age": 29,
+  "segment": "Dono de box, academia pequena ou escola de luta",
+  "income": 5000,
+  "behaviour": "Lê avaliações antes de assinar",
+  "behaviour_how": "Pesquisa a marca e opiniões antes de pagar por software.",
+  "objection": "O sistema de gestão da academia já tem contrato digital",
+  "habit": "você já perdeu um termo que precisava mostrar"
+ },
+ {
+  "id": "P015",
+  "name": "Cole",
+  "age": 47,
+  "segment": "Dono de box, academia pequena ou escola de luta",
+  "income": 7000,
+  "behaviour": "Desconfiado de app novo com dados de clientes",
+  "behaviour_how": "Não passa dados de saúde e de menores a uma empresa desconhecida.",
+  "objection": "O sistema de gestão da academia já tem contrato digital",
+  "habit": "alguns clientes entram sem assinar e você corrige depois"
+ },
+ {
+  "id": "P016",
+  "name": "Farah",
+  "age": 46,
+  "segment": "Dono de box, academia pequena ou escola de luta",
+  "income": 11000,
+  "behaviour": "Segue o conselho do advogado ou da seguradora",
+  "behaviour_how": "Faz o que o advogado ou a seguradora pedirem, e paga se eles indicarem.",
+  "objection": "O Google Forms grátis já coleta o aceito e funciona",
+  "habit": "você tem menores que vêm com o responsável ou sozinhos"
+ },
+ {
+  "id": "P017",
+  "name": "Wes",
+  "age": 45,
+  "segment": "Parque de trampolim ou estúdio de tatuagem",
+  "income": 10000,
+  "behaviour": "Lê avaliações antes de assinar",
+  "behaviour_how": "Pesquisa a marca e opiniões antes de pagar por software.",
+  "objection": "Ter que cadastrar o termo e ensinar o atendente dá trabalho",
+  "habit": "alguns clientes entram sem assinar e você corrige depois"
+ },
+ {
+  "id": "P018",
+  "name": "Hugo",
+  "age": 38,
+  "segment": "Dono de box, academia pequena ou escola de luta",
+  "income": 7000,
+  "behaviour": "Usa termo em papel",
+  "behaviour_how": "Imprime o termo, o participante assina na prancheta e a pasta fica na gaveta.",
+  "objection": "O Google Forms grátis já coleta o aceito e funciona",
+  "habit": "você tem uma pasta de termos que ninguém consulta"
+ },
+ {
+  "id": "P019",
+  "name": "Tomas",
+  "age": 42,
+  "segment": "Parque de trampolim ou estúdio de tatuagem",
+  "income": 8000,
+  "behaviour": "Usa Google Forms ou Jotform",
+  "behaviour_how": "Montou um formulário grátis e confere as respostas na planilha quando precisa.",
+  "objection": "Dados de saúde e de menores num app novo me preocupam (LGPD)",
+  "habit": "você tem uma pasta de termos que ninguém consulta"
+ },
+ {
+  "id": "P020",
+  "name": "Yusuf",
+  "age": 36,
+  "segment": "Operador de passeio de aventura ou escola de surfe e escalada",
+  "income": 7000,
+  "behaviour": "Usa Google Forms ou Jotform",
+  "behaviour_how": "Montou um formulário grátis e confere as respostas na planilha quando precisa.",
+  "objection": "Meu cliente não vai ler um QR, prefere assinar no papel e entrar logo",
+  "habit": "você já perdeu um termo que precisava mostrar"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Nunca tive acidente e só lembro do termo quando alguém se machuca. Pagar R$ 59 todo mês por algo que fica parado me parece dinheiro jogado fora, mesmo já tendo perdido um termo uma vez.",
+  "objection": "R$ 59 por mês é caro para um problema que só aparece quando alguém se machuca, e ainda por cima o termo não me isenta de nada.",
+  "would_change_my_mind": "Um plano grátis ou bem barato para o meu volume, ou um jeito de provar que isso me protege de verdade num processo.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 59
+}

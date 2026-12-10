@@ -1,0 +1,36 @@
+{
+  "business": "Termo por QR (nome de trabalho): app web em que o negócio escreve o termo de responsabilidade, o participante assina por QR no celular e o atendente busca no balcão se está válido",
+  "target": "Dono ou gerente de negócio de atividade com risco (box de crossfit, academia pequena, escola de surfe, escalada ou luta, parque de trampolim, operador de passeio de aventura, estúdio de tatuagem) com 50 a 2.000 participantes por mês",
+  "where": "Brasil, online",
+  "age": [25, 55],
+  "segments": [
+    {"name": "Dono de box, academia pequena ou escola de luta", "share": 0.40, "income": [4000, 12000]},
+    {"name": "Operador de passeio de aventura ou escola de surfe e escalada", "share": 0.30, "income": [5000, 15000]},
+    {"name": "Parque de trampolim ou estúdio de tatuagem", "share": 0.30, "income": [6000, 20000]}
+  ],
+  "behaviours": [
+    {"name": "Usa termo em papel", "share": 0.22, "how": "Imprime o termo, o participante assina na prancheta e a pasta fica na gaveta."},
+    {"name": "Usa Google Forms ou Jotform", "share": 0.20, "how": "Montou um formulário grátis e confere as respostas na planilha quando precisa."},
+    {"name": "Já usa sistema de gestão com contrato digital", "share": 0.15, "how": "Usa EVO, Tecnofit ou Next Fit e acha que o contrato já cobre o termo."},
+    {"name": "Nunca sofreu acidente e acha desnecessário pagar", "share": 0.13, "how": "Só pensa no termo quando alguém se machuca."},
+    {"name": "Segue o conselho do advogado ou da seguradora", "share": 0.10, "how": "Faz o que o advogado ou a seguradora pedirem, e paga se eles indicarem."},
+    {"name": "Lê avaliações antes de assinar", "share": 0.10, "how": "Pesquisa a marca e opiniões antes de pagar por software."},
+    {"name": "Desconfiado de app novo com dados de clientes", "share": 0.10, "how": "Não passa dados de saúde e de menores a uma empresa desconhecida."}
+  ],
+  "objections": [
+    "O Google Forms grátis já coleta o aceito e funciona",
+    "O sistema de gestão da academia já tem contrato digital",
+    "Meu cliente não vai ler um QR, prefere assinar no papel e entrar logo",
+    "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando",
+    "Dados de saúde e de menores num app novo me preocupam (LGPD)",
+    "R$ 59 por mês é caro para um problema que só aparece quando alguém se machuca",
+    "Ter que cadastrar o termo e ensinar o atendente dá trabalho"
+  ],
+  "habits": [
+    "você tem uma pasta de termos que ninguém consulta",
+    "você já perdeu um termo que precisava mostrar",
+    "alguns clientes entram sem assinar e você corrige depois",
+    "você tem menores que vêm com o responsável ou sozinhos",
+    "você já teve um acidente ou um quase acidente no espaço"
+  ]
+}

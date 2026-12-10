@@ -1,0 +1,156 @@
+{
+ "business": "Termo por QR (nome de trabalho): app web em que o negócio escreve o termo de responsabilidade, o participante assina por QR no celular e o atendente busca no balcão se está válido",
+ "seed": 192007,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Operador de passeio de aventura ou escola de surfe e escalada",
+   6,
+   0.0
+  ],
+  [
+   "Parque de trampolim ou estúdio de tatuagem",
+   6,
+   0.0
+  ],
+  [
+   "Dono de box, academia pequena ou escola de luta",
+   8,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Segue o conselho do advogado ou da seguradora",
+   2,
+   0.0
+  ],
+  [
+   "Já usa sistema de gestão com contrato digital",
+   3,
+   0.0
+  ],
+  [
+   "Usa termo em papel",
+   4,
+   0.0
+  ],
+  [
+   "Nunca sofreu acidente e acha desnecessário pagar",
+   3,
+   0.0
+  ],
+  [
+   "Usa Google Forms ou Jotform",
+   4,
+   0.0
+  ],
+  [
+   "Desconfiado de app novo com dados de clientes",
+   2,
+   0.0
+  ],
+  [
+   "Lê avaliações antes de assinar",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$11,000 and up",
+   9,
+   0.0
+  ],
+  [
+   "$9,000 to $11,000",
+   5,
+   0.0
+  ],
+  [
+   "under $9,000",
+   6,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   8,
+   [
+    "Já uso um sistema de gestão com contrato digital e acho que ele já cobre o termo. Não vou pagar outro app só para isso.",
+    "Já uso um sistema com contrato digital e acho que ele cobre o termo. Pra mim, R$ 59 por mês por algo que o Google Forms grátis já faz não fecha."
+   ],
+   [
+    "P002",
+    "P009"
+   ]
+  ],
+  [
+   "price",
+   5,
+   [
+    "Ganho uns 15 mil por ano, R$ 59 por mês pesa pra um problema que só aparece quando alguém se machuca. Meu termo em papel já funciona, e quando alguém entra sem assinar eu corrijo depois.",
+    "R$ 59 por mês é caro para um papel que eu só puxo quando alguém se machuca. Hoje o termo em papel ou no WhatsApp me custa quase nada."
+   ],
+   [
+    "P003",
+    "P004"
+   ]
+  ],
+  [
+   "trust",
+   4,
+   [
+    "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando. Já tive acidente e quem me orienta é o advogado e a seguradora; se eles não mandarem, não pago.",
+    "Meu termo em papel já resolve e a pasta na gaveta não me custa nada. Colocar dado de saúde e de menor num app que não conheço me preocupa por causa da LGPD, e R$ 59 por mês é dinheiro que eu sinto."
+   ],
+   [
+    "P001",
+    "P005"
+   ]
+  ],
+  [
+   "need",
+   3,
+   [
+    "Nunca tive acidente e só lembro do termo quando alguém se machuca. Pagar R$ 59 todo mês por algo que fica parado me parece dinheiro jogado fora, mesmo já tendo perdido um termo uma vez.",
+    "Nunca tive acidente e acho desnecessário pagar todo mês por isso. Só lembro do termo quando alguém se machuca, e aí o papel que eu já tenho resolve."
+   ],
+   [
+    "P006",
+    "P007"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Meu advogado ou a seguradora indicarem a ferramenta, ou me mostrarem que a assinatura registrada com IP e versão do texto foi aceita como prova num caso real.",
+  "Se meu sistema atual não guardasse o termo com data, IP e versão, ou se alguém me mostrasse que o app novo me protege de verdade num processo e trata os dados de menores dentro da LGPD.",
+  "Um plano gratuito ou bem barato para meu volume pequeno, ou uma prova de que o termo digital me protege de verdade num processo.",
+  "Um plano grátis ou perto de R$ 20 por mês, ou ver o termo digital valer na prática quando alguém se machuca.",
+  "Ver outro box ou academia que eu conheça usando há tempo, com explicação clara de onde os dados ficam guardados e um teste grátis de um mês.",
+  "Um plano grátis ou bem barato para o meu volume, ou um jeito de provar que isso me protege de verdade num processo.",
+  "Um mês grátis rodando sem eu precisar configurar nada, ou um preço bem menor que eu veja como seguro barato.",
+  "Ter jurídico de verdade, mostrando que o registro com IP e versão do texto ajuda a me defender num processo, ou um plano grátis ou bem barato até certo volume.",
+  "Ver que o termo com assinatura do responsável por menor vale como prova num processo, ou que ele entra no sistema de gestão que eu já uso sem trabalho extra.",
+  "Um advogado conhecido ou outro dono de box que eu respeito dizendo que o registro vale em processo, e um teste grátis de 30 dias sem cobrança, com garantia de que os dados são só meus.",
+  "Se fosse grátis ou uns R$ 20 por mês, ou se eu visse que um advogado aceitou esse registro como prova numa briga de verdade.",
+  "Ver que o contrato do meu sistema não vale como prova do termo de risco, ou que isso integra com ele sem eu digitar nada em dois lugares.",
+  "Um preço bem mais baixo, ou uma versão grátis para poucos participantes por mês, ou alguém me mostrar que um termo assinado assim me protegeu de verdade num problema.",
+  "Se funcionasse junto com o sistema que eu já uso, sem pagar dobrado, ou se eu visse avaliações de outros donos de box dizendo que o termo valeu na hora de um problema.",
+  "Vir como módulo do sistema de gestão que eu já uso, ou ter referência de outras academias que usam e uma garantia clara de onde ficam os dados.",
+  "O meu advogado ou a seguradora dizerem que esse registro (data, hora, IP, versão do texto) é o que eles exigem ou que dá desconto na apólice.",
+  "Um mês grátis sem cartão, com o termo já pronto de modelo para tatuagem e a avaliação de outros donos de estúdio.",
+  "Um plano grátis ou bem barato, ou prova de que num processo o registro com IP e versão do texto valeu na Justiça.",
+  "Um teste grátis de alguns meses e alguém de confiança, como um advogado, garantindo que o armazenamento dos dados de menores está certo pela LGPD.",
+  "Um plano grátis ou bem barato que resolvesse o vencimento e a busca por nome, sem eu precisar mudar o que o cliente faz no balcão."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

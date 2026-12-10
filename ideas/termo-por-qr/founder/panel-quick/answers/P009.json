@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso um sistema com contrato digital e acho que ele cobre o termo. Pra mim, R$ 59 por mês por algo que o Google Forms grátis já faz não fecha.",
+  "objection": "O Google Forms grátis já coleta o aceite e funciona, e o termo não me isenta de nada, então pago por quê?",
+  "would_change_my_mind": "Ver que o termo com assinatura do responsável por menor vale como prova num processo, ou que ele entra no sistema de gestão que eu já uso sem trabalho extra.",
+  "price_too_cheap": 15,
+  "price_cheap": 25,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}

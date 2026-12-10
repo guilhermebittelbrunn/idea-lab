@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ganho uns 9 mil por ano, R$ 59 por mês é dinheiro que eu sinto, e o papel na prancheta já resolve. Perdi um termo uma vez, mas isso não me faz pagar mensalidade.",
+  "objection": "O termo nem isenta de culpa, então não vejo o que ganho pagando todo mês. Pago para guardar um papel que já guardo de graça.",
+  "would_change_my_mind": "Um preço bem mais baixo, ou uma versão grátis para poucos participantes por mês, ou alguém me mostrar que um termo assinado assim me protegeu de verdade num problema.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 59
+}

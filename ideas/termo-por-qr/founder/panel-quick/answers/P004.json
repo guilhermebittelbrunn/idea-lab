@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 59 por mês é caro para um papel que eu só puxo quando alguém se machuca. Hoje o termo em papel ou no WhatsApp me custa quase nada.",
+  "objection": "Paga todo mês por uma coisa que o advogado ainda pode dizer que não me protege, já que o app mesmo diz que não isenta de responsabilidade.",
+  "would_change_my_mind": "Um plano grátis ou perto de R$ 20 por mês, ou ver o termo digital valer na prática quando alguém se machuca.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

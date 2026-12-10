@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já tenho um Google Forms grátis que coleta o aceito e a planilha me serve. Pagar R$ 59 por mês por uma coisa que já resolvo de graça não fecha a conta pra mim.",
+  "objection": "O Google Forms grátis já coleta o aceito e funciona. E o termo nem me isenta de nada, então pago por quê?",
+  "would_change_my_mind": "Se fosse grátis ou uns R$ 20 por mês, ou se eu visse que um advogado aceitou esse registro como prova numa briga de verdade.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 59
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já tenho um Google Forms grátis que serve, e o próprio anúncio diz que o termo não isenta de responsabilidade. Não vejo por que pagar R$ 59 por mês por isso.",
+  "objection": "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando se meu formulário grátis já registra a assinatura.",
+  "would_change_my_mind": "Ter jurídico de verdade, mostrando que o registro com IP e versão do texto ajuda a me defender num processo, ou um plano grátis ou bem barato até certo volume.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

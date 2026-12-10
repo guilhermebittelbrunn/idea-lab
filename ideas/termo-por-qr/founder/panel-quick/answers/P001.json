@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando. Já tive acidente e quem me orienta é o advogado e a seguradora; se eles não mandarem, não pago.",
+  "objection": "O próprio produto diz que não isenta de responsabilidade. Se não me protege na hora do processo, é só um papel digital que eu já faço de graça.",
+  "would_change_my_mind": "Meu advogado ou a seguradora indicarem a ferramenta, ou me mostrarem que a assinatura registrada com IP e versão do texto foi aceita como prova num caso real.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 80,
+  "price_too_expensive": 150
+}
