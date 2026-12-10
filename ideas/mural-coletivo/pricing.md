@@ -2,21 +2,21 @@
 etapa: monetize
 veredito: continue
 data: 2026-12-10
-resumo: Margem positiva em qualquer preço que o painel aceita. Recomendado o modelo misto nos EUA (grátis, mural de US$ 7, pacote de 5 por US$ 25 e equipe a US$ 149/ano): ano 1 de US$ 2.856 de lucro, que cai para US$ 721 se só o avulso vender.
+resumo: Aprovada, nota 25 de 35 (mínimo 25). Modelo misto escolhido no board: grátis, mural de US$ 7, pacote de 5 por US$ 25 e equipe a US$ 149/ano. Ano 1 de US$ 2.856 de lucro nos EUA, que cai para US$ 721 se só o avulso vender.
 ---
 
 # Monetização: Mural Coletivo
 
-> **Etapa:** Monetização (`/monetize`) · **Veredito:** continue (versão `ingles-primeiro`) · 2026-12-10
+> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada (segue a versão alternativa "inglês primeiro") · 2026-12-10
 >
-> Margem positiva em qualquer preço que o painel aceita. Recomendado o modelo misto nos EUA (grátis, mural de US$ 7, pacote de 5 por US$ 25 e equipe a US$ 149/ano): ano 1 de US$ 2.856 de lucro, que cai para US$ 721 se só o avulso vender.
+> Aprovada, nota 25 de 35 (mínimo 25). Modelo misto escolhido no board: grátis, mural de US$ 7, pacote de 5 por US$ 25 e equipe a US$ 149/ano. Ano 1 de US$ 2.856 de lucro nos EUA, que cai para US$ 721 se só o avulso vender.
 >
-> **Próximo passo:** escolher o modelo de cobrança no board. Com a resposta, os planos fecham e o `/seo` usa o preço e o custo por venda para calcular o CAC máximo.
+> **Próximo passo:** o `/seo` usa o preço médio de US$ 17,70 e a contribuição de US$ 16,84 por venda para calcular o custo máximo de aquisição.
 
 ## Modelo de cobrança
 
-A recomendação dos números é o **modelo misto**: plano grátis, mural avulso, pacote de 5 murais e plano de equipe
-anual, cobrado à vista. A escolha é de quem acompanha o board (política, seção 5) e está em aberto.
+**Modelo misto**, escolhido no board em 2026-12-10 e recomendado pelos números: plano grátis, mural avulso, pacote
+de 5 murais e plano de equipe anual, cobrado à vista.
 
 Por que o misto:
 
@@ -53,7 +53,7 @@ deve baixar para 2 se a pré-venda do plano de equipe não tiver nenhum comprado
 
 ## Planos
 
-Os planos do modelo misto. Se o board escolher outro modelo, esta tabela muda na próxima rodada.
+Os planos do modelo misto, fechados com a escolha do board.
 
 | Plano | O que inclui | Para quem |
 | --- | --- | --- |
@@ -150,8 +150,6 @@ antes de a cobrança ir ao ar.
 
 ## Perguntas em aberto
 
-- **Modelo de cobrança** (no board): misto (recomendado), só avulso e pacote, só plano de equipe ou assinatura
-  mensal de equipe.
 - **Pré-venda do plano de equipe:** quantas inscrições contam como prova. A proposta é pelo menos uma pré-venda paga
   ou dez inscrições na lista em 60 dias de avulso no ar; abaixo disso, o plano sai do MVP.
 - **Imposto sobre venda** nos EUA e no Canadá, com o contador.
