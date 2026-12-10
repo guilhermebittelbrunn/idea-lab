@@ -22,8 +22,9 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 - Esta etapa **não pergunta**: o gate C é a aprovação da coluna, e o "sim" de quem decide é essa aprovação. A
   exceção é o `kill`, que vira a pergunta de decisão da seção 3 da política.
 - Termine com commit de `ideas/<slug>/decision.md` e `ideas/<slug>/founder/` (`docs(ideas): ...`), push,
-  `attach_artifact` do `decision.md` e `complete_stage`, com o veredito e a nota na primeira linha do
-  `summary`. `graduate` é `success`; `kill` é a pergunta de decisão da seção 3 da política e `needs_input`.
+  `attach_artifact` do `decision.md` e `complete_stage`. O `summary` abre com o resultado em palavras e a
+  nota, no formato da seção 14 da política ("### Decisão — Aprovada para virar produto: nota 27 de 35 (mínimo
+  25)"), e os termos do motor ficam só no frontmatter. `graduate` é `success`; `kill` é a pergunta de decisão da seção 3 da política e `needs_input`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
 <!-- board-mode:end -->
 
@@ -82,19 +83,20 @@ resumo: <uma ou duas frases, até 280 caracteres: o que a etapa concluiu e o nú
 
 # Decisão: <nome>
 
-> **Etapa:** Decisão (`/decide`) · **Veredito:** <graduate ou kill> · <AAAA-MM-DD>
+> **Etapa:** Decisão (`/decide`) · **Resultado:** <Aprovada para virar produto ou Reprovada>: nota <n> de 35 (mínimo 25) · <AAAA-MM-DD>
 >
 > <o resumo do frontmatter>
 >
 > **Próximo passo:** <o que a próxima etapa faz com isto, ou a pergunta em aberto>
 
-## Veredito
-Uma frase.
+## Resultado
+**<Aprovada para virar produto | Reprovada>: nota <n> de 35 (mínimo 25).** Uma frase, em palavras,
+com o que decidiu.
 
-## Scorecard final
+## Notas por critério
 | Critério | Triagem | Final | O que mudou |
 
-## Gate C
+## Checagem da Decisão
 - [ ] founder-plan: <Profitable / Not yet / Incomplete>
 - [ ] Margem por venda: <valor, com a infra>
 - [ ] Nota: <n>/35
