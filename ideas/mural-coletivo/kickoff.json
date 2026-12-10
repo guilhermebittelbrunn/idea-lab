@@ -7,7 +7,7 @@
     "audience": "Nicho: empresas híbridas de 50 a 200 funcionários nos EUA e no Canadá sem ferramenta de reconhecimento paga. Persona: a pessoa de People Ops ou o líder que organiza o cartão, com a gerente de operações aprovando gasto novo.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "",
+    "pricing": "EUA (USD): Grátis, um mural com até 10 recados em texto; Mural completo US$ 7 (compra única); Pacote de 5 murais US$ 25; Equipe US$ 149 por ano (até 100 pessoas, murais automáticos de aniversário e tempo de casa, teste de 30 dias sem cartão).\nCanadá (CAD): Mural completo C$ 9,99; Pacote de 5 C$ 34,99; Equipe C$ 209 por ano.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "Kudoboard\nGroupGreeting\nGroupcards.io\nGroupTogether\nThankbox",
@@ -15,7 +15,7 @@
   },
   "features": {
     "onboarding": true,
-    "payments": false,
+    "payments": true,
     "organizations": false,
     "notifications": true,
     "uploads": false,

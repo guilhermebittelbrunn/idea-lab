@@ -1,0 +1,21 @@
+{
+  "business": "Mural Coletivo (nome de trabalho), lançamento nos EUA: mural avulso US$ 7, pacote de 5 murais US$ 25 e plano de equipe US$ 149 por ano",
+  "unit": "venda (mix: 75% mural avulso US$ 7, 20% pacote de 5 por US$ 25, 5% plano de equipe anual US$ 149)",
+  "price": 17.70,
+  "variable": [
+    {"label": "Stripe, cartão nos EUA (2,9% + US$ 0,30 ponderado pelo mix)", "cost": 0.81},
+    {"label": "Armazenamento de fotos e envio de e-mails por venda (estimativa)", "cost": 0.05}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro", "cost": 20},
+    {"label": "Resend Pro (o grátis trava em 100 e-mails por dia)", "cost": 20},
+    {"label": "Firebase Blaze, Storage acima de 5 GB (estimativa)", "cost": 1},
+    {"label": "Domínio .com, rateado por mês (estimativa)", "cost": 1}
+  ],
+  "startup": [
+    {"label": "Registro do domínio .com (estimativa)", "cost": 12}
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 1.0,
+  "ramp_per_day": [0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.0]
+}

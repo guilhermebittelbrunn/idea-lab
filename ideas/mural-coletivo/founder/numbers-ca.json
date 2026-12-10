@@ -1,0 +1,21 @@
+{
+  "business": "Mural Coletivo (nome de trabalho), lançamento no Canadá: mural avulso C$ 9,99, pacote de 5 C$ 34,99 e plano de equipe C$ 209 por ano, convertidos a 1,43 CAD por US$",
+  "unit": "venda (mix: 75% mural avulso C$ 9,99 = US$ 6,99; 20% pacote C$ 34,99 = US$ 24,47; 5% plano de equipe C$ 209 = US$ 146,15)",
+  "price": 17.44,
+  "variable": [
+    {"label": "Stripe, cartão no Canadá (2,9% + C$ 0,30 ponderado pelo mix, em US$)", "cost": 0.72},
+    {"label": "Armazenamento de fotos e envio de e-mails por venda (estimativa)", "cost": 0.05}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro", "cost": 20},
+    {"label": "Resend Pro (o grátis trava em 100 e-mails por dia)", "cost": 20},
+    {"label": "Firebase Blaze, Storage acima de 5 GB (estimativa)", "cost": 1},
+    {"label": "Domínio .com, rateado por mês (estimativa)", "cost": 1}
+  ],
+  "startup": [
+    {"label": "Registro do domínio .com (estimativa)", "cost": 12}
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 0.3,
+  "ramp_per_day": [0.03, 0.05, 0.07, 0.1, 0.12, 0.15, 0.18, 0.2, 0.22, 0.25, 0.28, 0.3]
+}
