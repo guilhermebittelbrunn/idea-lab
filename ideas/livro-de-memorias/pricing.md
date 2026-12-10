@@ -2,22 +2,22 @@
 etapa: monetize
 veredito: continue
 data: 2026-12-10
-resumo: Aprovada. Presente de R$ 219 (US$ 38,56) pago uma vez, depois da 3ª resposta do pai; cada venda deixa US$ 31,38 (81%) e a infra de US$ 42/mês se paga com 1,34 vendas no mês. Falta escolher o modelo de cobrança.
+resumo: Aprovada. Presente de R$ 219 (US$ 38,56) pago uma vez, depois da 3ª resposta do pai; cada venda deixa US$ 31,38 (81%) e a infra de US$ 42/mês se paga com 1,34 vendas no mês. Modelo escolhido no board.
 ---
 
 # Monetização: Livro de Memórias
 
 > **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-10
 >
-> Aprovada. Presente de R$ 219 (US$ 38,56) pago uma vez, depois da 3ª resposta do pai; cada venda deixa US$ 31,38 (81%) e a infra de US$ 42/mês se paga com 1,34 vendas no mês. Falta escolher o modelo de cobrança.
+> Aprovada. Presente de R$ 219 (US$ 38,56) pago uma vez, depois da 3ª resposta do pai; cada venda deixa US$ 31,38 (81%) e a infra de US$ 42/mês se paga com 1,34 vendas no mês. Modelo escolhido no board.
 >
-> **Próximo passo:** pergunta no board sobre o modelo de cobrança (recomendado: pagamento único anual depois da 3ª resposta). Com a resposta, esta etapa fecha os planos e o `/seo` usa o preço e a margem para o custo máximo por cliente.
+> **Próximo passo:** o `/seo` usa o preço de R$ 219 e a margem de US$ 31,38 por venda para calcular o custo máximo por cliente.
 
 O trabalho é sobre a versão vigente da ideia, a variante `teste-3-respostas`: o comprador cadastra o contador sem pagar, as três primeiras perguntas são grátis, a cobrança abre depois da terceira resposta, e o reembolso é proporcional até a semana 12. O lançamento é só no Brasil (`market.md`).
 
 ## Modelo de cobrança
 
-**Recomendado: pagamento único de R$ 219 por um ano de perguntas, cobrado depois da terceira resposta**, pelo Stripe Checkout em modo de pagamento avulso, com cartão (e Pix, se a Stripe liberar a conta). A escolha final é a pergunta desta etapa no board.
+**Pagamento único de R$ 219 por um ano de perguntas, cobrado depois da terceira resposta**, pelo Stripe Checkout em modo de pagamento avulso, com cartão (e Pix, se a Stripe liberar a conta). Era a opção recomendada, e foi a escolhida no board em 2026-12-10.
 
 Os números que sustentam a recomendação:
 
@@ -106,6 +106,5 @@ Nada disso entra no MVP.
 
 ## Perguntas em aberto
 
-- **Para o board:** qual modelo de cobrança. Recomendado: anual único depois da 3ª resposta.
 - **Para o piloto (fora deste repositório):** quantos pais respondem três vezes e quantos compradores pedem reembolso. São os dois números que mudam a rampa e a reserva.
 - **Para a Graduação:** pedir o Pix à Stripe assim que a conta do produto existir.
