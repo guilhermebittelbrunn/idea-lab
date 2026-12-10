@@ -1,7 +1,7 @@
 {
   "version": 1,
   "product": {
-    "name": "",
+    "name": "Ovacio",
     "tagline": "Everyone's note, delivered at once.",
     "problem": "Juntar recados de despedida e aniversário de um time híbrido hoje é cobrar cada colega por Slack ou e-mail e montar tudo à mão num Google Slides ou num cartão de papel; quando ninguém organiza, a pessoa fica sem nada.",
     "audience": "Nicho: empresas híbridas de 50 a 200 funcionários nos EUA e no Canadá sem ferramenta de reconhecimento paga. Persona: a pessoa de People Ops ou o líder que organiza o cartão, com a gerente de operações aprovando gasto novo.",

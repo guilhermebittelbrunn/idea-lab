@@ -2,19 +2,17 @@
 etapa: brand
 veredito: continue
 data: 2026-12-10
-resumo: Três nomes passaram na checagem em inglês, português e espanhol; o recomendado é Ovacio (ovation, ovação, ovación), com getovacio.com e @getovacio livres. Voz, tagline, tema Coral da hallmark, cores e fonte definidos; falta escolher o nome.
+resumo: Aprovada: o produto se chama Ovacio (ovation, ovação, ovación), com getovacio.com e @getovacio livres. Voz, tagline, tema Coral da hallmark, cores e fonte definidos e gravados no kickoff.json.
 ---
 
-# Marca: Ovacio (recomendado, escolha em aberto)
+# Marca: Ovacio
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-10
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-10
 >
-> Três nomes passaram na checagem em inglês, português e espanhol; o recomendado é Ovacio (ovation, ovação,
-> ovación), com getovacio.com e @getovacio livres. Voz, tagline, tema Coral da hallmark, cores e fonte definidos;
-> falta escolher o nome.
+> Aprovada: o produto se chama Ovacio (ovation, ovação, ovación), com getovacio.com e @getovacio livres. Voz,
+> tagline, tema Coral da hallmark, cores e fonte definidos e gravados no kickoff.json.
 >
-> **Próximo passo:** a pessoa escolhe o nome no board. Com a resposta, esta etapa grava o nome no
-> `kickoff.json` e o `/screens` desenha as telas com o tema e as cores daqui.
+> **Próximo passo:** o `/screens` desenha as telas com o nome, o tema e as cores daqui.
 
 A ideia lança em inglês (EUA e Canadá) e expande para o Reino Unido, a Austrália, o português (Brasil e Portugal) e
 o espanhol (México e Espanha), segundo o `market.md`. Todos os nomes foram checados nos três idiomas.
@@ -28,7 +26,7 @@ Markinton, Gleanmark).
 
 | Nome | en | pt | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Ovacio** | lembra *ovation*; diz-se "o-VAH-si-o" | lembra "ovação" | lembra "ovación" | nada igual; OVVIO e OVIO são de outros ramos | `ovacio.com` registrado e estacionado; `getovacio.com` livre (whois); `.ca`, `.com.br`, `.mx`, `.es`, `.pt` sem DNS; `ovacio.app` registrado | @ovacio tomado no X (pessoa física); @getovacio livre no Instagram, X e LinkedIn | nenhum concorrente parecido | **Passou** (recomendado) |
+| **Ovacio** | lembra *ovation*; diz-se "o-VAH-si-o" | lembra "ovação" | lembra "ovación" | nada igual; OVVIO e OVIO são de outros ramos | `ovacio.com` registrado e estacionado; `getovacio.com` livre (whois); `.ca`, `.com.br`, `.mx`, `.es`, `.pt` sem DNS; `ovacio.app` registrado | @ovacio tomado no X (pessoa física); @getovacio livre no Instagram, X e LinkedIn | nenhum concorrente parecido | **Passou** (escolhido) |
 | **Brindela** | sem sentido; som leve, "brin-DEL-a" | de "brindar" (fazer um brinde) | de "brindar" | nada igual; BRINDISA, BRINDA e BRINDLE são de outros ramos | `brindela.com` registrado; `getbrindela.com` livre (whois); `.app`, `.ca`, `.com.br`, `.mx`, `.es` sem DNS | @brindela tomado no Instagram (pessoa física); @getbrindela livre no Instagram, X e LinkedIn | nenhum | **Passou** |
 | **Corala** | lembra *coral* (a cor) e *chorale*; "co-RAH-la" | de "coral" (o grupo que canta junto) | de "coral" (coro) | nada igual; CORAL e CORAS existem em outros ramos | `corala.com` e `corala.app` registrados; `getcorala.com`, `.ca`, `.com.br`, `.mx`, `.es` sem DNS | @corala tomado no Instagram e no X; @getcorala livre no Instagram e no X; LinkedIn livre | nenhum | **Passou** |
 | Aplaudo | lembra *applaud* | "aplaudo" = eu aplaudo | "aplaudo" = eu aplaudo | APPLAUDO, pedido no USPTO em 2025 na classe 42 (Applaudo Studios, El Salvador, software) | `getaplaudo.com` livre; `.app` e domínios de país sem DNS | @aplaudo tomado no Instagram e no X | APPLAUDO na mesma classe de software | Reprovado (marca) |
@@ -44,7 +42,7 @@ Antes do `/graduate`, a pessoa confere o nome escolhido no WIPO Global Brand Dat
 (branddb.wipo.int), que cobre os quatro registros, nas classes 9 e 42. Disponibilidade de domínio sem servidor de
 nome é indício; o registro confirma na hora da compra, que fica para depois da Decisão (política, seção 4).
 
-**Escolhido: Ovacio, se a pessoa confirmar.** Os três idiomas leem a mesma palavra: *ovation*, ovação e ovación,
+**Escolhido: Ovacio**, escolhido no board em 2026-12-10 entre Ovacio, Brindela e Corala. Os três idiomas leem a mesma palavra: *ovation*, ovação e ovación,
 que é o que o produto entrega (o time inteiro aplaudindo uma pessoa de uma vez). É curto, escreve-se como se ouve
 em português e espanhol, e em inglês a pessoa reconhece a raiz na primeira leitura. Tem a combinação mais limpa
 de domínio e perfil: `getovacio.com` e @getovacio livres em todo lugar, e os domínios de país dos mercados de
@@ -138,7 +136,6 @@ canto e cara de mural de festa.
 
 ## Perguntas em aberto
 
-- **Nome:** Ovacio (recomendado), Brindela ou Corala. Perguntado no board.
 - Antes do `/graduate`, conferir o nome escolhido no WIPO Global Brand Database, nas classes 9 e 42.
 - O `ovacio.com` está registrado e estacionado (hosteur.com). Saber o preço fica para depois da Decisão; o
   `getovacio.com` basta para lançar.
