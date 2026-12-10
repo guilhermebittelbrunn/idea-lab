@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não pago um ano adiantado por um serviço que eu não sei se vai existir daqui a seis meses. E conhecendo meu avô, ele responde duas semanas e some.",
+  "objection": "Pago R$ 219 hoje, o serviço fecha ou meu avô desiste na terceira semana, e eu fico com 8 capítulos e nenhum livro de verdade.",
+  "would_change_my_mind": "Poder testar de graça por algumas semanas com meu avô, ou pagar mensal/reembolso proporcional se ele parar de responder, e ter garantia de que posso baixar tudo se a empresa fechar.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 249,
+  "price_too_expensive": 399
+}

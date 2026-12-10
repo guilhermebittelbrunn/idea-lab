@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "timing",
+  "reason": "Meu pai está ficando velho e eu sinto que o tempo está acabando para registrar as histórias dele. R$ 219 não pesa no meu bolso, então compro para tentar, mesmo sem ter certeza de que ele vai responder.",
+  "objection": "Meu pai não mexe bem no celular nem sabe digitar. Se ele ignorar a pergunta da semana, eu pago por um livro que nunca enche e fico eu mesma cobrando ele toda semana.",
+  "would_change_my_mind": "Poder responder por ele, ou ele mandar áudio pelo WhatsApp em vez de digitar, e ver um exemplo real de livro pronto.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 450,
+  "price_too_expensive": 900
+}

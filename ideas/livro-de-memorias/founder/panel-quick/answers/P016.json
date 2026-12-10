@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já peço pros meus pais mandarem áudio no WhatsApp e guardo no celular, de graça. Não quero as histórias da família numa empresa que eu não conheço, e meus pais não vão ficar digitando resposta toda semana.",
+  "objection": "Meus pais vão abandonar depois de duas semanas, porque é digitar ou ditar por teclado, e não áudio. E eu pago R$ 219 sem saber o que acontece com as histórias se a empresa fechar.",
+  "would_change_my_mind": "Aceitar áudio do WhatsApp direto, com garantia clara de que eu posso baixar tudo e que a empresa não usa nem guarda os dados depois do ano.",
+  "price_too_cheap": 60,
+  "price_cheap": 100,
+  "price_expensive": 200,
+  "price_too_expensive": 320
+}

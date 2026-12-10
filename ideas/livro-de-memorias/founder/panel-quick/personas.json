@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Diego",
+  "age": 40,
+  "segment": "Profissional de renda média-alta",
+  "income": 195000,
+  "behaviour": "Resolve por áudio no WhatsApp",
+  "behaviour_how": "Pede os pais mandarem áudio contando histórias e guarda no celular.",
+  "objection": "Meu avô não mexe bem no celular nem sabe digitar",
+  "habit": "você compra presente de Dia das Mães pela internet duas semanas antes"
+ },
+ {
+  "id": "P002",
+  "name": "Pablo",
+  "age": 49,
+  "segment": "Profissional de renda média-alta",
+  "income": 169000,
+  "behaviour": "Comprador cético de assinatura",
+  "behaviour_how": "Desconfia de pagar um ano adiantado por serviço que pode fechar.",
+  "objection": "Vou pagar um ano adiantado e ele pode desistir na terceira semana",
+  "habit": "você já pensou em gravar uma conversa com seu avô e nunca fez"
+ },
+ {
+  "id": "P003",
+  "name": "Esme",
+  "age": 55,
+  "segment": "Profissional de renda média-alta",
+  "income": 155000,
+  "behaviour": "Preocupado com o tempo dos pais",
+  "behaviour_how": "Tem pai ou avô idoso ou doente e sente urgência de registrar as histórias.",
+  "objection": "R$ 199 é caro perto de um livro de perguntas de R$ 50",
+  "habit": "você tem um grupo de família no WhatsApp com tios e primos"
+ },
+ {
+  "id": "P004",
+  "name": "Ethan",
+  "age": 52,
+  "segment": "Profissional de renda média-alta",
+  "income": 181000,
+  "behaviour": "Compra o livro impresso",
+  "behaviour_how": "Já comprou ou ganhou um livro de perguntas para o pai ou avô e quase não foi preenchido.",
+  "objection": "Meu avô não mexe bem no celular nem sabe digitar",
+  "habit": "você tem uma pasta de fotos antigas da família digitalizadas"
+ },
+ {
+  "id": "P005",
+  "name": "Gabriel",
+  "age": 37,
+  "segment": "Renda alta, compra de presente sem olhar preço",
+  "income": 256000,
+  "behaviour": "Nostálgico que lê tudo",
+  "behaviour_how": "Guarda fotos antigas, faz álbum de família e lê avaliação antes de comprar.",
+  "objection": "Meu pai ou meu avô nunca vai responder toda semana",
+  "habit": "você compra presente de Dia das Mães pela internet duas semanas antes"
+ },
+ {
+  "id": "P006",
+  "name": "Declan",
+  "age": 40,
+  "segment": "Classe média que dá presente com significado",
+  "income": 54000,
+  "behaviour": "Caçador de oferta",
+  "behaviour_how": "Compara preço e espera Black Friday ou cupom.",
+  "objection": "Meu pai ou meu avô nunca vai responder toda semana",
+  "habit": "você tem uma pasta de fotos antigas da família digitalizadas"
+ },
+ {
+  "id": "P007",
+  "name": "June",
+  "age": 42,
+  "segment": "Classe média que dá presente com significado",
+  "income": 91000,
+  "behaviour": "Presenteador de data",
+  "behaviour_how": "Procura presente com semanas de antecedência no Dia das Mães, Dia dos Pais ou Natal.",
+  "objection": "Vou pagar um ano adiantado e ele pode desistir na terceira semana",
+  "habit": "você tem um grupo de família no WhatsApp com tios e primos"
+ },
+ {
+  "id": "P008",
+  "name": "Lucia",
+  "age": 30,
+  "segment": "Profissional de renda média-alta",
+  "income": 182000,
+  "behaviour": "Nostálgico que lê tudo",
+  "behaviour_how": "Guarda fotos antigas, faz álbum de família e lê avaliação antes de comprar.",
+  "objection": "Meu avô não mexe bem no celular nem sabe digitar",
+  "habit": "você manda áudio no WhatsApp para seus pais toda semana"
+ },
+ {
+  "id": "P009",
+  "name": "Lena",
+  "age": 48,
+  "segment": "Renda alta, compra de presente sem olhar preço",
+  "income": 522000,
+  "behaviour": "Resolve por áudio no WhatsApp",
+  "behaviour_how": "Pede os pais mandarem áudio contando histórias e guarda no celular.",
+  "objection": "Vou pagar um ano adiantado e ele pode desistir na terceira semana",
+  "habit": "você manda áudio no WhatsApp para seus pais toda semana"
+ },
+ {
+  "id": "P010",
+  "name": "Theo",
+  "age": 31,
+  "segment": "Profissional de renda média-alta",
+  "income": 183000,
+  "behaviour": "Compra o livro impresso",
+  "behaviour_how": "Já comprou ou ganhou um livro de perguntas para o pai ou avô e quase não foi preenchido.",
+  "objection": "Meu pai ou meu avô nunca vai responder toda semana",
+  "habit": "você tem uma pasta de fotos antigas da família digitalizadas"
+ },
+ {
+  "id": "P011",
+  "name": "Idris",
+  "age": 55,
+  "segment": "Profissional de renda média-alta",
+  "income": 149000,
+  "behaviour": "Presenteador de data",
+  "behaviour_how": "Procura presente com semanas de antecedência no Dia das Mães, Dia dos Pais ou Natal.",
+  "objection": "Vou pagar um ano adiantado e ele pode desistir na terceira semana",
+  "habit": "você tem um grupo de família no WhatsApp com tios e primos"
+ },
+ {
+  "id": "P012",
+  "name": "Anya",
+  "age": 33,
+  "segment": "Classe média que dá presente com significado",
+  "income": 82000,
+  "behaviour": "Preocupado com o tempo dos pais",
+  "behaviour_how": "Tem pai ou avô idoso ou doente e sente urgência de registrar as histórias.",
+  "objection": "Vou pagar um ano adiantado e ele pode desistir na terceira semana",
+  "habit": "você tem uma pasta de fotos antigas da família digitalizadas"
+ },
+ {
+  "id": "P013",
+  "name": "Jade",
+  "age": 43,
+  "segment": "Profissional de renda média-alta",
+  "income": 241000,
+  "behaviour": "Presenteador de data",
+  "behaviour_how": "Procura presente com semanas de antecedência no Dia das Mães, Dia dos Pais ou Natal.",
+  "objection": "R$ 199 é caro perto de um livro de perguntas de R$ 50",
+  "habit": "você compra presente de Dia das Mães pela internet duas semanas antes"
+ },
+ {
+  "id": "P014",
+  "name": "Adrian",
+  "age": 46,
+  "segment": "Classe média que dá presente com significado",
+  "income": 70000,
+  "behaviour": "Comprador cético de assinatura",
+  "behaviour_how": "Desconfia de pagar um ano adiantado por serviço que pode fechar.",
+  "objection": "Se o serviço fechar, perco as histórias que ele contou",
+  "habit": "você manda áudio no WhatsApp para seus pais toda semana"
+ },
+ {
+  "id": "P015",
+  "name": "Marco",
+  "age": 40,
+  "segment": "Classe média que dá presente com significado",
+  "income": 60000,
+  "behaviour": "Preocupado com o tempo dos pais",
+  "behaviour_how": "Tem pai ou avô idoso ou doente e sente urgência de registrar as histórias.",
+  "objection": "Se o serviço fechar, perco as histórias que ele contou",
+  "habit": "você tem um grupo de família no WhatsApp com tios e primos"
+ },
+ {
+  "id": "P016",
+  "name": "Raj",
+  "age": 30,
+  "segment": "Classe média que dá presente com significado",
+  "income": 74000,
+  "behaviour": "Resolve por áudio no WhatsApp",
+  "behaviour_how": "Pede os pais mandarem áudio contando histórias e guarda no celular.",
+  "objection": "Não quero que as histórias de família fiquem numa empresa que eu não conheço",
+  "habit": "você compra presente de Dia das Mães pela internet duas semanas antes"
+ },
+ {
+  "id": "P017",
+  "name": "Sol",
+  "age": 39,
+  "segment": "Classe média que dá presente com significado",
+  "income": 72000,
+  "behaviour": "Compra o livro impresso",
+  "behaviour_how": "Já comprou ou ganhou um livro de perguntas para o pai ou avô e quase não foi preenchido.",
+  "objection": "Prefiro gravar um áudio ou sentar e conversar com ele",
+  "habit": "você manda áudio no WhatsApp para seus pais toda semana"
+ },
+ {
+  "id": "P018",
+  "name": "Ava",
+  "age": 33,
+  "segment": "Classe média que dá presente com significado",
+  "income": 90000,
+  "behaviour": "Presenteador de data",
+  "behaviour_how": "Procura presente com semanas de antecedência no Dia das Mães, Dia dos Pais ou Natal.",
+  "objection": "R$ 199 é caro perto de um livro de perguntas de R$ 50",
+  "habit": "você manda áudio no WhatsApp para seus pais toda semana"
+ },
+ {
+  "id": "P019",
+  "name": "Noah",
+  "age": 49,
+  "segment": "Classe média que dá presente com significado",
+  "income": 61000,
+  "behaviour": "Caçador de oferta",
+  "behaviour_how": "Compara preço e espera Black Friday ou cupom.",
+  "objection": "Não quero que as histórias de família fiquem numa empresa que eu não conheço",
+  "habit": "você tem um grupo de família no WhatsApp com tios e primos"
+ },
+ {
+  "id": "P020",
+  "name": "Dana",
+  "age": 51,
+  "segment": "Renda alta, compra de presente sem olhar preço",
+  "income": 266000,
+  "behaviour": "Preocupado com o tempo dos pais",
+  "behaviour_how": "Tem pai ou avô idoso ou doente e sente urgência de registrar as histórias.",
+  "objection": "Meu avô não mexe bem no celular nem sabe digitar",
+  "habit": "você tem um grupo de família no WhatsApp com tios e primos"
+ }
+]

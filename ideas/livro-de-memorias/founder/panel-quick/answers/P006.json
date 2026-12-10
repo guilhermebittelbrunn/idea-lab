@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia é bonita, mas meu pai não vai responder toda semana, e eu pagaria R$ 219 adiantado por um livro que talvez fique com 8 histórias. Prefiro pegar meu acervo de fotos e sentar com ele uma tarde.",
+  "objection": "Meu pai nunca vai responder toda semana. Pago um ano inteiro e no fim recebo um PDF quase vazio, sem reembolso e sem impressão incluída.",
+  "would_change_my_mind": "Pagar só por mês ou ter garantia de devolução se ele parar de responder, ou um teste grátis de 4 semanas. Um cupom na Black Friday também ajudaria.",
+  "price_too_cheap": 39,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

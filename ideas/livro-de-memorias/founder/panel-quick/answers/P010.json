@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já ganhei e já dei livro de perguntas e ninguém preencheu. Meu pai não vai responder toda semana, e eu ia ficar cobrando e pagando por algo que morre na terceira pergunta.",
+  "objection": "Meu pai ou meu avô nunca vai responder toda semana. Pago R$ 219 adiantado e, se ele parar na semana 4, perdi o dinheiro e ainda me sinto culpado.",
+  "would_change_my_mind": "Poder testar de graça por umas semanas com meu pai, ou pagar só se ele realmente responder, e ver que ele respondeu pelo menos 3 ou 4 vezes antes de eu pagar.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 219,
+  "price_too_expensive": 350
+}

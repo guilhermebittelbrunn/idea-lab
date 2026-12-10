@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu pai ia ter que responder uma pergunta toda semana por 52 semanas, e eu sei que ele larga na terceira. Pagar R$ 219 adiantado por algo que depende dele manter o hábito é risco demais.",
+  "objection": "Pago o ano todo antes e meu pai desiste na terceira semana. Aí fico com meia dúzia de histórias e nenhum livro, e ainda tenho que pagar a gráfica por fora.",
+  "would_change_my_mind": "Garantia de reembolso proporcional se ele parar de responder, ou poder pagar mensal/trimestral, ou um teste de 3 semanas grátis.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

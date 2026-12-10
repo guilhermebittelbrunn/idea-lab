@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já peço pros meus pais mandarem áudio no WhatsApp e guardo no celular, e funciona do meu jeito. Meus pais não vão ficar digitando ou ditando texto por um link toda semana.",
+  "objection": "Pago um ano adiantado e ele desiste na terceira semana. Meu pai não é de ficar escrevendo, e aí eu fico com um livro vazio e o dinheiro já foi.",
+  "would_change_my_mind": "Poder responder por áudio no WhatsApp, ou testar algumas semanas antes de pagar o ano inteiro, ou reembolso proporcional se ele parar.",
+  "price_too_cheap": 40,
+  "price_cheap": 120,
+  "price_expensive": 350,
+  "price_too_expensive": 700
+}

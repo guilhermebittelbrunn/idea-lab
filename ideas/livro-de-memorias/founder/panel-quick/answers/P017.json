@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já ganhei um livro de perguntas pro meu pai e ficou em branco. Eu já mando áudio pra eles toda semana, prefiro gravar ou sentar e conversar do que pagar 219 reais pra ele ter que digitar respostas.",
+  "objection": "Meu pai não vai responder pergunta toda semana por 52 semanas, e no fim eu fico com um PDF pela metade e sem o livro impresso, que é o que eu realmente queria dar.",
+  "would_change_my_mind": "Ver que dá pra responder por áudio e que alguém da família é lembrado quando ele atrasa, e que a impressão do livro esteja inclusa ou seja fácil de pedir.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 199,
+  "price_too_expensive": 349
+}

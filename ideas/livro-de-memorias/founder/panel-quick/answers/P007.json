@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Gosto da ideia de presente com significado, mas pagar R$ 219 adiantado por um ano e depender de minha mãe responder toda semana me parece arriscado. Se ela desistir na terceira semana, o livro fica quase vazio e o dinheiro já foi.",
+  "objection": "Vou pagar um ano adiantado e ele pode desistir na terceira semana. Ainda por cima a impressão não está incluída, então o presente de verdade sai mais caro.",
+  "would_change_my_mind": "Garantia de devolução proporcional se a pessoa parar de responder, ou um teste de 3 a 4 semanas grátis ou barato antes de pagar o ano todo.",
+  "price_too_cheap": 49,
+  "price_cheap": 119,
+  "price_expensive": 229,
+  "price_too_expensive": 349
+}

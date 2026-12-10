@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Meu pai está com a saúde frágil e eu sinto que o tempo está acabando. R$ 219 por um ano de histórias dele, mandadas por WhatsApp sem ele ter de instalar nada, é um preço que eu pago sem pensar muito.",
+  "objection": "Se o serviço fechar, perco as histórias que ele contou. E meu pai vai mesmo responder toda semana, ou vai deixar a pergunta parada?",
+  "would_change_my_mind": "Poder baixar tudo em PDF e áudio a qualquer momento, com garantia por escrito de que as histórias continuam comigo se o serviço acabar.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

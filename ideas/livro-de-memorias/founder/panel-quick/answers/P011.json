@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia é bonita e o valor não pesa pra mim, mas eu compro presente pra entregar numa data. Isso aqui só vira presente daqui a um ano, e se meu pai largar na terceira semana eu paguei por um livro vazio.",
+  "objection": "Pago o ano adiantado e ele desiste na terceira semana. Não vejo garantia nem reembolso, e não sei se uma pergunta por semana segura um senhor de 80 anos.",
+  "would_change_my_mind": "Reembolso proporcional se ele parar de responder, ou um primeiro mês de teste antes de pagar o ano inteiro, ou ver um livro de exemplo já pronto.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

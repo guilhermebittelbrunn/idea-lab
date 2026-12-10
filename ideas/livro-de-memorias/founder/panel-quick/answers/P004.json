@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu avô não mexe bem no celular nem sabe digitar, então o formato já nasce errado pra quem eu queria presentear. Já ganhei um livro de perguntas que ficou em branco, não quero pagar R$ 219 pra repetir isso.",
+  "objection": "Meu avô não vai responder toda semana por 52 semanas, e eu ainda teria que pagar a impressão à parte, sem saber como o livro vai ficar.",
+  "would_change_my_mind": "Alguém da família poder responder junto com ele pelo celular, ou o serviço ligar e gravar a voz dele e transcrever, e ver um exemplo de livro impresso pronto.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 280,
+  "price_too_expensive": 450
+}

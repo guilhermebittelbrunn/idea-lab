@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia é bonita, mas eu não conheço essa empresa e não quero as histórias dos meus pais num lugar que eu não sei quem é. Sou de esperar cupom ou Black Friday, e R$ 219 sem impressão incluída parece caro para um PDF.",
+  "objection": "Não quero que as histórias de família fiquem numa empresa que eu não conheço. E se ela fechar em seis meses, perco tudo? Meu pai também não ia responder toda semana.",
+  "would_change_my_mind": "Garantia de baixar tudo a qualquer momento, prova de que a empresa é séria, e um desconto de Black Friday ou cupom.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 179,
+  "price_too_expensive": 299
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A ideia é bonita, mas R$ 219 por algo que só vira livro daqui a um ano, e ainda sem a impressão, é muito mais do que eu gasto num presente de Dia das Mães. Um livro de perguntas de R$ 50 já resolve o 'presente com significado' para mim.",
+  "objection": "Meu pai nunca vai responder toda semana por um ano. Se ele largar na terceira pergunta eu paguei R$ 219 por um PDF quase vazio, e ainda vou ter que pagar a gráfica.",
+  "would_change_my_mind": "Preço perto de R$ 100 a R$ 120, ou uma garantia de reembolso se ele parar de responder, ou o livro impresso já incluído.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 150,
+  "price_too_expensive": 220
+}

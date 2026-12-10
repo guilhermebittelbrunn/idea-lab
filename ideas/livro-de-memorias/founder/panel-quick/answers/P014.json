@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pagar R$ 219 adiantado por um serviço que pode fechar me incomoda, e é justamente o que eu mais tenho medo de perder: as histórias do meu pai. Eu já mando áudio toda semana, então o hábito já existe de graça.",
+  "objection": "Se o serviço fechar, perco as histórias que ele contou. Pago um ano inteiro adiantado e não sei se a empresa existe daqui a pouco.",
+  "would_change_my_mind": "Poder baixar tudo a qualquer momento em PDF e áudio, garantia de reembolso proporcional se fechar, ou um teste grátis de algumas semanas antes de pagar.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 199,
+  "price_too_expensive": 349
+}

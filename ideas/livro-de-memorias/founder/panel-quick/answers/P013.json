@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu pago por presente com significado, mas aqui o presente depende da minha mãe responder toda semana por 52 semanas. Pago agora e só recebo um PDF daqui a um ano, e ainda tenho que pagar a impressão.",
+  "objection": "Minha mãe vai responder umas três semanas e abandonar. Aí eu gastei R$ 219 num livro de PDF vazio, e ainda por cima a impressão não está incluída.",
+  "would_change_my_mind": "Ver um exemplo de livro pronto e algo que me garanta o valor se ela parar de responder (reembolso proporcional ou pagar por trimestre), com impressão inclusa ou com preço claro.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 199,
+  "price_too_expensive": 349
+}

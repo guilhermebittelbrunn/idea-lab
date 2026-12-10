@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Meus pais já me mandam áudio no WhatsApp contando história e eu guardo no celular, de graça. Aqui teria que digitar ou ditar pelo teclado, e isso é mais trabalho pra eles do que o que já funciona.",
+  "objection": "Meu avô não mexe bem no celular nem sabe digitar. Se não aceita áudio direto, a pessoa que eu queria ouvir não vai responder.",
+  "would_change_my_mind": "Aceitar a resposta em áudio mandado pelo WhatsApp, com transcrição automática, e eu poder testar uma semana antes de pagar.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 450
+}
