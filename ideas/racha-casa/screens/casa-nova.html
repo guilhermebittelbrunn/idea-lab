@@ -3,130 +3,203 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="capture" content="1440x1620">
+<meta name="capture" content="1440x1960">
 <title>Criar a casa | Racha Casa</title>
 <meta name="description" content="Racha Casa divide as contas da casa e entrega o Pix pronto de cada morador.">
-<meta name="theme-color" content="#D2C9B9">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="base.css">
 <style>
-/* Hallmark · shape: app screen · genre: playful · theme: brand (werkstatt: putty, from brand.md)
- * paper: #D2C9B9 · accent: #B71C07 · display: Jost · body: Karla
- * nav: top bar with the wordmark only, first visit · signature: the three split modes, each explained with rent in reais · states: empty, validation error, saving, success
- * axes: mid/geometric-sans/chromatic-red · posture: full-palette · contrast: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the figures are a sample house, labelled as such in the review */
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (Racha Casa: vermelhão and yellow over warm white, from brand.md, softened on request)
+ * paper: #F6F3EE · accent: #B71C07 · display: Jost · body: Karla
+ * nav: minimal top bar, onboarding has no tabs yet · signature: the three ways to split, each shown with the rent in reais · states: empty, validation error, saving, success
+ * axes: light/geometric-sans/chromatic-red · posture: restrained · contrast: pass · v2.0.0 */
 
-h1, h2, h3 { text-transform: uppercase; }
-.wrap { max-width: 1200px; margin-inline: auto; padding-inline: var(--space-xl); }
-.topbar { border-bottom: var(--rule-bar) solid var(--color-ink); }
+body { background: var(--color-paper); }
+h1 { font-size: var(--text-2xl); max-width: none; }
+h2 { font-size: var(--text-lg); max-width: none; }
+.skip { position: absolute; left: var(--space-md); top: -60px; padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper-3); border-radius: var(--radius-control); z-index: var(--z-toast); }
+.skip:focus { top: var(--space-md); }
+.wrap { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.topbar { background: var(--color-paper-3); border-bottom: var(--rule-hair) solid var(--color-rule); position: sticky; top: 0; z-index: var(--z-sticky-nav); }
 .topbar .wrap { display: flex; align-items: center; gap: var(--space-lg); min-height: 64px; }
-.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; text-decoration: none; color: var(--color-ink); }
-.house { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); cursor: pointer; }
-.house:hover { background: var(--color-paper-3); }
-.nav { display: flex; gap: var(--space-xs); margin: 0; padding: 0; list-style: none; }
-.nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-sm); font-weight: 600; font-size: var(--text-sm); text-decoration: none; color: var(--color-ink); }
-.nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
-.account { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); }
-.plan { font-weight: 600; color: var(--color-muted); }
-.avatar { display: inline-grid; place-items: center; width: 40px; height: 40px; border: var(--rule-bar) solid var(--color-ink); background: var(--color-accent-2); color: var(--color-ink); font: 700 var(--text-sm)/1 var(--font-display); cursor: pointer; }
+.brand { display: inline-flex; align-items: center; gap: var(--space-xs); text-decoration: none; color: var(--color-ink); font: 700 var(--text-lg)/1 var(--font-display); letter-spacing: -0.01em; }
+.switch { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 36px; padding: 0 var(--space-sm) 0 var(--space-xs); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: var(--radius-pill); background: var(--color-paper-3); color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); cursor: pointer; }
+.switch .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--color-accent-2); display: inline-grid; place-items: center; font: 700 11px/1 var(--font-display); }
+.switch:hover { background: var(--color-paper); }
+.nav { display: flex; gap: var(--space-2xs); margin: 0; padding: 0; list-style: none; }
+.nav a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); font-weight: 600; font-size: var(--text-sm); color: var(--color-muted); text-decoration: none; transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out); }
+.nav a:hover { color: var(--color-ink); background: var(--color-paper); }
+.nav a[aria-current="page"] { color: var(--color-ink); background: var(--color-paper-2); }
+.account { margin-left: auto; display: flex; align-items: center; gap: var(--space-sm); }
+.plan-chip { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 28px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); background: var(--color-accent-2-soft); color: var(--color-accent-2-ink); font-weight: 700; font-size: var(--text-xs); }
+.me { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--color-ink); color: var(--color-paper-3); font: 600 var(--text-sm)/1 var(--font-display); cursor: pointer; }
 main { padding-block: var(--space-xl) var(--space-2xl); }
-.head { display: flex; align-items: end; justify-content: space-between; gap: var(--space-lg); padding-bottom: var(--space-lg); border-bottom: var(--rule-box) solid var(--color-ink); }
-.head h1 { font-size: var(--text-3xl); max-width: none; }
-.head p { color: var(--color-muted); margin-top: var(--space-xs); }
-.actions { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-lg); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); text-transform: uppercase; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
-.btn:hover { background: var(--color-paper-3); }
-.btn:active { transform: scale(0.97); }
-.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.page-head p { color: var(--color-muted); margin-top: var(--space-xs); }
+.actions { display: flex; gap: var(--space-xs); flex-wrap: wrap; align-items: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: var(--radius-control); background: var(--color-paper-3); color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper); border-color: var(--color-muted); }
+.btn:active { transform: scale(0.98); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; transform: none; }
 .btn[aria-busy="true"] { cursor: progress; }
 .btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
-.btn--small { min-height: 36px; padding: 0 var(--space-sm); font-size: var(--text-xs); }
-a:hover { text-decoration-thickness: 3px; }
-.figure { font: 700 var(--text-3xl)/1 var(--font-display); font-variant-numeric: tabular-nums; }
-.label { font-weight: 600; font-size: var(--text-sm); color: var(--color-muted); }
+.btn--primary:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); }
+.btn--ghost { border-color: transparent; background: transparent; color: var(--color-ink-2); }
+.btn--ghost:hover { background: var(--color-paper-2); border-color: transparent; }
+.btn--sm { min-height: 32px; padding: 0 var(--space-sm); font-size: var(--text-xs); }
+.btn--lg { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.card { background: var(--color-paper-3); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.card-pad { padding: var(--space-lg); }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.card-head p { color: var(--color-muted); font-size: var(--text-sm); }
+.figure { font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; line-height: 1; }
 .muted { color: var(--color-muted); }
-table { width: 100%; border-collapse: collapse; border-top: var(--rule-bar) solid var(--color-ink); font-variant-numeric: tabular-nums; }
-th { text-align: left; font-weight: 600; font-size: var(--text-sm); color: var(--color-muted); padding: var(--space-sm) var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); }
-td { padding: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
-td.num, th.num { text-align: right; white-space: nowrap; }
-.tag { display: inline-block; padding: var(--space-3xs) var(--space-xs); font-weight: 600; font-size: var(--text-xs); border: var(--rule-hair) solid var(--color-ink); }
-.tag--owes { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.tag--paid { background: var(--color-accent-2); border-color: var(--color-accent-2); color: var(--color-ink); }
-.states { margin-top: var(--space-2xl); }
-.states > h2 { max-width: none; font-size: var(--text-xl); padding-bottom: var(--space-sm); border-bottom: var(--rule-bar) solid var(--color-ink); }
-.state-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-left: var(--rule-bar) solid var(--color-ink); }
-.state { padding: var(--space-lg); border-right: var(--rule-bar) solid var(--color-ink); border-bottom: var(--rule-bar) solid var(--color-ink); display: grid; gap: var(--space-sm); align-content: start; min-width: 0; }
-.state h3 { font-size: var(--text-md); }
-.state-name { font-weight: 600; font-size: var(--text-sm); color: var(--color-muted); }
-.skel { display: block; height: 14px; background: var(--color-paper-2); }
-.skel--lg { height: 36px; width: 60%; }
-.well { background: var(--color-paper-3); padding: var(--space-md); }
-.alert { padding: var(--space-md); border: var(--rule-bar) solid var(--color-accent); background: var(--color-paper-3); }
-.field { display: grid; gap: var(--space-2xs); }
-.field label, .field legend { font-weight: 600; font-size: var(--text-sm); }
-.input { min-height: 44px; width: 100%; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); border-radius: 0; background: var(--color-paper-3); color: var(--color-ink); }
-.input:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 0; }
-.input[aria-invalid="true"] { border-color: var(--color-accent); }
-.error-text { color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; }
-.error-text::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: var(--space-xs); background: var(--color-accent); }
-.hint { font-size: var(--text-sm); color: var(--color-muted); }
-.seg { display: flex; flex-wrap: wrap; border: 0; padding: 0; margin: 0; gap: 0; }
-.seg legend { margin-bottom: var(--space-2xs); }
-.seg input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.seg label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-md); border: var(--rule-bar) solid var(--color-ink); margin-right: calc(-1 * var(--space-3xs)); font-weight: 600; font-size: var(--text-sm); cursor: pointer; background: var(--color-paper-3); }
-.seg input:checked + label { background: var(--color-ink); color: var(--color-paper); }
-.seg input:focus-visible + label { outline: 3px solid var(--color-focus); outline-offset: 2px; position: relative; }
-.req { color: var(--color-ink); }
-.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); padding: var(--space-xs) var(--space-sm); background: var(--color-ink); color: var(--color-paper); z-index: var(--z-toast); }
-.skip:focus-visible { top: var(--space-md); }
-body { touch-action: manipulation; }
+.small { font-size: var(--text-sm); }
+.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.av { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--color-paper-2); color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-display); }
+.av--org { background: var(--color-accent-2); }
+.av--lg { width: 40px; height: 40px; font-size: var(--text-md); }
+.who { display: inline-flex; align-items: center; gap: var(--space-xs); }
+.chip { display: inline-flex; align-items: center; gap: var(--space-2xs); min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); font-weight: 700; font-size: var(--text-xs); white-space: nowrap; background: var(--color-paper-2); color: var(--color-ink-2); }
+.chip--owes { background: var(--color-accent-soft); color: var(--color-accent); }
+.chip--gets { background: var(--color-accent-2-soft); color: var(--color-accent-2-ink); }
+.chip--paid { background: var(--color-success-soft); color: var(--color-success); }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 600; font-size: var(--text-xs); color: var(--color-muted); padding: var(--space-sm) var(--space-lg); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+tbody tr { transition: background-color var(--dur-micro) var(--ease-out); }
+tbody tr:hover { background: color-mix(in oklab, var(--color-paper) 60%, transparent); }
+td.r, th.r { text-align: right; }
+.sub { display: block; font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-3xs); }
+.field { display: grid; align-content: start; gap: var(--space-xs); }
+.field > label, .legend { font-weight: 600; font-size: var(--text-sm); }
+.input { width: 100%; min-height: 44px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: var(--radius-control); background: var(--color-paper-3); color: var(--color-ink); transition: border-color var(--dur-micro) var(--ease-out); }
+.input::placeholder { color: var(--color-muted); }
+.input:hover { border-color: var(--color-muted); }
+.input:focus-visible { outline: none; border-color: var(--color-focus); box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-focus) 22%, transparent); }
+.input[aria-invalid="true"] { border-color: var(--color-error); box-shadow: 0 0 0 3px var(--color-accent-soft); }
+.hint { font-size: var(--text-xs); color: var(--color-muted); }
+.err { font-size: var(--text-xs); color: var(--color-error); font-weight: 600; }
+.seg { justify-self: start; display: inline-flex; padding: var(--space-2xs); gap: var(--space-3xs); border-radius: var(--radius-control); background: var(--color-paper-2); }
+.seg label { display: inline-flex; align-items: center; min-height: 34px; padding: 0 var(--space-sm); border-radius: 8px; font-weight: 600; font-size: var(--text-sm); color: var(--color-muted); cursor: pointer; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg label:has(input:checked) { background: var(--color-paper-3); color: var(--color-ink); box-shadow: var(--shadow-seg); }
+.seg label:has(input:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.note { display: flex; gap: var(--space-xs); align-items: flex-start; padding: var(--space-sm) var(--space-md); border-radius: var(--radius-control); background: var(--color-paper-2); font-size: var(--text-sm); color: var(--color-ink-2); }
+.note svg { flex: none; margin-top: var(--space-2xs); }
+.note--warn { background: var(--color-accent-2-soft); color: var(--color-accent-2-ink); }
+.note--bad { background: var(--color-accent-soft); color: var(--color-accent); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: var(--rule-hair) dashed var(--color-rule-strong); }
+.states > h2 { margin-bottom: var(--space-2xs); }
+.states > p { color: var(--color-muted); font-size: var(--text-sm); margin-bottom: var(--space-lg); }
+.state-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+.state { padding: var(--space-lg); display: grid; gap: var(--space-sm); align-content: start; }
+.state-name { justify-self: start; display: inline-flex; align-items: center; min-height: 22px; padding: 0 var(--space-xs); border-radius: 6px; border: var(--rule-hair) solid var(--color-rule-strong); font-size: var(--text-xs); font-weight: 600; color: var(--color-muted); background: var(--color-paper); }
+.state h3 { font-size: var(--text-lg); font-weight: 600; }
+.state p { color: var(--color-muted); font-size: var(--text-sm); }
+.state .actions { margin-top: var(--space-2xs); }
+.sk { display: block; height: 12px; border-radius: 6px; background: linear-gradient(90deg, var(--color-paper-2), var(--color-paper), var(--color-paper-2)); }
+.empty-mark { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--color-paper); color: var(--color-muted); }
 
-.intro { max-width: 60ch; }
-.sheet { margin-top: var(--space-lg); border: var(--rule-box) solid var(--color-ink); max-width: 56rem; }
+
+.min-top { background: var(--color-paper-3); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.min-top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.onb { max-width: 760px; margin-inline: auto; }
+.steps { display: flex; gap: var(--space-xs); align-items: center; font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-md); }
+.steps .on { color: var(--color-ink); font-weight: 700; }
+.onb h1 { font-size: var(--text-3xl); }
+.onb > p { color: var(--color-muted); margin-top: var(--space-xs); font-size: var(--text-lg); }
+form { margin-top: var(--space-xl); display: grid; gap: var(--space-lg); }
 .block { padding: var(--space-lg); display: grid; gap: var(--space-md); }
-.block + .block { border-top: var(--rule-bar) solid var(--color-ink); }
-.block h2 { font-size: var(--text-xl); }
-.modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 0; padding: 0; margin: 0; }
-.modes legend { margin-bottom: var(--space-xs); }
-.modes input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.modes label { display: grid; gap: var(--space-2xs); padding: var(--space-md); border: var(--rule-bar) solid var(--color-ink); margin-right: calc(-1 * var(--space-3xs)); cursor: pointer; background: var(--color-paper-3); min-height: 100%; }
-.modes label strong { font-weight: 600; font-size: var(--text-md); }
-.modes label span { font-size: var(--text-sm); }
-.modes input:checked + label { background: var(--color-ink); color: var(--color-paper); }
-.modes input:focus-visible + label { outline: 3px solid var(--color-focus); outline-offset: 2px; position: relative; }
-.mates { display: grid; gap: var(--space-xs); }
-.mate { display: grid; grid-template-columns: 2rem minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--space-sm); align-items: center; }
-.mate .n { font: 700 var(--text-lg)/1 var(--font-display); }
-.bar { display: flex; justify-content: space-between; align-items: center; padding: var(--space-md) var(--space-lg); border-top: var(--rule-box) solid var(--color-ink); }
+.block > h2 { font-size: var(--text-lg); }
+.block > .hint { margin-top: calc(var(--space-xs) * -1); }
+.modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm); border: 0; margin: 0; padding: 0; }
+.mode { position: relative; display: grid; gap: var(--space-xs); padding: var(--space-md); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: 12px; cursor: pointer; transition: border-color var(--dur-micro) var(--ease-out); }
+.mode:hover { border-color: var(--color-muted); }
+.mode input { position: absolute; opacity: 0; pointer-events: none; }
+.mode b { font: 600 var(--text-md)/1.2 var(--font-display); }
+.mode span { font-size: var(--text-sm); color: var(--color-muted); }
+.mode .ex { font: 600 var(--text-lg)/1 var(--font-display); color: var(--color-ink); font-variant-numeric: tabular-nums; margin-top: var(--space-2xs); }
+.mode:has(input:checked) { border-color: var(--color-accent); box-shadow: inset 0 0 0 1px var(--color-accent); background: color-mix(in oklab, var(--color-accent-soft) 55%, var(--color-paper-3)); }
+.mode:has(input:checked)::after { content: ""; position: absolute; top: 14px; right: 14px; width: 10px; height: 10px; border-radius: 50%; background: var(--color-accent); }
+.mode:has(input:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.mlist { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-sm); }
+.mrow { display: grid; grid-template-columns: 40px 0.7fr 1.5fr 64px; gap: var(--space-sm); align-items: start; }
+.mrow .av { margin-top: var(--space-3xs); }
+.mrow input[name="pix[]"] { font-family: var(--font-mono); font-size: var(--text-sm); }
+.mrow .chip, .mrow .btn { margin-top: var(--space-xs); justify-self: end; }
+.submit { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); }
+.toast { display: flex; gap: var(--space-xs); align-items: center; padding: var(--space-sm) var(--space-md); border-radius: var(--radius-control); background: var(--color-success-soft); color: var(--color-success); font-size: var(--text-sm); font-weight: 600; }
 
 </style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="topbar"><div class="wrap"><a class="wordmark" href="casa.html" translate="no">Racha Casa</a><div class="account"><button class="avatar" type="button" aria-label="Conta de Bruna">B</button></div></div></header>
-<main class="wrap" id="conteudo">
-<div class="head"><div><h1>Monte a sua casa</h1><p class="intro">Um passo só: nome, como vocês dividem e quem mora junto. Dá para mudar tudo depois.</p></div></div>
-<form class="sheet" action="#" method="post">
-<div class="block"><div class="field"><label for="nome">Nome da casa <span class="req" aria-hidden="true">*</span></label><input class="input" id="nome" name="nome" autocomplete="off" value="Apê da Augusta" required></div></div>
-<div class="block"><fieldset class="modes"><legend class="label">Como vocês dividem, na maior parte das contas</legend>
-<input type="radio" name="modo" id="m1" checked><label for="m1"><strong>Igual</strong><span>Aluguel de R$ 3.200 entre 4: R$ 800 para cada.</span></label>
-<input type="radio" name="modo" id="m2"><label for="m2"><strong>Porcentagem</strong><span>Quarto maior paga 30%: R$ 960 do aluguel.</span></label>
-<input type="radio" name="modo" id="m3"><label for="m3"><strong>Pela renda</strong><span>Quem ganha R$ 6.000 de R$ 15.000 paga 40%: R$ 1.280.</span></label>
-</fieldset><p class="hint">Cada conta pode ter a própria divisão e tirar quem não participa.</p></div>
-<div class="block"><h2>Quem mora junto</h2><div class="mates"><div class="mate"><span class="n">1</span><input class="input" aria-label="Nome do morador 1" name="morador1" autocomplete="off" value="Bruna (você)"><input class="input" aria-label="Chave Pix do morador 1" placeholder="CPF, celular, e-mail ou chave aleatória…" spellcheck="false" autocomplete="off" name="chave1" value="7d9f0c2e-4b1a-4e8f-9c3d-2a6b5e1f8c40"></div><div class="mate"><span class="n">2</span><input class="input" aria-label="Nome do morador 2" name="morador2" autocomplete="off" value="Caio"><input class="input" aria-label="Chave Pix do morador 2" placeholder="CPF, celular, e-mail ou chave aleatória…" spellcheck="false" autocomplete="off" name="chave2" value="c41e8a90-3f27-4d6b-b8e2-91f0d5a7c316"></div><div class="mate"><span class="n">3</span><input class="input" aria-label="Nome do morador 3" name="morador3" autocomplete="off" value="Júlia"><input class="input" aria-label="Chave Pix do morador 3" placeholder="CPF, celular, e-mail ou chave aleatória…" spellcheck="false" autocomplete="off" name="chave3" value=""></div><div class="mate"><span class="n">4</span><input class="input" aria-label="Nome do morador 4" name="morador4" autocomplete="off" value="Rafael"><input class="input" aria-label="Chave Pix do morador 4" placeholder="CPF, celular, e-mail ou chave aleatória…" spellcheck="false" autocomplete="off" name="chave4" value=""></div></div>
-<div><button class="btn btn--small" type="button">Adicionar morador</button></div>
-<p class="hint">Sem chave Pix, a pessoa paga, mas não recebe pelo app. De 2 a 12 moradores.</p></div>
-<div class="bar"><span class="hint">4 moradores</span><button class="btn btn--primary" type="submit">Criar a casa</button></div>
-</form>
-<section class="states" aria-labelledby="outros"><h2 id="outros">Outros estados</h2><div class="state-grid">
-<div class="state"><span class="state-name">Vazio</span><p>Nome em branco e um morador só, você. O botão de criar pede pelo menos mais uma pessoa.</p><div><button class="btn btn--primary btn--small" type="button" aria-disabled="true">Criar a casa</button></div></div>
-<div class="state"><span class="state-name">Erro de validação</span><div class="field"><label for="e1">Nome da casa</label><input class="input" id="e1" aria-invalid="true" aria-describedby="e1m"></div><p class="error-text" id="e1m" aria-live="polite">Dê um nome para a casa, como o que vocês usam no grupo.</p></div>
-<div class="state"><span class="state-name">Salvando</span><div><button class="btn btn--primary btn--small" type="button" aria-busy="true" disabled>Criando a casa…</button></div></div>
-<div class="state"><span class="state-name">Sucesso</span><h3>Apê da Augusta criado</h3><p>Agora lance o aluguel e as outras contas fixas uma vez.</p><div><a class="btn btn--primary btn--small" href="casa-contas-nova.html">Lançar a primeira conta</a></div></div>
-</div></section>
-</main>
+<header class="min-top"><div class="wrap"><span class="brand" translate="no"><svg class="mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M4 13L14 4l10 9v11H4z" fill="var(--color-paper-3)" stroke="var(--color-ink)" stroke-width="2.4" stroke-linejoin="round"/><path d="M14 4l10 9v11H9z" fill="var(--color-accent)"/><path d="M4 13L14 4l10 9v11H4z" fill="none" stroke="var(--color-ink)" stroke-width="2.4" stroke-linejoin="round"/></svg>Racha Casa</span><button class="me" type="button" aria-label="Conta de Bruna">B</button></div></header>
+<main id="conteudo"><div class="wrap"><div class="onb">
+  <p class="steps"><span>Conta criada</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="on">Sua casa</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Primeira conta</span></p>
+  <h1>Monte a sua casa</h1>
+  <p>Nome, como vocês dividem e quem mora junto. Dá para mudar tudo depois.</p>
+  <form action="#">
+    <section class="card block" aria-labelledby="b1">
+      <h2 id="b1">Nome da casa</h2>
+      <div class="field"><label class="visually-hidden" for="nome">Nome da casa</label><input class="input" id="nome" name="nome" value="Apê da Augusta" autocomplete="off"><span class="hint">O nome que vocês usam no grupo. Aparece no link de cada morador.</span></div>
+    </section>
+    <section class="card block" aria-labelledby="b2">
+      <h2 id="b2">Como vocês dividem a maior parte das contas</h2>
+      <fieldset class="modes"><legend class="visually-hidden">Divisão padrão</legend>
+        <label class="mode"><input type="radio" name="div" checked><b>Igual</b><span>Aluguel de R$ 3.200 entre 4</span><span class="ex">R$ 800 cada</span></label>
+        <label class="mode"><input type="radio" name="div"><b>Porcentagem</b><span>Quarto maior paga 30% do aluguel</span><span class="ex">R$ 960</span></label>
+        <label class="mode"><input type="radio" name="div"><b>Pela renda</b><span>Quem ganha R$ 6.000 de R$ 15.000 paga 40%</span><span class="ex">R$ 1.280</span></label>
+      </fieldset>
+      <p class="hint">Cada conta pode ter a própria divisão e tirar quem não participa.</p>
+    </section>
+    <section class="card block" aria-labelledby="b3">
+      <h2 id="b3">Quem mora junto</h2>
+      <p class="hint" id="pixhint">Sem chave Pix, a pessoa paga, mas não recebe pelo app. De 2 a 12 moradores.</p>
+      <ul class="mlist">
+        <li class="mrow">
+          <span class="av av--lg av--org" aria-hidden="true">B</span>
+          <div class="field"><label class="visually-hidden" for="nomeB">Nome do morador B</label><input class="input" id="nomeB" name="nome[]" value="Bruna" autocomplete="off"></div>
+          <div class="field"><label class="visually-hidden" for="pixB">Chave Pix do morador B</label><input class="input" id="pixB" name="pix[]" value="7d9f0c2e-4b1a-4e8f-9c3d-2a6b5e1f8c40" placeholder="Chave Pix (opcional)" autocomplete="off"><span class="hint">Chave aleatória</span></div>
+          <span class="chip">Você</span>
+        </li>
+        <li class="mrow">
+          <span class="av av--lg" aria-hidden="true">C</span>
+          <div class="field"><label class="visually-hidden" for="nomeC">Nome do morador C</label><input class="input" id="nomeC" name="nome[]" value="Caio" autocomplete="off"></div>
+          <div class="field"><label class="visually-hidden" for="pixC">Chave Pix do morador C</label><input class="input" id="pixC" name="pix[]" value="c41e8a02-77d3-4f10-b6e2-91fa0d5bc316" placeholder="Chave Pix (opcional)" autocomplete="off"><span class="hint">Chave aleatória</span></div>
+          <button class="btn btn--ghost btn--sm" type="button" aria-label="Remover Caio"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+        </li>
+        <li class="mrow">
+          <span class="av av--lg" aria-hidden="true">J</span>
+          <div class="field"><label class="visually-hidden" for="nomeJ">Nome do morador J</label><input class="input" id="nomeJ" name="nome[]" value="Júlia" autocomplete="off"></div>
+          <div class="field"><label class="visually-hidden" for="pixJ">Chave Pix do morador J</label><input class="input" id="pixJ" name="pix[]" value="(11) 98765-4417" placeholder="Chave Pix (opcional)" autocomplete="off"><span class="hint">Celular</span></div>
+          <button class="btn btn--ghost btn--sm" type="button" aria-label="Remover Júlia"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+        </li>
+        <li class="mrow">
+          <span class="av av--lg" aria-hidden="true">R</span>
+          <div class="field"><label class="visually-hidden" for="nomeR">Nome do morador R</label><input class="input" id="nomeR" name="nome[]" value="Rafael" autocomplete="off"></div>
+          <div class="field"><label class="visually-hidden" for="pixR">Chave Pix do morador R</label><input class="input" id="pixR" name="pix[]" value="" placeholder="Chave Pix (opcional)" autocomplete="off" aria-describedby="pixhint"><span class="hint">Sem chave: paga, mas não recebe</span></div>
+          <button class="btn btn--ghost btn--sm" type="button" aria-label="Remover Rafael"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+        </li>
+      </ul>
+      <div><button class="btn btn--ghost" type="button"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Adicionar morador</button></div>
+    </section>
+    <div class="submit"><span class="muted">4 moradores · divisão igual</span><button class="btn btn--primary btn--lg" type="submit">Criar a casa</button></div>
+  </form>
+
+  <section class="states" aria-labelledby="t-states">
+    <h2 id="t-states">Outros estados</h2><p>O formulário antes de preencher, com erro, salvando e pronto.</p>
+    <div class="state-grid">
+      <div class="card state"><span class="state-name">Vazio</span><h3>Só você na lista</h3><p>Nome em branco e um morador, você. O botão pede pelo menos mais uma pessoa.</p><div class="actions"><button class="btn btn--primary btn--sm" type="button" aria-disabled="true">Criar a casa</button></div></div>
+      <div class="card state"><span class="state-name">Erro de validação</span><div class="field"><label for="nome-err">Nome da casa</label><input class="input" id="nome-err" name="nome-err" aria-invalid="true" aria-describedby="nome-err-msg" autocomplete="off"><span class="err" id="nome-err-msg" role="alert">Dê um nome para a casa, como o que vocês usam no grupo.</span></div></div>
+      <div class="card state"><span class="state-name">Salvando</span><div class="actions"><button class="btn btn--primary btn--sm" type="button" aria-busy="true">Criando a casa…</button></div></div>
+      <div class="card state"><span class="state-name">Sucesso</span><div class="toast" role="status"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Apê da Augusta criado</div><p>Agora lance o aluguel e as outras contas fixas uma vez.</p><div class="actions"><a class="btn btn--primary btn--sm" href="casa-contas-nova.html">Lançar a primeira conta</a></div></div>
+    </div>
+  </section>
+</div></div></main>
 </body>
 </html>

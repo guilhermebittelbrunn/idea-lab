@@ -453,11 +453,11 @@
     "brand": {
         "primaryColor": "#B71C07",
         "accentColor": "#F4C929",
-        "radius": "none",
+        "radius": "md",
         "font": "Jost",
-        "style": "bold",
+        "style": "friendly",
         "tone": "Direta, leve e justa, como um colega de casa organizado: valor e prazo primeiro, a conta sempre à mostra, sem sermão e sem prometer que o Pix foi confirmado.",
-        "references": "Tema Werkstatt da hallmark (putty): fundo massa #D2C9B9, fios pretos de 2 e 3 px, canto zero, Jost 700 em caixa alta para títulos e valores, Karla no texto, ultramar #1949C5 no foco. Clareza de valores do Nubank e do Mercado Pago; quadro de avisos de república. Longe do verde e do azul do nicho e do verde-água do Pix.",
+        "references": "Vermelhão #B71C07 e amarelo #F4C929 da marca sobre branco quente (fundo #F6F3EE, superfícies #FFFDFA), cartões com raio de 16 px e controles de 10 px, fios finos #E6E0D6 e sombra leve; Jost 600 em caixa normal para títulos e valores, Karla no texto, ultramar #1949C5 no foco. Clareza de valores do Nubank e do Mercado Pago. Longe do verde e do azul do nicho e do verde-água do Pix. O tema Werkstatt (fundo massa, fios pretos grossos, caixa alta e canto zero) saiu nas Telas, a pedido no card.",
         "logoUrl": ""
     }
 }

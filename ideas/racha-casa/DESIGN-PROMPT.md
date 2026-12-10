@@ -13,11 +13,11 @@ Você vai desenhar as telas do MVP de "Racha Casa".
 - Tom de voz: Direta, leve e justa, como um colega de casa organizado: valor e prazo primeiro, a conta sempre à mostra, sem sermão e sem prometer que o Pix foi confirmado.
 
 ## Direção visual
-- Estilo: marcante, contraste alto, títulos grandes, cor principal saturada
+- Estilo: amigável, cantos arredondados, ilustrações leves, cores quentes
 - Cor principal: #B71C07; cor de apoio: #F4C929
-- Raio dos cantos: 0rem
+- Raio dos cantos: 0.625rem
 - Fonte: Jost (sans) e Geist Mono para números e código
-- Referências: Tema Werkstatt da hallmark (putty): fundo massa #D2C9B9, fios pretos de 2 e 3 px, canto zero, Jost 700 em caixa alta para títulos e valores, Karla no texto, ultramar #1949C5 no foco. Clareza de valores do Nubank e do Mercado Pago; quadro de avisos de república. Longe do verde e do azul do nicho e do verde-água do Pix.
+- Referências: Vermelhão #B71C07 e amarelo #F4C929 da marca sobre branco quente (fundo #F6F3EE, superfícies #FFFDFA), cartões com raio de 16 px e controles de 10 px, fios finos #E6E0D6 e sombra leve; Jost 600 em caixa normal para títulos e valores, Karla no texto, ultramar #1949C5 no foco. Clareza de valores do Nubank e do Mercado Pago. Longe do verde e do azul do nicho e do verde-água do Pix. O tema Werkstatt (fundo massa, fios pretos grossos, caixa alta e canto zero) saiu nas Telas, a pedido no card.
 
 ## Restrições técnicas (obrigatórias)
 - A implementação usa shadcn/ui sobre Tailwind v4, com tokens em variáveis CSS. Use só estes

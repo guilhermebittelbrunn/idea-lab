@@ -124,6 +124,14 @@ O tema muda a direção da rodada anterior. Saem o terracota sobre creme, a Plus
 4. Primeiro post: "Quem viajou metade do mês paga o mercado?" com a resposta da calculadora.
 5. Resposta à primeira reclamação: reconhece, explica a conta e diz o que muda, sem jargão.
 
+**Ajuste nas Telas (2026-12-10):** as primeiras telas com o Werkstatt foram reprovadas no card ("parecendo um site
+dos anos 2000"). Ficam o vermelhão, o amarelo, o ultramar no foco, a Jost e a Karla. Saem o fundo massa, os fios
+pretos de 2 e 3 px, a caixa alta e o canto zero. Entram fundo branco quente `#F6F3EE`, superfícies `#FFFDFA`, fios
+finos `#E6E0D6`, sombra leve, raio de 16 px nos cartões e de 10 px nos controles (`radius: md` no `kickoff.json`),
+Jost 600 em caixa normal e versões claras das cores para os selos (`#FBEAE6` para "deve", `#FCF1CC` para
+"recebe"). O contraste do texto secundário `#6B615A` sobre o fundo fica acima de 5:1. Os tokens estão em
+`screens/tokens.css`.
+
 ## Perguntas em aberto
 
 - A busca de marca de Racha Casa no USPTO, no EUIPO, no IMPI e na WIPO ainda não foi feita, nas classes 9 e 42. A do INPI é de 2026-12-08. Ela precisa ser feita no navegador antes de registrar a marca ou abrir um país novo, e um especialista em marcas deve confirmar o resultado.
