@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu tenho só Netflix, Spotify e uma nuvem, cabe no grátis e eu já vejo tudo na fatura do cartão. Cadastrar tudo à mão dá preguiça e não vou pagar por algo que eu mesmo tenho que alimentar.",
+  "objection": "Tenho que cadastrar tudo à mão e ainda abrir mais um site que eu não vou lembrar de olhar. A fatura já me mostra o que eu pago.",
+  "would_change_my_mind": "Se puxasse as assinaturas sozinho da fatura ou do e-mail, sem digitar nada, e me avisasse sem eu abrir nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 6,
+  "price_too_expensive": 12
+}

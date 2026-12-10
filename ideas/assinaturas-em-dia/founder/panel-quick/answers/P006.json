@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já controlo meus gastos numa planilha e vejo tudo na fatura do cartão. Cadastrar tudo à mão de novo é trabalho duplicado, e o plano grátis já cobriria quase tudo que eu preciso.",
+  "objection": "Preciso digitar cada assinatura à mão e manter atualizado, sendo que minha planilha e a fatura já mostram isso. Mais um e-mail e mais uma conta para lembrar.",
+  "would_change_my_mind": "Importar automático das assinaturas a partir da fatura sem dar acesso ao cartão, ou um lembrete de teste grátis que eu não consiga fazer na planilha ou no calendário.",
+  "price_too_cheap": 1,
+  "price_cheap": 2.5,
+  "price_expensive": 6,
+  "price_too_expensive": 12
+}

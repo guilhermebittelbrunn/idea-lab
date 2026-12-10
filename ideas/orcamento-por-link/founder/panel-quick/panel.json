@@ -1,0 +1,86 @@
+{
+ "n": 20,
+ "seed": 285497,
+ "customer": {
+  "business": "Orçamento por Link (web app de orçamento, aceite e recibo com Pix para prestador autônomo)",
+  "target": "Prestador de serviço autônomo ou MEI no Brasil que atende pessoa física em casa (eletricista, pintor, técnico de manutenção, marceneiro, limpeza especializada, fotógrafo) e hoje manda orçamento por áudio, foto do caderno ou PDF no WhatsApp",
+  "where": "Brasil, atendimento pelo celular, clientes chegam por indicação e WhatsApp",
+  "age": [
+   24,
+   58
+  ],
+  "segments": [
+   {
+    "name": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+    "share": 0.55,
+    "income": [
+     30000,
+     66000
+    ]
+   },
+   {
+    "name": "Técnico de manutenção e limpeza especializada",
+    "share": 0.25,
+    "income": [
+     24000,
+     60000
+    ]
+   },
+   {
+    "name": "Fotógrafo e prestador de eventos",
+    "share": 0.2,
+    "income": [
+     36000,
+     96000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Tudo no WhatsApp",
+    "share": 0.25,
+    "how": "Manda áudio e foto, nunca usou app de gestão e acha que já resolve."
+   },
+   {
+    "name": "Já usa app de orçamento grátis",
+    "share": 0.15,
+    "how": "Tem um app de PDF instalado, usa o plano grátis e evita pagar."
+   },
+   {
+    "name": "Quer parecer profissional",
+    "share": 0.15,
+    "how": "Usa modelo de Word ou Canva e quer um documento com logo."
+   },
+   {
+    "name": "Perde cliente por não retornar",
+    "share": 0.15,
+    "how": "Esquece de cobrar resposta e vê o serviço ir para outro."
+   },
+   {
+    "name": "Desconfia de assinatura mensal",
+    "share": 0.15,
+    "how": "Já cancelou apps porque cobraram sem avisar; só paga se vir resultado."
+   },
+   {
+    "name": "Indicado por colega",
+    "share": 0.15,
+    "how": "Só testa o que outro prestador da mesma área já usa."
+   }
+  ],
+  "objections": [
+   "O WhatsApp e o PDF já resolvem e não custam nada",
+   "Já tem app grátis com 30 orçamentos por mês",
+   "Meu cliente é pessoa física, não vai abrir link nem assinar nada",
+   "Não tenho tempo de cadastrar catálogo e dados",
+   "Mensalidade pesa quando o mês é fraco",
+   "O Pix copia e cola não confirma pagamento, vou conferir no banco do mesmo jeito"
+  ],
+  "habits": [
+   "você responde cliente pelo WhatsApp entre um serviço e outro",
+   "você já cobrou o cliente por Pix e mandou o comprovante em foto",
+   "você pesquisa no YouTube como cobrar e como fazer orçamento",
+   "você perdeu um serviço porque demorou a mandar o valor"
+  ]
+ },
+ "pitch": "Orçamento por Link: você monta o orçamento no celular, com mão de obra e material separados, prazo e validade, e manda um link pelo WhatsApp.\nO cliente abre a página sem criar conta, toca em \"Aceitar\" e fica registrado o nome, a data e a hora. Se ele não responde, o app lembra você de voltar a falar.\nDo orçamento aceito sai o recibo em PDF com Pix copia e cola. O app não confirma pagamento: você confere no seu banco.\nGrátis até 5 orçamentos por mês. Plano Pro a R$ 19,90 por mês, orçamentos ilimitados, logo no documento, lembretes e recibo."
+}

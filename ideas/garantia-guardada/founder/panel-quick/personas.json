@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Ines",
+  "age": 33,
+  "segment": "Solteiro ou casal sem filhos, compra online",
+  "income": 49000,
+  "behaviour": "Avesso a assinatura",
+  "behaviour_how": "Evita mais um app e mais uma mensalidade.",
+  "objection": "A nota fica no e-mail ou no app da loja, já tenho",
+  "habit": "você compra por Mercado Livre, Amazon ou Magalu pelo menos uma vez por mês"
+ },
+ {
+  "id": "P002",
+  "name": "Adrian",
+  "age": 30,
+  "segment": "Recém-mobiliou apartamento",
+  "income": 94000,
+  "behaviour": "Compra tudo online",
+  "behaviour_how": "A nota chega por e-mail e fica perdida entre dezenas de mensagens.",
+  "objection": "A loja resolve do jeito dela de qualquer forma",
+  "habit": "você já pagou conserto de um aparelho que talvez ainda estivesse na garantia"
+ },
+ {
+  "id": "P003",
+  "name": "Mei",
+  "age": 47,
+  "segment": "Família com filhos",
+  "income": 135000,
+  "behaviour": "Compra garantia estendida",
+  "behaviour_how": "Paga a garantia estendida da loja e quer lembrar que tem.",
+  "objection": "Dar trabalho cadastrar cada produto à mão",
+  "habit": "você já procurou uma nota fiscal em casa e não achou"
+ },
+ {
+  "id": "P004",
+  "name": "Malik",
+  "age": 26,
+  "segment": "Família com filhos",
+  "income": 112000,
+  "behaviour": "Joga fora a nota",
+  "behaviour_how": "Acha que a garantia vale sem nota e descarta o papel.",
+  "objection": "Não confio em colocar meus dados de compra em um app novo",
+  "habit": "você já procurou uma nota fiscal em casa e não achou"
+ },
+ {
+  "id": "P005",
+  "name": "Sienna",
+  "age": 47,
+  "segment": "Família com filhos",
+  "income": 87000,
+  "behaviour": "Compra tudo online",
+  "behaviour_how": "A nota chega por e-mail e fica perdida entre dezenas de mensagens.",
+  "objection": "Tiro foto da nota no celular e pronto",
+  "habit": "você já procurou uma nota fiscal em casa e não achou"
+ },
+ {
+  "id": "P006",
+  "name": "Idris",
+  "age": 42,
+  "segment": "Família com filhos",
+  "income": 115000,
+  "behaviour": "Organizado",
+  "behaviour_how": "Guarda notas em pasta ou no Drive e usa planilha ou app de finanças.",
+  "objection": "Dar trabalho cadastrar cada produto à mão",
+  "habit": "você já pagou conserto de um aparelho que talvez ainda estivesse na garantia"
+ },
+ {
+  "id": "P007",
+  "name": "Nico",
+  "age": 49,
+  "segment": "Família com filhos",
+  "income": 89000,
+  "behaviour": "Avesso a assinatura",
+  "behaviour_how": "Evita mais um app e mais uma mensalidade.",
+  "objection": "Dar trabalho cadastrar cada produto à mão",
+  "habit": "você já procurou uma nota fiscal em casa e não achou"
+ },
+ {
+  "id": "P008",
+  "name": "Marco",
+  "age": 45,
+  "segment": "Recém-mobiliou apartamento",
+  "income": 80000,
+  "behaviour": "Resolve no WhatsApp da loja",
+  "behaviour_how": "Costuma ligar ou mandar mensagem para a loja e resolve assim.",
+  "objection": "A loja resolve do jeito dela de qualquer forma",
+  "habit": "você compra por Mercado Livre, Amazon ou Magalu pelo menos uma vez por mês"
+ },
+ {
+  "id": "P009",
+  "name": "Rafael",
+  "age": 51,
+  "segment": "Família com filhos",
+  "income": 79000,
+  "behaviour": "Organizado",
+  "behaviour_how": "Guarda notas em pasta ou no Drive e usa planilha ou app de finanças.",
+  "objection": "Tiro foto da nota no celular e pronto",
+  "habit": "você já pagou conserto de um aparelho que talvez ainda estivesse na garantia"
+ },
+ {
+  "id": "P010",
+  "name": "Harper",
+  "age": 36,
+  "segment": "Família com filhos",
+  "income": 118000,
+  "behaviour": "Caçador de oferta",
+  "behaviour_how": "Só paga assinatura se economizar dinheiro claro.",
+  "objection": "Dar trabalho cadastrar cada produto à mão",
+  "habit": "você já procurou uma nota fiscal em casa e não achou"
+ },
+ {
+  "id": "P011",
+  "name": "Ivy",
+  "age": 51,
+  "segment": "Solteiro ou casal sem filhos, compra online",
+  "income": 39000,
+  "behaviour": "Joga fora a nota",
+  "behaviour_how": "Acha que a garantia vale sem nota e descarta o papel.",
+  "objection": "Tiro foto da nota no celular e pronto",
+  "habit": "você já pagou conserto de um aparelho que talvez ainda estivesse na garantia"
+ },
+ {
+  "id": "P012",
+  "name": "Theo",
+  "age": 55,
+  "segment": "Recém-mobiliou apartamento",
+  "income": 54000,
+  "behaviour": "Compra tudo online",
+  "behaviour_how": "A nota chega por e-mail e fica perdida entre dezenas de mensagens.",
+  "objection": "Não confio em colocar meus dados de compra em um app novo",
+  "habit": "você compra por Mercado Livre, Amazon ou Magalu pelo menos uma vez por mês"
+ },
+ {
+  "id": "P013",
+  "name": "Elle",
+  "age": 34,
+  "segment": "Família com filhos",
+  "income": 99000,
+  "behaviour": "Compra garantia estendida",
+  "behaviour_how": "Paga a garantia estendida da loja e quer lembrar que tem.",
+  "objection": "A nota fica no e-mail ou no app da loja, já tenho",
+  "habit": "você já pagou conserto de um aparelho que talvez ainda estivesse na garantia"
+ },
+ {
+  "id": "P014",
+  "name": "Rosa",
+  "age": 41,
+  "segment": "Solteiro ou casal sem filhos, compra online",
+  "income": 105000,
+  "behaviour": "Caçador de oferta",
+  "behaviour_how": "Só paga assinatura se economizar dinheiro claro.",
+  "objection": "Só preciso disso uma vez a cada dois anos, não vale mensalidade",
+  "habit": "você usa WhatsApp para falar com lojas"
+ },
+ {
+  "id": "P015",
+  "name": "Tariq",
+  "age": 52,
+  "segment": "Família com filhos",
+  "income": 56000,
+  "behaviour": "Caçador de oferta",
+  "behaviour_how": "Só paga assinatura se economizar dinheiro claro.",
+  "objection": "Dar trabalho cadastrar cada produto à mão",
+  "habit": "você usa WhatsApp para falar com lojas"
+ },
+ {
+  "id": "P016",
+  "name": "Talia",
+  "age": 44,
+  "segment": "Recém-mobiliou apartamento",
+  "income": 84000,
+  "behaviour": "Organizado",
+  "behaviour_how": "Guarda notas em pasta ou no Drive e usa planilha ou app de finanças.",
+  "objection": "Tiro foto da nota no celular e pronto",
+  "habit": "você compra por Mercado Livre, Amazon ou Magalu pelo menos uma vez por mês"
+ },
+ {
+  "id": "P017",
+  "name": "Eli",
+  "age": 46,
+  "segment": "Recém-mobiliou apartamento",
+  "income": 51000,
+  "behaviour": "Joga fora a nota",
+  "behaviour_how": "Acha que a garantia vale sem nota e descarta o papel.",
+  "objection": "Tiro foto da nota no celular e pronto",
+  "habit": "você compra por Mercado Livre, Amazon ou Magalu pelo menos uma vez por mês"
+ },
+ {
+  "id": "P018",
+  "name": "Anya",
+  "age": 36,
+  "segment": "Solteiro ou casal sem filhos, compra online",
+  "income": 104000,
+  "behaviour": "Compra tudo online",
+  "behaviour_how": "A nota chega por e-mail e fica perdida entre dezenas de mensagens.",
+  "objection": "Não confio em colocar meus dados de compra em um app novo",
+  "habit": "você compra por Mercado Livre, Amazon ou Magalu pelo menos uma vez por mês"
+ },
+ {
+  "id": "P019",
+  "name": "Jordan",
+  "age": 25,
+  "segment": "Recém-mobiliou apartamento",
+  "income": 79000,
+  "behaviour": "Avesso a assinatura",
+  "behaviour_how": "Evita mais um app e mais uma mensalidade.",
+  "objection": "A nota fica no e-mail ou no app da loja, já tenho",
+  "habit": "você já pagou conserto de um aparelho que talvez ainda estivesse na garantia"
+ },
+ {
+  "id": "P020",
+  "name": "Maya",
+  "age": 40,
+  "segment": "Solteiro ou casal sem filhos, compra online",
+  "income": 45000,
+  "behaviour": "Joga fora a nota",
+  "behaviour_how": "Acha que a garantia vale sem nota e descarta o papel.",
+  "objection": "Dar trabalho cadastrar cada produto à mão",
+  "habit": "você usa WhatsApp para falar com lojas"
+ }
+]

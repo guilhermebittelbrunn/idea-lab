@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago garantia estendida na loja e a nota fica no e-mail ou no app deles. Até testaria o grátis, mas pagar R$ 29 por ano só para lembrar de um prazo eu não pago.",
+  "objection": "Preciso fotografar e cadastrar produto por produto, e a nota já está no e-mail. Dar trabalho para guardar o que eu já tenho não compensa.",
+  "would_change_my_mind": "Importar as notas sozinho do meu e-mail ou da loja, sem eu cadastrar nada, e já avisar do prazo.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 50
+}

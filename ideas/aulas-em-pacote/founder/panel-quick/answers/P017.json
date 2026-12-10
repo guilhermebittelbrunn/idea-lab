@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu só uso ferramenta grátis e saio quando pede cartão. Tenho uns 12 alunos, então já passaria do limite de 5 e teria que pagar, e não pago. Meu caderno e o WhatsApp resolvem.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão, então o app não tira meu trabalho principal e ainda cobra mensalidade.",
+  "would_change_my_mind": "Um plano grátis que cubra todos os meus alunos, ou o Pix confirmado sozinho.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

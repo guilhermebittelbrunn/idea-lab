@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Com meus poucos alunos eu já cobro no WhatsApp e confiro o extrato do banco, e o app não confirma o Pix sozinho, então eu continuaria conferindo à mão do mesmo jeito. Ia testar o grátis, mas pagar R$ 19,90 eu não pago.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão, então o app não tira o trabalho que mais me incomoda. E ainda é mais uma coisa pra eu lembrar de preencher depois de cada aula.",
+  "would_change_my_mind": "Se o app confirmasse o Pix sozinho, sem eu precisar conferir o extrato e marcar como pago.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 30
+}
