@@ -1,21 +1,21 @@
 ---
 etapa: brand
 veredito: continue
-data: 2026-12-09
-resumo: "Racha Casa" é o melhor nome em pt-br, mas não diz nada em inglês e só se lê em espanhol. Falta decidir a marca global: Racha Casa com descritor por idioma (recomendado) ou CasaPartes, já checado, na expansão ou desde já.
+data: 2026-12-10
+resumo: Racha Casa é a marca global, escolhida no card em 2026-12-10: diz o que faz em pt-br e, em es e en, vai com descritor ("Divide los gastos de la casa", "Split household bills"). Tema Werkstatt, vermelhão e amarelo, canto zero.
 ---
 
-# Marca: Racha Casa (nome em decisão)
+# Marca: Racha Casa
 
-> **Etapa:** Marca (`/brand`) · **Veredito:** continue · 2026-12-09
+> **Etapa:** Marca (`/brand`) · **Veredito:** continue · 2026-12-10
 >
-> "Racha Casa" é o melhor nome em pt-br, mas não diz nada em inglês e só se lê em espanhol. Falta decidir a marca global: Racha Casa com descritor por idioma (recomendado) ou CasaPartes, já checado, na expansão ou desde já.
+> Racha Casa é a marca global, escolhida no card em 2026-12-10: diz o que faz em pt-br e, em es e en, vai com descritor ("Divide los gastos de la casa", "Split household bills"). Tema Werkstatt, vermelhão e amarelo, canto zero.
 >
-> **Próximo passo:** a pergunta do nome está no card. Voz, cores, fonte e tema não dependem dela e já estão no `kickoff.json`; as Telas seguem com o nome escolhido.
+> **Próximo passo:** as Telas desenham o MVP com Racha Casa, o tema Werkstatt e o descritor ao lado do nome nas versões em es e en. A busca de marca fora do Brasil fica para antes de qualquer registro.
 
 A marca não mexe no scorecard, então o veredito segue `continue`. A triagem fechou em 24 de 35 e foi liberada por quem arrastou o card. O risco aberto continua sendo a falta de comprador (0 compras em 100 no painel completo, [`market.md`](market.md)), e o nome não resolve isso.
 
-Esta versão refaz a etapa pela seção 10 da política: o nome precisa funcionar em pt, en e es, e não só no Brasil. Ela também responde à pergunta escrita no card em 2026-12-08 ("Racha Casa é um ótimo nome, porém como consideramos isso para a aplicação publicada em inglês e espanhol?"). A resposta curta: Racha Casa funciona como marca global só com uma frase descritiva ao lado, e por isso a escolha volta ao card com as duas saídas que a política prevê.
+Esta versão refaz a etapa pela seção 10 da política: o nome precisa funcionar em pt, en e es, e não só no Brasil. Ela também responde à pergunta escrita no card em 2026-12-08 ("Racha Casa é um ótimo nome, porém como consideramos isso para a aplicação publicada em inglês e espanhol?"). A resposta curta: Racha Casa funciona como marca global só com uma frase descritiva ao lado. A escolha voltou ao card com as duas saídas que a política prevê, e em 2026-12-10 a resposta foi "Racha Casa global, com descritor por idioma".
 
 ## Nome
 
@@ -25,8 +25,8 @@ Da rodada de 2026-12-08 ficaram quatro nomes em português (Racha Casa, Acerta C
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Racha Casa** | Diz o que o produto faz, com a palavra que o público usa ("rachar as contas da casa") | Opaco: nenhuma palavra tem sentido. Quem ouve "rácha" não sabe escrever (tende a "Rasha") | Lê-se, mas "racha" é sequência ou rajada ("buena racha"), não dividir. Sem sentido ruim | INPI: sem pedido igual (busca de 2026-12-08). USPTO, EUIPO, IMPI e WIPO não consultados (abaixo) | `rachacasa.com`, `.com.br` e `.app` livres; `.es` e `.mx` não consultados | `@rachacasa` ocupado no Instagram e no X; `@rachacasaapp` livre nos dois; LinkedIn `rachacasa` livre | Nenhum app com esse nome. Existe "Racha a Conta" (iOS, conta de restaurante) | **Passa no Brasil.** Fora dele, só com descritor |
-| **CasaPartes** | "As partes da casa": diz o rateio | "Casa" é conhecida; "partes" lembra "parts". Fácil de dizer e de escrever ouvindo | Mesmo sentido do português ("las partes de la casa") | USPTO, EUIPO, IMPI, WIPO e INPI não consultados | `casapartes.com`, `.com.br` e `.app` livres; `getcasapartes.com` livre | Instagram `@casapartes` aparentemente livre; no X, `@casapartes` foi recusado pelo filtro de nomes, e `@casapartesapp` está livre; LinkedIn livre | "CreaPartes" (manutenção, Espanha) e "Casa" (manutenção de casa, EUA) só dividem uma das palavras, em outro serviço | **Passa nos três idiomas**, com a busca de marca ainda por fazer |
+| **Racha Casa** | Diz o que o produto faz, com a palavra que o público usa ("rachar as contas da casa") | Opaco: nenhuma palavra tem sentido. Quem ouve "rácha" não sabe escrever (tende a "Rasha") | Lê-se, mas "racha" é sequência ou rajada ("buena racha"), não dividir. Sem sentido ruim | INPI: sem pedido igual (busca de 2026-12-08). USPTO, EUIPO, IMPI e WIPO não consultados (abaixo) | `rachacasa.com`, `.com.br` e `.app` livres; `.es` e `.mx` não consultados | `@rachacasa` ocupado no Instagram e no X; `@rachacasaapp` livre nos dois; LinkedIn `rachacasa` livre | Nenhum app com esse nome. Existe "Racha a Conta" (iOS, conta de restaurante) | **Escolhido.** Passa no Brasil; fora dele, com descritor |
+| **CasaPartes** | "As partes da casa": diz o rateio | "Casa" é conhecida; "partes" lembra "parts". Fácil de dizer e de escrever ouvindo | Mesmo sentido do português ("las partes de la casa") | USPTO, EUIPO, IMPI, WIPO e INPI não consultados | `casapartes.com`, `.com.br` e `.app` livres; `getcasapartes.com` livre | Instagram `@casapartes` aparentemente livre; no X, `@casapartes` foi recusado pelo filtro de nomes, e `@casapartesapp` está livre; LinkedIn livre | "CreaPartes" (manutenção, Espanha) e "Casa" (manutenção de casa, EUA) só dividem uma das palavras, em outro serviço | Passa nos três idiomas; fica como reserva, sem uso previsto |
 | **Acerta Casa** | "Acertar as contas" | Opaco | "Acerta" não existe (seria "acierta") | INPI: sem pedido igual (2026-12-08) | `.com` e `.com.br` livres | Perfis exatos livres | Nenhum | Passa só em pt; fora da pergunta |
 | **Casa Quite** | "Quite" soa formal para quem tem 24 anos | "Quite" é "bastante": vira "casa bastante" | "Quite" lembra "quitar", tirar | INPI: sem pedido igual (2026-12-08) | `.com` e `.com.br` livres | `@casaquiteapp` livre | Nenhum | Sentido estranho em en e es; fora |
 
@@ -36,11 +36,13 @@ Tudo Acertado já tinha saído da rodada anterior: sugere que o pagamento foi co
 
 **Marca: o que não consegui consultar.** A busca do INPI de Racha Casa é da rodada anterior. Desta vez a sessão do pePI voltou vazia, e a busca de marcas do USPTO, do EUIPO, do IMPI e da WIPO (Global Brand Database) só abre em navegador, não por chamada direta. Nenhum dos dois nomes foi buscado nesses registros. A busca nas lojas não achou app com nenhum dos dois nomes, mas isso não substitui a busca de marca. Antes de qualquer registro, alguém precisa fazê-la nas classes 9 e 42, nos registros dos mercados de lançamento e de expansão.
 
+Na rodada de 2026-12-10 tentei de novo. A API do novo buscador do USPTO recusou a chamada direta (HTTP 405). Uma busca na web por "Racha Casa" como marca, que cobre o espelho de registros americanos da Justia, não achou nenhum pedido com esse nome; os resultados eram marcas com "Casa" em outros produtos ([CASA](https://trademarks.justia.com/991/89/casa-99189905.html), [ALEGRACASA](https://trademark.justia.com/990/67/alegracasa-99067865.html)). Isso é indício, não busca de marca. Domínios da Espanha e do México: o `rdap.org` respondeu 404 para `rachacasa.es` e `rachacasa.mx`, e nenhum dos dois tem servidor de nomes no DNS. Pode ser que estejam livres, mas nenhum registro confirmou.
+
 ### A escolha
 
-**Recomendado: Racha Casa como marca global, com descritor por idioma.** O motivo é a ordem de entrada do [`market.md`](market.md): só o Brasil tem o diferencial (o Pix copia e cola), e a expansão depende de provar cobrança aqui e de um teste de preço em euros ou dólares. É no Brasil que o nome tem de vender agora, e Racha Casa é o único que diz o que o produto faz na primeira leitura. Isso ajuda nas buscas de cauda longa do [`seo.md`](seo.md) e na página do morador, que chega pelo WhatsApp de alguém que não conhece o app. Em espanhol o nome se lê sem sentido ruim, e em inglês fica uma marca opaca; nos dois casos o descritor ao lado ("Divide los gastos de la casa", "Split household bills") explica o produto. Uma marca só evita um segundo domínio, um segundo conjunto de perfis e uma troca de nome no meio do caminho.
+**Escolhido: Racha Casa como marca global, com descritor por idioma** (resposta no card em 2026-12-10, a opção recomendada). O motivo é a ordem de entrada do [`market.md`](market.md): só o Brasil tem o diferencial (o Pix copia e cola), e a expansão depende de provar cobrança aqui e de um teste de preço em euros ou dólares. É no Brasil que o nome tem de vender agora, e Racha Casa é o único que diz o que o produto faz na primeira leitura. Isso ajuda nas buscas de cauda longa do [`seo.md`](seo.md) e na página do morador, que chega pelo WhatsApp de alguém que não conhece o app. Em espanhol o nome se lê sem sentido ruim, e em inglês fica uma marca opaca; nos dois casos o descritor ao lado ("Divide los gastos de la casa", "Split household bills") explica o produto. Uma marca só evita um segundo domínio, um segundo conjunto de perfis e uma troca de nome no meio do caminho.
 
-As outras duas saídas:
+As duas saídas que ficaram de fora:
 
 - **Racha Casa no Brasil, CasaPartes na expansão.** O nome local fica no lançamento, e CasaPartes, já checado, entra quando um mercado em es ou en abrir. É a melhor saída se a expansão vier logo, porque CasaPartes se lê nos três idiomas. O custo são duas marcas para cuidar e uma troca de nome se o Brasil migrar depois.
 - **CasaPartes desde o lançamento.** Uma marca só, que funciona nos três idiomas. Perde a palavra "racha", que o público brasileiro usa e procura, e o dossiê inteiro, da landing aos comparativos, ainda usa Racha Casa.
@@ -124,6 +126,6 @@ O tema muda a direção da rodada anterior. Saem o terracota sobre creme, a Plus
 
 ## Perguntas em aberto
 
-- **Nome** (no card): Racha Casa global com descritor, Racha Casa no Brasil com CasaPartes na expansão, ou CasaPartes desde já.
-- A busca de marca no USPTO, no EUIPO, no IMPI e na WIPO não foi feita para nenhum dos dois nomes, e CasaPartes também falta no INPI. Ela precisa ser feita no navegador, nas classes 9 e 42, antes de registrar qualquer coisa ou abrir um país novo, e um especialista em marcas deve confirmar o resultado.
-- Os domínios `.es` e `.mx` não foram checados.
+- A busca de marca de Racha Casa no USPTO, no EUIPO, no IMPI e na WIPO ainda não foi feita, nas classes 9 e 42. A do INPI é de 2026-12-08. Ela precisa ser feita no navegador antes de registrar a marca ou abrir um país novo, e um especialista em marcas deve confirmar o resultado.
+- `rachacasa.es` e `rachacasa.mx` não têm DNS, mas o registro de cada país não confirmou que estão livres.
+- `@rachacasa` está ocupado no Instagram e no X; os perfis saem como `@rachacasaapp`.
