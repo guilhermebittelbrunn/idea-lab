@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya les mando audios a mis padres cada semana y prefiero charlar con ellos. Pagar 49 euros de golpe por un servicio que puede cerrar no me convence, y mi padre no va a contestar una pregunta semanal durante un año.",
+  "objection": "Pagar un año entero por adelantado a un servicio que puede desaparecer, y que mi padre se canse a la quinta semana y me quede con un libro a medias.",
+  "would_change_my_mind": "Poder descargar siempre todas las respuestas en PDF aunque el servicio cierre, y pagar mes a mes o por trimestres en vez de todo el año.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

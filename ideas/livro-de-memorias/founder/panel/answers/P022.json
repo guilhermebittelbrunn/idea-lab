@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Só pago depois que meu pai responder a terceira pergunta, então o risco do livro de perguntas que ficou em branco some. Se ele responder, já está provado que funciona e aí R$ 219 pelo ano é razoável para um presente com significado.",
+  "objection": "Meu pai pode responder duas vezes por educação e largar, e aí eu nem pago, mas também fico com um presente que não vai a lugar nenhum. E o livro só vem em PDF, eu ainda teria de pagar e cuidar da impressão.",
+  "would_change_my_mind": "Ver um exemplo real de livro pronto, com cara de livro, e um lembrete automático gentil para ele quando atrasar a resposta.",
+  "price_too_cheap": 59,
+  "price_cheap": 129,
+  "price_expensive": 249,
+  "price_too_expensive": 399
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Mi abuelo no maneja bien el móvil ni sabe escribir, y dictar con el teclado no se lo imagino. Acabaría yo contestando por él, y para eso prefiero sentarme con él y grabarle gratis.",
+  "objection": "Que mi abuelo no lo va a usar y yo pague 49 euros por un año de preguntas que se quedan sin contestar, y encima la impresión no está incluida.",
+  "would_change_my_mind": "Poder probarlo con él gratis varias semanas, que yo pudiera escribir o grabar las respuestas en su nombre, y un precio más bajo, de unos 25 euros con el libro impreso o un cupón.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 60
+}

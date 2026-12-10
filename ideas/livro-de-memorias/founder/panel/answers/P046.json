@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Meu pai está ficando mais velho e eu sinto que estou perdendo tempo para registrar as histórias dele. Como só pago depois que ele responder a terceira pergunta, eu começo sem risco e só gasto se ele realmente entrar no ritmo.",
+  "objection": "Meu pai nunca vai responder toda semana. Ele deixa mensagem no vácuo, e eu vou virar o cobrador dele no WhatsApp.",
+  "would_change_my_mind": "Se ele não responder nem a primeira pergunta depois de eu insistir, eu desisto. Ver um exemplo real de resposta virando história também me deixaria mais seguro.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 280,
+  "price_too_expensive": 450
+}

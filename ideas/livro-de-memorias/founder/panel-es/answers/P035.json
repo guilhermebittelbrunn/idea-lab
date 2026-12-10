@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Las tres primeras preguntas son gratis y solo pago si mi madre contesta la tercera, así que no pierdo nada si no le va. Si funciona, es un regalo con sentido para Navidad y 49 euros me parece razonable.",
+  "objection": "No sé si mi padre contestará 3 veces, y si no lo hace no hay nada que pagar ni regalar. Además, el libro impreso va aparte.",
+  "would_change_my_mind": "Ver un ejemplo real de una historia y del PDF, y saber que puedo mandar yo el recordatorio por WhatsApp si no contesta.",
+  "price_too_cheap": 12,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 90
+}

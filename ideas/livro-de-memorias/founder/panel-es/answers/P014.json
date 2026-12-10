@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo los audios de mis padres en el móvil y no quiero que las historias de mi familia acaben en una empresa que no conozco. Si me da por hacerlo, me lo monto yo con los audios.",
+  "objection": "No sé quién está detrás, qué hacen con las historias de mis padres ni si seguirá existiendo la empresa dentro de un año. Y mis padres tendrían que contestar por escrito o dictando, que no es lo suyo.",
+  "would_change_my_mind": "Poder bajarme todo (texto y audios) en cualquier momento, saber claramente quién es la empresa y que las historias no se usan para nada más, y que mis padres puedan contestar con un audio.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 75
+}

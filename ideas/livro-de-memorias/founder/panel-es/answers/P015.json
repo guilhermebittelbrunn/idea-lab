@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me gusta la idea, pero mis padres ya me mandan audios por WhatsApp y los guardo gratis. No me fío de que contesten semana tras semana, y pagar 49 euros por algo que depende de ellos me da pereza.",
+  "objection": "No sé si contestará 3 veces antes de que yo pague, y qué pasa si no. Si deja de contestar después de la semana 12, he pagado por un libro a medias.",
+  "would_change_my_mind": "Ver un ejemplo real de libro terminado y saber que si contestan menos de la mitad me devuelven casi todo, no solo antes de la semana 12.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 90
+}

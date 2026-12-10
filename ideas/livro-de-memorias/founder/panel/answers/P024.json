@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meus pais só falam por áudio no WhatsApp, não digitam nada. Pedir pra eles escreverem ou ditarem toda semana por 52 semanas é o tipo de coisa que eu começo animado e abandono, igual nunca gravei meu avô.",
+  "objection": "Se o serviço fechar, perco as histórias que ele contou. E o meu pai não vai ficar digitando resposta toda semana, ele manda áudio.",
+  "would_change_my_mind": "Aceitar áudio direto do WhatsApp (ele manda o áudio e vira a história) e eu poder baixar tudo, áudio incluído, a qualquer momento.",
+  "price_too_cheap": 40,
+  "price_cheap": 120,
+  "price_expensive": 280,
+  "price_too_expensive": 450
+}

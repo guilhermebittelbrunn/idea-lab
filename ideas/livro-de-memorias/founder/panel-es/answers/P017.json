@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Mi padre no va a contestar una pregunta cada semana durante un año, y yo acabaría haciendo de secretario. Pagar 49 euros por algo que depende de que él participe me parece tirar el dinero.",
+  "objection": "Mi padre nunca va a contestar cada semana. Si se cansa en la semana 5, he pagado por un libro vacío y encima tengo que insistirle yo.",
+  "would_change_my_mind": "Que pudiera grabarle yo las historias en una visita o por llamada, sin depender de que conteste solo, o que pagara solo por lo que de verdad conteste.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

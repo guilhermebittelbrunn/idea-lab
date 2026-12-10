@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Mi abuelo no maneja bien el móvil ni sabe escribir, así que no me veo mandándole preguntas cada semana. Y 49 euros por un PDF sin imprimir no me convence como regalo de Navidad.",
+  "objection": "Que mi abuelo no conteste nunca y yo acabe pagando por un libro vacío o a medio hacer; además el regalo no es algo físico que pueda envolver.",
+  "would_change_my_mind": "Que pudiera responder yo por él en una llamada o que incluyera una versión impresa para regalar en una fecha concreta.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 50,
+  "price_too_expensive": 80
+}

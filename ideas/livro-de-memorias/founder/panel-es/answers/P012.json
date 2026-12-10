@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Mi padre no está bien de salud y me da miedo que se pierdan sus historias. Las tres primeras preguntas son gratis, así que lo pruebo sin riesgo, y si las contesta pago los 49 euros.",
+  "objection": "Que mi padre, que no maneja bien el móvil y no le gusta escribir, no conteste ni la tercera pregunta, o que las respuestas salgan cortas y el libro quede flojo.",
+  "would_change_my_mind": "Poder ver un ejemplo real de un libro terminado y que dictar por voz funcione de verdad con alguien mayor; si fuera obligatorio escribir, no lo compraría.",
+  "price_too_cheap": 12,
+  "price_cheap": 29,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

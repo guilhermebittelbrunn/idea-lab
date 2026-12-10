@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya me regalaron un libro de preguntas para mi padre y casi no se rellenó; esto es lo mismo pero por el móvil, y mi padre no va a contestar cada semana. Prefiero sentarme con él y grabarle un audio.",
+  "objection": "Que mi padre deje de contestar a la tercera o cuarta semana y yo me quede con un PDF casi vacío, y encima tenga que pagar la imprenta aparte.",
+  "would_change_my_mind": "Ver que alguien de verdad lo completó con un padre mayor poco tecnológico, o que me ayudara a entrevistarle yo misma en vez de depender de que conteste solo.",
+  "price_too_cheap": 15,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 80
+}

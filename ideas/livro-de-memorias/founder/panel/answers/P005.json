@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "As três primeiras perguntas são grátis e só pago se ele responder a terceira, então o risco de pagar por um livro que ninguém preenche cai bastante. Se meu pai responder, o preço não pesa para mim.",
+  "objection": "Já ganhei um livro de perguntas que quase não foi preenchido. Ele pode perder o interesse na quarta semana e eu fico com meio livro. A devolução só até a semana 12 me deixa com um pé atrás.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 50,
+  "price_cheap": 120,
+  "price_expensive": 400,
+  "price_too_expensive": 900
+}

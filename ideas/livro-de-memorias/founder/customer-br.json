@@ -1,0 +1,89 @@
+{
+ "business": "Livro de Memórias (um ano de perguntas semanais ao pai ou avô, histórias à família por e-mail e o livro em PDF), com cobrança só depois de o contador responder 3 vezes",
+ "target": "Filho ou neto adulto brasileiro, de 30 a 55 anos, que quer guardar as histórias dos pais ou avós e procura um presente com significado",
+ "where": "Brasil, compra online pelo celular",
+ "age": [
+  30,
+  55
+ ],
+ "segments": [
+  {
+   "name": "Classe média que dá presente com significado",
+   "share": 0.45,
+   "income": [
+    48000,
+    120000
+   ]
+  },
+  {
+   "name": "Profissional de renda média-alta",
+   "share": 0.4,
+   "income": [
+    120000,
+    250000
+   ]
+  },
+  {
+   "name": "Renda alta, compra de presente sem olhar preço",
+   "share": 0.15,
+   "income": [
+    250000,
+    600000
+   ]
+  }
+ ],
+ "behaviours": [
+  {
+   "name": "Presenteador de data",
+   "share": 0.22,
+   "how": "Procura presente com semanas de antecedência no Dia das Mães, Dia dos Pais ou Natal."
+  },
+  {
+   "name": "Preocupado com o tempo dos pais",
+   "share": 0.18,
+   "how": "Tem pai ou avô idoso ou doente e sente urgência de registrar as histórias."
+  },
+  {
+   "name": "Compra o livro impresso",
+   "share": 0.15,
+   "how": "Já comprou ou ganhou um livro de perguntas para o pai ou avô e quase não foi preenchido."
+  },
+  {
+   "name": "Resolve por áudio no WhatsApp",
+   "share": 0.15,
+   "how": "Pede os pais mandarem áudio contando histórias e guarda no celular."
+  },
+  {
+   "name": "Comprador cético de assinatura",
+   "share": 0.12,
+   "how": "Desconfia de pagar um ano adiantado por serviço que pode fechar."
+  },
+  {
+   "name": "Caçador de oferta",
+   "share": 0.1,
+   "how": "Compara preço e espera Black Friday ou cupom."
+  },
+  {
+   "name": "Nostálgico que lê tudo",
+   "share": 0.08,
+   "how": "Guarda fotos antigas, faz álbum de família e lê avaliação antes de comprar."
+  }
+ ],
+ "objections": [
+  "Meu pai ou meu avô nunca vai responder toda semana",
+  "R$ 199 é caro perto de um livro de perguntas de R$ 50",
+  "Se o serviço fechar, perco as histórias que ele contou",
+  "Meu avô não mexe bem no celular nem sabe digitar",
+  "Prefiro gravar um áudio ou sentar e conversar com ele",
+  "Vou pagar um ano adiantado e ele pode desistir na terceira semana",
+  "Não quero que as histórias de família fiquem numa empresa que eu não conheço",
+  "Como vou saber que meu pai responde 3 vezes antes de pagar, e se não responder?"
+ ],
+ "habits": [
+  "você manda áudio no WhatsApp para seus pais toda semana",
+  "você tem uma pasta de fotos antigas da família digitalizadas",
+  "você já pensou em gravar uma conversa com seu avô e nunca fez",
+  "você compra presente de Dia das Mães pela internet duas semanas antes",
+  "você tem um grupo de família no WhatsApp com tios e primos"
+ ]
+}

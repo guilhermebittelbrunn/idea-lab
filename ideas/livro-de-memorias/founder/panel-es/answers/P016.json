@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Mi padre está mayor y siento que se me acaba el tiempo para recoger sus historias. Como solo pago si contesta la tercera pregunta, pruebo sin arriesgar nada y, si responde, los 49 euros me parecen razonables.",
+  "objection": "No sé si mi padre contestará 3 veces antes de que yo pague, y qué pasa si no. Tampoco sé si tendré que andar detrás de él cada semana, y la impresión no está incluida.",
+  "would_change_my_mind": "Que me aseguraran que si no contesta no pierdo nada y que me avisan de los recordatorios por mí, sin tener que insistir yo.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

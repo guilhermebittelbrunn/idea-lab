@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Mis padres se hacen mayores y siento que se me escapan las historias. Como solo pago si contesta la tercera pregunta, el riesgo es pequeño y 49 euros me parecen razonables para un regalo así.",
+  "objection": "Que mi padre conteste tres veces y luego se canse, o que no se maneje con el enlace. Tampoco me gusta que la impresión no esté incluida.",
+  "would_change_my_mind": "Ver un ejemplo real de libro terminado y que me confirmen que mi padre puede dictar por voz sin complicaciones.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 69,
+  "price_too_expensive": 100
+}

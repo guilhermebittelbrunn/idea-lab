@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "La idea me gusta porque llevo años queriendo grabar a mi abuelo y nunca lo hago, pero no sé quién es esta empresa y no me apetece que las historias de mi familia estén en sus servidores. Además mi abuelo tendría que contestar cada semana durante un año, y no estoy segura de que lo haga.",
+  "objection": "No conozco a la empresa y no sé qué hacen con las historias de mi familia, ni si seguirán existiendo dentro de un año. Pagar 49 euros por algo que depende de que mi abuelo conteste cada semana me da miedo.",
+  "would_change_my_mind": "Que dijeran claro dónde se guardan los datos y que nadie más los ve, que pudiera descargar todo en cualquier momento, y alguna referencia de gente real que lo haya usado con sus mayores.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 90
+}

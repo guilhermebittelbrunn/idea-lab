@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Para mi madre es un regalo con significado y 49 euros no me pesan; que las tres primeras preguntas sean gratis me deja probar si ella entra de verdad antes de pagar.",
+  "objection": "Que mi madre se canse a la tercera semana y me quede con un PDF a medias que ni siquiera está impreso. Un libro físico de preguntas por 15 euros no depende de que nadie conteste cada semana.",
+  "would_change_my_mind": "Poder regalarlo con algo tangible el día de la fecha, por ejemplo una tarjeta imprimible, o que la impresión del libro estuviera incluida.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

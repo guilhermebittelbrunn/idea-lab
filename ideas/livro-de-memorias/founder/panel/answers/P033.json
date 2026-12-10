@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Meu pai está com a saúde frágil e eu sinto que está acabando o tempo de registrar as histórias dele. R$ 219 não pesa para mim, e as 3 primeiras perguntas grátis me deixam testar sem risco.",
+  "objection": "Será que meu pai vai mesmo responder toda semana, sozinho, por link? Ele mal usa o celular, e o livro sai só em PDF, sem impressão.",
+  "would_change_my_mind": "Poder receber o livro impresso, ou ter alguém da equipe ajudando meu pai a responder por áudio.",
+  "price_too_cheap": 49,
+  "price_cheap": 129,
+  "price_expensive": 350,
+  "price_too_expensive": 700
+}

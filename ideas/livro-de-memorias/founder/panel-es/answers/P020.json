@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya me compré un libro de preguntas para mi padre y casi no lo rellenó. No me creo que esto vaya a ser distinto, y además yo quiero el libro impreso, no un PDF que luego tengo que llevar yo a una imprenta y pagar aparte.",
+  "objection": "Mi padre no maneja bien el móvil ni le gusta escribir; si no contesta la tercera pregunta, el regalo se queda en nada. Y pagar 49 euros más la impresión por algo que ya me falló una vez me da pereza.",
+  "would_change_my_mind": "Que las respuestas se pudieran dar con un audio de voz de verdad, sin teclear, y que el libro impreso viniera incluido en el precio.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 90
+}

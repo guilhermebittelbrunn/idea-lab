@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Como regalo para mi madre tiene sentido y las 3 primeras preguntas gratis me dejan probar si de verdad contesta antes de pagar. Puedo descargar el PDF cuando quiera, así que si el servicio cierra no lo pierdo todo.",
+  "objection": "Que mi madre se canse a la tercera semana y no conteste, o que el servicio desaparezca y se pierdan las historias.",
+  "would_change_my_mind": "Que no pudiera bajarme las respuestas en PDF desde el principio, o que no hubiera devolución si deja de contestar.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 90
+}

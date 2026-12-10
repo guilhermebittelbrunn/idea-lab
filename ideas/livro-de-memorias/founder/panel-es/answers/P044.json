@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Mi padre ya es mayor y me angustia que se vayan perdiendo sus historias. 49 euros me da igual, y las 3 primeras preguntas gratis me dejan probar sin riesgo.",
+  "objection": "Mi padre no maneja bien el móvil ni sabe escribir. Si no contesta, o si no le sale dictar, el libro queda vacío y yo he pagado por nada.",
+  "would_change_my_mind": "Que pudiera ser yo quien conteste con él, sentados juntos, o que hubiera una opción de grabar su voz en vez de escribir.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 90,
+  "price_too_expensive": 180
+}

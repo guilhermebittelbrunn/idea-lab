@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya me pasó con un libro de preguntas para mi padre y se quedó casi en blanco. Esto es lo mismo con otro formato, y yo prefiero grabarle un audio o sentarme a charlar con él.",
+  "objection": "Que mi abuelo conteste cada semana durante un año. Si deja de contestar me quedo con un PDF a medias, y además la impresión no está incluida, que es lo que yo querría regalar.",
+  "would_change_my_mind": "Que el libro impreso viniera incluido y que alguien se encargara de recordarle y acompañarle cada semana para que de verdad conteste.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 90,
+  "price_too_expensive": 180
+}

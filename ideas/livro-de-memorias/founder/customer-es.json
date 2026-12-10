@@ -1,0 +1,88 @@
+{
+ "business": "Libro de Memorias (un año de preguntas semanales a tu padre o abuelo, las historias llegan a la familia por correo y al final el libro en PDF; se paga solo después de que conteste 3 veces)",
+ "target": "Hijo o nieto adulto en España, de 30 a 55 años, que quiere guardar las historias de sus padres o abuelos y busca un regalo con significado",
+ "where": "España, compra online desde el móvil",
+ "age": [
+  30,
+  55
+ ],
+ "segments": [
+  {
+   "name": "Clase media que regala con significado",
+   "share": 0.45,
+   "income": [
+    22000,
+    45000
+   ]
+  },
+  {
+   "name": "Profesional de renta media-alta",
+   "share": 0.4,
+   "income": [
+    45000,
+    90000
+   ]
+  },
+  {
+   "name": "Renta alta, compra regalos sin mirar el precio",
+   "share": 0.15,
+   "income": [
+    90000,
+    200000
+   ]
+  }
+ ],
+ "behaviours": [
+  {
+   "name": "Regalador de fechas",
+   "share": 0.22,
+   "how": "Busca regalo con semanas de antelación para el Día de la Madre, el Día del Padre o Navidad."
+  },
+  {
+   "name": "Preocupado por el tiempo de sus padres",
+   "share": 0.18,
+   "how": "Tiene un padre o abuelo mayor o enfermo y siente urgencia por registrar sus historias."
+  },
+  {
+   "name": "Compra el libro impreso",
+   "share": 0.15,
+   "how": "Ya compró o recibió un libro de preguntas para su padre o abuelo y casi no se rellenó."
+  },
+  {
+   "name": "Lo resuelve con audios de WhatsApp",
+   "share": 0.15,
+   "how": "Pide a sus padres que le manden audios contando historias y los guarda en el móvil."
+  },
+  {
+   "name": "Comprador escéptico de suscripciones",
+   "share": 0.12,
+   "how": "Desconfía de pagar un año por adelantado por un servicio que puede cerrar."
+  },
+  {
+   "name": "Cazador de ofertas",
+   "share": 0.1,
+   "how": "Compara precios y espera al Black Friday o a un cupón."
+  },
+  {
+   "name": "Nostálgico que lee todo",
+   "share": 0.08,
+   "how": "Guarda fotos antiguas, hace álbumes de familia y lee las reseñas antes de comprar."
+  }
+ ],
+ "objections": [
+  "Mi padre o mi abuelo nunca va a contestar cada semana",
+  "49 euros es caro al lado de un libro de preguntas de 15 euros",
+  "Si el servicio cierra, pierdo las historias que contó",
+  "Mi abuelo no maneja bien el móvil ni sabe escribir",
+  "Prefiero grabar un audio o sentarme a charlar con él",
+  "No sé si contestará 3 veces antes de que yo pague, y qué pasa si no",
+  "No quiero que las historias de mi familia estén en una empresa que no conozco"
+ ],
+ "habits": [
+  "mandas audios de WhatsApp a tus padres cada semana",
+  "tienes una carpeta de fotos antiguas de la familia digitalizadas",
+  "has pensado en grabar una conversación con tu abuelo y nunca lo hiciste",
+  "compras el regalo del Día de la Madre online dos semanas antes",
+  "tienes un grupo de familia en WhatsApp con tíos y primos"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não quero as histórias da minha família numa empresa que eu não conheço, e pagar um ano adiantado por um serviço que pode fechar me deixa com o pé atrás. Ainda por cima o livro vem só em PDF e a impressão é por minha conta.",
+  "objection": "Se a empresa fechar daqui a seis meses, eu perco as histórias dos meus pais e o dinheiro do ano inteiro.",
+  "would_change_my_mind": "Poder baixar tudo a qualquer momento comprovadamente, ter uma empresa conhecida por trás e pagar por mês ou o livro impresso incluído.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

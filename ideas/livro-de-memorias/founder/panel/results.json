@@ -1,0 +1,226 @@
+{
+ "business": "Livro de Memórias (um ano de perguntas semanais ao pai ou avô, histórias à família por e-mail e o livro em PDF), com cobrança só depois de o contador responder 3 vezes",
+ "seed": 4101,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 21,
+ "passes": 29,
+ "buy_rate": 0.42,
+ "by_segment": [
+  [
+   "Profissional de renda média-alta",
+   20,
+   0.5
+  ],
+  [
+   "Renda alta, compra de presente sem olhar preço",
+   7,
+   0.42857142857142855
+  ],
+  [
+   "Classe média que dá presente com significado",
+   23,
+   0.34782608695652173
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Preocupado com o tempo dos pais",
+   9,
+   0.7777777777777778
+  ],
+  [
+   "Presenteador de data",
+   11,
+   0.5454545454545454
+  ],
+  [
+   "Nostálgico que lê tudo",
+   4,
+   0.5
+  ],
+  [
+   "Compra o livro impresso",
+   8,
+   0.375
+  ],
+  [
+   "Comprador cético de assinatura",
+   6,
+   0.3333333333333333
+  ],
+  [
+   "Resolve por áudio no WhatsApp",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "Caçador de oferta",
+   5,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$201,000 and up",
+   17,
+   0.5294117647058824
+  ],
+  [
+   "$97,000 to $201,000",
+   17,
+   0.4117647058823529
+  ],
+  [
+   "under $97,000",
+   16,
+   0.3125
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   9,
+   [
+    "Gostei da ideia e testaria as 3 perguntas grátis, mas pagar um ano inteiro adiantado por um serviço que pode fechar me incomoda. Meu pai manda áudio, não digita, e não sei se vai ficar respondendo toda semana.",
+    "Gosto da ideia e guardo foto de família, mas pagar um ano inteiro por algo que depende de meu pai responder toda semana me parece risco. Ele é teimoso com celular e eu conheço o fim: três respostas e para."
+   ],
+   [
+    "P001",
+    "P014"
+   ]
+  ],
+  [
+   "habit",
+   9,
+   [
+    "Já ganhei e já dei livro de perguntas pro meu pai e quase ninguém preencheu. R$ 219 por algo que depende dele responder toda semana, durante um ano, eu não pago.",
+    "Eu já resolvo isso no WhatsApp: peço pros meus pais mandarem áudio contando histórias e guardo no celular, de graça. Prefiro gravar um áudio ou sentar e conversar com eles do que pagar R$ 219 por perguntas por e-mail."
+   ],
+   [
+    "P003",
+    "P007"
+   ]
+  ],
+  [
+   "price",
+   5,
+   [
+    "Gosto da ideia, mas R$ 219 por um PDF que eu ainda tenho que pagar para imprimir é caro. Eu esperaria uma Black Friday ou um cupom, e provavelmente esqueceria até lá.",
+    "R$ 219 é muito mais que um livro de perguntas de R$ 50 e eu ainda ia ter que pagar a gráfica pra imprimir. A ideia é bonita e meu pai tá ficando velho, mas não é um gasto que eu faço pra Dia das Mães sem ter certeza de que ele vai responder."
+   ],
+   [
+    "P009",
+    "P011"
+   ]
+  ],
+  [
+   "need",
+   4,
+   [
+    "A ideia é bonita e o preço não me pesa, mas meu avô mal usa o celular e não digita. Eu ia comprar, ele não ia responder, e eu ficaria com mais uma coisa que quis fazer e não fiz.",
+    "Prefiro sentar com meu pai e gravar um áudio, é mais rápido e eu escuto a voz dele. Não vejo ele respondendo pergunta por e-mail toda semana durante um ano."
+   ],
+   [
+    "P004",
+    "P025"
+   ]
+  ],
+  [
+   "convenience",
+   2,
+   [
+    "Meu pai e meu avô resolvem tudo por áudio no WhatsApp, não digitam. Se ele tem que escrever ou ditar no teclado do celular, não vai responder nem a primeira pergunta e eu fico com um presente parado.",
+    "Gosto da ideia e o preço não me pesa, mas meu avô não digita nem mexe bem no celular. Já ganhei um livro de perguntas para ele e ficou em branco, então não vou pagar por mais uma coisa que ele não vai responder."
+   ],
+   [
+    "P018",
+    "P040"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "trust",
+   8,
+   [
+    "Só pago depois que meu pai responder a terceira pergunta, então o risco que mais me trava some. Para o que eu ganho, R$ 219 é pouco.",
+    "As três primeiras perguntas são grátis e só pago se ele responder a terceira, então o risco de pagar por um livro que ninguém preenche cai bastante. Se meu pai responder, o preço não pesa para mim."
+   ],
+   [
+    "P002",
+    "P005"
+   ]
+  ],
+  [
+   "values",
+   6,
+   [
+    "Sempre quis gravar meu avô e nunca fiz; aqui a pergunta chega sozinha toda semana e eu só pago depois que ele responder 3 vezes, então o risco é pequeno. Para o que ganho, R$ 219 é pouco por um livro de família.",
+    "Já guardo as fotos antigas da família e isso completa o álbum com a voz do meu pai. Como só pago depois da terceira resposta, o risco é pequeno e eu testo antes."
+   ],
+   [
+    "P006",
+    "P016"
+   ]
+  ],
+  [
+   "need",
+   4,
+   [
+    "Meu pai está com a saúde frágil e eu sinto que está acabando o tempo de registrar as histórias dele. R$ 219 não pesa para mim, e as 3 primeiras perguntas grátis me deixam testar sem risco.",
+    "Penso em gravar meu avô há anos e nunca fiz, e o tempo dele está acabando. R$ 219 não pesa nada para mim, e como as 3 primeiras perguntas são grátis eu testo sem risco."
+   ],
+   [
+    "P033",
+    "P035"
+   ]
+  ],
+  [
+   "timing",
+   3,
+   [
+    "Eu tenho pressa de registrar as histórias do meu pai e só pagar depois que ele responder a terceira pergunta tira o risco. Se ele não responder, não gasto nada.",
+    "Sinto que o tempo do meu pai está passando e quero as histórias dele registradas. As 3 primeiras perguntas são grátis, então testo sem risco e, se ele responder, pago."
+   ],
+   [
+    "P008",
+    "P041"
+   ]
+  ]
+ ],
+ "flip": [
+  "Poder responder por áudio, pagar mensal ou por trimestre em vez do ano todo, e uma garantia clara de que posso baixar tudo se o serviço fechar.",
+  "Ver gente parecida com meu pai (idoso, pouco jeito com celular) que chegou na semana 52, e pagar menos, tipo parcelado ou uns R$ 99, com o livro impresso incluso.",
+  "Poder responder por áudio de verdade (ele fala e eu ou alguém da família ouve e transcreve), ou eu mesmo responder junto com ele pelo meu celular na mesma conta.",
+  "Poder responder por áudio no WhatsApp, com transcrição automática, e o livro impresso incluído no preço.",
+  "Um cupom forte ou preço de lançamento perto de R$ 120, ou o livro impresso incluído no valor.",
+  "Preço perto de R$ 120 ou o livro impresso incluído, e ver as 3 primeiras perguntas funcionando com meu pai antes de pagar.",
+  "Se eles pudessem responder por áudio, com a voz guardada junto do texto, e eu pudesse baixar tudo, áudios incluídos, a qualquer hora.",
+  "Preço perto de R$ 120 ou a impressão do livro incluída no valor, para eu poder entregar um objeto de verdade no Dia dos Pais.",
+  "Poder pagar por mês ou por trimestre, ou ver exemplo de livro pronto e avaliações de gente que fez com pai idoso e chegou ao fim.",
+  "Reembolso proporcional durante o ano todo (não só até a semana 12), pagamento mensal ou trimestral, e garantia de que posso baixar tudo mesmo se o serviço fechar.",
+  "Garantia clara de que posso baixar tudo e apagar tudo quando quiser, mais algum nome conhecido ou depoimento de gente real, e a impressão do livro incluída ou com preço fechado.",
+  "Poder responder mandando áudio pelo WhatsApp, ou o link aceitar gravação de voz direto, sem ele precisar digitar nada.",
+  "Preço bem menor (na Black Friday ou com cupom), ou o livro impresso incluído, e a prova de que ele realmente responde antes de eu pagar.",
+  "Ver que a empresa tem história e gente identificável, e uma garantia escrita de que as respostas são exportadas para mim (texto e áudio) se o serviço encerrar. Pagar por mês, ou só depois de ver as primeiras histórias prontas, também ajudaria.",
+  "Aceitar áudio direto do WhatsApp (ele manda o áudio e vira a história) e eu poder baixar tudo, áudio incluído, a qualquer momento.",
+  "Poder responder por áudio gravado pelo WhatsApp, e ver um exemplo de livro pronto com a voz de outra família antes de pagar.",
+  "Uma versão em que eu mesmo gravo ou conto a conversa com ele, sem depender de ele responder sozinho toda semana, ou um preço bem menor em promoção.",
+  "Poder responder por áudio de verdade (gravar a voz dele e guardar), e ver um exemplo de um livro pronto antes de pagar.",
+  "Ele poder responder falando por ligação ou áudio, sem digitar nada, ou alguém da família ajudar a gravar; e a impressão do livro já vir incluída ou com preço claro.",
+  "Poder pagar só depois de ver que ele realmente respondeu várias semanas, ou um plano mais curto e mais barato, tipo 12 semanas, e a impressão incluída.",
+  "Ver que o cadastro dura meses de graça, ou que dá para pagar só pelas perguntas que ele de fato responder, sem o compromisso de um ano.",
+  "Poder responder por áudio do WhatsApp, que vira texto sozinho, e não ter que cobrar ninguém toda semana.",
+  "Garantia clara de que posso baixar tudo e apagar tudo quando quiser, uma empresa com nome conhecido ou indicação de alguém, e o livro impresso incluído.",
+  "Poder baixar tudo a qualquer momento comprovadamente, ter uma empresa conhecida por trás e pagar por mês ou o livro impresso incluído.",
+  "Um jeito de ele responder sem mexer no celular, por exemplo uma ligação em que ele só fala e alguém transcreve, ou eu mesma respondendo ao lado dele. A impressão do livro incluída também ajudaria.",
+  "Garantia clara de privacidade (as histórias são só nossas, nunca usadas para nada) e poder baixar tudo a qualquer hora, mais um nome e um rosto por trás da empresa ou indicação de alguém que eu conheço.",
+  "Um cupom ou Black Friday com desconto forte, o livro impresso incluído e a opção de ele responder por áudio.",
+  "Impressão do livro incluída, ou um preço em torno de R$ 120 a R$ 150.",
+  "Ver avaliações de gente parecida com meu caso, com o pai respondendo de verdade por meses, e poder pagar por mês ou por menos semanas."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 50
+}

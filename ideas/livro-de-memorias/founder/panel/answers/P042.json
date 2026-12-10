@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia é bonita e eu já quis gravar meu avô e nunca fiz, mas não quero as histórias da família numa empresa que eu não conheço. Eu até testaria as 3 perguntas grátis, mas não passo o cartão sem saber quem guarda isso e o que acontece com o material.",
+  "objection": "Quem é a empresa, onde ficam as histórias da minha família e o que acontece com elas se o serviço fechar? Fora que meu avô precisa responder toda semana por um ano, e eu não sei se ele vai.",
+  "would_change_my_mind": "Garantia clara de privacidade (as histórias são só nossas, nunca usadas para nada) e poder baixar tudo a qualquer hora, mais um nome e um rosto por trás da empresa ou indicação de alguém que eu conheço.",
+  "price_too_cheap": 49,
+  "price_cheap": 119,
+  "price_expensive": 249,
+  "price_too_expensive": 399
+}

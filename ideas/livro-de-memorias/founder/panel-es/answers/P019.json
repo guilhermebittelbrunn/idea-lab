@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me gusta la idea, pero pagar 49 euros por adelantado a un servicio que no conozco y que puede cerrar me frena. Y no sé si mi madre contestaría durante 52 semanas, que es lo que pagaría.",
+  "objection": "Si el servicio cierra o mi madre deja de contestar a las pocas semanas, me quedo con medio libro y sin dinero, porque la devolución solo vale hasta la semana 12.",
+  "would_change_my_mind": "Poder descargar todas las historias en cualquier momento y que me devolvieran lo no usado en cualquier semana, no solo hasta la 12. O pagar por trimestre en vez de todo el año.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 85
+}

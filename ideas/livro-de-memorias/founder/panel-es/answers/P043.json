@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya regalé un libro de preguntas a mi padre y casi no lo rellenó; no quiero pagar otra vez por algo que se queda a medias. Y no conozco la empresa para dejarle las historias de mi familia.",
+  "objection": "No quiero que las historias de mi familia estén en una empresa que no conozco, y mi padre no va a contestar cada semana durante un año.",
+  "would_change_my_mind": "Ver que es una empresa seria con opiniones de gente real, poder descargar todo en cualquier momento y que el libro llegue impreso sin sorpresas.",
+  "price_too_cheap": 15,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

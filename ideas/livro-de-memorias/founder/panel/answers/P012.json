@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já peço história pros meus pais por áudio no WhatsApp toda semana e guardo no celular, e funciona. Pedir pra eles digitarem ou ditarem num link é mais trabalho pra eles do que mandar um áudio.",
+  "objection": "Não tem áudio. A voz deles contando é o que eu quero guardar, e texto digitado não é isso. Além disso, se o serviço fechar, perco o que eles contaram.",
+  "would_change_my_mind": "Se eles pudessem responder por áudio, com a voz guardada junto do texto, e eu pudesse baixar tudo, áudios incluídos, a qualquer hora.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

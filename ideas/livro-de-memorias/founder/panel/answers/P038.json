@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já comprei livro de perguntas para meu pai e ficou em branco. Agora seria pagar R$ 219 e ainda deixar as histórias da família num serviço que eu não conheço, sem o livro impresso incluído.",
+  "objection": "Não quero as histórias de família numa empresa que eu não conheço. E se ela fechar, o que acontece com tudo? Além disso, meu pai ia responder só nas primeiras semanas e depois parar, como no livro de perguntas.",
+  "would_change_my_mind": "Garantia clara de que posso baixar tudo e apagar tudo quando quiser, uma empresa com nome conhecido ou indicação de alguém, e o livro impresso incluído.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

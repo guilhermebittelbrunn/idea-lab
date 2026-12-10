@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ya les mando audios a mis padres cada semana y los guardo en el móvil, así que esto me cuesta 49 euros por algo que casi hago gratis. Además la impresión no está incluida, o sea que luego pagaría más.",
+  "objection": "49 euros es caro al lado de un libro de preguntas de 15 euros, y encima el libro impreso no entra. Mis padres no van a contestar 52 semanas seguidas.",
+  "would_change_my_mind": "Un precio de unos 25 euros, o que incluyera el libro impreso.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu pai não vai responder toda semana, eu conheço ele. Nem pagando só depois da terceira pergunta eu me animo, porque o que eu levo é uma promessa de 52 semanas que depende dele.",
+  "objection": "Ele para de responder na semana 4 e eu fico com um livro pela metade e a sensação de ter jogado dinheiro fora. A devolução só vale até a semana 12 e é proporcional.",
+  "would_change_my_mind": "Uma versão em que eu mesmo gravo ou conto a conversa com ele, sem depender de ele responder sozinho toda semana, ou um preço bem menor em promoção.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 199,
+  "price_too_expensive": 299
+}

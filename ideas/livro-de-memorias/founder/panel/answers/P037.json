@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu pai não vai responder toda semana, nem por link. Eu já peço áudio pelo WhatsApp e ele fala fácil, mas digitar ou ditar no teclado é outra história. Pagar R$ 219 por um ano que ele provavelmente abandona na semana 5 não faz sentido pra mim.",
+  "objection": "Meu pai ou meu avô nunca vai responder toda semana, e eles não ligam pra e-mail nem pra link. Eu ia virar a cobradora das respostas, e o livro sairia pela metade.",
+  "would_change_my_mind": "Poder responder por áudio do WhatsApp, que vira texto sozinho, e não ter que cobrar ninguém toda semana.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 190,
+  "price_too_expensive": 320
+}

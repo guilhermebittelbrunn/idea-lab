@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Gostei da ideia e testaria as 3 perguntas grátis, mas pagar um ano inteiro adiantado por um serviço que pode fechar me incomoda. Meu pai manda áudio, não digita, e não sei se vai ficar respondendo toda semana.",
+  "objection": "Como vou saber que meu pai responde 3 vezes antes de pagar, e se não responder? E se o serviço fechar no meio do ano, o que acontece com as histórias que já foram escritas?",
+  "would_change_my_mind": "Poder responder por áudio, pagar mensal ou por trimestre em vez do ano todo, e uma garantia clara de que posso baixar tudo se o serviço fechar.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

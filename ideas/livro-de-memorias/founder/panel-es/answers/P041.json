@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pagar 49 euros por adelantado a un servicio que no conozco y que puede cerrar no me convence. Prefiero grabar un audio con mi padre o sentarme a charlar con él, que es gratis.",
+  "objection": "Si la empresa cierra al cabo de unos meses, pierdo el dinero y las historias de mi padre se quedan en un sitio que ya no existe. Además, no me fío de que él conteste cada semana.",
+  "would_change_my_mind": "Poder pagar mes a mes y cancelar cuando quiera, o una garantía clara de que puedo descargar todo el contenido si el servicio cierra.",
+  "price_too_cheap": 12,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}

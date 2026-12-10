@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "49 euros es caro cuando un libro de preguntas de 15 euros ya me sirve, y encima la impresión no está incluida. Ya les mando audios a mis padres cada semana, así que no siento que me falte algo urgente.",
+  "objection": "Pago 49 euros y luego aún tengo que pagar la imprenta, y no sé si mis padres van a contestar cada semana. Prefiero esperar a una oferta antes que arriesgarme.",
+  "would_change_my_mind": "Un precio de unos 25-30 euros, o un cupón o descuento de Black Friday, o que la impresión viniera incluida.",
+  "price_too_cheap": 8,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

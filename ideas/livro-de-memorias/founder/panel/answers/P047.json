@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "As 3 primeiras perguntas são grátis e só pago se meu pai responder a terceira, então o risco de ele largar na terceira semana some. Pelo preço de um presente de Dia dos Pais, o livro fica com a gente para sempre.",
+  "objection": "E se ele responder umas 5 semanas, perder o ritmo e eu já tiver pago o ano inteiro? Depois da semana 12 não devolvem nada.",
+  "would_change_my_mind": "Devolução proporcional valendo o ano todo, não só até a semana 12, ou poder pausar as semanas sem perder o ano.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 280,
+  "price_too_expensive": 450
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já resolvo isso no WhatsApp: peço pros meus pais mandarem áudio contando histórias e guardo no celular, de graça. Prefiro gravar um áudio ou sentar e conversar com eles do que pagar R$ 219 por perguntas por e-mail.",
+  "objection": "Meu pai não vai ficar digitando resposta toda semana durante um ano, e o livro final sai em PDF, sem impressão. Pago R$ 219 e posso ficar com uma pasta de textos que ninguém terminou.",
+  "would_change_my_mind": "Poder responder por áudio no WhatsApp, com transcrição automática, e o livro impresso incluído no preço.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 199,
+  "price_too_expensive": 350
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "49 euros es mucho al lado de un libro de preguntas de 15 euros que le doy en mano y ya está. Y encima la impresión no está incluida, así que el regalo real sale más caro.",
+  "objection": "Mi madre tendría que contestar cada semana durante un año y yo no sé si lo hará; pago 49 euros por algo que depende de que otra persona mantenga el ritmo, y luego tengo que imprimirlo aparte.",
+  "would_change_my_mind": "Ver un libro de muestra real ya hecho y que el precio incluyera una impresión en tapa dura, o que costara en torno a 29 euros.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 40,
+  "price_too_expensive": 60
+}

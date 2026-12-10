@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A ideia é bonita, mas meu pai não vai responder toda semana, eu o conheço. Pagar R$ 219 por uma coisa que pode morrer na quarta pergunta não me convence.",
+  "objection": "Meu pai ou meu avô nunca vai responder toda semana. Eu ia virar cobradora de resposta, e o livro ficaria pela metade.",
+  "would_change_my_mind": "Ver que o cadastro dura meses de graça, ou que dá para pagar só pelas perguntas que ele de fato responder, sem o compromisso de um ano.",
+  "price_too_cheap": 60,
+  "price_cheap": 119,
+  "price_expensive": 219,
+  "price_too_expensive": 349
+}

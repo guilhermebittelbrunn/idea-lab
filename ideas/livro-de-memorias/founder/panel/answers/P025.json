@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Prefiro sentar com meu pai e gravar um áudio, é mais rápido e eu escuto a voz dele. Não vejo ele respondendo pergunta por e-mail toda semana durante um ano.",
+  "objection": "Meu pai não vai ficar digitando resposta toda semana por 52 semanas. Vai parar na quarta pergunta e eu fico com um livro pela metade.",
+  "would_change_my_mind": "Poder responder por áudio gravado pelo WhatsApp, e ver um exemplo de livro pronto com a voz de outra família antes de pagar.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 350,
+  "price_too_expensive": 700
+}

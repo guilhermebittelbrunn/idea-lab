@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Só pago depois que meu pai responder a terceira pergunta, então já sei que ele entra no jogo. Com o livro de perguntas que ganhei, ele nunca preencheu, e aqui ele responde pelo celular, sem caderno.",
+  "objection": "Meu pai pode responder três vezes por educação e depois sumir. E se o serviço fechar, perco as histórias que ele contou.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

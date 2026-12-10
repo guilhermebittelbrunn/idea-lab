@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Mi abuelo no sabe manejar bien el móvil ni escribir, así que no se lo imagino contestando una pregunta cada semana durante un año. Me suena bonito, pero acabaría siendo yo el que le dicta, y para eso ya le pregunto en persona y lo apunto.",
+  "objection": "Que mi abuelo no lo va a usar. Si dejan de contestar a las pocas semanas, me quedo con un libro a medias y 49 euros gastados, y además la imprenta la pago aparte.",
+  "would_change_my_mind": "Poder ver un ejemplo real de un libro terminado y que fuera yo, no él, quien pudiera contestar con él al lado o con una llamada o audio sin escribir nada.",
+  "price_too_cheap": 15,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 80
+}

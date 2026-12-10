@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Probaría las tres preguntas gratis, pero pagar 49 euros por un PDF que luego tengo que imprimir yo me parece caro al lado de un libro de preguntas de 15 euros que mi madre rellena a mano. Y no sé si mi madre contestaría 52 semanas seguidas.",
+  "objection": "Pago 49 euros de golpe y si mi madre se cansa en la semana 15 ya no hay devolución, y encima la impresión no está incluida.",
+  "would_change_my_mind": "Que el libro impreso viniera incluido por unos 49 euros, o que la devolución cubriera todo el año si deja de contestar.",
+  "price_too_cheap": 10,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

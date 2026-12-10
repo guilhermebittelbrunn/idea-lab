@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Prefiero grabar un audio o sentarme a charlar con mi padre; es más cercano que mandarle preguntas por enlace. Y me cuesta imaginarlo contestando 52 semanas seguidas desde el móvil.",
+  "objection": "Pago 49 euros y que se quede en la semana 4 porque mi padre se cansa de contestar por escrito, y encima la impresión no está incluida, así que tengo que pagar más para tener un libro de verdad.",
+  "would_change_my_mind": "Poder probar con mi padre varias semanas gratis y ver que contesta de verdad, o que el libro impreso viniera incluido.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

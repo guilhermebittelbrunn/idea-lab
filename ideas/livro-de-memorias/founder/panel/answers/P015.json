@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Até testaria as 3 perguntas grátis, mas pagar um ano adiantado por um serviço que pode fechar não é a minha. R$ 219 por um PDF que eu ainda teria que imprimir, e que depende de meu pai responder toda semana, me parece caro perto de um livro de perguntas de R$ 50.",
+  "objection": "Pago um ano inteiro adiantado e, se a empresa sumir ou meu pai parar de responder depois da semana 12, perco o dinheiro e as histórias dele ficam presas num serviço que eu não controlo.",
+  "would_change_my_mind": "Reembolso proporcional durante o ano todo (não só até a semana 12), pagamento mensal ou trimestral, e garantia de que posso baixar tudo mesmo se o serviço fechar.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 220,
+  "price_too_expensive": 380
+}

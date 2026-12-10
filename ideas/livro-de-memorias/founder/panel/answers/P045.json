@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu gosto da ideia e já pensei em gravar meu avô, mas R$ 219 por um PDF que ainda preciso imprimir por minha conta é caro perto de um livro de perguntas de R$ 50. Eu iria testar as 3 grátis, mas não acredito que viraria compra.",
+  "objection": "Meu avô vai responder toda semana por um ano? Se ele parar na semana 15, já paguei e fiquei com meia dúzia de histórias e um PDF que nem está impresso.",
+  "would_change_my_mind": "Impressão do livro incluída, ou um preço em torno de R$ 120 a R$ 150.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 300
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia é bonita, mas são histórias da minha mãe e do meu pai numa empresa que eu nunca ouvi falar. E eu teria que pagar R$ 219 por algo que só vira livro daqui a um ano, e ainda sem impressão.",
+  "objection": "Não quero que as histórias de família fiquem numa empresa que eu não conheço. E se ela fechar, o que acontece com tudo o que meu pai contou? E ele vai ter paciência de responder toda semana por um ano?",
+  "would_change_my_mind": "Garantia clara de que posso baixar tudo e apagar tudo quando quiser, mais algum nome conhecido ou depoimento de gente real, e a impressão do livro incluída ou com preço fechado.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

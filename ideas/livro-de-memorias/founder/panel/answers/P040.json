@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Gosto da ideia e o preço não me pesa, mas meu avô não digita nem mexe bem no celular. Já ganhei um livro de perguntas para ele e ficou em branco, então não vou pagar por mais uma coisa que ele não vai responder.",
+  "objection": "Ele precisa digitar ou ditar no celular, e isso ele não faz. Se não responde, eu fico com mais um presente parado e ainda tenho que imprimir o PDF por minha conta.",
+  "would_change_my_mind": "Um jeito de ele responder sem mexer no celular, por exemplo uma ligação em que ele só fala e alguém transcreve, ou eu mesma respondendo ao lado dele. A impressão do livro incluída também ajudaria.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 450,
+  "price_too_expensive": 900
+}

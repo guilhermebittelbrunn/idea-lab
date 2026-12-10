@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O preço não me pesa, mas já vi serviço fechar e levar tudo junto. Meu pai ia ficar um ano contando coisa para um site que eu não sei se existe daqui a seis meses, e eu aprendi a não pagar um ano adiantado assim.",
+  "objection": "Se o serviço fechar, perco as histórias que ele contou. Dizer que posso baixar o PDF a qualquer momento não me convence sem saber quem está por trás e há quanto tempo existe. Também duvido que meu pai, que prefere mandar áudio, vá digitar toda semana.",
+  "would_change_my_mind": "Ver que a empresa tem história e gente identificável, e uma garantia escrita de que as respostas são exportadas para mim (texto e áudio) se o serviço encerrar. Pagar por mês, ou só depois de ver as primeiras histórias prontas, também ajudaria.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 700
+}

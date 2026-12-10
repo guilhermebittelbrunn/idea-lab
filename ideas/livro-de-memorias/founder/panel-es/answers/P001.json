@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me gusta la idea, pero 49 euros por un año de algo que depende de que mi padre conteste cada semana es mucho riesgo. Y no me convence pagar a un servicio que puede cerrar y dejarme sin nada.",
+  "objection": "No sé si contestará 3 veces antes de que yo pague, y qué pasa si no. Y aunque pague, que se canse en la semana 15 y yo ya haya perdido el dinero.",
+  "would_change_my_mind": "Poder pagar por meses o con devolución completa en cualquier momento, y ver un ejemplo real de libro terminado.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

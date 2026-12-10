@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me gusta la idea, pero no pago un año entero por adelantado a un servicio que no conozco y que puede cerrar. Y dudo de que mi madre conteste todas las semanas, así que probablemente pagaría por algo que se queda a medias.",
+  "objection": "Si el servicio cierra, pierdo las historias que contó. Que pueda descargar el PDF ayuda, pero tendría que acordarme de hacerlo cada poco, y pago 49 euros antes de saber si ella aguanta más de un mes.",
+  "would_change_my_mind": "Poder pagar mes a mes o por tramos, o que me garanticen que puedo descargar todas las historias en texto y que tienen una trayectoria demostrable.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Ya guardo fotos y mando audios a mis padres cada semana; esto convierte sus historias en un libro, y 49 euros para un regalo así no me pesa. Las 3 preguntas gratis me dejan probar con mi padre antes de pagar.",
+  "objection": "Si el servicio cierra, pierdo las historias que contó. Necesito poder descargar todo y no depender de ustedes.",
+  "would_change_my_mind": "Una garantía clara de que puedo descargar las historias y el PDF siempre, aunque el servicio desaparezca.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 80,
+  "price_too_expensive": 150
+}

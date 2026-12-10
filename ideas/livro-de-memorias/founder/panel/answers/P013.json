@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu testaria as 3 perguntas grátis, mas pagar R$ 219 por um PDF que eu ainda tenho que imprimir à parte me parece caro perto de um livro de perguntas de R$ 50. Meu avô precisaria responder 3 vezes seguidas antes de eu pagar qualquer coisa, e em um mês isso dificilmente acontece.",
+  "objection": "Meu avô não é de celular nem de digitar. Se ele parar de responder na semana 13, eu já paguei o ano inteiro e fico com um presente pela metade, sem a impressão incluída.",
+  "would_change_my_mind": "Preço perto de R$ 120 ou a impressão do livro incluída no valor, para eu poder entregar um objeto de verdade no Dia dos Pais.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 170,
+  "price_too_expensive": 260
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me gusta la idea para regalar, pero depende de que mi padre conteste durante un año, y no me fío de que lo haga. Pagaría 49 euros por algo que quizá se quede en tres respuestas.",
+  "objection": "No sé si contestará 3 veces antes de que yo pague, y qué pasa si no. Y si deja de contestar después de la semana 12, ya no hay devolución y me quedo con un libro a medias.",
+  "would_change_my_mind": "Ver un libro de ejemplo ya terminado, y que la devolución cubriera todo el año si deja de contestar, o que pudiera regalarlo con una prueba más larga antes de pagar.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 90
+}

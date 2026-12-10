@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Meu pai e meu avô resolvem tudo por áudio no WhatsApp, não digitam. Se ele tem que escrever ou ditar no teclado do celular, não vai responder nem a primeira pergunta e eu fico com um presente parado.",
+  "objection": "Meu avô não mexe bem no celular nem sabe digitar. Se ele não consegue responder sozinho, ou eu tenho que sentar do lado toda semana, o livro não sai.",
+  "would_change_my_mind": "Poder responder mandando áudio pelo WhatsApp, ou o link aceitar gravação de voz direto, sem ele precisar digitar nada.",
+  "price_too_cheap": 40,
+  "price_cheap": 99,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No quiero que las historias de mi familia estén en una empresa que no conozco. Ya les mando audios a mis padres cada semana y me sale gratis; por 49 euros y sin impresión, prefiero esperar a ver si hay oferta o alternativa.",
+  "objection": "No sé quién es esta empresa ni qué hace con las historias de mis padres, y encima el libro impreso no está incluido.",
+  "would_change_my_mind": "Una marca conocida o reseñas reales, garantía clara de que los datos son privados y borrables, y un cupón o descuento tipo Black Friday.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 40,
+  "price_too_expensive": 65
+}

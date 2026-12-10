@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Só pago depois que meu pai responder a terceira pergunta, então o risco que mais me trava some. Para o que eu ganho, R$ 219 é pouco.",
+  "objection": "Ano inteiro pago adiantado por uma empresa que pode fechar. E se meu pai responder duas vezes e largar? A devolução só vale até a semana 12 e eu teria que correr atrás.",
+  "would_change_my_mind": "Ver quem está por trás e uma garantia clara de que eu consigo baixar tudo o que já foi respondido se o serviço fechar.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

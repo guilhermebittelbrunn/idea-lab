@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Probaría las 3 preguntas gratis, pero pagar 49 euros y encima tener que imprimir el libro aparte me parece mucho para algo que depende de que mis padres sigan contestando. Yo espero a un cupón o al Black Friday.",
+  "objection": "Que mis padres contesten dos o tres semanas y luego se cansen, y yo haya pagado 49 euros por un PDF a medias, más lo que cueste imprimirlo.",
+  "would_change_my_mind": "Un descuento claro (cupón o Black Friday) que lo dejara en torno a 25-30 euros, o ver un libro de ejemplo ya terminado.",
+  "price_too_cheap": 9,
+  "price_cheap": 22,
+  "price_expensive": 39,
+  "price_too_expensive": 60
+}
