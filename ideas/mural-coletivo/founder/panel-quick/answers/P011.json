@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu faço isso umas duas vezes por ano, em cima da hora, e o WhatsApp já resolve de graça. Pagar R$ 19 para o que um grupo e um documento compartilhado já fazem não me convence.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um. O lembrete ajuda, mas quem cobra continuo sendo eu, e eu só lembro no dia.",
+  "would_change_my_mind": "Se a empresa pagasse e o link já viesse pronto para eu só colar no Teams, sem eu precisar cobrar ninguém.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}

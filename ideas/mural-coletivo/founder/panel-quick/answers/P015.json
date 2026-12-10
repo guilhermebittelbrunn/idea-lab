@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoje junto os recados num grupo de WhatsApp ou numa planilha e funciona mais ou menos. Pagar R$ 19 não resolve o problema real, que é o pessoal não escrever.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um. O lembrete ajuda, mas no fim eu que corro atrás de todo mundo do mesmo jeito.",
+  "would_change_my_mind": "Ver que o mural se alimenta sozinho, que o RH não precisa cobrar ninguém e que a planilha de datas cria e convida o time sem eu mexer.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 29,
+  "price_too_expensive": 59
+}

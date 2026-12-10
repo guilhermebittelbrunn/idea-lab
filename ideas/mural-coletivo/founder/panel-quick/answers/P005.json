@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu só lembro quando o colega já está de saída e resolvo tudo no grupo do WhatsApp no mesmo dia. Pedir recado no grupo e juntar num documento é de graça e já funciona, então não troco por um link novo.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um, e aí o link não resolve nada. Se eu já vou ter que cobrar no WhatsApp, o link só vira mais um passo.",
+  "would_change_my_mind": "Se o link fosse fácil de mandar no grupo e o lembrete automático cobrasse as pessoas no meu lugar, mesmo em cima da hora, eu pagaria os R$ 19.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 50
+}

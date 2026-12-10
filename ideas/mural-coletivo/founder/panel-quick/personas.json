@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Talia",
+  "age": 49,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 78000,
+  "behaviour": "Contra gasto novo",
+  "behaviour_how": "Qualquer ferramenta nova precisa de aprovação do financeiro e de motivo claro.",
+  "objection": "Faço no Canva ou no Padlet sem pagar",
+  "habit": "você trabalha três dias por semana em casa e vê o time pelo Teams"
+ },
+ {
+  "id": "P002",
+  "name": "Sofia",
+  "age": 31,
+  "segment": "Analista ou assistente de RH e gente e cultura",
+  "income": 95000,
+  "behaviour": "Calendário do RH",
+  "behaviour_how": "Mantém uma planilha de aniversários e manda um parabéns genérico por e-mail.",
+  "objection": "Um recado ofensivo ou foto errada pode sair em público",
+  "habit": "alguém sai da empresa todo mês ou dois"
+ },
+ {
+  "id": "P003",
+  "name": "Ana",
+  "age": 35,
+  "segment": "Gerente de RH, líder ou dono de empresa pequena",
+  "income": 153000,
+  "behaviour": "Cético de privacidade",
+  "behaviour_how": "Desconfia de subir lista de funcionários em ferramenta nova.",
+  "objection": "R$ 19 por um mural que dura um dia não vale",
+  "habit": "o RH manda um e-mail de parabéns genérico nos aniversários"
+ },
+ {
+  "id": "P004",
+  "name": "Dana",
+  "age": 27,
+  "segment": "Gerente de RH, líder ou dono de empresa pequena",
+  "income": 145000,
+  "behaviour": "Contra gasto novo",
+  "behaviour_how": "Qualquer ferramenta nova precisa de aprovação do financeiro e de motivo claro.",
+  "objection": "Faço no Canva ou no Padlet sem pagar",
+  "habit": "o RH manda um e-mail de parabéns genérico nos aniversários"
+ },
+ {
+  "id": "P005",
+  "name": "Yara",
+  "age": 43,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 97000,
+  "behaviour": "Organizador de última hora",
+  "behaviour_how": "Só lembra quando o colega já está de saída e junta tudo no WhatsApp no mesmo dia.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um",
+  "habit": "há um grupo de WhatsApp do time para tudo"
+ },
+ {
+  "id": "P006",
+  "name": "Ines",
+  "age": 48,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 93000,
+  "behaviour": "Calendário do RH",
+  "behaviour_how": "Mantém uma planilha de aniversários e manda um parabéns genérico por e-mail.",
+  "objection": "Um recado ofensivo ou foto errada pode sair em público",
+  "habit": "você trabalha três dias por semana em casa e vê o time pelo Teams"
+ },
+ {
+  "id": "P007",
+  "name": "Eli",
+  "age": 50,
+  "segment": "Analista ou assistente de RH e gente e cultura",
+  "income": 114000,
+  "behaviour": "Organizador de última hora",
+  "behaviour_how": "Só lembra quando o colega já está de saída e junta tudo no WhatsApp no mesmo dia.",
+  "objection": "Faço no Canva ou no Padlet sem pagar",
+  "habit": "o orçamento de ferramentas passa pelo financeiro"
+ },
+ {
+  "id": "P008",
+  "name": "Aria",
+  "age": 43,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 50000,
+  "behaviour": "Cultura primeiro",
+  "behaviour_how": "Valoriza reconhecimento e faz questão de que ninguém fique sem nada.",
+  "objection": "Meu sistema de RH já tem aniversariantes do mês",
+  "habit": "você trabalha três dias por semana em casa e vê o time pelo Teams"
+ },
+ {
+  "id": "P009",
+  "name": "June",
+  "age": 43,
+  "segment": "Gerente de RH, líder ou dono de empresa pequena",
+  "income": 165000,
+  "behaviour": "Fazedor de Canva",
+  "behaviour_how": "Monta o cartão ou o vídeo à mão e cobra cada colega por mensagem.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um",
+  "habit": "alguém sai da empresa todo mês ou dois"
+ },
+ {
+  "id": "P010",
+  "name": "Nadia",
+  "age": 28,
+  "segment": "Gerente de RH, líder ou dono de empresa pequena",
+  "income": 187000,
+  "behaviour": "Cético de privacidade",
+  "behaviour_how": "Desconfia de subir lista de funcionários em ferramenta nova.",
+  "objection": "Faço no Canva ou no Padlet sem pagar",
+  "habit": "o RH manda um e-mail de parabéns genérico nos aniversários"
+ },
+ {
+  "id": "P011",
+  "name": "Beatriz",
+  "age": 34,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 57000,
+  "behaviour": "Organizador de última hora",
+  "behaviour_how": "Só lembra quando o colega já está de saída e junta tudo no WhatsApp no mesmo dia.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um",
+  "habit": "você trabalha três dias por semana em casa e vê o time pelo Teams"
+ },
+ {
+  "id": "P012",
+  "name": "Finn",
+  "age": 49,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 64000,
+  "behaviour": "Contra gasto novo",
+  "behaviour_how": "Qualquer ferramenta nova precisa de aprovação do financeiro e de motivo claro.",
+  "objection": "Um recado ofensivo ou foto errada pode sair em público",
+  "habit": "alguém sai da empresa todo mês ou dois"
+ },
+ {
+  "id": "P013",
+  "name": "Cole",
+  "age": 30,
+  "segment": "Analista ou assistente de RH e gente e cultura",
+  "income": 93000,
+  "behaviour": "Organizador de última hora",
+  "behaviour_how": "Só lembra quando o colega já está de saída e junta tudo no WhatsApp no mesmo dia.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um",
+  "habit": "o RH manda um e-mail de parabéns genérico nos aniversários"
+ },
+ {
+  "id": "P014",
+  "name": "Emma",
+  "age": 32,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 71000,
+  "behaviour": "Cultura primeiro",
+  "behaviour_how": "Valoriza reconhecimento e faz questão de que ninguém fique sem nada.",
+  "objection": "Um recado ofensivo ou foto errada pode sair em público",
+  "habit": "o RH manda um e-mail de parabéns genérico nos aniversários"
+ },
+ {
+  "id": "P015",
+  "name": "Andre",
+  "age": 42,
+  "segment": "Analista ou assistente de RH e gente e cultura",
+  "income": 115000,
+  "behaviour": "Desistente",
+  "behaviour_how": "Acha trabalhoso, não organiza e deixa passar em branco.",
+  "objection": "Os colegas não vão escrever sem eu cobrar um por um",
+  "habit": "alguém sai da empresa todo mês ou dois"
+ },
+ {
+  "id": "P016",
+  "name": "Mei",
+  "age": 41,
+  "segment": "Analista ou assistente de RH e gente e cultura",
+  "income": 79000,
+  "behaviour": "Fazedor de Canva",
+  "behaviour_how": "Monta o cartão ou o vídeo à mão e cobra cada colega por mensagem.",
+  "objection": "Um recado ofensivo ou foto errada pode sair em público",
+  "habit": "alguém sai da empresa todo mês ou dois"
+ },
+ {
+  "id": "P017",
+  "name": "Rohan",
+  "age": 26,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 103000,
+  "behaviour": "Desistente",
+  "behaviour_how": "Acha trabalhoso, não organiza e deixa passar em branco.",
+  "objection": "Não vou subir nome, e-mail e aniversário dos funcionários numa ferramenta nova (LGPD)",
+  "habit": "o orçamento de ferramentas passa pelo financeiro"
+ },
+ {
+  "id": "P018",
+  "name": "Adrian",
+  "age": 36,
+  "segment": "Analista ou assistente de RH e gente e cultura",
+  "income": 110000,
+  "behaviour": "Desistente",
+  "behaviour_how": "Acha trabalhoso, não organiza e deixa passar em branco.",
+  "objection": "Meu sistema de RH já tem aniversariantes do mês",
+  "habit": "você trabalha três dias por semana em casa e vê o time pelo Teams"
+ },
+ {
+  "id": "P019",
+  "name": "Ethan",
+  "age": 30,
+  "segment": "Colega organizador (analista, coordenador)",
+  "income": 97000,
+  "behaviour": "Calendário do RH",
+  "behaviour_how": "Mantém uma planilha de aniversários e manda um parabéns genérico por e-mail.",
+  "objection": "Um recado ofensivo ou foto errada pode sair em público",
+  "habit": "o RH manda um e-mail de parabéns genérico nos aniversários"
+ },
+ {
+  "id": "P020",
+  "name": "Sienna",
+  "age": 31,
+  "segment": "Gerente de RH, líder ou dono de empresa pequena",
+  "income": 146000,
+  "behaviour": "Fazedor de Canva",
+  "behaviour_how": "Monta o cartão ou o vídeo à mão e cobra cada colega por mensagem.",
+  "objection": "R$ 19 por um mural que dura um dia não vale",
+  "habit": "alguém sai da empresa todo mês ou dois"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoje eu resolvo com a planilha de aniversários e um e-mail ou um cartão no Teams, e para saída de gente ninguém cobra mais que isso. R$ 590 por ano para automatizar algo que me toma dez minutos por mês é difícil de justificar para o meu orçamento de RH.",
+  "objection": "Um recado ofensivo ou foto errada pode sair em público, e quem responde sou eu. Só consigo apagar recado antes do envio se eu ficar lendo tudo, o que dá trabalho.",
+  "would_change_my_mind": "Ver funcionando em um mural real, com moderação fácil e aprovação de recado e foto antes do envio, e um teste do plano de equipe sem pagar o ano inteiro.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 60
+}

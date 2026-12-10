@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Hoje eu monto o cartão no Canva e cobro um por um no WhatsApp, é o que mais me cansa. Sem conta para o pessoal e a surpresa chegando toda de uma vez no dia certo, R$ 19 por despedida eu pago sem pensar.",
+  "objection": "O pessoal não escreve sem eu cobrar um por um. Se o lembrete automático não resolver isso, eu continuo cobrando no grupo e só troquei o Canva por outra ferramenta.",
+  "would_change_my_mind": "Ver que o lembrete funciona de verdade, por exemplo mandando direto para quem não escreveu, e não só avisando a mim. Para o plano de equipe de R$ 590, eu precisaria testar antes em uma ou duas ocasiões pagas.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 70
+}

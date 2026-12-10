@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu junto tudo no WhatsApp no mesmo dia e faço um Canva ou Padlet de graça. Um mural pago por despedida não é coisa que eu lembre de comprar na hora.",
+  "objection": "Se o Padlet e o Canva já resolvem sem pagar, por que eu ia pagar R$ 19 por cada ocasião? E o plano de equipe de R$ 590 ainda teria que passar pelo financeiro.",
+  "would_change_my_mind": "Ver o plano de equipe resolvendo de verdade o aniversário e a admissão de todo mundo sem eu lembrar, com o RH testando antes de pagar o ano, ou uma aprovação rápida do financeiro.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

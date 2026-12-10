@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Quando alguem do time sai, eu acabo juntando os recados por e-mail e no Teams, e isso e chato. R$ 19 uma vez, sem conta, com tudo chegando de uma vez no dia marcado, resolve e nao pesa no bolso.",
+  "objection": "Um recado ofensivo ou uma foto errada pode sair em publico. Eu preciso mesmo conseguir apagar qualquer coisa antes do envio, e o time precisa confiar no link.",
+  "would_change_my_mind": "Se eu nao pudesse revisar e apagar tudo antes de enviar, eu nao usaria. Ver um exemplo de mural pronto tambem ajudaria.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 70
+}

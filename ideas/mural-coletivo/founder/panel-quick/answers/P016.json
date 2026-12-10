@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Todo mês alguém sai e eu perco horas montando o cartão no Canva e cobrando recado por mensagem. R$ 19 por ocasião é menos que o meu tempo, e o lembrete de quem não escreveu já resolve metade do trabalho. Começaria no grátis para testar e pagaria quando precisasse de foto e PDF.",
+  "objection": "Recado ofensivo ou foto errada. Gosto de poder apagar antes, mas se eu esquecer de revisar, a pessoa recebe tudo de uma vez e não tem volta. Também não sei se o pessoal do time vai abrir o link sem eu ficar cobrando.",
+  "would_change_my_mind": "Ver um exemplo real do e-mail e da página final, e saber que o recado só vai depois que eu aprovo.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 70
+}

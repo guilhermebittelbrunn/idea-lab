@@ -1,0 +1,176 @@
+{
+ "business": "Mural Coletivo (nome de trabalho): recados de várias pessoas para uma só, entregues numa data marcada",
+ "seed": 786024,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 5,
+ "passes": 15,
+ "buy_rate": 0.25,
+ "by_segment": [
+  [
+   "Colega organizador (analista, coordenador)",
+   9,
+   0.3333333333333333
+  ],
+  [
+   "Gerente de RH, líder ou dono de empresa pequena",
+   5,
+   0.2
+  ],
+  [
+   "Analista ou assistente de RH e gente e cultura",
+   6,
+   0.16666666666666666
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Cultura primeiro",
+   2,
+   1.0
+  ],
+  [
+   "Fazedor de Canva",
+   3,
+   0.6666666666666666
+  ],
+  [
+   "Calendário do RH",
+   3,
+   0.3333333333333333
+  ],
+  [
+   "Contra gasto novo",
+   3,
+   0.0
+  ],
+  [
+   "Cético de privacidade",
+   2,
+   0.0
+  ],
+  [
+   "Organizador de última hora",
+   4,
+   0.0
+  ],
+  [
+   "Desistente",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $93,000",
+   6,
+   0.5
+  ],
+  [
+   "$93,000 to $114,000",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "$114,000 and up",
+   7,
+   0.14285714285714285
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   7,
+   [
+    "Eu já faço isso no Padlet ou num Canva compartilhado e não pago nada. A parte do lembrete e da entrega marcada é boa, mas não o bastante para eu pedir verba ao financeiro por causa de R$ 19.",
+    "Hoje eu resolvo com a planilha de aniversários e um e-mail ou um cartão no Teams, e para saída de gente ninguém cobra mais que isso. R$ 590 por ano para automatizar algo que me toma dez minutos por mês é difícil de justificar para o meu orçamento de RH."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "trust",
+   4,
+   [
+    "Não vou subir planilha com nome, e-mail e datas dos meus funcionários numa ferramenta que não conheço, e R$ 590 por ano por algo que resolve um recado de aniversário me parece caro. O mural grátis eu até testaria, mas não pagaria.",
+    "Não subo planilha com nome, e-mail e data de admissão do pessoal numa ferramenta que eu nunca ouvi falar. Pra recado de aniversário eu faço no Canva ou no Padlet sem pagar, então o plano de equipe não me convence."
+   ],
+   [
+    "P003",
+    "P010"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Eu faço isso umas duas vezes por ano, em cima da hora, e o WhatsApp já resolve de graça. Pagar R$ 19 para o que um grupo e um documento compartilhado já fazem não me convence.",
+    "Eu já junto tudo no grupo do WhatsApp no dia, e o grátis até 10 recados já cobriria quase todo mural que eu faço. Não vejo motivo para pagar R$ 19 só por foto e PDF."
+   ],
+   [
+    "P011",
+    "P013"
+   ]
+  ],
+  [
+   "price",
+   2,
+   [
+    "Eu usaria o grátis de 10 recados e pronto, a maioria das despedidas aqui nem passa disso. Pagar R$ 19 por ocasião, todo mês ou dois, vira gasto novo que eu teria que justificar pro financeiro.",
+    "Aqui sai gente a cada um ou dois meses, então eu usaria o grátis de 10 recados e seguiria com o Canva para o resto. R$ 19 por um mural que dura um dia não me convence, e R$ 590 por ano custa mais que as 6 a 12 ocasiões que eu pagaria uma a uma."
+   ],
+   [
+    "P012",
+    "P020"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   3,
+   [
+    "Quando alguem do time sai, eu acabo juntando os recados por e-mail e no Teams, e isso e chato. R$ 19 uma vez, sem conta, com tudo chegando de uma vez no dia marcado, resolve e nao pesa no bolso.",
+    "Eu sempre acabo juntando os recados de despedida no Teams e no e-mail, e é uma bagunça. Chegar tudo de uma vez, com foto, num PDF bonito, por R$ 19 uma vez só, eu pagaria do meu bolso numa saída importante."
+   ],
+   [
+    "P006",
+    "P008"
+   ]
+  ],
+  [
+   "convenience",
+   2,
+   [
+    "Hoje eu monto o cartão no Canva e cobro um por um no WhatsApp, é o que mais me cansa. Sem conta para o pessoal e a surpresa chegando toda de uma vez no dia certo, R$ 19 por despedida eu pago sem pensar.",
+    "Todo mês alguém sai e eu perco horas montando o cartão no Canva e cobrando recado por mensagem. R$ 19 por ocasião é menos que o meu tempo, e o lembrete de quem não escreveu já resolve metade do trabalho. Começaria no grátis para testar e pagaria quando precisasse de foto e PDF."
+   ],
+   [
+    "P009",
+    "P016"
+   ]
+  ]
+ ],
+ "flip": [
+  "Se o grátis cobrisse fotos e PDF para um time pequeno, ou se a empresa já tivesse o plano de equipe e eu só criasse o mural.",
+  "Ver funcionando em um mural real, com moderação fácil e aprovação de recado e foto antes do envio, e um teste do plano de equipe sem pagar o ano inteiro.",
+  "Política de privacidade clara com LGPD, dados apagados depois do uso, e um teste grátis do plano de equipe sem precisar subir a planilha inteira.",
+  "Ver um piloto grátis no plano de equipe com minha planilha real, e um número de quanto tempo o RH economiza por mês.",
+  "Se o link fosse fácil de mandar no grupo e o lembrete automático cobrasse as pessoas no meu lugar, mesmo em cima da hora, eu pagaria os R$ 19.",
+  "Ver o plano de equipe resolvendo de verdade o aniversário e a admissão de todo mundo sem eu lembrar, com o RH testando antes de pagar o ano, ou uma aprovação rápida do financeiro.",
+  "Política de privacidade clara com LGPD, opção de importar só nome e e-mail sem datas sensíveis, e um teste grátis do plano de equipe com poucos funcionários antes de subir a lista toda.",
+  "Se a empresa pagasse e o link já viesse pronto para eu só colar no Teams, sem eu precisar cobrar ninguém.",
+  "Se a empresa pagasse no plano de equipe e eu não precisasse tirar do bolso nem pedir aprovação a cada ocasião.",
+  "Se a empresa pagasse o plano de equipe e o mural fosse criado e o time convidado sozinho, sem eu precisar lembrar. Aí eu usaria, porque o RH hoje só manda e-mail genérico.",
+  "Ver que o mural se alimenta sozinho, que o RH não precisa cobrar ninguém e que a planilha de datas cria e convida o time sem eu mexer.",
+  "Um aviso claro de LGPD e onde os dados ficam, e o RH ou o jurídico já ter aprovado a ferramenta, para eu não precisar bancar isso sozinho.",
+  "Se isso viesse integrado ao sistema de RH que a gente já usa ou ao Teams, sem eu subir planilha nenhuma, e o time fosse convidado sozinho.",
+  "Ver um exemplo real de mural e saber que eu moderaria tudo antes do envio, com uma prévia só para mim; e um teste do plano de equipe com 3 aniversários antes de pagar o ano.",
+  "Plano de equipe bem mais barato, perto de R$ 200 por ano, ou um teste de uma ocasião completa sem pagar, para eu ver se o time realmente escreve."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

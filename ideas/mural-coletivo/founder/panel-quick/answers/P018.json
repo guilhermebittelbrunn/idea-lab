@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já deixo passar aniversário e despedida em branco, é trabalhoso e eu não organizo. Nosso sistema de RH já tem aniversariantes do mês, então não vou abrir mais uma ferramenta.",
+  "objection": "Meu sistema de RH já faz isso. Mais um login, mais uma planilha para subir e manter, e ainda preciso cobrar o time para escrever.",
+  "would_change_my_mind": "Se isso viesse integrado ao sistema de RH que a gente já usa ou ao Teams, sem eu subir planilha nenhuma, e o time fosse convidado sozinho.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 80
+}

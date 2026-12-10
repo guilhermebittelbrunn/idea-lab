@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Eu sempre acabo juntando os recados de despedida no Teams e no e-mail, e é uma bagunça. Chegar tudo de uma vez, com foto, num PDF bonito, por R$ 19 uma vez só, eu pagaria do meu bolso numa saída importante.",
+  "objection": "Meu sistema de RH já tem aniversariantes do mês, então para aniversário eu não pagaria. E se o pessoal não abrir o link, eu pago R$ 19 por um mural vazio.",
+  "would_change_my_mind": "Ver um mural de exemplo pronto e saber que dá para ter mais de 10 recados com foto sem pagar na primeira vez.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 70
+}

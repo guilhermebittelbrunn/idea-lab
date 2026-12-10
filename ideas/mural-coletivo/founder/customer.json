@@ -1,0 +1,36 @@
+{
+  "business": "Mural Coletivo (nome de trabalho): recados de várias pessoas para uma só, entregues numa data marcada",
+  "target": "Quem organiza ou paga o recado coletivo de trabalho: colega ou líder que junta recados de despedida e aniversário, e RH ou liderança de empresas de 20 a 500 pessoas em português e espanhol",
+  "where": "Brasil, Portugal, México e Espanha, trabalho remoto ou híbrido",
+  "age": [24, 50],
+  "segments": [
+    {"name": "Colega organizador (analista, coordenador)", "share": 0.45, "income": [48000, 110000]},
+    {"name": "Analista ou assistente de RH e gente e cultura", "share": 0.30, "income": [60000, 120000]},
+    {"name": "Gerente de RH, líder ou dono de empresa pequena", "share": 0.25, "income": [120000, 300000]}
+  ],
+  "behaviours": [
+    {"name": "Organizador de última hora", "share": 0.20, "how": "Só lembra quando o colega já está de saída e junta tudo no WhatsApp no mesmo dia."},
+    {"name": "Fazedor de Canva", "share": 0.15, "how": "Monta o cartão ou o vídeo à mão e cobra cada colega por mensagem."},
+    {"name": "Desistente", "share": 0.15, "how": "Acha trabalhoso, não organiza e deixa passar em branco."},
+    {"name": "Calendário do RH", "share": 0.15, "how": "Mantém uma planilha de aniversários e manda um parabéns genérico por e-mail."},
+    {"name": "Contra gasto novo", "share": 0.15, "how": "Qualquer ferramenta nova precisa de aprovação do financeiro e de motivo claro."},
+    {"name": "Cultura primeiro", "share": 0.10, "how": "Valoriza reconhecimento e faz questão de que ninguém fique sem nada."},
+    {"name": "Cético de privacidade", "share": 0.10, "how": "Desconfia de subir lista de funcionários em ferramenta nova."}
+  ],
+  "objections": [
+    "O grupo do WhatsApp já faz isso de graça",
+    "Faço no Canva ou no Padlet sem pagar",
+    "R$ 19 por um mural que dura um dia não vale",
+    "Não vou subir nome, e-mail e aniversário dos funcionários numa ferramenta nova (LGPD)",
+    "Meu sistema de RH já tem aniversariantes do mês",
+    "Os colegas não vão escrever sem eu cobrar um por um",
+    "Um recado ofensivo ou foto errada pode sair em público"
+  ],
+  "habits": [
+    "você trabalha três dias por semana em casa e vê o time pelo Teams",
+    "há um grupo de WhatsApp do time para tudo",
+    "o RH manda um e-mail de parabéns genérico nos aniversários",
+    "alguém sai da empresa todo mês ou dois",
+    "o orçamento de ferramentas passa pelo financeiro"
+  ]
+}

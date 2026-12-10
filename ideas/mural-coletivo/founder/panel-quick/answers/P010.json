@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não subo planilha com nome, e-mail e data de admissão do pessoal numa ferramenta que eu nunca ouvi falar. Pra recado de aniversário eu faço no Canva ou no Padlet sem pagar, então o plano de equipe não me convence.",
+  "objection": "Dados dos funcionários numa ferramenta nova: onde ficam guardados, quem acessa e se estou em conformidade com a LGPD. Além disso, o Padlet resolve de graça.",
+  "would_change_my_mind": "Política de privacidade clara com LGPD, opção de importar só nome e e-mail sem datas sensíveis, e um teste grátis do plano de equipe com poucos funcionários antes de subir a lista toda.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 90
+}
