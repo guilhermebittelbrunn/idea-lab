@@ -1,0 +1,59 @@
+{
+  "business": "Obra na Planta, variante evento-carta: pagamento único de R$ 149 quando a tolerância acaba (Brasil, câmbio PTAX de 2026-12-04, R$ 5,6934)",
+  "unit": "carta de indenização vendida (pagamento único)",
+  "price": 26.17,
+  "variable": [
+    {
+      "label": "Stripe, cartão nacional (3,99% + R$ 0,39)",
+      "cost": 1.11
+    },
+    {
+      "label": "Reserva da garantia de devolução (10% das vendas, estimativa)",
+      "cost": 2.62
+    },
+    {
+      "label": "Taxa Stripe não devolvida no reembolso (10% das vendas)",
+      "cost": 0.11
+    },
+    {
+      "label": "E-mails (Resend, plano grátis) e PDF gerado no servidor",
+      "cost": 0
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Vercel Pro (exigido para uso comercial e para o Cron)",
+      "cost": 20
+    },
+    {
+      "label": "Domínio .com.br (R$ 40 por ano)",
+      "cost": 0.59
+    },
+    {
+      "label": "Firebase Spark e Resend grátis",
+      "cost": 0
+    }
+  ],
+  "startup": [
+    {
+      "label": "Revisão do texto da carta por advogado de direito imobiliário (estimativa, R$ 1.500)",
+      "cost": 263.46
+    }
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 0.5,
+  "ramp_per_day": [
+    0.0,
+    0.033,
+    0.067,
+    0.1,
+    0.133,
+    0.2,
+    0.267,
+    0.333,
+    0.4,
+    0.467,
+    0.5,
+    0.5
+  ]
+}

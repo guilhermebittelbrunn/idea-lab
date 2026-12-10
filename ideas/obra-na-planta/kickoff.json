@@ -7,7 +7,7 @@
     "audience": "Comprador pessoa física de médio padrão (e pequeno investidor) que paga parcelas direto à construtora, a menos de um ano da entrega ou já dentro da tolerância; Rafael, 34, analista, apartamento de R$ 420 mil comprado em 2023, atento ao grupo de WhatsApp do prédio.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "",
+    "pricing": "Brasil (BRL): Acompanhamento grátis (cadastro do contrato, correção das parcelas pelo INCC, avisos de fim do prazo e da tolerância, página do empreendimento). Carta da indenização: R$ 179 em pagamento único, liberado quando a tolerância acaba (conta do art. 43-A mês a mês e carta em PDF atualizada enquanto durar o atraso), com garantia de devolução de 30 dias. Cartão e Boleto pela Stripe; Pix se liberado na conta.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "Calculadora do cidadão do Banco Central (grátis)\nCalculadoras de INCC da MySide e da Partnr (grátis)\nApps das construtoras (Meu MRV, Cury Cliente, Tenda): boleto e extrato, sem conferir o índice\nAdvogados de direito imobiliário que cobram só no êxito\nGuias do Idec e do Creci-ES (grátis)",
@@ -15,7 +15,7 @@
   },
   "features": {
     "onboarding": true,
-    "payments": false,
+    "payments": true,
     "organizations": false,
     "notifications": true,
     "uploads": false,
