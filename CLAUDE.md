@@ -66,9 +66,10 @@ fica neste arquivo:
 - **Arquivos das etapas:** todo `.md` de etapa abre com o bloco "Resumo" e traz `resumo` no frontmatter
   (política, seção 11). A etapa liga com `attach_artifact` o arquivo dela e os de apoio que a pessoa precisa ver
   para aprovar, com o `resumo` no `summary`.
-- **Ideia reprovada:** o veredito `kill` vira a pergunta "Descartar, seguir mesmo assim ou seguir com a
-  variante" (`ask` e `needs_input`), e o card espera na coluna da etapa. Com a resposta, a etapa aplica a decisão
-  sem refazer a análise (política, seção 3). "Descartar" encerra com `outcome: discarded`, com o motivo na
+- **Ideia reprovada:** o veredito `kill` vira a pergunta "Descartar, lapidar e triar de novo, seguir mesmo
+  assim ou seguir com a versão alternativa" (`ask` e `needs_input`; lapidar só na Triagem, com nota de 21 a 24),
+  e o card espera na coluna da etapa. Com a resposta, a etapa aplica a decisão sem refazer a análise (política,
+  seção 3); lapidar é a exceção, que refaz a triagem sobre a versão nova (seção 13). "Descartar" encerra com `outcome: discarded`, com o motivo na
   primeira linha do `summary` (até 300 caracteres): o `.kanban/board.yml` manda o card para a Graduação antes de
   Descartados (`discard.via: graduate`), o `/graduate` grava o `outcome.md` e confere a lição, e a PR leva tudo para a
   `main`. Num ciclo, descarta direto e registra a decisão em "Para revisar". `pivot` continua `success`.
@@ -82,7 +83,7 @@ Cada card é uma ideia, cada coluna é uma etapa, e cada etapa grava um arquivo 
 | Coluna | Comando | Grava | Pergunta |
 | --- | --- | --- | --- |
 | Rascunhos | `/idea` | `idea.md` (sem slug, na aba Descobertas: propostas de ideias) | nome visível, público ambíguo |
-| Triagem (gate A) | `/triage` | `triage.md`, `founder/` | nada |
+| Triagem (gate A) | `/triage` | `triage.md`, `variants.md`, `founder/`; com lapidação, `refine.md` | o que fazer com uma ideia reprovada |
 | Mercado | `/market` | `market.md`, `kickoff.json` (público) | mercados de lançamento, se houver empate |
 | Monetização | `/monetize` | `pricing.md`, `founder/numbers.json`, `founder/cfo.md`, `kickoff.json` (cobrança) | modelo de cobrança |
 | SEO | `/seo` | `seo.md` | nada |
@@ -93,7 +94,12 @@ Cada card é uma ideia, cada coluna é uma etapa, e cada etapa grava um arquivo 
 | Graduação | `/graduate` | fork novo, `outcome.md` | nome e dono do repositório |
 
 Todo comando lê primeiro o veredito mais recente do dossiê (política, seção 3). Ideia morta não gasta
-trabalho.
+trabalho, com uma exceção: a que reprovou na Triagem com nota de 21 a 24 é lapidada antes de ir para o arquivo
+(política, seção 13). No terminal, `/refine` lista essas ideias e `/refine <slug>` lapida uma.
+
+O que uma pessoa lê no board (resumo da etapa, bloco "Resumo", perguntas) vem em palavras: "Aprovada",
+"Aprovada com ajuste", "Reprovada" e a nota de 35 com o mínimo. Os termos do motor ficam no frontmatter
+(política, seção 14).
 
 ## Onde fica cada coisa
 
@@ -161,6 +167,7 @@ KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs --render   # re
 KICKOFF_PRODUCT_DIR=ideas/<slug> node scripts/kickoff/server.mjs            # formulário em localhost:3010
 node --test scripts/kickoff/__tests__/*.test.mjs     # testes do gerador
 claude -p "/triage <slug> --board local"             # roda uma etapa sem o board
+claude -p "/refine"                                   # lista as ideias que reprovaram com nota de 21 a 24
 tools/mirofish/setup.sh                                       # baixa o fork e os modelos do Ollama
 docker compose -f tools/mirofish/docker-compose.yml up -d --build   # sobe MiroFish (API 5001, interface 3020) e Neo4j
 node scripts/mirofish/simulate.mjs --idea <slug> --rounds 10 # o que o /simulate roda
