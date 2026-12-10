@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Depositei a marca, paguei a taxa e esqueci. Já cancelo assinatura que não uso, e mais um e-mail toda semana, inclusive quando não tem nada, vira coisa que eu não abro. Só me preocuparia se alguém me avisasse que tem problema.",
+  "objection": "Não sei se o aviso de 'parecida' é confiável ou vem cheio de falso alarme. Se vier alerta falso toda semana eu paro de ler e fico pagando R$ 39 à toa.",
+  "would_change_my_mind": "Ver na checagem grátis que o aviso acerta de verdade, sem falso alarme, e receber e-mail só quando houver algo relevante, não toda semana.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 79
+}

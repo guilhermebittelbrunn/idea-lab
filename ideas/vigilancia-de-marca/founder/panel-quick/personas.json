@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Tomas",
+  "age": 51,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 6000,
+  "behaviour": "Confia no despachante",
+  "behaviour_how": "Acha que quem registrou a marca também cuida do que vem depois.",
+  "objection": "Mesmo avisado, não sei o que fazer: oposição exige advogado ou taxa de R$ 360",
+  "habit": "você recebe e-mails e ligações de empresas oferecendo registro de marca e já desconfia"
+ },
+ {
+  "id": "P002",
+  "name": "Emma",
+  "age": 37,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 3000,
+  "behaviour": "Caçador de ferramenta grátis",
+  "behaviour_how": "Usa o plano grátis de qualquer app e só paga se for obrigado.",
+  "objection": "Meses sem nenhum alerta: pagar todo mês por e-mail dizendo que não há nada",
+  "habit": "você recebe e-mails e ligações de empresas oferecendo registro de marca e já desconfia"
+ },
+ {
+  "id": "P003",
+  "name": "Arjun",
+  "age": 35,
+  "segment": "Pequena empresa com despachante ou escritório que não vigia depois do registro",
+  "income": 18000,
+  "behaviour": "Caçador de ferramenta grátis",
+  "behaviour_how": "Usa o plano grátis de qualquer app e só paga se for obrigado.",
+  "objection": "Posso consultar o INPI de graça de vez em quando",
+  "habit": "você cuida da marca e do caixa ao mesmo tempo e não tem tempo para site do governo"
+ },
+ {
+  "id": "P004",
+  "name": "Noor",
+  "age": 45,
+  "segment": "Pequena empresa com despachante ou escritório que não vigia depois do registro",
+  "income": 23000,
+  "behaviour": "Desconfia de cobrança de marca",
+  "behaviour_how": "Já recebeu ligação e boleto falso de empresa que se passa pelo INPI e desconfia de tudo.",
+  "objection": "Mesmo avisado, não sei o que fazer: oposição exige advogado ou taxa de R$ 360",
+  "habit": "você paga assinaturas de software no cartão e cancela o que não usa"
+ },
+ {
+  "id": "P005",
+  "name": "Jasper",
+  "age": 35,
+  "segment": "Marca de e-commerce ou de moda com faturamento maior",
+  "income": 54000,
+  "behaviour": "Consulta o INPI de vez em quando",
+  "behaviour_how": "Digita o nome da marca no site do INPI de tempos em tempos.",
+  "objection": "Dado da minha marca num app que não conheço",
+  "habit": "você acompanha a concorrência pelo Instagram e pelo Google"
+ },
+ {
+  "id": "P006",
+  "name": "Andre",
+  "age": 28,
+  "segment": "Marca de e-commerce ou de moda com faturamento maior",
+  "income": 37000,
+  "behaviour": "Confia no despachante",
+  "behaviour_how": "Acha que quem registrou a marca também cuida do que vem depois.",
+  "objection": "Meses sem nenhum alerta: pagar todo mês por e-mail dizendo que não há nada",
+  "habit": "você acompanha a concorrência pelo Instagram e pelo Google"
+ },
+ {
+  "id": "P007",
+  "name": "Omar",
+  "age": 50,
+  "segment": "Marca de e-commerce ou de moda com faturamento maior",
+  "income": 55000,
+  "behaviour": "Nunca olhou o processo depois de depositar",
+  "behaviour_how": "Pagou a taxa, esqueceu e só abre o site do INPI se alguém avisar.",
+  "objection": "Não sei se o aviso de 'parecida' é confiável ou vem cheio de falso alarme",
+  "habit": "você paga assinaturas de software no cartão e cancela o que não usa"
+ },
+ {
+  "id": "P008",
+  "name": "Diego",
+  "age": 28,
+  "segment": "Pequena empresa com despachante ou escritório que não vigia depois do registro",
+  "income": 22000,
+  "behaviour": "Caçador de ferramenta grátis",
+  "behaviour_how": "Usa o plano grátis de qualquer app e só paga se for obrigado.",
+  "objection": "Meu despachante ou escritório já deveria vigiar isso",
+  "habit": "você acompanha a concorrência pelo Instagram e pelo Google"
+ },
+ {
+  "id": "P009",
+  "name": "Ava",
+  "age": 55,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 3000,
+  "behaviour": "Nunca olhou o processo depois de depositar",
+  "behaviour_how": "Pagou a taxa, esqueceu e só abre o site do INPI se alguém avisar.",
+  "objection": "Meses sem nenhum alerta: pagar todo mês por e-mail dizendo que não há nada",
+  "habit": "você acompanha a concorrência pelo Instagram e pelo Google"
+ },
+ {
+  "id": "P010",
+  "name": "Callum",
+  "age": 30,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 7000,
+  "behaviour": "Preocupado com cópia da marca",
+  "behaviour_how": "Já viu concorrente de nome parecido e teme perder clientes.",
+  "objection": "Meu despachante ou escritório já deveria vigiar isso",
+  "habit": "você cuida da marca e do caixa ao mesmo tempo e não tem tempo para site do governo"
+ },
+ {
+  "id": "P011",
+  "name": "Lena",
+  "age": 40,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 3000,
+  "behaviour": "Lê avaliações antes de assinar",
+  "behaviour_how": "Pesquisa a empresa e opiniões antes de pagar por software.",
+  "objection": "Já existe ferramenta grátis ou de R$ 8 a R$ 30 por mês que avisa a mesma coisa",
+  "habit": "você cuida da marca e do caixa ao mesmo tempo e não tem tempo para site do governo"
+ },
+ {
+  "id": "P012",
+  "name": "Malik",
+  "age": 31,
+  "segment": "Pequena empresa com despachante ou escritório que não vigia depois do registro",
+  "income": 10000,
+  "behaviour": "Consulta o INPI de vez em quando",
+  "behaviour_how": "Digita o nome da marca no site do INPI de tempos em tempos.",
+  "objection": "Meses sem nenhum alerta: pagar todo mês por e-mail dizendo que não há nada",
+  "habit": "você acompanha a concorrência pelo Instagram e pelo Google"
+ },
+ {
+  "id": "P013",
+  "name": "Harper",
+  "age": 45,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 7000,
+  "behaviour": "Nunca olhou o processo depois de depositar",
+  "behaviour_how": "Pagou a taxa, esqueceu e só abre o site do INPI se alguém avisar.",
+  "objection": "Meses sem nenhum alerta: pagar todo mês por e-mail dizendo que não há nada",
+  "habit": "você paga assinaturas de software no cartão e cancela o que não usa"
+ },
+ {
+  "id": "P014",
+  "name": "Elena",
+  "age": 45,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 4000,
+  "behaviour": "Nunca olhou o processo depois de depositar",
+  "behaviour_how": "Pagou a taxa, esqueceu e só abre o site do INPI se alguém avisar.",
+  "objection": "Meses sem nenhum alerta: pagar todo mês por e-mail dizendo que não há nada",
+  "habit": "você acompanha a concorrência pelo Instagram e pelo Google"
+ },
+ {
+  "id": "P015",
+  "name": "Jordan",
+  "age": 40,
+  "segment": "Pequena empresa com despachante ou escritório que não vigia depois do registro",
+  "income": 19000,
+  "behaviour": "Confia no despachante",
+  "behaviour_how": "Acha que quem registrou a marca também cuida do que vem depois.",
+  "objection": "Já existe ferramenta grátis ou de R$ 8 a R$ 30 por mês que avisa a mesma coisa",
+  "habit": "você paga assinaturas de software no cartão e cancela o que não usa"
+ },
+ {
+  "id": "P016",
+  "name": "Darius",
+  "age": 55,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 7000,
+  "behaviour": "Nunca olhou o processo depois de depositar",
+  "behaviour_how": "Pagou a taxa, esqueceu e só abre o site do INPI se alguém avisar.",
+  "objection": "Não sei se o aviso de 'parecida' é confiável ou vem cheio de falso alarme",
+  "habit": "você cuida da marca e do caixa ao mesmo tempo e não tem tempo para site do governo"
+ },
+ {
+  "id": "P017",
+  "name": "Keisha",
+  "age": 26,
+  "segment": "Marca de e-commerce ou de moda com faturamento maior",
+  "income": 29000,
+  "behaviour": "Preocupado com cópia da marca",
+  "behaviour_how": "Já viu concorrente de nome parecido e teme perder clientes.",
+  "objection": "Posso consultar o INPI de graça de vez em quando",
+  "habit": "você cuida da marca e do caixa ao mesmo tempo e não tem tempo para site do governo"
+ },
+ {
+  "id": "P018",
+  "name": "Aisha",
+  "age": 47,
+  "segment": "MEI ou microempresa que depositou sozinho, sem procurador",
+  "income": 5000,
+  "behaviour": "Desconfia de cobrança de marca",
+  "behaviour_how": "Já recebeu ligação e boleto falso de empresa que se passa pelo INPI e desconfia de tudo.",
+  "objection": "Meu despachante ou escritório já deveria vigiar isso",
+  "habit": "você recebe e-mails e ligações de empresas oferecendo registro de marca e já desconfia"
+ },
+ {
+  "id": "P019",
+  "name": "Elle",
+  "age": 45,
+  "segment": "Pequena empresa com despachante ou escritório que não vigia depois do registro",
+  "income": 23000,
+  "behaviour": "Lê avaliações antes de assinar",
+  "behaviour_how": "Pesquisa a empresa e opiniões antes de pagar por software.",
+  "objection": "Mesmo avisado, não sei o que fazer: oposição exige advogado ou taxa de R$ 360",
+  "habit": "você cuida da marca e do caixa ao mesmo tempo e não tem tempo para site do governo"
+ },
+ {
+  "id": "P020",
+  "name": "Gabriel",
+  "age": 44,
+  "segment": "Pequena empresa com despachante ou escritório que não vigia depois do registro",
+  "income": 20000,
+  "behaviour": "Caçador de ferramenta grátis",
+  "behaviour_how": "Usa o plano grátis de qualquer app e só paga se for obrigado.",
+  "objection": "Meses sem nenhum alerta: pagar todo mês por e-mail dizendo que não há nada",
+  "habit": "você paga assinaturas de software no cartão e cancela o que não usa"
+ }
+]

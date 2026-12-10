@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 39 por mês por uma marca que eu já depositei sozinha é muito pra mim. Eu uso o grátis de tudo e já recebo e-mail de empresa de registro de marca toda hora, então desconfio.",
+  "objection": "Vou pagar todo mês pra receber e-mail dizendo que não tem nada. Quase sempre vai ser isso, e eu posso olhar a Revista do INPI de graça.",
+  "would_change_my_mind": "Um plano grátis que avise só quando aparecer marca parecida, e eu pagar só se quiser ver os detalhes ou a data de opor.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 20,
+  "price_too_expensive": 30
+}

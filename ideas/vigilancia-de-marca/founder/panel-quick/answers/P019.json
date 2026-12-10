@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Mesmo que me avisem, eu não sei o que fazer com isso: oposição exige advogado ou taxa de R$ 360, e eu já tenho caixa apertado. Pagar R$ 39 por mês para receber um e-mail toda semana, mesmo vazio, não resolve meu problema.",
+  "objection": "O aviso não resolve nada sozinho. Se aparecer algo parecido, ainda preciso pagar advogado ou a taxa e não sei se o 'parecido' é de verdade um risco. Também não conheço a empresa nem vi avaliação de ninguém.",
+  "would_change_my_mind": "Ver avaliações de outros donos de marca e um aviso que diga em linguagem simples se o caso é grave e quem contratar para opor, com preço fechado.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

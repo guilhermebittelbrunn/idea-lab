@@ -1,0 +1,92 @@
+{
+ "n": 20,
+ "seed": 426813,
+ "customer": {
+  "business": "Marca Vigiada (nome de trabalho): alerta semanal dos pedidos de marca parecidos com a sua na RPI do INPI, com prazo de oposição contado",
+  "target": "Dono de pequena empresa ou de marca própria no Brasil que depositou ou registrou a marca no INPI (e-commerce, restaurante, clínica, marca de roupa, prestador com nome próprio)",
+  "where": "Brasil, online",
+  "age": [
+   25,
+   58
+  ],
+  "segments": [
+   {
+    "name": "MEI ou microempresa que depositou sozinho, sem procurador",
+    "share": 0.45,
+    "income": [
+     2500,
+     8000
+    ]
+   },
+   {
+    "name": "Pequena empresa com despachante ou escritório que não vigia depois do registro",
+    "share": 0.35,
+    "income": [
+     8000,
+     25000
+    ]
+   },
+   {
+    "name": "Marca de e-commerce ou de moda com faturamento maior",
+    "share": 0.2,
+    "income": [
+     20000,
+     80000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Nunca olhou o processo depois de depositar",
+    "share": 0.25,
+    "how": "Pagou a taxa, esqueceu e só abre o site do INPI se alguém avisar."
+   },
+   {
+    "name": "Confia no despachante",
+    "share": 0.15,
+    "how": "Acha que quem registrou a marca também cuida do que vem depois."
+   },
+   {
+    "name": "Caçador de ferramenta grátis",
+    "share": 0.2,
+    "how": "Usa o plano grátis de qualquer app e só paga se for obrigado."
+   },
+   {
+    "name": "Consulta o INPI de vez em quando",
+    "share": 0.12,
+    "how": "Digita o nome da marca no site do INPI de tempos em tempos."
+   },
+   {
+    "name": "Preocupado com cópia da marca",
+    "share": 0.1,
+    "how": "Já viu concorrente de nome parecido e teme perder clientes."
+   },
+   {
+    "name": "Lê avaliações antes de assinar",
+    "share": 0.1,
+    "how": "Pesquisa a empresa e opiniões antes de pagar por software."
+   },
+   {
+    "name": "Desconfia de cobrança de marca",
+    "share": 0.08,
+    "how": "Já recebeu ligação e boleto falso de empresa que se passa pelo INPI e desconfia de tudo."
+   }
+  ],
+  "objections": [
+   "Já existe ferramenta grátis ou de R$ 8 a R$ 30 por mês que avisa a mesma coisa",
+   "Meu despachante ou escritório já deveria vigiar isso",
+   "Meses sem nenhum alerta: pagar todo mês por e-mail dizendo que não há nada",
+   "Não sei se o aviso de 'parecida' é confiável ou vem cheio de falso alarme",
+   "Mesmo avisado, não sei o que fazer: oposição exige advogado ou taxa de R$ 360",
+   "Dado da minha marca num app que não conheço",
+   "Posso consultar o INPI de graça de vez em quando"
+  ],
+  "habits": [
+   "você cuida da marca e do caixa ao mesmo tempo e não tem tempo para site do governo",
+   "você recebe e-mails e ligações de empresas oferecendo registro de marca e já desconfia",
+   "você paga assinaturas de software no cartão e cancela o que não usa",
+   "você acompanha a concorrência pelo Instagram e pelo Google"
+  ]
+ },
+ "pitch": "Marca Vigiada: toda semana lemos a Revista do INPI e avisamos por e-mail se alguém pediu uma marca parecida com a sua (grafia, som, mesma classe ou classe vizinha).\nO aviso traz o pedido, o motivo da semelhança, a data final dos 60 dias para opor e a taxa do INPI (R$ 360, ou R$ 180 para pequenas empresas).\nTambém acompanhamos os despachos do seu processo e a data de renovação. Você recebe o e-mail toda semana, mesmo quando não há nada.\nNão damos parecer jurídico nem fazemos a oposição: a decisão é sua ou de um advogado ou agente que você escolher.\nR$ 39 por mês por marca, ou R$ 390 por ano. Teste a checagem de uma marca grátis na página inicial."
+}

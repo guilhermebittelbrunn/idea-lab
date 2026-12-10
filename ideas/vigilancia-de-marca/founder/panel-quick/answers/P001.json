@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Depositei a marca sozinho e nem sei direito o que vem depois. Mesmo que me avisem que alguém pediu nome parecido, eu não sei o que fazer com isso, e todo mês recebo e-mail de empresa querendo mexer na minha marca.",
+  "objection": "O aviso chega, mas oposição exige advogado ou taxa de R$ 360 e eu não sei como fazer. Vou pagar R$ 39 por mês para ficar sabendo de um problema que não consigo resolver sozinho.",
+  "would_change_my_mind": "Se o serviço já indicasse um agente ou advogado de confiança com preço fechado para fazer a oposição, ou se meu despachante dissesse que vale a pena.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 45
+}

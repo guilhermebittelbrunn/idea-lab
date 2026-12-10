@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Depositei a marca, paguei a taxa e esqueci. Nunca nem olhei o processo, então pagar todo mês por um e-mail que quase sempre diz que não tem nada não entra na minha rotina nem no meu orçamento.",
+  "objection": "Meses sem nenhum alerta e eu pagando R$ 39 por mês pra receber e-mail dizendo que não aconteceu nada. E se aparecer algo, eu nem sei o que fazer, o serviço não faz a oposição.",
+  "would_change_my_mind": "Um preço bem baixo, tipo R$ 10 por mês, ou só cobrar quando aparecer uma marca parecida de verdade, e alguém me dizendo o que fazer quando chega o aviso.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 39
+}

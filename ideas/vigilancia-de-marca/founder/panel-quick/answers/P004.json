@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já levei ligação e boleto falso se passando pelo INPI, então e-mail dizendo que alguém copiou minha marca me deixa desconfiada antes de tudo. E mesmo que seja verdade, eles não fazem a oposição: eu ainda teria que pagar R$ 360 e achar um advogado.",
+  "objection": "Mesmo avisada, não sei o que fazer: oposição exige advogado ou taxa de R$ 360, e a empresa nem me ajuda com isso. Pago R$ 39 por mês para receber um e-mail toda semana, quase sempre vazio.",
+  "would_change_my_mind": "Provar que não é golpe (CNPJ, nome real de quem responde) e incluir a oposição ou um advogado parceiro com preço fechado, para eu saber o que fazer quando o aviso chegar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 70
+}
