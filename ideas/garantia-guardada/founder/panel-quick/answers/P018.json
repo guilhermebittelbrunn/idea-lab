@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu compro tudo online e a nota chega no e-mail, então até entendo a dor, mas não vou subir foto e PDF de nota fiscal num app que não conheço. Garantia eu só lembro quando quebra, e aí procuro o e-mail.",
+  "objection": "Não confio em colocar meus dados de compra num app novo. A nota tem CPF, endereço, o que eu comprei e quanto paguei.",
+  "would_change_my_mind": "Ler a nota direto do meu e-mail sem eu subir arquivo, e ver quem é a empresa por trás e o que ela faz com os meus dados.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

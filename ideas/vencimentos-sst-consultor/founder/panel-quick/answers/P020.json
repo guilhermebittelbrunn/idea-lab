@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho uma planilha por cliente, montada por mim, e confio nela. Conferir as validades no fim da semana leva pouco tempo e o sistema da clínica já avisa vencimento de ASO.",
+  "objection": "Pagar R$ 79 por mês para fazer o que minha planilha já faz, e ainda ter que importar tudo e conferir se importou certo. Se a data estiver errada, o problema é meu com o cliente.",
+  "would_change_my_mind": "Se o relatório em PDF para o dono da empresa já saísse com a minha marca e eu economizasse horas por semana de verdade, eu testaria os 14 dias.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 110
+}

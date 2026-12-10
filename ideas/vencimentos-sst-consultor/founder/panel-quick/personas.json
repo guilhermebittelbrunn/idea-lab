@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Tess",
+  "age": 57,
+  "segment": "Consultoria pequena (2 a 5 pessoas)",
+  "income": 19000,
+  "behaviour": "Recomendado por colega",
+  "behaviour_how": "Só adota o que colega de grupo de WhatsApp ou LinkedIn recomenda.",
+  "objection": "O sistema que o cliente ou a clínica já usa faz isso",
+  "habit": "você visita de três a cinco clientes por semana e confere as validades no fim da semana"
+ },
+ {
+  "id": "P002",
+  "name": "Hamza",
+  "age": 25,
+  "segment": "Engenheiro de segurança com carteira de clientes",
+  "income": 16000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só testa ferramenta grátis ou com teste longo; paga só depois de ver valor.",
+  "objection": "Não quero subir dado de ASO de funcionário em ferramenta nova",
+  "habit": "você já perdeu um prazo de reciclagem de NR-35 de um funcionário de um cliente"
+ },
+ {
+  "id": "P003",
+  "name": "Victor",
+  "age": 33,
+  "segment": "Engenheiro de segurança com carteira de clientes",
+  "income": 10000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha por cliente, montada por ele, e confia nela.",
+  "objection": "O sistema que o cliente ou a clínica já usa faz isso",
+  "habit": "você recebe os certificados em PDF por WhatsApp e e-mail dos clientes"
+ },
+ {
+  "id": "P004",
+  "name": "Emil",
+  "age": 27,
+  "segment": "Técnico autônomo",
+  "income": 9000,
+  "behaviour": "Cresce a carteira",
+  "behaviour_how": "Está pegando clientes novos por causa da NR-1 e sente a planilha estourar.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso",
+  "habit": "você participa de grupos de segurança do trabalho no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P005",
+  "name": "Tomas",
+  "age": 51,
+  "segment": "Consultoria pequena (2 a 5 pessoas)",
+  "income": 13000,
+  "behaviour": "Recomendado por colega",
+  "behaviour_how": "Só adota o que colega de grupo de WhatsApp ou LinkedIn recomenda.",
+  "objection": "Minha planilha resolve e é de graça",
+  "habit": "você já perdeu um prazo de reciclagem de NR-35 de um funcionário de um cliente"
+ },
+ {
+  "id": "P006",
+  "name": "Adrian",
+  "age": 53,
+  "segment": "Técnico autônomo",
+  "income": 5000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha por cliente, montada por ele, e confia nela.",
+  "objection": "Vou ter que digitar tudo de novo para cada cliente",
+  "habit": "você participa de grupos de segurança do trabalho no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P007",
+  "name": "Amara",
+  "age": 40,
+  "segment": "Técnico autônomo",
+  "income": 4000,
+  "behaviour": "Cuidadoso com dados",
+  "behaviour_how": "Teme subir dado de funcionário e ASO em ferramenta de terceiro.",
+  "objection": "Minha planilha resolve e é de graça",
+  "habit": "você já perdeu um prazo de reciclagem de NR-35 de um funcionário de um cliente"
+ },
+ {
+  "id": "P008",
+  "name": "Julian",
+  "age": 26,
+  "segment": "Consultoria pequena (2 a 5 pessoas)",
+  "income": 15000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha por cliente, montada por ele, e confia nela.",
+  "objection": "Não quero subir dado de ASO de funcionário em ferramenta nova",
+  "habit": "você recebe os certificados em PDF por WhatsApp e e-mail dos clientes"
+ },
+ {
+  "id": "P009",
+  "name": "Diego",
+  "age": 43,
+  "segment": "Técnico autônomo",
+  "income": 6000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só testa ferramenta grátis ou com teste longo; paga só depois de ver valor.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso",
+  "habit": "você participa de grupos de segurança do trabalho no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P010",
+  "name": "Farah",
+  "age": 43,
+  "segment": "Técnico autônomo",
+  "income": 9000,
+  "behaviour": "Cresce a carteira",
+  "behaviour_how": "Está pegando clientes novos por causa da NR-1 e sente a planilha estourar.",
+  "objection": "Não quero subir dado de ASO de funcionário em ferramenta nova",
+  "habit": "você recebe os certificados em PDF por WhatsApp e e-mail dos clientes"
+ },
+ {
+  "id": "P011",
+  "name": "Raj",
+  "age": 54,
+  "segment": "Técnico autônomo",
+  "income": 5000,
+  "behaviour": "Recomendado por colega",
+  "behaviour_how": "Só adota o que colega de grupo de WhatsApp ou LinkedIn recomenda.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso",
+  "habit": "você visita de três a cinco clientes por semana e confere as validades no fim da semana"
+ },
+ {
+  "id": "P012",
+  "name": "Luis",
+  "age": 32,
+  "segment": "Técnico autônomo",
+  "income": 6000,
+  "behaviour": "Cresce a carteira",
+  "behaviour_how": "Está pegando clientes novos por causa da NR-1 e sente a planilha estourar.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso",
+  "habit": "você visita de três a cinco clientes por semana e confere as validades no fim da semana"
+ },
+ {
+  "id": "P013",
+  "name": "Lucia",
+  "age": 53,
+  "segment": "Consultoria pequena (2 a 5 pessoas)",
+  "income": 21000,
+  "behaviour": "Já usa sistema grande",
+  "behaviour_how": "Usa o sistema de uma clínica parceira ou um SOC/RSData pago pelo cliente.",
+  "objection": "Não quero subir dado de ASO de funcionário em ferramenta nova",
+  "habit": "você recebe os certificados em PDF por WhatsApp e e-mail dos clientes"
+ },
+ {
+  "id": "P014",
+  "name": "Fatima",
+  "age": 31,
+  "segment": "Engenheiro de segurança com carteira de clientes",
+  "income": 10000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só testa ferramenta grátis ou com teste longo; paga só depois de ver valor.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso",
+  "habit": "você participa de grupos de segurança do trabalho no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P015",
+  "name": "Lina",
+  "age": 37,
+  "segment": "Técnico autônomo",
+  "income": 5000,
+  "behaviour": "Cuidadoso com dados",
+  "behaviour_how": "Teme subir dado de funcionário e ASO em ferramenta de terceiro.",
+  "objection": "Minha planilha resolve e é de graça",
+  "habit": "você já perdeu um prazo de reciclagem de NR-35 de um funcionário de um cliente"
+ },
+ {
+  "id": "P016",
+  "name": "Jasper",
+  "age": 37,
+  "segment": "Técnico autônomo",
+  "income": 4000,
+  "behaviour": "Já usa sistema grande",
+  "behaviour_how": "Usa o sistema de uma clínica parceira ou um SOC/RSData pago pelo cliente.",
+  "objection": "Não sei se esse produto vai existir daqui a um ano",
+  "habit": "você participa de grupos de segurança do trabalho no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P017",
+  "name": "Idris",
+  "age": 44,
+  "segment": "Técnico autônomo",
+  "income": 6000,
+  "behaviour": "Já usa sistema grande",
+  "behaviour_how": "Usa o sistema de uma clínica parceira ou um SOC/RSData pago pelo cliente.",
+  "objection": "O sistema que o cliente ou a clínica já usa faz isso",
+  "habit": "você já perdeu um prazo de reciclagem de NR-35 de um funcionário de um cliente"
+ },
+ {
+  "id": "P018",
+  "name": "Ben",
+  "age": 41,
+  "segment": "Consultoria pequena (2 a 5 pessoas)",
+  "income": 16000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha por cliente, montada por ele, e confia nela.",
+  "objection": "Vou ter que digitar tudo de novo para cada cliente",
+  "habit": "você já perdeu um prazo de reciclagem de NR-35 de um funcionário de um cliente"
+ },
+ {
+  "id": "P019",
+  "name": "Maeve",
+  "age": 51,
+  "segment": "Consultoria pequena (2 a 5 pessoas)",
+  "income": 11000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só testa ferramenta grátis ou com teste longo; paga só depois de ver valor.",
+  "objection": "Meu cliente não vai pagar nada a mais por isso",
+  "habit": "você recebe os certificados em PDF por WhatsApp e e-mail dos clientes"
+ },
+ {
+  "id": "P020",
+  "name": "Luca",
+  "age": 37,
+  "segment": "Consultoria pequena (2 a 5 pessoas)",
+  "income": 11000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha por cliente, montada por ele, e confia nela.",
+  "objection": "O sistema que o cliente ou a clínica já usa faz isso",
+  "habit": "você visita de três a cinco clientes por semana e confere as validades no fim da semana"
+ }
+]
