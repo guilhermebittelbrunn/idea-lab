@@ -28,6 +28,9 @@ os passos abaixo, ela vence. Nesta etapa, em resumo:
 - Termine com commit de `ideas/<slug>/market.md`, `ideas/<slug>/kickoff.json` e `ideas/<slug>/founder/`
   (`docs(ideas): ...`), push, `attach_artifact` do `market.md` e `complete_stage`.
 - Com `--cycle <ciclo-id>`, siga a §2.1 da regra.
+- O `summary` do `complete_stage` e o `resumo` do arquivo abrem com o resultado em palavras e, quando a etapa
+  dá nota, a nota de 35 com o mínimo (seção 14 da política). Os termos do motor (`continue`, `pivot`, `kill`,
+  FUND, PASS) ficam só no frontmatter.
 <!-- board-mode:end -->
 
 ## Passo 0 — Situar-se
@@ -96,7 +99,7 @@ resumo: <uma ou duas frases, até 280 caracteres: o que a etapa concluiu e o nú
 
 # Mercado: <nome de trabalho>
 
-> **Etapa:** Mercado (`/market`) · **Veredito:** <continue, pivot ou kill> · <AAAA-MM-DD>
+> **Etapa:** Mercado (`/market`) · **Resultado:** <Aprovada, Aprovada com ajuste ou Reprovada> · <AAAA-MM-DD>
 >
 > <o resumo do frontmatter>
 >
