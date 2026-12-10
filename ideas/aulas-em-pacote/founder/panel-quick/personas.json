@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Maeve",
+  "age": 29,
+  "segment": "Personal ou professor com muitos alunos",
+  "income": 16000,
+  "behaviour": "Já usa app de gestão",
+  "behaviour_how": "Usa MFIT, Tecnofit ou iProfe e só troca se ganhar algo claro.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão",
+  "habit": "você tem alunos que faltam avisando de última hora"
+ },
+ {
+  "id": "P002",
+  "name": "Elena",
+  "age": 44,
+  "segment": "Professor particular iniciante",
+  "income": 2000,
+  "behaviour": "Evita cobrança",
+  "behaviour_how": "Tem vergonha de cobrar e deixa o pacote passar do fim.",
+  "objection": "R$ 19,90 por mês é caro para quem tem poucos alunos; ficaria no plano grátis de 5",
+  "habit": "você já ficou sem graça de cobrar a renovação"
+ },
+ {
+  "id": "P003",
+  "name": "Hana",
+  "age": 45,
+  "segment": "Professor particular iniciante",
+  "income": 4000,
+  "behaviour": "Caçador de plano grátis",
+  "behaviour_how": "Só usa ferramenta grátis e abandona quando pede cartão.",
+  "objection": "Não sei se meus dados e os dos alunos ficam seguros num app novo",
+  "habit": "você já ficou sem graça de cobrar a renovação"
+ },
+ {
+  "id": "P004",
+  "name": "Nora",
+  "age": 24,
+  "segment": "Professor particular iniciante",
+  "income": 4000,
+  "behaviour": "Já usa app de gestão",
+  "behaviour_how": "Usa MFIT, Tecnofit ou iProfe e só troca se ganhar algo claro.",
+  "objection": "Não sei se meus dados e os dos alunos ficam seguros num app novo",
+  "habit": "você já ficou sem graça de cobrar a renovação"
+ },
+ {
+  "id": "P005",
+  "name": "Eli",
+  "age": 28,
+  "segment": "Professor particular iniciante",
+  "income": 4000,
+  "behaviour": "Controla no caderno ou planilha",
+  "behaviour_how": "Anota aula dada à mão ou numa planilha e se vira bem assim.",
+  "objection": "Já controlo no caderno ou planilha de graça e funciona",
+  "habit": "você já ficou sem graça de cobrar a renovação"
+ },
+ {
+  "id": "P006",
+  "name": "Andre",
+  "age": 54,
+  "segment": "Professor ou personal estabelecido",
+  "income": 6000,
+  "behaviour": "Já usa app de gestão",
+  "behaviour_how": "Usa MFIT, Tecnofit ou iProfe e só troca se ganhar algo claro.",
+  "objection": "Já uso MFIT ou Tecnofit e eles fazem boa parte disso",
+  "habit": "você anota as aulas numa planilha ou no caderno"
+ },
+ {
+  "id": "P007",
+  "name": "Aria",
+  "age": 39,
+  "segment": "Professor ou personal estabelecido",
+  "income": 5000,
+  "behaviour": "Evita cobrança",
+  "behaviour_how": "Tem vergonha de cobrar e deixa o pacote passar do fim.",
+  "objection": "Meu aluno não vai abrir um link para ver o saldo, ele só pergunta no WhatsApp",
+  "habit": "você anota as aulas numa planilha ou no caderno"
+ },
+ {
+  "id": "P008",
+  "name": "Liam",
+  "age": 26,
+  "segment": "Professor ou personal estabelecido",
+  "income": 8000,
+  "behaviour": "Lê avaliações antes de assinar",
+  "behaviour_how": "Pesquisa a marca e opiniões antes de pagar por software.",
+  "objection": "R$ 19,90 por mês é caro para quem tem poucos alunos; ficaria no plano grátis de 5",
+  "habit": "você combina as aulas pelo WhatsApp e recebe por Pix"
+ },
+ {
+  "id": "P009",
+  "name": "Isla",
+  "age": 33,
+  "segment": "Professor ou personal estabelecido",
+  "income": 5000,
+  "behaviour": "Cobra pelo WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no grupo do aluno e confere o extrato do banco.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão",
+  "habit": "você já deu uma aula a mais porque ninguém lembrava quantas faltavam"
+ },
+ {
+  "id": "P010",
+  "name": "Seth",
+  "age": 40,
+  "segment": "Professor ou personal estabelecido",
+  "income": 4000,
+  "behaviour": "Desconfiado de app novo",
+  "behaviour_how": "Não passa dados de alunos a uma empresa desconhecida.",
+  "objection": "Já controlo no caderno ou planilha de graça e funciona",
+  "habit": "você anota as aulas numa planilha ou no caderno"
+ },
+ {
+  "id": "P011",
+  "name": "Mason",
+  "age": 28,
+  "segment": "Professor particular iniciante",
+  "income": 4000,
+  "behaviour": "Cobra pelo WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no grupo do aluno e confere o extrato do banco.",
+  "objection": "Já controlo no caderno ou planilha de graça e funciona",
+  "habit": "você tem alunos que faltam avisando de última hora"
+ },
+ {
+  "id": "P012",
+  "name": "Sana",
+  "age": 37,
+  "segment": "Professor particular iniciante",
+  "income": 3000,
+  "behaviour": "Cobra pelo WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no grupo do aluno e confere o extrato do banco.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão",
+  "habit": "você tem alunos que faltam avisando de última hora"
+ },
+ {
+  "id": "P013",
+  "name": "Daniel",
+  "age": 51,
+  "segment": "Professor particular iniciante",
+  "income": 4000,
+  "behaviour": "Desconfiado de app novo",
+  "behaviour_how": "Não passa dados de alunos a uma empresa desconhecida.",
+  "objection": "Ter que cadastrar todos os alunos e pacotes dá trabalho",
+  "habit": "você combina as aulas pelo WhatsApp e recebe por Pix"
+ },
+ {
+  "id": "P014",
+  "name": "Dana",
+  "age": 27,
+  "segment": "Professor ou personal estabelecido",
+  "income": 6000,
+  "behaviour": "Cobra pelo WhatsApp e Pix",
+  "behaviour_how": "Manda a chave Pix no grupo do aluno e confere o extrato do banco.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão",
+  "habit": "você já ficou sem graça de cobrar a renovação"
+ },
+ {
+  "id": "P015",
+  "name": "Keisha",
+  "age": 32,
+  "segment": "Professor ou personal estabelecido",
+  "income": 8000,
+  "behaviour": "Controla no caderno ou planilha",
+  "behaviour_how": "Anota aula dada à mão ou numa planilha e se vira bem assim.",
+  "objection": "Já uso MFIT ou Tecnofit e eles fazem boa parte disso",
+  "habit": "você já ficou sem graça de cobrar a renovação"
+ },
+ {
+  "id": "P016",
+  "name": "Tess",
+  "age": 46,
+  "segment": "Personal ou professor com muitos alunos",
+  "income": 13000,
+  "behaviour": "Caçador de plano grátis",
+  "behaviour_how": "Só usa ferramenta grátis e abandona quando pede cartão.",
+  "objection": "Já controlo no caderno ou planilha de graça e funciona",
+  "habit": "você combina as aulas pelo WhatsApp e recebe por Pix"
+ },
+ {
+  "id": "P017",
+  "name": "Fatima",
+  "age": 33,
+  "segment": "Personal ou professor com muitos alunos",
+  "income": 14000,
+  "behaviour": "Caçador de plano grátis",
+  "behaviour_how": "Só usa ferramenta grátis e abandona quando pede cartão.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão",
+  "habit": "você tem alunos que faltam avisando de última hora"
+ },
+ {
+  "id": "P018",
+  "name": "Luis",
+  "age": 37,
+  "segment": "Professor ou personal estabelecido",
+  "income": 7000,
+  "behaviour": "Lê avaliações antes de assinar",
+  "behaviour_how": "Pesquisa a marca e opiniões antes de pagar por software.",
+  "objection": "Já controlo no caderno ou planilha de graça e funciona",
+  "habit": "você já deu uma aula a mais porque ninguém lembrava quantas faltavam"
+ },
+ {
+  "id": "P019",
+  "name": "Kai",
+  "age": 41,
+  "segment": "Professor ou personal estabelecido",
+  "income": 5000,
+  "behaviour": "Controla no caderno ou planilha",
+  "behaviour_how": "Anota aula dada à mão ou numa planilha e se vira bem assim.",
+  "objection": "R$ 19,90 por mês é caro para quem tem poucos alunos; ficaria no plano grátis de 5",
+  "habit": "você anota as aulas numa planilha ou no caderno"
+ },
+ {
+  "id": "P020",
+  "name": "Hugo",
+  "age": 47,
+  "segment": "Personal ou professor com muitos alunos",
+  "income": 19000,
+  "behaviour": "Controla no caderno ou planilha",
+  "behaviour_how": "Anota aula dada à mão ou numa planilha e se vira bem assim.",
+  "objection": "Meu aluno não vai abrir um link para ver o saldo, ele só pergunta no WhatsApp",
+  "habit": "você tem alunos que faltam avisando de última hora"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Dev",
+  "age": 45,
+  "segment": "Fotógrafo e prestador de eventos",
+  "income": 91000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda áudio e foto, nunca usou app de gestão e acha que já resolve.",
+  "objection": "O WhatsApp e o PDF já resolvem e não custam nada",
+  "habit": "você já cobrou o cliente por Pix e mandou o comprovante em foto"
+ },
+ {
+  "id": "P002",
+  "name": "Freya",
+  "age": 50,
+  "segment": "Técnico de manutenção e limpeza especializada",
+  "income": 30000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda áudio e foto, nunca usou app de gestão e acha que já resolve.",
+  "objection": "Mensalidade pesa quando o mês é fraco",
+  "habit": "você já cobrou o cliente por Pix e mandou o comprovante em foto"
+ },
+ {
+  "id": "P003",
+  "name": "Dana",
+  "age": 53,
+  "segment": "Fotógrafo e prestador de eventos",
+  "income": 88000,
+  "behaviour": "Já usa app de orçamento grátis",
+  "behaviour_how": "Tem um app de PDF instalado, usa o plano grátis e evita pagar.",
+  "objection": "Meu cliente é pessoa física, não vai abrir link nem assinar nada",
+  "habit": "você perdeu um serviço porque demorou a mandar o valor"
+ },
+ {
+  "id": "P004",
+  "name": "June",
+  "age": 32,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 56000,
+  "behaviour": "Quer parecer profissional",
+  "behaviour_how": "Usa modelo de Word ou Canva e quer um documento com logo.",
+  "objection": "Não tenho tempo de cadastrar catálogo e dados",
+  "habit": "você responde cliente pelo WhatsApp entre um serviço e outro"
+ },
+ {
+  "id": "P005",
+  "name": "Cole",
+  "age": 46,
+  "segment": "Técnico de manutenção e limpeza especializada",
+  "income": 41000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda áudio e foto, nunca usou app de gestão e acha que já resolve.",
+  "objection": "Não tenho tempo de cadastrar catálogo e dados",
+  "habit": "você já cobrou o cliente por Pix e mandou o comprovante em foto"
+ },
+ {
+  "id": "P006",
+  "name": "Leila",
+  "age": 44,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 63000,
+  "behaviour": "Indicado por colega",
+  "behaviour_how": "Só testa o que outro prestador da mesma área já usa.",
+  "objection": "O Pix copia e cola não confirma pagamento, vou conferir no banco do mesmo jeito",
+  "habit": "você responde cliente pelo WhatsApp entre um serviço e outro"
+ },
+ {
+  "id": "P007",
+  "name": "Caleb",
+  "age": 38,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 56000,
+  "behaviour": "Perde cliente por não retornar",
+  "behaviour_how": "Esquece de cobrar resposta e vê o serviço ir para outro.",
+  "objection": "Mensalidade pesa quando o mês é fraco",
+  "habit": "você responde cliente pelo WhatsApp entre um serviço e outro"
+ },
+ {
+  "id": "P008",
+  "name": "Emil",
+  "age": 37,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 63000,
+  "behaviour": "Perde cliente por não retornar",
+  "behaviour_how": "Esquece de cobrar resposta e vê o serviço ir para outro.",
+  "objection": "Mensalidade pesa quando o mês é fraco",
+  "habit": "você responde cliente pelo WhatsApp entre um serviço e outro"
+ },
+ {
+  "id": "P009",
+  "name": "Rhys",
+  "age": 25,
+  "segment": "Técnico de manutenção e limpeza especializada",
+  "income": 56000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda áudio e foto, nunca usou app de gestão e acha que já resolve.",
+  "objection": "Não tenho tempo de cadastrar catálogo e dados",
+  "habit": "você já cobrou o cliente por Pix e mandou o comprovante em foto"
+ },
+ {
+  "id": "P010",
+  "name": "Noor",
+  "age": 32,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 62000,
+  "behaviour": "Já usa app de orçamento grátis",
+  "behaviour_how": "Tem um app de PDF instalado, usa o plano grátis e evita pagar.",
+  "objection": "Já tem app grátis com 30 orçamentos por mês",
+  "habit": "você perdeu um serviço porque demorou a mandar o valor"
+ },
+ {
+  "id": "P011",
+  "name": "Chloe",
+  "age": 56,
+  "segment": "Técnico de manutenção e limpeza especializada",
+  "income": 50000,
+  "behaviour": "Desconfia de assinatura mensal",
+  "behaviour_how": "Já cancelou apps porque cobraram sem avisar; só paga se vir resultado.",
+  "objection": "O Pix copia e cola não confirma pagamento, vou conferir no banco do mesmo jeito",
+  "habit": "você perdeu um serviço porque demorou a mandar o valor"
+ },
+ {
+  "id": "P012",
+  "name": "Finn",
+  "age": 35,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 44000,
+  "behaviour": "Quer parecer profissional",
+  "behaviour_how": "Usa modelo de Word ou Canva e quer um documento com logo.",
+  "objection": "Meu cliente é pessoa física, não vai abrir link nem assinar nada",
+  "habit": "você já cobrou o cliente por Pix e mandou o comprovante em foto"
+ },
+ {
+  "id": "P013",
+  "name": "Amara",
+  "age": 37,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 41000,
+  "behaviour": "Indicado por colega",
+  "behaviour_how": "Só testa o que outro prestador da mesma área já usa.",
+  "objection": "Já tem app grátis com 30 orçamentos por mês",
+  "habit": "você perdeu um serviço porque demorou a mandar o valor"
+ },
+ {
+  "id": "P014",
+  "name": "Sofia",
+  "age": 37,
+  "segment": "Fotógrafo e prestador de eventos",
+  "income": 52000,
+  "behaviour": "Perde cliente por não retornar",
+  "behaviour_how": "Esquece de cobrar resposta e vê o serviço ir para outro.",
+  "objection": "Meu cliente é pessoa física, não vai abrir link nem assinar nada",
+  "habit": "você responde cliente pelo WhatsApp entre um serviço e outro"
+ },
+ {
+  "id": "P015",
+  "name": "Owen",
+  "age": 45,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 54000,
+  "behaviour": "Desconfia de assinatura mensal",
+  "behaviour_how": "Já cancelou apps porque cobraram sem avisar; só paga se vir resultado.",
+  "objection": "Mensalidade pesa quando o mês é fraco",
+  "habit": "você perdeu um serviço porque demorou a mandar o valor"
+ },
+ {
+  "id": "P016",
+  "name": "Esme",
+  "age": 39,
+  "segment": "Fotógrafo e prestador de eventos",
+  "income": 75000,
+  "behaviour": "Indicado por colega",
+  "behaviour_how": "Só testa o que outro prestador da mesma área já usa.",
+  "objection": "Já tem app grátis com 30 orçamentos por mês",
+  "habit": "você pesquisa no YouTube como cobrar e como fazer orçamento"
+ },
+ {
+  "id": "P017",
+  "name": "Yara",
+  "age": 30,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 49000,
+  "behaviour": "Desconfia de assinatura mensal",
+  "behaviour_how": "Já cancelou apps porque cobraram sem avisar; só paga se vir resultado.",
+  "objection": "Não tenho tempo de cadastrar catálogo e dados",
+  "habit": "você já cobrou o cliente por Pix e mandou o comprovante em foto"
+ },
+ {
+  "id": "P018",
+  "name": "Beatriz",
+  "age": 28,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 35000,
+  "behaviour": "Quer parecer profissional",
+  "behaviour_how": "Usa modelo de Word ou Canva e quer um documento com logo.",
+  "objection": "Não tenho tempo de cadastrar catálogo e dados",
+  "habit": "você responde cliente pelo WhatsApp entre um serviço e outro"
+ },
+ {
+  "id": "P019",
+  "name": "Selin",
+  "age": 49,
+  "segment": "Autônomo de reparo e reforma (eletricista, pintor, pedreiro, marceneiro)",
+  "income": 60000,
+  "behaviour": "Já usa app de orçamento grátis",
+  "behaviour_how": "Tem um app de PDF instalado, usa o plano grátis e evita pagar.",
+  "objection": "Não tenho tempo de cadastrar catálogo e dados",
+  "habit": "você já cobrou o cliente por Pix e mandou o comprovante em foto"
+ },
+ {
+  "id": "P020",
+  "name": "Ines",
+  "age": 26,
+  "segment": "Técnico de manutenção e limpeza especializada",
+  "income": 39000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda áudio e foto, nunca usou app de gestão e acha que já resolve.",
+  "objection": "O Pix copia e cola não confirma pagamento, vou conferir no banco do mesmo jeito",
+  "habit": "você responde cliente pelo WhatsApp entre um serviço e outro"
+ }
+]

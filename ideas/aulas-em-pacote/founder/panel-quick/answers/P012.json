@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Com poucos alunos eu controlo no caderno e no WhatsApp, e o grátis até 5 alunos cobriria o que eu tenho, então não sinto necessidade de pagar. Gostei do link para o aluno ver o saldo, mas não é algo que me faça largar o que já faço.",
+  "objection": "Sem confirmação automática do Pix eu continuo conferindo o extrato à mão, então o app não tira meu trabalho principal.",
+  "would_change_my_mind": "O Pix cair e o app marcar como pago sozinho, sem eu precisar conferir o extrato.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}

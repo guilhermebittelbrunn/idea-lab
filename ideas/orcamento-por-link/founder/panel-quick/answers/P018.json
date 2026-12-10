@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "quality",
+  "reason": "Eu quero parecer profissional e hoje faço no Word ou Canva, que dá trabalho. Se o logo sai no documento e o cliente aceita direto pelo link, eu pago R$ 19,90, mas só depois de testar no grátis.",
+  "objection": "Não tenho tempo de ficar cadastrando material e preço. Se eu tiver que digitar tudo do zero a cada orçamento, volto pro Canva.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

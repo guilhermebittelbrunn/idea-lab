@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Sam",
+  "age": 50,
+  "segment": "Dono de padaria ou lanchonete",
+  "income": 5000,
+  "behaviour": "Já testou app de fiado",
+  "behaviour_how": "Baixou um app de fiado, usou pouco e voltou ao papel.",
+  "objection": "Cobrar por WhatsApp constrange o cliente conhecido",
+  "habit": "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+ },
+ {
+  "id": "P002",
+  "name": "Daniel",
+  "age": 31,
+  "segment": "Dono de padaria ou lanchonete",
+  "income": 5000,
+  "behaviour": "Caçador de grátis",
+  "behaviour_how": "Só usa o que tem plano grátis e desiste se o limite apertar.",
+  "objection": "Existem apps de fiado como Pindureta e Fiado Fácil",
+  "habit": "você atende no balcão com a loja cheia e uma mão ocupada"
+ },
+ {
+  "id": "P003",
+  "name": "Isla",
+  "age": 30,
+  "segment": "Dono de salão ou loja de roupa",
+  "income": 3000,
+  "behaviour": "Caderneta fiel",
+  "behaviour_how": "Anota tudo no caderno há anos e confia mais no papel que em qualquer app.",
+  "objection": "Existem apps de fiado como Pindureta e Fiado Fácil",
+  "habit": "você usa o WhatsApp o dia todo para falar com clientes e fornecedores"
+ },
+ {
+  "id": "P004",
+  "name": "Mei",
+  "age": 25,
+  "segment": "Dono de padaria ou lanchonete",
+  "income": 6000,
+  "behaviour": "Inadimplência alta",
+  "behaviour_how": "Tem muito dinheiro parado no fiado e se incomoda de cobrar conhecidos.",
+  "objection": "Escrever no papel é mais rápido que abrir o celular com a loja cheia",
+  "habit": "você usa o WhatsApp o dia todo para falar com clientes e fornecedores"
+ },
+ {
+  "id": "P005",
+  "name": "Omar",
+  "age": 46,
+  "segment": "Dono de salão ou loja de roupa",
+  "income": 5000,
+  "behaviour": "Caderneta fiel",
+  "behaviour_how": "Anota tudo no caderno há anos e confia mais no papel que em qualquer app.",
+  "objection": "Existem apps de fiado como Pindureta e Fiado Fácil",
+  "habit": "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+ },
+ {
+  "id": "P006",
+  "name": "Jasper",
+  "age": 32,
+  "segment": "Dono de salão ou loja de roupa",
+  "income": 6000,
+  "behaviour": "Inadimplência alta",
+  "behaviour_how": "Tem muito dinheiro parado no fiado e se incomoda de cobrar conhecidos.",
+  "objection": "Escrever no papel é mais rápido que abrir o celular com a loja cheia",
+  "habit": "você recebe vários pagamentos por Pix na sua chave"
+ },
+ {
+  "id": "P007",
+  "name": "Ines",
+  "age": 39,
+  "segment": "Dono de mercadinho ou açougue",
+  "income": 7000,
+  "behaviour": "Caixa lança, dono paga",
+  "behaviour_how": "Quem lança é o funcionário do caixa; o dono decide a assinatura.",
+  "objection": "Existem apps de fiado como Pindureta e Fiado Fácil",
+  "habit": "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+ },
+ {
+  "id": "P008",
+  "name": "Noah",
+  "age": 39,
+  "segment": "Dono de salão ou loja de roupa",
+  "income": 3000,
+  "behaviour": "Caçador de grátis",
+  "behaviour_how": "Só usa o que tem plano grátis e desiste se o limite apertar.",
+  "objection": "Escrever no papel é mais rápido que abrir o celular com a loja cheia",
+  "habit": "você atende no balcão com a loja cheia e uma mão ocupada"
+ },
+ {
+  "id": "P009",
+  "name": "Lena",
+  "age": 37,
+  "segment": "Dono de mercadinho ou açougue",
+  "income": 3000,
+  "behaviour": "Caçador de grátis",
+  "behaviour_how": "Só usa o que tem plano grátis e desiste se o limite apertar.",
+  "objection": "Existem apps de fiado como Pindureta e Fiado Fácil",
+  "habit": "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+ },
+ {
+  "id": "P010",
+  "name": "Oscar",
+  "age": 53,
+  "segment": "Dono de salão ou loja de roupa",
+  "income": 5000,
+  "behaviour": "Caderneta fiel",
+  "behaviour_how": "Anota tudo no caderno há anos e confia mais no papel que em qualquer app.",
+  "objection": "Tenho que dar baixa no Pix à mão e vou esquecer",
+  "habit": "você usa o WhatsApp o dia todo para falar com clientes e fornecedores"
+ },
+ {
+  "id": "P011",
+  "name": "Luca",
+  "age": 61,
+  "segment": "Dono de mercadinho ou açougue",
+  "income": 7000,
+  "behaviour": "Caderneta fiel",
+  "behaviour_how": "Anota tudo no caderno há anos e confia mais no papel que em qualquer app.",
+  "objection": "Cobrar por WhatsApp constrange o cliente conhecido",
+  "habit": "você usa o WhatsApp o dia todo para falar com clientes e fornecedores"
+ },
+ {
+  "id": "P012",
+  "name": "Diego",
+  "age": 42,
+  "segment": "Dono de padaria ou lanchonete",
+  "income": 6000,
+  "behaviour": "Já testou app de fiado",
+  "behaviour_how": "Baixou um app de fiado, usou pouco e voltou ao papel.",
+  "objection": "Cobrar por WhatsApp constrange o cliente conhecido",
+  "habit": "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+ },
+ {
+  "id": "P013",
+  "name": "Bilal",
+  "age": 44,
+  "segment": "Dono de salão ou loja de roupa",
+  "income": 3000,
+  "behaviour": "Planilha ou WhatsApp",
+  "behaviour_how": "Já tentou controlar em planilha ou nas mensagens do WhatsApp.",
+  "objection": "Não quero pagar mensalidade por algo que o papel faz",
+  "habit": "você recebe vários pagamentos por Pix na sua chave"
+ },
+ {
+  "id": "P014",
+  "name": "Victor",
+  "age": 45,
+  "segment": "Dono de mercadinho ou açougue",
+  "income": 4000,
+  "behaviour": "Planilha ou WhatsApp",
+  "behaviour_how": "Já tentou controlar em planilha ou nas mensagens do WhatsApp.",
+  "objection": "Tenho que dar baixa no Pix à mão e vou esquecer",
+  "habit": "você usa o WhatsApp o dia todo para falar com clientes e fornecedores"
+ },
+ {
+  "id": "P015",
+  "name": "Seth",
+  "age": 38,
+  "segment": "Dono de mercadinho ou açougue",
+  "income": 4000,
+  "behaviour": "Caixa lança, dono paga",
+  "behaviour_how": "Quem lança é o funcionário do caixa; o dono decide a assinatura.",
+  "objection": "Escrever no papel é mais rápido que abrir o celular com a loja cheia",
+  "habit": "você recebe vários pagamentos por Pix na sua chave"
+ },
+ {
+  "id": "P016",
+  "name": "Julian",
+  "age": 45,
+  "segment": "Dono de padaria ou lanchonete",
+  "income": 9000,
+  "behaviour": "Planilha ou WhatsApp",
+  "behaviour_how": "Já tentou controlar em planilha ou nas mensagens do WhatsApp.",
+  "objection": "Meu cliente não vai abrir link nenhum",
+  "habit": "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+ },
+ {
+  "id": "P017",
+  "name": "Jonah",
+  "age": 33,
+  "segment": "Dono de padaria ou lanchonete",
+  "income": 9000,
+  "behaviour": "Inadimplência alta",
+  "behaviour_how": "Tem muito dinheiro parado no fiado e se incomoda de cobrar conhecidos.",
+  "objection": "Cobrar por WhatsApp constrange o cliente conhecido",
+  "habit": "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+ },
+ {
+  "id": "P018",
+  "name": "Sana",
+  "age": 34,
+  "segment": "Dono de mercadinho ou açougue",
+  "income": 6000,
+  "behaviour": "Já testou app de fiado",
+  "behaviour_how": "Baixou um app de fiado, usou pouco e voltou ao papel.",
+  "objection": "Escrever no papel é mais rápido que abrir o celular com a loja cheia",
+  "habit": "você recebe vários pagamentos por Pix na sua chave"
+ },
+ {
+  "id": "P019",
+  "name": "Hugo",
+  "age": 52,
+  "segment": "Dono de salão ou loja de roupa",
+  "income": 3000,
+  "behaviour": "Caderneta fiel",
+  "behaviour_how": "Anota tudo no caderno há anos e confia mais no papel que em qualquer app.",
+  "objection": "Escrever no papel é mais rápido que abrir o celular com a loja cheia",
+  "habit": "no fim do mês você soma as páginas da caderneta para saber quanto tem a receber"
+ },
+ {
+  "id": "P020",
+  "name": "Jordan",
+  "age": 31,
+  "segment": "Dono de mercadinho ou açougue",
+  "income": 3000,
+  "behaviour": "Planilha ou WhatsApp",
+  "behaviour_how": "Já tentou controlar em planilha ou nas mensagens do WhatsApp.",
+  "objection": "Meu cliente não vai abrir link nenhum",
+  "habit": "você usa o WhatsApp o dia todo para falar com clientes e fornecedores"
+ }
+]

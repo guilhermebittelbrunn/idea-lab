@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha resolve e eu já me viro assim. A parte de avisar a renovação e mandar o Pix me interessa porque eu fico sem graça de cobrar, mas eu testaria no grátis e provavelmente não pagaria no primeiro mês.",
+  "objection": "Já uso MFIT ou Tecnofit e eles fazem boa parte disso. Por que eu ia trocar a planilha, que é de graça, por mais um app pago?",
+  "would_change_my_mind": "Se o aviso de renovação com a mensagem pronta no WhatsApp funcionasse de verdade e eu visse alunos meus pagando mais rápido sem eu precisar cobrar.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

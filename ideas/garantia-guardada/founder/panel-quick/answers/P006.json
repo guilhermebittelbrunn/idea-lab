@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já paguei conserto de aparelho que talvez ainda estivesse na garantia, então o aviso 30 dias antes me interessa. Com filhos e a casa cheia de coisa, passo de 10 produtos fácil, e R$ 29 por ano é pouco perto de um conserto.",
+  "objection": "Dar trabalho cadastrar cada produto à mão. Já guardo nota em pasta no Drive e uso planilha, então só pago se for mais rápido que isso.",
+  "would_change_my_mind": "Se eu precisasse cadastrar tudo manualmente sem ler a nota por foto ou PDF, eu ficaria na pasta do Drive.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}

@@ -1,0 +1,137 @@
+{
+ "business": "Assinaturas em Dia (web app que avisa antes de cada renovação de assinatura)",
+ "seed": 197763,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 1,
+ "passes": 19,
+ "buy_rate": 0.05,
+ "by_segment": [
+  [
+   "Profissional estabelecido",
+   8,
+   0.125
+  ],
+  [
+   "Responsável pelas contas da casa",
+   4,
+   0.0
+  ],
+  [
+   "Jovem profissional",
+   8,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Caçador de teste grátis",
+   3,
+   0.3333333333333333
+  ],
+  [
+   "Pai ou mãe que paga tudo",
+   3,
+   0.0
+  ],
+  [
+   "Contra mais um app",
+   3,
+   0.0
+  ],
+  [
+   "Só confia na fatura",
+   4,
+   0.0
+  ],
+  [
+   "Esquecido",
+   4,
+   0.0
+  ],
+  [
+   "Organizado de planilha",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$90,000 and up",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "under $51,000",
+   6,
+   0.0
+  ],
+  [
+   "$51,000 to $90,000",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   17,
+   [
+    "Não conheço a marca e não confio que vou lembrar de abrir um painel onde preciso cadastrar tudo à mão. Já tenho pouca paciência pra isso e a versão grátis até 5 não cobre as assinaturas da família toda, mas eu nem chegaria a pagar antes de ver se uso.",
+    "Não quero mais um app para cadastrar à mão nem pagar mensalidade para controlar mensalidades. Eu já fui cobrado por teste grátis esquecido, mas uma nota no celular ou um alerta no calendário resolve isso sem custo."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Eu tenho poucas assinaturas e já sei quais são, o app do cartão e uma planilha dão conta. O grátis até 5 cobriria o meu caso, então não pagaria nada.",
+    "Eu já controlo tudo numa planilha e vejo as cobranças na fatura e no app do banco. Cadastrar tudo à mão de novo é trabalho que já faço, e o plano grátis até 5 já cobriria o que eu quisesse testar."
+   ],
+   [
+    "P017",
+    "P020"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   1,
+   [
+    "Já fui cobrado por teste grátis que esqueci de cancelar, e vivo com mais de 5 assinaturas e testes rodando, então o limite do grátis estoura rápido. Por R$ 4,90 não dói, pago o mensal para ver se o aviso funciona."
+   ],
+   [
+    "P015"
+   ]
+  ]
+ ],
+ "flip": [
+  "Importar as assinaturas automaticamente da fatura do cartão ou do e-mail, e um aviso que chegue sem eu precisar abrir nada.",
+  "Que o plano grátis cobrisse todas as minhas assinaturas, sem limite de 5 e sem cadastro pesado, só com o aviso por e-mail antes do fim do teste.",
+  "Um aviso que viesse do próprio banco ou do cartão, sem eu ter que digitar nada, ou ter sido cobrado de novo num teste grátis e o app ter avisado a tempo.",
+  "Puxar as assinaturas sozinho, sem digitar nada, e de forma segura. Só pagaria se evitasse uma cobrança que eu esqueci.",
+  "Que ele puxasse as assinaturas sozinho da fatura do cartão, sem eu digitar nada.",
+  "Importar automático das assinaturas a partir da fatura sem dar acesso ao cartão, ou um lembrete de teste grátis que eu não consiga fazer na planilha ou no calendário.",
+  "Importar as assinaturas sozinho da fatura do cartão ou do e-mail, sem eu digitar nada.",
+  "Se o banco ou o cartão já me mostrasse isso sozinho, sem cadastro e sem cobrança.",
+  "Se detectasse as assinaturas sozinho pela fatura, sem eu digitar nada, e fosse grátis.",
+  "Se detectasse as assinaturas sozinho pela fatura do cartão e avisasse por push ou WhatsApp, e se o plano grátis cobrisse tudo.",
+  "Que ele puxasse as assinaturas sozinho da fatura, sem eu digitar nada, e o aviso de renovação chegasse no app do banco ou no WhatsApp.",
+  "Ele me avisar de testes grátis sem eu precisar cadastrar nada, por exemplo lendo meus e-mails ou fatura, e ser de uma marca que eu já tenha ouvido falar.",
+  "Importar automático da fatura sem pedir acesso ao banco, ou o aviso de renovação chegar sem eu cadastrar nada.",
+  "Se puxasse as assinaturas sozinho da fatura ou do e-mail, sem digitar nada, e me avisasse sem eu abrir nada.",
+  "Se ele puxasse as assinaturas sozinho da fatura do cartão, sem eu ter que digitar nada, e me avisasse mesmo assim.",
+  "Ler o e-mail da fatura ou o cartão sozinho para detectar as assinaturas e os testes grátis, sem eu cadastrar nada.",
+  "Ler as assinaturas direto da fatura sem eu digitar nada, de forma segura, e o aviso de renovação continuar grátis.",
+  "Cadastro automático a partir da fatura (sem acesso ao cartão, por exemplo importando o extrato) ou um aviso que realmente me salvasse de uma cobrança de teste grátis que eu esqueci.",
+  "Importar as assinaturas sozinho a partir da fatura, sem acesso direto ao cartão, ou avisos de aumento de preço que a minha planilha não pega."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

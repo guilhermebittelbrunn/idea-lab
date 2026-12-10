@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já leio o contrato inteiro e, se travar num termo, jogo no ChatGPT ou pesquiso no Google de graça. Pagar para um site fazer o que eu já faço não me convence.",
+  "objection": "O ChatGPT faz isso de graça. Não sei por que a análise deles seria mais confiável que a que eu já consigo, e ainda vem com aviso de que não substitui advogado.",
+  "would_change_my_mind": "Ver um exemplo de relatório real mostrando algo que eu não pegaria sozinho, e usar o grátis de 5 páginas para comprovar que acha cláusula escondida melhor que o ChatGPT.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 60
+}

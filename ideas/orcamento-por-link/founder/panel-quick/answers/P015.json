@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O grátis até 5 eu até testava, mas pagar mensalidade eu não pago antes de ver o serviço fechando por causa disso. Já fui cobrado por app que nem usava, e mês fraco mensalidade pesa.",
+  "objection": "Assinatura mensal que cobra sem avisar e só serve se eu fechar mais serviço. Meus clientes já aceitam no zap, não sei se vão abrir link.",
+  "would_change_my_mind": "Poder pagar só quando usar, sem renovar sozinho, ou ver o cliente aceitando pelo link no grátis e eu fechando serviço mais rápido.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}
