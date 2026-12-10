@@ -1,19 +1,19 @@
 ---
 etapa: brand
 veredito: continue
-data: 2026-12-09
-resumo: 4 nomes passaram na checagem; recomendado Cotamor (cota + amor), com cotamor.com e cotamor.com.br livres e sem marca igual achada. Tema Solstice da hallmark, creme e marrom com vermelhão; falta escolher o nome no board.
+data: 2026-12-10
+resumo: O nome é Cotamor (cota + amor), escolhido no board entre 4 que passaram; cotamor.com, cotamor.com.br e @cotamor livres. Tema Solstice da hallmark: creme, marrom tinta e um vermelhão por tela, Yeseva One com Archivo.
 ---
 
-# Marca: nome em escolha (recomendado: Cotamor)
+# Marca: Cotamor
 
-> **Etapa:** Marca (`/brand`) · **Veredito:** continue · 2026-12-09
+> **Etapa:** Marca (`/brand`) · **Veredito:** continue · 2026-12-10
 >
-> 4 nomes passaram na checagem; recomendado Cotamor (cota + amor), com cotamor.com e cotamor.com.br livres e sem
-> marca igual achada. Tema Solstice da hallmark, creme e marrom com vermelhão; falta escolher o nome no board.
+> O nome é Cotamor (cota + amor), escolhido no board entre 4 que passaram; cotamor.com, cotamor.com.br e @cotamor
+> livres. Tema Solstice da hallmark: creme, marrom tinta e um vermelhão por tela, Yeseva One com Archivo.
 >
-> **Próximo passo:** a escolha do nome no board. Com o nome, esta etapa grava `product.name` no `kickoff.json`, e o
-> `/screens` desenha as telas com o tema Solstice e as cores daqui.
+> **Próximo passo:** o `/screens` desenha as telas com o nome Cotamor, o tema Solstice e as cores daqui. Antes de
+> registrar o nome, conferir à mão INPI, USPTO, EUIPO, IMPI e WIPO, e os perfis em X, TikTok e LinkedIn.
 
 ## Nome
 
@@ -42,7 +42,7 @@ Checagem feita em 2026-12-09:
 | Confeti | festa, "confete" | lê "confetti" | "confeti" | CONFETTI vivo nos EUA nas classes 35, 38 e 42 | `confeti.com` e `.com.br` ocupados | — | nenhuma | reprovado (marca) |
 | Bodalia, Casalia, Brindo, Casório, Nupcia, Presentia, Cotinha, Dádiva | — | — | — | — | `.com` ocupado em todos; `.com.br` ocupado na maioria | — | — | reprovados (domínio) |
 
-**Recomendado: Cotamor.** É o único dos quatro que é inventado, e por isso o que tem mais chance de registro e de
+**Escolhido: Cotamor** (resposta no board em 2026-12-10, a mesma recomendação desta etapa). É o único dos quatro que é inventado, e por isso o que tem mais chance de registro e de
 ficar com a primeira posição quando alguém busca o nome. Diz o que o produto faz para quem lê em português (a lista
 é de cotas, e o convidado dá a cota com um recado), se lê sem esforço em espanhol e não tem sentido estranho em
 inglês. Tem `.com`, `.com.br` e o Instagram livres com o mesmo nome. O custo: em inglês o nome é opaco, então lá ele
@@ -60,7 +60,7 @@ checado como global.
 | en | COH-tah-mor | Every gift lands in full. | wedding gift list with no fees |
 | es | co-ta-MOR | Cada regalo llega completo. | mesa de regalos de boda sin comisión |
 
-As linhas de en e es valem para os quatro nomes; troque só o nome.
+As taglines não dependem do nome; em en, o Cotamor sempre aparece com o descritor.
 
 ## Voz
 
@@ -127,6 +127,5 @@ serifada; o rodapé "feito com <nome>" no site do casal, que é o canal de indic
 
 ## Perguntas em aberto
 
-- **Nome:** Cotamor, Juntos, Arroz ou Mimo Dois. Perguntado no board.
-- X, TikTok e LinkedIn com o identificador do nome escolhido: conferir à mão antes de registrar.
-- INPI, USPTO, EUIPO, IMPI e WIPO: consulta à mão nas classes 35, 42 e 45 antes de investir no nome.
+- X, TikTok e LinkedIn com `cotamor`: conferir à mão antes de registrar.
+- INPI, USPTO, EUIPO, IMPI e WIPO para Cotamor: consulta à mão nas classes 35, 42 e 45 antes de investir no nome.
