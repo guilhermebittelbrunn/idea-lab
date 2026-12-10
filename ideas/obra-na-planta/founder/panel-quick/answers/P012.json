@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu pago o boleto que a construtora manda e só olho se algo parece estranho. Não vou dar os dados do meu contrato para um app que não conheço, mesmo vindo do grupo do prédio.",
+  "objection": "Não quero dar dados do meu contrato a um app que não conheço. Também não sei se o cálculo está certo, e R$ 19,90 por mês por algo que só uso quando a obra atrasa parece muito.",
+  "would_change_my_mind": "Se a construtora ou um vizinho de confiança já tivesse usado e conseguido a indenização, e o app mostrasse que não guarda dados sensíveis do contrato.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

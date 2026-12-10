@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Minha obra não está atrasada e nenhuma cobrança me assustou, então eu não estou com problema agora. Eu só procuro ajuda quando dá problema, e não vou pagar todo mês por antecipação.",
+  "objection": "Não quero dar dados do meu contrato a um app que não conheço, e o link de um vizinho no grupo de WhatsApp não me diz se eles são sérios.",
+  "would_change_my_mind": "A construtora atrasar a entrega ou chegar uma parcela que eu não entendo, e eu ver que o plano grátis funciona sem eu cadastrar o contrato inteiro.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}

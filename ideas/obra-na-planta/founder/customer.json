@@ -1,0 +1,70 @@
+{
+  "business": "Obra na Planta (app de acompanhamento de contrato de imóvel na planta)",
+  "target": "Brasileiro pessoa física que comprou imóvel na planta e paga parcelas corrigidas pelo INCC à construtora durante a obra",
+  "segments": [
+    {
+      "name": "MCMV faixas 2 a 4",
+      "share": 0.5,
+      "income": [
+        2640,
+        12000
+      ]
+    },
+    {
+      "name": "Médio padrão",
+      "share": 0.4,
+      "income": [
+        8000,
+        25000
+      ]
+    },
+    {
+      "name": "Investidor pequeno (comprou para revender ou alugar)",
+      "share": 0.1,
+      "income": [
+        10000,
+        30000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Confere tudo",
+      "share": 0.2,
+      "how": "Guarda boleto e contrato, confere cada reajuste e pesquisa no Google antes de pagar"
+    },
+    {
+      "name": "Delega à construtora",
+      "share": 0.3,
+      "how": "Paga o boleto que chega e só olha quando algo parece estranho"
+    },
+    {
+      "name": "Resolve no grupo do prédio",
+      "share": 0.2,
+      "how": "Pergunta no grupo de WhatsApp dos compradores e segue o que a maioria faz"
+    },
+    {
+      "name": "Só age com problema",
+      "share": 0.2,
+      "how": "Só procura ajuda quando a obra atrasa ou chega cobrança que não entende"
+    },
+    {
+      "name": "Só grátis",
+      "share": 0.1,
+      "how": "Usa a calculadora grátis e desconfia de assinatura de app"
+    }
+  ],
+  "objections": [
+    "Uma calculadora grátis do Banco Central já corrige o valor",
+    "A obra pode entregar no prazo e eu paguei à toa",
+    "Pago R$ 19,90 por mês durante 2 a 3 anos para receber uma indenização que só vem na entrega",
+    "Quem garante que a conta bate com a do meu contrato e que a carta vale algo",
+    "Não quero dar dados do meu contrato a um app que não conheço",
+    "Prefiro pagar um advogado só se der problema"
+  ],
+  "habits": [
+    "Está em grupo de WhatsApp do empreendimento",
+    "Recebe o boleto da construtora por e-mail ou app da construtora",
+    "Já ouviu falar de INCC só quando a parcela subiu"
+  ]
+}

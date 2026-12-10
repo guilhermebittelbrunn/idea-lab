@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Só procuro ajuda quando a obra atrasa ou chega cobrança que eu não entendo, e hoje não é o caso. Pagar todo mês por 2 ou 3 anos por uma indenização que só vem na entrega não me convence.",
+  "objection": "Vou pagar R$ 19,90 todo mês durante anos por uma indenização que só recebo na entrega, se a construtora pagar. O app não garante nada na Justiça.",
+  "would_change_my_mind": "Cobrar só quando a obra realmente atrasar, ou um valor único baixo, e o plano grátis já conferir o INCC do boleto que eu não entendo.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

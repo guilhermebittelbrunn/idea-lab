@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "O plano grátis já me deixa conferir a parcela com o boleto, e isso eu uso se o pessoal do grupo usar. Pagar todo mês por um aviso de atraso que só vale daqui a anos não faz sentido agora; se a obra atrasar eu vejo com um advogado.",
+  "objection": "Pagar R$ 19,90 por mês por uma indenização que só chega na entrega e que depende de a construtora aceitar a carta. Não sei se o cálculo e a carta de um app seguram na Justiça.",
+  "would_change_my_mind": "Ver no grupo vários vizinhos usando o pago e a carta funcionando com a construtora do nosso prédio, ou um preço único baixo só quando o prazo estourar.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

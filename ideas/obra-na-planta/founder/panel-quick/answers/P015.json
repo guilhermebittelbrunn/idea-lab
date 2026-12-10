@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu deixo a construtora cuidar disso e só olho o boleto quando acho estranho. Pagar todo mês por uma indenização que só vem na entrega, e que talvez nem venha, não faz sentido pra mim agora.",
+  "objection": "Pago R$ 19,90 por mês durante 2 ou 3 anos para receber uma indenização que só vem na entrega, e se a obra não atrasar eu paguei à toa.",
+  "would_change_my_mind": "Ver que a construtora já passou do prazo e da tolerância, ou só pagar no momento em que o atraso for real, sem mensalidade antes.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

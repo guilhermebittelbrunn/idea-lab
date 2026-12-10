@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já confiro o reajuste sozinha com a calculadora do Banco Central, que é grátis, e o plano grátis só faz isso. Pagar R$ 19,90 por mês por um aviso de indenização que só vale daqui a anos não cabe no meu orçamento agora.",
+  "objection": "A calculadora do Banco Central já faz a correção de graça. A indenização só vale depois de 180 dias de atraso, e eu nem sei se a obra vai atrasar. Pagar todo mês por algo que talvez eu nunca use não faz sentido.",
+  "would_change_my_mind": "Se a construtora já estivesse atrasada e o app me mostrasse a indenização em reais com o cálculo aberto para eu conferir, eu pagaria uma vez só, não todo mês.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

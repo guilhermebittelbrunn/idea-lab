@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Luis",
+  "age": 32,
+  "segment": "Médio padrão",
+  "income": 13000,
+  "behaviour": "Só age com problema",
+  "behaviour_how": "Só procura ajuda quando a obra atrasa ou chega cobrança que não entende",
+  "objection": "Uma calculadora grátis do Banco Central já corrige o valor",
+  "habit": "Recebe o boleto da construtora por e-mail ou app da construtora"
+ },
+ {
+  "id": "P002",
+  "name": "Talia",
+  "age": 43,
+  "segment": "Médio padrão",
+  "income": 17000,
+  "behaviour": "Só age com problema",
+  "behaviour_how": "Só procura ajuda quando a obra atrasa ou chega cobrança que não entende",
+  "objection": "Pago R$ 19,90 por mês durante 2 a 3 anos para receber uma indenização que só vem na entrega",
+  "habit": "Recebe o boleto da construtora por e-mail ou app da construtora"
+ },
+ {
+  "id": "P003",
+  "name": "Nia",
+  "age": 25,
+  "segment": "Médio padrão",
+  "income": 10000,
+  "behaviour": "Resolve no grupo do prédio",
+  "behaviour_how": "Pergunta no grupo de WhatsApp dos compradores e segue o que a maioria faz",
+  "objection": "A obra pode entregar no prazo e eu paguei à toa",
+  "habit": "Já ouviu falar de INCC só quando a parcela subiu"
+ },
+ {
+  "id": "P004",
+  "name": "Ivy",
+  "age": 41,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 9000,
+  "behaviour": "Confere tudo",
+  "behaviour_how": "Guarda boleto e contrato, confere cada reajuste e pesquisa no Google antes de pagar",
+  "objection": "Uma calculadora grátis do Banco Central já corrige o valor",
+  "habit": "Está em grupo de WhatsApp do empreendimento"
+ },
+ {
+  "id": "P005",
+  "name": "Zara",
+  "age": 27,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 7000,
+  "behaviour": "Só age com problema",
+  "behaviour_how": "Só procura ajuda quando a obra atrasa ou chega cobrança que não entende",
+  "objection": "Não quero dar dados do meu contrato a um app que não conheço",
+  "habit": "Já ouviu falar de INCC só quando a parcela subiu"
+ },
+ {
+  "id": "P006",
+  "name": "Declan",
+  "age": 35,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 7000,
+  "behaviour": "Resolve no grupo do prédio",
+  "behaviour_how": "Pergunta no grupo de WhatsApp dos compradores e segue o que a maioria faz",
+  "objection": "A obra pode entregar no prazo e eu paguei à toa",
+  "habit": "Está em grupo de WhatsApp do empreendimento"
+ },
+ {
+  "id": "P007",
+  "name": "Harper",
+  "age": 45,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 9000,
+  "behaviour": "Delega à construtora",
+  "behaviour_how": "Paga o boleto que chega e só olha quando algo parece estranho",
+  "objection": "Pago R$ 19,90 por mês durante 2 a 3 anos para receber uma indenização que só vem na entrega",
+  "habit": "Recebe o boleto da construtora por e-mail ou app da construtora"
+ },
+ {
+  "id": "P008",
+  "name": "Arjun",
+  "age": 41,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 12000,
+  "behaviour": "Confere tudo",
+  "behaviour_how": "Guarda boleto e contrato, confere cada reajuste e pesquisa no Google antes de pagar",
+  "objection": "Quem garante que a conta bate com a do meu contrato e que a carta vale algo",
+  "habit": "Está em grupo de WhatsApp do empreendimento"
+ },
+ {
+  "id": "P009",
+  "name": "Leila",
+  "age": 29,
+  "segment": "Médio padrão",
+  "income": 23000,
+  "behaviour": "Confere tudo",
+  "behaviour_how": "Guarda boleto e contrato, confere cada reajuste e pesquisa no Google antes de pagar",
+  "objection": "Pago R$ 19,90 por mês durante 2 a 3 anos para receber uma indenização que só vem na entrega",
+  "habit": "Já ouviu falar de INCC só quando a parcela subiu"
+ },
+ {
+  "id": "P010",
+  "name": "Chloe",
+  "age": 25,
+  "segment": "Investidor pequeno (comprou para revender ou alugar)",
+  "income": 26000,
+  "behaviour": "Confere tudo",
+  "behaviour_how": "Guarda boleto e contrato, confere cada reajuste e pesquisa no Google antes de pagar",
+  "objection": "Quem garante que a conta bate com a do meu contrato e que a carta vale algo",
+  "habit": "Recebe o boleto da construtora por e-mail ou app da construtora"
+ },
+ {
+  "id": "P011",
+  "name": "Felix",
+  "age": 37,
+  "segment": "Médio padrão",
+  "income": 17000,
+  "behaviour": "Delega à construtora",
+  "behaviour_how": "Paga o boleto que chega e só olha quando algo parece estranho",
+  "objection": "Quem garante que a conta bate com a do meu contrato e que a carta vale algo",
+  "habit": "Está em grupo de WhatsApp do empreendimento"
+ },
+ {
+  "id": "P012",
+  "name": "Ben",
+  "age": 33,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 9000,
+  "behaviour": "Delega à construtora",
+  "behaviour_how": "Paga o boleto que chega e só olha quando algo parece estranho",
+  "objection": "Não quero dar dados do meu contrato a um app que não conheço",
+  "habit": "Recebe o boleto da construtora por e-mail ou app da construtora"
+ },
+ {
+  "id": "P013",
+  "name": "Pablo",
+  "age": 30,
+  "segment": "Médio padrão",
+  "income": 12000,
+  "behaviour": "Só age com problema",
+  "behaviour_how": "Só procura ajuda quando a obra atrasa ou chega cobrança que não entende",
+  "objection": "A obra pode entregar no prazo e eu paguei à toa",
+  "habit": "Está em grupo de WhatsApp do empreendimento"
+ },
+ {
+  "id": "P014",
+  "name": "Kofi",
+  "age": 43,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 8000,
+  "behaviour": "Só grátis",
+  "behaviour_how": "Usa a calculadora grátis e desconfia de assinatura de app",
+  "objection": "Uma calculadora grátis do Banco Central já corrige o valor",
+  "habit": "Já ouviu falar de INCC só quando a parcela subiu"
+ },
+ {
+  "id": "P015",
+  "name": "Daniel",
+  "age": 36,
+  "segment": "Médio padrão",
+  "income": 13000,
+  "behaviour": "Delega à construtora",
+  "behaviour_how": "Paga o boleto que chega e só olha quando algo parece estranho",
+  "objection": "Pago R$ 19,90 por mês durante 2 a 3 anos para receber uma indenização que só vem na entrega",
+  "habit": "Já ouviu falar de INCC só quando a parcela subiu"
+ },
+ {
+  "id": "P016",
+  "name": "Mason",
+  "age": 25,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 6000,
+  "behaviour": "Só grátis",
+  "behaviour_how": "Usa a calculadora grátis e desconfia de assinatura de app",
+  "objection": "Uma calculadora grátis do Banco Central já corrige o valor",
+  "habit": "Está em grupo de WhatsApp do empreendimento"
+ },
+ {
+  "id": "P017",
+  "name": "Lena",
+  "age": 34,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 3000,
+  "behaviour": "Resolve no grupo do prédio",
+  "behaviour_how": "Pergunta no grupo de WhatsApp dos compradores e segue o que a maioria faz",
+  "objection": "Pago R$ 19,90 por mês durante 2 a 3 anos para receber uma indenização que só vem na entrega",
+  "habit": "Está em grupo de WhatsApp do empreendimento"
+ },
+ {
+  "id": "P018",
+  "name": "Omar",
+  "age": 34,
+  "segment": "Médio padrão",
+  "income": 20000,
+  "behaviour": "Resolve no grupo do prédio",
+  "behaviour_how": "Pergunta no grupo de WhatsApp dos compradores e segue o que a maioria faz",
+  "objection": "Prefiro pagar um advogado só se der problema",
+  "habit": "Está em grupo de WhatsApp do empreendimento"
+ },
+ {
+  "id": "P019",
+  "name": "Marcus",
+  "age": 37,
+  "segment": "Investidor pequeno (comprou para revender ou alugar)",
+  "income": 13000,
+  "behaviour": "Delega à construtora",
+  "behaviour_how": "Paga o boleto que chega e só olha quando algo parece estranho",
+  "objection": "Não quero dar dados do meu contrato a um app que não conheço",
+  "habit": "Recebe o boleto da construtora por e-mail ou app da construtora"
+ },
+ {
+  "id": "P020",
+  "name": "June",
+  "age": 45,
+  "segment": "MCMV faixas 2 a 4",
+  "income": 9000,
+  "behaviour": "Delega à construtora",
+  "behaviour_how": "Paga o boleto que chega e só olha quando algo parece estranho",
+  "objection": "Prefiro pagar um advogado só se der problema",
+  "habit": "Já ouviu falar de INCC só quando a parcela subiu"
+ }
+]

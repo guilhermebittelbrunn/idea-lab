@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Pagar todo mes agora por uma indenizacao que talvez nem exista e so vem na entrega, la na frente, nao fecha pra mim. Ganho pouco e cada real conta. Eu usaria o plano gratis pra conferir o boleto e so.",
+  "objection": "Vou pagar R$ 19,90 por 2 ou 3 anos sem saber se a obra vai atrasar de verdade, e o dinheiro so vem na entrega, se a construtora pagar.",
+  "would_change_my_mind": "Pagar so no mes em que o prazo e a tolerancia vencerem, ou um preco unico bem baixo, ou o grupo do predio inteiro ja usando e dizendo que funcionou.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

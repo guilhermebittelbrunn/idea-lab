@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu pago o boleto que a construtora manda e só olho se algo parecer estranho. Não tenho motivo agora para pagar R$ 19,90 por mês por um app que eu nem sei se bate com o meu contrato.",
+  "objection": "Quem garante que a conta do app bate com a do meu contrato e que essa carta vale alguma coisa? Cada contrato tem sua regra de INCC e o app não é advogado nem garante nada.",
+  "would_change_my_mind": "Ver o app conferindo o meu contrato real e achando uma diferença no boleto, ou vizinho do prédio dizendo que usou a carta e a construtora respondeu.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 19.9,
+  "price_too_expensive": 39
+}

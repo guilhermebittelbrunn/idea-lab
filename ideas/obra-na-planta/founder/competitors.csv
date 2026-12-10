@@ -1,0 +1,9 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+Calculadora do cidadão (Banco Central),substitute,https://www.bcb.gov.br/,web (Brasil),grátis,corrige um valor entre duas datas por índice,n/d,n/d,n/d,2026-12-10
+Calculadora INCC (MySide),substitute,https://myside.com.br/calculadora-incc,web (Brasil),grátis,corrige o INCC-M por período; o portal vive de guias e leads imobiliários,n/d,n/d,n/d,2026-12-10
+Calculadora INCC (Partnr),substitute,https://www.partnr.ai/calculadoras/incc,web (Brasil),grátis,calculadora de INCC,n/d,n/d,n/d,2026-12-10
+Meu MRV / Cury Cliente / app Tenda,indirect,https://apps.apple.com/es/app/cury-cliente/id6504584275,app da construtora (Brasil),grátis para o comprador da própria construtora,boleto extrato andamento da obra e antecipação de parcelas,n/d,n/d,n/d,2026-12-10
+Homepay,indirect,https://www.portaltela.com/economia/2026/07/03/apps-de-atendimento-otimizam-a-gestao-de-imoveis/,app (Brasil),n/d,acompanhamento da obra à distância para o cliente final,n/d,n/d,n/d,2026-12-10
+Advogado de direito imobiliário (ex. Rosenbaum),substitute,https://www.rosenbaum.adv.br/advogado-especialista-em-direito-imobiliario/multa-por-atraso-na-entrega-de-imovel/,escritório (Brasil),n/d (honorários não publicados),ação por atraso na entrega e cálculo da multa,n/d,n/d,n/d,2026-12-10
+Jusbrasil Encontre um Advogado,indirect,https://www.jusbrasil.com.br/advogados/atraso-na-entrega-de-imovel/,diretório (Brasil),n/d,diretório de advogados por tema,n/d,n/d,n/d,2026-12-10
+Orientação do Idec e do Creci-ES,substitute,https://idec.org.br/print/30552,web (Brasil),grátis,texto sobre atraso tolerância e indenização,n/d,n/d,n/d,2026-12-10

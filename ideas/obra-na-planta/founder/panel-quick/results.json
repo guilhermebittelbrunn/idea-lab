@@ -1,0 +1,156 @@
+{
+ "business": "Obra na Planta (app de acompanhamento de contrato de imóvel na planta)",
+ "seed": 13435,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Médio padrão",
+   8,
+   0.0
+  ],
+  [
+   "MCMV faixas 2 a 4",
+   10,
+   0.0
+  ],
+  [
+   "Investidor pequeno (comprou para revender ou alugar)",
+   2,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Só age com problema",
+   4,
+   0.0
+  ],
+  [
+   "Resolve no grupo do prédio",
+   4,
+   0.0
+  ],
+  [
+   "Confere tudo",
+   4,
+   0.0
+  ],
+  [
+   "Delega à construtora",
+   6,
+   0.0
+  ],
+  [
+   "Só grátis",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$13,000 and up",
+   8,
+   0.0
+  ],
+  [
+   "$9,000 to $13,000",
+   7,
+   0.0
+  ],
+  [
+   "under $9,000",
+   5,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   9,
+   [
+    "Só ia atrás disso se a obra atrasasse de verdade. A correção do INCC eu consigo conferir numa calculadora grátis do Banco Central, e o plano grátis já cobre isso. Pagar R$ 19,90 por mês por um aviso que só serve daqui a anos não faz sentido pra mim agora.",
+    "Eu já confiro o reajuste sozinha com a calculadora do Banco Central, que é grátis, e o plano grátis só faz isso. Pagar R$ 19,90 por mês por um aviso de indenização que só vale daqui a anos não cabe no meu orçamento agora."
+   ],
+   [
+    "P001",
+    "P004"
+   ]
+  ],
+  [
+   "timing",
+   4,
+   [
+    "Só procuro ajuda quando a obra atrasa ou chega cobrança que eu não entendo, e hoje não é o caso. Pagar todo mês por 2 ou 3 anos por uma indenização que só vem na entrega não me convence.",
+    "Eu já confiro as parcelas sozinha com o boleto e o contrato, e o plano grátis já faz a correção de cada parcela. Pagar R$ 19,90 por mês durante anos por uma indenização que só vem na entrega, e que talvez nem aconteça, não fecha pra mim agora."
+   ],
+   [
+    "P002",
+    "P009"
+   ]
+  ],
+  [
+   "need",
+   3,
+   [
+    "Eu só uso o plano grátis se o pessoal do grupo usar, conferir o boleto já me basta. Pagar R$ 19,90 por mês por uma indenização que só sai se a obra atrasar mais de 180 dias, e que ainda depende de eu brigar com a construtora, não vale agora.",
+    "Minha obra não está atrasada e nenhuma cobrança me preocupou, então não tenho problema agora. Pagar R$ 19,90 por mês por um aviso que pode nunca servir é jogar dinheiro fora; uso o plano grátis pra conferir a parcela, se o vizinho achou útil."
+   ],
+   [
+    "P003",
+    "P013"
+   ]
+  ],
+  [
+   "price",
+   3,
+   [
+    "Ganho uns 7 mil por ano, R$ 19,90 por mês pra conferir boleto é muito. A correção grátis já me serve, e a indenização só vale se a obra atrasar, aí eu veria com o grupo.",
+    "Eu só uso o que é grátis, e a calculadora do Banco Central já corrige o valor sem eu pagar nada. R$ 19,90 por mês é muito para quem ganha o que eu ganho."
+   ],
+   [
+    "P006",
+    "P014"
+   ]
+  ],
+  [
+   "habit",
+   1,
+   [
+    "Eu deixo a construtora cuidar disso e pago o boleto que chega. Se algum dia der problema de verdade, eu pago um advogado, não assino mais um app por mês."
+   ],
+   [
+    "P020"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "A obra atrasar e eu precisar da carta e do cálculo da indenização, ou ver que alguém do prédio conseguiu a indenização usando a carta.",
+  "Cobrar só quando a obra realmente atrasar, ou um valor único baixo, e o plano grátis já conferir o INCC do boleto que eu não entendo.",
+  "Ver no grupo alguém que recebeu a indenização com a carta, ou a obra já estar atrasada de verdade e pagar só quando precisar da carta.",
+  "Se a construtora já estivesse atrasada e o app me mostrasse a indenização em reais com o cálculo aberto para eu conferir, eu pagaria uma vez só, não todo mês.",
+  "A construtora atrasar a entrega ou chegar uma parcela que eu não entendo, e eu ver que o plano grátis funciona sem eu cadastrar o contrato inteiro.",
+  "Se a maioria do grupo do prédio já usasse e dissesse que funciona, ou se o pago só cobrasse quando a obra atrasar de fato, em pagamento único.",
+  "Cobrar só quando a indenização for paga, ou cobrar só no mês em que o atraso começar de verdade, e a construtora que me vendeu o imóvel ser uma que costuma atrasar.",
+  "Ver a conta do app batendo com o meu contrato por uns meses no plano grátis e algum vizinho do grupo dizendo que usou a carta e a construtora respondeu. Pagar só no ano em que a tolerância realmente vencer.",
+  "Pagar só quando houver atraso de fato (cobrança única na hora da carta), ou ver que a construtora do meu prédio já está atrasada e a indenização é certa.",
+  "Cobrança só quando houver atraso de fato (pagamento único pela carta), ou uma prova de que o cálculo bateu com contratos reais como o meu.",
+  "Ver o app conferindo o meu contrato real e achando uma diferença no boleto, ou vizinho do prédio dizendo que usou a carta e a construtora respondeu.",
+  "Se a construtora ou um vizinho de confiança já tivesse usado e conseguido a indenização, e o app mostrasse que não guarda dados sensíveis do contrato.",
+  "Pagar só quando a obra passar do prazo, ou um plano de uma vez só bem barato, ou a obra já estar atrasada.",
+  "Ver a indenização e a carta liberadas de graça, ou cobradas só uma vez e só quando a obra realmente passar do prazo.",
+  "Ver que a construtora já passou do prazo e da tolerância, ou só pagar no momento em que o atraso for real, sem mensalidade antes.",
+  "Se a carta e o cálculo da indenização fossem grátis, ou se eu pagasse só uma vez, e só quando a obra de fato atrasasse.",
+  "Pagar so no mes em que o prazo e a tolerancia vencerem, ou um preco unico bem baixo, ou o grupo do predio inteiro ja usando e dizendo que funcionou.",
+  "Ver no grupo vários vizinhos usando o pago e a carta funcionando com a construtora do nosso prédio, ou um preço único baixo só quando o prazo estourar.",
+  "Ver que a construtora errou o INCC de verdade numa parcela minha, ou um app de nome conhecido que funcione sem eu digitar dados sensíveis do contrato.",
+  "Se o vizinho me mostrasse que recuperou dinheiro com a carta e o app fosse todo de graça até eu realmente ter direito à indenização."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

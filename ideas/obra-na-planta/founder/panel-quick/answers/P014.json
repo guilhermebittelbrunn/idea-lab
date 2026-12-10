@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu só uso o que é grátis, e a calculadora do Banco Central já corrige o valor sem eu pagar nada. R$ 19,90 por mês é muito para quem ganha o que eu ganho.",
+  "objection": "Por que pagar assinatura se a calculadora grátis do Banco Central já faz a correção? E a indenização só vem na entrega, ainda longe, e não sei se a construtora paga.",
+  "would_change_my_mind": "Ver a indenização e a carta liberadas de graça, ou cobradas só uma vez e só quando a obra realmente passar do prazo.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu só uso o que é grátis. A calculadora do Banco Central já corrige a parcela, e o plano grátis só faz isso. Pagar assinatura mensal de app não faz parte do que eu faço.",
+  "objection": "Pra que pagar R$ 19,90 por mês se a parte de corrigir a parcela eu faço de graça no Banco Central? E a indenização só vale daqui a muito tempo, se a obra atrasar.",
+  "would_change_my_mind": "Se a carta e o cálculo da indenização fossem grátis, ou se eu pagasse só uma vez, e só quando a obra de fato atrasasse.",
+  "price_too_cheap": 3,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}
