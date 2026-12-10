@@ -1,0 +1,13 @@
+{
+  "id": "P085",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Minha obra nem atrasou e a parcela eu confiro quando chega o boleto. Não quero meter dados do meu contrato num app que não conheço, mesmo sem CPF.",
+  "objection": "Não conheço o app e não sei quem está por trás. R$ 149 é muito dinheiro pra mim por uma conta e uma carta que eu mesma ainda tenho que mandar.",
+  "would_change_my_mind": "Se a obra já estivesse atrasada além da tolerância e alguém de confiança, tipo meu vizinho, tivesse usado e a construtora tivesse respondido à carta.",
+  "price_too_cheap": 10,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 120
+}

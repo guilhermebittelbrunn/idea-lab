@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não ia dar os dados do meu contrato para um app que eu não conheço, mesmo sem CPF. Só ouvi falar de INCC quando a parcela subiu, e pagar R$ 149 por uma conta que eu mesmo confiro e uma carta que eu mesmo mando não me convence.",
+  "objection": "Não conheço o app nem quem está por trás, e a conta da indenização pode não valer nada se a construtora não pagar e eu ainda tiver que ir atrás de advogado.",
+  "would_change_my_mind": "Ver que a conta bate com a minha planilha e com o contrato, ter alguém conhecido que já usou e foi atendido, e só pagar depois de ver o resultado.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

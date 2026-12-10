@@ -1,0 +1,13 @@
+{
+  "id": "P052",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Até posso olhar o app grátis porque veio do grupo do prédio e não pede CPF, mas pagar R$ 149 por uma conta e uma carta eu mesmo teria de conferir. Só valeria se a entrega estourasse a tolerância, e isso hoje não é meu caso.",
+  "objection": "Não conheço o app nem quem faz. Não sei se a conta bate com o que um advogado ou a construtora vão aceitar, e a carta eu ainda teria de enviar sozinho.",
+  "would_change_my_mind": "Ver a conta de um caso real conferida por advogado ou pela comunidade do empreendimento, e a entrega já estourada de fato.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "A indenização só vem na entrega, então pagar R$ 149 agora é adiantar dinheiro, e a entrega ainda nem passou da tolerância. Se o grupo do prédio comprar e der certo eu olho, mas eu mesma não vou ser a primeira.",
+  "objection": "Pagar R$ 149 sem saber se a construtora vai pagar, e o app não garante nada nem indica advogado. Se eu já vou ter que mandar a carta sozinha, qual a diferença de fazer uma planilha?",
+  "would_change_my_mind": "Ver no grupo do prédio vizinhos que pagaram e receberam a indenização da construtora, ou o valor só ser cobrado se a construtora pagar.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

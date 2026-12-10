@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "A parte gratis eu uso, conferir o INCC contra o boleto me serve. Mas o pagamento so faz sentido se a obra atrasar alem dos 180 dias, e a indenizacao so vem na entrega, entao pagar R$ 149 agora seria adiantar dinheiro por algo que talvez nem aconteca.",
+  "objection": "A indenizacao so vem na entrega, entao eu pagaria R$ 149 do meu bolso antes de receber qualquer coisa, e o app nao garante que a construtora pague. Eu mesmo faco essa conta no Google de graca.",
+  "would_change_my_mind": "Pagar so quando a construtora efetivamente pagar a indenizacao, ou um valor bem menor, ou um exemplo da conta e da carta de outro cliente que eu possa conferir antes de pagar.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

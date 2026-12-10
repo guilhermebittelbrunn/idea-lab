@@ -1,0 +1,75 @@
+{
+ "n": 100,
+ "seed": 948010,
+ "customer": {
+  "business": "Obra na Planta, variante evento-carta (acompanhamento grátis e pagamento único no atraso)",
+  "target": "Brasileiro pessoa física que comprou imóvel na planta e paga parcelas corrigidas pelo INCC à construtora durante a obra",
+  "segments": [
+   {
+    "name": "MCMV faixas 3 e 4",
+    "share": 0.4,
+    "income": [
+     4400,
+     12000
+    ]
+   },
+   {
+    "name": "Médio padrão",
+    "share": 0.45,
+    "income": [
+     8000,
+     25000
+    ]
+   },
+   {
+    "name": "Investidor pequeno",
+    "share": 0.15,
+    "income": [
+     10000,
+     30000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Confere tudo",
+    "share": 0.2,
+    "how": "Guarda boleto e contrato, confere cada reajuste e pesquisa no Google antes de pagar"
+   },
+   {
+    "name": "Delega à construtora",
+    "share": 0.3,
+    "how": "Paga o boleto que chega e só olha quando algo parece estranho"
+   },
+   {
+    "name": "Resolve no grupo do prédio",
+    "share": 0.2,
+    "how": "Pergunta no grupo de WhatsApp dos compradores e segue o que a maioria faz"
+   },
+   {
+    "name": "Só age com problema",
+    "share": 0.2,
+    "how": "Só procura ajuda quando a obra atrasa ou chega cobrança que não entende"
+   },
+   {
+    "name": "Só grátis",
+    "share": 0.1,
+    "how": "Usa a calculadora grátis e desconfia de assinatura de app"
+   }
+  ],
+  "objections": [
+   "A calculadora grátis do Banco Central já corrige o valor",
+   "A obra pode entregar no prazo e eu nunca precisaria pagar",
+   "A indenização só vem na entrega, então pagar R$ 149 agora é adiantar dinheiro",
+   "Quem garante que a conta bate com o meu contrato e que a carta tem peso com a construtora",
+   "Não quero dar dados do contrato a um app que não conheço",
+   "Prefiro pagar advogado só se der problema, e ele cobra um percentual do que ganhar"
+  ],
+  "habits": [
+   "Está em grupo de WhatsApp do empreendimento",
+   "Recebe o boleto da construtora por e-mail ou app da construtora",
+   "Já ouviu falar de INCC só quando a parcela subiu"
+  ]
+ },
+ "pitch": "Obra na Planta acompanha de graça o seu contrato de imóvel na planta. Você cadastra o valor, as parcelas, o índice (INCC), a data de entrega e a tolerância de 180 dias. Todo mês o app busca o INCC no Banco Central e mostra quanto cada parcela deveria custar, para você conferir com o boleto. Você recebe aviso por e-mail quando o prazo de entrega e a tolerância estão acabando.\nSe a entrega passar da tolerância, você paga uma vez R$ 149 (pagamento único, com Pix) e recebe a conta da indenização de 1% ao mês do valor pago que a Lei 13.786/2018 prevê (paga na entrega do imóvel), atualizada mês a mês, e a carta de notificação à construtora em PDF, para você mesmo enviar.\nVocê entra pelo link que um vizinho do seu prédio mandou no grupo de WhatsApp. Não pedimos CPF nem o contrato em arquivo, só valores e datas.\nO app não é advogado, não indica advogado e não garante que a construtora pague nem o resultado na Justiça."
+}

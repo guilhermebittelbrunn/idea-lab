@@ -1,0 +1,13 @@
+{
+  "id": "P088",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A parte grátis eu até testaria se o grupo do prédio estivesse usando, mas pagar R$ 149 só vale se a obra atrasar, e isso ainda nem aconteceu. A calculadora do Banco Central já corrige o valor, então não vejo por que pagar.",
+  "objection": "Se o app não garante que a construtora pague e eu mesma tenho que mandar a carta, é pagar R$ 149 por uma conta que talvez eu faça de graça. Também não sei se posso confiar em app que eu não conheço.",
+  "would_change_my_mind": "Ver vários vizinhos do grupo dizendo que usaram e a construtora pagou a indenização, e o preço só ser cobrado se o atraso realmente acontecer.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

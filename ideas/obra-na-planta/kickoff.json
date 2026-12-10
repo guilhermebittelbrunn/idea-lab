@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "product": {
+    "name": "",
+    "tagline": "",
+    "problem": "Quem comprou imóvel na planta paga parcelas corrigidas pelo INCC durante 2 a 3 anos sem conseguir conferir o boleto, e quando a entrega passa da tolerância de 180 dias não sabe quanto a construtora deve (1% ao mês do valor pago, Lei 13.786/2018) nem como cobrar.",
+    "audience": "Comprador pessoa física de médio padrão (e pequeno investidor) que paga parcelas direto à construtora, a menos de um ano da entrega ou já dentro da tolerância; Rafael, 34, analista, apartamento de R$ 420 mil comprado em 2023, atento ao grupo de WhatsApp do prédio.",
+    "valueProposition": "",
+    "mode": "subscription",
+    "pricing": "",
+    "successMetric": "",
+    "outOfScope": "",
+    "competitors": "Calculadora do cidadão do Banco Central (grátis)\nCalculadoras de INCC da MySide e da Partnr (grátis)\nApps das construtoras (Meu MRV, Cury Cliente, Tenda): boleto e extrato, sem conferir o índice\nAdvogados de direito imobiliário que cobram só no êxito\nGuias do Idec e do Creci-ES (grátis)",
+    "defaultLocale": "pt-br"
+  },
+  "features": {
+    "onboarding": true,
+    "payments": false,
+    "organizations": false,
+    "notifications": true,
+    "uploads": false,
+    "magicLink": false,
+    "emails": true,
+    "analytics": false
+  },
+  "roles": [
+    {
+      "name": "Usuário",
+      "description": "Usa o produto no painel comum."
+    },
+    {
+      "name": "Admin",
+      "description": "Gerencia usuários e acompanha a operação."
+    }
+  ],
+  "rules": "",
+  "entities": [],
+  "flows": [],
+  "screens": [],
+  "brand": {
+    "primaryColor": "#18181b",
+    "accentColor": "#f4f4f5",
+    "radius": "md",
+    "font": "Geist",
+    "style": "minimal",
+    "tone": "",
+    "references": "",
+    "logoUrl": ""
+  }
+}

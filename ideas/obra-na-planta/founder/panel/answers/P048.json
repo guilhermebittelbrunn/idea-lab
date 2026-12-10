@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu deixo a construtora cuidar e só pago o boleto. Se a entrega atrasar eu penso nisso na hora, não agora, e R$ 149 por uma carta que eu mesmo mando e que não garante nada não me convence.",
+  "objection": "Quem garante que a conta bate com o meu contrato e que uma carta de um app tem peso com a construtora?",
+  "would_change_my_mind": "Ver que alguém do prédio conseguiu a indenização com essa carta, ou que a construtora aceita o cálculo.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

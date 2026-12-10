@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O app grátis até me interessa pra conferir o reajuste, mas pagar R$ 149 só se a entrega atrasar é coisa de depois, e eu não conheço esse app. Hoje eu só confiro o boleto e guardo o contrato, e não vou pagar por uma conta que não sei se vale na Justiça.",
+  "objection": "Não quero dar dados do contrato a um app que não conheço, e não sei se a conta de 1% ao mês aguenta uma conferência minha ou de um advogado.",
+  "would_change_my_mind": "Ver a fórmula e a fonte da conta explicadas com a lei, saber quem está por trás do app e ter reembolso se a conta não for aceita.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

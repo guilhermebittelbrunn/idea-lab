@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Minha obra nem atrasou, e a indenização só vem na entrega, então pagar R$ 149 agora é adiantar dinheiro sem saber se vou precisar. Se atrasar, a gente resolve no grupo do prédio e vejo o que a maioria faz.",
+  "objection": "Pagar R$ 149 antes de receber qualquer coisa da construtora, sem garantia nenhuma de que ela vai pagar.",
+  "would_change_my_mind": "Ver vários vizinhos do grupo usando e dizendo que a carta funcionou e a construtora pagou.",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 100,
+  "price_too_expensive": 149
+}

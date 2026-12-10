@@ -1,0 +1,13 @@
+{
+  "id": "P079",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A calculadora do Banco Central já corrige o valor de graça, e a parte de conferir boleto eu faço sozinho. Pagar R$ 149 por uma conta e uma carta em PDF que eu mesmo mando, sem advogado e sem garantia, não me convence.",
+  "objection": "Não sei se a conta e a carta valem na Justiça, e a entrega ainda nem passou da tolerância. Eu pesquisaria no Google e acharia modelo de carta e a conta de 1% ao mês de graça.",
+  "would_change_my_mind": "Se a entrega estourasse a tolerância e eu visse um exemplo da conta e da carta feitas por um advogado conhecido, por um preço bem menor.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 129
+}

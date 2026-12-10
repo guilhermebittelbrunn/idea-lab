@@ -1,0 +1,13 @@
+{
+  "id": "P084",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu pago o boleto que chega e deixo com a construtora, nunca fui conferir conta de INCC. Cadastrar parcela por parcela num app e esperar um atraso que talvez nem aconteça não é coisa que eu faria.",
+  "objection": "Cento e quarenta e nove reais é muito pra mim e eu ainda teria que mandar a carta sozinha, sem ninguém garantir que a construtora paga. Tenho medo de brigar com a construtora e atrasar a minha chave.",
+  "would_change_my_mind": "Só pagar se a construtora já tivesse estourado o prazo e o valor saísse do que eu recebo de indenização, ou se alguém de confiança do prédio já tivesse usado e conseguido receber.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

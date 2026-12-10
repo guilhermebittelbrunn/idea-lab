@@ -1,0 +1,13 @@
+{
+  "id": "P082",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Minha obra nem atrasou ainda, então não tenho motivo pra pagar nada agora. O app de graça eu até olho se o vizinho mandar no grupo, mas pagar R$ 149 só se atrasar de verdade.",
+  "objection": "Não sei se esse cálculo vale alguma coisa na Justiça nem se a construtora vai pagar. Pago R$ 149 e fico com uma carta que eu mesma tenho que mandar, sem garantia nenhuma.",
+  "would_change_my_mind": "Se a maioria do grupo do prédio já tivesse usado e dito que a construtora respondeu a carta, e a entrega tivesse passado da tolerância.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

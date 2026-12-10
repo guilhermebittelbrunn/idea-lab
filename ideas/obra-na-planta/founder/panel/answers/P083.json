@@ -1,0 +1,13 @@
+{
+  "id": "P083",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço esse app e não quero colocar dados do meu contrato nele. Se a obra atrasar eu vou ver o que o pessoal do grupo está fazendo, e provavelmente vão procurar um advogado.",
+  "objection": "Não sei quem está por trás do app, e R$ 149 por uma conta e uma carta que a construtora pode simplesmente ignorar parece muito para pouco resultado garantido.",
+  "would_change_my_mind": "Ver vários vizinhos do grupo usando e dizendo que a construtora respondeu à carta.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P094",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu uso a calculadora grátis e pronto. Pagar R$ 149 por uma conta e uma carta que eu mesmo mando, sem saber se a construtora vai dar bola, não me convence.",
+  "objection": "Quem garante que a conta bate com o meu contrato e que a carta tem peso com a construtora? Sem advogado e sem garantia, é só um PDF.",
+  "would_change_my_mind": "Ver caso real de alguém do prédio que mandou a carta e a construtora pagou, ou só cobrar se a construtora pagar.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

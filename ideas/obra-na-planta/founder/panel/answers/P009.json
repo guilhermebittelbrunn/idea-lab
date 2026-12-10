@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A parte paga só vale se a obra atrasar além da tolerância, e a minha ainda está longe disso. Conferir o INCC eu até faço de graça numa planilha, e não vou passar dados do meu contrato para um app que não conheço.",
+  "objection": "Não conheço quem faz o app e não sei se a conta da indenização está certa. Se eu mandar uma carta com valor errado para a construtora, o problema é meu, e o app diz que não garante nada.",
+  "would_change_my_mind": "Ver quem está por trás, a conta explicada com a lei e o cálculo conferido por um advogado ou pelo meu grupo do empreendimento, e a entrega já ter passado da tolerância.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

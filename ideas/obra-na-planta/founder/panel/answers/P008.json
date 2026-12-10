@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu pago o boleto que a construtora manda e só olho quando algo parece estranho. A calculadora do Banco Central já corrige o valor de graça, então não vou cadastrar contrato em app só para isso. Se a entrega atrasar eu penso, mas hoje não tenho motivo para pagar nada.",
+  "objection": "Não sei se a conta de um app vale mais do que a do Banco Central, e uma carta que eu mesmo mando não me garante nada contra a construtora.",
+  "would_change_my_mind": "Ver que a construtora errou o INCC no meu boleto e o app me avisar com o valor exato da diferença.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P053",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A parte de corrigir parcela eu já faço com a calculadora do Banco Central, de graça. Os R$ 149 só entram se a obra atrasar além dos 180 dias, e hoje isso nem é certo, então não tenho o que comprar agora.",
+  "objection": "Para que pagar R$ 149 por uma conta e uma carta em PDF que eu mesmo envio, sem advogado e sem garantia de que a construtora pague? Eu pesquiso no Google e faço isso sozinho.",
+  "would_change_my_mind": "Se o app mostrasse que a minha obra já passou da tolerância e a carta tivesse valor jurídico reconhecido (por exemplo, modelo revisado por advogado), eu pagaria uma vez. Também ajudaria um preço bem menor.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

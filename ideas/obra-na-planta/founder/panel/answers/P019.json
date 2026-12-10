@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu deixo a construtora cuidar e só pago o boleto que chega. Só olho quando algo parece estranho, então não ia ficar cadastrando parcela em app nenhum, e o prazo nem venceu ainda.",
+  "objection": "Não tenho motivo para conferir o boleto todo mês, e a conta e a carta só servem se a obra atrasar, o que pode nem acontecer. Também não sei se a carta feita por app tem valor de verdade.",
+  "would_change_my_mind": "A obra passar da tolerância de 180 dias e eu ver que a conta da indenização sai pronta em poucos minutos, sem eu ter que preencher tudo antes.",
+  "price_too_cheap": 20,
+  "price_cheap": 60,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

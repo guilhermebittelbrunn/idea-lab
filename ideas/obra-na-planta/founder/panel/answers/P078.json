@@ -1,0 +1,13 @@
+{
+  "id": "P078",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A parte gratuita eu usaria para conferir o INCC, mas os R$ 149 só valem se a obra atrasar além da tolerância, e eu não conto com isso. Também não sei se confio na conta de um app que não é advogado.",
+  "objection": "Não sei se a conta e a carta têm valor de verdade, já que o app não garante nada e não é advogado. Pagar R$ 149 por um PDF que eu mesma tenho que enviar me parece pouco.",
+  "would_change_my_mind": "Ver o cálculo explicado com a base na lei e um exemplo real de alguém que usou a carta e a construtora respondeu, ou o pagamento só depois de eu ver a conta pronta.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

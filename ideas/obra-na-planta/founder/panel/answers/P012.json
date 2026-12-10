@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu deixo tudo com a construtora e só olho quando o boleto vem estranho. Pra mim isso é mais um app pra cadastrar coisa, e já existe a calculadora grátis do Banco Central.",
+  "objection": "Não tenho motivo pra conferir parcela todo mês, e pagar R$ 149 por uma conta que eu mesma sei que a construtora vai contestar não me convence.",
+  "would_change_my_mind": "Se a construtora atrasasse de verdade a entrega e eu já estivesse sendo prejudicada, aí eu pensaria, desde que a carta tivesse validade e viesse de alguém de confiança.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

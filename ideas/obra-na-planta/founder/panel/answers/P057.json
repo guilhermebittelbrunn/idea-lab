@@ -1,0 +1,13 @@
+{
+  "id": "P057",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu deixo a construtora cuidar e pago o boleto que chega. O app de graça até eu olharia se o vizinho mandou, mas pagar R$ 149 por uma conta e uma carta que eu mesmo tenho que mandar, eu não vou fazer agora. A entrega nem passou da tolerância.",
+  "objection": "Não sei se a conta do app bate com a da construtora, e a carta eu mesmo enviar não resolve nada se eles não pagarem. Prefiro advogado que só cobra se ganhar.",
+  "would_change_my_mind": "Se a entrega atrasasse de verdade e o vizinho do grupo dissesse que a carta funcionou com a construtora dele.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 300
+}

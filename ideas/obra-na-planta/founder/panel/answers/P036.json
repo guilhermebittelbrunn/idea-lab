@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "So me mexo quando a obra atrasa de verdade e ate la nao pago nada. Carta de um app que nao e advogado nao tem peso com a construtora, e eu nao sei se a conta bate com o meu contrato.",
+  "objection": "Quem garante que a conta bate com o meu contrato e que a carta tem peso com a construtora? O app mesmo diz que nao garante nada.",
+  "would_change_my_mind": "Se a conta fosse validada por um advogado ou contador e eu visse caso real de alguem que mandou a carta e a construtora respondeu.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

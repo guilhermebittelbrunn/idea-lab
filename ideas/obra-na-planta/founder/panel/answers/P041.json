@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Minha obra não está atrasada e eu só procuro ajuda quando tem problema. Se atrasar, prefiro advogado que cobra percentual do que eu ganhar do que pagar R$ 149 por uma conta e uma carta que eu mesmo tenho que mandar.",
+  "objection": "Pago R$ 149 e não tenho garantia de nada. A construtora pode ignorar a carta e eu ainda fico sem advogado.",
+  "would_change_my_mind": "Só cobrar se a construtora pagar, ou ter um advogado junto que cobre só um percentual no êxito.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

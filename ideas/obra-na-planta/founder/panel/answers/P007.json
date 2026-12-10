@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu pago o boleto que a construtora manda e só olho quando acho estranho. O app grátis até serve de curiosidade, mas pagar R$ 149 por uma carta que eu mesmo tenho que mandar, sem ninguém garantir que a construtora liga pra isso, não me convence. E a entrega nem passou da tolerância.",
+  "objection": "Quem garante que a conta bate com o meu contrato e que essa carta tem peso com a construtora? Sem advogado, é só um PDF.",
+  "would_change_my_mind": "Ver que a construtora já pagou a indenização com essa carta para alguém conhecido, ou o app só cobrar depois de a construtora aceitar.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

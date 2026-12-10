@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Até agora eu confiro tudo na planilha e no boleto, e o app grátis até seria útil, mas não conheço quem faz e não quero colocar dados do meu contrato num app desconhecido. Só pagaria R$ 149 se a entrega estourasse a tolerância, e isso hoje nem é certo.",
+  "objection": "Não sei quem está por trás, nem se a conta e a carta estão certas. Se eu mandar uma carta errada à construtora, o problema é meu.",
+  "would_change_my_mind": "Ver o cálculo explicado com a lei e o índice do Banco Central para eu conferir sozinho, e saber quem faz o app. Ajudaria também outro morador do grupo dizer que usou e bateu com o boleto.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

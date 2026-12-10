@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A parte grátis eu uso, mas só pago se a obra atrasar além da tolerância, e a minha ainda nem atrasou. Hoje não tenho motivo pra pagar nada.",
+  "objection": "Pagar R$ 149 por uma conta e uma carta que eu mesma mando, sem garantia de que a construtora pague. Desconfio de pagar app por algo que talvez eu nem precise.",
+  "would_change_my_mind": "A obra passar da tolerância e eu ver que a indenização é alta o bastante pra compensar os R$ 149, com a carta já aceita por outros moradores do grupo.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

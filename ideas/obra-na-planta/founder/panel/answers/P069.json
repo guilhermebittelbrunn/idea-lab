@@ -1,0 +1,13 @@
+{
+  "id": "P069",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A parte grátis eu até testo pra conferir o INCC, mas pagar R$ 149 por uma conta e uma carta que eu mesmo tenho que mandar eu não pago agora, minha entrega nem passou da tolerância. Se atrasar, prefiro advogado que só cobra se ganhar.",
+  "objection": "Não sei quem está por trás do app e ele não garante nada. Uma conta que eu mesmo confiro no Google e uma carta genérica não me dão segurança contra a construtora.",
+  "would_change_my_mind": "A entrega estourar a tolerância e eu ver a conta batendo com a de um advogado, com a fonte da lei e do índice explicada, de um app com nome e CNPJ identificáveis.",
+  "price_too_cheap": 29,
+  "price_cheap": 69,
+  "price_expensive": 149,
+  "price_too_expensive": 300
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu deixo a construtora cuidar disso e só olho se o boleto parecer estranho. Não vou digitar dados do meu contrato num app que não conheço, mesmo que o vizinho tenha mandado.",
+  "objection": "Não quero dar dados do contrato a um app que não conheço. E pagar R$ 149 por uma conta e uma carta, sem garantia de que a construtora pague, não me convence.",
+  "would_change_my_mind": "A própria construtora ou alguém de confiança (advogado, associação de moradores) indicar o app, ou a entrega estourar a tolerância e eu já ter visto a conta funcionar para o vizinho.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

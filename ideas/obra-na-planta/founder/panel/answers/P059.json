@@ -1,0 +1,13 @@
+{
+  "id": "P059",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Eu pago o boleto que a construtora manda e só olho quando algo parece estranho. A entrega ainda está longe e a indenização só vem na entrega, então pagar R$ 149 agora é adiantar dinheiro por uma coisa que talvez nem aconteça.",
+  "objection": "Só preciso disso se a obra atrasar além da tolerância, e a construtora pode nem atrasar. Pagar antes de saber se vou receber, e ainda mandar a carta eu mesma, sem garantia nenhuma, não me convence.",
+  "would_change_my_mind": "Só pagar depois de a entrega passar da tolerância e a construtora confirmar o atraso, ou cobrar só se a indenização sair mesmo.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

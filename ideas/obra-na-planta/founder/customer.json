@@ -1,26 +1,26 @@
 {
-  "business": "Obra na Planta (app de acompanhamento de contrato de imóvel na planta)",
+  "business": "Obra na Planta, variante evento-carta (acompanhamento grátis e pagamento único no atraso)",
   "target": "Brasileiro pessoa física que comprou imóvel na planta e paga parcelas corrigidas pelo INCC à construtora durante a obra",
   "segments": [
     {
-      "name": "MCMV faixas 2 a 4",
-      "share": 0.5,
+      "name": "MCMV faixas 3 e 4",
+      "share": 0.4,
       "income": [
-        2640,
+        4400,
         12000
       ]
     },
     {
       "name": "Médio padrão",
-      "share": 0.4,
+      "share": 0.45,
       "income": [
         8000,
         25000
       ]
     },
     {
-      "name": "Investidor pequeno (comprou para revender ou alugar)",
-      "share": 0.1,
+      "name": "Investidor pequeno",
+      "share": 0.15,
       "income": [
         10000,
         30000
@@ -55,12 +55,12 @@
     }
   ],
   "objections": [
-    "Uma calculadora grátis do Banco Central já corrige o valor",
-    "A obra pode entregar no prazo e eu paguei à toa",
-    "Pago R$ 19,90 por mês durante 2 a 3 anos para receber uma indenização que só vem na entrega",
-    "Quem garante que a conta bate com a do meu contrato e que a carta vale algo",
-    "Não quero dar dados do meu contrato a um app que não conheço",
-    "Prefiro pagar um advogado só se der problema"
+    "A calculadora grátis do Banco Central já corrige o valor",
+    "A obra pode entregar no prazo e eu nunca precisaria pagar",
+    "A indenização só vem na entrega, então pagar R$ 149 agora é adiantar dinheiro",
+    "Quem garante que a conta bate com o meu contrato e que a carta tem peso com a construtora",
+    "Não quero dar dados do contrato a um app que não conheço",
+    "Prefiro pagar advogado só se der problema, e ele cobra um percentual do que ganhar"
   ],
   "habits": [
     "Está em grupo de WhatsApp do empreendimento",

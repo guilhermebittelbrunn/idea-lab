@@ -1,0 +1,13 @@
+{
+  "id": "P060",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "A parte grátis eu até testaria se o grupo do prédio estiver usando, mas os R$ 149 só valem se a obra atrasar além da tolerância, e isso ainda não aconteceu. Hoje não tenho motivo para pagar nada.",
+  "objection": "Pagar R$ 149 por uma conta e uma carta que eu mesmo tenho que mandar, sem garantia de que a construtora pague. Não sei se o cálculo é confiável nem se a carta tem valor.",
+  "would_change_my_mind": "Ver vários vizinhos do grupo usando e confirmando que o cálculo bateu e a construtora respondeu à carta, ou o pagamento só depois de receber a indenização.",
+  "price_too_cheap": 29,
+  "price_cheap": 69,
+  "price_expensive": 199,
+  "price_too_expensive": 349
+}

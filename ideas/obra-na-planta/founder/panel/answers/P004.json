@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "A parte gratuita eu até usaria para conferir o INCC do boleto, mas o R$ 149 só faz sentido se a obra passar dos 180 dias de tolerância, e hoje não é o caso. Pagar agora por uma indenização que só entra na entrega é adiantar dinheiro.",
+  "objection": "A indenização só vem na entrega e o app não garante que a construtora pague nem o resultado na Justiça. Eu pagaria R$ 149 por uma conta e uma carta que eu mesma posso pesquisar no Google.",
+  "would_change_my_mind": "A obra estourar de verdade a tolerância e eu ver que a conta e a carta batem com a Lei 13.786/2018, ou um valor menor cobrado só se a construtora pagar.",
+  "price_too_cheap": 19,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P062",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu pago o boleto que chega e só olho se algo parece estranho. Se a obra atrasar além da tolerância eu penso nisso na hora, não agora, e provavelmente ia atrás de advogado que só cobra se ganhar.",
+  "objection": "Não vou ficar cadastrando parcela e conferindo conta todo mês, delego à construtora. E R$ 149 por uma carta que eu mesma tenho que mandar, sem garantia nenhuma, não me convence.",
+  "would_change_my_mind": "Se a construtora atrasasse de verdade e o app já tivesse tudo preenchido, mandando a carta por mim, eu pagaria.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 100,
+  "price_too_expensive": 200
+}

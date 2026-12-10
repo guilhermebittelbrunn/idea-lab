@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu pago o boleto que chega e deixo a construtora cuidar. Nem entrega atrasada eu sei se vai ter, e pagar R$ 149 agora por uma indenização que só sai na entrega parece adiantar dinheiro.",
+  "objection": "Não sei se vou precisar, e a indenização só vem na entrega. Pagar R$ 149 agora é dinheiro meu na frente, sem garantia de a construtora pagar.",
+  "would_change_my_mind": "Só pagar se a entrega realmente passar da tolerância e eu visse o valor da indenização calculado antes de pagar, ou se fosse bem mais barato.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

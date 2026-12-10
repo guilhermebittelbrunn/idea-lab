@@ -1,0 +1,13 @@
+{
+  "id": "P054",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu pago o boleto que chega e só olho quando parece estranho. Não conheço esse app e não quero largar dados do meu contrato nele, mesmo sem CPF. A entrega ainda nem passou da tolerância, então pagar agora não faz sentido.",
+  "objection": "Não quero dar dados do contrato a um app que não conheço, e não sei se a conta deles vale mais do que perguntar para a construtora ou um advogado.",
+  "would_change_my_mind": "Se a entrega já tivesse passado da tolerância e alguém de confiança do prédio mostrasse que usou a carta e a construtora pagou.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

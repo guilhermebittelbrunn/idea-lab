@@ -1,4 +1,4 @@
-Obra na Planta acompanha o seu contrato de imóvel na planta. Você cadastra o valor, as parcelas, o índice (INCC), a data de entrega e a tolerância. Todo mês o app busca o INCC no Banco Central e mostra quanto cada parcela deveria custar, para você conferir com o boleto.
-Quando o prazo de entrega e a tolerância de 180 dias acabam, você recebe um aviso por e-mail, e o app calcula a indenização de 1% ao mês do valor pago que a Lei 13.786/2018 prevê (paga na entrega), com a carta de notificação pronta em PDF para você enviar à construtora.
-Plano grátis: correção de cada parcela. Plano pago: R$ 19,90 por mês ou R$ 179 por ano, com alertas, indenização e carta. Você entra pelo link que um vizinho do seu prédio mandou no grupo de WhatsApp.
-O app não é advogado, não indica advogado e não garante resultado na Justiça.
+Obra na Planta acompanha de graça o seu contrato de imóvel na planta. Você cadastra o valor, as parcelas, o índice (INCC), a data de entrega e a tolerância de 180 dias. Todo mês o app busca o INCC no Banco Central e mostra quanto cada parcela deveria custar, para você conferir com o boleto. Você recebe aviso por e-mail quando o prazo de entrega e a tolerância estão acabando.
+Se a entrega passar da tolerância, você paga uma vez R$ 149 (pagamento único, com Pix) e recebe a conta da indenização de 1% ao mês do valor pago que a Lei 13.786/2018 prevê (paga na entrega do imóvel), atualizada mês a mês, e a carta de notificação à construtora em PDF, para você mesmo enviar.
+Você entra pelo link que um vizinho do seu prédio mandou no grupo de WhatsApp. Não pedimos CPF nem o contrato em arquivo, só valores e datas.
+O app não é advogado, não indica advogado e não garante que a construtora pague nem o resultado na Justiça.

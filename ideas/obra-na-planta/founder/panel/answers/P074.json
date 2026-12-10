@@ -1,0 +1,13 @@
+{
+  "id": "P074",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Só procuro ajuda quando a obra atrasa ou chega cobrança que não entendo, e hoje não tenho nenhum dos dois. A calculadora do Banco Central já corrige o valor de graça, então não vou cadastrar contrato num app novo.",
+  "objection": "Se a obra atrasar, o app só me dá uma conta e uma carta pra eu mesmo mandar. R$ 149 sem garantia de nada, quando a calculadora do Banco Central já faz a parte da correção.",
+  "would_change_my_mind": "A obra já estar atrasada além da tolerância e alguém de confiança do prédio dizer que usou a carta e a construtora pagou.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

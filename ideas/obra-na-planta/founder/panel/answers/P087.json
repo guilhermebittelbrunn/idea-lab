@@ -1,0 +1,13 @@
+{
+  "id": "P087",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Usar de graça eu uso, porque gosto de conferir parcela com boleto. Mas pagar R$ 149 por uma conta e uma carta que eu mesma tenho que mandar, de um app que não é advogado e não garante nada, não faz sentido pra mim agora; a obra nem atrasou.",
+  "objection": "Não sei se a conta e a carta valem na Justiça, e o app não garante nada. Eu pagaria 149 para ter um papel que eu mesma envio e a construtora pode ignorar.",
+  "would_change_my_mind": "A obra passar da tolerância de verdade e eu ver um exemplo da conta e da carta, com a lei citada, aprovadas por um advogado conhecido.",
+  "price_too_cheap": 15,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

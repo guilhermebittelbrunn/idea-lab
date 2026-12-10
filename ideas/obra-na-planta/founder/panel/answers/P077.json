@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Eu deixo a construtora cuidar e só olho se o boleto parecer estranho. A indenização só vem na entrega, então pagar R$ 149 agora é adiantar dinheiro por algo que talvez nem aconteça.",
+  "objection": "Vou pagar R$ 149 antes de saber se a obra atrasa além da tolerância e se a construtora vai pagar alguma coisa. Se atrasar, eu penso nisso na hora.",
+  "would_change_my_mind": "Cobrar só depois que a indenização for paga, ou o app mostrar que a obra já passou da tolerância e o valor a receber é bem maior que R$ 149.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu pago o boleto que a construtora manda e só olho se algo parece estranho. Entregar valores do meu contrato a um app que não conheço me incomoda, e a entrega nem passou do prazo, então não tenho o que pagar agora.",
+  "objection": "Não quero dar dados do contrato a um app que não conheço, e não sei se a conta e a carta valem R$ 149 se a construtora simplesmente não pagar.",
+  "would_change_my_mind": "A entrega já ter estourado a tolerância e eu ver vizinhos que usaram e receberam a indenização.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

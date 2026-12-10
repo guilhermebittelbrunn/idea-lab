@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "A parte grátis eu até testo, porque já tenho o hábito de conferir o boleto contra o INCC. Mas os R$ 149 só entram se a entrega passar da tolerância, e isso não é agora, então não pago nada este mês.",
+  "objection": "R$ 149 é muito para mim e eu não sei se a conta e a carta valem mais que um advogado que só cobra se eu ganhar. Também não sei se o app não erra o cálculo, e a construtora pode simplesmente ignorar a carta.",
+  "would_change_my_mind": "Ver um exemplo real da conta e da carta antes de pagar, e poder pagar só se a construtora responder ou com devolução se não adiantar.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

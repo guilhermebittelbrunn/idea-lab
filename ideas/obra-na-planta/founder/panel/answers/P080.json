@@ -1,0 +1,13 @@
+{
+  "id": "P080",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "So me mexo quando a obra atrasa de verdade ou chega cobranca que eu nao entendo, e hoje nao e o caso. Pagar R$ 149 por uma conta e uma carta que eu mesma tenho que mandar, sem ninguem do meu lado, nao me anima agora.",
+  "objection": "Uma carta em PDF que eu mesma mando nao resolve nada se a construtora ignorar; prefiro advogado que so cobra percentual se eu ganhar.",
+  "would_change_my_mind": "A entrega passar da tolerancia e a construtora recusar pagar, ou o app me mostrar que a conta vale bem mais que os R$ 149.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 200
+}

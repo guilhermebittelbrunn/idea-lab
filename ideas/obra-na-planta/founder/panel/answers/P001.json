@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu pago o boleto que chega e deixo a construtora cuidar do resto. Hoje não tenho atraso nenhum, então não ia pagar R$ 149 por algo que talvez eu nunca use.",
+  "objection": "Não sei se a obra vai atrasar e não entendo direito esse negócio de INCC. Pagar R$ 149 por uma conta e uma carta que eu mesma tenho que mandar, sem garantia de que a construtora pague, me parece pouco.",
+  "would_change_my_mind": "Se a obra já estivesse atrasada além da tolerância e alguém de confiança, como o vizinho, me mostrasse que conseguiu receber a indenização com isso.",
+  "price_too_cheap": 15,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

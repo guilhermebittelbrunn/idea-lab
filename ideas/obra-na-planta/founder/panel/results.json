@@ -1,0 +1,238 @@
+{
+ "business": "Obra na Planta, variante evento-carta (acompanhamento grátis e pagamento único no atraso)",
+ "seed": 948010,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 0,
+ "passes": 100,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "MCMV faixas 3 e 4",
+   40,
+   0.0
+  ],
+  [
+   "Médio padrão",
+   45,
+   0.0
+  ],
+  [
+   "Investidor pequeno",
+   15,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Delega à construtora",
+   30,
+   0.0
+  ],
+  [
+   "Confere tudo",
+   20,
+   0.0
+  ],
+  [
+   "Só age com problema",
+   20,
+   0.0
+  ],
+  [
+   "Resolve no grupo do prédio",
+   20,
+   0.0
+  ],
+  [
+   "Só grátis",
+   10,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $10,000",
+   30,
+   0.0
+  ],
+  [
+   "$17,000 and up",
+   35,
+   0.0
+  ],
+  [
+   "$10,000 to $17,000",
+   35,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   37,
+   [
+    "A parte grátis eu até testo, porque já confiro cada boleto mesmo. Pagar R$ 149 por uma conta e uma carta que eu mesmo tenho que mandar eu só pensaria se a entrega realmente passasse da tolerância, e aí prefiro um advogado que cobra só se ganhar.",
+    "Eu pago o boleto que a construtora manda e só olho quando acho estranho. O app grátis até serve de curiosidade, mas pagar R$ 149 por uma carta que eu mesmo tenho que mandar, sem ninguém garantir que a construtora liga pra isso, não me convence. E a entrega nem passou da tolerância."
+   ],
+   [
+    "P006",
+    "P007"
+   ]
+  ],
+  [
+   "timing",
+   33,
+   [
+    "A parte gratis eu uso, conferir o INCC contra o boleto me serve. Mas o pagamento so faz sentido se a obra atrasar alem dos 180 dias, e a indenizacao so vem na entrega, entao pagar R$ 149 agora seria adiantar dinheiro por algo que talvez nem aconteca.",
+    "A parte gratuita eu até usaria para conferir o INCC do boleto, mas o R$ 149 só faz sentido se a obra passar dos 180 dias de tolerância, e hoje não é o caso. Pagar agora por uma indenização que só entra na entrega é adiantar dinheiro."
+   ],
+   [
+    "P003",
+    "P004"
+   ]
+  ],
+  [
+   "need",
+   15,
+   [
+    "Só procuro ajuda quando a obra atrasa de verdade, e hoje não atrasou. A calculadora do Banco Central já corrige o valor de graça, então não pago por isso agora.",
+    "Só procuro ajuda quando a obra atrasa de verdade. Ainda não passou da tolerância, então pagar R$ 149 agora não faz sentido; o app de graça eu até posso cadastrar se o vizinho mandar."
+   ],
+   [
+    "P005",
+    "P011"
+   ]
+  ],
+  [
+   "habit",
+   13,
+   [
+    "Eu pago o boleto que chega e deixo a construtora cuidar do resto. Hoje não tenho atraso nenhum, então não ia pagar R$ 149 por algo que talvez eu nunca use.",
+    "Eu deixo a construtora cuidar de tudo e só pago o boleto que chega. Cadastrar parcela, índice e data num app dá trabalho, e a obra ainda nem atrasou, então não tenho motivo para pagar nada agora."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "price",
+   2,
+   [
+    "Uso a parte gratis e pronto. R$ 149 so se a obra atrasar de verdade, e ai eu primeiro tento resolver no grupo ou com advogado que cobra so se ganhar.",
+    "A parte gratis eu usaria, mas pagar R$ 149 de uma vez por uma conta e uma carta que eu mesma mando eu nao pago. Se a entrega atrasar, prefiro um advogado que so cobra um percentual se eu ganhar."
+   ],
+   [
+    "P025",
+    "P068"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Se a obra já estivesse atrasada além da tolerância e alguém de confiança, como o vizinho, me mostrasse que conseguiu receber a indenização com isso.",
+  "A obra passar da tolerância e o grupo do prédio confirmar que alguém usou a carta e a construtora pagou.",
+  "Pagar so quando a construtora efetivamente pagar a indenizacao, ou um valor bem menor, ou um exemplo da conta e da carta de outro cliente que eu possa conferir antes de pagar.",
+  "A obra estourar de verdade a tolerância e eu ver que a conta e a carta batem com a Lei 13.786/2018, ou um valor menor cobrado só se a construtora pagar.",
+  "A obra passar da tolerância e eu ver que a conta de indenização e a carta realmente valem para eu cobrar a construtora, ou um valor bem menor, tipo R$ 49.",
+  "Ver que a conta é aceita pela Justiça ou conferida por advogado de verdade, e que o pagamento só acontece se eu decidir enviar a carta.",
+  "Ver que a construtora já pagou a indenização com essa carta para alguém conhecido, ou o app só cobrar depois de a construtora aceitar.",
+  "Ver que a construtora errou o INCC no meu boleto e o app me avisar com o valor exato da diferença.",
+  "Ver quem está por trás, a conta explicada com a lei e o cálculo conferido por um advogado ou pelo meu grupo do empreendimento, e a entrega já ter passado da tolerância.",
+  "A própria construtora ou alguém de confiança (advogado, associação de moradores) indicar o app, ou a entrega estourar a tolerância e eu já ter visto a conta funcionar para o vizinho.",
+  "Cobrar só se a construtora pagar, ou ver no grupo um vizinho que usou a carta e recebeu.",
+  "Se a construtora atrasasse de verdade a entrega e eu já estivesse sendo prejudicada, aí eu pensaria, desde que a carta tivesse validade e viesse de alguém de confiança.",
+  "A obra passar da tolerância de verdade e eu ver o app de graça acertando o INCC da minha parcela contra o boleto, com a conta da indenização conferida por alguém que eu conheça.",
+  "Ver vários vizinhos do grupo usando e dizendo que a carta funcionou e a construtora pagou.",
+  "Ver a construtora ou um advogado reconhecendo a conta, ou só pagar depois que a indenização cair, com o atraso já confirmado.",
+  "A obra passar da tolerância e eu ver que a carta funcionou para outras pessoas do meu prédio.",
+  "A obra passar da tolerância e eu ver que a indenização é alta o bastante pra compensar os R$ 149, com a carta já aceita por outros moradores do grupo.",
+  "Entrega atrasada de verdade e alguém de confiança, como o vizinho, dizendo que a carta funcionou com a construtora.",
+  "A obra passar da tolerância de 180 dias e eu ver que a conta da indenização sai pronta em poucos minutos, sem eu ter que preencher tudo antes.",
+  "Ver que a conta bate com a minha planilha e com o contrato, ter alguém conhecido que já usou e foi atendido, e só pagar depois de ver o resultado.",
+  "Ver o app avisando que a entrega passou da tolerância no meu contrato, e um exemplo de carta que alguém usou e a construtora respondeu, ou um advogado conhecido validando o modelo.",
+  "Ver caso real de alguém que mandou a carta e a construtora pagou ou negociou, ou só pagar se a construtora pagar de fato.",
+  "Ver vários vizinhos do grupo usando e dizendo que a conta e a carta funcionaram, e um preço bem menor.",
+  "A entrega já ter estourado a tolerância e eu ver vizinhos que usaram e receberam a indenização.",
+  "Se o pagamento fosse so depois de a construtora aceitar a carta, ou se custasse bem menos, uns R$ 29.",
+  "Ver um caso de vizinho do meu prédio que mandou a carta e a construtora pagou, ou cobrar só se a construtora pagar.",
+  "Ver a construtora atrasar de fato a entrega e um vizinho de confiança contar que usou a carta e recebeu a indenização.",
+  "Ver no grupo do prédio vizinhos que pagaram e receberam a indenização da construtora, ou o valor só ser cobrado se a construtora pagar.",
+  "Pagar so depois de a construtora pagar a indenizacao, ou um valor bem menor, tipo R$ 29, quando a entrega ja tiver passado da tolerancia.",
+  "Atraso confirmado além da tolerância e a construtora se recusando a pagar, ou o valor sair só se eu receber a indenização.",
+  "A construtora ou alguém de confiança do empreendimento me dizer que o app é sério, e a obra já estar passando da tolerância de verdade.",
+  "Só pagar se a entrega realmente passar da tolerância e eu visse o valor da indenização calculado antes de pagar, ou se fosse bem mais barato.",
+  "Ver o cálculo explicado com a lei e o índice do Banco Central para eu conferir sozinho, e saber quem faz o app. Ajudaria também outro morador do grupo dizer que usou e bateu com o boleto.",
+  "Ver no grupo do prédio vários vizinhos usando e recebendo a indenização com essa carta, e só pagar depois de a construtora realmente atrasar.",
+  "Ver no grupo vários vizinhos que já usaram a carta e receberam da construtora, ou a obra passar da tolerância.",
+  "Se a conta fosse validada por um advogado ou contador e eu visse caso real de alguem que mandou a carta e a construtora respondeu.",
+  "Se a parte paga fosse bem mais barata ou só cobrada se a construtora pagasse de fato.",
+  "A entrega passar da tolerância e eu ver que o app pega de fato o valor que a construtora me deve, ou a cobrança só acontecer se eu receber a indenização.",
+  "A obra passar da tolerância e eu ver que a conta e a carta mostram um valor grande a receber, ou o valor só ser cobrado se a construtora pagar.",
+  "A entrega estar de fato atrasada além da tolerância e a construtora me cobrando algo que não entendo; aí eu pagaria pela conta pronta e pela carta.",
+  "Só cobrar se a construtora pagar, ou ter um advogado junto que cobre só um percentual no êxito.",
+  "Ver a fórmula e a fonte da conta aberta, e um caso real de alguém que mandou a carta e a construtora respondeu ou pagou.",
+  "A maioria do grupo do prédio usar e dizer que a construtora pagou ou negociou depois da carta.",
+  "A entrega passar da tolerância e a construtora enrolar, ou alguém do prédio mostrar que a carta funcionou e a construtora pagou.",
+  "Ver a fórmula e a fonte da conta explicadas com a lei, saber quem está por trás do app e ter reembolso se a conta não for aceita.",
+  "A obra já ter passado do prazo com a tolerância estourada e algum vizinho do grupo contando que mandou a carta e a construtora pagou.",
+  "Ver um exemplo real da conta e da carta antes de pagar, e poder pagar só se a construtora responder ou com devolução se não adiantar.",
+  "Ver que alguém do prédio conseguiu a indenização com essa carta, ou que a construtora aceita o cálculo.",
+  "Só pagaria se a obra realmente passasse da tolerância e eu visse que a conta e a carta são aceitas de verdade, ou se só cobrasse se eu recebesse a indenização.",
+  "Ver a conta funcionando de graça com o meu contrato e algum caso real de gente que mandou a carta e a construtora respondeu, ou só pagar se a construtora pagar.",
+  "A obra passar da tolerância e o grupo do prédio confirmar que alguém mandou a carta e a construtora pagou.",
+  "Ver a conta de um caso real conferida por advogado ou pela comunidade do empreendimento, e a entrega já estourada de fato.",
+  "Se o app mostrasse que a minha obra já passou da tolerância e a carta tivesse valor jurídico reconhecido (por exemplo, modelo revisado por advogado), eu pagaria uma vez. Também ajudaria um preço bem menor.",
+  "Se a entrega já tivesse passado da tolerância e alguém de confiança do prédio mostrasse que usou a carta e a construtora pagou.",
+  "Ver um caso real de alguém do meu prédio que mandou a carta e a construtora pagou, ou um advogado/OAB validando a conta e a carta.",
+  "Ver a fonte do cálculo (lei, índice, fórmula) aberta para eu conferir, e um caso real de alguém que mandou a carta e a construtora respondeu. Com a obra já atrasada eu compraria.",
+  "Se a entrega atrasasse de verdade e o vizinho do grupo dissesse que a carta funcionou com a construtora dele.",
+  "Ver vários vizinhos do grupo dizendo que usaram a carta e a construtora respondeu ou pagou, ou um advogado/associação validando a conta.",
+  "Só pagar depois de a entrega passar da tolerância e a construtora confirmar o atraso, ou cobrar só se a indenização sair mesmo.",
+  "Ver vários vizinhos do grupo usando e confirmando que o cálculo bateu e a construtora respondeu à carta, ou o pagamento só depois de receber a indenização.",
+  "Um atraso real na minha obra e a garantia de que a carta tem validade, ou um valor cobrado só se a construtora pagar.",
+  "Se a construtora atrasasse de verdade e o app já tivesse tudo preenchido, mandando a carta por mim, eu pagaria.",
+  "Ver vários vizinhos do prédio usando e a obra de fato passando da tolerância, ou alguém do grupo contando que a carta funcionou com a construtora.",
+  "Ver que alguém do meu empreendimento mandou a carta, a construtora pagou, e só pagar na hora que atrasar de verdade.",
+  "Se a obra já estivesse atrasada além da tolerância e o valor fosse bem menor, tipo R$ 50, ou só cobrasse se a construtora pagasse.",
+  "Ver no grupo do prédio vários vizinhos que usaram e receberam a indenização da construtora.",
+  "Se eu só pagasse depois de a entrega realmente passar da tolerância e o atraso já estiver confirmado, ou se o valor fosse descontado do que eu receber.",
+  "Cobrar so depois que a construtora pagar, ou um preco bem menor, tipo R$ 29.",
+  "A entrega estourar a tolerância e eu ver a conta batendo com a de um advogado, com a fonte da lei e do índice explicada, de um app com nome e CNPJ identificáveis.",
+  "Ver que alguém do meu prédio recebeu a indenização usando a conta e a carta, ou um contrato de verdade que mostre que o cálculo bate com a lei.",
+  "A obra já estar atrasada além da tolerância e alguém do prédio ter conseguido receber usando a carta, ou o preço ser bem menor.",
+  "Ver a conta explicada com a lei e o cálculo conferíveis, exemplo de caso real em que a construtora pagou, e a entrega de fato passar da tolerância.",
+  "A construtora atrasar de verdade e vários vizinhos do grupo dizerem que usaram e funcionou, ou o preço ser bem menor.",
+  "A obra já estar atrasada além da tolerância e alguém de confiança do prédio dizer que usou a carta e a construtora pagou.",
+  "Ver no grupo de WhatsApp que vários vizinhos pagaram, mandaram a carta e a construtora realmente pagou a indenização.",
+  "Vários vizinhos do grupo já terem usado e conseguido a indenização, e a construtora atrasar de verdade a minha entrega.",
+  "Cobrar só depois que a indenização for paga, ou o app mostrar que a obra já passou da tolerância e o valor a receber é bem maior que R$ 149.",
+  "Ver o cálculo explicado com a base na lei e um exemplo real de alguém que usou a carta e a construtora respondeu, ou o pagamento só depois de eu ver a conta pronta.",
+  "Se a entrega estourasse a tolerância e eu visse um exemplo da conta e da carta feitas por um advogado conhecido, por um preço bem menor.",
+  "A entrega passar da tolerancia e a construtora recusar pagar, ou o app me mostrar que a conta vale bem mais que os R$ 149.",
+  "Ver o cálculo batendo com o meu boleto de graça por uns meses, saber quem está por trás do app, e a indicação de um vizinho do grupo que já usou e confirmou que funciona.",
+  "Se a maioria do grupo do prédio já tivesse usado e dito que a construtora respondeu a carta, e a entrega tivesse passado da tolerância.",
+  "Ver vários vizinhos do grupo usando e dizendo que a construtora respondeu à carta.",
+  "Só pagar se a construtora já tivesse estourado o prazo e o valor saísse do que eu recebo de indenização, ou se alguém de confiança do prédio já tivesse usado e conseguido receber.",
+  "Se a obra já estivesse atrasada além da tolerância e alguém de confiança, tipo meu vizinho, tivesse usado e a construtora tivesse respondido à carta.",
+  "Ver no grupo que vários vizinhos já usaram a carta e a construtora pagou, ou a obra estourar a tolerância.",
+  "A obra passar da tolerância de verdade e eu ver um exemplo da conta e da carta, com a lei citada, aprovadas por um advogado conhecido.",
+  "Ver vários vizinhos do grupo dizendo que usaram e a construtora pagou a indenização, e o preço só ser cobrado se o atraso realmente acontecer.",
+  "Atraso confirmado além da tolerância e a construtora aceitar abater a indenização do saldo, ou só pagar se ela pagar.",
+  "A obra passar da tolerância e o grupo todo estar usando e confirmando que a carta funcionou com a construtora.",
+  "Obra atrasada além da tolerância, a construtora se recusando, e o valor cobrado só depois que a indenização cair.",
+  "Atraso passar da tolerância no meu contrato, e algum vizinho do grupo confirmar que a carta funcionou com a mesma construtora.",
+  "Ver no grupo alguém que usou a carta e a construtora pagou ou negociou de verdade.",
+  "Ver caso real de alguém do prédio que mandou a carta e a construtora pagou, ou só cobrar se a construtora pagar.",
+  "Entrega já estourada a tolerância e alguém de confiança, tipo o vizinho, me dizendo que a carta funcionou e a construtora pagou.",
+  "Se a obra já tivesse passado da tolerância e alguém do grupo do empreendimento tivesse conseguido receber usando a carta, eu pagaria um valor bem menor.",
+  "A obra passar da tolerância de verdade e vários vizinhos do grupo dizerem que usaram e que a carta funcionou com a construtora.",
+  "Vários vizinhos no grupo dizendo que usaram a carta e a construtora pagou, ou só cobrar se a construtora pagar.",
+  "A obra passar da tolerancia e eu ver que a carta e a conta realmente resolvem sem advogado, ou um preco bem menor, tipo R$ 49.",
+  "A entrega passar da tolerância e eu ver que a conta e a carta são aceitas de fato, ou pagar só se a construtora realmente atrasar."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 100
+}

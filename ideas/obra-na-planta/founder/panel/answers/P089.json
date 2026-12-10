@@ -1,0 +1,13 @@
+{
+  "id": "P089",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "A obra ainda nem passou do prazo, então não tenho o que cobrar agora. Pagar R$ 149 para receber uma indenização que só vem na entrega parece adiantar dinheiro, e eu costumo só pagar o boleto da construtora e olhar quando algo parece estranho.",
+  "objection": "A indenização só vem na entrega, então pagar R$ 149 agora é adiantar dinheiro, e ainda não sei se a construtora vai pagar.",
+  "would_change_my_mind": "Atraso confirmado além da tolerância e a construtora aceitar abater a indenização do saldo, ou só pagar se ela pagar.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

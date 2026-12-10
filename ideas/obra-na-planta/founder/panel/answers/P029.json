@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "So me mexo quando a obra atrasa ou chega cobranca que nao entendo. Se o app e de graca e o vizinho mandou, ate cadastro, mas pagar R$ 149 agora por uma indenizacao que so cai na entrega nao faz sentido pra mim.",
+  "objection": "Pagar R$ 149 adiantado por um dinheiro que so vem na entrega, sem garantia nenhuma de que a construtora paga.",
+  "would_change_my_mind": "Pagar so depois de a construtora pagar a indenizacao, ou um valor bem menor, tipo R$ 29, quando a entrega ja tiver passado da tolerancia.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

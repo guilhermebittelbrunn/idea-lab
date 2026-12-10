@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A parte grátis eu uso, mas pagar R$ 149 por uma conta e uma carta que eu mesmo mando não me convence. Não sei se a conta bate com o meu contrato nem se a construtora dá bola para um PDF de app.",
+  "objection": "Quem garante que a conta bate com o meu contrato e que a carta tem peso com a construtora? Se eu pagar e ela ignorar, perdi o dinheiro.",
+  "would_change_my_mind": "Ver a conta funcionando de graça com o meu contrato e algum caso real de gente que mandou a carta e a construtora respondeu, ou só pagar se a construtora pagar.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

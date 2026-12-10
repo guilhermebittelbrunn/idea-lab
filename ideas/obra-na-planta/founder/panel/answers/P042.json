@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Usar de graça eu usaria para conferir o INCC, mas pagar R$ 149 por uma conta e uma carta que eu mesmo mando? Não sei se a construtora dá bola para um PDF de app que ninguém conhece. Se a entrega nem atrasou, nem preciso.",
+  "objection": "Quem garante que a conta bate com o meu contrato e que a carta tem peso com a construtora? O app diz que não é advogado e não garante nada.",
+  "would_change_my_mind": "Ver a fórmula e a fonte da conta aberta, e um caso real de alguém que mandou a carta e a construtora respondeu ou pagou.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

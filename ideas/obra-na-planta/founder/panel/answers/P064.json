@@ -1,0 +1,13 @@
+{
+  "id": "P064",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu deixo a construtora cuidar e só pago o boleto. Se a obra atrasar, o problema vem depois e aí eu penso. O app de graça até pode ser que eu abra se o vizinho mandar, mas pagar R$ 149 hoje eu não pago.",
+  "objection": "Não sei se o cálculo vale na Justiça, e advogado só cobra percentual se ganhar. Pagar R$ 149 por uma conta e uma carta que eu mesmo tenho que mandar parece pouco.",
+  "would_change_my_mind": "Ver que alguém do meu empreendimento mandou a carta, a construtora pagou, e só pagar na hora que atrasar de verdade.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

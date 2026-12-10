@@ -1,0 +1,13 @@
+{
+  "id": "P055",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Só mexo nisso quando a obra atrasa ou vem cobrança estranha, e aí eu ia querer alguém com peso de verdade, não um PDF de app que eu mesmo mando. Pra mim R$ 149 é muito dinheiro por uma carta que a construtora pode simplesmente ignorar.",
+  "objection": "Quem garante que a conta bate com o meu contrato e que a carta tem peso com a construtora? O app nem é advogado e não garante nada.",
+  "would_change_my_mind": "Ver um caso real de alguém do meu prédio que mandou a carta e a construtora pagou, ou um advogado/OAB validando a conta e a carta.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}
