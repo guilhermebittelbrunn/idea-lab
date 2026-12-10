@@ -5,7 +5,7 @@ status: proposed
 etapa: idea
 veredito: continue
 data: 2026-12-10
-resumo: Organizador do inventário para a família: prazo e multa do ITCMD por estado, lista de documentos pelo caso, coleta por link com cada herdeiro e custo estimado. Compra única de cerca de R$ 297 (US$ 55); MVP estimado em 13,5 dias.
+resumo: "Organizador do inventário para a família: prazo e multa do ITCMD por estado, lista de documentos pelo caso, coleta por link com cada herdeiro e custo estimado. Compra única de cerca de R$ 297 (US$ 55); MVP estimado em 13,5 dias."
 ---
 
 # Inventário em Ordem
