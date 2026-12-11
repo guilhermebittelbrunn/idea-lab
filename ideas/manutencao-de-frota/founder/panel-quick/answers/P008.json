@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu confiro minha planilha uma vez por semana e ela me serve. Meu motorista não vai abrir link nenhum nem marcar checklist, então pagar por isso não resolve o meu problema.",
+  "objection": "O motorista não vai preencher o checklist. Sem o km dele o aviso de revisão fica errado e eu pago por algo que não funciona.",
+  "would_change_my_mind": "Minha oficina de confiança ou um colega com frota me indicar e mostrar que funciona só com e-mail de aviso, sem depender do motorista.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

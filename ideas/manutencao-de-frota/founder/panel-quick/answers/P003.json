@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Minha planilha já resolve e eu só olho uma vez por semana, quando lembro. Não vou colocar a frota num produto que ninguém da minha oficina usa e que pode sumir.",
+  "objection": "Não quero depender de um produto novo que pode sumir, e ninguém que eu conheço me indicou.",
+  "would_change_my_mind": "Minha oficina de confiança ou um colega dono de frota usando e me recomendando, com exportação dos dados para a planilha.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1,
+  "price_expensive": 4,
+  "price_too_expensive": 7
+}

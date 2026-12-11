@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Harper",
+  "age": 46,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 40000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha montada por ele e confia nela; atualiza o km quando lembra.",
+  "objection": "O motorista não vai preencher o checklist",
+  "habit": "você confere a planilha da frota uma vez por semana, quando lembra"
+ },
+ {
+  "id": "P002",
+  "name": "Jonah",
+  "age": 56,
+  "segment": "Gerente de operações de frota de 30 a 50 veículos",
+  "income": 35000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só testa o que é grátis ou tem teste longo; usa Simply Fleet ou Odoo.",
+  "objection": "O Fleetio já faz isso e tem avaliações",
+  "habit": "você leva os veículos à mesma oficina quando alguém avisa que passou do km"
+ },
+ {
+  "id": "P003",
+  "name": "Diego",
+  "age": 28,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 38000,
+  "behaviour": "Recomendado pela oficina ou por colega",
+  "behaviour_how": "Só adota o que a oficina de confiança ou um colega indica.",
+  "objection": "Não quero depender de um produto novo que pode sumir",
+  "habit": "você confere a planilha da frota uma vez por semana, quando lembra"
+ },
+ {
+  "id": "P004",
+  "name": "Farah",
+  "age": 51,
+  "segment": "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)",
+  "income": 39000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha montada por ele e confia nela; atualiza o km quando lembra.",
+  "objection": "O Fleetio já faz isso e tem avaliações",
+  "habit": "você recebe fotos e mensagens dos motoristas por WhatsApp"
+ },
+ {
+  "id": "P005",
+  "name": "Elena",
+  "age": 43,
+  "segment": "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)",
+  "income": 37000,
+  "behaviour": "Já foi multado ou teve veículo parado",
+  "behaviour_how": "Perdeu um documento ou uma revisão e quer que isso não se repita.",
+  "objection": "O Fleetio já faz isso e tem avaliações",
+  "habit": "você leva os veículos à mesma oficina quando alguém avisa que passou do km"
+ },
+ {
+  "id": "P006",
+  "name": "Fatima",
+  "age": 47,
+  "segment": "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)",
+  "income": 35000,
+  "behaviour": "Cético quanto ao motorista",
+  "behaviour_how": "Acha que o motorista não preenche nada que não seja obrigatório.",
+  "objection": "O motorista não vai preencher o checklist",
+  "habit": "você já pagou multa ou deixou um veículo parado por documento vencido"
+ },
+ {
+  "id": "P007",
+  "name": "Yusuf",
+  "age": 32,
+  "segment": "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)",
+  "income": 18000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha montada por ele e confia nela; atualiza o km quando lembra.",
+  "objection": "O Fleetio já faz isso e tem avaliações",
+  "habit": "você leva os veículos à mesma oficina quando alguém avisa que passou do km"
+ },
+ {
+  "id": "P008",
+  "name": "Rafael",
+  "age": 50,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 27000,
+  "behaviour": "Recomendado pela oficina ou por colega",
+  "behaviour_how": "Só adota o que a oficina de confiança ou um colega indica.",
+  "objection": "O motorista não vai preencher o checklist",
+  "habit": "você confere a planilha da frota uma vez por semana, quando lembra"
+ },
+ {
+  "id": "P009",
+  "name": "Lena",
+  "age": 59,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 52000,
+  "behaviour": "Recomendado pela oficina ou por colega",
+  "behaviour_how": "Só adota o que a oficina de confiança ou um colega indica.",
+  "objection": "Preciso cadastrar todos os veículos e documentos de novo",
+  "habit": "você já pagou multa ou deixou um veículo parado por documento vencido"
+ },
+ {
+  "id": "P010",
+  "name": "Amara",
+  "age": 57,
+  "segment": "Gerente de operações de frota de 30 a 50 veículos",
+  "income": 54000,
+  "behaviour": "Cético quanto ao motorista",
+  "behaviour_how": "Acha que o motorista não preenche nada que não seja obrigatório.",
+  "objection": "Preciso cadastrar todos os veículos e documentos de novo",
+  "habit": "você recebe fotos e mensagens dos motoristas por WhatsApp"
+ },
+ {
+  "id": "P011",
+  "name": "Leah",
+  "age": 38,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 51000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só testa o que é grátis ou tem teste longo; usa Simply Fleet ou Odoo.",
+  "objection": "Já pago o rastreador, que avisa o km sozinho",
+  "habit": "você já pagou multa ou deixou um veículo parado por documento vencido"
+ },
+ {
+  "id": "P012",
+  "name": "Beatriz",
+  "age": 33,
+  "segment": "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)",
+  "income": 49000,
+  "behaviour": "Já usa Fleetio, Drivvo ou o rastreador do fornecedor",
+  "behaviour_how": "Tem um sistema pago ou o painel do rastreador e só troca por motivo forte.",
+  "objection": "O motorista não vai preencher o checklist",
+  "habit": "você recebe fotos e mensagens dos motoristas por WhatsApp"
+ },
+ {
+  "id": "P013",
+  "name": "Julian",
+  "age": 34,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 55000,
+  "behaviour": "Já usa Fleetio, Drivvo ou o rastreador do fornecedor",
+  "behaviour_how": "Tem um sistema pago ou o painel do rastreador e só troca por motivo forte.",
+  "objection": "O motorista não vai preencher o checklist",
+  "habit": "você já pagou multa ou deixou um veículo parado por documento vencido"
+ },
+ {
+  "id": "P014",
+  "name": "Pablo",
+  "age": 43,
+  "segment": "Gerente de operações de frota de 30 a 50 veículos",
+  "income": 76000,
+  "behaviour": "Já foi multado ou teve veículo parado",
+  "behaviour_how": "Perdeu um documento ou uma revisão e quer que isso não se repita.",
+  "objection": "O motorista não vai preencher o checklist",
+  "habit": "você recebe fotos e mensagens dos motoristas por WhatsApp"
+ },
+ {
+  "id": "P015",
+  "name": "Raj",
+  "age": 39,
+  "segment": "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)",
+  "income": 47000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha montada por ele e confia nela; atualiza o km quando lembra.",
+  "objection": "Preciso cadastrar todos os veículos e documentos de novo",
+  "habit": "você leva os veículos à mesma oficina quando alguém avisa que passou do km"
+ },
+ {
+  "id": "P016",
+  "name": "Esme",
+  "age": 49,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 60000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só testa o que é grátis ou tem teste longo; usa Simply Fleet ou Odoo.",
+  "objection": "Já pago o rastreador, que avisa o km sozinho",
+  "habit": "você recebe fotos e mensagens dos motoristas por WhatsApp"
+ },
+ {
+  "id": "P017",
+  "name": "Ezra",
+  "age": 48,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 56000,
+  "behaviour": "Planilha raiz",
+  "behaviour_how": "Tem uma planilha montada por ele e confia nela; atualiza o km quando lembra.",
+  "objection": "Não quero depender de um produto novo que pode sumir",
+  "habit": "você confere a planilha da frota uma vez por semana, quando lembra"
+ },
+ {
+  "id": "P018",
+  "name": "Seth",
+  "age": 31,
+  "segment": "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)",
+  "income": 45000,
+  "behaviour": "Cético quanto ao motorista",
+  "behaviour_how": "Acha que o motorista não preenche nada que não seja obrigatório.",
+  "objection": "Não quero depender de um produto novo que pode sumir",
+  "habit": "você recebe fotos e mensagens dos motoristas por WhatsApp"
+ },
+ {
+  "id": "P019",
+  "name": "Ava",
+  "age": 31,
+  "segment": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+  "income": 30000,
+  "behaviour": "Já foi multado ou teve veículo parado",
+  "behaviour_how": "Perdeu um documento ou uma revisão e quer que isso não se repita.",
+  "objection": "O motorista não vai preencher o checklist",
+  "habit": "você leva os veículos à mesma oficina quando alguém avisa que passou do km"
+ },
+ {
+  "id": "P020",
+  "name": "Jade",
+  "age": 52,
+  "segment": "Gerente de operações de frota de 30 a 50 veículos",
+  "income": 37000,
+  "behaviour": "Já usa Fleetio, Drivvo ou o rastreador do fornecedor",
+  "behaviour_how": "Tem um sistema pago ou o painel do rastreador e só troca por motivo forte.",
+  "objection": "O motorista não vai preencher o checklist",
+  "habit": "você recebe fotos e mensagens dos motoristas por WhatsApp"
+ }
+]

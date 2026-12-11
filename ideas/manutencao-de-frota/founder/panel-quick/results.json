@@ -1,0 +1,148 @@
+{
+ "business": "Frota em Dia: aviso de revisão e documentos de frota pequena, com checklist do motorista por link (web app, assinatura por veículo)",
+ "seed": 801774,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 4,
+ "passes": 16,
+ "buy_rate": 0.2,
+ "by_segment": [
+  [
+   "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)",
+   7,
+   0.2857142857142857
+  ],
+  [
+   "Gerente de operações de frota de 30 a 50 veículos",
+   4,
+   0.25
+  ],
+  [
+   "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)",
+   9,
+   0.1111111111111111
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Já foi multado ou teve veículo parado",
+   3,
+   1.0
+  ],
+  [
+   "Cético quanto ao motorista",
+   3,
+   0.3333333333333333
+  ],
+  [
+   "Planilha raiz",
+   5,
+   0.0
+  ],
+  [
+   "Caçador de gratuito",
+   3,
+   0.0
+  ],
+  [
+   "Recomendado pela oficina ou por colega",
+   3,
+   0.0
+  ],
+  [
+   "Já usa Fleetio, Drivvo ou o rastreador do fornecedor",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $37,000",
+   5,
+   0.4
+  ],
+  [
+   "$51,000 and up",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "$37,000 to $51,000",
+   8,
+   0.125
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   11,
+   [
+    "Minha planilha eu mesmo montei e confio nela, e ela é grátis. Os avisos por e-mail ajudam, mas não o bastante para eu largar o que já funciona e pagar todo mês.",
+    "Minha planilha funciona e eu confio nela. Os motoristas já me mandam km e foto por WhatsApp, então não vejo por que trocar o que está rodando por outra ferramenta."
+   ],
+   [
+    "P001",
+    "P004"
+   ]
+  ],
+  [
+   "price",
+   3,
+   [
+    "Eu só uso o que é grátis ou tem teste longo, e hoje já levo os carros na oficina quando avisam o km. Pagar por veículo todo mês por algo que o Fleetio ou uma planilha já fazem não me convence.",
+    "Eu só uso o que é grátis ou tem teste longo, e já tenho o Simply Fleet e uma planilha. Já pago o rastreador que me dá o km sozinho, então pagar US$ 15 por mês para o motorista digitar o km não me convence."
+   ],
+   [
+    "P002",
+    "P011"
+   ]
+  ],
+  [
+   "trust",
+   2,
+   [
+    "Minha planilha já resolve e eu só olho uma vez por semana, quando lembro. Não vou colocar a frota num produto que ninguém da minha oficina usa e que pode sumir.",
+    "Já paguei multa e já deixei carro parado por documento vencido, então o problema é real. Mas eu só adoto o que minha oficina ou um colega me indica, e não conheço isso."
+   ],
+   [
+    "P003",
+    "P009"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   4,
+   [
+    "Ja fui multada e ja perdi uma revisao, entao aviso de vencimento me interessa de verdade. Pelo preco e sem o motorista precisar instalar nada, eu testaria os 14 dias com a frota toda.",
+    "Já paguei multa e já deixei carro parado por documento vencido, então o aviso de vencimento por e-mail me interessa de verdade. Por US$ 3 por veículo eu testo os 14 dias; o checklist do motorista eu não conto que vá funcionar."
+   ],
+   [
+    "P005",
+    "P006"
+   ]
+  ]
+ ],
+ "flip": [
+  "Ver que um motorista de verdade usa o link sem eu precisar cobrar, e que posso importar minha planilha de veículos de uma vez.",
+  "Um plano grátis de verdade para até 50 veículos, ou um teste de uns 3 meses, com prova de que os motoristas realmente usam o link.",
+  "Minha oficina de confiança ou um colega dono de frota usando e me recomendando, com exportação dos dados para a planilha.",
+  "Importar minha planilha pronta e ver na prática que os motoristas respondem o link sem eu ficar cobrando, com alguns clientes reais que eu possa conferir.",
+  "Ver uma empresa parecida com a minha usando, ou perder uma multa ou um seguro vencido de verdade e me dar conta de que a planilha não avisa.",
+  "Minha oficina de confiança ou um colega com frota me indicar e mostrar que funciona só com e-mail de aviso, sem depender do motorista.",
+  "Minha oficina de confiança ou um colega dono de frota me dizer que usa e que funciona, e eles cadastrarem os veículos para mim.",
+  "Importar meus veículos e vencimentos de uma planilha e receber o km por WhatsApp, sem o motorista precisar abrir nada novo.",
+  "Ficar grátis até 10 veículos, ou um teste de uns 60 dias que importasse meus vencimentos de documento sem eu digitar tudo.",
+  "Ver que o motorista preenche mesmo, por exemplo com lembrete pelo WhatsApp, ou importar meus dados do Fleetio ou Drivvo sem trabalho e ter um aviso de documento melhor que o que já tenho.",
+  "Ver que os documentos e as revisoes dos meus veiculos entram sozinhos, sem depender do motorista, e que o aviso funciona em espanhol e com os meus vencimentos locais.",
+  "Importar minha planilha pronta de uma vez, sem digitar nada, e ver o aviso funcionando nos meus veículos durante o teste grátis.",
+  "Um plano grátis de verdade para toda a minha frota, ou um teste bem mais longo que 14 dias, sem pedir cartão.",
+  "Poder exportar tudo para planilha a qualquer momento e ver que a empresa existe há anos, com outros donos de frota usando.",
+  "Ver o aviso funcionando com o km que eu mesmo digito, sem depender do motorista, e saber que posso exportar meus dados se o produto fechar.",
+  "Ver funcionando em outra frota parecida com a minha, com os motoristas realmente preenchendo, e importar meus veículos e vencimentos de graça sem digitar um por um."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

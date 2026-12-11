@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Ja fui multada e ja perdi uma revisao, entao aviso de vencimento me interessa de verdade. Pelo preco e sem o motorista precisar instalar nada, eu testaria os 14 dias com a frota toda.",
+  "objection": "O Fleetio ja faz isso e tem avaliacoes. Nao conheco esta empresa: se o aviso nao chegar, eu levo a multa, nao eles.",
+  "would_change_my_mind": "Ver clientes reais de frota parecida com a minha usando e uma garantia de que os avisos de documento do meu pais (SOAT, ITV, licenciamento) estao corretos.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

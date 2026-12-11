@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já tomei multa e já perdi prazo de documento, então um aviso por e-mail do que vence me interessa. Por uns US$ 20 a US$ 30 por mês e com teste grátis, eu experimento.",
+  "objection": "O motorista não vai preencher o checklist. Se só eu abastecer o km e os documentos, ainda vale, mas aí é quase uma planilha com alarme.",
+  "would_change_my_mind": "Se o aviso de documento e revisão funcionar sem depender do motorista e eu cadastrar tudo em poucos minutos, eu fico de vez.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

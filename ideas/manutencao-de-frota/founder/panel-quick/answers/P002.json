@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu só uso o que é grátis ou tem teste longo, e hoje já levo os carros na oficina quando avisam o km. Pagar por veículo todo mês por algo que o Fleetio ou uma planilha já fazem não me convence.",
+  "objection": "O Fleetio já faz isso e tem avaliações. Esse eu nunca ouvi falar, e se eu pagar US$ 3 por carro e o motorista não preencher o checklist, o aviso não serve para nada.",
+  "would_change_my_mind": "Um plano grátis de verdade para até 50 veículos, ou um teste de uns 3 meses, com prova de que os motoristas realmente usam o link.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1,
+  "price_expensive": 3,
+  "price_too_expensive": 5
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha funciona e eu confio nela. Levo os carros na mesma oficina quando alguém avisa, e nunca perdi tanto dinheiro a ponto de pagar por isso todo mês.",
+  "objection": "O Fleetio já faz isso e tem avaliações, e custa quase o mesmo. Esse eu nunca ouvi falar. Teria que convencer os motoristas a abrir link e preencher checklist, e eles já esquecem de me avisar o km.",
+  "would_change_my_mind": "Ver uma empresa parecida com a minha usando, ou perder uma multa ou um seguro vencido de verdade e me dar conta de que a planilha não avisa.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 4,
+  "price_too_expensive": 7
+}

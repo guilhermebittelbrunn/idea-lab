@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meus motoristas só fazem o que é obrigatório, então um checklist de um minuto não vai ser preenchido, e o km só chega quando mando mensagem no WhatsApp. Já controlo com planilha grátis e não vou migrar para um produto novo só pelo aviso de vencimento.",
+  "objection": "Não quero depender de um produto novo que pode sumir, e o motorista não vai abrir o link se ninguém o obrigar.",
+  "would_change_my_mind": "Ver o aviso funcionando com o km que eu mesmo digito, sem depender do motorista, e saber que posso exportar meus dados se o produto fechar.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.5,
+  "price_expensive": 4,
+  "price_too_expensive": 8
+}
