@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já faço isso à mão e funciona, só toma tempo. Pelo preço eu até testaria, mas pagar de verdade só depois de ver que a ferramenta não perde um pedido parecido nem me enche de falso alarme.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme. Se deixar passar uma marca de cliente, o prazo de 60 dias vence e o problema é meu, não do sistema.",
+  "would_change_my_mind": "Rodar o teste grátis com 10 marcas minhas contra uma RPI que eu já conferi à mão e ver que ele acha tudo o que eu achei, sem lixo demais.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 100,
+  "price_too_expensive": 180
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já mando a carteira para o escritório parceiro e uso o sistema do próprio registro. Pagar R$ 59 por mês para ter mais uma fila para conferir não troca nada que eu faço hoje.",
+  "objection": "Faz o mesmo que Nicio, Wallip ou o que já uso de graça, e eu cancelo assinatura que não uso. Não vejo o que muda para mim.",
+  "would_change_my_mind": "Provar que acha semelhança que o meu sistema atual deixa passar, de graça no teste com 10 marcas reais minhas.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 120
+}

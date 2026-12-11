@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Só assino software que um colega de confiança já usa e recomendou. Ninguém que eu conheço usa isso, e a RPI eu consigo conferir à mão ou pelo Busca Web de graça.",
+  "objection": "Se o sistema deixar passar um pedido parecido e o prazo de 60 dias vencer, o cliente me culpa. Não confio num serviço novo sem indicação de colega para algo assim.",
+  "would_change_my_mind": "Um colega contador ou despachante que eu conheço me dizer que usa há meses e que nunca perdeu um prazo.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 70,
+  "price_too_expensive": 120
+}
