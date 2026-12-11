@@ -1,0 +1,33 @@
+{
+  "business": "Documentos da Qualidade (controle de documentos da ISO 9001 para PMEs)",
+  "target": "Responsável pela qualidade de PME certificada ou em certificação na ISO 9001, de 30 a 100 funcionários, no Brasil, que acumula a função com outras",
+  "where": "Brasil (pt), com parte do painel na Espanha e no México",
+  "age": [28, 55],
+  "segments": [
+    {"name": "Analista ou coordenador de qualidade em indústria", "share": 0.45, "income": [4500, 9000]},
+    {"name": "Gerente administrativo que também cuida da qualidade", "share": 0.30, "income": [8000, 15000]},
+    {"name": "Dono ou diretor de PME de serviços ou logística", "share": 0.25, "income": [15000, 40000]}
+  ],
+  "behaviours": [
+    {"name": "Planilheiro", "share": 0.25, "how": "Mantém a lista mestra no Excel e as pastas no Drive; só muda de ferramenta se o auditor reclamar."},
+    {"name": "Segue o consultor", "share": 0.20, "how": "Usa a ferramenta que o consultor de ISO indicou e não troca sem ele."},
+    {"name": "Pesquisa preço", "share": 0.15, "how": "Compara três sistemas, pede proposta e desconfia de preço sem lista de módulos."},
+    {"name": "Já usa sistema completo", "share": 0.12, "how": "Paga um sistema de qualidade com módulos e usuários limitados e reclama do custo por usuário."},
+    {"name": "Sem tempo", "share": 0.13, "how": "Só olha a ferramenta na semana da auditoria."},
+    {"name": "Desconfia de produto novo", "share": 0.15, "how": "Pergunta se o auditor e o certificador aceitam o registro e quem é a empresa por trás."}
+  ],
+  "objections": [
+    "A planilha e o Google Forms já resolvem e são de graça",
+    "Meu consultor ou meu sistema atual já cobre documentos",
+    "O auditor aceita registro de ciência sem assinatura ou login?",
+    "Não conheço a empresa; e se o produto sumir com os meus documentos?",
+    "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema",
+    "R$ 223 por mês é caro para quem só usa na auditoria"
+  ],
+  "habits": [
+    "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha",
+    "você manda o procedimento novo por e-mail e pede para o pessoal confirmar a leitura",
+    "a auditoria de manutenção do certificado é uma vez por ano",
+    "o consultor de ISO visita a empresa a cada dois ou três meses"
+  ]
+}

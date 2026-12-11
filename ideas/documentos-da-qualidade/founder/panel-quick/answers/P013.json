@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Minha planilha e a pasta do Drive funcionam e o auditor nunca reclamou. Não conheço a empresa e não vou migrar meus procedimentos para um sistema que pode sumir.",
+  "objection": "Não conheço a empresa; e se o produto sumir com os meus documentos? Quanto ganho eu em relação à planilha que já uso?",
+  "would_change_my_mind": "O auditor dizer que a planilha não basta, ou um teste grátis em que eu exporte tudo em Excel/PDF a qualquer momento e veja a lista mestra pronta.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha lista mestra no Excel e as pastas no Drive funcionam e o auditor nunca reclamou. Pagar R$ 223 por mês só para documentos, sem não conformidade e auditoria interna no mesmo lugar, não compensa trocar.",
+  "objection": "Vou ter outro sistema para manter só para documentos, e as não conformidades e a auditoria interna continuam em planilha. R$ 223 por mês é muito para quem acumula a função e já tem uma solução grátis.",
+  "would_change_my_mind": "Ter não conformidades e auditoria interna no mesmo sistema, ou o auditor exigir um controle melhor que planilha.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha pasta do Drive e a planilha da lista mestra já passam na auditoria e eu não tenho tempo de migrar tudo para outro sistema. Só pensaria nisso na semana da auditoria, e aí já é tarde.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login? Se ele questionar, eu fico com um sistema novo e ainda tenho que refazer a evidência na mão.",
+  "would_change_my_mind": "Ver um relatório de evidências que o auditor de certificação já aceitou, e um teste grátis em que eu importo meus procedimentos do Drive em poucos minutos.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

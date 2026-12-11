@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço a empresa e acumulo a qualidade com outras funções; já tenho meus documentos em pasta e planilha, e o consultor aparece a cada dois ou três meses. Não vou colocar a base de procedimentos num produto novo sem saber se o auditor aceita.",
+  "objection": "E se o produto sumir com os meus documentos? Quem é a empresa por trás e o certificador aceita esse registro como evidência?",
+  "would_change_my_mind": "Teste grátis com exportação completa dos documentos, e o meu consultor de ISO ou um auditor confirmando que aceita o relatório.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

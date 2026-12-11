@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meus procedimentos estao no Drive e a lista mestra numa planilha, e isso funciona. Eu uso o que o consultor de ISO indicou e nao troco sem falar com ele.",
+  "objection": "Meu consultor ou meu sistema atual ja cobre documentos. Nao quero migrar tudo e correr o risco de o auditor estranhar um sistema novo.",
+  "would_change_my_mind": "Meu consultor de ISO me indicar a ferramenta ou aprovar o uso dela, ou um teste gratis que importe minhas pastas do Drive e a lista mestra sem trabalho.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 50,
+  "price_too_expensive": 90
+}

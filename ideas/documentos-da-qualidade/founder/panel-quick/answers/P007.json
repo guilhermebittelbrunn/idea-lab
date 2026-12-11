@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço a empresa e não sei se o auditor aceita o registro de aprovação por clique em e-mail. Eu preciso de não conformidades e auditoria interna no mesmo lugar, e hoje o consultor e uma planilha resolvem.",
+  "objection": "Quem está por trás disso, e o certificador aceita esse registro como evidência? Só documentos não resolve, eu teria que manter outro sistema para NC e auditoria interna.",
+  "would_change_my_mind": "Ver que um auditor de certificadora aceitou o relatório de evidências, ter um teste grátis com meus documentos reais e ter não conformidades e auditoria interna no mesmo sistema.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}

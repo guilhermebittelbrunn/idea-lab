@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu consultor de ISO ja cuida dos documentos e eu nao conheco essa empresa. Nao vou colocar o registro da minha certificacao na mao de um produto novo sem saber se o auditor aceita.",
+  "objection": "Quem e a empresa por tras disso e o auditor e o certificador aceitam esse registro? Se der problema na auditoria, a culpa e minha.",
+  "would_change_my_mind": "Meu consultor ou o organismo certificador dizer que aceita e recomenda, mais um teste gratis com meus documentos reais e clientes parecidos com a minha empresa usando.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 50,
+  "price_too_expensive": 90
+}

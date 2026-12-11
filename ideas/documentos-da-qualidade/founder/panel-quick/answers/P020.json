@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu uso a pasta do Drive e a planilha e funciona. Só trocaria se o consultor de ISO indicasse, e não conheço essa empresa.",
+  "objection": "Não conheço a empresa. E se o produto sumir com os meus documentos, o que eu falo na auditoria?",
+  "would_change_my_mind": "Meu consultor de ISO indicar e me garantir que posso exportar tudo a qualquer momento.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}

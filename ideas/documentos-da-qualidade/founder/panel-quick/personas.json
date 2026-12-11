@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Victor",
+  "age": 54,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 6000,
+  "behaviour": "Sem tempo",
+  "behaviour_how": "Só olha a ferramenta na semana da auditoria.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login?",
+  "habit": "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha"
+ },
+ {
+  "id": "P002",
+  "name": "Mei",
+  "age": 29,
+  "segment": "Gerente administrativo que também cuida da qualidade",
+  "income": 13000,
+  "behaviour": "Planilheiro",
+  "behaviour_how": "Mantém a lista mestra no Excel e as pastas no Drive; só muda de ferramenta se o auditor reclamar.",
+  "objection": "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema",
+  "habit": "você manda o procedimento novo por e-mail e pede para o pessoal confirmar a leitura"
+ },
+ {
+  "id": "P003",
+  "name": "Leila",
+  "age": 50,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 8000,
+  "behaviour": "Pesquisa preço",
+  "behaviour_how": "Compara três sistemas, pede proposta e desconfia de preço sem lista de módulos.",
+  "objection": "R$ 223 por mês é caro para quem só usa na auditoria",
+  "habit": "o consultor de ISO visita a empresa a cada dois ou três meses"
+ },
+ {
+  "id": "P004",
+  "name": "Rohan",
+  "age": 28,
+  "segment": "Dono ou diretor de PME de serviços ou logística",
+  "income": 19000,
+  "behaviour": "Planilheiro",
+  "behaviour_how": "Mantém a lista mestra no Excel e as pastas no Drive; só muda de ferramenta se o auditor reclamar.",
+  "objection": "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema",
+  "habit": "você manda o procedimento novo por e-mail e pede para o pessoal confirmar a leitura"
+ },
+ {
+  "id": "P005",
+  "name": "Elena",
+  "age": 38,
+  "segment": "Dono ou diretor de PME de serviços ou logística",
+  "income": 20000,
+  "behaviour": "Já usa sistema completo",
+  "behaviour_how": "Paga um sistema de qualidade com módulos e usuários limitados e reclama do custo por usuário.",
+  "objection": "A planilha e o Google Forms já resolvem e são de graça",
+  "habit": "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha"
+ },
+ {
+  "id": "P006",
+  "name": "Tomas",
+  "age": 55,
+  "segment": "Gerente administrativo que também cuida da qualidade",
+  "income": 14000,
+  "behaviour": "Sem tempo",
+  "behaviour_how": "Só olha a ferramenta na semana da auditoria.",
+  "objection": "R$ 223 por mês é caro para quem só usa na auditoria",
+  "habit": "você manda o procedimento novo por e-mail e pede para o pessoal confirmar a leitura"
+ },
+ {
+  "id": "P007",
+  "name": "Malik",
+  "age": 55,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 5000,
+  "behaviour": "Desconfia de produto novo",
+  "behaviour_how": "Pergunta se o auditor e o certificador aceitam o registro e quem é a empresa por trás.",
+  "objection": "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema",
+  "habit": "o consultor de ISO visita a empresa a cada dois ou três meses"
+ },
+ {
+  "id": "P008",
+  "name": "Ravi",
+  "age": 36,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 8000,
+  "behaviour": "Desconfia de produto novo",
+  "behaviour_how": "Pergunta se o auditor e o certificador aceitam o registro e quem é a empresa por trás.",
+  "objection": "Não conheço a empresa; e se o produto sumir com os meus documentos?",
+  "habit": "o consultor de ISO visita a empresa a cada dois ou três meses"
+ },
+ {
+  "id": "P009",
+  "name": "Rosa",
+  "age": 45,
+  "segment": "Dono ou diretor de PME de serviços ou logística",
+  "income": 24000,
+  "behaviour": "Planilheiro",
+  "behaviour_how": "Mantém a lista mestra no Excel e as pastas no Drive; só muda de ferramenta se o auditor reclamar.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login?",
+  "habit": "você manda o procedimento novo por e-mail e pede para o pessoal confirmar a leitura"
+ },
+ {
+  "id": "P010",
+  "name": "Nadia",
+  "age": 49,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 7000,
+  "behaviour": "Planilheiro",
+  "behaviour_how": "Mantém a lista mestra no Excel e as pastas no Drive; só muda de ferramenta se o auditor reclamar.",
+  "objection": "R$ 223 por mês é caro para quem só usa na auditoria",
+  "habit": "a auditoria de manutenção do certificado é uma vez por ano"
+ },
+ {
+  "id": "P011",
+  "name": "Maya",
+  "age": 42,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 8000,
+  "behaviour": "Pesquisa preço",
+  "behaviour_how": "Compara três sistemas, pede proposta e desconfia de preço sem lista de módulos.",
+  "objection": "R$ 223 por mês é caro para quem só usa na auditoria",
+  "habit": "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha"
+ },
+ {
+  "id": "P012",
+  "name": "Ana",
+  "age": 55,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 7000,
+  "behaviour": "Já usa sistema completo",
+  "behaviour_how": "Paga um sistema de qualidade com módulos e usuários limitados e reclama do custo por usuário.",
+  "objection": "R$ 223 por mês é caro para quem só usa na auditoria",
+  "habit": "o consultor de ISO visita a empresa a cada dois ou três meses"
+ },
+ {
+  "id": "P013",
+  "name": "Jasper",
+  "age": 30,
+  "segment": "Gerente administrativo que também cuida da qualidade",
+  "income": 11000,
+  "behaviour": "Planilheiro",
+  "behaviour_how": "Mantém a lista mestra no Excel e as pastas no Drive; só muda de ferramenta se o auditor reclamar.",
+  "objection": "Não conheço a empresa; e se o produto sumir com os meus documentos?",
+  "habit": "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha"
+ },
+ {
+  "id": "P014",
+  "name": "Beatriz",
+  "age": 35,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 9000,
+  "behaviour": "Sem tempo",
+  "behaviour_how": "Só olha a ferramenta na semana da auditoria.",
+  "objection": "R$ 223 por mês é caro para quem só usa na auditoria",
+  "habit": "a auditoria de manutenção do certificado é uma vez por ano"
+ },
+ {
+  "id": "P015",
+  "name": "Noah",
+  "age": 28,
+  "segment": "Gerente administrativo que também cuida da qualidade",
+  "income": 10000,
+  "behaviour": "Segue o consultor",
+  "behaviour_how": "Usa a ferramenta que o consultor de ISO indicou e não troca sem ele.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login?",
+  "habit": "você manda o procedimento novo por e-mail e pede para o pessoal confirmar a leitura"
+ },
+ {
+  "id": "P016",
+  "name": "Keisha",
+  "age": 39,
+  "segment": "Dono ou diretor de PME de serviços ou logística",
+  "income": 28000,
+  "behaviour": "Segue o consultor",
+  "behaviour_how": "Usa a ferramenta que o consultor de ISO indicou e não troca sem ele.",
+  "objection": "Meu consultor ou meu sistema atual já cobre documentos",
+  "habit": "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha"
+ },
+ {
+  "id": "P017",
+  "name": "Declan",
+  "age": 37,
+  "segment": "Gerente administrativo que também cuida da qualidade",
+  "income": 12000,
+  "behaviour": "Pesquisa preço",
+  "behaviour_how": "Compara três sistemas, pede proposta e desconfia de preço sem lista de módulos.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login?",
+  "habit": "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha"
+ },
+ {
+  "id": "P018",
+  "name": "Bilal",
+  "age": 34,
+  "segment": "Dono ou diretor de PME de serviços ou logística",
+  "income": 25000,
+  "behaviour": "Desconfia de produto novo",
+  "behaviour_how": "Pergunta se o auditor e o certificador aceitam o registro e quem é a empresa por trás.",
+  "objection": "Meu consultor ou meu sistema atual já cobre documentos",
+  "habit": "o consultor de ISO visita a empresa a cada dois ou três meses"
+ },
+ {
+  "id": "P019",
+  "name": "Diego",
+  "age": 34,
+  "segment": "Gerente administrativo que também cuida da qualidade",
+  "income": 11000,
+  "behaviour": "Segue o consultor",
+  "behaviour_how": "Usa a ferramenta que o consultor de ISO indicou e não troca sem ele.",
+  "objection": "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema",
+  "habit": "a auditoria de manutenção do certificado é uma vez por ano"
+ },
+ {
+  "id": "P020",
+  "name": "Nia",
+  "age": 49,
+  "segment": "Analista ou coordenador de qualidade em indústria",
+  "income": 6000,
+  "behaviour": "Segue o consultor",
+  "behaviour_how": "Usa a ferramenta que o consultor de ISO indicou e não troca sem ele.",
+  "objection": "Não conheço a empresa; e se o produto sumir com os meus documentos?",
+  "habit": "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha"
+ }
+]
