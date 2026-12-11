@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho pouco e só presenteio em datas grandes. Pagar quase 20 dólares por uma música, sendo que eu mesmo consigo fazer de graça no Suno com o ChatGPT, não fecha a conta.",
+  "objection": "Consigo fazer isso de graça no Suno com o ChatGPT. Pagar US$ 19,99 ou 29,99 por algo parecido não faz sentido pra mim.",
+  "would_change_my_mind": "Um preço bem mais baixo para a música completa, perto de US$ 5, ou uma prova de que o resultado é muito melhor do que o que eu faria sozinho.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

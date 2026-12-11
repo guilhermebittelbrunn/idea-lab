@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "quality",
+  "reason": "Se a prévia me emocionar eu pago na hora, e US$ 19,99 pra um presente que ninguém mais tem eu topo uma vez. Mas só se a prévia for boa de verdade.",
+  "objection": "Tenho medo de mandar fotos e histórias pessoais a um site novo, não sei quem vê isso nem onde fica guardado.",
+  "would_change_my_mind": "Ouvir a prévia com a minha história antes de pagar qualquer coisa e ver que apagam meus dados depois.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

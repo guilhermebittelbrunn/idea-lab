@@ -1,0 +1,11 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+Songfinch,direct,https://get.songfinch.com/custom-songs,online (en),"a partir de US$ 179 por música; avaliações citam US$ 250 a 300; Instant Song a partir de US$ 29,99",canção feita por compositor humano em até 7 dias,n/d,4.5,23606,2026-12-11
+CustomSong,direct,https://similarlabs.com/pt/p/customsong-ai-music-generator,online (en; páginas em pt e es),"US$ 24,99 por música, com MP3, página compartilhável e QR",canção por IA a partir da história do comprador,n/d,n/d,n/d,2026-12-11
+FlowSong,direct,https://similarlabs.com/pt/p/flowsong-ai-custom-song-generator,online (só em inglês segundo a página em pt),"US$ 24,99 por música; plano anual US$ 299 com 100 músicas",canção por IA,n/d,n/d,n/d,2026-12-11
+GiftSong,direct,https://similarlabs.com/es/p/giftsong-ai-custom-song-generator,online (en; página em es),"a partir de US$ 17,99 por música; assinatura mensal US$ 24,99",canção por IA para presente,n/d,n/d,n/d,2026-12-11
+musicmake.ai,direct,https://musicmake.ai/pt/personalized-song-gift,online (en; páginas em pt e es),"US$ 9,99 por música por IA; US$ 99 por música feita por pessoa",canção por IA ou por compositor,n/d,n/d,n/d,2026-12-11
+Songifted,direct,https://similarlabs.com/pt/p/songifted,online (en),"US$ 49 por música; pacote de 3 por US$ 99",canção por IA com edição manual da letra e até 3 reescritas,n/d,n/d,n/d,2026-12-11
+Innovario,direct,https://www.asaas.com/000/c/n53itcfvlk9266d3,Brasil,R$ 89 por canção personalizada,canção personalizada,n/d,n/d,n/d,2026-12-11
+Músicos no Hotmart e Casamentos.com.br,indirect,https://www.casamentos.com.br/musica-de-casamento/cancao-de-presente--e360310,Brasil (diretórios),"Canção de Presente: R$ 750 a R$ 2.500 para música de casamento, 2 meses de antecedência",canção sob medida feita à mão,n/d,n/d,n/d,2026-12-11
+Hotmart (canción personalizada),indirect,https://hotmart.com/es/marketplace/productos/regala-una-cancion-que-nunca-olvidara/I105976324G,Hotmart (es),"cerca de € 25, em es, en ou alemão (anúncio)",canção a pedido,n/d,n/d,n/d,2026-12-11
+Suno (plano grátis) + ChatGPT,substitute,https://suno.com/pricing,online,grátis; sem download desde 2026-09-03 e só para uso pessoal,letra e música por prompt,n/d,n/d,n/d,2026-12-11

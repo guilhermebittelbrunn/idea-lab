@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ja testei ChatGPT e Suno e consigo fazer uma musica parecida de graca, so levo mais tempo. Com uns 10 mil dolares por ano nao vou pagar 20 dolares por algo que eu mesmo monto numa tarde.",
+  "objection": "Eu mesmo escrevo a letra no ChatGPT e gero a musica no Suno de graca. Pagar so economiza meu tempo, e nao vejo por que isso valeria 20 dolares.",
+  "would_change_my_mind": "Uma qualidade claramente acima do que o Suno entrega sozinho, com voz e arranjo que eu nao consiga replicar, e um preco abaixo de uns 8 dolares.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

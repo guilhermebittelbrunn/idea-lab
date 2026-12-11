@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Acho a ideia diferente e é o tipo de presente que eu procuro, mas não conheço o site e teria que mandar nomes, fotos e histórias pessoais dos meus amigos pra ele. Com uns US$ 500 por mês pra tudo, US$ 20 num presente de site desconhecido eu não arrisco.",
+  "objection": "Tenho medo de mandar fotos e histórias pessoais a um site novo, e de a música ficar genérica ou esquisita depois de eu pagar.",
+  "would_change_my_mind": "Ver um vídeo real de alguém recebendo o presente, depoimentos de gente de verdade e uma garantia clara de que os dados e as fotos são apagados depois.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

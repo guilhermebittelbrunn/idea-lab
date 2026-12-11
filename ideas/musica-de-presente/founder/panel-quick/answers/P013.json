@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "timing",
+  "reason": "I always remember gifts a few days before, and a personalized song I can get in minutes feels different from another gift card. $19.99 is fine for a partner or my mom if the preview sounds good.",
+  "objection": "I'm afraid to send personal photos and stories to a brand-new site, and I don't know if the song will sound generic or cringe.",
+  "would_change_my_mind": "Clear privacy promise (data deleted, not used for training) plus the free 30-second preview sounding really good with the names in it.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

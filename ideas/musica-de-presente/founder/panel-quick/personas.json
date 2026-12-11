@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Poppy",
+  "age": 40,
+  "segment": "Casal jovem (20-30)",
+  "income": 4000,
+  "behaviour": "Compra por emoção",
+  "behaviour_how": "Se a prévia emociona, paga na hora sem comparar",
+  "objection": "US$ 20 a 30 por uma música que se ouve poucas vezes é caro",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P002",
+  "name": "Lina",
+  "age": 30,
+  "segment": "Casal jovem (20-30)",
+  "income": 4000,
+  "behaviour": "Presenteia só em datas grandes",
+  "behaviour_how": "Compra duas ou três vezes por ano, em Dia dos Namorados, Dia das Mães e Natal",
+  "objection": "US$ 20 a 30 por uma música que se ouve poucas vezes é caro",
+  "habit": "Já mandou áudio e vídeo de felicitações por WhatsApp"
+ },
+ {
+  "id": "P003",
+  "name": "Jonah",
+  "age": 40,
+  "segment": "Casal jovem (20-30)",
+  "income": 5000,
+  "behaviour": "Compra por emoção",
+  "behaviour_how": "Se a prévia emociona, paga na hora sem comparar",
+  "objection": "Tenho medo de mandar fotos e histórias pessoais a um site novo",
+  "habit": "Já mandou áudio e vídeo de felicitações por WhatsApp"
+ },
+ {
+  "id": "P004",
+  "name": "Celine",
+  "age": 34,
+  "segment": "Amigo ou colega para aniversário e casamento (22-40)",
+  "income": 4000,
+  "behaviour": "Procura presente diferente",
+  "behaviour_how": "Odeia dar o presente de sempre e pesquisa ideias em redes sociais",
+  "objection": "Tenho medo de mandar fotos e histórias pessoais a um site novo",
+  "habit": "Já mandou áudio e vídeo de felicitações por WhatsApp"
+ },
+ {
+  "id": "P005",
+  "name": "Rosa",
+  "age": 35,
+  "segment": "Filho adulto presenteando pai ou mãe (28-45)",
+  "income": 5000,
+  "behaviour": "Usa IA grátis por conta própria",
+  "behaviour_how": "Já testou ChatGPT e Suno e acha que consegue fazer sozinho",
+  "objection": "Dar música de IA pode parecer presente sem esforço",
+  "habit": "Já mandou áudio e vídeo de felicitações por WhatsApp"
+ },
+ {
+  "id": "P006",
+  "name": "Lena",
+  "age": 31,
+  "segment": "Amigo ou colega para aniversário e casamento (22-40)",
+  "income": 4000,
+  "behaviour": "Deixa para a véspera da data",
+  "behaviour_how": "Lembra do presente poucos dias antes e quer algo pronto na hora",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P007",
+  "name": "Idris",
+  "age": 42,
+  "segment": "Amigo ou colega para aniversário e casamento (22-40)",
+  "income": 4000,
+  "behaviour": "Compara preço",
+  "behaviour_how": "Abre três abas com concorrentes antes de pagar e prefere o mais barato",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo",
+  "habit": "Vê vídeos de reação a presentes no TikTok e no Instagram"
+ },
+ {
+  "id": "P008",
+  "name": "Tomas",
+  "age": 35,
+  "segment": "Filho adulto presenteando pai ou mãe (28-45)",
+  "income": 8000,
+  "behaviour": "Procura presente diferente",
+  "behaviour_how": "Odeia dar o presente de sempre e pesquisa ideias em redes sociais",
+  "objection": "Dar música de IA pode parecer presente sem esforço",
+  "habit": "Já mandou áudio e vídeo de felicitações por WhatsApp"
+ },
+ {
+  "id": "P009",
+  "name": "Luca",
+  "age": 36,
+  "segment": "Comprador de renda alta em inglês ou espanhol (30-45)",
+  "income": 10000,
+  "behaviour": "Usa IA grátis por conta própria",
+  "behaviour_how": "Já testou ChatGPT e Suno e acha que consegue fazer sozinho",
+  "objection": "Consigo fazer de graça no Suno com o ChatGPT",
+  "habit": "Já mandou áudio e vídeo de felicitações por WhatsApp"
+ },
+ {
+  "id": "P010",
+  "name": "Oscar",
+  "age": 38,
+  "segment": "Casal jovem (20-30)",
+  "income": 3000,
+  "behaviour": "Desconfia de site novo",
+  "behaviour_how": "Só compra com avaliações, prévia e garantia de reembolso",
+  "objection": "US$ 20 a 30 por uma música que se ouve poucas vezes é caro",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P011",
+  "name": "Tess",
+  "age": 42,
+  "segment": "Amigo ou colega para aniversário e casamento (22-40)",
+  "income": 6000,
+  "behaviour": "Procura presente diferente",
+  "behaviour_how": "Odeia dar o presente de sempre e pesquisa ideias em redes sociais",
+  "objection": "Tenho medo de mandar fotos e histórias pessoais a um site novo",
+  "habit": "Vê vídeos de reação a presentes no TikTok e no Instagram"
+ },
+ {
+  "id": "P012",
+  "name": "Cole",
+  "age": 32,
+  "segment": "Filho adulto presenteando pai ou mãe (28-45)",
+  "income": 9000,
+  "behaviour": "Deixa para a véspera da data",
+  "behaviour_how": "Lembra do presente poucos dias antes e quer algo pronto na hora",
+  "objection": "Consigo fazer de graça no Suno com o ChatGPT",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P013",
+  "name": "Nadia",
+  "age": 29,
+  "segment": "Comprador de renda alta em inglês ou espanhol (30-45)",
+  "income": 8000,
+  "behaviour": "Deixa para a véspera da data",
+  "behaviour_how": "Lembra do presente poucos dias antes e quer algo pronto na hora",
+  "objection": "Tenho medo de mandar fotos e histórias pessoais a um site novo",
+  "habit": "Vê vídeos de reação a presentes no TikTok e no Instagram"
+ },
+ {
+  "id": "P014",
+  "name": "Julian",
+  "age": 32,
+  "segment": "Casal jovem (20-30)",
+  "income": 3000,
+  "behaviour": "Compara preço",
+  "behaviour_how": "Abre três abas com concorrentes antes de pagar e prefere o mais barato",
+  "objection": "Consigo fazer de graça no Suno com o ChatGPT",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P015",
+  "name": "Ivy",
+  "age": 31,
+  "segment": "Casal jovem (20-30)",
+  "income": 3000,
+  "behaviour": "Desconfia de site novo",
+  "behaviour_how": "Só compra com avaliações, prévia e garantia de reembolso",
+  "objection": "A música de IA pode soar genérica ou errar o nome da pessoa",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P016",
+  "name": "Caleb",
+  "age": 36,
+  "segment": "Filho adulto presenteando pai ou mãe (28-45)",
+  "income": 6000,
+  "behaviour": "Presenteia só em datas grandes",
+  "behaviour_how": "Compra duas ou três vezes por ano, em Dia dos Namorados, Dia das Mães e Natal",
+  "objection": "Consigo fazer de graça no Suno com o ChatGPT",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P017",
+  "name": "Anya",
+  "age": 35,
+  "segment": "Filho adulto presenteando pai ou mãe (28-45)",
+  "income": 6000,
+  "behaviour": "Usa IA grátis por conta própria",
+  "behaviour_how": "Já testou ChatGPT e Suno e acha que consegue fazer sozinho",
+  "objection": "Consigo fazer de graça no Suno com o ChatGPT",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P018",
+  "name": "Sofia",
+  "age": 26,
+  "segment": "Filho adulto presenteando pai ou mãe (28-45)",
+  "income": 4000,
+  "behaviour": "Compara preço",
+  "behaviour_how": "Abre três abas com concorrentes antes de pagar e prefere o mais barato",
+  "objection": "Consigo fazer de graça no Suno com o ChatGPT",
+  "habit": "Pesquisa ideias de presente no Google uma semana antes da data"
+ },
+ {
+  "id": "P019",
+  "name": "Iris",
+  "age": 28,
+  "segment": "Casal jovem (20-30)",
+  "income": 5000,
+  "behaviour": "Deixa para a véspera da data",
+  "behaviour_how": "Lembra do presente poucos dias antes e quer algo pronto na hora",
+  "objection": "Tenho medo de mandar fotos e histórias pessoais a um site novo",
+  "habit": "Já mandou áudio e vídeo de felicitações por WhatsApp"
+ },
+ {
+  "id": "P020",
+  "name": "Hana",
+  "age": 35,
+  "segment": "Comprador de renda alta em inglês ou espanhol (30-45)",
+  "income": 7000,
+  "behaviour": "Procura presente diferente",
+  "behaviour_how": "Odeia dar o presente de sempre e pesquisa ideias em redes sociais",
+  "objection": "Dar música de IA pode parecer presente sem esforço",
+  "habit": "Vê vídeos de reação a presentes no TikTok e no Instagram"
+ }
+]

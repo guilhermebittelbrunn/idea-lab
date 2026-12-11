@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu ganho pouco e US$ 19,99 pesa. Consigo montar a letra no ChatGPT e gerar a música no Suno de graça, então não pago por algo que eu mesmo faço em uma tarde.",
+  "objection": "Por que pagar 20 dólares se o Suno e o ChatGPT fazem quase a mesma coisa de graça? Só a página bonita e a agenda não justificam.",
+  "would_change_my_mind": "Uma música completa por uns US$ 7 a 8, ou uma prévia da música inteira com a minha história, que mostrasse qualidade bem acima do que eu faria sozinho.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

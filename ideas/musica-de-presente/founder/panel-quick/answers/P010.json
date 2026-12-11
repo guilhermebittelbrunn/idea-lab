@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço o site e ganho pouco, então US$ 20 por uma música que a gente ouve umas vezes me parece caro. Eu pagaria os US$ 4,99 pela letra e pela prévia, mas só isso eu não considero uma compra de presente.",
+  "objection": "Não sei se a música vai ficar boa de verdade, se vai soar genérica, e pagar US$ 20 num site que nunca vi, sem avaliação de quem já usou, é arriscado.",
+  "would_change_my_mind": "Avaliações reais de casais e a garantia de reembolso se a música não ficar boa, além de um preço mais perto de US$ 10.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 20
+}
