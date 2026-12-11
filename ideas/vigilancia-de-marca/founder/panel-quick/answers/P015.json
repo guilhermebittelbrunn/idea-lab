@@ -2,12 +2,12 @@
   "id": "P015",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Meu despachante registrou a marca, então acho que ele cuida do que vem depois. E eu já cancelo assinatura que não uso, um e-mail toda semana com nada dentro eu ia ignorar e cancelar.",
-  "objection": "Já existe ferramenta grátis ou de R$ 8 a R$ 30 por mês que avisa a mesma coisa. Pagar R$ 39 por marca só para receber aviso, sem ninguém resolver, não compensa.",
-  "would_change_my_mind": "Meu despachante recomendar, ou eu ver um caso real de alguém que perdeu a marca por não ter sido avisado a tempo.",
-  "price_too_cheap": 5,
-  "price_cheap": 15,
-  "price_expensive": 30,
-  "price_too_expensive": 45
+  "reason_code": "trust",
+  "reason": "Só assino software que um colega de confiança já usa e recomendou. Ninguém que eu conheço usa isso, e a RPI eu consigo conferir à mão ou pelo Busca Web de graça.",
+  "objection": "Se o sistema deixar passar um pedido parecido e o prazo de 60 dias vencer, o cliente me culpa. Não confio num serviço novo sem indicação de colega para algo assim.",
+  "would_change_my_mind": "Um colega contador ou despachante que eu conheço me dizer que usa há meses e que nunca perdeu um prazo.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 70,
+  "price_too_expensive": 120
 }

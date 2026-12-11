@@ -2,12 +2,12 @@
   "id": "P012",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Eu entro no site do INPI de vez em quando e digito o nome da marca, e isso não me custa nada. R$ 39 por mês, quase R$ 470 por ano, para receber e-mail dizendo que não tem nada na maioria das semanas, pesa no meu caixa.",
-  "objection": "Vou pagar todo mês por um e-mail que quase sempre diz que não há nada. Se aparecer uma marca parecida, ainda tenho que pagar R$ 180 ou R$ 360 de taxa e um advogado para opor, então o alerta sozinho resolve pouco.",
-  "would_change_my_mind": "Um preço perto de R$ 10 a R$ 15 por mês, ou só cobrar no mês em que houver alerta, ou um caso real de alguém que perdeu a marca por não ter vigiado.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 25,
-  "price_too_expensive": 39
+  "reason_code": "trust",
+  "reason": "Eu testaria o plano grátis com as 10 marcas, mas só pago se eu ver que a comparação por som e grafia acerta e não me enche de falso alarme. Sem isso comprovado, não entro numa assinatura nova no primeiro mês.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme. Se eu tiver que conferir cada alerta na mão, não ganho tempo e já uso a Revista do INPI de graça.",
+  "would_change_my_mind": "Ver no teste grátis, com as minhas marcas, alertas que valem a pena e poucos falsos, e o limite de 10 marcas me apertando.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 79,
+  "price_too_expensive": 129
 }

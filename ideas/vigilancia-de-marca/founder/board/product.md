@@ -1,35 +1,37 @@
 # Product lens
-
-Score: 5/10 | Vote: FUND IF
+Score: 6 | Vote: FUND IF
 
 ## What is strong
 
-- O produto cabe numa frase: "todo domingo, um e-mail diz se alguém pediu no INPI uma marca parecida com a sua e quantos dias faltam para opor". Quem lê entende sem parágrafo.
-- O ponto de partida é uma experiência concreta: o e-mail semanal com o prazo de 60 dias já contado e a taxa do INPI ao lado. O trabalho que o dono de marca não sabe fazer (ler a RPI, comparar som e grafia em português, contar prazo) some para ele.
-- Os cortes já estão feitos e são os certos: sem parecer de colidência, sem protocolar oposição, sem marca figurativa, sem domínio e redes, sem outros países. O MVP de 3 semanas fica com uma coisa só.
-- A página pública grátis de checagem é o primeiro contato e é o próprio produto em miniatura, então a porta de entrada e o produto não têm costura entre si.
-- A promessa é honesta: mostra dado público e prazo, e diz o que não faz. Isso protege a confiança num produto em que um alerta errado tem custo real.
+O pitch cabe numa frase: toda semana o painel cruza a Revista da Propriedade Industrial com a carteira do escritório e entrega uma fila de pedidos parecidos, com o prazo de 60 dias e a taxa já calculados. A ideia não precisa de um parágrafo para ser entendida, e isso é raro.
+
+O momento de uso está bem descrito. O profissional abre a fila, vê o pedido novo ao lado da marca do cliente, vê quantos dias restam e quanto custa opor. A decisão (opor ou não) fica com ele, e o produto só entrega o dado público. Esse recorte é honesto: não dá parecer de colidência, não protocola, não representa ninguém no INPI. Dizer não a essas três coisas mantém o produto pequeno e evita responsabilidade que ele não consegue assumir.
+
+A experiência vai além da fila. O relatório mensal em PDF com a marca do escritório transforma o trabalho de vigilância em algo que o profissional mostra ao cliente. Isso fecha a ponta que o escritório vê (o painel) e a que o cliente dele vê (o PDF), e é o único ponto do brief em que o produto sai da categoria de "alerta" e vira entrega do próprio escritório.
+
+O MVP de três semanas sobre o core (organizações, importação CSV, tarefa agendada, e-mail, PDF) é coerente com o que a ideia pede. Não há peça que obrigue a construir infraestrutura nova.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **O produto só existe no dia do problema.** A lição do próprio portfólio é que ninguém paga anuidade por algo útil só em evento raro. Nas 51 semanas sem alerta relevante, a experiência é um e-mail vazio. Se o cliente passa meses sem receber nada que importe, o e-mail vira ruído e o cancelamento vem antes do primeiro alerta real. O produto precisa de um motivo para ser aberto nas semanas normais.
-2. **A qualidade da comparação é o produto inteiro, e o brief não mostra como ela soa.** Falso positivo demais vira spam; falso negativo vira a pior falha possível (a pessoa confiou e perdeu o prazo). Som em português, marca contida e classe vizinha são julgamento, não busca textual. Sem um alerta que o cliente leia e pense "isso é exatamente o que eu temia", o app é a consulta grátis do INPI com agendamento.
-3. **Do alerta à ação existe uma costura vazia.** O app avisa, mas não protocola nem representa. O cliente recebe "alguém pediu uma marca parecida, você tem 60 dias" e fica sozinho, sem saber se o caso é grave e sem quem contratar. É o momento em que a experiência quebra, e o brief não descreve o que o produto entrega ali, só o que ele recusa fazer.
+1. **Não há um "uma coisa" que os três concorrentes não façam.** Nicio, Wallip e Monitor Brasil já cobram a partir de R$ 59 a R$ 59,90 e já atendem escritório. O brief não aponta nada que o painel faça de forma claramente melhor, só que faz o mesmo na mesma faixa de preço. A listagem de recursos (grafia, som em português, marca contida, classe vizinha, prazo, taxa, relatório) é a base de qualquer vigilância séria, não um diferencial. Sem um ponto em que o primeiro contato seja visivelmente melhor, o escritório não troca. O que "melhor" significa aqui ainda não foi dito.
+
+2. **A qualidade da fila é o produto, e o brief não diz como ela será medida.** Uma fila com ruído (pedidos que não se parecem) ou com buracos (pedido parecido que passou) destrói a confiança na primeira semana, e o prazo de 60 dias não perdoa: exigência de mérito não cumprida arquiva o pedido, sem recurso. O "som em português" e a "marca contida" são os pontos onde essa qualidade se decide, e são os mais difíceis de acertar. Nada no brief mostra um critério de acerto nem um conjunto de marcas reais para testar.
+
+3. **Os primeiros cinco minutos dependem de uma planilha.** A carteira entra por CSV. Se o escritório tem a carteira num formato bagunçado (número de processo, titular, classe, situação em colunas variadas), a primeira experiência é de limpeza de dado, não de ver a fila. O brief não descreve esse momento. Além disso, nenhum escritório se comprometeu a testar, então ninguém viu esse primeiro uso na prática.
 
 ## The questions I would ask the founder
 
-- Como é o e-mail de uma semana sem nada? E o de uma semana com um alerta? Descreva os dois como a pessoa os vê na caixa de entrada.
-- Quantos alertas por marca por ano você espera ver? É um número em aberto no brief e decide se o produto tem pulso ou só evento raro.
-- Qual é o teste que prova que a comparação acerta? Existe uma lista de casos reais de oposição bem-sucedida contra a qual medir o que o app teria avisado?
-- O que o cliente faz nos cinco minutos depois de abrir um alerta? Qual é a tela, e o que ela diz sobre gravidade sem virar parecer jurídico?
-- Qual é a única coisa que o produto precisa fazer de forma brilhante: achar tudo, não incomodar à toa, ou tornar a decisão fácil? Você não consegue as três no MVP.
-- O que sai do MVP se as 3 semanas estourarem? O despacho do próprio processo e a data de prorrogação entram ou ficam para depois?
-- O plano para escritórios muda o produto (vários clientes, painel de carteira) ou é o mesmo produto com outro preço? Servir os dois públicos no primeiro corte dilui o foco.
+- Em uma frase, o que o painel faz que Nicio, Wallip e Monitor Brasil não fazem, ou fazem pior?
+- Como a pessoa chega à primeira fila? Quantos passos entre criar a conta e ver o primeiro pedido parecido com uma marca dela? A planilha precisa estar no formato certo?
+- Como você vai medir se a fila acerta (pedidos parecidos que apareceram, pedidos parecidos que faltaram) antes de cobrar? Quem faz esse teste, e com a carteira de quem?
+- O que o cliente final do escritório vê no PDF? Dá para o escritório mandar sem editar?
+- O que você cortaria do MVP se só pudesse entregar uma coisa na semana 3: a fila de oposição, os avisos de exigência e despacho da carteira, ou o relatório mensal?
+- Quando o INPI avisa de graça por e-mail os pedidos em "Meus Pedidos", o que o painel entrega que esse aviso não entrega para o escritório?
 
 ## If FUND IF: the conditions
 
-- Definir o que o cliente recebe e faz depois do alerta (resumo do risco em linguagem simples, prazo, taxa, e um caminho claro para quem precisa de procurador, sem cobrar comissão) antes de desenhar qualquer outra tela.
-- Dar ao produto um uso fora do evento raro dentro do mesmo escopo: o painel do processo próprio (despachos, prorrogação) e o resumo semanal de "nada de novo, sua marca segue limpa" precisam justificar a assinatura nas semanas calmas. Se isso não se sustentar, a ideia repete a lição do portfólio.
-- Provar a comparação em casos reais antes do lançamento: um conjunto de oposições conhecidas, com a taxa de acerto e de falso alerta medida e escrita, e um limite aceitável fixado de antemão.
-- Fechar o MVP em um público (dono de marca) e deixar o plano de escritório para depois que o alerta funcionar.
-- Registrar como pergunta aberta, não como fato, o número de alertas por marca por ano e a taxa de conversão da página grátis; nenhum dos dois consta no brief.
+- Escrever o diferencial em uma frase que nomeie o que o painel faz melhor que os três concorrentes citados no brief, e que um escritório consiga conferir sozinho em uma semana de uso.
+- Montar um conjunto de teste com marcas reais (de um escritório disposto a ceder a carteira) e medir acertos e omissões da fila contra a RPI antes de cobrar qualquer assinatura.
+- Definir o primeiro uso: da conta criada à primeira fila, com a importação da planilha tolerante a formatos diferentes e um exemplo pronto, e testar com pelo menos um escritório real.
+- Escolher uma coisa para o MVP fazer de forma excelente (a fila de oposição com prazo e taxa) e tratar exigências, despachos e prorrogações da carteira e o relatório em PDF como segunda etapa, se a semana 3 apertar.
+- Conseguir ao menos um escritório que aceite testar e dar retorno sobre a fila, porque hoje o canal e o uso são hipótese. Quem responde a isso é o `/founder-consumer`, com o painel de compradores, e a confirmação de preço fica com o `/founder-pricing`.

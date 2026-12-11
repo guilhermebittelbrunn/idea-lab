@@ -1,79 +1,65 @@
 ---
 etapa: triage
 veredito: kill
-nota: 21
-data: 2026-12-10
-motivo: Pelo menos seis serviços brasileiros já vigiam a RPI, um deles grátis e os outros de R$ 7,90 a R$ 29,90 para uma marca; a R$ 39 a ideia fica acima de todos, e nenhuma das quatro variantes chegou a 25.
-resumo: Nota 21/35, abaixo do corte de 25. Radar INPI grátis (1 marca), ConsultaMarca R$ 29 e outros quatro já fazem a vigilância; o painel de 20 compradores deu 10% de compra a R$ 39 e a melhor variante (escritório) fez 23.
+nota: 22
+data: 2026-12-11
+motivo: Depois da lapidação, a versão de escritório fez 22 de 35: Nicio, Wallip e Monitor Brasil já vendem o mesmo a R$ 59 e o painel deu 5% de compra; nenhuma versão alternativa chegou a 25.
+resumo: Reprovada: nota 22 de 35 (mínimo 25). Na versão de escritório, 19 de 20 compradores simulados não compram; os três concorrentes já cobram o mesmo preço e o INPI avisa de graça o andamento do processo.
 ---
 
-# Triagem: Marca Vigiada
+# Triagem: Marca Vigiada (versão de escritório)
 
-> **Etapa:** Triagem (`/triage`) · **Veredito:** kill · 2026-12-10
+> **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-11
 >
-> Nota 21/35, abaixo do corte de 25. Radar INPI grátis (1 marca), ConsultaMarca R$ 29 e outros quatro já fazem a vigilância; o painel de 20 compradores deu 10% de compra a R$ 39 e a melhor variante (escritório) fez 23.
+> Reprovada: nota 22 de 35 (mínimo 25). Na versão de escritório, 19 de 20 compradores simulados não compram; os três concorrentes já cobram o mesmo preço e o INPI avisa de graça o andamento do processo.
 >
-> **Próximo passo:** o board pergunta se descarta, segue mesmo assim ou segue com a variante `escritorio` (23/35, conselho com maioria PASS).
+> **Próximo passo:** o board pergunta se descarta ou segue mesmo assim. Não há nova lapidação: a ideia já foi lapidada e não subiu.
 
-## Veredito
+## Resultado
 
-`kill`: o problema é real e tem prazo legal, mas o mercado brasileiro já tem pelo menos seis serviços de vigilância da RPI, um deles grátis, e a ideia entra mais cara que todos os que atendem o dono de uma marca. Quatro variantes foram testadas e a melhor (escritório) fez 23.
+**Reprovada: nota 22 de 35 (mínimo 25).** A triagem rodou inteira sobre a versão de escritório que a lapidação escolheu (contador, despachante e escritório pequeno; R$ 59 por mês até 50 marcas). Faltaram 3 pontos, nos critérios Disposição a pagar (2) e Aquisição barata (2). O conselho não barrou (2 investiriam com condições, 1 não), então o que reprova é a nota.
 
-## Scorecard
+## Notas por critério
 
-| Critério | Nota | Evidência |
-| --- | --- | --- |
-| Demanda | 3 | Sinais indiretos, todos com fonte: 505 mil pedidos de marca em 2025 (LexLegal/Agência Brasil), prazo legal de 60 dias sem aviso do INPI (Âmbito Jurídico, Migalhas), pesquisa do INPI com usuários que sentem falta do alerta, e seis ferramentas surgidas para atender (Radar INPI declara +2.400 marcas, Wallip +4.200, ambos autodeclarados). Sem volume de busca com fonte. Consulta em 2026-12-10. |
-| Disposição a pagar | 2 | Há concorrente cobrando, mas o teste do substituto grátis (política, seção 1) falha: o Radar INPI dá 1 marca grátis para sempre, com alerta semanal e "IA fonética", e a consulta do INPI é grátis. O produto não faz nada que eles não façam. Painel: 18 de 20 não compram; mediana de "caro" R$ 25, de "caro demais" perto de R$ 40; os que passam pedem grátis ou R$ 10 a R$ 15. |
-| Aquisição barata | 2 | Canais nomeados (busca, página grátis de checagem, contadores), mas a primeira página dos termos do problema é de quem já vende (Radar INPI, Nicio, Wallip têm página própria) e o contador/despachante é concorrente natural. Nenhum volume de busca com fonte; sem loop mostrado. |
-| Tamanho do MVP | 3 | Conta da `core-stack.md`: importar a RPI semanal 3 dias + busca por semelhança 3 + tarefa agendada 2,5 + e-mails de alerta 1 + página pública 1,5 + despachos do processo 1 = 12 dias, nota 3. Sem item fora do core. |
-| Encaixe no portfólio | 4 | Stack do core, pt-br do core, cobrança por Stripe (cartão, Pix) no Brasil; nenhum app do portfólio no ar neste mercado. |
-| Potencial de receita | 3 | R$ 390 por ano = cerca de US$ 72 por cliente (câmbio do `idea.md`). Com a pressão de preço (mediana de mercado R$ 20/mês, ou R$ 240 por ano, cerca de US$ 44) fica na faixa de US$ 30 a US$ 80. Expansão com evidência: plano de escritório (R$ 59 a R$ 129 por mês nos concorrentes, ou US$ 130 a US$ 280 por ano). |
-| Operação enxuta | 4 | Com 100 clientes: cerca de 2 a 3 horas por semana (conferir a importação da RPI e ajustar falsos alertas, suporte por e-mail). Pagamento e envio automáticos. Passos manuais: corrigir o importador quando o INPI muda o XML; afinar a comparação. |
-| **Total** | **21/35** | Corte 25; nenhum critério com 1. |
+| Critério | Nota (de 5) | Por que esta nota | O que faria subir |
+| --- | --- | --- | --- |
+| Demanda | 3 | Sinais indiretos com fonte: 505 mil pedidos em 2025 ([LexLegal](https://lexlegal.com.br/?p=55242)), prazo de 60 dias sem aviso do INPI ([Âmbito Jurídico](https://ambitojuridico.com.br/como-monitorar-minha-marca-registrada/)), exigência de mérito não cumprida em 60 dias arquiva o pedido sem recurso ([guia do INPI](https://www.gov.br/inpi/pt-br/servicos/marcas/arquivos/guia-basico/Guiabsicodemarcas.pdf)), três serviços vendendo a escritórios (consultados em 2026-12-10 e 2026-12-11). Sem volume de busca com fonte. | Volume de busca com fonte, ou número de escritórios que já pagam por vigilância. |
+| Disposição a pagar | 2 | Há três concorrentes cobrando o mesmo público, mas o teste do substituto grátis falha: o Busca Web do INPI é grátis e a conferência à mão já é o hábito de 4 dos 20 compradores; o Nicio libera 10 marcas grátis. O produto não faz nada que eles não façam. Painel: 1 de 20 compra; "caro" na mediana em R$ 80 e "caro demais" em R$ 130 para quem já paga uma ferramenta, mas 9 de 20 não trocam por hábito e 7 por desconfiança. | Uma diferença medida em semanas reais da RPI (pedidos que Nicio e Wallip não acham) ou escritórios dizendo que pagam por ela. |
+| Aquisição barata | 2 | Canal nomeado (comunidades de contadores e despachantes, indicação), mas nenhum escritório se comprometeu, os concorrentes já ocupam o termo de busca e 2 dos 20 compradores só assinam por indicação de colega. Sem loop. | Contadores comprometidos antes de construir, ou um termo com volume e primeira página fraca. |
+| Tamanho do MVP | 3 | Conta da [`core-stack.md`](../../.claude/core-stack.md): organização com membros 1,5 + importação da carteira por planilha 2 + importar a RPI 3 + busca por semelhança 3 + tarefa agendada 2,5 + e-mails 1 + fila e prazos 1 + PDF mensal 1 = cerca de 15 dias úteis. Sem item fora do core. | Cortar o PDF e as exigências do MVP baixaria a menos de 10 dias; não muda o resto. |
+| Encaixe no portfólio | 4 | Stack do core, pt-br, Stripe com cartão e Pix; nenhum app do portfólio nesse mercado. | Já no máximo. |
+| Potencial de receita | 4 | R$ 590 por ano no plano de 50 marcas com dois meses grátis (cerca de US$ 107) e R$ 1.290 no de 150 (cerca de US$ 235), pelo câmbio do `idea.md`; vale a faixa de US$ 80 a US$ 200. Expansão: o plano de 150 marcas. Os outros mercados ficam fora da conta. | Preço acima do piso de R$ 59, que o painel não sustenta. |
+| Operação enxuta | 4 | Com 100 escritórios: cerca de 3 a 4 horas por semana (conferir a importação da RPI, falsos alertas, suporte de importação de planilha). Pagamento e envio automáticos. Passos manuais: corrigir o importador quando o INPI muda o XML; afinar a comparação; ajudar escritórios com planilha fora do formato. | Importação tolerante a formatos. |
+| **Total** | **22/35** | | |
 
-## Gate A
+## Checagem da Triagem
 
-- [x] Conselho não votou "pass": 3 FUND IF, média 4,7/10 (`founder/board.md`).
-- [x] Concorrente cobrando: ConsultaMarca R$ 29/mês por marca, Nicio, Wallip, Monitor Brasil e Radar INPI (`founder/competitors.md`).
-- [x] MVP cabe no core em até 3 semanas: 12 dias de "Construir" (3 + 3 + 2,5 + 1 + 1,5 + 1).
-- [x] Área regulada: permitida com as condições abaixo (ver "Área regulada").
-- [ ] **Nota 25 ou mais:** 21. É o que reprova o gate.
+- [x] Conselho: a maioria não disse "não investiria": 2 investiriam com condições (Offers 4, Product 6), 1 não investiria (Monopoly 3); média 4,3 de 10.
+- [x] Concorrente cobrando: Nicio (R$ 59 a R$ 1.190), Wallip (R$ 59,90 a R$ 329,90) e Monitor Brasil (R$ 59,90 a R$ 349,90), em 2026-12-10.
+- [x] MVP cabe no core em até 3 semanas: cerca de 15 dias úteis pela conta da `core-stack.md`.
+- [x] Área regulada: permitida com as condições abaixo.
+- [ ] **Nota 25 ou mais:** 22. É o que reprova.
 
 ## Área regulada
 
-Toca direito (OAB) pela proximidade com consultoria sobre oposição. Resultados de busca em 2026-12-10:
-
-- O Provimento OAB 205/2021 (art. 3º e art. 2º, VIII) proíbe a advocacia de fazer captação de clientela. Vale para advogados; se o app **indicasse advogado e cobrasse comissão**, estaria dentro do problema. A fonte lida não analisa plataformas de indicação, então não fico com a leitura favorável: o app não indica advogado nem cobra comissão.
-- Pela busca, o INPI admite o depósito direto ou por procurador, e o agente da propriedade industrial precisa de cadastro e mandato para agir por terceiros (parecer da PFE-INPI). Não confirmei se o oponente brasileiro precisa de procurador; fica para checar se a ideia seguir.
-- Concorrentes publicam "petição de oposição com IA" (Monitor Brasil) e "risco crítico/alto" (Nicio); isso não diz que a prática é permitida.
-
-O que o produto não pode prometer: "há colidência", "sua oposição será aceita", qualquer chance de sucesso. O que o MVP precisa ter: aviso de que o app mostra dado público e prazo, a decisão de opor é do titular ou de agente ou advogado que ele escolher, e nenhuma indicação paga. Modelo de cobrança (assinatura) e canal (busca, contador) são permitidos.
+Toca direito (OAB) pela proximidade com consultoria sobre oposição. O Provimento OAB 205/2021 proíbe a advogados a captação de clientela; por isso o app não indica advogado nem cobra comissão por indicação. Nesta versão o cliente do app é o próprio escritório, o que reduz o risco, mas contador que repassa vigilância a cliente fora do que o conselho de contabilidade permite fica por conferir. Não prometer "há colidência" nem chance de êxito. O MVP precisa de aviso de que o app mostra dado público e prazo e de que a decisão de opor é do titular ou do agente ou advogado dele. Cobrança (assinatura) e canal (comunidades, indicação) são permitidos.
 
 ## Conselho
 
-3 FUND IF. Risco que mais de um levantou: valor só em evento raro (51 semanas de e-mail vazio), comparação não provada, substituto grátis, canal em hipótese. Divergência: Monopoly (4) vê produto sem fosso; Offers e Product (5) aceitam se a medição de alertas por marca e a taxa de acerto vierem antes. O conselho não tinha os preços dos concorrentes.
+2 investiriam com condições e 1 não investiria (`founder/board.md`). O que mais de um levantou: sem diferença sobre os três concorrentes, qualidade da comparação por som e grafia sem medida, canal sem compromisso de escritório. Product (6) aceita se a fila for medida em marcas reais e o MVP se reduzir à fila de oposição; Offers (4) pede uma diferença sentida, prova com carteira real e garantia; Monopoly (3) vê produto sem barreira contra cópia.
 
 ## Concorrentes
 
-Seis serviços de vigilância da RPI no Brasil, de R$ 0 a R$ 59,90 por mês no plano de entrada (detalhe em `founder/competitors.md`). Radar INPI: grátis para 1 marca, R$ 7,90 a R$ 29,90 pagos. ConsultaMarca R$ 29. Nicio, Wallip e Monitor Brasil, a partir de R$ 59, vendem a escritórios. Reclamações públicas são sobre empresas de registro, não de vigilância.
+Os mesmos da triagem anterior (`founder/competitors.md`). Para escritório, Nicio, Wallip e Monitor Brasil cobram de R$ 59 a R$ 349,90 e já cruzam carteira. Novo nesta rodada: o INPI avisa de graça, por e-mail, os pedidos cadastrados em "Meus Pedidos" no Busca Web, o que torna o acompanhamento do próprio processo um substituto grátis ([guia do INPI](https://www.gov.br/inpi/pt-br/uso-estrategico-da-pi/inpi-para-empreender-e-inovar/pdfs-pi-em-novos-formatos/card-como-acompanhar-o-seu-pedido-no-inpi.pdf), 2026-12-11); e a vigilância semanal da RPI já vem embutida num pacote de registro de R$ 500 do Sebrae ([ficha](https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/RR/Anexos/FICHA%20T%C3%89CNICA%20-%20CONSULTORIA%20EM%20GEST%C3%83O%20-%20REGISTRO%20DE%20MARCA.pdf), 2026-12-11).
 
 ## Mercados
 
-| Mercado | Idioma | Concorrentes que atuam | Preço de referência (local e US$) | Sinal de demanda | Fonte |
-| --- | --- | --- | --- | --- | --- |
-| Brasil | pt | Radar INPI, ConsultaMarca, Nicio, Wallip, Monitor Brasil | R$ 8 a R$ 30/mês para uma marca (US$ 1,5 a US$ 5,5) | 505 mil pedidos em 2025; prazo de 60 dias | páginas dos serviços, LexLegal, Âmbito Jurídico (2026-12-10) |
-| Portugal | pt | Radar Marca (€ 240 + IVA por 10 anos de uma marca) | € 240 por marca, pagamento único | prazo de oposição de 2 meses da publicação no Boletim (material do EUIPO); volume não achado | radarmarca.pt, EUIPO (2026-12-10) |
-| México | es | escritórios (Basham oferece vigilância, sem preço público); nenhum SaaS achado | sem preço público | marcas do sistema de Madrid sem procurador local (Basham); Gaceta consultável grátis em siga.impi.gob.mx | basham.com.mx (2026-12-10) |
-| Espanha | es | ferramentas por uso (Apify, de US$ 0,01 por marca achada), escritórios sob orçamento; eSearch plus do EUIPO com alertas | de € 49 a € 150 por marca por ano (cifra de um fornecedor, não verificada) | a OEPM recomenda vigilância a PMEs | apify.com, oepm.es (2026-12-10) |
-| EUA e Reino Unido | en | serviços estabelecidos | n/c | n/c | o `idea.md` já tirou o idioma do lançamento |
+Brasil é o único mercado com demanda e canal com fonte. Portugal, México e Espanha ficam como na triagem anterior: sem formato de dados confirmado, sem volume de demanda com número, e com alerta gratuito do EUIPO na Espanha. Inglês fica fora do lançamento. Preço de referência no Brasil: R$ 59 a R$ 330 por mês para escritório (US$ 11 a US$ 60).
 
-Onde o concorrente brasileiro não atua (Portugal, México, Espanha) não há SaaS de vigilância para pequena empresa nas fontes lidas, mas também não achei sinal de demanda com número, e a Espanha tem alerta gratuito do EUIPO como substituto. Cada país exige uma fonte de dados nova (Boletim, Gaceta, BOPI) que não se confirmou como disponível em formato legível por máquina.
+## Compradores simulados
 
-## Painel rápido
-
-2 compram, 18 não (10%, é teto, não previsão). Só compram os dois com marca de maior faturamento (P005, P017). Objeções mais repetidas: preço acima de ferramentas grátis ou de R$ 8 a R$ 30 (7); desconfiança por golpes com o nome do INPI (4); e-mail vazio toda semana (muitos); o aviso não resolve porque a oposição exige advogado e R$ 360 (3); o despachante "já deveria vigiar" (4). O que viraria um não: plano grátis com aviso, preço de R$ 10 a R$ 15, ou cobrança só em mês com alerta.
+1 de 20 compraria (5%; é teto, não previsão): P005, contador que hoje confere a RPI à mão. Quem já paga ferramenta não troca por hábito (9 de 20); 7 desconfiam, têm medo de perder um prazo de 60 dias e só assinam por indicação de colega; 2 acham R$ 59 caro para poucas marcas; 1 não vê necessidade. O que viraria um não em sim: teste com a carteira real que ache o que a ferramenta atual perde, plano grátis até 20 marcas e poder cobrar a vigilância do cliente final.
 
 ## Riscos para as próximas etapas
 
-Se a ideia seguir (decisão do board), o `/market` precisa responder primeiro: quem compra a R$ 39 quando existe o plano grátis do Radar INPI; quantos alertas relevantes uma marca recebe por ano; e como o contador chega sem ser concorrente.
+Se o board mandar seguir: o `/market` precisa provar uma diferença sobre Nicio, Wallip e Monitor Brasil em semanas reais da RPI, achar escritórios dispostos a pagar antes de construir e dizer quanto custa chegar ao primeiro cliente; o `/monetize` precisa testar plano grátis até 20 marcas e a revenda ao cliente final.

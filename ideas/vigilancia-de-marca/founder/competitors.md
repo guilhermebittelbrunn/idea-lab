@@ -37,3 +37,9 @@ Quase não há. A leitura semanal da RPI, o prazo de 60 dias e a pontuação fon
 ## A ameaça
 
 Qualquer um dos seis serviços copia o que sobra em semanas; o Radar INPI (grátis) e o Nicio (R$ 59 para 50 marcas) já cobrem os dois públicos do pedido.
+
+## Acrescentado em 2026-12-11
+
+- O INPI avisa por e-mail, de graça, os pedidos cadastrados em "Meus Pedidos" no Busca Web ([guia do INPI](https://www.gov.br/inpi/pt-br/uso-estrategico-da-pi/inpi-para-empreender-e-inovar/pdfs-pi-em-novos-formatos/card-como-acompanhar-o-seu-pedido-no-inpi.pdf)): substituto grátis do acompanhamento do próprio processo.
+- Uma consultoria de registro de marca do Sebrae, a R$ 500, inclui o monitoramento semanal da RPI ([ficha técnica](https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/RR/Anexos/FICHA%20T%C3%89CNICA%20-%20CONSULTORIA%20EM%20GEST%C3%83O%20-%20REGISTRO%20DE%20MARCA.pdf)).
+- A Contabilizei dá consulta de marca grátis ao cliente pela parceria com a SociiLaw ([página](https://www.contabilizei.com.br/contabilidade-online/quanto-custa-registrar-uma-marca/)). Não achei monitoramento oferecido por Contabilizei, Agilize ou Conube.

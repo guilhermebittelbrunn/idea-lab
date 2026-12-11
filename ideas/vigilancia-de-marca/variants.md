@@ -1,49 +1,61 @@
 ---
-resumo: Quatro variantes testadas; a melhor, escritório, fez 23/35 e o conselho deu 2 PASS. Nenhuma passou no corte de 25.
+resumo: Reprovada: nota 22 de 35. Cinco versões alternativas testadas; a melhor fez 22 (igual à versão atual) e nenhuma passou no corte de 25.
 ---
 
 # Variantes: Marca Vigiada
 
-> **Etapa:** Triagem (`/triage`) · **Veredito:** kill · 2026-12-10
+> **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-11
 >
-> Quatro variantes testadas; a melhor, escritório, fez 23/35 e o conselho deu 2 PASS. Nenhuma passou no corte de 25.
+> Reprovada: nota 22 de 35. Cinco versões alternativas testadas; a melhor fez 22 (igual à versão atual) e nenhuma passou no corte de 25.
 >
-> **Próximo passo:** o board decide; a variante `escritorio` só passaria com diferença de produto sobre Nicio, Monitor Brasil e Wallip.
+> **Próximo passo:** o board decide entre descartar e seguir mesmo assim. O que faria uma rodada nova passar: um teste cego em semanas reais da RPI que ache o que Nicio e Wallip não acham, ou escritórios comprometidos antes de construir.
 
-| id | Eixo | O que muda | Nota | Passa? |
+A ideia atual (o `idea.md` lapidado) é a versão de escritório. As versões do dono único de marca, de Portugal, México e Espanha, da cobrança decenal e dos marketplaces são da triagem anterior, com as notas daquela rodada, e continuam valendo porque nada novo as mudou.
+
+| id | Eixo | O que muda | Nota (mínimo 25) | Passa? |
 | --- | --- | --- | --- | --- |
-| original | | dono de marca, R$ 39/mês por marca | 21/35 | não |
-| escritorio | quem paga | contador, despachante e escritório pequeno pagam por faixa de marcas, com fila de oposição e relatório em PDF | 23/35 | não |
-| mercado-es | onde vende | México e Espanha, em espanhol, com Gaceta e BOPI | 20/35 | não |
-| decenal | como cobra | pagamento único de R$ 590 por 10 anos de vigilância de uma marca, o ciclo do registro | 22/35 | não |
-| marketplaces | o que soma | vigilância da RPI mais marketplaces, redes e domínios, a R$ 59/mês | 21/35 | não |
+| atual | | escritório: contador, despachante e escritório pequeno, R$ 59 até 50 marcas e R$ 129 até 150 | 22 de 35 | não |
+| dono | quem paga | o dono de uma marca paga R$ 39 por marca ao mês (ideia original) | 21 de 35 | não |
+| mercado-es | onde vende | México e Espanha, em espanhol, com Gaceta e BOPI | 20 de 35 | não |
+| decenal | como cobra | R$ 590 por 10 anos de vigilância de uma marca | 22 de 35 | não |
+| marketplaces | o que soma | RPI mais marketplaces, redes e domínios, a R$ 59 ao mês | 21 de 35 | não |
+| revenda-anual | combinada: quem paga + como cobra | o escritório compra por marca, anual pré-pago, e cobra do cliente final com margem própria | 22 de 35 | não |
 
-Notas por critério (Demanda, Disposição, Aquisição, MVP, Encaixe, Receita, Operação):
+Notas por critério (Demanda, Disposição a pagar, Aquisição, MVP, Encaixe, Receita, Operação):
 
 | id | D | DP | A | MVP | E | R | O | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| original | 3 | 2 | 2 | 3 | 4 | 3 | 4 | 21 |
-| escritorio | 3 | 3 | 2 | 3 | 4 | 4 | 4 | 23 |
+| atual | 3 | 2 | 2 | 3 | 4 | 4 | 4 | 22 |
+| dono | 3 | 2 | 2 | 3 | 4 | 3 | 4 | 21 |
 | mercado-es | 2 | 3 | 2 | 2 | 4 | 3 | 4 | 20 |
 | decenal | 3 | 2 | 2 | 3 | 4 | 4 | 4 | 22 |
 | marketplaces | 3 | 3 | 2 | 2 | 4 | 4 | 3 | 21 |
+| revenda-anual | 3 | 2 | 2 | 3 | 4 | 4 | 4 | 22 |
 
-## escritorio
+## atual
 
-Quem paga: contador, despachante ou escritório pequeno com 20 a 200 marcas. R$ 89 por mês até 50 marcas, R$ 179 até 150 (cerca de US$ 16 e US$ 33); R$ 1.068 por ano = cerca de US$ 194 por cliente, Receita 4. Disposição 3: Nicio, Monitor Brasil e Wallip cobram do mesmo público (Nicio R$ 59 e R$ 129; Monitor Brasil R$ 59,90 e R$ 149,90; Wallip R$ 59,90 a R$ 329,90, páginas dos serviços, 2026-12-10). Aquisição 2: o canal é o mesmo dos três, e o público é pequeno e fala com quem já vende. MVP 3: organização do core, importar planilha de marcas, comparação, tarefa agendada, e-mail, PDF, cerca de 14 dias. Conselho: Offers 4 PASS, Monopoly 3 PASS, Product 4 FUND IF (`founder/variant-escritorio/board.md`). Maioria PASS: reprova o gate A. Para dar certo, o produto teria de provar uma comparação melhor que a de três concorrentes que já cruzam a carteira, ou cobrar menos, o que cai em `so-preco`.
+Contador, despachante e escritório pequeno com 20 a 200 marcas. Nota e evidência no `triage.md`. Conselho: Offers 4 e Product 6 investiriam com condições, Monopoly 3 não investiria. Painel: 1 de 20 compra.
+
+## revenda-anual
+
+Combina os dois eixos que mais subiram a nota na lapidação (quem paga e como cobra): o escritório deixa de pagar uma taxa fixa de R$ 59 e passa a comprar vigilância por marca, com pagamento anual, para revender ao cliente final com margem. Três dos 20 compradores do painel disseram que só comprariam se pudessem cobrar o cliente ou ficar com parte do valor, mas isso é objeção do painel, não fonte externa, e não sobe nota. Não achei fornecedor que venda vigilância em marca branca nem escritório que cobre a vigilância como item avulso ao cliente (pesquisa em 2026-12-11, sem resultado: ausência de página não prova que não exista). A Contabilizei dá consulta de marca grátis ao cliente por parceria com a SociiLaw ([página](https://www.contabilizei.com.br/contabilidade-online/quanto-custa-registrar-uma-marca/), 2026-12-11), o que mostra que o canal contábil já tem um parceiro. Disposição a pagar 2: o substituto grátis continua. Aquisição 2: sem compromisso de escritório. Receita 4: o plano de 50 marcas anual passa de US$ 80. Não rodei o conselho de novo: a nota ficou igual à da versão atual, que já passou por ele.
+
+## dono
+
+A ideia original. Disposição a pagar 2 (o Radar INPI dá uma marca grátis com alerta semanal; ConsultaMarca R$ 29), Aquisição 2, Receita 3. O INPI também avisa de graça por e-mail o andamento do processo cadastrado em "Meus Pedidos" ([guia](https://www.gov.br/inpi/pt-br/uso-estrategico-da-pi/inpi-para-empreender-e-inovar/pdfs-pi-em-novos-formatos/card-como-acompanhar-o-seu-pedido-no-inpi.pdf), 2026-12-11).
 
 ## mercado-es
 
-México e Espanha. Demanda 2: a OEPM recomenda vigilância a PMEs e a Basham diz que marcas do sistema de Madrid entram no México sem procurador, mas não achei número de demanda nem SaaS concorrente com preço. Disposição 3: há escritórios que vendem vigilância e uma cifra de € 49 a € 150 por marca por ano de um fornecedor, não verificada. Aquisição 2: nenhum canal confirmado; na Espanha o EUIPO oferece alertas pelo eSearch plus, substituto grátis. MVP 2: cada país pede uma fonte nova (Gaceta do IMPI, BOPI da OEPM) cuja disponibilidade em formato legível por máquina não se confirmou, mais o prazo de oposição de cada país por conferir; cerca de 16 dias ou mais. Receita 3 a € 60 por ano (cerca de US$ 65). Fontes: basham.com.mx, oepm.es, apify.com, 2026-12-10.
+México e Espanha. Demanda 2: a OEPM recomenda vigilância a PMEs, mas não há número de demanda nem SaaS concorrente com preço. MVP 2: cada país pede fonte nova (Gaceta do IMPI, BOPI da OEPM) sem formato legível por máquina confirmado. Fontes: basham.com.mx, oepm.es, apify.com, consultadas em 2026-12-10.
 
 ## decenal
 
-Pagamento único de R$ 590 (cerca de US$ 107) por 10 anos de vigilância, no ciclo do registro. Há precedente em Portugal: Radar Marca cobra € 240 + IVA por 10 anos de uma marca (radarmarca.pt, 2026-12-10). Receita 4 no primeiro ano. Disposição 2: continua existindo o plano grátis e o de R$ 7,90, e prometer dez anos de serviço é pedir confiança a uma marca nova (padrão `confianca`). Aquisição 2: mesmo canal do original. Passa o problema do e-mail vazio (o pagamento já foi feito), mas não o do substituto grátis nem o do reembolso.
+R$ 590 por 10 anos de uma marca. Há precedente em Portugal (Radar Marca, € 240 + IVA por 10 anos, radarmarca.pt, 2026-12-10), mas continuam o plano grátis e o de R$ 7,90, e prometer dez anos de serviço a uma marca nova pede confiança que ela não tem.
 
 ## marketplaces
 
-Soma vigilância de marketplaces, redes e domínios à da RPI, a R$ 59 por mês (cerca de US$ 129 por ano). O Registrando Marca já anuncia varredura de marketplaces e domínios (registrandomarca.com.br, 2026-12-10). MVP 2: coleta em marketplaces e redes é integração de terceiros fora do core. Operação 3: coletores quebram e exigem manutenção toda semana.
+RPI mais marketplaces, redes e domínios, a R$ 59 ao mês. O Registrando Marca já anuncia varredura de marketplaces e domínios (registrandomarca.com.br, 2026-12-10). MVP 2: coleta fora do core. Operação 3: coletores quebram.
 
 ## Escolha
 
-Nenhuma passou. A melhor, `escritorio`, fez 23/35 e o conselho deu 2 PASS contra 1 FUND IF. O que faria uma rodada nova passar: um teste cego, com semanas reais da RPI, em que a comparação ache pedidos que Radar INPI e Nicio não acham, ou um canal fechado (contadores comprometidos antes de construir).
+Nenhuma passou. A melhor, `revenda-anual`, empata com a versão atual em 22 de 35, abaixo do corte de 25: a mudança de cobrança não tira o substituto grátis nem cria canal.

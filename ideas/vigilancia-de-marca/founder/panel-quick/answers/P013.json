@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Depositei a marca e esqueci, nunca olhei o processo. Pagar todo mês por um e-mail que quase sempre diz que não tem nada é o tipo de assinatura que eu cancelo no segundo mês.",
-  "objection": "Meses sem nenhum alerta: pago R$ 39 todo mês pra receber e-mail dizendo que não há nada, e quando aparecer algo ainda tenho que pagar R$ 180 ou R$ 360 e achar um advogado.",
-  "would_change_my_mind": "Só cobrar quando houver um alerta real, ou um plano bem barato por ano, ou saber que alguém copiou uma marca parecida com a minha.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 25,
-  "price_too_expensive": 45
+  "reason": "Já mando a carteira para o escritório parceiro e uso o sistema do próprio registro. Pagar R$ 59 por mês para ter mais uma fila para conferir não troca nada que eu faço hoje.",
+  "objection": "Faz o mesmo que Nicio, Wallip ou o que já uso de graça, e eu cancelo assinatura que não uso. Não vejo o que muda para mim.",
+  "would_change_my_mind": "Provar que acha semelhança que o meu sistema atual deixa passar, de graça no teste com 10 marcas reais minhas.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 120
 }

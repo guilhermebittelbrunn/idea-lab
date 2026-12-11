@@ -1,14 +1,18 @@
 # Marca Vigiada (nome de trabalho)
 
-- What it is: app web que lê toda semana a Revista da Propriedade Industrial (RPI) do INPI, acha os pedidos novos de marca parecidos com a marca cadastrada pelo cliente (grafia, som em português, marca contida, mesma classe ou classe vizinha) e avisa por e-mail com o prazo de 60 dias da oposição contado e a taxa do INPI para opor. Também acompanha despachos do próprio processo e a data da prorrogação.
-- Who it is for: dono de pequena empresa ou de marca própria no Brasil (e-commerce, restaurante, clínica, marca de roupa, prestador com nome próprio) com marca depositada ou registrada no INPI, sobretudo quem depositou sem procurador. Segundo público: contadores, despachantes e pequenos escritórios que vigiam a carteira de vários clientes.
-- What it sells, at what price: assinatura por marca vigiada, cerca de R$ 39 por mês (perto de US$ 7) ou R$ 390 por ano (perto de US$ 72); plano por faixa de marcas para escritórios, com preço por marca menor.
-- Where and how: online, em português (expansão a conferir: Portugal, México, Espanha). Canais: busca ("acompanhar processo INPI", "vigilância de marca"), página pública grátis de checagem de uma marca, contadores e despachantes. Entrega por e-mail semanal e painel web.
-- Budget and constraints: MVP em até 3 semanas sobre o core (Next.js, Stripe, Firebase). O app mostra dado público e prazo; não dá parecer de colidência, não protocola oposição, não representa ninguém no INPI e não cobra comissão por indicação. Fora do MVP: marca figurativa por imagem, domínio e redes sociais, outros países.
+- What it is: painel web que lê toda semana a Revista da Propriedade Industrial (RPI) do INPI, cruza com todas as marcas da carteira do escritório (importadas por planilha) e entrega uma fila de pedidos novos parecidos (grafia, som em português, marca contida, mesma classe ou vizinha), com o prazo de 60 dias da oposição contado e a taxa do INPI para opor. Avisa também exigências, despachos e prorrogações da carteira. Gera relatório mensal em PDF com a marca do escritório para mandar ao cliente.
+- Who it is for: contador com clientes que têm marca própria, despachante de marca e escritório pequeno de propriedade industrial no Brasil, com 20 a 200 marcas na carteira.
+- What it sells, at what price: assinatura por faixa de marcas, R$ 59 por mês até 50 marcas e R$ 129 por mês até 150 (cerca de US$ 11 e US$ 24); anual com dois meses grátis.
+- Where and how: online, em português; canal por comunidades de contadores e despachantes, indicação e busca por "software de vigilância de marcas para escritório". Alertas por e-mail e painel web.
+- Budget and constraints: MVP em até 3 semanas sobre o core (organizações com membros, importação CSV, tarefa agendada, e-mail, PDF). O app mostra dado público e prazo; não dá parecer de colidência, não protocola oposição, não representa ninguém no INPI e não cobra comissão por indicação. Concorrentes que já fazem isso: Nicio (R$ 59 a R$ 1.190), Wallip (R$ 59,90 a R$ 329,90), Monitor Brasil (R$ 59,90 a R$ 349,90).
 
-## Contexto adicional
-- O INPI não avisa o titular quando um pedido parecido é publicado; a oposição tem 60 dias da publicação na RPI semanal. Taxa de oposição R$ 360 (R$ 180 com desconto para pequenas empresas); nulidade R$ 850. Fonte: tabela do INPI em vigor desde 20/12/2025.
-- A consulta do INPI é grátis, mas só procura o termo digitado. Há ferramenta de alerta no mercado (Siga Sua Marca) e escritórios que incluem vigilância no pacote de registro.
-- Recorde de ~505 mil pedidos de marca em 2025; maioria de MEIs e pequenas empresas. Prazo médio de decisão sem oposição subiu de 7 para 19 meses (TCU).
-- A RPI em XML é pública; qualquer concorrente pode ler. O que se acumula: qualidade da comparação por som/grafia em português e o índice de semanas.
-- Lições anteriores deste portfólio: ideias reprovaram por substituto grátis, canal ausente e valor que só aparece em evento raro (ninguém paga anuidade por algo que só serve quando dá problema).
+## Fatos levantados (consultados em 2026-12-10 nas páginas dos serviços; autodeclaração)
+- Nicio (escritórios): R$ 59 a R$ 1.190/mês por faixa de 50 a 5.000 marcas; 10 marcas grátis depois do teste.
+- Wallip (escritórios de PI): R$ 59,90, R$ 139,90 e R$ 329,90/mês; teste de 14 dias.
+- Monitor Brasil (advogados e agentes): R$ 59,90 a R$ 349,90/mês; cita petição de oposição com IA.
+- Para o dono de uma marca: Radar INPI grátis para 1 marca, R$ 7,90 a R$ 29,90; ConsultaMarca R$ 29.
+- O INPI avisa por e-mail, de graça, os pedidos cadastrados em "Meus Pedidos" no Busca Web (andamento do processo próprio).
+- Exigência de mérito não cumprida em 60 dias arquiva o pedido, sem recurso.
+- Uma versão anterior da ideia, para o dono único de marca, fez 21 de 35 e o painel de 20 compradores deu 10% de compra.
+- Nenhum escritório se comprometeu a testar; o canal é hipótese.
+Escreva o memo em português, em prosa normal.

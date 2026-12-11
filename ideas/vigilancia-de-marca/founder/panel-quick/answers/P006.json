@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "trust",
-  "reason": "Eu acho que quem registrou a marca pra mim já cuida do que vem depois, então não vou pagar outro serviço por fora. E pagar todo mês pra receber e-mail dizendo que não tem nada não me convence.",
-  "objection": "Meses sem nenhum alerta e eu pagando R$ 39 por mês por marca. Meu despachante já deveria avisar, e eu mesmo vejo a concorrência no Instagram e no Google.",
-  "would_change_my_mind": "Meu despachante dizer que não acompanha a Revista do INPI, ou eu ver um caso real de marca parecida com a minha que ele não avisou.",
-  "price_too_cheap": 9,
-  "price_cheap": 15,
-  "price_expensive": 39,
-  "price_too_expensive": 70
+  "reason": "Já mando a carteira para um escritório parceiro, e ele cuida disso. Trocar por uma ferramenta nova que eu mesma teria que olhar toda semana não me convence sem ver se acerta.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme. Se vier muito alerta falso, eu perco tempo e o cliente se assusta à toa.",
+  "would_change_my_mind": "Um teste com a minha carteira real mostrando poucos falsos alarmes e pelo menos um caso verdadeiro que o parceiro atual não avisou.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 90,
+  "price_too_expensive": 150
 }

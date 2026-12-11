@@ -2,12 +2,12 @@
   "id": "P001",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "need",
-  "reason": "Depositei a marca sozinho e nem sei direito o que vem depois. Mesmo que me avisem que alguém pediu nome parecido, eu não sei o que fazer com isso, e todo mês recebo e-mail de empresa querendo mexer na minha marca.",
-  "objection": "O aviso chega, mas oposição exige advogado ou taxa de R$ 360 e eu não sei como fazer. Vou pagar R$ 39 por mês para ficar sabendo de um problema que não consigo resolver sozinho.",
-  "would_change_my_mind": "Se o serviço já indicasse um agente ou advogado de confiança com preço fechado para fazer a oposição, ou se meu despachante dissesse que vale a pena.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 25,
-  "price_too_expensive": 45
+  "reason_code": "habit",
+  "reason": "Eu registro a marca, cobro a taxa e só olho de novo se o cliente reclama. Se eu quisesse vigiar, já tem ferramenta que eu uso ou o grátis do INPI, então pagar mais uma mensalidade não faz sentido pra mim.",
+  "objection": "Já tem quem faça o mesmo e eu nem vigio hoje. Pagar R$ 59 por mês por algo que meu cliente não me pediu e que eu não consigo cobrar dele não fecha a conta.",
+  "would_change_my_mind": "Se o cliente pagasse pela vigilância e eu ficasse com uma parte, ou se fosse grátis para a minha carteira pequena.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
 }

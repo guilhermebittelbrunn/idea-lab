@@ -1,5 +1,5 @@
-Marca Vigiada: toda semana lemos a Revista do INPI e avisamos por e-mail se alguém pediu uma marca parecida com a sua (grafia, som, mesma classe ou classe vizinha).
-O aviso traz o pedido, o motivo da semelhança, a data final dos 60 dias para opor e a taxa do INPI (R$ 360, ou R$ 180 para pequenas empresas).
-Também acompanhamos os despachos do seu processo e a data de renovação. Você recebe o e-mail toda semana, mesmo quando não há nada.
-Não damos parecer jurídico nem fazemos a oposição: a decisão é sua ou de um advogado ou agente que você escolher.
-R$ 39 por mês por marca, ou R$ 390 por ano. Teste a checagem de uma marca grátis na página inicial.
+Marca Vigiada para escritórios: toda semana lemos a Revista do INPI e cruzamos com todas as marcas dos seus clientes (grafia, som, mesma classe ou classe vizinha).
+Você abre uma fila com cada pedido parecido, o prazo final dos 60 dias para opor e a taxa do INPI (R$ 360, ou R$ 180 para pequenas empresas). Avisamos também as exigências e prorrogações da carteira.
+Todo mês sai um relatório em PDF com a marca do seu escritório, para você mandar ao cliente.
+Não damos parecer jurídico nem fazemos a oposição: a decisão é do titular ou do agente ou advogado dele.
+R$ 59 por mês até 50 marcas, R$ 129 até 150, ou dois meses grátis no plano anual. Teste grátis com 10 marcas.

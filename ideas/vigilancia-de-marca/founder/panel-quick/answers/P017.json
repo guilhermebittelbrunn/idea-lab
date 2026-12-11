@@ -1,13 +1,13 @@
 {
   "id": "P017",
-  "buys": true,
-  "purchases_first_month": 1,
-  "reason_code": "need",
-  "reason": "Já vi concorrente com nome parecido e não tenho tempo de abrir o site do INPI toda semana. Perder o prazo de 60 dias para opor é o que mais me assusta, e R$ 39 por mês é pouco perto do que a marca vale pra mim.",
-  "objection": "Será que o aviso pega mesmo as marcas parecidas, ou só as idênticas? Se eu pagar e ele deixar passar uma cópia, foi dinheiro jogado e eu me sinto segura sem estar.",
-  "would_change_my_mind": "Se a checagem grátis da minha marca não mostrasse nada útil ou parecesse genérica, eu voltaria a consultar o INPI de vez em quando por conta própria.",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tenho poucos clientes com marca, não compensa pagar mensalidade. Eu usaria o teste grátis com 10 marcas e, se o limite não apertar, ficaria só nele.",
+  "objection": "Pagar R$ 59 por mês por algo que eu hoje resolvo olhando a Revista do INPI na planilha, para meia dúzia de marcas de clientes.",
+  "would_change_my_mind": "Um plano grátis fixo para até 10 ou 20 marcas, sem prazo, ou um preço bem menor que eu consiga repassar ao cliente.",
   "price_too_cheap": 9,
-  "price_cheap": 25,
-  "price_expensive": 59,
-  "price_too_expensive": 120
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
 }

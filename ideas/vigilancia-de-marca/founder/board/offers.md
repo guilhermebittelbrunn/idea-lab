@@ -1,36 +1,35 @@
 # Offers lens
-
-Score: 5/10 | Vote: FUND IF
+Score: 4 | Vote: FUND IF
 
 ## What is strong
 
-- **Dor clara e com gatilho de prazo.** O INPI não avisa o titular quando um pedido parecido é publicado, e a oposição tem 60 dias contados da publicação na RPI. Quem perde a janela perde a chance de barrar a marca parecida. É um problema concreto, com data.
-- **Mercado com volume.** O brief cita cerca de 505 mil pedidos de marca em 2025, maioria de MEIs e pequenas empresas, e o prazo médio de decisão subiu de 7 para 19 meses. Há muita gente com marca depositada e muito tempo de processo aberto em que a vigilância faz sentido.
-- **Esforço baixo para o comprador.** O cliente cadastra a marca uma vez e recebe e-mail semanal. Não precisa aprender o INPI nem ler a RPI. Na equação de valor, esforço e sacrifício estão perto de zero.
-- **Entrega barata e custo marginal baixo.** A RPI em XML é pública e o MVP roda sobre o core existente em até 3 semanas. O prazo de 60 dias contado e a taxa de oposição já calculada (R$ 360, ou R$ 180 com desconto) são um pedaço da pilha que o comprador não faz sozinho.
-- **Segundo público com preço por marca menor.** Contadores e despachantes que vigiam carteiras dão uma rota de venda em volume, se o plano por faixa funcionar.
+O mercado tem dor real e dinheiro comprovado. Três serviços já cobram de escritórios por vigilância de marca no Brasil (Nicio, Wallip, Monitor Brasil), o que mostra que alguém paga por isso. O prazo de 60 dias da oposição é um gatilho concreto: perder a janela tem custo, e o comprador sabe disso.
+
+O comprador é fácil de nomear: contador, despachante e escritório pequeno de PI com 20 a 200 marcas na carteira. Esse grupo também é fácil de alcançar em comunidades, e o relatório mensal em PDF com a marca do escritório entrega algo que o escritório repassa ao cliente. Isso tira esforço do comprador e dá a ele um produto para revender, o que é mais forte do que um simples alerta.
+
+No lado do esforço, a importação por planilha e a fila já pronta, com prazo contado e taxa do INPI, reduzem o trabalho do comprador. No lado do tempo, o resultado chega toda semana, sem que ninguém precise abrir a RPI.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **Valor que só aparece em evento raro, vendido como anuidade.** É exatamente a lição que o próprio portfólio registra. Na maioria das semanas o e-mail diz "nada novo", e o cliente paga R$ 39 por mês por silêncio. Sem um resultado que o comprador veja durante o ano, o cancelamento vem no segundo ou terceiro mês. O brief não diz quantos alertas reais uma marca típica recebe por ano; esse número está em aberto e decide tudo.
-2. **Probabilidade percebida baixa e nenhuma garantia.** O app não dá parecer de colidência, não protocola oposição e não representa o cliente. Ele entrega uma lista de pedidos "parecidos" e um prazo. Se a lista vier cheia de falsos positivos, o comprador não confia; se vier vazia, não sabe se o sistema funciona. Sem prova de acerto (casos reais, taxa de acerto medida), o fator de probabilidade da equação fica fraco. E a decisão de opor ainda empurra o cliente para um advogado ou despachante, que é a parte do resultado que ele quer.
-3. **Substituto grátis e concorrente direto.** A consulta do INPI é grátis (só procura o termo digitado), existe a ferramenta Siga Sua Marca, e escritórios incluem vigilância no pacote de registro. A RPI é pública, então qualquer um copia a captação. O que sobra para diferenciar é a qualidade da comparação por som e grafia em português, que ainda não foi provada. Competir por preço aqui é competir contra "grátis".
+1. **Oferta que é só preço.** Pelos fatos do brief, a faixa de R$ 59 por mês até 50 marcas coincide quase ao centavo com o piso dos três concorrentes (R$ 59 a R$ 59,90). A R$ 129 até 150 marcas, fica na faixa de Wallip e Monitor Brasil. Nada na descrição diz por que um escritório trocaria de serviço ou escolheria este em vez de um com teste gratuito. Sem diferença clara, é mercadoria, e a competição vira preço.
+
+2. **Probabilidade de resultado sem prova.** O brief não traz nenhum escritório que tenha se comprometido a testar ("o canal é hipótese"). A versão anterior para o dono único de marca fez 21 de 35 e 10% de compra no painel de 20 compradores. O comprador precisa acreditar que o filtro (grafia, som em português, marca contida, classe vizinha) acha o que importa e não gera ruído. Não há dado de acerto nem de falso positivo. Além disso, o produto declara que não dá parecer de colidência e não protocola oposição, então o resultado prometido para na fila de candidatos; o trabalho caro continua com o escritório.
+
+3. **Sem garantia e com mercado de nicho pequeno.** O brief não menciona garantia, teste ou bônus, enquanto Wallip tem teste de 14 dias e Nicio tem 10 marcas grátis depois do teste. O mercado, além disso, é limitado: escritórios com 20 a 200 marcas e ticket de R$ 59 a R$ 129 por mês. O tamanho do mercado e a taxa de conversão são desconhecidos, e ninguém levantou quantos escritórios assim existem.
 
 ## The questions I would ask the founder
 
-- Quantos alertas relevantes por marca por ano o sistema gera, em média? Já rodou a RPI de algumas semanas contra marcas reais para medir? (número em aberto)
-- Qual a taxa de falsos positivos e de falsos negativos da comparação por som e grafia? Contra que conjunto de casos foi medida? (em aberto)
-- O que o cliente recebe nas semanas sem nenhum alerta que o faça sentir que o dinheiro valeu? Há relatório mensal, "semana varrida, X pedidos comparados", algo que mostre trabalho?
-- Qual o preço do Siga Sua Marca e o que ele entrega? Qual a diferença que o comprador enxerga na primeira tela?
-- Qual a garantia? Se um pedido parecido passar e o cliente perder o prazo, o que o produto promete? (hoje nada)
-- Quem já pagou, ou disse que pagaria, R$ 39 por mês? Há conversa com dez donos de marca ou com contadores?
-- Como o primeiro contador chega? Qual o custo por contador e quantas marcas ele traz?
-- Dobrar o preço mantém a oferta obviamente boa? Se não, onde está o teto real?
+- Quantos escritórios com 20 a 200 marcas existem e quantos já pagam um dos três concorrentes? (`/founder-competitors` e `/founder-consumer`)
+- O que este produto faz que Nicio, Wallip e Monitor Brasil não fazem, além do relatório em PDF com a marca do escritório? Esse relatório existe nos concorrentes?
+- Que prova um escritório teria antes de pagar: a carteira dele rodada contra as últimas RPIs, mostrando pedidos parecidos de verdade?
+- Qual a taxa de falso positivo do filtro de semelhança, medida em edições passadas da RPI?
+- Que garantia entra na oferta, e o que acontece com o escritório que perde um prazo de 60 dias por falha do alerta?
+- Dobrando o preço, o escritório continuaria vendo o produto como a escolha óbvia? Hoje o brief não dá motivo para isso. (`/founder-pricing`, `/founder-cfo`)
 
 ## If FUND IF: the conditions
 
-1. **Medir antes de construir:** rodar o comparador sobre pelo menos algumas semanas reais de RPI contra um conjunto de marcas de teste e publicar o número de alertas por marca por ano e a taxa de acerto. Se a média de alertas relevantes for baixa demais para justificar uma assinatura mensal, mudar o modelo (por exemplo, anual ou por evento) ou parar.
-2. **Resolver o silêncio:** desenhar o que o cliente vê nas semanas sem alerta (resumo do que foi varrido, andamento do próprio processo, prazo de prorrogação) para a oferta entregar algo perceptível ao longo do ano, não só em evento raro.
-3. **Prova de acerto:** ter pelo menos alguns casos reais, ou um teste com contadores/despachantes, em que o alerta apontou um pedido parecido de verdade, antes de abrir a venda.
-4. **Fechar o caminho da ação:** deixar claro no produto o próximo passo depois do alerta (taxa, prazo, link para falar com um profissional), sem prometer o que o app não faz, para o resultado não ficar pela metade.
-5. **Pagamento antes do código:** pelo menos algumas pré-vendas ou pagamentos reais do plano para contadores e donos de marca, como teste de que o preço de R$ 39 por mês se sustenta contra o substituto grátis.
+- [ ] Achar pelo menos um fator de diferença que o escritório sinta e que os três concorrentes não tenham, com checagem das páginas deles, e ancorar o preço nele em vez de ficar no piso de R$ 59.
+- [ ] Rodar a carteira real de ao menos 3 a 5 escritórios contra RPIs passadas e mostrar o resultado como prova antes de cobrar (substitui a falta de prova de probabilidade).
+- [ ] Definir uma garantia explícita: teste grátis com a carteira real, e reembolso ou crédito se o alerta falhar em um prazo.
+- [ ] Obter compromisso real de teste de escritórios, pois o canal hoje é só hipótese; sem isso, o painel de compradores e o preço não têm base.
+- [ ] Estimar o número de escritórios no alvo e o custo de chegar neles, para saber se R$ 59 a R$ 129 por mês sustentam o canal.

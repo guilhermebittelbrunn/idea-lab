@@ -2,12 +2,12 @@
   "id": "P020",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Eu uso o gratuito e só pago se for obrigado, e ninguém me obriga a pagar R$ 39 por mês para receber e-mail. Já cancelo assinatura que não uso, e essa seria uma que passa meses sem avisar nada.",
-  "objection": "Pagar todo mês por e-mail dizendo que não há nada. Se eu só quiser saber quando aparecer algo, posso olhar a Revista do INPI de graça ou fazer a busca de vez em quando.",
-  "would_change_my_mind": "Um plano grátis que avise quando aparecer uma marca parecida, ou cobrança só quando houver alerta de verdade.",
-  "price_too_cheap": 5,
-  "price_cheap": 10,
-  "price_expensive": 25,
-  "price_too_expensive": 40
+  "reason_code": "trust",
+  "reason": "Hoje eu baixo a revista e busco cliente por cliente na planilha. Dá trabalho, mas é de graça e eu sei o que ele pega. Não vou pagar mensalidade antes de ver que a comparação por som e grafia não me enche de falso alarme.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme. Se eu tiver que conferir tudo de novo, não ganhei nada.",
+  "would_change_my_mind": "Rodar o teste grátis com 10 marcas de clientes meus e ver que pegou os pedidos parecidos de verdade, sem lixo, e que o aviso chega a tempo dos 60 dias.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 89,
+  "price_too_expensive": 150
 }
