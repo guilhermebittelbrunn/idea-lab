@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1140">
+<meta name="description" content="Escolha a pergunta que o seu Antônio recebe no domingo: do banco de perguntas ou escrita por você.">
+<title>Pergunta de domingo, 13 de dezembro | Cartas de Domingo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: solstice (by request) · solstice: long-light
+ * paper: #f6e9d5 · accent: #c9212e · display: Yeseva One · body: Archivo
+ * nav: top bar, wordmark, Livros and the account · signature: the Sunday's question as a letter beside the bank, written for a Brazilian life · states: list, writing your own, queue closed, loading, error
+ * axes: light/serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, the bank is long; themes are tabs in the URL so the list stays one screen */
+.top { border-bottom: var(--rule-bar) solid var(--color-ink); }
+.top .in { max-width: 75rem; margin-inline: auto; padding: var(--space-sm) var(--space-xl); display: flex; align-items: center; gap: var(--space-xl); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-lg); color: var(--color-ink); text-decoration: none; }
+.nav { display: flex; gap: var(--space-lg); margin-right: auto; }
+.nav a { color: var(--color-ink-2); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.nav a[aria-current="page"] { color: var(--color-ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
+.nav a:hover { color: var(--color-accent); }
+a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.acct { color: var(--color-ink-2); font-size: var(--text-sm); }
+.page { max-width: 75rem; margin-inline: auto; padding: var(--space-lg) var(--space-xl) var(--space-2xl); }
+.crumb { font-size: var(--text-sm); color: var(--color-ink-2); }
+.crumb a { color: var(--color-ink-2); }
+.small { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); }
+h1 { font-size: var(--text-page); line-height: 1.02; color: var(--color-ink); max-width: none; margin-top: var(--space-sm); }
+.sub { margin-top: var(--space-xs); color: var(--color-ink-2); }
+.grid { margin-top: var(--space-xl); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl); align-items: start; }
+.well { background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-lg); position: relative; }
+.well::before { content: ""; position: absolute; inset: 6px; border: var(--rule-hair) solid var(--color-gold); pointer-events: none; }
+.well > * { position: relative; }
+.well .q { font-family: var(--font-display); font-size: 1.85rem; line-height: 1.1; color: var(--color-ink); margin-top: var(--space-xs); }
+.well .meta { margin-top: var(--space-md); color: var(--color-ink-2); font-size: var(--text-sm); }
+.own { margin-top: var(--space-xl); display: grid; gap: var(--space-xs); }
+.own h2, .bank h2 { font-size: var(--text-lg); color: var(--color-ink); padding-bottom: var(--space-xs); border-bottom: var(--rule-bar) solid var(--color-ink); max-width: none; }
+.own label { font-weight: 500; font-size: var(--text-sm); color: var(--color-ink); margin-top: var(--space-xs); }
+.own textarea { width: 100%; min-height: 6.5rem; padding: var(--space-sm); background: var(--color-paper-2); color: var(--color-ink); border: var(--rule-hair) solid var(--color-ink); border-radius: 0; resize: vertical; line-height: 1.5; }
+.own .help { color: var(--color-muted); font-size: var(--text-sm); }
+.tabs { display: flex; flex-wrap: wrap; gap: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); margin-top: var(--space-sm); }
+.tabs a { color: var(--color-ink-2); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; border-bottom: var(--rule-bar) solid transparent; margin-bottom: -1px; }
+.tabs a[aria-current="true"] { color: var(--color-ink); border-color: var(--color-ink); font-weight: 500; }
+.tabs a:hover { color: var(--color-accent); }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-lg); align-items: center; padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.list li:hover { background: var(--color-paper-2); }
+.list p { color: var(--color-ink); }
+.list .note { display: block; color: var(--color-muted); font-size: var(--text-sm); margin-top: var(--space-3xs); }
+.list .sens { color: var(--color-ink-2); font-weight: 500; }
+.list .used p { color: var(--color-muted); }
+.btn { display: inline-flex; white-space: nowrap; align-items: center; justify-content: center; min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-pill); font-family: var(--font-outlier); font-weight: 600; font-size: 1rem; text-decoration: none; cursor: pointer; border: 0; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); min-height: 44px; padding: 0 var(--space-lg); justify-self: start; }
+.btn-primary:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); }
+.btn-line { background: transparent; color: var(--color-ink); border: var(--rule-hair) solid var(--color-ink); }
+.btn-line:hover { background: var(--color-ink); color: var(--color-paper-2); }
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-md); }
+.states > h2 { font-size: var(--text-lg); }
+.states-grid { margin-top: var(--space-md); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state { border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); padding: var(--space-md); display: grid; gap: var(--space-xs); align-content: start; }
+.state h3 { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); }
+.state .say { font-family: var(--font-display); font-size: 1.25rem; line-height: 1.15; color: var(--color-ink); }
+.state p { font-size: var(--text-sm); color: var(--color-ink-2); }
+.state .err { color: var(--color-error); font-weight: 500; }
+.sk { background: var(--color-paper-3); height: 14px; } .sk.w60 { width: 60%; } .sk.w80 { width: 80%; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { cursor: not-allowed; }
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="wordmark" href="#">Cartas de Domingo</a>
+  <nav class="nav" aria-label="Principal"><a href="#" aria-current="page">Livros</a><a href="#">Conta</a></nav>
+  <span class="acct">Carla Ferreira</span>
+</div></header>
+
+<main class="page">
+  <p class="crumb"><a href="#">O livro do seu Antônio</a> / Pergunta da semana</p>
+  <h1>Pergunta de domingo, 13 de dezembro</h1>
+  <p class="sub">Dá para trocar até sábado, 12 de dezembro, às 23h59. Depois disso ela já está na fila.</p>
+
+  <div class="grid">
+    <div>
+      <section class="well" aria-labelledby="atual">
+        <h2 class="small" id="atual">Carta 4, como o seu Antônio vai ler</h2>
+        <p class="q">Seu Antônio, onde o senhor estava na geada de 1975? O que aconteceu com o café da família?</p>
+        <p class="meta">Do banco, tema “O país”. Sugerida porque ele contou que o pai trabalhou na cerealista.</p>
+      </section>
+
+      <form class="own" action="#" method="post">
+        <h2>Escrever a sua</h2>
+        <label for="propria">A pergunta, como você faria a ele</label>
+        <textarea id="propria" placeholder="Ex.: O que o senhor lembra do dia em que eu nasci?"></textarea>
+        <p class="help">Uma pergunta só, concreta. A carta começa com “Seu Antônio,” por você.</p>
+        <button class="btn btn-primary" type="submit">Usar esta no domingo</button>
+      </form>
+    </div>
+
+    <section class="bank" aria-labelledby="banco">
+      <h2 id="banco">Banco de perguntas</h2>
+      <nav class="tabs" aria-label="Temas">
+        <a href="#">Infância</a><a href="#">Casa e cidade</a><a href="#" aria-current="true">Trabalho</a><a href="#">Família</a><a href="#">Comida</a><a href="#">O país</a><a href="#">Conselhos</a>
+      </nav>
+      <ul class="list">
+        <li class="used"><div><p>Qual foi o seu primeiro emprego, e o que o senhor fez com o primeiro salário?</p><span class="note">Mandada na carta 3</span></div><span class="small">usada</span></li>
+        <li><div><p>Quem foi o melhor patrão ou chefe que o senhor teve, e por quê?</p></div><button class="btn btn-line" type="button">Usar esta</button></li>
+        <li><div><p>Como era um dia de colheita, do começo ao fim?</p><span class="note">Boa para quem trabalhou na roça</span></div><button class="btn btn-line" type="button">Usar esta</button></li>
+        <li><div><p>Teve um trabalho que o senhor largou? O que fez o senhor sair?</p></div><button class="btn btn-line" type="button">Usar esta</button></li>
+        <li><div><p>O senhor teve de parar de trabalhar por doença ou acidente alguma vez?</p><span class="note sens">Sensível: fala de saúde; só sai se você escolher</span></div><button class="btn btn-line" type="button">Usar esta</button></li>
+        <li><div><p>Que ferramenta ou máquina o senhor sabia usar melhor do que ninguém?</p></div><button class="btn btn-line" type="button">Usar esta</button></li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="states" aria-labelledby="outros">
+    <h2 id="outros">Outros estados desta tela</h2>
+    <div class="states-grid">
+      <div class="state">
+        <h3>Fila fechada, domingo de manhã</h3>
+        <p class="say">A carta 4 já está a caminho.</p>
+        <p>A troca agora vale para a carta 5, no domingo, 20 de dezembro.</p>
+      </div>
+      <div class="state" aria-busy="true">
+        <h3>Carregando</h3>
+        <div class="sk w80"></div><div class="sk"></div><div class="sk w60"></div><div class="sk w80"></div>
+      </div>
+      <div class="state">
+        <h3>Erro ao trocar</h3>
+        <p class="err">A troca não foi salva.</p>
+        <p>A pergunta de domingo continua a da geada. Tente de novo antes de sábado, às 23h59.</p>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

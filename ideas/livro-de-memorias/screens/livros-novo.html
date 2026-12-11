@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x2660">
+<meta name="description" content="Cadastre quem vai contar as histórias, como a pergunta chega e a primeira pergunta do livro.">
+<title>Novo livro | Cartas de Domingo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: solstice (by request) · solstice: long-light
+ * paper: #f6e9d5 · accent: #c9212e · display: Yeseva One · body: Archivo
+ * nav: top bar, wordmark and the account · signature: the first question previewed with his name in it, as he will read it · states: empty, validation error, submitting, success
+ * axes: light/serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V5 · weakest: H, three blocks on one form; numbered rules carry the order instead of a stepper */
+.top { display: flex; justify-content: space-between; align-items: center; padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-lg); color: var(--color-ink); text-decoration: none; }
+.acct { color: var(--color-ink-2); font-size: var(--text-sm); }
+.wrap { max-width: 26rem; margin-inline: auto; padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+.small { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); }
+h1 { font-size: 2.1rem; line-height: 1.06; color: var(--color-ink); max-width: 14ch; }
+.lead { margin-top: var(--space-sm); color: var(--color-ink-2); }
+fieldset { margin: var(--space-xl) 0 0; padding: var(--space-sm) 0 0; border: 0; border-top: var(--rule-bar) solid var(--color-ink); display: grid; gap: var(--space-md); min-width: 0; }
+legend { padding: 0; display: flex; gap: var(--space-sm); align-items: baseline; float: left; width: 100%; margin-bottom: var(--space-sm); }
+legend .n { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); }
+legend span:last-child { font-family: var(--font-display); font-size: var(--text-lg); color: var(--color-ink); }
+.f { display: grid; gap: var(--space-2xs); }
+.f label, .lbl { font-weight: 500; color: var(--color-ink); font-size: var(--text-sm); }
+.help { color: var(--color-muted); font-size: var(--text-sm); }
+input[type="text"], input[type="email"], input[type="tel"], select { width: 100%; min-height: 44px; padding: 0 var(--space-sm); background: var(--color-paper-2); color: var(--color-ink); border: var(--rule-hair) solid var(--color-ink); border-radius: 0; }
+input:focus-visible, select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+input[aria-invalid="true"] { border-color: var(--color-error); border-width: 2px; }
+.pills { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.pill { position: relative; }
+.pill input { position: absolute; opacity: 0; inset: 0; }
+.pill span { display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--space-md); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-pill); color: var(--color-ink); background: var(--color-paper-2); cursor: pointer; }
+.pill input:checked + span { background: var(--color-ink); color: var(--color-paper-2); }
+.pill input:focus-visible + span { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.choice { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-sm); padding: var(--space-md); border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); cursor: pointer; }
+.choice:has(input:checked) { border: var(--rule-bar) solid var(--color-ink); }
+.choice input { width: 22px; height: 22px; margin: var(--space-3xs) 0 0; accent-color: var(--color-ink); }
+.choice input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.choice strong { font-weight: 500; color: var(--color-ink); display: block; }
+.choice p { color: var(--color-ink-2); font-size: var(--text-sm); margin-top: var(--space-3xs); }
+.row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-sm); }
+.preview { background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-md); position: relative; }
+.preview::before { content: ""; position: absolute; inset: 6px; border: var(--rule-hair) solid var(--color-gold); pointer-events: none; }
+.preview > * { position: relative; }
+.preview .q { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.12; color: var(--color-ink); margin-top: var(--space-xs); }
+.btn { display: inline-flex; white-space: nowrap; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); font-family: var(--font-outlier); font-weight: 600; font-size: 1.0625rem; text-decoration: none; cursor: pointer; border: 0; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn-primary { width: 100%; background: var(--color-accent); color: var(--color-accent-ink); }
+.btn-primary:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); }
+.btn-primary[aria-busy="true"] { background: var(--color-paper-3); color: var(--color-muted); cursor: progress; }
+.btn-plain { background: transparent; color: var(--color-ink); border-bottom: var(--rule-bar) solid var(--color-ink); border-radius: 0; padding: 0; min-height: 44px; justify-self: start; }
+.btn-plain:hover { color: var(--color-accent); border-color: var(--color-accent); }
+.submit { margin-top: var(--space-xl); display: grid; gap: var(--space-sm); }
+.free { color: var(--color-ink-2); font-size: var(--text-sm); }
+.err { color: var(--color-error); font-size: var(--text-sm); font-weight: 500; }
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-md); display: grid; gap: var(--space-lg); }
+.states > h2 { font-size: var(--text-lg); }
+.state { border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); padding: var(--space-md); display: grid; gap: var(--space-xs); }
+.state h3 { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); }
+.state .say { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.15; color: var(--color-ink); }
+.state p { font-size: 1rem; color: var(--color-ink-2); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { cursor: not-allowed; }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="wordmark" href="#">Cartas de Domingo</a>
+  <span class="acct">Carla</span>
+</header>
+<main class="wrap">
+  <h1>Para quem é o livro?</h1>
+  <p class="lead">Três respostas e o livro começa. Sem cartão agora.</p>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend><span class="n">1</span><span>Quem conta</span></legend>
+      <div class="f">
+        <label for="nome">Nome completo</label>
+        <input id="nome" type="text" value="Antônio Ferreira" autocomplete="off">
+      </div>
+      <div class="f">
+        <label for="chamar">Como a pergunta chama ele</label>
+        <input id="chamar" type="text" value="Seu Antônio">
+        <span class="help">É assim que cada carta começa. Pode ser Pai, Vô Zé, Dona Lurdes.</span>
+      </div>
+      <div class="f">
+        <span class="lbl" id="par">Ele é seu</span>
+        <div class="pills" role="radiogroup" aria-labelledby="par">
+          <label class="pill"><input type="radio" name="par" checked><span>pai</span></label>
+          <label class="pill"><input type="radio" name="par"><span>mãe</span></label>
+          <label class="pill"><input type="radio" name="par"><span>avô</span></label>
+          <label class="pill"><input type="radio" name="par"><span>avó</span></label>
+          <label class="pill"><input type="radio" name="par"><span>outro</span></label>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="n">2</span><span>Como a pergunta chega</span></legend>
+      <label class="choice">
+        <input type="radio" name="canal" checked>
+        <span><strong>Pelo WhatsApp, do seu celular</strong>
+        <p>Todo domingo às 9h você recebe um e-mail com um botão. Um toque abre a conversa com ele, a pergunta e o link já escritos.</p></span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="canal">
+        <span><strong>Por e-mail, direto para ele</strong>
+        <p>Só se ele abre e-mail sozinho. Sem resposta até quarta, ele recebe um lembrete.</p></span>
+      </label>
+      <div class="f">
+        <label for="cel">Celular dele, com DDD</label>
+        <input id="cel" type="tel" value="(43) 90000-1234" inputmode="tel">
+        <span class="help">Só para montar o link do WhatsApp. Nada é enviado sem você tocar.</span>
+      </div>
+      <div class="row2">
+        <div class="f">
+          <label for="dia">Dia</label>
+          <select id="dia"><option selected>Domingo</option><option>Sábado</option><option>Segunda</option></select>
+        </div>
+        <div class="f">
+          <label for="hora">Hora</label>
+          <select id="hora"><option selected>9h</option><option>10h</option><option>18h</option></select>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="n">3</span><span>A primeira pergunta</span></legend>
+      <div class="preview">
+        <p class="small">Domingo, 22 de novembro</p>
+        <p class="q">Seu Antônio, qual foi a primeira casa em que o senhor morou? Como era a cozinha?</p>
+      </div>
+      <a class="btn btn-plain" href="#">Trocar por outra</a>
+    </fieldset>
+
+    <div class="submit">
+      <button type="submit" class="btn btn-primary">Mandar a primeira pergunta</button>
+      <p class="free">As 3 primeiras são grátis. Você só paga R$ 219 depois que ele responder três vezes.</p>
+    </div>
+  </form>
+
+  <section class="states" aria-labelledby="outros">
+    <h2 id="outros">Outros estados desta tela</h2>
+    <div class="state">
+      <h3>Vazio</h3>
+      <p>Os campos começam em branco, com Domingo e 9h já marcados e o WhatsApp como canal. A prévia da pergunta usa o que estiver em “Como a pergunta chama ele”.</p>
+    </div>
+    <div class="state">
+      <h3>Erro de validação</h3>
+      <div class="f">
+        <label for="cel-err">Celular dele, com DDD</label>
+        <input id="cel-err" type="tel" value="90000-123" aria-invalid="true" aria-describedby="cel-msg">
+        <span class="err" id="cel-msg">Faltam o DDD e um número. Exemplo: (43) 90000-1234.</span>
+      </div>
+    </div>
+    <div class="state">
+      <h3>Enviando</h3>
+      <button type="button" class="btn btn-primary" aria-busy="true" disabled>Criando o livro</button>
+    </div>
+    <div class="state">
+      <h3>Sucesso</h3>
+      <p class="say">O livro do seu Antônio começou.</p>
+      <p>No domingo, 22 de novembro, às 9h, chega no seu e-mail o botão para mandar a primeira pergunta pelo WhatsApp.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

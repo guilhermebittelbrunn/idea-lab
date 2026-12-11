@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x2260">
+<meta name="description" content="A primeira casa do seu Antônio, em Cambé: a história da carta 1, contada por ele e lida pela família.">
+<title>A casa de madeira em Cambé | O livro do seu Antônio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: solstice (by request) · solstice: long-light
+ * paper: #f6e9d5 · accent: #c9212e · display: Yeseva One · body: Archivo
+ * nav: none, the book's name as the mast · signature: the father's own words set as a book page, the photo he sent on top · states: with photo, without photo, reader left, invalid link
+ * axes: light/serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V5 · weakest: E, the photo is a slot the father's picture fills; no stock photo stands in for a real family */
+body { font-size: var(--text-reading); }
+.wrap { max-width: 26rem; margin-inline: auto; padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+.mast { display: grid; gap: var(--space-3xs); padding-bottom: var(--space-sm); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.book { font-family: var(--font-display); font-size: var(--text-lg); color: var(--color-ink); }
+.small { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); }
+.frame { margin-top: var(--space-lg); aspect-ratio: 4 / 3; border: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 10%, transparent); display: grid; place-items: center; }
+.frame .slot-note { position: relative; z-index: 2; color: var(--color-muted); font-size: var(--text-sm); text-align: center; padding: var(--space-md); max-width: 24ch; }
+figcaption { margin-top: var(--space-xs); }
+.q { margin-top: var(--space-lg); color: var(--color-ink-2); font-size: 1rem; }
+h1 { font-size: 2rem; line-height: 1.08; margin-top: var(--space-xs); color: var(--color-ink); max-width: 16ch; }
+.rule { height: 0; border-top: var(--rule-hair) solid var(--color-gold); width: 4rem; margin: var(--space-md) 0; }
+.story { display: grid; gap: var(--space-md); color: var(--color-ink-2); line-height: 1.65; }
+.sign { margin-top: var(--space-md); color: var(--color-ink); font-weight: 500; }
+.when { color: var(--color-muted); font-size: var(--text-sm); }
+.next { margin-top: var(--space-xl); padding: var(--space-md) 0; border-top: var(--rule-hair) solid var(--color-rule); border-bottom: var(--rule-hair) solid var(--color-rule); display: grid; gap: var(--space-3xs); }
+.next strong { font-weight: 500; color: var(--color-ink); }
+.gift { margin-top: var(--space-xl); display: grid; gap: var(--space-sm); }
+.gift h2 { font-size: 1.35rem; color: var(--color-ink); }
+.gift p { color: var(--color-ink-2); font-size: 1rem; }
+.btn { display: inline-flex; white-space: nowrap; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); font-family: var(--font-outlier); font-weight: 600; font-size: 1.0625rem; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); justify-self: start; }
+.btn-primary:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); }
+.foot { margin-top: var(--space-xl); color: var(--color-muted); font-size: var(--text-sm); display: grid; gap: var(--space-xs); }
+.foot a { color: var(--color-ink); }
+.foot a:hover { color: var(--color-accent); }
+.foot a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-md); display: grid; gap: var(--space-lg); }
+.states > h2 { font-size: var(--text-lg); }
+.state { border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); padding: var(--space-md); display: grid; gap: var(--space-xs); }
+.state h3 { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); }
+.state .say { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.15; color: var(--color-ink); }
+.state p { font-size: 1rem; color: var(--color-ink-2); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { cursor: not-allowed; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="mast">
+    <span class="book">O livro do seu Antônio</span>
+    <span class="small">Carta 1 de 52, respondida em 24 de novembro de 2026</span>
+  </header>
+
+  <figure style="margin: 0">
+    <div class="frame" data-slot="foto-da-carta">
+      <p class="slot-note">Aqui entra a foto que o seu Antônio mandou com a resposta.</p>
+    </div>
+    <figcaption class="small">A casa da Rua Paraná, em Cambé, por volta de 1956</figcaption>
+  </figure>
+
+  <p class="q">A Carla perguntou: qual foi a primeira casa em que o senhor morou?</p>
+  <h1>A casa de madeira perto da linha do trem</h1>
+  <div class="rule" role="presentation"></div>
+
+  <div class="story">
+    <p>Era uma casa de madeira em Cambé, perto da linha do trem, pintada de verde. A cozinha era o maior cômodo: fogão a lenha, uma mesa comprida que meu pai fez com peroba e a lata de banha em cima do armário.</p>
+    <p>Minha mãe assava pão aos sábados e a gente acordava com o cheiro. Quando o trem das seis passava, os copos tremiam na prateleira, e ninguém mais reparava.</p>
+    <p>Saímos de lá em 1962, quando meu pai foi trabalhar na cerealista em Londrina. Eu chorei na mudança. Tinha dez anos.</p>
+  </div>
+  <p class="sign">Antônio Ferreira</p>
+  <p class="when">Contado pelo celular, em Londrina</p>
+
+  <div class="next">
+    <span class="small">Próxima carta</span>
+    <strong>Domingo, 29 de novembro: como o senhor conheceu a dona Teresa?</strong>
+  </div>
+
+  <section class="gift" aria-labelledby="presente">
+    <h2 id="presente">Tem alguém na sua família com histórias assim?</h2>
+    <p>As três primeiras perguntas são grátis. Você só paga se ele responder.</p>
+    <a class="btn btn-primary" href="#">Dar um livro destes</a>
+  </section>
+
+  <footer class="foot">
+    <p>Você recebe as cartas do seu Antônio porque a Carla Ferreira te convidou.</p>
+    <a href="#">Não quero mais receber</a>
+  </footer>
+
+  <section class="states" aria-labelledby="outros">
+    <h2 id="outros">Outros estados desta tela</h2>
+    <div class="state">
+      <h3>Sem foto</h3>
+      <p>A história abre direto na pergunta e no título, sem moldura vazia. O e-mail segue o mesmo corte.</p>
+    </div>
+    <div class="state">
+      <h3>Leitor saiu</h3>
+      <p class="say">Pronto, você não recebe mais as cartas do seu Antônio.</p>
+      <p>A Carla não é avisada. Se mudar de ideia, peça a ela um convite novo.</p>
+    </div>
+    <div class="state">
+      <h3>Link inválido</h3>
+      <p class="say">Esta história não está mais aqui.</p>
+      <p>Quem deu o presente pode ter apagado a carta, ou o link foi copiado pela metade.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

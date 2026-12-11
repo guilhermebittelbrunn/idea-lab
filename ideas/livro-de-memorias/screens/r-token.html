@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x2560">
+<meta name="description" content="A pergunta deste domingo para o seu Antônio, com o campo para responder ditando ou digitando.">
+<title>Carta 1 para o seu Antônio | Cartas de Domingo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: solstice (by request) · solstice: long-light
+ * paper: #f6e9d5 · accent: #c9212e · display: Yeseva One · body: Archivo
+ * nav: none, the wordmark only · signature: the Sunday question set as a letter · states: first answer with consent, sending, sent, already answered, invalid link, send error
+ * axes: light/serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V5 · weakest: E, the dictation hint is text because a drawn keyboard would lie about the phone */
+body { font-size: var(--text-reading); }
+.wrap { max-width: 26rem; margin-inline: auto; padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+.mast { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: var(--space-sm); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-lg); color: var(--color-ink); }
+.small { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); }
+.letter { margin-top: var(--space-lg); background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-lg) var(--space-md); position: relative; }
+.letter::before { content: ""; position: absolute; inset: 6px; border: var(--rule-hair) solid var(--color-gold); pointer-events: none; }
+.letter > * { position: relative; }
+.greet { color: var(--color-ink-2); }
+.question { font-size: 2rem; line-height: 1.1; margin-top: var(--space-sm); max-width: 18ch; color: var(--color-ink); }
+.hint { margin-top: var(--space-md); color: var(--color-ink-2); line-height: 1.5; }
+.field { margin-top: var(--space-lg); display: grid; gap: var(--space-xs); }
+label { font-weight: 500; color: var(--color-ink); }
+textarea { width: 100%; min-height: 17.5rem; padding: var(--space-md); background: var(--color-paper-2); color: var(--color-ink); border: var(--rule-hair) solid var(--color-ink); border-radius: 0; line-height: 1.6; resize: vertical; }
+textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.counter { color: var(--color-muted); font-size: var(--text-sm); }
+.photo { margin-top: var(--space-md); display: flex; align-items: center; gap: var(--space-sm); }
+.btn { display: inline-flex; white-space: nowrap; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); font-family: var(--font-outlier); font-weight: 600; font-size: 1.0625rem; cursor: pointer; text-decoration: none; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn-primary { width: 100%; background: var(--color-accent); color: var(--color-accent-ink); border: 0; }
+.btn-primary:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-primary[disabled] { background: var(--color-paper-3); color: var(--color-muted); cursor: not-allowed; }
+.btn-plain { background: transparent; color: var(--color-ink); border: 0; border-bottom: var(--rule-bar) solid var(--color-ink); border-radius: 0; padding: 0; min-height: 44px; }
+.btn-plain:hover { color: var(--color-accent); border-color: var(--color-accent); }
+.consent { margin-top: var(--space-lg); display: grid; grid-template-columns: auto 1fr; gap: var(--space-sm); align-items: start; padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); font-size: 1rem; }
+.consent input { width: 24px; height: 24px; margin: var(--space-3xs) 0 0; accent-color: var(--color-accent); }
+.consent input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.send { margin-top: var(--space-lg); display: grid; gap: var(--space-sm); }
+.who { color: var(--color-muted); font-size: 1rem; }
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-md); display: grid; gap: var(--space-lg); }
+.states > h2 { font-size: var(--text-lg); }
+.state { border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); padding: var(--space-md); display: grid; gap: var(--space-xs); }
+.state h3 { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); letter-spacing: 0; }
+.state .say { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.15; color: var(--color-ink); }
+.state p { font-size: 1rem; color: var(--color-ink-2); }
+.state .btn-plain { justify-self: start; }
+.state .err { color: var(--color-error); font-weight: 500; }
+.bar { height: 6px; background: var(--color-paper-3); }
+.bar span { display: block; height: 100%; width: 62%; background: var(--color-ink); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { cursor: not-allowed; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="mast">
+    <span class="wordmark">Cartas de Domingo</span>
+    <span class="small">carta 1 de 52</span>
+  </header>
+
+  <article class="letter" aria-labelledby="pergunta">
+    <p class="small">Domingo, 22 de novembro de 2026</p>
+    <p class="greet" style="margin-top: var(--space-sm)">Seu Antônio, a Carla quer saber:</p>
+    <h1 id="pergunta" class="question">Qual foi a primeira casa em que o senhor morou? Como era a cozinha?</h1>
+    <p class="hint">Toque no campo abaixo e aperte o microfone do teclado para falar em vez de digitar. Leva uns cinco minutos, e não precisa ser hoje.</p>
+  </article>
+
+  <form class="field" action="#" method="post">
+    <label for="resposta">Sua resposta</label>
+    <textarea id="resposta" name="resposta">Era uma casa de madeira em Cambé, perto da linha do trem, pintada de verde. A cozinha era o maior cômodo: fogão a lenha, uma mesa comprida que meu pai fez com peroba e a lata de banha em cima do armário. Minha mãe assava pão aos sábados e a gente acordava com o cheiro.</textarea>
+    <span class="counter">58 palavras. O texto fica salvo neste celular enquanto o senhor escreve.</span>
+
+    <div class="photo">
+      <button type="button" class="btn btn-plain">Pôr uma foto</button>
+      <span class="who">opcional, uma por carta</span>
+    </div>
+
+    <div class="consent">
+      <input type="checkbox" id="aceite" name="aceite" checked>
+      <label for="aceite" style="font-weight: 400">Concordo que a Carla e quem ela convidar leiam e guardem o que eu contar aqui. Posso pedir para apagar quando quiser.</label>
+    </div>
+
+    <div class="send">
+      <button type="submit" class="btn btn-primary">Mandar para a família</button>
+      <span class="who">Vai para a Carla, o Rafael e a Juliana. O senhor pode corrigir por 7 dias.</span>
+    </div>
+  </form>
+
+  <section class="states" aria-labelledby="outros">
+    <h2 id="outros">Outros estados desta tela</h2>
+
+    <div class="state">
+      <h3>Enviando</h3>
+      <div class="bar" role="progressbar" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100" aria-label="Enviando a resposta"><span></span></div>
+      <p>Enviando a foto e o texto. Não feche esta página.</p>
+    </div>
+
+    <div class="state">
+      <h3>Enviada</h3>
+      <p class="say">Pronto, seu Antônio. A família lê ainda hoje.</p>
+      <p>A próxima pergunta chega no domingo, 29 de novembro, de manhã.</p>
+      <a class="btn btn-plain" href="#">Corrigir o que escrevi</a>
+    </div>
+
+    <div class="state">
+      <h3>Primeira resposta, sem o aceite marcado</h3>
+      <p class="err">Marque o quadrado do aceite para a família poder ler. Sem ele, a resposta fica guardada só aqui.</p>
+      <button type="button" class="btn btn-primary" disabled>Mandar para a família</button>
+    </div>
+
+    <div class="state">
+      <h3>Erro ao enviar</h3>
+      <p class="err">A internet caiu antes de a resposta chegar.</p>
+      <p>O texto continua aqui. Tente de novo quando o sinal voltar.</p>
+      <button type="button" class="btn btn-primary">Tentar de novo</button>
+    </div>
+
+    <div class="state">
+      <h3>Link de uma carta já respondida, depois dos 7 dias</h3>
+      <p class="say">Esta carta já foi respondida em 24 de novembro.</p>
+      <p>Para mudar alguma coisa, peça à Carla. A pergunta desta semana chega no domingo.</p>
+    </div>
+
+    <div class="state">
+      <h3>Link inválido</h3>
+      <p class="say">Este link não abre nenhuma carta.</p>
+      <p>Ele pode ter sido copiado pela metade. Peça à pessoa que deu o presente para mandar de novo.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

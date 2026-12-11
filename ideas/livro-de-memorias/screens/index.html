@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x2120">
+<meta name="description" content="Toda semana uma pergunta no WhatsApp do seu pai; a família lê cada história e, no fim do ano, o livro em PDF. Só paga depois da terceira resposta.">
+<title>Cartas de Domingo: o livro da vida do seu pai, uma pergunta por domingo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: Letter · genre: editorial · theme: solstice (by request) · solstice: long-light
+ * paper: #f6e9d5 · accent: #c9212e · display: Yeseva One · body: Archivo
+ * nav: edge-aligned, the wordmark, two links and one action · footer: a mast, the wordmark over the links · hero: Stage, head on 1 to 6, the letter on 7 to 12
+ * signature: the Sunday letter with his answer under it · sections: hero (the letter), the year on one line, the price as a ruled list, the paper book compared, footer
+ * axes: light/serif/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V5 · weakest: E, no photographs and no testimonials exist yet; the letter itself is the picture */
+:root { --container: 75rem; }
+.nav { border-bottom: var(--rule-bar) solid var(--color-ink); }
+.nav .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 72px; }
+.wordmark { font-family: var(--font-display); font-size: var(--text-xl); color: var(--color-ink); text-decoration: none; margin-right: auto; }
+.nav a.link { color: var(--color-ink-2); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.nav a.link:hover { color: var(--color-accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn { display: inline-flex; white-space: nowrap; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); font-family: var(--font-outlier); font-weight: 600; font-size: 1.0625rem; text-decoration: none; cursor: pointer; border: 0; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn-primary:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-plain { background: transparent; color: var(--color-ink); border-bottom: var(--rule-bar) solid var(--color-ink); border-radius: 0; padding: 0; min-height: 44px; }
+.btn-plain:hover { color: var(--color-accent); border-color: var(--color-accent); }
+.hero .container { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); padding-block: var(--space-3xl) var(--space-2xl); align-items: center; }
+.hero-text { grid-column: 1 / 7; }
+.hero h1 { font-size: var(--text-hero); line-height: 0.98; max-width: 10ch; color: var(--color-ink); }
+.hero .lead { margin-top: var(--space-lg); font-size: 1.25rem; color: var(--color-ink-2); max-width: 30ch; }
+.hero .acts { margin-top: var(--space-xl); display: flex; gap: var(--space-xl); align-items: center; }
+.hero .fine { margin-top: var(--space-md); color: var(--color-muted); font-size: var(--text-sm); }
+.letter-wrap { grid-column: 7 / 13; }
+.letter { background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-xl); position: relative; }
+.letter::before { content: ""; position: absolute; inset: 6px; border: var(--rule-hair) solid var(--color-gold); pointer-events: none; }
+.letter > * { position: relative; }
+.small { font-family: var(--font-outlier); font-weight: 600; font-size: 0.875rem; color: var(--color-muted); }
+.letter .q { font-family: var(--font-display); font-size: 2.1rem; line-height: 1.08; color: var(--color-ink); margin-top: var(--space-sm); }
+.letter .answer { margin-top: var(--space-lg); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); font-size: var(--text-reading); line-height: 1.6; }
+.letter .by { margin-top: var(--space-sm); color: var(--color-ink); font-weight: 500; }
+.band { background: var(--color-ink); color: var(--color-paper-2); }
+.band .container { padding-block: var(--space-2xl); }
+.band h2 { color: var(--color-paper-2); font-size: var(--text-2xl); max-width: 22ch; }
+.stops { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); border-top: var(--rule-hair) solid var(--color-gold); }
+.stops li { padding-top: var(--space-md); position: relative; }
+.stops li::before { content: ""; position: absolute; top: -6px; left: 0; width: 11px; height: 11px; background: var(--color-gold); border-radius: var(--radius-pill); }
+.stops li:first-child::before { background: var(--color-accent); }
+.stops .when { font-family: var(--font-outlier); font-weight: 600; font-size: 0.9375rem; color: var(--color-paper-3); }
+.stops .what { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.1; margin-top: var(--space-xs); color: var(--color-paper-2); }
+.price .container { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); padding-block: var(--space-3xl); align-items: start; }
+.price-head { grid-column: 1 / 6; }
+.price-head h2 { font-variant-numeric: tabular-nums; font-size: var(--text-3xl); color: var(--color-ink); max-width: 14ch; }
+.price-head p { margin-top: var(--space-md); color: var(--color-ink-2); max-width: 34ch; }
+.price-list { grid-column: 7 / 13; background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); padding: var(--space-lg) var(--space-xl); position: relative; }
+.price-list::before { content: ""; position: absolute; inset: 6px; border: var(--rule-hair) solid var(--color-gold); pointer-events: none; }
+.price-list > * { position: relative; }
+.price-list dl { margin: 0; }
+.price-list div { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-lg); padding: var(--space-sm) 0; border-bottom: 1px dotted var(--color-gold); }
+.price-list div:last-child { border-bottom: 0; }
+.price-list dt { font-family: var(--font-outlier); font-weight: 600; font-size: 0.9375rem; color: var(--color-muted); }
+.price-list dd { margin: 0; font-family: var(--font-display); font-size: var(--text-xl); color: var(--color-ink); text-align: right; }
+.vs .container { padding-block: 0 var(--space-3xl); }
+.vs h2 { font-size: var(--text-2xl); color: var(--color-ink); max-width: none; padding-top: var(--space-md); border-top: var(--rule-bar) solid var(--color-ink); }
+.vs table { width: 100%; margin-top: var(--space-lg); border-collapse: collapse; }
+.vs th, .vs td { text-align: left; padding: var(--space-sm) var(--space-md) var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: top; }
+.vs thead th { font-weight: 500; color: var(--color-muted); font-size: var(--text-sm); }
+.vs tbody th { font-weight: 500; color: var(--color-ink); width: 28%; }
+.vs td { color: var(--color-ink-2); }
+.vs td.us { color: var(--color-ink); }
+.vs .closing { margin-top: var(--space-xl); display: flex; gap: var(--space-xl); align-items: center; }
+footer { border-top: var(--rule-bar) solid var(--color-ink); }
+footer .container { padding-block: var(--space-xl); display: grid; gap: var(--space-md); }
+footer .mast { font-family: var(--font-display); font-size: var(--text-2xl); color: var(--color-ink); }
+footer nav { display: flex; gap: var(--space-xl); flex-wrap: wrap; }
+footer nav a { color: var(--color-ink-2); min-height: 44px; display: inline-flex; align-items: center; }
+footer nav a:hover { color: var(--color-accent); }
+footer .legal { color: var(--color-muted); font-size: var(--text-sm); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { cursor: not-allowed; }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="container">
+    <a class="wordmark" href="#">Cartas de Domingo</a>
+    <a class="link" href="#como">Como funciona</a>
+    <a class="link" href="#preco">Preço</a>
+    <a class="link" href="#">Entrar</a>
+    <a class="btn btn-primary" href="#">Mandar a primeira pergunta</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="titulo">
+    <div class="container">
+      <div class="hero-text">
+        <h1 id="titulo">Ele conta. A família lê.</h1>
+        <p class="lead">Toda semana, uma pergunta no WhatsApp dele. Em dezembro, o livro.</p>
+        <div class="acts">
+          <a class="btn btn-primary" href="#">Mandar a primeira pergunta</a>
+          <a class="btn btn-plain" href="#preco">Ver o preço</a>
+        </div>
+        <p class="fine">Você só paga depois que ele responder três vezes.</p>
+      </div>
+      <div class="letter-wrap">
+        <article class="letter" aria-label="Exemplo de carta">
+          <p class="small">Domingo, 22 de novembro, 9h</p>
+          <p class="q">Seu Antônio, qual foi a primeira casa em que o senhor morou?</p>
+          <p class="answer">Era uma casa de madeira em Cambé, perto da linha do trem, pintada de verde. Minha mãe assava pão aos sábados e a gente acordava com o cheiro.</p>
+          <p class="by">Respondido em 24 de novembro, ditado no celular</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="como" aria-labelledby="ano">
+    <div class="container">
+      <h2 id="ano">Sem app, sem senha, sem caderno na gaveta.</h2>
+      <ol class="stops">
+        <li><p class="when">Domingo, 9h</p><p class="what">A pergunta chega pelo WhatsApp</p></li>
+        <li><p class="when">Quando ele puder</p><p class="what">Ele abre o link e dita a resposta</p></li>
+        <li><p class="when">No mesmo dia</p><p class="what">A família lê no e-mail</p></li>
+        <li><p class="when">A qualquer hora</p><p class="what">O livro sai em PDF</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="price" id="preco" aria-labelledby="preco-t">
+    <div class="container">
+      <div class="price-head">
+        <h2 id="preco-t">Você paga depois da terceira resposta.</h2>
+        <p>Se ele não responder, nada é cobrado. Se parar no meio, devolvemos a diferença.</p>
+      </div>
+      <div class="price-list">
+        <dl>
+          <div><dt>Três primeiras perguntas</dt><dd>grátis</dd></div>
+          <div><dt>O ano inteiro, 52 cartas</dt><dd class="num">R$ 219, uma vez</dd></div>
+          <div><dt>Reembolso proporcional</dt><dd>até a semana 12</dd></div>
+          <div><dt>Livro em PDF</dt><dd>quando quiser</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="vs" aria-labelledby="vs-t">
+    <div class="container">
+      <h2 id="vs-t">E o livro de perguntas de papel?</h2>
+      <table>
+        <thead><tr><th scope="col"></th><th scope="col">Livro de perguntas, R$ 50 a 90</th><th scope="col">Cartas de Domingo</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Quem lembra de responder</th><td>Ninguém; ele fica na gaveta</td><td class="us">A carta de domingo e um lembrete na quarta</td></tr>
+          <tr><th scope="row">Como ele responde</th><td>À mão, página por página</td><td class="us">Ditando no celular</td></tr>
+          <tr><th scope="row">Quando a família lê</th><td>Quando o caderno voltar</td><td class="us">No dia em que ele conta</td></tr>
+        </tbody>
+      </table>
+      <div class="closing">
+        <a class="btn btn-primary" href="#">Mandar a primeira pergunta</a>
+        <a class="btn btn-plain" href="#">Ver 52 perguntas para pai</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p class="mast">Cartas de Domingo</p>
+    <nav aria-label="Rodapé">
+      <a href="#">Perguntas para pai</a><a href="#">Perguntas para avó</a><a href="#">Privacidade e apagar tudo</a><a href="#">Contato</a>
+    </nav>
+    <p class="legal">Feito no Brasil. Preços em reais.</p>
+  </div>
+</footer>
+</body>
+</html>
