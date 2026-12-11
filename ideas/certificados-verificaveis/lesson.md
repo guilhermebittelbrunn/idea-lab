@@ -15,8 +15,8 @@ resumo: "Quando o plano grátis de um concorrente já entrega o núcleo (valida�
 > Quando o plano grátis de um concorrente já entrega o núcleo (validação, LinkedIn, lote), o modelo de norma em
 > outro idioma não segura o preço: é conteúdo copiável e ninguém provou que paga por ele.
 >
-> **Próximo passo:** lapidar procurando um emissor que pague pelo modelo da norma ou pelo aviso de reciclagem; sem
-> isso, arquivar.
+> **Próximo passo:** a lapidação não achou quem pague pelo modelo da norma nem pelo aviso de reciclagem; sem
+> pré-venda de um emissor real, arquivar.
 
 - **Por que falhou:** Disposição a pagar 2 (o Certifier grátis valida e manda ao LinkedIn até 250 por ano; painel 0 de
   20 compram) e Demanda 3 (obrigação de treinar, não de usar ferramenta). Total 24 de 35.

@@ -14,9 +14,9 @@ resumo: "Reprovada: nota 24 de 35 (mínimo 25). O plano grátis do Certifier já
 > Reprovada: nota 24 de 35 (mínimo 25). O plano grátis do Certifier já valida e manda ao LinkedIn, e 0 de 20
 > compradores simulados assinam: Disposição a pagar 2 de 5. A melhor versão alternativa também fica em 24.
 >
-> **Próximo passo:** decidir entre descartar, lapidar e triar de novo (a nota está a 1 ponto do corte), seguir mesmo
+> **Próximo passo:** a lapidação (`refine.md`) não achou versão que passe; decidir entre descartar, seguir mesmo
 > assim ou seguir com a versão alternativa "mx-dc3-sirce".
-
+>
 ## Resultado
 **Reprovada: nota 24 de 35 (mínimo 25).** Falta 1 ponto, e ele está em Disposição a pagar (2 de 5): o que o produto
 faz a mais que o plano grátis do Certifier (aviso de reciclagem, modelo da norma) ainda não tem prova de que alguém
