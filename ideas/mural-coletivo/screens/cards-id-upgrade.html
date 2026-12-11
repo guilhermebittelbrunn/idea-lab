@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1200">
+<title>Add more notes to Daniel’s card | Ovacio</title>
+<meta name="description" content="Choose a full card, a pack of five or the Team plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: playful · theme: brand (Coral, from brand.md)
+ * paper: #f8f4f1 · accent: #bb3d31 · display: Hanken Grotesk · body: Hanken Grotesk
+ * nav: top bar, wordmark and three links · signature: the headline names the waiting note, so the price reads as letting Ben in · states: with pack credits, payment failed
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, three-plan grids are common; the copy is about Daniel and Ben's waiting note, not tiers */
+
+h1, h2, h3 { font-weight: var(--display-weight); }
+.fig { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+
+.topbar { background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.topbar__in { display: flex; align-items: center; gap: var(--space-lg); min-height: 64px; }
+.wordmark { font-weight: 600; font-size: var(--text-lg); letter-spacing: -0.03em; text-decoration: none; color: var(--color-ink); }
+.topnav { display: flex; gap: var(--space-md); align-items: center; }
+.topnav a { text-decoration: none; color: var(--color-muted); font-weight: 500; font-size: var(--text-sm); padding: var(--space-xs) var(--space-2xs); border-radius: var(--radius-input); }
+.topnav a[aria-current="page"] { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent-2); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.topnav a:hover { color: var(--color-ink); }
+.topbar__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-stock); font-weight: 500; font-size: var(--text-sm); text-decoration: none; cursor: pointer; white-space: nowrap; transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.btn--primary { background: var(--color-accent-2); color: var(--color-on-accent-2); box-shadow: var(--cast-stock); }
+.btn--quiet { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-rule-2); }
+.btn:hover { transform: translateY(-1px); box-shadow: var(--edge-stock), var(--cast-stock-lift); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--lg { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.linkbtn { background: none; border: 0; padding: var(--space-2xs) 0; color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; text-decoration: underline; text-decoration-color: var(--color-rule-2); text-underline-offset: 0.2em; cursor: pointer; }
+.linkbtn:hover { text-decoration-color: var(--color-accent-2); }
+.linkbtn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field legend, .label { font-weight: 500; font-size: var(--text-sm); color: var(--color-ink); }
+.help { font-size: var(--text-sm); color: var(--color-muted); min-height: 1lh; }
+.help--error { color: var(--color-error); }
+.input { min-height: 44px; padding: 0 var(--space-sm); border: 1px solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-cotton); color: var(--color-ink); }
+textarea.input { padding: var(--space-sm); min-height: 140px; line-height: 1.5; resize: vertical; }
+.input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-focus); }
+.input[aria-invalid="true"] { border-color: var(--color-error); }
+
+.desk { background-color: var(--color-desk); background-image: radial-gradient(90% 120% at 0% 30%, var(--color-cotton), transparent 62%); }
+.stock { background-color: var(--color-cotton); background-image: linear-gradient(100deg, var(--color-cotton), transparent 45%); color: var(--color-print); border-radius: var(--radius-stock); box-shadow: var(--edge-stock), var(--cast-stock); }
+.note { padding: var(--space-md); display: grid; gap: var(--space-sm); align-content: start; }
+.note p { font-size: var(--text-md); line-height: 1.5; }
+.note__by { font-weight: 600; font-size: var(--text-sm); }
+
+.pressed { display: inline-block; justify-self: start; align-self: start; width: max-content; font-size: var(--text-xl); font-weight: 600; color: var(--color-paid); border: 2px solid var(--color-paid); border-radius: var(--radius-input); padding: var(--space-2xs) var(--space-sm); transform: rotate(-4deg); filter: url(#ink); text-shadow: 0.5px 0.5px 0 oklch(var(--shade) / 0.18); }
+
+.status { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-xs); border-radius: var(--radius-pill); border: 1px solid var(--color-rule-2); font-size: var(--text-xs); font-weight: 500; color: var(--color-ink-2); white-space: nowrap; }
+
+.states { border-top: var(--rule-hair) solid var(--color-rule); margin-top: var(--space-2xl); padding-top: var(--space-xl); }
+.states > h2 { margin-bottom: var(--space-lg); }
+.states__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--space-lg); align-items: start; }
+.state > .btn, .state > a.btn { justify-self: start; }
+.state { border: 1px dashed var(--color-rule-2); border-radius: var(--radius-card); padding: var(--space-md); display: grid; gap: var(--space-sm); background: var(--color-paper); }
+.state__name { font-size: var(--text-sm); font-weight: 600; color: var(--color-muted); }
+.alert { border-radius: var(--radius-input); padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); display: grid; gap: var(--space-2xs); }
+.alert--error { background: var(--color-error-wash); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-error); }
+.alert--ok { background: var(--color-success-wash); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-success); }
+.alert--info { background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-accent-2); }
+.skel { display: block; height: 14px; border-radius: var(--radius-input); background: var(--color-paper-3); }
+
+
+main { padding-block: var(--space-xl) var(--space-3xl); display: grid; gap: var(--space-md); }
+.crumb a { color: var(--color-muted); font-size: var(--text-sm); }
+h1 { font-size: var(--text-3xl); max-width: 28ch; }
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-lg); align-items: stretch; }
+.plan { position: relative; padding: var(--space-lg); display: grid; gap: var(--space-sm); align-content: start; cursor: pointer; border: 2px solid transparent; }
+.plan input { position: absolute; top: var(--space-lg); right: var(--space-lg); width: 20px; height: 20px; accent-color: var(--color-accent-2); }
+.plan input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.picked { border-color: var(--color-accent-2); }
+.plan__name { font-weight: 600; font-size: var(--text-lg); }
+.price .fig { font-size: var(--text-3xl); font-family: var(--font-display); font-weight: 600; letter-spacing: -0.05em; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.plan ul { margin: 0; padding: var(--space-sm) 0 0; list-style: none; display: grid; gap: var(--space-xs); font-size: var(--text-sm); border-top: 1px solid var(--color-rule); }
+.pay { grid-column: 1 / -1; display: flex; align-items: center; gap: var(--space-lg); margin-top: var(--space-sm); }
+.states { margin-top: var(--space-xl); }
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.35" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></svg>
+<header class="topbar"><div class="container topbar__in">
+  <a class="wordmark" href="/cards">Ovacio</a>
+  <nav class="topnav" aria-label="Main">
+    <a href="/cards" aria-current="page">Cards</a>
+    <a href="/team">Team</a>
+    <a href="/billing">Billing</a>
+  </nav>
+  <div class="topbar__end">
+    <a class="btn btn--primary" href="/cards/new">Start a card</a>
+    <a class="linkbtn" href="/account">Dana Reyes</a>
+  </div>
+</div></header>
+<main class="container">
+  <p class="crumb"><a href="/cards/b31x">Daniel’s birthday card</a></p>
+  <h1>Daniel’s card has 10 notes. Ben’s is waiting.</h1>
+  <p class="lead muted">The free card holds 10 notes in text. Pick how you want to keep going; Ben’s note and every new one join the card right after.</p>
+
+  <form class="plans" action="/checkout" method="post" aria-label="Choose a plan">
+    <label class="plan stock picked">
+      <input type="radio" name="plan" value="card" checked>
+      <span class="plan__name">Full card</span>
+      <span class="price"><span class="fig">$7</span> <span class="muted small">once, for this card</span></span>
+      <ul><li>Unlimited notes</li><li>A photo on every note</li><li>Reminder to whoever hasn’t written</li><li>PDF for Daniel to keep</li><li>No Ovacio mark on the card</li></ul>
+    </label>
+    <label class="plan stock">
+      <input type="radio" name="plan" value="pack">
+      <span class="plan__name">Pack of 5 cards</span>
+      <span class="price"><span class="fig">$25</span> <span class="muted small">$5 a card, no expiry</span></span>
+      <ul><li>Everything in the full card</li><li>Uses 1 credit now, 4 left for the next ones</li></ul>
+    </label>
+    <label class="plan stock">
+      <input type="radio" name="plan" value="team">
+      <span class="plan__name">Team</span>
+      <span class="price"><span class="fig">$149</span> <span class="muted small">a year, up to 100 people</span></span>
+      <ul><li>Every card is a full card</li><li>Birthday and work-anniversary cards start on their own from your list</li><li>30-day trial, no credit card</li></ul>
+    </label>
+    <div class="pay">
+      <button class="btn btn--primary btn--lg" type="submit">Pay $7 and add Ben’s note</button>
+      <p class="small muted">Secure checkout by Stripe. Prices in USD; in Canada you see CAD.</p>
+    </div>
+  </form>
+
+  <section class="states" aria-labelledby="s-h">
+    <h2 id="s-h">Other states of this screen</h2>
+    <div class="states__grid">
+      <div class="state">
+        <p class="state__name">With pack credits</p>
+        <p class="small">You have <strong>3 pack credits</strong>. Use one here and nothing is charged.</p>
+        <button class="btn btn--primary" type="button">Use 1 credit</button>
+      </div>
+      <div class="state">
+        <p class="state__name">Payment failed</p>
+        <div class="alert alert--error"><strong>Your card was declined.</strong><span>Nothing was charged and Daniel’s card is still collecting. Try another card.</span></div>
+        <button class="btn btn--quiet" type="button">Back to checkout</button>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

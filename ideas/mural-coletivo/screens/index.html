@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x2420">
+<title>Ovacio | Group cards for teams</title>
+<meta name="description" content="Collect notes from the whole team and deliver them together, on the day you choose.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: Stage, hero copy left and the card on the desk right · genre: playful · theme: brand (Coral, from brand.md)
+ * paper: #f8f4f1 · accent: #bb3d31 · display: Hanken Grotesk · body: Hanken Grotesk
+ * nav: edge-aligned, wordmark, three links and one action · signature: Maya's farewell letter on the desk with notes tucked around it and Delivered pressed in coral · states: static page
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: P, four sections on a thin prompt; kept it short and let the price board carry the offer */
+
+h1, h2, h3 { font-weight: var(--display-weight); }
+.fig { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+
+.topbar { background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.topbar__in { display: flex; align-items: center; gap: var(--space-lg); min-height: 64px; }
+.wordmark { font-weight: 600; font-size: var(--text-lg); letter-spacing: -0.03em; text-decoration: none; color: var(--color-ink); }
+.topnav { display: flex; gap: var(--space-md); align-items: center; }
+.topnav a { text-decoration: none; color: var(--color-muted); font-weight: 500; font-size: var(--text-sm); padding: var(--space-xs) var(--space-2xs); border-radius: var(--radius-input); }
+.topnav a[aria-current="page"] { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent-2); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.topnav a:hover { color: var(--color-ink); }
+.topbar__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-stock); font-weight: 500; font-size: var(--text-sm); text-decoration: none; cursor: pointer; white-space: nowrap; transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.btn--primary { background: var(--color-accent-2); color: var(--color-on-accent-2); box-shadow: var(--cast-stock); }
+.btn--quiet { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-rule-2); }
+.btn:hover { transform: translateY(-1px); box-shadow: var(--edge-stock), var(--cast-stock-lift); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--lg { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.linkbtn { background: none; border: 0; padding: var(--space-2xs) 0; color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; text-decoration: underline; text-decoration-color: var(--color-rule-2); text-underline-offset: 0.2em; cursor: pointer; }
+.linkbtn:hover { text-decoration-color: var(--color-accent-2); }
+.linkbtn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field legend, .label { font-weight: 500; font-size: var(--text-sm); color: var(--color-ink); }
+.help { font-size: var(--text-sm); color: var(--color-muted); min-height: 1lh; }
+.help--error { color: var(--color-error); }
+.input { min-height: 44px; padding: 0 var(--space-sm); border: 1px solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-cotton); color: var(--color-ink); }
+textarea.input { padding: var(--space-sm); min-height: 140px; line-height: 1.5; resize: vertical; }
+.input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-focus); }
+.input[aria-invalid="true"] { border-color: var(--color-error); }
+
+.desk { background-color: var(--color-desk); background-image: radial-gradient(90% 120% at 0% 30%, var(--color-cotton), transparent 62%); }
+.stock { background-color: var(--color-cotton); background-image: linear-gradient(100deg, var(--color-cotton), transparent 45%); color: var(--color-print); border-radius: var(--radius-stock); box-shadow: var(--edge-stock), var(--cast-stock); }
+.note { padding: var(--space-md); display: grid; gap: var(--space-sm); align-content: start; }
+.note p { font-size: var(--text-md); line-height: 1.5; }
+.note__by { font-weight: 600; font-size: var(--text-sm); }
+
+.pressed { display: inline-block; justify-self: start; align-self: start; width: max-content; font-size: var(--text-xl); font-weight: 600; color: var(--color-paid); border: 2px solid var(--color-paid); border-radius: var(--radius-input); padding: var(--space-2xs) var(--space-sm); transform: rotate(-4deg); filter: url(#ink); text-shadow: 0.5px 0.5px 0 oklch(var(--shade) / 0.18); }
+
+.status { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-xs); border-radius: var(--radius-pill); border: 1px solid var(--color-rule-2); font-size: var(--text-xs); font-weight: 500; color: var(--color-ink-2); white-space: nowrap; }
+
+.states { border-top: var(--rule-hair) solid var(--color-rule); margin-top: var(--space-2xl); padding-top: var(--space-xl); }
+.states > h2 { margin-bottom: var(--space-lg); }
+.states__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--space-lg); align-items: start; }
+.state > .btn, .state > a.btn { justify-self: start; }
+.state { border: 1px dashed var(--color-rule-2); border-radius: var(--radius-card); padding: var(--space-md); display: grid; gap: var(--space-sm); background: var(--color-paper); }
+.state__name { font-size: var(--text-sm); font-weight: 600; color: var(--color-muted); }
+.alert { border-radius: var(--radius-input); padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); display: grid; gap: var(--space-2xs); }
+.alert--error { background: var(--color-error-wash); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-error); }
+.alert--ok { background: var(--color-success-wash); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-success); }
+.alert--info { background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-accent-2); }
+.skel { display: block; height: 14px; border-radius: var(--radius-input); background: var(--color-paper-3); }
+
+
+.nav { position: relative; z-index: var(--z-raised); }
+.nav__in { display: flex; align-items: center; gap: var(--space-xl); min-height: 72px; }
+.nav .topnav { margin-left: auto; }
+.hero { padding-block: var(--space-2xl) var(--space-3xl); }
+.hero__in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: center; }
+.hero__copy { display: grid; gap: var(--space-lg); }
+h1 { font-size: clamp(2.6rem, 4.4vw, 4.2rem); line-height: 1.02; max-width: 12ch; }
+.lead { font-size: var(--text-lg); color: var(--color-ink-2); }
+.cta { display: flex; align-items: center; gap: var(--space-lg); }
+.scene { position: relative; height: 500px; }
+.scene p { font-size: var(--text-sm); line-height: 1.45; }
+.n { position: absolute; width: 250px; padding: var(--space-md); display: grid; gap: var(--space-xs); }
+.n1 { top: 0; left: 4%; transform: rotate(-4deg); }
+.n2 { top: 20px; right: 2%; transform: rotate(3deg); }
+.n3 { bottom: 10px; right: 8%; transform: rotate(-2deg); width: 210px; }
+.letter { position: absolute; top: 150px; left: 18%; width: 380px; padding: var(--space-xl) var(--space-lg); display: grid; gap: var(--space-sm); box-shadow: var(--edge-stock), var(--cast-stock-lift); z-index: 2; }
+.lt { font-size: var(--text-2xl) !important; font-weight: 600; letter-spacing: -0.03em; line-height: 1.1 !important; }
+.sides { padding-block: var(--space-3xl); display: grid; gap: var(--space-xl); }
+h2 { font-size: var(--text-3xl); }
+.sides__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl); }
+.side { display: grid; gap: var(--space-md); align-content: start; }
+.side h3 { font-size: var(--text-xl); }
+.panel { padding: var(--space-lg); display: grid; gap: var(--space-sm); }
+.bigfig { font-size: var(--text-3xl); color: var(--color-ink); }
+.meter { height: 6px; border-radius: var(--radius-pill); background: var(--color-paper-3); overflow: hidden; }
+.meter span { display: block; height: 100%; background: var(--color-accent-2); }
+.board { background: var(--color-board); color: var(--color-board-type); padding-block: var(--space-2xl); }
+.board .container { display: grid; gap: var(--space-xl); }
+.prices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-xl); border-top: 1px solid oklch(var(--lit) / 0.18); padding-top: var(--space-lg); }
+.pr { display: grid; gap: var(--space-xs); align-content: start; }
+.pr__n { font-weight: 500; }
+.pr__p { font-family: var(--font-display); font-size: 4rem; font-weight: 600; letter-spacing: -0.05em; line-height: 0.9; }
+.unit { font-size: var(--text-lg); letter-spacing: 0; font-weight: 500; }
+.soft { color: var(--color-board-type); opacity: 0.78; }
+.on-board { color: var(--color-board-type); text-decoration-color: var(--color-accent); }
+.faq { padding-block: var(--space-3xl); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: var(--space-2xl); }
+dl { margin: 0; display: grid; gap: var(--space-lg); }
+dt { font-weight: 600; font-size: var(--text-lg); }
+dd { margin: var(--space-2xs) 0 0; color: var(--color-ink-2); max-width: 60ch; }
+.foot { border-top: 1px solid var(--color-rule); }
+.foot__in { display: flex; justify-content: space-between; align-items: center; min-height: 96px; }
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.35" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></svg>
+<header class="nav"><div class="container nav__in">
+  <a class="wordmark" href="/">Ovacio</a>
+  <nav class="topnav" aria-label="Main"><a href="#pricing">Pricing</a><a href="#questions">Questions</a><a href="/sign-in">Sign in</a></nav>
+  <a class="btn btn--primary nav__cta" href="/cards/new">Start a card</a>
+</div></header>
+<main>
+  <section class="hero desk" aria-labelledby="h">
+    <div class="container hero__in">
+      <div class="hero__copy">
+        <h1 id="h">Everyone’s note, delivered at once.</h1>
+        <p class="lead">Each colleague signs their own link. It arrives on your day.</p>
+        <div class="cta"><a class="btn btn--primary btn--lg" href="/cards/new">Start a card</a><a class="linkbtn" href="/r/sample">See a delivered card</a></div>
+        <p class="small muted">Free up to 10 notes. No account for the people who write.</p>
+      </div>
+      <div class="scene" aria-label="A farewell card for Maya with notes from the team, delivered Friday at 9">
+        <div class="stock n n1"><p>You hired me, trained me and then let me take credit for the Halvorsen launch. I owe you about forty coffees.</p><span class="note__by">Marcus</span></div>
+        <div class="stock n n2"><p>Thank you for the Friday playlists and for knowing when a meeting should have been an email.</p><span class="note__by">Jen</span></div>
+        <div class="stock letter"><p class="small muted">Farewell card</p><p class="lt">Maya, 27 people wrote to you.</p><span class="pressed">Delivered Fri 9:00 AM</span></div>
+        <div class="stock n n3"><p>Whoever gets you next is lucky.</p><span class="note__by">Tomás</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sides container" aria-labelledby="s-h">
+    <h2 id="s-h">One card, two sides</h2>
+    <div class="sides__grid">
+      <div class="side">
+        <h3>You see who still has to write</h3>
+        <div class="stock panel">
+          <p><span class="fig bigfig">18</span> <span class="muted">of 24 invited have written</span></p>
+          <div class="meter" role="img" aria-label="18 of 24"><span style="width:75%"></span></div>
+          <p class="small">The other 6 get one reminder on Thursday at 9:00 AM. You can hide any note before it goes out.</p>
+        </div>
+      </div>
+      <div class="side">
+        <h3>Maya sees nothing until Friday</h3>
+        <div class="stock panel">
+          <p class="small muted">Friday, Dec 18 at 9:00 AM</p>
+          <p>One email, one envelope, every note together. She keeps the page and downloads a PDF.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="board" aria-labelledby="p-h">
+    <div class="container">
+      <h2 id="p-h">Pay per card, or once a year for the team</h2>
+      <div class="prices">
+        <div class="pr"><p class="pr__n">Free</p><p class="pr__p fig">$0</p><p class="small">One card, up to 10 text notes.</p></div>
+        <div class="pr"><p class="pr__n">Full card</p><p class="pr__p fig">$7</p><p class="small">Unlimited notes, photos, reminder, PDF.</p></div>
+        <div class="pr"><p class="pr__n">Pack of 5</p><p class="pr__p fig">$25</p><p class="small">Five full cards, no expiry.</p></div>
+        <div class="pr"><p class="pr__n">Team</p><p class="pr__p fig">$149<span class="unit">/year</span></p><p class="small">Up to 100 people. Birthday and anniversary cards start on their own.</p><a class="linkbtn on-board" href="/team/waitlist">Join the Team waitlist</a></div>
+      </div>
+      <p class="small soft">In Canada: $9.99, $34.99 and $209 CAD.</p>
+    </div>
+  </section>
+
+  <section id="questions" class="container faq" aria-labelledby="q-h">
+    <h2 id="q-h">Questions organizers ask</h2>
+    <dl>
+      <div><dt>Do people need an account to write?</dt><dd>No. They open the link, write, sign and send. Only you sign in.</dd></div>
+      <div><dt>Can Maya see the card before it’s delivered?</dt><dd>No. The signing link never shows her the card, and hers arrives by email at the hour you set.</dd></div>
+      <div><dt>What about a sympathy card?</dt><dd>Pick Sympathy as the occasion. The card drops the party tone and suggests gentler words.</dd></div>
+      <div><dt>What does the Team plan keep about people?</dt><dd>Name, work email, birthday without the year and start date. Remove someone and it’s gone within 30 days.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="foot"><div class="container foot__in"><a class="wordmark" href="/">Ovacio</a><nav class="topnav" aria-label="Footer"><a href="#pricing">Pricing</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav></div></footer>
+</body>
+</html>

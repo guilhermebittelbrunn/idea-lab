@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1700">
+<title>Team | Ovacio</title>
+<meta name="description" content="Birthday and work-anniversary cards that start on their own from your team list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: playful · theme: brand (Coral, from brand.md)
+ * paper: #f8f4f1 · accent: #bb3d31 · display: Hanken Grotesk · body: Hanken Grotesk
+ * nav: top bar, wordmark and three links · signature: the coming-up timeline, each date tied to the card it starts · states: empty, import preview, file error
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, rosters look alike; the timeline of upcoming cards and the plain data note are what People Ops buys */
+
+h1, h2, h3 { font-weight: var(--display-weight); }
+.fig { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+
+.topbar { background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.topbar__in { display: flex; align-items: center; gap: var(--space-lg); min-height: 64px; }
+.wordmark { font-weight: 600; font-size: var(--text-lg); letter-spacing: -0.03em; text-decoration: none; color: var(--color-ink); }
+.topnav { display: flex; gap: var(--space-md); align-items: center; }
+.topnav a { text-decoration: none; color: var(--color-muted); font-weight: 500; font-size: var(--text-sm); padding: var(--space-xs) var(--space-2xs); border-radius: var(--radius-input); }
+.topnav a[aria-current="page"] { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent-2); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.topnav a:hover { color: var(--color-ink); }
+.topbar__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-stock); font-weight: 500; font-size: var(--text-sm); text-decoration: none; cursor: pointer; white-space: nowrap; transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.btn--primary { background: var(--color-accent-2); color: var(--color-on-accent-2); box-shadow: var(--cast-stock); }
+.btn--quiet { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-rule-2); }
+.btn:hover { transform: translateY(-1px); box-shadow: var(--edge-stock), var(--cast-stock-lift); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--lg { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.linkbtn { background: none; border: 0; padding: var(--space-2xs) 0; color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; text-decoration: underline; text-decoration-color: var(--color-rule-2); text-underline-offset: 0.2em; cursor: pointer; }
+.linkbtn:hover { text-decoration-color: var(--color-accent-2); }
+.linkbtn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field legend, .label { font-weight: 500; font-size: var(--text-sm); color: var(--color-ink); }
+.help { font-size: var(--text-sm); color: var(--color-muted); min-height: 1lh; }
+.help--error { color: var(--color-error); }
+.input { min-height: 44px; padding: 0 var(--space-sm); border: 1px solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-cotton); color: var(--color-ink); }
+textarea.input { padding: var(--space-sm); min-height: 140px; line-height: 1.5; resize: vertical; }
+.input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-focus); }
+.input[aria-invalid="true"] { border-color: var(--color-error); }
+
+.desk { background-color: var(--color-desk); background-image: radial-gradient(90% 120% at 0% 30%, var(--color-cotton), transparent 62%); }
+.stock { background-color: var(--color-cotton); background-image: linear-gradient(100deg, var(--color-cotton), transparent 45%); color: var(--color-print); border-radius: var(--radius-stock); box-shadow: var(--edge-stock), var(--cast-stock); }
+.note { padding: var(--space-md); display: grid; gap: var(--space-sm); align-content: start; }
+.note p { font-size: var(--text-md); line-height: 1.5; }
+.note__by { font-weight: 600; font-size: var(--text-sm); }
+
+.pressed { display: inline-block; justify-self: start; align-self: start; width: max-content; font-size: var(--text-xl); font-weight: 600; color: var(--color-paid); border: 2px solid var(--color-paid); border-radius: var(--radius-input); padding: var(--space-2xs) var(--space-sm); transform: rotate(-4deg); filter: url(#ink); text-shadow: 0.5px 0.5px 0 oklch(var(--shade) / 0.18); }
+
+.status { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-xs); border-radius: var(--radius-pill); border: 1px solid var(--color-rule-2); font-size: var(--text-xs); font-weight: 500; color: var(--color-ink-2); white-space: nowrap; }
+
+.states { border-top: var(--rule-hair) solid var(--color-rule); margin-top: var(--space-2xl); padding-top: var(--space-xl); }
+.states > h2 { margin-bottom: var(--space-lg); }
+.states__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--space-lg); align-items: start; }
+.state > .btn, .state > a.btn { justify-self: start; }
+.state { border: 1px dashed var(--color-rule-2); border-radius: var(--radius-card); padding: var(--space-md); display: grid; gap: var(--space-sm); background: var(--color-paper); }
+.state__name { font-size: var(--text-sm); font-weight: 600; color: var(--color-muted); }
+.alert { border-radius: var(--radius-input); padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); display: grid; gap: var(--space-2xs); }
+.alert--error { background: var(--color-error-wash); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-error); }
+.alert--ok { background: var(--color-success-wash); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-success); }
+.alert--info { background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-accent-2); }
+.skel { display: block; height: 14px; border-radius: var(--radius-input); background: var(--color-paper-3); }
+
+
+main { padding-block: var(--space-xl) var(--space-3xl); display: grid; gap: var(--space-xl); }
+.head { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-lg); }
+h1 { font-size: var(--text-3xl); margin-bottom: var(--space-xs); }
+.trial { display: flex; align-items: center; gap: var(--space-md); }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: var(--space-xl); align-items: start; }
+.cols h2 { margin-bottom: var(--space-md); }
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-sm); }
+.tl { display: grid; grid-template-columns: 72px minmax(0, 1.2fr) minmax(0, 1fr) 110px; gap: var(--space-md); align-items: center; padding: var(--space-md) var(--space-lg); }
+.date { font-size: var(--text-lg); color: var(--color-ink); }
+.who { display: grid; gap: var(--space-3xs); }
+.side { background: var(--color-paper-2); border-radius: var(--radius-card); padding: var(--space-lg); display: grid; gap: var(--space-sm); }
+.drop { display: grid; place-items: center; min-height: 96px; border: 1.5px dashed var(--color-rule-2); border-radius: var(--radius-card); font-size: var(--text-sm); font-weight: 500; cursor: pointer; background: var(--color-cotton); text-align: center; padding: var(--space-md); }
+.drop:focus-within { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.privacy { border-top: 1px solid var(--color-rule-2); padding-top: var(--space-sm); display: grid; gap: var(--space-2xs); }
+.people { display: grid; gap: var(--space-md); }
+.ph { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); }
+.search { width: 320px; }
+.tablewrap { background: var(--color-cotton); border-radius: var(--radius-card); box-shadow: var(--edge-stock), var(--cast-stock); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule-2); }
+td { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule); height: 52px; }
+tr:last-child td { border-bottom: 0; }
+.strong { font-weight: 600; }
+.r { text-align: right; }
+.issues { margin: 0; padding-left: var(--space-md); display: grid; gap: var(--space-2xs); }
+.states { margin-top: 0; }
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.35" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></svg>
+<header class="topbar"><div class="container topbar__in">
+  <a class="wordmark" href="/cards">Ovacio</a>
+  <nav class="topnav" aria-label="Main">
+    <a href="/cards">Cards</a>
+    <a href="/team" aria-current="page">Team</a>
+    <a href="/billing">Billing</a>
+  </nav>
+  <div class="topbar__end">
+    <a class="btn btn--primary" href="/cards/new">Start a card</a>
+    <a class="linkbtn" href="/account">Dana Reyes</a>
+  </div>
+</div></header>
+<main class="container">
+  <div class="head">
+    <div>
+      <h1>Team</h1>
+      <p class="muted">84 people on the list. Birthday and work-anniversary cards start 7 days before and go out at 9:00 AM Central.</p>
+    </div>
+    <div class="trial"><p class="small"><strong>Trial, 29 days left.</strong> Ends Jan 9. No card on file.</p><a class="btn btn--primary" href="/billing">Keep Team for $149 a year</a></div>
+  </div>
+
+  <div class="cols">
+    <section aria-labelledby="up-h">
+      <h2 id="up-h">Coming up in the next 30 days</h2>
+      <ol class="timeline">
+        <li class="stock tl"><span class="date fig">Dec 14</span><span class="who"><strong>Luis Ortega</strong><span class="muted small">Birthday</span></span><span class="small">Card started Dec 7, 9 notes</span><a class="linkbtn" href="/cards/c1">Open card</a></li>
+        <li class="stock tl"><span class="date fig">Dec 19</span><span class="who"><strong>Grace Moreau</strong><span class="muted small">Work anniversary, 2 years</span></span><span class="small">Card started Dec 12, 3 notes</span><a class="linkbtn" href="/cards/c2">Open card</a></li>
+        <li class="stock tl"><span class="date fig">Jan 4</span><span class="who"><strong>Hannah Cole</strong><span class="muted small">Work anniversary, 3 years</span></span><span class="small">Card starts Dec 28</span><span class="small muted">Not started</span></li>
+        <li class="stock tl"><span class="date fig">Jan 6</span><span class="who"><strong>Ravi Osei</strong><span class="muted small">Birthday</span></span><span class="small">Card starts Dec 30</span><span class="small muted">Not started</span></li>
+      </ol>
+    </section>
+    <aside class="side">
+      <h2>Update the list</h2>
+      <p class="small">CSV with four columns: name, email, birthday (month and day), start date.</p>
+      <label class="drop" for="csv"><span>Drop a CSV here or choose a file</span><input id="csv" type="file" accept=".csv,text/csv" class="visually-hidden"></label>
+      <a class="linkbtn" href="/team/template.csv">Download the template</a>
+      <div class="privacy">
+        <h3>What Ovacio keeps</h3>
+        <p class="small">Name, work email, birthday without the year and start date. Nothing else. Remove someone and their data is deleted within 30 days; the same goes for the whole list if Team ends.</p>
+      </div>
+    </aside>
+  </div>
+
+  <section aria-labelledby="p-h" class="people">
+    <div class="ph"><h2 id="p-h">People</h2><input class="input search" type="search" aria-label="Search people" placeholder="Search by name or email"></div>
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Birthday</th><th scope="col">Started</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+      <tbody>
+        <tr><td class="strong">Luis Ortega</td><td class="fig">l.ortega@northwind.studio</td><td class="fig">Dec 14</td><td class="fig">Mar 2, 2022</td><td class="r"><button class="linkbtn" type="button">Remove</button></td></tr>
+        <tr><td class="strong">Grace Moreau</td><td class="fig">g.moreau@northwind.studio</td><td class="fig">Aug 3</td><td class="fig">Dec 19, 2024</td><td class="r"><button class="linkbtn" type="button">Remove</button></td></tr>
+        <tr><td class="strong">Hannah Cole</td><td class="fig">h.cole@northwind.studio</td><td class="fig">May 21</td><td class="fig">Jan 4, 2024</td><td class="r"><button class="linkbtn" type="button">Remove</button></td></tr>
+        <tr><td class="strong">Ravi Osei</td><td class="fig">r.osei@northwind.studio</td><td class="fig">Jan 6</td><td class="fig">Jun 10, 2025</td><td class="r"><button class="linkbtn" type="button">Remove</button></td></tr>
+        <tr><td class="strong">Lena Chen</td><td class="fig">l.chen@northwind.studio</td><td class="fig">Sep 28</td><td class="fig">Feb 14, 2023</td><td class="r"><button class="linkbtn" type="button">Remove</button></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="small muted">Showing 5 of 84. <a href="?page=2">Next page</a></p>
+  </section>
+
+  <section class="states" aria-labelledby="s-h">
+    <h2 id="s-h">Other states of this screen</h2>
+    <div class="states__grid">
+      <div class="state">
+        <p class="state__name">Empty</p>
+        <h3>No one on the list yet</h3>
+        <p class="small">Upload a CSV with name, email, birthday and start date. Cards start on their own from then on.</p>
+        <a class="btn btn--primary" href="#csv">Upload the list</a>
+      </div>
+      <div class="state">
+        <p class="state__name">Import preview</p>
+        <p class="small"><strong>82 people ready.</strong> 2 rows need a look:</p>
+        <ul class="small issues"><li>Row 17: birthday 1990-04-02. We keep only Apr 2.</li><li>Row 40: no email for Tom Baxter. Skipped.</li></ul>
+        <button class="btn btn--primary" type="button">Import 82 people</button>
+      </div>
+      <div class="state">
+        <p class="state__name">File error</p>
+        <div class="alert alert--error"><strong>We couldn’t read this file.</strong><span>Column “email” is missing. Use the template or rename the column, then upload again.</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1620">
+<title>Maya’s farewell card | Ovacio</title>
+<meta name="description" content="Organizer view of a group card: share link, notes, moderation and who still has to write.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: playful · theme: brand (Coral, from brand.md)
+ * paper: #f8f4f1 · accent: #bb3d31 · display: Hanken Grotesk · body: Hanken Grotesk
+ * nav: top bar, wordmark and three links · signature: the desk of notes as cotton index cards · states: no notes, free limit, delivered, error
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, a notes grid could be any wall app; made the notes stationery on a desk with the hidden one shown as a dashed card */
+
+h1, h2, h3 { font-weight: var(--display-weight); }
+.fig { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+
+.topbar { background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.topbar__in { display: flex; align-items: center; gap: var(--space-lg); min-height: 64px; }
+.wordmark { font-weight: 600; font-size: var(--text-lg); letter-spacing: -0.03em; text-decoration: none; color: var(--color-ink); }
+.topnav { display: flex; gap: var(--space-md); align-items: center; }
+.topnav a { text-decoration: none; color: var(--color-muted); font-weight: 500; font-size: var(--text-sm); padding: var(--space-xs) var(--space-2xs); border-radius: var(--radius-input); }
+.topnav a[aria-current="page"] { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent-2); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.topnav a:hover { color: var(--color-ink); }
+.topbar__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-stock); font-weight: 500; font-size: var(--text-sm); text-decoration: none; cursor: pointer; white-space: nowrap; transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.btn--primary { background: var(--color-accent-2); color: var(--color-on-accent-2); box-shadow: var(--cast-stock); }
+.btn--quiet { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-rule-2); }
+.btn:hover { transform: translateY(-1px); box-shadow: var(--edge-stock), var(--cast-stock-lift); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--lg { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.linkbtn { background: none; border: 0; padding: var(--space-2xs) 0; color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; text-decoration: underline; text-decoration-color: var(--color-rule-2); text-underline-offset: 0.2em; cursor: pointer; }
+.linkbtn:hover { text-decoration-color: var(--color-accent-2); }
+.linkbtn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field legend, .label { font-weight: 500; font-size: var(--text-sm); color: var(--color-ink); }
+.help { font-size: var(--text-sm); color: var(--color-muted); min-height: 1lh; }
+.help--error { color: var(--color-error); }
+.input { min-height: 44px; padding: 0 var(--space-sm); border: 1px solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-cotton); color: var(--color-ink); }
+textarea.input { padding: var(--space-sm); min-height: 140px; line-height: 1.5; resize: vertical; }
+.input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-focus); }
+.input[aria-invalid="true"] { border-color: var(--color-error); }
+
+.desk { background-color: var(--color-desk); background-image: radial-gradient(90% 120% at 0% 30%, var(--color-cotton), transparent 62%); }
+.stock { background-color: var(--color-cotton); background-image: linear-gradient(100deg, var(--color-cotton), transparent 45%); color: var(--color-print); border-radius: var(--radius-stock); box-shadow: var(--edge-stock), var(--cast-stock); }
+.note { padding: var(--space-md); display: grid; gap: var(--space-sm); align-content: start; }
+.note p { font-size: var(--text-md); line-height: 1.5; }
+.note__by { font-weight: 600; font-size: var(--text-sm); }
+
+.pressed { display: inline-block; justify-self: start; align-self: start; width: max-content; font-size: var(--text-xl); font-weight: 600; color: var(--color-paid); border: 2px solid var(--color-paid); border-radius: var(--radius-input); padding: var(--space-2xs) var(--space-sm); transform: rotate(-4deg); filter: url(#ink); text-shadow: 0.5px 0.5px 0 oklch(var(--shade) / 0.18); }
+
+.status { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-xs); border-radius: var(--radius-pill); border: 1px solid var(--color-rule-2); font-size: var(--text-xs); font-weight: 500; color: var(--color-ink-2); white-space: nowrap; }
+
+.states { border-top: var(--rule-hair) solid var(--color-rule); margin-top: var(--space-2xl); padding-top: var(--space-xl); }
+.states > h2 { margin-bottom: var(--space-lg); }
+.states__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--space-lg); align-items: start; }
+.state > .btn, .state > a.btn { justify-self: start; }
+.state { border: 1px dashed var(--color-rule-2); border-radius: var(--radius-card); padding: var(--space-md); display: grid; gap: var(--space-sm); background: var(--color-paper); }
+.state__name { font-size: var(--text-sm); font-weight: 600; color: var(--color-muted); }
+.alert { border-radius: var(--radius-input); padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); display: grid; gap: var(--space-2xs); }
+.alert--error { background: var(--color-error-wash); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-error); }
+.alert--ok { background: var(--color-success-wash); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-success); }
+.alert--info { background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 3px 0 0 var(--color-accent-2); }
+.skel { display: block; height: 14px; border-radius: var(--radius-input); background: var(--color-paper-3); }
+
+
+main { padding-block: var(--space-xl) var(--space-3xl); }
+.head { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.head__main { display: grid; gap: var(--space-xs); }
+.head__actions { display: flex; gap: var(--space-sm); align-items: center; }
+.crumb a { color: var(--color-muted); font-size: var(--text-sm); }
+h1 { font-size: var(--text-3xl); max-width: none; }
+.when { color: var(--color-ink-2); }
+.share { display: flex; align-items: flex-end; gap: var(--space-lg); padding: var(--space-md) var(--space-lg); margin-bottom: var(--space-xl); }
+.share__field { flex: 1; }
+.share .input { width: 100%; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--space-xl); align-items: start; }
+.board-desk { border-radius: var(--radius-card); padding: var(--space-lg); }
+.desk__head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); margin-bottom: var(--space-lg); }
+.notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); align-items: start; }
+.note__foot { display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm); border-top: 1px solid var(--color-rule); padding-top: var(--space-xs); }
+.note--tilt { transform: rotate(0.6deg); }
+.note--hidden { opacity: 0.62; box-shadow: none; background: var(--color-paper-2); border: 1px dashed var(--color-rule-2); }
+.hidden-tag { font-size: var(--text-sm); font-weight: 600; color: var(--color-ink-2); }
+.more { margin-top: var(--space-lg); }
+.side { display: grid; gap: var(--space-sm); padding: var(--space-lg); background: var(--color-paper-2); border-radius: var(--radius-card); }
+.count { display: flex; align-items: baseline; gap: var(--space-xs); }
+.big { font-size: var(--text-3xl); color: var(--color-ink); }
+.meter { height: 6px; border-radius: var(--radius-pill); background: var(--color-paper-3); overflow: hidden; }
+.meter span { display: block; height: 100%; background: var(--color-accent-2); }
+.pending { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2xs); font-size: var(--text-sm); color: var(--color-ink-2); }
+.side hr { border: 0; border-top: 1px solid var(--color-rule-2); width: 100%; margin: var(--space-xs) 0; }
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.35" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></svg>
+<header class="topbar"><div class="container topbar__in">
+  <a class="wordmark" href="/cards">Ovacio</a>
+  <nav class="topnav" aria-label="Main">
+    <a href="/cards" aria-current="page">Cards</a>
+    <a href="/team">Team</a>
+    <a href="/billing">Billing</a>
+  </nav>
+  <div class="topbar__end">
+    <a class="btn btn--primary" href="/cards/new">Start a card</a>
+    <a class="linkbtn" href="/account">Dana Reyes</a>
+  </div>
+</div></header>
+<main class="container">
+  <div class="head">
+    <div class="head__main">
+      <p class="crumb"><a href="/cards">Cards</a></p>
+      <h1>Maya’s farewell card</h1>
+      <p class="when">Goes to Maya on <strong>Friday, Dec 18 at 9:00 AM</strong> Central Time, in 7 days.</p>
+    </div>
+    <div class="head__actions">
+      <a class="btn btn--quiet" href="/r/preview">Preview as Maya</a>
+      <a class="btn btn--quiet" href="/cards/9f2k/edit">Change delivery</a>
+    </div>
+  </div>
+
+  <section class="share stock" aria-labelledby="share-h">
+    <h2 id="share-h" class="visually-hidden">Share the link</h2>
+    <div class="field share__field">
+      <label for="link">Link for the team to sign</label>
+      <input class="input fig" id="link" readonly value="getovacio.com/c/maya-farewell-k7q2">
+      <p class="help">Paste it in #design-team. Maya never sees this link.</p>
+    </div>
+    <button class="btn btn--primary btn--lg" type="button">Copy link</button>
+  </section>
+
+  <div class="layout">
+    <section class="desk board-desk" aria-labelledby="notes-h">
+      <div class="desk__head">
+        <h2 id="notes-h">18 notes so far</h2>
+        <p class="muted small">Newest first. Hidden notes stay out of the card and the PDF.</p>
+      </div>
+      <div class="notes">
+    <article class="stock note">
+      <p>Six years and you still answered every one of my “quick questions” like it was the first. The Denver office won’t sound the same. Come back and visit the plants you adopted.</p>
+      <div class="note__foot"><span class="note__by">Priya N.</span><button class="linkbtn" type="button">Hide from Maya</button></div>
+    </article>
+    <article class="stock note">
+      <p>You hired me, trained me and then let me take credit for the Halvorsen launch. I owe you about forty coffees.</p>
+      <div class="note__foot"><span class="note__by">Marcus Bell</span><button class="linkbtn" type="button">Hide from Maya</button></div>
+    </article>
+    <article class="stock note">
+      <p>Thank you for the Friday playlists, the honest feedback and for knowing when a meeting should have been an email.</p>
+      <div class="note__foot"><span class="note__by">Jen Alvarez</span><button class="linkbtn" type="button">Hide from Maya</button></div>
+    </article>
+    <article class="stock note">
+      <p>Whoever gets you next is lucky. Go build the thing you kept sketching on the whiteboard.</p>
+      <div class="note__foot"><span class="note__by">Tomás Rivera</span><button class="linkbtn" type="button">Hide from Maya</button></div>
+    </article>
+    <article class="stock note note--tilt">
+      <p>You made onboarding feel like joining a family instead of a payroll. I’ll miss our walks to the taco truck.</p>
+      <div class="note__foot"><span class="note__by">Aisha Karimi</span><button class="linkbtn" type="button">Hide from Maya</button></div>
+    </article>
+    <article class="stock note">
+      <p>Congrats on the new role. Slack won’t be the same without your “on it” reactions.</p>
+      <div class="note__foot"><span class="note__by">Ben Whitaker</span><button class="linkbtn" type="button">Hide from Maya</button></div>
+    </article>
+        <article class="stock note note--hidden">
+          <p>Honestly can’t believe they let you go to a competitor lol</p>
+          <div class="note__foot"><span class="note__by">Kyle D.</span><button class="linkbtn" type="button">Show again</button></div>
+          <p class="hidden-tag">Hidden from Maya</p>
+        </article>
+      </div>
+      <p class="more"><a class="linkbtn" href="?page=2">Show 11 earlier notes</a></p>
+    </section>
+
+    <aside class="side" aria-labelledby="who-h">
+      <h2 id="who-h">Who has written</h2>
+      <p class="count"><span class="fig big">18</span> <span class="muted">of 24 invited</span></p>
+      <div class="meter" role="img" aria-label="18 of 24 invited have written"><span style="width:75%"></span></div>
+      <p class="small">Reminder goes to the 6 below on <strong>Thursday, Dec 17 at 9:00 AM</strong>.</p>
+      <ul class="pending">
+        <li class="fig">l.chen@northwind.studio</li>
+        <li class="fig">r.osei@northwind.studio</li>
+        <li class="fig">g.moreau@northwind.studio</li>
+        <li class="fig">h.cole@northwind.studio</li>
+        <li class="fig">s.patel@northwind.studio</li>
+        <li class="fig">d.okafor@northwind.studio</li>
+      </ul>
+      <a class="linkbtn" href="/cards/9f2k/invitees">Edit the email list</a>
+      <hr>
+      <p class="small"><strong>Full card</strong>, paid Dec 10. Photos, PDF and the reminder are on.</p>
+    </aside>
+  </div>
+
+  <section class="states" aria-labelledby="states-h">
+    <h2 id="states-h">Other states of this screen</h2>
+    <div class="states__grid">
+      <div class="state">
+        <p class="state__name">No notes yet</p>
+        <h3>Nobody has signed yet</h3>
+        <p class="small">Paste the link where the team talks, then add their emails so the reminder reaches whoever forgets.</p>
+        <button class="btn btn--primary" type="button">Copy link</button>
+      </div>
+      <div class="state">
+        <p class="state__name">Free limit reached</p>
+        <div class="alert alert--info"><strong>10 of 10 free notes.</strong> <span>Ben’s note is waiting and shows once this becomes a full card.</span></div>
+        <a class="btn btn--primary" href="/cards/9f2k/upgrade">Make it a full card, $7</a>
+      </div>
+      <div class="state">
+        <p class="state__name">Delivered</p>
+        <span class="pressed">Delivered</span>
+        <p class="small">Sent to Maya on Dec 18 at 9:00 AM with 27 notes. The signing link is closed.</p>
+        <a class="linkbtn" href="/r/preview">See what Maya got</a>
+      </div>
+      <div class="state">
+        <p class="state__name">Error</p>
+        <div class="alert alert--error"><strong>We couldn’t load the notes.</strong><span>Your card and its link are fine. Try again in a moment.</span></div>
+        <button class="btn btn--quiet" type="button">Try again</button>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
