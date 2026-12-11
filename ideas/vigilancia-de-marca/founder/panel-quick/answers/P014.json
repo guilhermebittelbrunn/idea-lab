@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tenho poucos clientes com marca, então pagar R$ 59 por mês para vigiar meia dúzia de registros não compensa. Eu pegaria o teste grátis com 10 marcas e, se o limite não apertar, ficaria só nele.",
+  "objection": "Com tão poucas marcas na carteira, mensalidade não se paga. Já olho a Revista do INPI por conta própria quando preciso.",
+  "would_change_my_mind": "Um plano grátis permanente para até 10 a 15 marcas, ou um preço por marca bem baixo, sem mensalidade fixa.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}
