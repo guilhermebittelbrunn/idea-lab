@@ -71,3 +71,10 @@ Notas por critério, na ordem do scorecard (Demanda, Disposição, Aquisição, 
 ## Escolha
 
 Nenhuma passou. Todas ficam de 20 a 23, abaixo do corte de 25, e nenhuma muda a causa: o dono, quando pergunta o que ganha, vê o Google Forms grátis. A melhor, `lancar-em-ingles`, empata com a original em 23 e troca um mercado sem concorrente por um cheio, sem canal. O conselho não foi convocado de novo, porque nenhuma chegou perto do corte.
+
+## Triagem de 2026-12-11 (versão lapidada)
+
+As variantes acima são da triagem de 2026-12-10, sobre a versão para qualquer negócio de atividade com risco. A
+lapidação ([`refine.md`](refine.md)) testou três versões novas e escolheu a `tatuagem-ficha-sanitaria`, que virou o
+`idea.md`. A triagem inteira rodou de novo sobre ela e deu 25 de 35, no corte: não houve variantes novas, porque a
+versão passou.

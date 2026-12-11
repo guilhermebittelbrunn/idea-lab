@@ -2,12 +2,12 @@
   "id": "P020",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já tenho um formulário grátis no Google Forms e confiro na planilha. Ganho pouco por ano, então pagar R$ 59 por mês para fazer o que já faço de graça não fecha.",
-  "objection": "Meu cliente não vai ler um QR, prefere assinar no papel e entrar logo. E o Forms já me atende de graça.",
-  "would_change_my_mind": "Um plano grátis ou bem barato que resolvesse o vencimento e a busca por nome, sem eu precisar mudar o que o cliente faz no balcão.",
+  "reason_code": "trust",
+  "reason": "Minha ficha em papel funciona e nunca tive problema grave. Não vou colocar dado de saúde e de cliente menor de idade na mão de uma empresa que não conheço, por R$ 49 por mês.",
+  "objection": "Dado de saúde e de menor num app de gente que eu não conheço. Se vazar, o problema é meu. E a vigilância da minha cidade pode nem aceitar ficha digital.",
+  "would_change_my_mind": "Um mês de teste grátis e a prova de que a vigilância da minha cidade aceita a ficha digital, com os dados guardados no Brasil.",
   "price_too_cheap": 9,
   "price_cheap": 19,
   "price_expensive": 39,
-  "price_too_expensive": 59
+  "price_too_expensive": 69
 }

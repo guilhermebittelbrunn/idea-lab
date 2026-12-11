@@ -2,12 +2,12 @@
   "id": "P003",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Ganho uns 15 mil por ano, R$ 59 por mês pesa pra um problema que só aparece quando alguém se machuca. Meu termo em papel já funciona, e quando alguém entra sem assinar eu corrijo depois.",
-  "objection": "R$ 59 por mês é caro para algo que não me isenta de responsabilidade e que o papel e a prancheta já resolvem de graça.",
-  "would_change_my_mind": "Um plano gratuito ou bem barato para meu volume pequeno, ou uma prova de que o termo digital me protege de verdade num processo.",
-  "price_too_cheap": 5,
-  "price_cheap": 15,
-  "price_expensive": 35,
-  "price_too_expensive": 59
+  "reason_code": "habit",
+  "reason": "Já tenho meu formulário de anamnese no Google Forms, de graça, e confiro as respostas quando preciso. Pagar R$ 49 por mês pra fazer o que o formulário já faz não fecha a conta pra mim.",
+  "objection": "Meu formulário grátis já resolve e a vigilância da minha cidade pode nem aceitar ficha digital, então eu pagaria por uma coisa que talvez eu tenha que fazer no papel de qualquer jeito.",
+  "would_change_my_mind": "Ver a vigilância da minha cidade dizendo por escrito que aceita essa ficha, ou um plano bem mais barato (uns R$ 19) com um mês grátis pra testar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
 }

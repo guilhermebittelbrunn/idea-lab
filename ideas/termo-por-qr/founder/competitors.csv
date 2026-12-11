@@ -1,11 +1,13 @@
 name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
-Smartwaiver,direct,https://smartwaiver.com/pricing,EUA e inglês; kiosk Android/iOS,"Basic US$ 19/mês até 100 termos assinados; Starter US$ 55/mês até 300; Premium US$ 199/mês até 2.500",termo digital com kiosk e busca de termos assinados,n/d,4.8 Capterra / 4.0 G2,51 Capterra e 20 G2,2026-12-10
-Waiver Electronic,direct,https://www.capterra.mx/software/168335/waiverelectronic,EUA; página traduzida em Capterra México e Argentina,a partir de US$ 14.99 (ficha do Capterra México; período não detalhado),termo digital com assinatura no celular,n/d,4.5,53 (Capterra México),2026-12-10
-aWaiver,direct,https://www.capterra.com.ar/software/205159/awaiver,EUA; kiosk iPad,n/d,termo digital com app de kiosk,n/d,,,2026-12-10
-WaiverSign,direct,https://waiversign.com/trampoline-waiver,EUA; parques de trampolim,n/d,termo digital para parques de trampolim,n/d,,,2026-12-10
-OtterSign,direct,https://ottersign.com/industry/trampoline-parks/,EUA; parques de trampolim,n/d,termo digital com kiosk iPad,n/d,,,2026-12-10
-Roller (waivers),indirect,https://www.roller.software/products/waivers/,EUA e global; software de gestão de atrações,incluído no software de gestão (preço n/d),termo dentro do sistema de ingressos,n/d,,,2026-12-10
-Jotform Sign / Jotform,substituto,https://www.jotform.com/products/sign/pricing/,global; português,"grátis: 10 documentos assinados por mês com trilha de auditoria, 100 envios",formulário com assinatura e PDF,n/d,,,2026-12-10
-Google Forms,substituto,https://forms.google.com,global,grátis,formulário de aceite sem versão congelada nem busca de validade,n/d,,,2026-12-10
-Contrato digital de sistema de academia (EVO, Tecnofit, Next Fit, Pacto),substituto,https://www.uai.com.br/?p=183097,Brasil,incluído na mensalidade do sistema (preço n/d),contrato e PAR-Q digitais para matrícula (Pacto: fluxo de autoatendimento citado em matéria),n/d,,,2026-12-10
-Termo em papel e modelos para baixar,substituto,https://www.rocketlawyer.com/br/pt/familia-e-pessoal/declaracoes/guia-legal/termo-de-responsabilidade,Brasil,grátis,modelo de documento,n/d,,,2026-12-10
+Papel e prancheta,Substitute,,balcão do estúdio,0,Ficha impressa assinada na hora,,,,2026-12-11
+Google Forms / Tally,Substitute,https://tally.so/r/VLYQeg,online,0,Formulário de anamnese e termo com assinatura digital simples,,,,2026-12-11
+Jotform,Substitute,https://form.jotform.com/261894733001051,online,0 (grátis trava em 10 documentos assinados por mês),Ficha de anamnese e termo com assinatura digital,,,,2026-12-11
+Fichas prontas no Hotmart,Substitute,https://hotmart.com/pt-br/marketplace/produtos/ficha-de-anamnese-premium-para-tatuadores-proteja-seu-estudio-e-seus-clientes/K102931877W,Hotmart,pagamento único (valor não lido),Modelo editável de ficha de anamnese para tatuador,"Proteja Seu Estúdio e Seus Clientes",,,2026-12-11
+InkDesk,Direct,https://www.capterra.com/p/10039007/InkDesk/,EUA / online,US$ 35 por mês (plano básico com termo digital),Gestão de estúdio com agenda e termo digital,,,,2026-12-11
+Tattoo Studio Pro,Direct,https://www.capterra.com/p/186802/TattooPro/,online,US$ 29 por mês (solo) a US$ 239 (equipe maior),Gestão de estúdio com formulários de consentimento,,,,2026-12-11
+TatTool,Direct,https://www.getapp.com/all-software/a/tattool/,online,US$ 49 por mês (Starter),Gestão de estúdio com termo digital,,,,2026-12-11
+Vagaro,Indirect,https://www.vagaro.com/learn/best-tattoo-studio-software,online,US$ 23,99 por mês,Agenda e pagamentos para beleza com formulários de consentimento por celular,,,,2026-12-11
+Clic2Sign,Direct,https://www.capterra.com/p/10042434/Clic2Sign/,Espanha / online,€29 por mês,Assinatura de documentos listada em estúdios de tatuagem,,,,2026-12-11
+Tattoo Studio System,Direct,https://www.capterra.es/software/1013641/tattoo-studio-system,Espanha / online,€20 por mês,Gestão de estúdio (assinatura digital não detalhada),,,,2026-12-11
+Tattoogenda,Direct,https://inkppl.com/pt/revista/equipamento-de-tatuagem/tattoogenda-revolucionando-o-crm-para-estdios-de-tatuagem,Brasil / online,não achado,CRM para estúdios de tatuagem em português,,,,2026-12-11
+DUBHCORE,Direct,https://inkppl.com/pt/revista/equipamento-de-tatuagem/dubhcore-plataforma-de-gestao-para-estudios-de-tatuagem,Brasil / online,não achado (pré-lançamento),Plataforma de gestão criada dentro da indústria de tatuagem,,,,2026-12-11

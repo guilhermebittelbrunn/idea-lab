@@ -1,25 +1,43 @@
-# Concorrentes: Termo por QR
+# Concorrentes: Termo por QR (estúdio de tatuagem e piercing)
 
-Consultas em 2026-12-10, só fontes públicas. A tabela completa está em `competitors.csv`.
+Consultas de 2026-12-11. Preços vêm de listagens de terceiros (Capterra, GetApp, Vagaro) e podem estar desatualizados; a tabela completa, com link, está em [`competitors.csv`](competitors.csv). Não li avaliações de clientes: não achei reclamação pública sobre ficha de consentimento nestes produtos.
 
-## Quem cobra, quanto e onde
+## Quem resolve hoje
 
-| Concorrente | Mercado e idioma | Preço de referência | Como cobra |
+| Tipo | Quem | Preço | Mercado |
 | --- | --- | --- | --- |
-| Smartwaiver | EUA, inglês | US$ 19 (até 100 termos assinados por mês), US$ 55 (300), US$ 199 (2.500) | por faixa de volume mensal ([página de preços](https://smartwaiver.com/pricing)) |
-| Waiver Electronic | EUA; ficha traduzida no Capterra México e Argentina | a partir de US$ 14,99 | n/d ([Capterra México](https://www.capterra.mx/software/168335/waiverelectronic)) |
-| WaiverSign, OtterSign, aWaiver, Roller | EUA, inglês | n/d nas fontes lidas | n/d |
-| Jotform Sign | global, também em português | grátis até 10 documentos assinados por mês ([preços](https://www.jotform.com/products/sign/pricing/), [limite](https://www.jotform.com/answers/40282401-signature-limit-on-starter-plan)) | acima disso, plano pago |
+| Substituto | Papel e prancheta | 0 | todos |
+| Substituto | Google Forms, Tally, Jotform | 0 (Jotform grátis trava em 10 documentos assinados por mês) | todos |
+| Substituto | Fichas prontas no Hotmart | pagamento único | Brasil |
+| Direto | InkDesk | a partir de US$ 35 por mês | inglês |
+| Direto | Tattoo Studio Pro | de US$ 29 a US$ 239 por mês | inglês |
+| Direto | TatTool | a partir de US$ 49 por mês | inglês |
+| Indireto | Vagaro | a partir de US$ 23,99 por mês | inglês |
+| Direto | Clic2Sign, Tattoo Studio System | €29 e €20 por mês | Espanha |
+| Direto | Tattoogenda, DUBHCORE | não achado | Brasil |
 
-O "US$ 18" do rascunho vinha de listas de terceiros e está desatualizado: a página oficial mostra US$ 19 no plano básico. Sem produto brasileiro do nicho nas buscas em português ([busca 1](https://www.rocketlawyer.com/br/pt/familia-e-pessoal/declaracoes/guia-legal/termo-de-responsabilidade), consultada em 2026-12-10); isso é ausência nos resultados de busca, não prova de que ninguém vende.
+Faixa de preço dos softwares com termo digital incluído: de US$ 23,99 a US$ 49 por mês; mediana perto de US$ 35.
 
-## Do que os clientes reclamam
+## Mapa de posicionamento
 
-- **Smartwaiver, kiosk em Android:** um avaliador do G2 diz que comprou dois tablets e nenhum rodou o app, apesar de estar na Play Store ([G2](https://www.g2.com/products/Smartwaiver/reviews)). Tema fino: um avaliador só.
-- **Smartwaiver, status e busca:** avaliações do Capterra pedem relatório do kiosk melhor, atualização de status mais rápida e busca e impressão mais flexíveis ([Capterra](https://www.capterra.com/p/168238/Smartwaiver/reviews/)). Tema fino.
-- **Jotform:** o limite de 10 documentos assinados no plano grátis não sobe; desligar a automação de assinatura tira a trilha de auditoria ([limite](https://www.jotform.com/answers/40282401-signature-limit-on-starter-plan)). É a lacuna real do substituto grátis: o formulário grátis assina, mas sem o PDF com trilha acima de 10 por mês.
-- **Sistemas de academia:** não achei fonte pública de que Tecnofit ou EVO tenham módulo de termo de responsabilidade; só vi o Pacto com fluxo de PAR-Q e contrato digital ([UAI](https://www.uai.com.br/?p=183097)). Falta confirmar com os fornecedores.
+Dois eixos: o quanto o produto faz além da ficha (agenda, CRM, pagamento) e o quanto cobra por mês.
 
-## A brecha
+- Muito além da ficha e US$ 30 a US$ 50: InkDesk, TatTool, Vagaro, Tattoo Studio Pro.
+- Só ficha e grátis: papel, Google Forms, Jotform (até 10 por mês).
+- Só ficha e R$ 49 (cerca de US$ 9 por mês): o Termo por QR, sozinho nessa célula, e a célula pode estar vazia por falta de comprador.
 
-O inglês tem concorrentes que cobram e atendem bem. Em português, a busca não achou produto do nicho, e o substituto grátis (formulário, papel) cobre a coleta. A brecha que sobra é o que o formulário grátis não faz: versão congelada por assinatura, busca no balcão com status de validade, aviso de renovação e envio único do responsável por vários filhos. O painel rápido, porém, não pagaria por isso (ver `triage.md`).
+## O que os clientes reclamam
+
+Nada achado. Não encontrei queixa de tatuador ou dono de estúdio sobre ficha em papel nem sobre o formulário grátis; é um buraco da pesquisa, não prova de satisfação.
+
+## A lacuna
+
+Em português não achei produto pago de ficha de consentimento para estúdio com preço aberto; o que aparece são modelos para baixar e CRMs sem preço publicado. O que o CRM em inglês não faz: idioma, preço em reais e a ficha como produto principal. A lacuna é real, mas é de idioma e de preço, não de função, e não mostra que o dono paga.
+
+## A ameaça
+
+Quem copia mais rápido: um CRM de estúdio brasileiro (Tattoogenda, DUBHCORE) que adicione a ficha por QR, ou o InkDesk com tela traduzida. O arquivo de fichas que se acumula no produto é o único freio, e a exportação em PDF o enfraquece.
+
+## Mercados
+
+Os produtos de estúdio com termo incluído estão em inglês e na Espanha; no Brasil só achei CRMs sem preço. Nenhum dos que li atua em português com ficha da vigilância sanitária brasileira.

@@ -2,12 +2,12 @@
   "id": "P011",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Eu já tenho um Google Forms grátis que coleta o aceito e a planilha me serve. Pagar R$ 59 por mês por uma coisa que já resolvo de graça não fecha a conta pra mim.",
-  "objection": "O Google Forms grátis já coleta o aceito e funciona. E o termo nem me isenta de nada, então pago por quê?",
-  "would_change_my_mind": "Se fosse grátis ou uns R$ 20 por mês, ou se eu visse que um advogado aceitou esse registro como prova numa briga de verdade.",
-  "price_too_cheap": 5,
-  "price_cheap": 15,
-  "price_expensive": 35,
-  "price_too_expensive": 59
+  "reason_code": "trust",
+  "reason": "Minha ficha em papel funciona, o cliente assina na prancheta e pronto. Colocar dado de saúde e de menor num app novo me deixa com medo de problema com LGPD, e R$ 49 por mês é dinheiro que eu sinto.",
+  "objection": "Dado de saúde e de menor de idade num sistema que eu não conheço. Se vazar ou a vigilância não aceitar ficha digital, eu fico com o prejuízo e ainda perco o papel.",
+  "would_change_my_mind": "Ver a vigilância da minha cidade dizendo por escrito que aceita a ficha digital, e um teste grátis de 30 dias com a garantia clara de onde o dado fica guardado.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
 }

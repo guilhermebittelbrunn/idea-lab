@@ -2,12 +2,12 @@
   "id": "P018",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Minha pasta de termos ninguém abre, e o Google Forms grátis já coleta o aceito. Pagar R$ 59 por mês por isso pesa no meu caixa.",
-  "objection": "Se o termo não me livra de responsabilidade, pago mensalidade pra quê? O Forms de graça faz quase a mesma coisa.",
-  "would_change_my_mind": "Um plano grátis ou bem barato, ou prova de que num processo o registro com IP e versão do texto valeu na Justiça.",
+  "reason_code": "habit",
+  "reason": "Já pago uma agenda com ficha digital e ela resolve. Pagar R$ 49 por outra ferramenta só pra ficha não faz sentido pra mim.",
+  "objection": "Cliente no balcão não quer ficar escaneando QR e preenchendo no celular, e eu já tenho a ficha no meu CRM. Ainda não sei se a vigilância da minha cidade aceita isso.",
+  "would_change_my_mind": "Vir integrado na agenda que eu já uso, sem pagar a mais, e com a vigilância da minha cidade dizendo por escrito que aceita.",
   "price_too_cheap": 9,
   "price_cheap": 19,
   "price_expensive": 39,
-  "price_too_expensive": 59
+  "price_too_expensive": 69
 }

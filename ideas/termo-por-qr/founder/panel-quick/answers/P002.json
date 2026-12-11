@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Já uso um sistema de gestão com contrato digital e acho que ele já cobre o termo. Não vou pagar outro app só para isso.",
-  "objection": "Dados de saúde e de menores num app novo me preocupam por causa da LGPD, e o termo nem me isenta se acontecer um acidente.",
-  "would_change_my_mind": "Se meu sistema atual não guardasse o termo com data, IP e versão, ou se alguém me mostrasse que o app novo me protege de verdade num processo e trata os dados de menores dentro da LGPD.",
-  "price_too_cheap": 15,
-  "price_cheap": 29,
-  "price_expensive": 59,
-  "price_too_expensive": 99
+  "reason": "Já tenho minha ficha de anamnese no Google Forms, de graça, e confiro as respostas quando preciso. Pagar R$ 49 por mês pra trocar uma coisa que já funciona não faz sentido pro meu caixa.",
+  "objection": "Meu formulário grátis já resolve e a vigilância da minha cidade pode nem aceitar ficha digital, aí eu pagaria por algo que ainda teria que fazer no papel.",
+  "would_change_my_mind": "Se a vigilância da minha cidade confirmasse por escrito que aceita ficha digital e o produto tivesse um plano grátis ou bem barato pra eu testar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 70
 }

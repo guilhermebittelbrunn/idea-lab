@@ -2,12 +2,12 @@
   "id": "P012",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já pago meu sistema de gestão e ele tem contrato digital, então acho que o termo já está coberto. Pagar outros R$ 59 por algo que parece repetir o que tenho não faz sentido agora.",
-  "objection": "Meu sistema já tem contrato digital. Se o termo já vai junto, por que eu pagaria outra ferramenta e cadastraria tudo de novo?",
-  "would_change_my_mind": "Ver que o contrato do meu sistema não vale como prova do termo de risco, ou que isso integra com ele sem eu digitar nada em dois lugares.",
-  "price_too_cheap": 15,
-  "price_cheap": 29,
-  "price_expensive": 59,
-  "price_too_expensive": 120
+  "reason_code": "trust",
+  "reason": "Eu só pago o que a vigilância ou a associação mandar, e aqui eles mesmos dizem que a vigilância da cidade é que decide se aceita ficha digital. Sem alguém do meu meio indicando, não vou pôr R$ 49 por mês numa coisa que pode não valer na fiscalização.",
+  "objection": "Cliente no balcão não quer ficar escaneando QR e preenchendo no celular, e se a vigilância não aceitar eu ainda tenho que manter o livro e a ficha de papel, aí pago duas vezes.",
+  "would_change_my_mind": "A vigilância da minha cidade ou a associação dizer por escrito que aceita essa ficha digital e indicar o produto.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 70
 }

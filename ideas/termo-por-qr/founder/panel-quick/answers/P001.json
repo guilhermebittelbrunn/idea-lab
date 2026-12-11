@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "trust",
-  "reason": "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando. Já tive acidente e quem me orienta é o advogado e a seguradora; se eles não mandarem, não pago.",
-  "objection": "O próprio produto diz que não isenta de responsabilidade. Se não me protege na hora do processo, é só um papel digital que eu já faço de graça.",
-  "would_change_my_mind": "Meu advogado ou a seguradora indicarem a ferramenta, ou me mostrarem que a assinatura registrada com IP e versão do texto foi aceita como prova num caso real.",
-  "price_too_cheap": 15,
-  "price_cheap": 35,
-  "price_expensive": 80,
-  "price_too_expensive": 150
+  "reason": "Já perdi ficha e sei que papel é ruim, mas a vigilância daqui pede o livro de registro de qualquer jeito. Vou pagar mensalidade por uma coisa que não me tira o papel?",
+  "objection": "O responsável do menor nem sempre está no estúdio na hora, e não sei se a vigilância da minha cidade aceita ficha digital. Se não aceitar, pago R$ 49 e continuo imprimindo.",
+  "would_change_my_mind": "Ver a vigilância da minha cidade aceitando por escrito, e o responsável do menor assinando de outro lugar, pelo celular dele.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 100
 }

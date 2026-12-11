@@ -1,30 +1,30 @@
-# Conselho: Termo por QR
+# Conselho: Termo por QR (estúdio de tatuagem e piercing)
 
-**Voto:** 3 "fund if", 0 "pass". Média 5,0 (Offers 5, Monopoly 4, Product 6). Os três memos estão em `board/`.
+## Voto
+
+2 "fund if" e 1 "pass". Nota média 4,3 (Offers 4, Monopoly 3, Product 6). Ninguém disse "fund" sem condição.
 
 ## Riscos que mais de um membro levantou
 
-1. **É um recurso, não uma oferta.** Papel, Google Forms, Jotform e o contrato digital dos sistemas de academia já coletam o "aceito". Offers e Product dizem que, como está escrito, o primeiro uso não parece melhor que um formulário.
-2. **Sem prova de que o registro protege.** O próprio rascunho diz que o termo não isenta de culpa. Offers e Product pedem uma fonte (advogado, seguradora, caso real) de que a assinatura com versão e IP ajuda numa disputa.
-3. **Cópia fácil e troca de custo zero.** Monopoly e Offers: um sistema de academia pode soltar o recurso de graça, e o cliente exporta o texto e sai no mesmo dia.
-4. **Canal sem número.** Monopoly e Offers: ABETA, grupos de box e SEO são nomes, sem custo por cliente nem cliente que tenha pagado.
+1. **O fiscal pode não aceitar a ficha digital.** Os três citam o mesmo ponto: a Lei RJ 7.970/2018 fala em livro autenticado, sem meio eletrônico, e o brief admite que a aceitação não está provada. Se o fiscal pede o livro, o produto vira trabalho duplicado em cima do papel.
+2. **Pouca prova de dor e de pagamento.** Nenhuma reclamação de dono sobre o formulário grátis, nenhuma multa vista, 97% MEI e 0 de 20 compradores na versão anterior. Offers e Product pedem conversas com donos reais; Monopoly pede o mesmo para reabrir.
+3. **Um CRM de estúdio já traz o termo.** InkDesk, Tattoo Studio Pro, TatTool e Vagaro cobram de US$ 23,99 a US$ 49 com agenda e termo digital. Offers e Monopoly veem o termo sozinho a R$ 49 como item contra pacote, e a cópia como questão de uma sprint.
 
 ## Condições (lista para as próximas etapas)
 
-- [ ] Escolher um segmento e um idioma para começar, em vez de sete nichos em três idiomas.
-- [ ] Trazer cinco donos reais do segmento que paguem ou façam piloto, antes de construir.
-- [ ] Uma frase dizendo por que os primeiros cinco minutos são melhores que os de um formulário.
-- [ ] Nomear o que prende o cliente (arquivo de termos assinados, histórico de versões) e provar no piloto.
-- [ ] Mostrar por que EVO, Tecnofit ou Next Fit não fazem isso, ou escolher um segmento que eles não atendem (operadores de aventura, estúdios de tatuagem, parques de trampolim).
-- [ ] Garantia na página e teste de preço acima de R$ 59.
-- [ ] Protótipo do fluxo de assinatura (menor com responsável, três idiomas, sinal fraco) testado num celular num balcão real.
-- [ ] Definir os três repasses: responsável do menor, busca com nomes parecidos ou duplicados, texto editado depois de existirem assinaturas.
-- [ ] Sem promessa de proteção contra processo, dita na própria oferta.
+- [ ] Resposta por escrito de pelo menos uma vigilância (Rio ou São Paulo) sobre aceitar a ficha digital no lugar do papel ou do livro.
+- [ ] De 10 donos de estúdio entrevistados, pelo menos 3 pagando ou reservando o preço.
+- [ ] Um canal nomeado com custo por estúdio estimado.
+- [ ] Uma frase que um dono repita sobre "por que não o CRM ou o Google Forms".
+- [ ] Fluxo do menor desenhado de ponta a ponta, incluindo o responsável fora do balcão.
+- [ ] Preço testado: R$ 49 contra uma faixa menor para o solo e um plano maior para estúdio com vários tatuadores; se o solo só paga abaixo de R$ 30, a conta não fecha.
+- [ ] Uma garantia honesta (reembolso se o PDF for recusado, sem prometer isenção de culpa).
+- [ ] Espanhol e inglês fora do MVP até o português provar a cobrança.
 
-## A melhor versão que o conselho enxerga
+## Divergências
 
-Um nicho que o sistema de academia não atende (operador de turismo de aventura ou parque de trampolim), com o fluxo do menor e a busca no balcão como o único foco, um piloto pago antes do código e o arquivo de termos como o que segura o cliente. É mais estreita que o pitch original, que cobre sete tipos de negócio.
+Product vê o corte de escopo e a versão presa ao texto como craft real (nota 6). Monopoly vê tudo como cópia fácil e sem fosso (nota 3, único "pass"). Offers fica no meio, preso à pergunta de "o fiscal aceita".
 
-## Discordâncias
+## A versão mais forte que o conselho enxerga
 
-Product pontua mais alto (6): acha o pitch de uma frase e o corte de escopo bons. Monopoly pontua mais baixo (4): não vê fosso. Offers (5) concorda com Monopoly sobre o preço e com Product sobre o escopo.
+Uma ficha de consentimento sustentada por uma resposta escrita de uma vigilância sanitária, vendida em português a estúdios do Rio ou de São Paulo por um canal que já alcança (associação ou fornecedor), com a promessa honesta de "organização e arquivo", não de "conformidade". O que muda em relação ao pitch: a ideia deixa de depender do texto da lei e passa a depender de uma resposta que ainda não existe.

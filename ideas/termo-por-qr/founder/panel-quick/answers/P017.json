@@ -2,12 +2,12 @@
   "id": "P017",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Ganho pouco e hoje corrijo a assinatura depois, no papel mesmo. Ter que cadastrar o termo e ensinar o atendente dá trabalho, e R$ 59 por mês é dinheiro que eu penso duas vezes.",
-  "objection": "Dá trabalho montar e ensinar o atendente, e não sei se alguém vai ler as avaliações dizendo que funciona de verdade. Se o termo não isenta, pra que eu pago?",
-  "would_change_my_mind": "Um mês grátis sem cartão, com o termo já pronto de modelo para tatuagem e a avaliação de outros donos de estúdio.",
+  "reason_code": "trust",
+  "reason": "Ficha de cliente tem dado de saúde e de menor, e eu não conheço essa empresa. Hoje eu uso papel e WhatsApp e ganho uns 750 por mês, então 49 pesa e eu não vou arriscar sem ter certeza de que a vigilância aceita.",
+  "objection": "Se a vigilância da minha cidade exigir o livro ou a ficha em papel, eu pago o app e ainda faço o papel: trabalho dobrado. E ainda entrego dado de menor e de saúde para quem eu não conheço.",
+  "would_change_my_mind": "Um teste grátis de 30 dias e a confirmação por escrito de que a vigilância da minha cidade aceita a ficha digital, com a opção de exportar e apagar todos os meus dados.",
   "price_too_cheap": 9,
-  "price_cheap": 25,
-  "price_expensive": 59,
-  "price_too_expensive": 99
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
 }

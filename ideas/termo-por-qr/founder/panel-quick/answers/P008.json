@@ -1,13 +1,13 @@
 {
   "id": "P008",
-  "buys": false,
-  "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Já tenho um Google Forms grátis que serve, e o próprio anúncio diz que o termo não isenta de responsabilidade. Não vejo por que pagar R$ 59 por mês por isso.",
-  "objection": "Termo não isenta de culpa mesmo, então não vejo o que ganho pagando se meu formulário grátis já registra a assinatura.",
-  "would_change_my_mind": "Ter jurídico de verdade, mostrando que o registro com IP e versão do texto ajuda a me defender num processo, ou um plano grátis ou bem barato até certo volume.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 59
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "timing",
+  "reason": "Com o alvará vencendo eu estou atrás de papel mesmo, e hoje a ficha é folha que some e cliente que rabisca. Estúdio com 2 a 6 tatuadores dilui os R$ 49, então testo um mês.",
+  "objection": "Nunca fui fiscalizado. Se a vigilância da minha cidade não aceitar ficha digital, pago R$ 49 e continuo com o livro de papel.",
+  "would_change_my_mind": "Um aviso de que a vigilância da minha cidade aceita ficha digital, ou um mês de teste grátis.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
 }

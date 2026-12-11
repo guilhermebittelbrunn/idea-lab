@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu já tenho um formulário grátis no Google Forms e olho a planilha quando preciso. Pagar R$ 59 por mês para fazer o que já faço de graça não me convence, e nem a pasta de termos eu consulto hoje.",
-  "objection": "Dados de saúde e de menores num app novo me preocupam por causa da LGPD, e ainda por cima o termo não me isenta de nada. Pago todo mês por algo que não me protege.",
-  "would_change_my_mind": "Um teste grátis de alguns meses e alguém de confiança, como um advogado, garantindo que o armazenamento dos dados de menores está certo pela LGPD.",
-  "price_too_cheap": 10,
-  "price_cheap": 25,
-  "price_expensive": 59,
-  "price_too_expensive": 90
+  "reason": "A minha ficha em papel funciona, o cliente assina na prancheta e pronto. Pagar R$ 49 por mês para trocar isso, e ainda ter que guardar o livro de registro do mesmo jeito, não me convence.",
+  "objection": "Se a vigilância da minha cidade não garantir que aceita ficha digital, eu pago e continuo imprimindo papel. E R$ 49 todo mês é muito para o que a pasta já resolve de graça.",
+  "would_change_my_mind": "Ver a vigilância da minha cidade dizendo por escrito que aceita, e um teste grátis de um mês com a ficha de menor com o responsável funcionando no celular.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
 }

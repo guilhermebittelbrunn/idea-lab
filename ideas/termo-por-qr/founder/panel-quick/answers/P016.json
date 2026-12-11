@@ -2,12 +2,12 @@
   "id": "P016",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Hoje uso o Google Forms de graça e ele coleta o aceito. Pagar R$ 59 por mês só porque apareceu um anúncio eu não pago; se o advogado ou a seguradora mandarem, aí eu vejo.",
-  "objection": "O Google Forms grátis já coleta o aceito e funciona. Não sei se esse termo digital vale mais na Justiça do que o meu formulário, e o próprio app diz que não isenta de responsabilidade.",
-  "would_change_my_mind": "O meu advogado ou a seguradora dizerem que esse registro (data, hora, IP, versão do texto) é o que eles exigem ou que dá desconto na apólice.",
-  "price_too_cheap": 15,
-  "price_cheap": 29,
-  "price_expensive": 59,
-  "price_too_expensive": 99
+  "reason_code": "trust",
+  "reason": "Eu só faço o que a vigilância e o alvará mandam, e o próprio anúncio diz que a cidade decide se aceita ficha digital. Se eles querem papel, eu pago R$ 49 e ainda imprimo a ficha, é trabalho dobrado.",
+  "objection": "A vigilância pode exigir o livro ou a ficha em papel e aí o app não vale nada pra mim. Ninguém garante que ela aceita.",
+  "would_change_my_mind": "A vigilância da minha cidade ou a associação dos tatuadores dizer por escrito que aceita a ficha digital, ou me indicar o produto.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 70
 }
