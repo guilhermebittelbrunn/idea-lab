@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não compro coisa que vi sozinha na internet, eu vou no que a igreja ou o grupo do WhatsApp indica. Se a ONG já oferece aula de cidadania de graça, não vou pagar por um site que não conheço.",
+  "objection": "Não conheço quem fez isso e ninguém da minha comunidade falou dele. Prefiro um advogado ou uma ONG com gente de verdade, e na entrevista do N-400 não quero errar por causa de um site.",
+  "would_change_my_mind": "Alguém do meu grupo ou da minha igreja dizer que usou e passou, ou uma ONG que eu conheço indicar.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 20,
+  "price_too_expensive": 40
+}

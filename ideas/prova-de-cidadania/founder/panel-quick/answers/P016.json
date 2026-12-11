@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Yo no compro nada que no me recomiende alguien de mi grupo o mi iglesia, y ya hay apps gratis de USCIS y de la tienda que hacen lo mismo en español. No voy a pagar por algo que no conozco.",
+  "objection": "Ya existe una app gratis que hace esto en español, y nadie de mi comunidad me ha dicho que este sitio sirva.",
+  "would_change_my_mind": "Que mi iglesia o una ONG de mi comunidad lo recomiende, o que un conocido diga que aprobó el examen con esto.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

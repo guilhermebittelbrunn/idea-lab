@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Yo estudio con los videos de YouTube y el PDF gratis del gobierno, y con eso me alcanza. No veo un hueco claro que justifique pagar.",
+  "objection": "¿Y si la prueba cambia otra vez y el contenido queda viejo? Además todo esto ya lo encuentro gratis.",
+  "would_change_my_mind": "Que me dejaran probar gratis un simulacro completo con las explicaciones en español y la garantía de que se actualiza si cambia la prueba.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

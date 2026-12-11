@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já paguei US$ 710 de taxa e o USCIS dá o PDF e as perguntas de graça. Não sei se esse site realmente me ajuda a passar, e como não sou eu quem faz a prova sozinha, preferiria estudar de graça com minha família.",
+  "objection": "Tem o PDF e o teste do USCIS de graça. Não vejo prova de que pagar aumenta minha chance de passar, e não quero jogar dinheiro fora.",
+  "would_change_my_mind": "Ver que gente como eu, no meu grupo de WhatsApp, passou usando isso, ou uma garantia de devolver o dinheiro se eu reprovar.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

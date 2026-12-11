@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No conozco esto. Si mi iglesia o un grupo de WhatsApp me lo recomienda, quizás, pero solo no voy a pagar. Hay material gratis del gobierno y me da dudas la parte de la IA.",
+  "objection": "No sé si la simulación con IA es confiable, y nadie de mi comunidad me lo recomendó.",
+  "would_change_my_mind": "Que mi iglesia, una ONG o un grupo de WhatsApp de confianza lo recomiende, o una prueba gratis para ver que funciona.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

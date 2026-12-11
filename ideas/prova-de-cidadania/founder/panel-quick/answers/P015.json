@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Paguei 710 dólares e tenho medo de reprovar, então 19,99 para treinar em português com o áudio é pouco perto do risco. Eu levaria o completo, porque a leitura e o ditado em inglês são o que mais me assusta.",
+  "objection": "Será que a prova muda de novo e o conteúdo fica velho? Se eu pagar e a pergunta que cair não estiver lá, perdi o dinheiro e a confiança.",
+  "would_change_my_mind": "Ver escrito a data da última atualização e uma promessa de que, se a prova mudar antes da minha entrevista, o conteúdo é atualizado sem cobrar de novo.",
+  "price_too_cheap": 3,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 55
+}

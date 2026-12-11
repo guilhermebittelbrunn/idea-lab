@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Ya pagué 710 dólares y me da miedo reprobar. Por 4,99 o 19,99 lo compraría si me explican en español y puedo practicar la pronunciación, no quiero gastar más de lo necesario.",
+  "objection": "No sé si la simulación con IA es confiable; no quiero estudiar cosas que el oficial no pregunta de verdad.",
+  "would_change_my_mind": "Ver que las 128 preguntas son las oficiales de USCIS y poder probar unas cuantas gratis antes de pagar.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

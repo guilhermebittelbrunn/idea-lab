@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No conozco esta marca y ya veo videos de preparación gratis en YouTube. Con tanto golpe por ahí, no le doy mis datos ni pago a alguien que no conozco.",
+  "objection": "No sé quién está detrás, y lo de escribir un resumen de mis respuestas del N-400 me suena a que piden datos personales. Además mi problema es que mi caso está parado en la fila, no la prueba.",
+  "would_change_my_mind": "Que lo recomiende alguien de confianza o una organización conocida, y poder probar unas preguntas gratis sin dar ningún dato antes de pagar.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

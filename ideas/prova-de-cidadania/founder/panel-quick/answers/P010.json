@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "El USCIS da las 128 preguntas y hasta una app gratis, y yo ya pagué 710 dólares de la solicitud. No voy a pagar 20 o 30 más por algo que puedo estudiar gratis con mi hija.",
+  "objection": "Todo lo básico es gratis en el sitio del USCIS. No sé qué me da esto que no tenga ya, aparte de la explicación en español.",
+  "would_change_my_mind": "Un precio de 2 o 3 dólares, o una prueba gratis de varias preguntas que me muestre que la explicación en español sí ayuda de verdad.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}
