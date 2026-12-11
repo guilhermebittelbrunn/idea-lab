@@ -1,0 +1,13 @@
+{
+  "id": "P089",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Ya me han pedido cuentas por el registro de visitas y hoy es papel o nada cuando la recepcion esta vacia. Por 24 euros al mes con aviso RGPD y borrado automatico, lo pruebo un mes; si lo cancelo cuando quiera, el riesgo es minimo.",
+  "objection": "Un visitante mayor o sin datos en el movil no va a poder rellenarlo, y no se donde se guardan los datos ni quien es el encargado del tratamiento. Si el DPO me pregunta, necesito poder responder.",
+  "would_change_my_mind": "Un modo de respaldo para quien no puede usar el movil (que el anfitrion o alguien lo rellene por el visitante) y un contrato de encargado de tratamiento con los datos alojados en la UE.",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

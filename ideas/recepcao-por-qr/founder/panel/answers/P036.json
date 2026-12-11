@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El problema del simulacro es real, pero yo comparo tres herramientas y miro Capterra, y esto no tiene reseñas ni nombre. Además mi primera idea es credencial impresa y torno, y esto no hace ninguna de las dos cosas.",
+  "objection": "No imprime credencial ni se conecta al torno, así que lo tendría que usar solo y seguir con el sistema de seguridad aparte. Y un código QR que el visitante tiene que escanear sin ayuda se me va a quedar a medias en la recepción.",
+  "would_change_my_mind": "Reseñas de empresas parecidas a la mía y una prueba gratis de un mes con mi recepcionista, para ver si los visitantes de verdad lo rellenan y la lista de evacuación sale completa.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 45,
+  "price_too_expensive": 90
+}

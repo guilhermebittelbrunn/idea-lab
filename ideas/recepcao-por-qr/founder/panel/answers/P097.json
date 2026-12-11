@@ -1,0 +1,13 @@
+{
+  "id": "P097",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me suena bien, pero me van a pedir cuentas por los datos de las visitas y no conozco a esta empresa. Con el cuaderno y un Google Forms voy tirando, y cambiar eso por un proveedor desconocido no me compensa ahora.",
+  "objection": "Si guardo datos de visitantes en un servicio que no conozco, el responsable soy yo ante jurídico: ¿dónde están los servidores, hay contrato de encargado de tratamiento y quién responde si hay una filtración?",
+  "would_change_my_mind": "Contrato de encargado de tratamiento (DPA) listo, servidores en la UE y una prueba gratis de un mes en mi sede con la plantilla revisada por alguien de jurídico.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

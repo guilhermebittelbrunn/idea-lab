@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já uso o plano grátis de outra ferramenta e só pago se ela falhar. Não vou pôr dados de visitantes na mão de uma empresa que não conheço por R$ 143 por mês.",
+  "objection": "Meus dados de visitantes ficam com uma empresa que não conheço, e eu já tenho um plano grátis que resolve o básico.",
+  "would_change_my_mind": "Um teste grátis de verdade com meus visitantes, mais um contrato de tratamento de dados que o jurídico aprove, ou ver que a ferramenta grátis que uso não tem exclusão automática nem a lista para evacuação.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 119,
+  "price_too_expensive": 189
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P055",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "O jurídico já me perguntou quem lê o caderno de visitas, e aqui tem aviso LGPD, prazo de guarda e exclusão automática, coisa que o caderno não faz. R$ 143 por mês é pouco perto do desconforto de ser cobrado numa auditoria, então eu testaria um mês.",
+  "objection": "Não vejo onde os dados dos visitantes ficam guardados nem quem é o operador deles. Se o jurídico me pedir contrato de tratamento de dados e eu não tiver, troquei um problema por outro. E sem crachá nem catraca, fico com dois sistemas na recepção.",
+  "would_change_my_mind": "Contrato de operador de dados (DPA) pronto e informação clara de onde os dados ficam. Sem isso eu não assino nem para testar.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 380
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho um Google Forms e uma planilha que funcionam, e o plano grátis de concorrente já registra e avisa. Pagar R$ 143 por mês para trocar o que já tenho não me convence só porque o jurídico perguntou.",
+  "objection": "Por que pagar R$ 1.716 por ano se o grátis do concorrente e o meu formulário já fazem o básico? Não vejo o que muda para o jurídico.",
+  "would_change_my_mind": "O jurídico exigir por escrito termo com aviso LGPD e exclusão automática, e eu ver que o grátis e o Forms não entregam isso.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 110,
+  "price_too_expensive": 180
+}

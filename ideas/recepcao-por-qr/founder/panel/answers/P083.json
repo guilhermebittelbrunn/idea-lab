@@ -1,0 +1,13 @@
+{
+  "id": "P083",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Llevo años con el cuaderno en la portería y funciona; nadie me lo ha reprochado todavía. No voy a cambiar un sistema que conozco por otro que me exige que cada visita saque el móvil.",
+  "objection": "No sé si una firma en la pantalla del móvil vale como prueba si viene un abogado o un auditor. Y tampoco sé qué pasa con la visita mayor que no tiene datos o no sabe escanear el QR.",
+  "would_change_my_mind": "Que mi asesoría jurídica o un auditor me confirmara por escrito que este registro y la firma digital valen como prueba, o que un incidente o una auditoría me obligara a mejorar el registro.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 55
+}

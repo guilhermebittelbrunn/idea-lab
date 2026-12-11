@@ -1,0 +1,13 @@
+{
+  "id": "P098",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoy lo resolvemos con el cuaderno en recepción y, si me aprietan, con un Google Forms. El problema de la lista para el simulacro es real, pero no me da para pedir una herramienta nueva a TI y a dirección.",
+  "objection": "No puedo contratar software nuevo sin que TI o dirección lo aprueben, y tendría que justificar por qué el cuaderno o un formulario no bastan. Además tengo que saber dónde se guardan los datos de los visitantes y que cumple el RGPD.",
+  "would_change_my_mind": "Que ya me hayan reclamado el registro en una auditoría o que dirección lo pida, y tener una ficha para TI con dónde se alojan los datos (UE) y el contrato de encargado de tratamiento.",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 90
+}

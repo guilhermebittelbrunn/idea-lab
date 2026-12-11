@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O caderno funciona há anos e nunca me apertaram de verdade. Existe plano grátis de concorrente que já registra e avisa, então pagar R$ 143 por mês por sede é difícil de justificar para a diretoria.",
+  "objection": "Por que pagar R$ 1.716 por ano se o grátis do concorrente já faz o básico? E o visitante idoso ou sem celular à mão trava na portaria.",
+  "would_change_my_mind": "Uma cobrança concreta do jurídico ou da auditoria exigindo registro com assinatura de termo, ou um período grátis que provasse que o visitante preenche sem fila.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu problema é provar para o jurídico e para a auditoria que o registro vale, e assinatura no celular de um visitante eu não sei se serve. Hoje a gente se vira com planilha e caderno, e eu não vou trocar isso por algo que eu não consigo defender se me cobrarem.",
+  "objection": "Não sei se a assinatura no celular vale como prova, nem onde ficam os dados dos visitantes, quem é o operador e o que acontece se vazar. Se o DPO perguntar, eu preciso de resposta, não de promessa.",
+  "would_change_my_mind": "Um parecer ou checklist de jurídico dizendo que o registro e a assinatura servem para LGPD e auditoria, com contrato de operador de dados e servidor no Brasil, e um teste grátis de 30 dias para eu mostrar ao jurídico.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

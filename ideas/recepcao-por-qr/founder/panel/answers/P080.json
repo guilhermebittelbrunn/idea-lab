@@ -1,0 +1,13 @@
+{
+  "id": "P080",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho um formulário e uma planilha que resolvem o registro, e o plano grátis de outros apps também registra e avisa. R$ 143 por mês só para trocar o que já funciona eu não aprovo.",
+  "objection": "Pagar R$ 1.716 por ano por algo que meu Google Forms e a planilha já fazem, e que um concorrente oferece de graça.",
+  "would_change_my_mind": "Se o jurídico ou a auditoria exigisse exclusão automática e assinatura de termo com validade e eu não conseguisse fazer isso no meu formulário, ou um plano grátis ou bem mais barato para testar.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 99,
+  "price_too_expensive": 143
+}

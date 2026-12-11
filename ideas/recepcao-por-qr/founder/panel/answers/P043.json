@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "El cuaderno de la porteria funciona desde hace años y nadie me ha apretado lo suficiente para cambiarlo. Sin credencial impresa ni conexion con el torniquete, me parece que solo cambia un papel por otro.",
+  "objection": "No imprime credencial ni se integra con el torniquete, y tengo que convencer a los visitantes de que escaneen un QR cuando la recepcion esta vacia.",
+  "would_change_my_mind": "Que una auditoria o el departamento juridico me exija un registro digital con firma y borrado automatico, o que se integre con el control de acceso que ya tenemos.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

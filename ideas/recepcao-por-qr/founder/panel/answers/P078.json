@@ -1,0 +1,13 @@
+{
+  "id": "P078",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Con la auditoría pidiéndome el registro de visitantes del último año, el cuaderno me deja en evidencia, y 24 € al mes lo pago con la tarjeta sin pedir permiso a nadie. Lo del RGPD con borrado automático me quita un problema que con Google Forms tendría que montar yo.",
+  "objection": "Que el cuaderno o un Google Forms hacen casi lo mismo gratis, y no sé si la firma en el móvil vale algo ante el jurídico si hay un problema.",
+  "would_change_my_mind": "Que el jurídico o la auditoría me confirmen que el cuaderno o un formulario propio no les basta, o una prueba gratis para ver que los visitantes lo usan sin quejarse.",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

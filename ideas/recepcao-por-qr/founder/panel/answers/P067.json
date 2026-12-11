@@ -1,0 +1,13 @@
+{
+  "id": "P067",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "El cuaderno lleva años funcionando y el simulacro sin lista me molesta, pero no tanto como para pagar cada mes. Antes de pagar 24 euros miraría si el plan gratis de otro ya registra y avisa.",
+  "objection": "Si hay un plan gratuito que ya registra y avisa al anfitrión, no voy a pagar 24 euros al mes por lo mismo. Y cambiar la costumbre de recepción da pereza.",
+  "would_change_my_mind": "Que me demuestren que la lista de evacuación sale completa y con las salidas registradas, algo que el plan gratis no haga, y una prueba gratuita de un mes en mi sede.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 45
+}

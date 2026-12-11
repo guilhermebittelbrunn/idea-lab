@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho meu formulário no Google Forms e acho que dá conta. R$ 143 por mês para trocar uma coisa que é de graça só porque o jurídico fez uma pergunta, não consigo justificar.",
+  "objection": "Não sei se a assinatura na tela do celular vale como prova se alguém questionar. Se o jurídico não disser que vale, é só mais um formulário bonito pagando mensalidade.",
+  "would_change_my_mind": "Um parecer ou texto claro de advogado dizendo que a assinatura no celular vale como prova e que o registro atende a LGPD, ou o jurídico pedindo a ferramenta por escrito.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

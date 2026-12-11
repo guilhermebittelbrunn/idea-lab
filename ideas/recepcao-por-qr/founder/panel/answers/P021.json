@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "O jurídico me cobrou sobre o caderno de visitas e eu preciso de algo com aviso de LGPD e prazo de guarda. R$ 143 no cartão, cancelando quando quiser, eu resolvo sem pedir aprovação.",
+  "objection": "Visitante idoso ou sem internet no celular não vai preencher, e aí eu fico com dois sistemas: o QR e o caderno.",
+  "would_change_my_mind": "Ver que dá para a recepção preencher pelo visitante num segundo aparelho quando ele não consegue, no mesmo registro.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

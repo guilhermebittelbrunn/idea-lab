@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No compro la primera que veo: abriría Capterra, compararía tres herramientas y pediría precio. Esta no trae credencial impresa ni conexión con el torniquete, que es lo primero que necesito.",
+  "objection": "Sin credencial impresa ni integración con el torniquete no me sirve tal cual. Además no la conozco: no hay reseñas en Capterra y no sé si una firma en el móvil vale ante una auditoría.",
+  "would_change_my_mind": "Reseñas verificables de otras oficinas en España y confirmación de que la firma y el registro valen ante auditoría o jurídico, aunque siga sin imprimir credencial.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

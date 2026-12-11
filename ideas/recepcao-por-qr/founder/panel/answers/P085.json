@@ -1,0 +1,13 @@
+{
+  "id": "P085",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo un formulario de Google que hice yo y con eso cumplo lo básico. Pagar 24 euros al mes por algo que creo poder resolver con una hoja de cálculo no me convence.",
+  "objection": "Un visitante mayor o sin datos en el móvil no va a rellenar nada, y entonces tengo que mantener dos sistemas: el QR y algo en papel.",
+  "would_change_my_mind": "Una prueba gratis de un mes y que el anfitrión reciba el aviso también por WhatsApp o Teams, no solo por correo.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 45
+}

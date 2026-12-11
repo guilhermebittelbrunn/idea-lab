@@ -1,0 +1,13 @@
+{
+  "id": "P070",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Llevamos años con el cuaderno en la entrada y funciona. Es verdad que en el simulacro no tuvimos lista de quién estaba, pero eso me lo arreglo con una hoja de salida, no pagando una suscripción todavía.",
+  "objection": "Sin pegatina ni credencial impresa y sin conexión con el torniquete, los visitantes siguen pasando por recepción igual, y tendría que convencer a todos de escanear un QR con su móvil.",
+  "would_change_my_mind": "Un mes de prueba gratis en el que vea la lista de quién está en el edificio durante un simulacro real, y que la auditoría o el jurídico me pidan ese registro por escrito.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 70
+}

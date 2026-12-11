@@ -1,0 +1,13 @@
+{
+  "id": "P056",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já montei meu formulário e a planilha dá conta do registro de entrada. Pagar R$ 143 por mês para trocar uma coisa que funciona não passa pelo financeiro sem um motivo forte.",
+  "objection": "O Google Forms é grátis e já registra nome, horário e aceite. Não vejo o que eu ganho que justifique mensalidade.",
+  "would_change_my_mind": "Uma cobrança do jurídico ou da auditoria dizendo que o formulário não vale como registro, ou um teste grátis em que a lista de quem está no prédio e a exportação para evacuação funcionem sem eu montar nada.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

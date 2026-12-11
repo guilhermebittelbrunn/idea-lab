@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A dor do registro de visitas existe, mas eu não entrego dado pessoal de visitante para um fornecedor que não conheço sem saber onde fica e quem responde por ele. Sem crachá e sem catraca, também não resolve o que a portaria pede hoje.",
+  "objection": "Onde os dados ficam guardados, quem é o operador perante a LGPD e se o meu jurídico aceita esse termo digital como prova numa auditoria. Se vazar, a cobrança cai em mim.",
+  "would_change_my_mind": "Contrato de operador de dados com cláusulas da LGPD, servidor no Brasil, um teste grátis de 30 dias e um cliente parecido com o meu que já passou por auditoria usando o registro.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 170,
+  "price_too_expensive": 300
+}

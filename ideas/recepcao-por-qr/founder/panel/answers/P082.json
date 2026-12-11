@@ -1,0 +1,13 @@
+{
+  "id": "P082",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "O jurídico me cobrou sobre quem lê os nomes do caderno, e aqui tem termo de LGPD, prazo de guarda e exclusão automática. Cabe no cartão sem pedir aprovação, então eu testaria um mês.",
+  "objection": "Pago R$ 143 por mês e ainda não sei se o visitante vai mesmo ler o QR sem ninguém explicando, nem se o termo vale para o jurídico. Sem crachá e sem catraca, se o pessoal da portaria achar ruim eu volto ao caderno.",
+  "would_change_my_mind": "Um teste grátis de 30 dias, ou um modelo de termo que o jurídico aprove antes de eu pagar.",
+  "price_too_cheap": 25,
+  "price_cheap": 60,
+  "price_expensive": 150,
+  "price_too_expensive": 280
+}

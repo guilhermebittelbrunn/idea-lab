@@ -1,0 +1,13 @@
+{
+  "id": "P092",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Uso o caderno ha anos e funciona. Gente de 60 anos que vem aqui nao vai preencher nada no celular, e pagar R$ 143 por mes para trocar uma coisa que nao me apertou nao faz sentido.",
+  "objection": "Visitante idoso ou sem internet no celular nao vai preencher, e eu ia acabar com o caderno e o QR ao mesmo tempo.",
+  "would_change_my_mind": "Uma cobranca formal do juridico ou da auditoria exigindo registro digital, ou um teste gratis de 30 dias que eu visse funcionando com visitante de verdade.",
+  "price_too_cheap": 30,
+  "price_cheap": 70,
+  "price_expensive": 140,
+  "price_too_expensive": 250
+}

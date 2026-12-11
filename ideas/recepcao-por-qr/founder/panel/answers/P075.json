@@ -1,0 +1,13 @@
+{
+  "id": "P075",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "O jurídico já me cobrou o registro de entrada e hoje é caderno ou planilha. R$ 143 por mês por sede cabe no orçamento e a lista de quem está no prédio ajuda no simulado de evacuação. Antes eu compararia com mais dois no Capterra, mas esse preço não me assusta.",
+  "objection": "Visitante idoso ou sem internet no celular não vai preencher, e aí eu fico sem o registro e ainda preciso de um plano B na recepção.",
+  "would_change_my_mind": "Uma opção para o recepcionista preencher no lugar do visitante quando ele não conseguir usar o celular.",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 220,
+  "price_too_expensive": 400
+}

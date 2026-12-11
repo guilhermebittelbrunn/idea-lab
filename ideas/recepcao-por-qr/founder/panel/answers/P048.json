@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso el plan gratuito de otra herramienta que registra y avisa al anfitrión. Solo pagaría si esa me fallara, y hoy no me falla.",
+  "objection": "El plan gratis del competidor ya hace lo básico; no veo por qué pagar 24 euros al mes por algo que ya tengo gratis.",
+  "would_change_my_mind": "Que mi herramienta gratuita dejara de ofrecer el registro o la exportación para evacuación, o que esta tuviera un plan gratis suficiente con el RGPD resuelto y la eliminación automática.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

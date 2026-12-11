@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu comparo três ferramentas antes de assinar qualquer coisa, e essa eu nem acho no Capterra. O preço cabe, mas não sei se o jurídico aceita assinatura no celular como prova.",
+  "objection": "Não sei se a assinatura na tela vale como prova numa auditoria ou num processo. Se o jurídico não aceitar, pago para ter um registro que não serve.",
+  "would_change_my_mind": "Um parecer ou carta de um escritório de advocacia dizendo que o termo assinado no celular vale como prova, mais um mês de teste grátis e avaliações de empresas do meu porte.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P093",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O jurídico quer uma resposta, mas já vi concorrente com plano grátis que registra visitante e avisa o anfitrião. Pagar R$ 143 por mês por algo que o grátis quase faz eu teria que justificar, e eu ainda ia comparar mais duas ferramentas antes.",
+  "objection": "O plano grátis do concorrente já registra e avisa. Por que eu pagaria R$ 1.716 por ano por sede? Também não sei onde os dados ficam nem quem consegue ler os nomes, e foi isso que o jurídico perguntou.",
+  "would_change_my_mind": "Um teste grátis de 30 dias e uma página clara sobre onde os dados ficam e quem acessa, de preferência com o jurídico aprovando, mais um preço perto de R$ 60 por mês.",
+  "price_too_cheap": 25,
+  "price_cheap": 50,
+  "price_expensive": 100,
+  "price_too_expensive": 180
+}

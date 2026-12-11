@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A dor da lista de evacuação é real, mas eu não contrato software sozinha: preciso convencer TI e diretoria por uma ferramenta que não conheço, e o visitante idoso ou sem internet no celular continua sem preencher. Hoje a recepção anota no caderno e ninguém cobra de verdade fora do simulado.",
+  "objection": "E o visitante que não tem internet, é idoso ou não sabe ler QR? Aí eu fico com dois sistemas, o papel e o seu, e TI ainda vai perguntar onde ficam os dados.",
+  "would_change_my_mind": "Um teste grátis de 30 dias que eu rode na recepção, com um plano para quem não consegue usar o celular e uma página pronta para mostrar à TI e ao jurídico sobre a LGPD.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

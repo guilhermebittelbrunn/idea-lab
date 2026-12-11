@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "En el simulacro no tuvimos lista de quién estaba en el edificio y el cuaderno no sirve para eso. Por 24 euros al mes lo pruebo en una sede, no me juego nada.",
+  "objection": "Que los visitantes no escaneen el QR o se vayan sin registrar la salida, y entonces la lista de evacuación sale incompleta igual que con el cuaderno.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

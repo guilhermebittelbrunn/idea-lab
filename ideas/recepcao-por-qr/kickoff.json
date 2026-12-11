@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "product": {
+    "name": "",
+    "tagline": "",
+    "problem": "Escritórios e coworkings pequenos registram visitantes num caderno ou numa planilha: o anfitrião não sabe que a visita chegou, o termo fica sem assinatura, os nomes ficam à vista do visitante seguinte e, quando o DPO, o jurídico ou um simulado de evacuação pergunta, ninguém prova quem entrou nem quem ainda está no prédio.",
+    "audience": "Escritório ou coworking de 10 a 50 pessoas, na Espanha e no Brasil, que recebe clientes e prestadores todos os dias e já foi cobrado por DPO, jurídico ou auditoria sobre o registro de visitas. Persona: a office manager ou responsável administrativa que escolhe e paga a ferramenta no cartão da empresa, sem pedir aprovação de TI.",
+    "valueProposition": "",
+    "mode": "subscription",
+    "pricing": "",
+    "successMetric": "",
+    "outOfScope": "",
+    "competitors": "Vizito (€ 29,95 por sede e mês, QR e termo, sem exclusão de registros)\nVillo (US$ 15 a US$ 20 por mês, QR e termo, em inglês)\nInstaCheckin (grátis numa sede; termo e pré-registro no pago, a partir de US$ 49)\nKisi (Basic grátis; termo no Pro, a partir de US$ 199)\nSwipedOn (US$ 55 a US$ 169 por mês)\nEnvoy (a partir de US$ 131 por mês)\nIRIGuest, SignInSafe, Lobbipad, Archie (Espanha e México)\nTimeTec VMS e Visitor PASS (grátis, Brasil)\nHID Visitor Manager, Wise Offices e Senior (prédios e grandes empresas, Brasil)\nCaderno, Google Forms e planilha",
+    "defaultLocale": "es"
+  },
+  "features": {
+    "onboarding": true,
+    "payments": false,
+    "organizations": false,
+    "notifications": true,
+    "uploads": false,
+    "magicLink": false,
+    "emails": true,
+    "analytics": false
+  },
+  "roles": [
+    {
+      "name": "Usuário",
+      "description": "Usa o produto no painel comum."
+    },
+    {
+      "name": "Admin",
+      "description": "Gerencia usuários e acompanha a operação."
+    }
+  ],
+  "rules": "",
+  "entities": [],
+  "flows": [],
+  "screens": [],
+  "brand": {
+    "primaryColor": "#18181b",
+    "accentColor": "#f4f4f5",
+    "radius": "md",
+    "font": "Geist",
+    "style": "minimal",
+    "tone": "",
+    "references": "",
+    "logoUrl": ""
+  }
+}

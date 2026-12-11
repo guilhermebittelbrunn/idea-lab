@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O problema da lista de evacuação é real aqui, mas o plano grátis do concorrente já registra e avisa o anfitrião. Vou comparar com outras duas ferramentas antes de pagar R$ 143 por mês por algo que o grátis quase resolve.",
+  "objection": "Por que pagar se o plano grátis do concorrente já registra a entrada e avisa? Não vejo o que eu ganho a mais que justifique a mensalidade, e ainda não tem crachá nem catraca.",
+  "would_change_my_mind": "Uma demonstração mostrando que a exportação para evacuação e a exclusão automática pela LGPD não existem no plano grátis do concorrente, ou um teste grátis de 30 dias com a lista funcionando num simulado.",
+  "price_too_cheap": 30,
+  "price_cheap": 70,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

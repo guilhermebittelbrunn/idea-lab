@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A lista de quem está no prédio resolve a dor do simulado, mas eu não consigo contratar software sozinha: preciso de TI e diretoria. Sem crachá e sem integração com a catraca, parece só metade do que a recepção precisa.",
+  "objection": "Não imprime crachá nem liga com a catraca. Vou ter que explicar para TI e diretoria por que mais uma ferramenta, e visitante que não lê o QR ou não tem celular a mão fica fora da lista.",
+  "would_change_my_mind": "Crachá impresso ou integração com a catraca, e um teste grátis de 30 dias que eu possa mostrar para a diretoria com a lista de evacuação funcionando.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 250,
+  "price_too_expensive": 500
+}

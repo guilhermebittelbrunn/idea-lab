@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio no me asusta, pero no puedo contratar un software nuevo sin que TI y la direccion lo aprueben, y un proveedor que guarda datos de visitantes tendria que pasar por el RGPD y por un contrato de encargado de tratamiento. Hoy me arreglo con el cuaderno o un Google Forms.",
+  "objection": "No se quien es esta empresa ni donde guarda los datos de mis visitantes; sin que TI y el juridico lo validen no lo puedo contratar, y eso tarda meses.",
+  "would_change_my_mind": "Que TI o el juridico me pidan ellos mismos una herramienta asi tras la auditoria, y que el proveedor me de un contrato de tratamiento de datos RGPD con servidores en la UE.",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 90
+}

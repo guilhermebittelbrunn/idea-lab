@@ -1,0 +1,243 @@
+{
+ "business": "Recepção por QR (nome de trabalho): registro de visitantes pelo celular, com termo assinado, aviso ao anfitrião e lista de quem está no prédio",
+ "seed": 101804,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 21,
+ "passes": 79,
+ "buy_rate": 0.21,
+ "by_segment": [
+  [
+   "Escritório ou coworking pequeno no Brasil (10 a 50 pessoas)",
+   28,
+   0.25
+  ],
+  [
+   "Escritório ou coworking pequeno na Espanha (10 a 50 pessoas)",
+   28,
+   0.25
+  ],
+  [
+   "Empresa média de escritório na Espanha (50 a 200 pessoas)",
+   22,
+   0.18181818181818182
+  ],
+  [
+   "Empresa média de escritório no Brasil (50 a 200 pessoas)",
+   22,
+   0.13636363636363635
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Compra rápido pelo cartão",
+   10,
+   0.8
+  ],
+  [
+   "Preocupado com dados pessoais",
+   18,
+   0.4444444444444444
+  ],
+  [
+   "Compara três ferramentas",
+   15,
+   0.26666666666666666
+  ],
+  [
+   "Caderno na portaria e satisfeito",
+   22,
+   0.045454545454545456
+  ],
+  [
+   "Precisa de aprovação de TI ou diretoria",
+   12,
+   0.0
+  ],
+  [
+   "Já usa plano grátis de outra ferramenta",
+   8,
+   0.0
+  ],
+  [
+   "Google Forms ou planilha",
+   15,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $30,000",
+   30,
+   0.26666666666666666
+  ],
+  [
+   "$39,000 and up",
+   35,
+   0.22857142857142856
+  ],
+  [
+   "$30,000 to $39,000",
+   35,
+   0.14285714285714285
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   46,
+   [
+    "O caderno resolve há anos e ninguém reclamou. Só mudo se o jurídico ou a auditoria apertar de verdade, e hoje não apertou.",
+    "O caderno funciona há anos e ninguém reclamou. Eu preciso de crachá impresso e de ligação com a catraca, e isso aqui não faz nenhum dos dois, então não troco."
+   ],
+   [
+    "P001",
+    "P009"
+   ]
+  ],
+  [
+   "trust",
+   26,
+   [
+    "Me piden que ponga los datos de todos mis visitantes en manos de una empresa que no conozco, y si el DPO o una auditoría me preguntan, yo soy la que responde. Con una hoja de registro y una carpeta me arreglo, aunque sea menos elegante.",
+    "El precio no es el problema, 24 euros me los aprueban sin pensar. Pero no puedo contratar software nuevo sin que TI y la dirección lo vean, y con datos de visitantes quiero saber dónde se guardan antes de proponerlo."
+   ],
+   [
+    "P002",
+    "P003"
+   ]
+  ],
+  [
+   "price",
+   5,
+   [
+    "Ya hay planes gratis de otros que registran la visita y avisan al anfitrión, así que pagar 24 euros al mes por lo mismo me cuesta justificarlo. Me gusta el QR sin tablet, pero no lo bastante para pagar si lo gratis me cubre.",
+    "O problema da lista de evacuação é real aqui, mas o plano grátis do concorrente já registra e avisa o anfitrião. Vou comparar com outras duas ferramentas antes de pagar R$ 143 por mês por algo que o grátis quase resolve."
+   ],
+   [
+    "P022",
+    "P037"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Nuestra entrada funciona con pegatina de visitante y el torno, y esto ni imprime ni se conecta. Además no puedo contratar software nuevo sin que TI o dirección lo aprueben, así que no lo compro yo sola esta semana.",
+    "A lista de quem está no prédio resolve a dor do simulado, mas eu não consigo contratar software sozinha: preciso de TI e diretoria. Sem crachá e sem integração com a catraca, parece só metade do que a recepção precisa."
+   ],
+   [
+    "P008",
+    "P047"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   20,
+   [
+    "El DPO ya me ha pedido el registro de visitas y ahora es un cuaderno en recepción. Por 24 euros al mes, con cancelación libre, lo pruebo un mes antes de que vuelva a haber una auditoría.",
+    "Con la auditoría pidiéndome el registro de visitantes del último año, 24 euros al mes con tarjeta lo pruebo sin pedir permiso a nadie, y cancelo si no me convence. Hoy lo llevo en un cuaderno y no me sirve para nada cuando me lo piden."
+   ],
+   [
+    "P004",
+    "P012"
+   ]
+  ],
+  [
+   "convenience",
+   1,
+   [
+    "Veinticuatro euros en la tarjeta y cancelo cuando quiera, no tengo que pedir aprobación a nadie. Me quita la libreta de papel y la lista de evacuación la tengo a mano; lo pruebo un mes."
+   ],
+   [
+    "P024"
+   ]
+  ]
+ ],
+ "flip": [
+  "Um parecer ou aval do jurídico dizendo que a assinatura na tela vale como prova, mais um mês de teste grátis para ver se os visitantes usam.",
+  "Um DPA assinado, servidores na UE comprovados, empresa identificável com endereço e CNPJ/CIF, e um teste grátis de 30 dias para mostrar ao DPO antes de pagar.",
+  "Una opción de respaldo para quien no puede usar el móvil (que recepción lo rellene por el visitante), datos alojados en la UE con contrato de encargado del tratamiento listo para pasar a TI, y un mes de prueba gratis.",
+  "Un informe o dictamen legal que confirme que la firma electrónica vale como prueba según el RGPD y la normativa española, más una ficha de seguridad que TI pueda aprobar, y una prueba gratuita de 30 días.",
+  "Um parecer ou carta de um escritório de advocacia dizendo que o termo assinado no celular vale como prova, mais um mês de teste grátis e avaliações de empresas do meu porte.",
+  "Um teste grátis de verdade com meus visitantes, mais um contrato de tratamento de dados que o jurídico aprove, ou ver que a ferramenta grátis que uso não tem exclusão automática nem a lista para evacuação.",
+  "Que TI y dirección lo aprueben tras una prueba gratuita, con un contrato de encargado de tratamiento RGPD claro, y que el registro exportado sirva para la auditoría sin trabajo manual.",
+  "Se imprimisse crachá e integrasse com a catraca, ou se o jurídico exigisse registro digital com assinatura do termo.",
+  "Que la auditoría o el departamento jurídico me exigiera un registro con firma y borrado automático conforme al RGPD, y que pudiera probarlo gratis un mes.",
+  "Un contrato de encargado de tratamiento (DPA) firmado, servidores en la UE, una empresa con nombre y dirección reales, y una prueba gratuita para enseñársela al DPO.",
+  "Contrato de operador de dados com cláusulas da LGPD, servidor no Brasil, um teste grátis de 30 dias e um cliente parecido com o meu que já passou por auditoria usando o registro.",
+  "Que TI o el juridico me pidan ellos mismos una herramienta asi tras la auditoria, y que el proveedor me de un contrato de tratamiento de datos RGPD con servidores en la UE.",
+  "Una prueba gratuita real y que mi asesor juridico me diga que el cuaderno no cumple el RGPD, o que el plan gratis tenga lo basico y solo cobre por la exportacion de evacuacion.",
+  "O jurídico exigir por escrito termo com aviso LGPD e exclusão automática, e eu ver que o grátis e o Forms não entregam isso.",
+  "Una prueba gratuita de 30 días y una comparativa clara con las limitaciones del plan gratis (RGPD, borrado automático, lista de evacuación) que demuestre que lo gratis no me protege ante una auditoría.",
+  "Um parecer ou modelo que o nosso jurídico aceite dizendo que a assinatura no celular vale como prova, ou uma cobrança de auditoria sobre o registro de entrada.",
+  "Teste grátis de 30 dias e um parecer curto sobre a LGPD que eu possa mandar para o jurídico, mostrando onde os dados ficam e quem acessa.",
+  "Que el plan gratis de los otros no tuviera la lista de quien esta en el edificio con exportacion para evacuacion, o que auditoria o juridico me exigieran el registro digital.",
+  "Que el plan gratis de los otros no incluya la firma del NDA en español, el aviso RGPD y el borrado automático, y que me lo pudieran probar un mes gratis.",
+  "Un contrato de encargado de tratamiento (DPA) firmable, servidores en la UE, reseñas verificables de otras oficinas y una prueba gratuita para enseñársela a jurídico.",
+  "Contrato de encarregado do tratamento (DPA) já pronto, servidores na UE, empresa identificada com CNPJ ou CIF, e um mês de teste grátis com o meu jurídico revisando.",
+  "Que un auditor o el departamento jurídico me exija un registro con firma de confidencialidad y borrado automático, y que pueda probarlo gratis un mes con mis visitantes reales.",
+  "Servidores en la UE, contrato de encargado de tratamiento firmado y una prueba gratis de 30 días con un cliente de mi sector que pueda llamar.",
+  "Que jurídico o auditoría nos exigiera un registro con firma de confidencialidad y exportación para evacuación, y que se pudiera probar un mes gratis.",
+  "Ver o termo e o registro aceitos pelo jurídico e pela auditoria, e a TI liberando, com crachá ou integração com a catraca no plano.",
+  "Um teste grátis de 30 dias que eu rode na recepção, com um plano para quem não consegue usar o celular e uma página pronta para mostrar à TI e ao jurídico sobre a LGPD.",
+  "Uma cobrança concreta da auditoria ou do jurídico dizendo que o caderno não serve mais, ou um teste grátis de 30 dias que eu possa mostrar para a diretoria.",
+  "Reseñas de empresas parecidas a la mía y una prueba gratis de un mes con mi recepcionista, para ver si los visitantes de verdad lo rellenan y la lista de evacuación sale completa.",
+  "Uma demonstração mostrando que a exportação para evacuação e a exclusão automática pela LGPD não existem no plano grátis do concorrente, ou um teste grátis de 30 dias com a lista funcionando num simulado.",
+  "Que mi departamento jurídico o una auditoría me exigiera un registro con firma y borrado automático que mi formulario no cumple, y que el proveedor tuviera servidores en la UE y un contrato de encargado de tratamiento claro.",
+  "Um parecer ou exemplo de auditoria/jurídico aceitando a assinatura digital como prova, mais um mês de teste grátis para ver se o visitante realmente usa.",
+  "Um documento claro de LGPD (contrato de operador, local dos dados em servidor no Brasil, relatório de exclusão) que eu possa mostrar ao jurídico, mais um teste grátis de 30 dias com a recepção real.",
+  "Un plan gratuito para probarlo con visitantes reales, o que mi auditor me exigiera un registro con firma y borrado automático que el formulario no cumple.",
+  "Que una auditoria o el departamento juridico me exija un registro digital con firma y borrado automatico, o que se integre con el control de acceso que ya tenemos.",
+  "Uma cobrança concreta do jurídico ou da auditoria exigindo registro com assinatura de termo, ou um período grátis que provasse que o visitante preenche sem fila.",
+  "Um parecer ou texto claro de advogado dizendo que a assinatura no celular vale como prova e que o registro atende a LGPD, ou o jurídico pedindo a ferramenta por escrito.",
+  "Crachá impresso ou integração com a catraca, e um teste grátis de 30 dias que eu possa mostrar para a diretoria com a lista de evacuação funcionando.",
+  "Que mi herramienta gratuita dejara de ofrecer el registro o la exportación para evacuación, o que esta tuviera un plan gratis suficiente con el RGPD resuelto y la eliminación automática.",
+  "Uma cobrança concreta do jurídico ou da auditoria que o caderno não atenda, ou um teste grátis de 30 dias que mostre que o visitante preenche sozinho sem eu ajudar.",
+  "Reseñas verificables de otras oficinas en España y confirmación de que la firma y el registro valen ante auditoría o jurídico, aunque siga sin imprimir credencial.",
+  "Um parecer ou texto claro dizendo que a assinatura no celular vale para o jurídico e a auditoria, mais um mês grátis para testar com visitantes de verdade.",
+  "Que la auditoría o el jurídico exigieran por escrito un registro digital con firma, y que me dieran un documento de protección de datos listo para que TI y la dirección lo aprueben.",
+  "Que el jurídico lo apruebe por escrito, con un contrato de encargado de tratamiento (RGPD) y servidores en la UE, y una prueba gratis para comprobarlo.",
+  "Um teste grátis de 30 dias. Ou o jurídico ou a auditoria me dizer que o formulário não vale como registro, por causa da assinatura do termo e da exclusão dos dados.",
+  "Uma cobrança do jurídico ou da auditoria dizendo que o formulário não vale como registro, ou um teste grátis em que a lista de quem está no prédio e a exportação para evacuação funcionem sem eu montar nada.",
+  "Ver o simulado de evacuação funcionando com a lista de quem está no prédio, num teste grátis de 30 dias, e uma diferença clara frente ao plano grátis.",
+  "Que TI o la dirección lo aprobaran, con datos alojados en la UE, contrato de encargado de tratamiento firmado y algún cliente conocido de mi tamaño que ya lo use, más una prueba gratis.",
+  "Um parecer ou exemplo de que a assinatura e o registro são aceitos em auditoria, mais um teste grátis de 30 dias.",
+  "Contrato de operador de dados (DPA) com servidores no Brasil ou na UE, um caso de cliente parecido com o meu e um teste grátis de 30 dias na minha recepção.",
+  "Um parecer ou texto curto que o jurídico possa ler, dizendo que a assinatura no celular vale como aceite do termo, e onde os dados ficam guardados e quem acessa. Um teste grátis de 30 dias também ajudaria.",
+  "Que mi asesor jurídico o una auditoría me exigiera un registro con firma y borrado automático por RGPD, y que viera que esto lo cubre mejor que el plan gratuito, con una prueba gratis.",
+  "O jurídico me mandar por escrito que o caderno não serve e que o termo e a exclusão automática precisam estar num sistema assim, ou um teste grátis de 30 dias para eu mostrar a ele.",
+  "Ver que o plano grátis do concorrente não tem saída registrada nem exportação para evacuação, ou um preço perto de R$ 50 por mês, ou um teste grátis em que eu veja a lista de evacuação funcionando.",
+  "Servidores na UE, contrato de encargado de tratamiento (DPA) já pronto para assinar e uma empresa com nome e endereço verificáveis, mais um mês de teste grátis.",
+  "Que me demuestren que la lista de evacuación sale completa y con las salidas registradas, algo que el plan gratis no haga, y una prueba gratuita de un mes en mi sede.",
+  "Contrato de operador de dados (DPA) claro, servidores no Brasil ou garantia por escrito da LGPD, e um teste grátis de 30 dias para eu mostrar ao jurídico.",
+  "Un mes de prueba gratis en el que vea la lista de quién está en el edificio durante un simulacro real, y que la auditoría o el jurídico me pidan ese registro por escrito.",
+  "Que alguien con peso legal (un abogado o una auditoría) me confirme que esa firma vale como prueba, y una prueba gratis de un mes para ver si la lista de evacuación sale bien.",
+  "Una nota clara de que la firma y el registro valen como prueba bajo el RGPD, más opiniones reales de empresas parecidas y una prueba gratuita para enseñársela a jurídico.",
+  "Uma cobrança formal do jurídico ou da auditoria exigindo registro digital com termo assinado, ou um teste grátis de 30 dias que eu visse funcionando com visitantes reais.",
+  "Um teste grátis de 30 dias e uma cobrança do jurídico ou da auditoria dizendo que meu formulário não serve como registro válido.",
+  "Se a auditoria ou o jurídico recusasse a minha planilha, ou se eu visse uma demonstração de que a lista de quem está no prédio e a exportação para evacuação funcionam e o plano grátis do concorrente não faz isso.",
+  "Se o jurídico ou a auditoria exigisse exclusão automática e assinatura de termo com validade e eu não conseguisse fazer isso no meu formulário, ou um plano grátis ou bem mais barato para testar.",
+  "Que mi herramienta gratis me limitara o me fallara, o que esto me dé algo que ella no tenga, como una respuesta clara y documentada para el jurídico sobre quién accede a los datos y borrado automático garantizado.",
+  "Que mi asesoría jurídica o un auditor me confirmara por escrito que este registro y la firma digital valen como prueba, o que un incidente o una auditoría me obligara a mejorar el registro.",
+  "Un dictamen o ejemplo de que la firma digital sirve como prueba, o que la herramienta gratis que uso me falle o limite las visitas.",
+  "Una prueba gratis de un mes y que el anfitrión reciba el aviso también por WhatsApp o Teams, no solo por correo.",
+  "Reseñas verificables de otras oficinas españolas, servidores en la UE con contrato de encargado de tratamiento (DPA) firmado y una prueba gratuita para ver la lista de evacuación funcionando.",
+  "Uma versão grátis ou barata que o jurídico validasse por escrito, com a exclusão automática e o termo da LGPD funcionando, ou um teste de 30 dias sem cartão.",
+  "O jurídico exigir por escrito um registro com termo assinado e prazo de guarda, ou uma auditoria apontar o caderno como falha.",
+  "Uma cobranca formal do juridico ou da auditoria exigindo registro digital, ou um teste gratis de 30 dias que eu visse funcionando com visitante de verdade.",
+  "Um teste grátis de 30 dias e uma página clara sobre onde os dados ficam e quem acessa, de preferência com o jurídico aprovando, mais um preço perto de R$ 60 por mês.",
+  "Um parecer ou texto claro de que a assinatura eletrônica serve como prova, aceito pela auditoria, e um mês de teste grátis para eu comparar com o meu formulário.",
+  "Um plano grátis que cubra o básico, ou integração com a catraca e crachá impresso.",
+  "Um parecer ou checklist de jurídico dizendo que o registro e a assinatura servem para LGPD e auditoria, com contrato de operador de dados e servidor no Brasil, e um teste grátis de 30 dias para eu mostrar ao jurídico.",
+  "Contrato de encargado de tratamiento (DPA) listo, servidores en la UE y una prueba gratis de un mes en mi sede con la plantilla revisada por alguien de jurídico.",
+  "Que ya me hayan reclamado el registro en una auditoría o que dirección lo pida, y tener una ficha para TI con dónde se alojan los datos (UE) y el contrato de encargado de tratamiento.",
+  "Que una auditoría o el jurídico me exigieran formalmente el registro digital, y que el proveedor mostrara contrato de encargado de tratamiento y servidores en la UE.",
+  "Um plano grátis para teste de verdade, ou crachá impresso e integração com a catraca incluídos."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 100
+}

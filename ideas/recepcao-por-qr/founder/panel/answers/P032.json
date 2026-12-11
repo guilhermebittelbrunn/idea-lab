@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoje a gente usa o caderno na portaria e funciona, mesmo que o jurídico reclame de vez em quando. Não consigo contratar software novo sem a diretoria e a TI aprovarem, e isso não anda em um mês.",
+  "objection": "Preciso convencer a diretoria a pagar por algo que o caderno ou um Google Forms já resolve, e o visitante que chega com pressa pode nem querer ler um QR e assinar no celular.",
+  "would_change_my_mind": "Uma cobrança concreta da auditoria ou do jurídico dizendo que o caderno não serve mais, ou um teste grátis de 30 dias que eu possa mostrar para a diretoria.",
+  "price_too_cheap": 30,
+  "price_cheap": 70,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

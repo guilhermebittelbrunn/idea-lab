@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O jurídico quer saber quem lê os nomes, mas eu resolvo isso com um Google Forms no QR e uma planilha com acesso restrito, de graça. Antes de pagar R$ 143 por mês eu abriria o Capterra e compararia com mais duas opções.",
+  "objection": "Pagar R$ 1.716 por ano por algo que o caderno ou o Google Forms já fazem. Também não sei se o jurídico aceita um produto que ninguém conhece guardando os dados dos visitantes.",
+  "would_change_my_mind": "Teste grátis de 30 dias e um parecer curto sobre a LGPD que eu possa mandar para o jurídico, mostrando onde os dados ficam e quem acessa.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 119,
+  "price_too_expensive": 199
+}

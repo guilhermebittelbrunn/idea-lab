@@ -1,17 +1,18 @@
 {
   "business": "Recepção por QR (nome de trabalho): registro de visitantes pelo celular, com termo assinado, aviso ao anfitrião e lista de quem está no prédio",
-  "target": "Gerente administrativo, responsável por facilities ou recepcionista de empresa de 10 a 200 funcionários (escritório, indústria leve, coworking) que recebe visitantes e prestadores todos os dias",
-  "where": "Espanha, México, Brasil, Portugal; compra online com cartão",
+  "target": "Gerente administrativo, responsável por facilities ou recepcionista de escritório ou coworking de 10 a 200 pessoas que recebe clientes, prestadores e visitantes todos os dias e já foi cobrado por jurídico, auditoria ou simulado de evacuação sobre o registro de entrada",
+  "where": "Espanha (compra em euro) e Brasil (compra em reais), online com cartão",
   "age": [28, 58],
   "segments": [
-    {"name": "Escritório ou coworking pequeno (10 a 50 pessoas)", "share": 0.45, "income": [18000, 45000]},
-    {"name": "Empresa média com uma sede (50 a 200 pessoas)", "share": 0.35, "income": [30000, 70000]},
-    {"name": "Indústria leve ou prestador de serviço com termo de segurança", "share": 0.20, "income": [25000, 60000]}
+    {"name": "Escritório ou coworking pequeno na Espanha (10 a 50 pessoas)", "share": 0.28, "income": [24000, 48000]},
+    {"name": "Empresa média de escritório na Espanha (50 a 200 pessoas)", "share": 0.22, "income": [30000, 60000]},
+    {"name": "Escritório ou coworking pequeno no Brasil (10 a 50 pessoas)", "share": 0.28, "income": [14000, 32000]},
+    {"name": "Empresa média de escritório no Brasil (50 a 200 pessoas)", "share": 0.22, "income": [20000, 45000]}
   ],
   "behaviours": [
-    {"name": "Caderno na portaria e satisfeito", "share": 0.25, "how": "Usa o caderno há anos e só muda se algo apertar."},
+    {"name": "Caderno na portaria e satisfeito", "share": 0.22, "how": "Usa o caderno há anos e só muda se algo apertar."},
     {"name": "Google Forms ou planilha", "share": 0.15, "how": "Montou um formulário próprio e acha que basta."},
-    {"name": "Preocupado com dados pessoais", "share": 0.15, "how": "Já foi cobrado por jurídico ou auditoria sobre o registro de visitas."},
+    {"name": "Preocupado com dados pessoais", "share": 0.18, "how": "Já foi cobrado por jurídico, DPO ou auditoria sobre o registro de visitas."},
     {"name": "Compara três ferramentas", "share": 0.15, "how": "Abre Capterra, lê as avaliações e pede preço."},
     {"name": "Compra rápido pelo cartão", "share": 0.10, "how": "Resolve problema pequeno com assinatura no cartão sem pedir aprovação."},
     {"name": "Precisa de aprovação de TI ou diretoria", "share": 0.12, "how": "Não pode contratar software novo sem outra pessoa aprovar."},
@@ -28,7 +29,8 @@
   "habits": [
     "o visitante chega e a recepção está vazia ou dividida com outro andar",
     "o anfitrião só descobre a visita quando ela liga do térreo",
-    "a auditoria de segurança pediu o registro de prestadores do último ano",
-    "o simulado de evacuação não tem lista de quem estava no prédio"
+    "a auditoria de segurança ou o jurídico pediu o registro de visitantes do último ano",
+    "o simulado de evacuação não tem lista de quem estava no prédio",
+    "o jurídico perguntou para que serve o caderno de visitas e quem pode ler os nomes"
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "id": "P074",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Uso o caderno há anos e ninguém nunca reclamou. Só mudo se o jurídico ou a auditoria apertar de verdade, e hoje não apertou.",
+  "objection": "O caderno ou o Google Forms já resolvem, de graça. Pagar R$ 1.716 por ano para trocar algo que funciona, e ainda ter que convencer visitante a ler QR, não me convence.",
+  "would_change_my_mind": "Uma cobrança formal do jurídico ou da auditoria exigindo registro digital com termo assinado, ou um teste grátis de 30 dias que eu visse funcionando com visitantes reais.",
+  "price_too_cheap": 39,
+  "price_cheap": 69,
+  "price_expensive": 119,
+  "price_too_expensive": 180
+}

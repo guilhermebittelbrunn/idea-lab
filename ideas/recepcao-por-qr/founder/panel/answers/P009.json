@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O caderno funciona há anos e ninguém reclamou. Eu preciso de crachá impresso e de ligação com a catraca, e isso aqui não faz nenhum dos dois, então não troco.",
+  "objection": "Não imprime crachá nem integra com a catraca. Ia ficar com dois sistemas na portaria, o caderno e isso, e a recepção ia continuar preferindo o caderno.",
+  "would_change_my_mind": "Se imprimisse crachá e integrasse com a catraca, ou se o jurídico exigisse registro digital com assinatura do termo.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

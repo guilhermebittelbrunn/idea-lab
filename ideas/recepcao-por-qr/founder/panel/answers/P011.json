@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me han llamado la atención por el registro de visitas y esto lo resuelve en teoría, pero estaría poniendo los datos de mis visitantes en manos de una empresa que no conozco. Sin saber quién es ni dónde guarda los datos, no se lo propongo a mi DPO.",
+  "objection": "Los datos personales de mis visitantes quedarían con una empresa desconocida, y si hay un problema el responsable ante auditoría sigo siendo yo.",
+  "would_change_my_mind": "Un contrato de encargado de tratamiento (DPA) firmado, servidores en la UE, una empresa con nombre y dirección reales, y una prueba gratuita para enseñársela al DPO.",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 45,
+  "price_too_expensive": 90
+}

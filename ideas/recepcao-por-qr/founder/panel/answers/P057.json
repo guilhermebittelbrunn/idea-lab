@@ -1,0 +1,13 @@
+{
+  "id": "P057",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho um formulário próprio e sei que existe plano grátis que registra e avisa. Pagar R$ 143 por mês para trocar o que já funciona mais ou menos eu não aprovo fácil.",
+  "objection": "O plano grátis do concorrente já registra e avisa, e meu formulário já cobre o básico. O que eu ganho a mais para pagar R$ 1.716 por ano?",
+  "would_change_my_mind": "Ver o simulado de evacuação funcionando com a lista de quem está no prédio, num teste grátis de 30 dias, e uma diferença clara frente ao plano grátis.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

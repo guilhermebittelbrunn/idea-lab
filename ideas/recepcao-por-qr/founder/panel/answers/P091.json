@@ -1,0 +1,13 @@
+{
+  "id": "P091",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O caderno funciona há anos e custa quase nada. O jurídico fez uma pergunta, mas isso se resolve com uma folha de aviso e um armário trancado, não com mais uma mensalidade.",
+  "objection": "R$ 143 por mês para trocar um caderno que já uso, sendo que o Google Forms resolve de graça. Ainda teria que convencer o jurídico de que o sistema é seguro e explicar para visitantes mais velhos como ler QR.",
+  "would_change_my_mind": "O jurídico exigir por escrito um registro com termo assinado e prazo de guarda, ou uma auditoria apontar o caderno como falha.",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 100,
+  "price_too_expensive": 180
+}

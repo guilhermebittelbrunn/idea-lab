@@ -1,0 +1,13 @@
+{
+  "id": "P088",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O plano grátis do concorrente já registra e avisa o anfitrião, então não vou pagar R$ 143 por mês só por causa do termo em português com LGPD. Eu abriria o Capterra, compararia com os grátis e provavelmente ficaria com um deles.",
+  "objection": "Por que pagar R$ 143 por mês se o grátis do concorrente já faz o registro e o aviso? Também não sei se o termo e a exclusão automática bastam para o jurídico, e sem crachá nem catraca ainda sobra trabalho na recepção.",
+  "would_change_my_mind": "Uma versão grátis ou barata que o jurídico validasse por escrito, com a exclusão automática e o termo da LGPD funcionando, ou um teste de 30 dias sem cartão.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 119,
+  "price_too_expensive": 199
+}

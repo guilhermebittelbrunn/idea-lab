@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O caderno funciona há anos e ninguém reclamou. Só mudo se o jurídico ou a auditoria apertar, e hoje não está apertando.",
+  "objection": "Não sei se a assinatura no celular vale como prova se alguém questionar. Também tenho dúvida se o visitante vai parar para ler um QR em vez de só falar com a recepção.",
+  "would_change_my_mind": "Um parecer ou modelo que o nosso jurídico aceite dizendo que a assinatura no celular vale como prova, ou uma cobrança de auditoria sobre o registro de entrada.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 140,
+  "price_too_expensive": 250
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P086",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "24 euros al mes lo pago con la tarjeta sin pedirle permiso a nadie, y me quita de encima el cuaderno de visitas que no sirve cuando auditoría o un simulacro de evacuación me piden quién está en el edificio. Lo pruebo un mes y, si funciona, me quedo.",
+  "objection": "Hay visitantes mayores o sin datos en el móvil que no van a rellenar nada, y entonces acabo con el cuaderno y con el QR a la vez.",
+  "would_change_my_mind": "Que el recepcionista pueda registrar a un visitante desde su propio equipo cuando no puede usar el móvil.",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 90
+}

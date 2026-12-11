@@ -1,0 +1,13 @@
+{
+  "id": "P068",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A lista de quem está no prédio resolve a dor do simulado, mas eu esperava crachá e ligação com a catraca, e isso não vem. Dados de visitante num serviço que não conheço, sem saber onde ficam guardados, não passo pelo jurídico assim.",
+  "objection": "Onde os dados dos visitantes ficam guardados, quem é o operador e se o termo e a exclusão automática aguentam uma auditoria. Sem isso e sem crachá, o visitante lê um QR na porta e ninguém confere se ele realmente preencheu.",
+  "would_change_my_mind": "Contrato de operador de dados (DPA) claro, servidores no Brasil ou garantia por escrito da LGPD, e um teste grátis de 30 dias para eu mostrar ao jurídico.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 300
+}

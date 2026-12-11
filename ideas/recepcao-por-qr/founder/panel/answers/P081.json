@@ -1,0 +1,13 @@
+{
+  "id": "P081",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso el plan gratis de otra herramienta que registra y avisa al anfitrión. Solo pagaría si me falla, y de momento no me ha fallado.",
+  "objection": "El plan gratis de la competencia ya hace lo mismo. ¿Por qué voy a pagar 24 euros al mes si lo que me preguntó el jurídico es quién puede leer los nombres, y eso no lo resuelve solo un QR?",
+  "would_change_my_mind": "Que mi herramienta gratis me limitara o me fallara, o que esto me dé algo que ella no tenga, como una respuesta clara y documentada para el jurídico sobre quién accede a los datos y borrado automático garantizado.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 45
+}

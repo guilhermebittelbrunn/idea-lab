@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já fui cobrada sobre o registro de visitas, e o termo com aviso LGPD, prazo de guarda e exclusão automática resolve exatamente isso. O aviso por e-mail ao anfitrião também acaba com a visita ligando do térreo. Por R$ 143 por mês eu testo uma sede sem pedir verba.",
+  "objection": "Estou entregando dados pessoais de visitantes para um fornecedor que não conheço. Onde ficam os dados, quem é o operador e se o jurídico aceita sem contrato. Também não imprime crachá nem liga com a catraca, então talvez eu ainda precise de outra coisa junto.",
+  "would_change_my_mind": "Um contrato de operador de dados (DPA) pronto, com informação de onde os dados ficam armazenados, para eu mostrar ao jurídico.",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

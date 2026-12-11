@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho meu formulário no Google Forms e uma planilha, e para mim isso basta para mostrar à auditoria. Sei que tem concorrente com plano grátis que também registra e avisa, então não vou pagar R$ 143 por mês por algo que já resolvo de graça.",
+  "objection": "Por que pagar se o meu formulário e o plano grátis do concorrente já registram a entrada? Não vejo o que muda para a auditoria.",
+  "would_change_my_mind": "Se a auditoria ou o jurídico recusasse a minha planilha, ou se eu visse uma demonstração de que a lista de quem está no prédio e a exportação para evacuação funcionam e o plano grátis do concorrente não faz isso.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 150,
+  "price_too_expensive": 300
+}

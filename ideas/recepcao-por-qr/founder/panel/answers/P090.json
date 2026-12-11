@@ -1,0 +1,13 @@
+{
+  "id": "P090",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Se a auditoria pediu o registro do ano passado e eu só tenho um caderno rasgado, R$ 143 por mês é pouco perto do problema. Eu testaria uma sede e só ficaria se a lista de quem está no prédio funcionasse de verdade.",
+  "objection": "O Google Forms já faz o cadastro de graça. Não sei se a assinatura no celular vale para o jurídico, nem se o visitante vai parar para ler um QR na porta.",
+  "would_change_my_mind": "Teste grátis de uns 14 dias e uma frase do fornecedor, ou de outro cliente, confirmando que o jurídico aceita o termo assinado assim.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 190,
+  "price_too_expensive": 350
+}

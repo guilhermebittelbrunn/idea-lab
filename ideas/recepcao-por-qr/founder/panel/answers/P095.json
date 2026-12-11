@@ -1,0 +1,13 @@
+{
+  "id": "P095",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso o plano grátis de outra ferramenta e só pago se ela falhar. Pagar R$ 143 por mês por algo que não imprime crachá nem liga com a catraca não me convence.",
+  "objection": "Não imprime crachá e não integra com a catraca, que é o que eu preciso. Pagar por sede por uma coisa que o grátis já faz mais ou menos não fecha.",
+  "would_change_my_mind": "Um plano grátis que cubra o básico, ou integração com a catraca e crachá impresso.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

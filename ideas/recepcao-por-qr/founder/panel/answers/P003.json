@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio no es el problema, 24 euros me los aprueban sin pensar. Pero no puedo contratar software nuevo sin que TI y la dirección lo vean, y con datos de visitantes quiero saber dónde se guardan antes de proponerlo.",
+  "objection": "Un visitante mayor o sin datos en el móvil no va a rellenar nada, y entonces tengo que mantener un papel igualmente. Además, si la lista de evacuación falla ese día, la responsable soy yo.",
+  "would_change_my_mind": "Una opción de respaldo para quien no puede usar el móvil (que recepción lo rellene por el visitante), datos alojados en la UE con contrato de encargado del tratamiento listo para pasar a TI, y un mes de prueba gratis.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 60,
+  "price_too_expensive": 150
+}

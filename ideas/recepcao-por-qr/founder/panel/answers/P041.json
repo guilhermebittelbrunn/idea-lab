@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoje a gente resolve com caderno na portaria e um Google Forms, e quando o jurídico pediu o registro do ano eu consegui montar. R$ 143 por mês é mais uma assinatura para justificar, e eu preciso de um motivo maior do que 'fica mais bonito'.",
+  "objection": "Onde ficam os dados dos visitantes e quem é o operador deles? Se eu entrego isso a um fornecedor que não conheço e vaza, quem responde sou eu perante o jurídico e o DPO. Além disso, o visitante precisa ler o QR e preencher no celular, e muita gente vai ignorar ou reclamar.",
+  "would_change_my_mind": "Um documento claro de LGPD (contrato de operador, local dos dados em servidor no Brasil, relatório de exclusão) que eu possa mostrar ao jurídico, mais um teste grátis de 30 dias com a recepção real.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 280
+}

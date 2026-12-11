@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya me apaño con una hoja de registro y, si hiciera falta, con un formulario gratuito. Solo pagaría si lo que uso fallara en una auditoría, y hoy no ha fallado.",
+  "objection": "Son 288 euros al año por algo que un formulario con QR gratis hace a medias. No veo qué gano que justifique pedir presupuesto a dirección.",
+  "would_change_my_mind": "Un plan gratuito para probarlo con visitantes reales, o que mi auditor me exigiera un registro con firma y borrado automático que el formulario no cumple.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

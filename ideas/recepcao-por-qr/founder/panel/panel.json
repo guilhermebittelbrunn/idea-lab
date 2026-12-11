@@ -1,0 +1,100 @@
+{
+ "n": 100,
+ "seed": 101804,
+ "customer": {
+  "business": "Recepção por QR (nome de trabalho): registro de visitantes pelo celular, com termo assinado, aviso ao anfitrião e lista de quem está no prédio",
+  "target": "Gerente administrativo, responsável por facilities ou recepcionista de escritório ou coworking de 10 a 200 pessoas que recebe clientes, prestadores e visitantes todos os dias e já foi cobrado por jurídico, auditoria ou simulado de evacuação sobre o registro de entrada",
+  "where": "Espanha (compra em euro) e Brasil (compra em reais), online com cartão",
+  "age": [
+   28,
+   58
+  ],
+  "segments": [
+   {
+    "name": "Escritório ou coworking pequeno na Espanha (10 a 50 pessoas)",
+    "share": 0.28,
+    "income": [
+     24000,
+     48000
+    ]
+   },
+   {
+    "name": "Empresa média de escritório na Espanha (50 a 200 pessoas)",
+    "share": 0.22,
+    "income": [
+     30000,
+     60000
+    ]
+   },
+   {
+    "name": "Escritório ou coworking pequeno no Brasil (10 a 50 pessoas)",
+    "share": 0.28,
+    "income": [
+     14000,
+     32000
+    ]
+   },
+   {
+    "name": "Empresa média de escritório no Brasil (50 a 200 pessoas)",
+    "share": 0.22,
+    "income": [
+     20000,
+     45000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Caderno na portaria e satisfeito",
+    "share": 0.22,
+    "how": "Usa o caderno há anos e só muda se algo apertar."
+   },
+   {
+    "name": "Google Forms ou planilha",
+    "share": 0.15,
+    "how": "Montou um formulário próprio e acha que basta."
+   },
+   {
+    "name": "Preocupado com dados pessoais",
+    "share": 0.18,
+    "how": "Já foi cobrado por jurídico, DPO ou auditoria sobre o registro de visitas."
+   },
+   {
+    "name": "Compara três ferramentas",
+    "share": 0.15,
+    "how": "Abre Capterra, lê as avaliações e pede preço."
+   },
+   {
+    "name": "Compra rápido pelo cartão",
+    "share": 0.1,
+    "how": "Resolve problema pequeno com assinatura no cartão sem pedir aprovação."
+   },
+   {
+    "name": "Precisa de aprovação de TI ou diretoria",
+    "share": 0.12,
+    "how": "Não pode contratar software novo sem outra pessoa aprovar."
+   },
+   {
+    "name": "Já usa plano grátis de outra ferramenta",
+    "share": 0.08,
+    "how": "Usa o plano grátis de um concorrente e só paga se ele falhar."
+   }
+  ],
+  "objections": [
+   "O caderno ou o Google Forms já resolvem",
+   "O plano grátis do concorrente já registra e avisa",
+   "Não sei se a assinatura na tela vale como prova",
+   "Meus dados de visitantes ficam com uma empresa que não conheço",
+   "Visitante idoso ou sem internet no celular não vai preencher",
+   "Preciso de crachá impresso e integração com a catraca"
+  ],
+  "habits": [
+   "o visitante chega e a recepção está vazia ou dividida com outro andar",
+   "o anfitrião só descobre a visita quando ela liga do térreo",
+   "a auditoria de segurança ou o jurídico pediu o registro de visitantes do último ano",
+   "o simulado de evacuação não tem lista de quem estava no prédio",
+   "o jurídico perguntou para que serve o caderno de visitas e quem pode ler os nomes"
+  ]
+ },
+ "pitch": "Recepção por QR (nome de trabalho): o visitante lê um QR na entrada, preenche os dados e assina o termo de confidencialidade ou de segurança no próprio celular, sem baixar app e sem tablet na recepção.\nO anfitrião recebe o aviso por e-mail na hora, e você vê a lista de quem está no prédio agora, com saída registrada e exportação para evacuação.\nTermo pronto no seu idioma (espanhol ou português), com aviso de dados no formato do RGPD ou da LGPD, prazo de guarda configurável e exclusão automática dos registros vencidos.\nPreço por sede, no seu país: na Espanha € 24 por mês (€ 288 no ano); no Brasil R$ 143 por mês (R$ 1.716 no ano). Cobrança no cartão, cancela quando quiser. Não imprime crachá nem liga com catraca."
+}

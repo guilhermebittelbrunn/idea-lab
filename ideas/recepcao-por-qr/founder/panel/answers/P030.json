@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu preciso de crachá impresso e integração com a catraca, e isso aqui não faz nenhum dos dois. Também não posso contratar software novo sem TI ou a diretoria aprovarem, então não fecho nada sozinho.",
+  "objection": "Sem crachá e sem catraca, o visitante ainda precisaria de algo na entrada, e eu teria dois sistemas. Também não sei se a assinatura no celular vale como prova para a auditoria e o jurídico.",
+  "would_change_my_mind": "Ver o termo e o registro aceitos pelo jurídico e pela auditoria, e a TI liberando, com crachá ou integração com a catraca no plano.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

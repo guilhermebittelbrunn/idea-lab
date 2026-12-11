@@ -1,0 +1,13 @@
+{
+  "id": "P094",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já montei meu formulário no Google Forms e ele alimenta uma planilha, então acho que resolve o que a auditoria pediu. Pagar R$ 143 por mês para trocar uma coisa que funciona de graça não é prioridade.",
+  "objection": "Não sei se a assinatura feita na tela do celular vale como prova para o jurídico ou para a auditoria. Se não valer, pago por uma coisa que meu formulário já faz.",
+  "would_change_my_mind": "Um parecer ou texto claro de que a assinatura eletrônica serve como prova, aceito pela auditoria, e um mês de teste grátis para eu comparar com o meu formulário.",
+  "price_too_cheap": 40,
+  "price_cheap": 70,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

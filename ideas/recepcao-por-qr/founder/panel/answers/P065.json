@@ -1,0 +1,13 @@
+{
+  "id": "P065",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "O jurídico já me cobrou sobre o caderno de visitas, e um aviso de LGPD com prazo de guarda e exclusão automática resolve a parte que mais me incomoda. Por R$ 143 por mês eu testo numa sede sem pedir verba a ninguém.",
+  "objection": "Não sei se a assinatura na tela do celular vale como prova se alguém questionar. Preciso que o jurídico aceite isso antes de largar o caderno.",
+  "would_change_my_mind": "Um parecer ou modelo de termo que o meu jurídico aceite, e saber onde os dados ficam guardados e quem tem acesso.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 220,
+  "price_too_expensive": 400
+}

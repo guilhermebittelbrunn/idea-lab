@@ -1,0 +1,13 @@
+{
+  "id": "P066",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio es razonable y el problema es real, me lo pidieron en la última auditoría. Pero no voy a poner los datos de mis visitantes en manos de una empresa que no conozco sin saber dónde se alojan y sin un contrato de encargado de tratamiento.",
+  "objection": "Meus dados de visitantes ficam com uma empresa que não conheço: onde ficam os servidores, quem acessa, e se eu assino um DPA. Se vazar, a responsabilidade perante a AEPD é minha.",
+  "would_change_my_mind": "Servidores na UE, contrato de encargado de tratamiento (DPA) já pronto para assinar e uma empresa com nome e endereço verificáveis, mais um mês de teste grátis.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 60
+}

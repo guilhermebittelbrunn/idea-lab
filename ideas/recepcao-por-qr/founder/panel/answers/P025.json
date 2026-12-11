@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me piden que ponga los datos de todos mis visitantes en manos de una empresa que no conozco, y si el DPO o una auditoría me pregunta, soy yo quien responde. Un aviso de datos en formato RGPD en la web no me basta para fiarme.",
+  "objection": "Meus dados de visitantes ficam com uma empresa que não conheço: onde ficam guardados, quem é o encarregado do tratamento e se há contrato de tratamento de dados.",
+  "would_change_my_mind": "Contrato de encarregado do tratamento (DPA) já pronto, servidores na UE, empresa identificada com CNPJ ou CIF, e um mês de teste grátis com o meu jurídico revisando.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

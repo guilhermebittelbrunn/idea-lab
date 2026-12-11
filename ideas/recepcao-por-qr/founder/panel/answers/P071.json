@@ -1,0 +1,13 @@
+{
+  "id": "P071",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo un Google Forms y una hoja que montamos nosotros y me parece que basta. 24 euros al mes por algo que ya hago gratis no lo veo, aunque el simulacro de evacuación me dejó mal.",
+  "objection": "No sé si la firma en la pantalla vale como prueba si viene un auditor o un abogado, y no quiero pagar para descubrirlo después.",
+  "would_change_my_mind": "Que alguien con peso legal (un abogado o una auditoría) me confirme que esa firma vale como prueba, y una prueba gratis de un mes para ver si la lista de evacuación sale bien.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

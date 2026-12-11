@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O caderno funciona há anos e ninguém me cobrou nada que ele não resolva. Pagar R$ 143 por mês para trocar uma coisa que já está paga e que todo mundo entende não me parece urgente.",
+  "objection": "Não sei se a assinatura na tela do celular vale como prova se o jurídico ou a auditoria questionar. E se o visitante não quiser ler QR ou estiver sem sinal, eu fico sem registro nenhum.",
+  "would_change_my_mind": "Um parecer ou exemplo de auditoria/jurídico aceitando a assinatura digital como prova, mais um mês de teste grátis para ver se o visitante realmente usa.",
+  "price_too_cheap": 30,
+  "price_cheap": 70,
+  "price_expensive": 140,
+  "price_too_expensive": 250
+}

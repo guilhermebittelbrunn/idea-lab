@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Veinticuatro euros en la tarjeta y cancelo cuando quiera, no tengo que pedir aprobación a nadie. Me quita la libreta de papel y la lista de evacuación la tengo a mano; lo pruebo un mes.",
+  "objection": "No sé si una firma en la pantalla del móvil vale como prueba si viene un abogado o una auditoría. Si no vale, solo estoy cambiando el papel por una pantalla.",
+  "would_change_my_mind": "Una explicación clara, o un aviso de un abogado, de que la firma electrónica del NDA tiene validez en España, y una prueba gratis para ver cómo queda el registro.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

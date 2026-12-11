@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Jurídico me perguntou quem pode ler o caderno de visitas e eu não tinha boa resposta. Por 24 euros ao mês com aviso RGPD e exclusão automática, é mais barato que perder uma tarde discutindo isso com eles.",
+  "objection": "Não diz onde ficam os dados nem quem é o encarregado do tratamento. Se o jurídico pedir um contrato de tratamento de dados e servidores na UE e eu não tiver, troco um problema por outro.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

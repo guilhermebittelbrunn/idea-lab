@@ -1,0 +1,13 @@
+{
+  "id": "P060",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O termo e a exclusão automática atacam justamente o que o jurídico me cobrou, mas eu entregaria dados de visitantes a um fornecedor que não conheço. Sem crachá e sem catraca, a portaria continua precisando de outra coisa ao lado.",
+  "objection": "Onde os dados ficam guardados, quem responde como operador pela LGPD e se isso aguenta uma auditoria. Além disso, sem crachá impresso e sem integração com a catraca eu teria dois processos rodando juntos.",
+  "would_change_my_mind": "Contrato de operador de dados (DPA) com servidores no Brasil ou na UE, um caso de cliente parecido com o meu e um teste grátis de 30 dias na minha recepção.",
+  "price_too_cheap": 30,
+  "price_cheap": 70,
+  "price_expensive": 150,
+  "price_too_expensive": 280
+}

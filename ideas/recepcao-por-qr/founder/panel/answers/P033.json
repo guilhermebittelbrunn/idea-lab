@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já me cobraram sobre o registro de visitas e a recepção fica vazia metade do dia, então o QR com lista de quem está no prédio e aviso de LGPD resolve uma dor real. Como cancela quando quiser e é R$ 143, eu testaria um mês.",
+  "objection": "Não sei se a assinatura na tela do celular vale como prova se o jurídico ou uma auditoria questionar, e onde esses dados ficam guardados.",
+  "would_change_my_mind": "Um parecer ou texto claro de que o aceite eletrônico vale como prova, e a informação de onde os dados ficam armazenados e quem é o operador.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}
