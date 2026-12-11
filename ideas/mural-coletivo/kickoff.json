@@ -1,50 +1,386 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Ovacio",
-    "tagline": "Everyone's note, delivered at once.",
-    "problem": "Juntar recados de despedida e aniversário de um time híbrido hoje é cobrar cada colega por Slack ou e-mail e montar tudo à mão num Google Slides ou num cartão de papel; quando ninguém organiza, a pessoa fica sem nada.",
-    "audience": "Nicho: empresas híbridas de 50 a 200 funcionários nos EUA e no Canadá sem ferramenta de reconhecimento paga. Persona: a pessoa de People Ops ou o líder que organiza o cartão, com a gerente de operações aprovando gasto novo.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "EUA (USD): Grátis, um mural com até 10 recados em texto; Mural completo US$ 7 (compra única); Pacote de 5 murais US$ 25; Equipe US$ 149 por ano (até 100 pessoas, murais automáticos de aniversário e tempo de casa, teste de 30 dias sem cartão).\nCanadá (CAD): Mural completo C$ 9,99; Pacote de 5 C$ 34,99; Equipe C$ 209 por ano.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Kudoboard\nGroupGreeting\nGroupcards.io\nGroupTogether\nThankbox",
-    "defaultLocale": "en"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Ovacio",
+        "tagline": "Everyone's note, delivered at once.",
+        "problem": "Juntar recados de despedida e aniversário de um time híbrido hoje é cobrar cada colega por Slack ou e-mail e montar tudo à mão num Google Slides ou num cartão de papel; quando ninguém organiza, a pessoa fica sem nada.",
+        "audience": "Nicho: empresas híbridas de 50 a 200 funcionários nos EUA e no Canadá sem ferramenta de reconhecimento paga. Persona: a pessoa de People Ops ou o líder que organiza o cartão, com a gerente de operações aprovando gasto novo.",
+        "valueProposition": "Cada colega assina o mesmo cartão no próprio link, sem conta, e o Ovacio entrega tudo junto para a pessoa homenageada na data e hora marcadas, com lembrete para quem ainda não escreveu.",
+        "mode": "subscription",
+        "pricing": "EUA (USD): Grátis, um mural com até 10 recados em texto; Mural completo US$ 7 (compra única); Pacote de 5 murais US$ 25; Equipe US$ 149 por ano (até 100 pessoas, murais automáticos de aniversário e tempo de casa, teste de 30 dias sem cartão).\nCanadá (CAD): Mural completo C$ 9,99; Pacote de 5 C$ 34,99; Equipe C$ 209 por ano.",
+        "successMetric": "Murais pagos (avulso ou pacote) por semana e pessoas na lista de espera do plano Equipe nos primeiros 60 dias.",
+        "outOfScope": "GIF de banco externo, vídeo e áudio nos recados\nIntegração com Slack, Teams e HRIS\nCartão impresso, vale-presente e vaquinha\nApp nativo\nOrganizações com vários administradores\nPortuguês e espanhol na interface de lançamento (o core já traz os idiomas; a tradução entra na expansão)",
+        "competitors": "Kudoboard\nGroupGreeting\nGroupcards.io\nGroupTogether\nThankbox",
+        "defaultLocale": "en"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": false,
+        "uploads": true,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Organizador",
+            "description": "Cria murais, cola e-mails para o lembrete, modera os recados e paga o avulso, o pacote ou o plano Equipe. É o usuário com conta."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia usuários e acompanha vendas pelo admin do core."
+        }
+    ],
+    "rules": "Grátis: um mural por conta com até 10 recados em texto e a marca Ovacio no rodapé da revelação; o 11º recado em diante fica guardado fora do mural, e o organizador é avisado, até o mural virar completo\nMural completo (US$ 7 ou C$ 9,99): recados sem limite, uma foto por recado, PDF, lembrete e sem a marca\nPacote de 5 (US$ 25 ou C$ 34,99): cinco créditos de mural completo, sem prazo de uso; um crédito por mural\nEquipe (US$ 149 ou C$ 209 por ano): murais completos sem limite, até 100 pessoas na lista, teste de 30 dias sem cartão; entra como pré-venda com lista de espera, e a criação automática é construída quando houver o primeiro comprador\nQuem recebe nunca vê o mural antes da hora: o link público de quem escreve não leva à revelação, e a revelação usa outro token, mandado só no e-mail de entrega\nA entrega sai na data e hora escolhidas, no fuso do organizador; a rotina agendada roda a cada 15 minutos\nDepois da entrega o link de escrever fecha e mostra que o mural já foi entregue\nLembrete: um só por mural, 24 horas antes da entrega, só para convidados sem recado com o mesmo e-mail\nO organizador esconde e mostra qualquer recado; recado escondido não entra na revelação nem no PDF\nNa ocasião sympathy (luto) e farewell a interface não usa confete nem texto de festa, e o exemplo de recado muda\nEquipe: o mural é criado 7 dias antes do aniversário ou do tempo de casa (só anos completos) e convida todos da lista menos a pessoa\nEquipe: aniversário guardado sem o ano; pessoa desligada e lista de plano encerrado são apagadas em 30 dias\nRecados e fotos ficam guardados enquanto a conta do organizador existir; quem recebe pode baixar o PDF",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "recipientName",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Primeiro nome de quem recebe; aparece no link público"
+                },
+                {
+                    "name": "recipientEmail",
+                    "type": "e-mail",
+                    "required": true,
+                    "notes": "Nunca aparece na página pública do recado"
+                },
+                {
+                    "name": "occasion",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "farewell, birthday, work anniversary, promotion, parental leave, retirement, sympathy"
+                },
+                {
+                    "name": "deliverAt",
+                    "type": "data",
+                    "required": true,
+                    "notes": "Data e hora, no fuso do organizador"
+                },
+                {
+                    "name": "timezone",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Fuso IANA, tirado do navegador"
+                },
+                {
+                    "name": "status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "collecting, delivered"
+                },
+                {
+                    "name": "tier",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "free, full; full vem do avulso, de um crédito do pacote ou do plano Equipe"
+                },
+                {
+                    "name": "publicSlug",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Gerado, não adivinhável; forma o link de quem escreve"
+                },
+                {
+                    "name": "revealToken",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Gerado; forma o link de quem recebe, mandado só no e-mail de entrega"
+                },
+                {
+                    "name": "source",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "manual ou team (criado pela lista da Equipe)"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "note",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "invitee",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "person",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "O cartão coletivo para uma pessoa numa ocasião, com data e hora de entrega.",
+            "id": "card",
+            "name": "Mural"
+        },
+        {
+            "fields": [
+                {
+                    "name": "authorName",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Como a pessoa quer assinar"
+                },
+                {
+                    "name": "authorEmail",
+                    "type": "e-mail",
+                    "required": false,
+                    "notes": "Opcional; tira a pessoa da lista do lembrete"
+                },
+                {
+                    "name": "message",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "Até 1.200 caracteres"
+                },
+                {
+                    "name": "photo",
+                    "type": "arquivo",
+                    "required": false,
+                    "notes": "Só no mural completo; JPEG ou PNG até 5 MB"
+                },
+                {
+                    "name": "hidden",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "O organizador esconde antes ou depois da entrega"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "card",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "public",
+            "role": "O que cada colega escreve no link público, com foto opcional.",
+            "id": "note",
+            "name": "Recado"
+        },
+        {
+            "fields": [
+                {
+                    "name": "email",
+                    "type": "e-mail",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "wrote",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "Marcado quando um recado chega com o mesmo e-mail"
+                },
+                {
+                    "name": "remindedAt",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Um lembrete por mural, no máximo"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "card",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "E-mail colado pelo organizador para o lembrete de quem ainda não escreveu.",
+            "id": "invitee",
+            "name": "Convidado"
+        },
+        {
+            "fields": [
+                {
+                    "name": "name",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "email",
+                    "type": "e-mail",
+                    "required": true,
+                    "notes": "Recebe a entrega e os convites dos murais dos outros"
+                },
+                {
+                    "name": "birthday",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "Mês e dia (MM-DD), sem o ano"
+                },
+                {
+                    "name": "startDate",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Data de admissão, para o tempo de casa"
+                },
+                {
+                    "name": "active",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "Desligar para quem saiu; os dados somem em 30 dias"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "card",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Linha da planilha do plano Equipe: de quem são o aniversário e o tempo de casa.",
+            "id": "person",
+            "name": "Pessoa da equipe"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeira venda: mural avulso de despedida",
+            "steps": "O organizador clica em Start a card na landing e cria a conta (core)\nPreenche quem recebe, a ocasião e a data e hora de entrega\nRecebe o link e cola no canal do Slack do time\nOs colegas escrevem no link, sem conta\nNo 11º recado o mural grátis bate o limite e o organizador vê a tela de desbloqueio\nPaga US$ 7 pelo Stripe Checkout (ou usa um crédito do pacote) e o mural vira completo: fotos, lembrete e PDF\nCola os e-mails do time; um dia antes, quem não escreveu recebe o lembrete\nNa hora marcada, a pessoa homenageada recebe o e-mail e abre a revelação\nNo fim da revelação, ela baixa o PDF e vê Start a card for someone"
+        },
+        {
+            "name": "Escrever um recado",
+            "steps": "O colega abre o link do mural pelo Slack, quase sempre no celular\nVê para quem é, a ocasião, quando sai e os recados dos outros\nEscreve o texto, assina com o nome e, no mural completo, põe uma foto\nInforma o e-mail, se quiser sair da lista do lembrete\nEnvia e vê o recado dele na mesa, com a hora da entrega"
+        },
+        {
+            "name": "Moderação antes da entrega",
+            "steps": "O organizador abre o mural no painel\nLê todos os recados\nEsconde o que não deve sair; pode mostrar de novo até a entrega\nMuda a data e hora, se a pessoa sair antes"
+        },
+        {
+            "name": "Plano Equipe (pré-venda, depois automático)",
+            "steps": "People Ops escolhe o plano Equipe e começa o teste de 30 dias sem cartão\nSobe a planilha com nome, e-mail, aniversário (mês e dia) e data de admissão\nConfere a prévia da importação e as próximas datas\nSete dias antes de cada data, o Ovacio cria o mural e convida o resto da lista\nNo dia, às 9h do fuso da equipe, a pessoa recebe o mural"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Landing",
+            "route": "/",
+            "purpose": "Mostrar o mural sendo assinado e entregue e levar o organizador a começar um cartão",
+            "notes": "Preços no fim, com os quatro planos; Equipe com lista de espera",
+            "design": "index.html"
+        },
+        {
+            "states": [
+                "vazio",
+                "erro de validação",
+                "enviando"
+            ],
+            "panel": "app",
+            "name": "Novo mural",
+            "route": "/cards/new",
+            "entityId": "card",
+            "purpose": "Criar o mural em um minuto: quem recebe, ocasião, data e hora",
+            "notes": "Ocasião em grupo de opções; luto muda o texto de exemplo",
+            "design": "cards-new.html"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "erro",
+                "com murais"
+            ],
+            "panel": "app",
+            "name": "Meus murais",
+            "route": "/cards",
+            "entityId": "card",
+            "purpose": "Ver os murais em coleta e os entregues, com contagem de recados e hora da entrega",
+            "notes": "",
+            "design": "cards.html"
+        },
+        {
+            "states": [
+                "coletando",
+                "sem recados",
+                "limite do grátis",
+                "entregue",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Mural do organizador",
+            "route": "/cards/:id",
+            "entityId": "card",
+            "purpose": "Copiar o link, acompanhar quem escreveu, esconder recados e mudar a entrega",
+            "notes": "Assinatura: a mesa com os recados como fichas",
+            "design": "cards-id.html"
+        },
+        {
+            "states": [
+                "padrão",
+                "com crédito do pacote",
+                "pagamento falhou"
+            ],
+            "panel": "app",
+            "name": "Desbloquear mural",
+            "route": "/cards/:id/upgrade",
+            "entityId": "card",
+            "purpose": "Escolher entre mural completo, pacote de 5 e Equipe quando o grátis bate o limite",
+            "notes": "Stripe Checkout do core",
+            "design": "cards-id-upgrade.html"
+        },
+        {
+            "states": [
+                "formulário",
+                "enviado",
+                "erro de envio",
+                "mural entregue",
+                "limite do grátis"
+            ],
+            "panel": "web",
+            "name": "Escrever recado",
+            "route": "/c/:slug",
+            "entityId": "note",
+            "purpose": "O colega escreve o recado sem conta, no celular",
+            "notes": "Não mostra o e-mail de quem recebe",
+            "design": "c-slug.html"
+        },
+        {
+            "states": [
+                "envelope fechado",
+                "aberto",
+                "link inválido"
+            ],
+            "panel": "web",
+            "name": "Revelação",
+            "route": "/r/:token",
+            "entityId": "card",
+            "purpose": "Quem recebe abre o envelope e lê todos os recados de uma vez",
+            "notes": "Baixar PDF e Start a card for someone no fim",
+            "design": "r-token.html"
+        },
+        {
+            "states": [
+                "vazio",
+                "prévia da importação",
+                "erro na planilha",
+                "com pessoas"
+            ],
+            "panel": "app",
+            "name": "Equipe",
+            "route": "/team",
+            "entityId": "person",
+            "purpose": "Subir a planilha e ver as próximas datas que viram mural sozinhas",
+            "notes": "Linha de tratamento de dados visível",
+            "design": "team.html"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#bb3d31",
+        "accentColor": "#ef8b7b",
+        "radius": "md",
+        "font": "Hanken Grotesk",
+        "style": "friendly",
+        "tone": "Warm, direct and short, like a colleague who organizes well without fuss; it talks about people and occasions, and lowers the tone for farewells and grief.",
+        "references": "Hallmark theme Coral (stationery on a felt desk, coral pressed into the paper for the delivered state); Paperless Post for the envelope reveal; avoid Kudoboard-style confetti and GIF walls.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#bb3d31",
-    "accentColor": "#ef8b7b",
-    "radius": "md",
-    "font": "Hanken Grotesk",
-    "style": "friendly",
-    "tone": "Warm, direct and short, like a colleague who organizes well without fuss; it talks about people and occasions, and lowers the tone for farewells and grief.",
-    "references": "Hallmark theme Coral (stationery on a felt desk, coral pressed into the paper for the delivered state); Paperless Post for the envelope reveal; avoid Kudoboard-style confetti and GIF walls.",
-    "logoUrl": ""
-  }
 }
