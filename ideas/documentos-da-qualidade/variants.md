@@ -41,7 +41,7 @@ Importação da pasta e da planilha, mais não conformidades com ação corretiv
 
 ## consultor-es
 
-Combina o plano do consultor com pt e es. Aquisição 3: diretório de consultores da Advisera existe em es ([Advisera](https://advisera.com/es/socios), 2026-12-11) e o consultor compra. Demanda 3 e Disposição a pagar 3 pelos mesmos motivos do `consultor`; Receita 5. O conselho rodeu de novo só para esta: 3 investiriam com condições, média 4,3 de 10 (`founder/variant-consultor-es/board.md`). Os riscos: QMS2GO, ISO4docs e Conformio já têm painel de consultor (em inglês) e pagam mais ao indicador, e a dúvida do auditor segue sem resposta.
+Combina o plano do consultor com pt e es. Aquisição 3: diretório de consultores da Advisera existe em es ([Advisera](https://advisera.com/es/socios), 2026-12-11) e o consultor compra. Demanda 3 e Disposição a pagar 3 pelos mesmos motivos do `consultor`; Receita 5. O conselho rodou de novo só para esta: 3 investiriam com condições, média 4,3 de 10 (`founder/variant-consultor-es/board.md`). Os riscos: QMS2GO, ISO4docs e Conformio já têm painel de consultor (em inglês) e pagam mais ao indicador, e a dúvida do auditor segue sem resposta.
 
 ## Escolha
 
