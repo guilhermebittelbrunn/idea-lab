@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ObraLupa confere as parcelas do seu imóvel na planta pelo INCC, avisa o fim da tolerância e faz a conta da indenização por atraso.">
+<meta name="capture" content="1440x2960">
+<title>ObraLupa: a conta da sua obra, conferida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: Workbench · genre: editorial · theme: brand (Formwork, cast)
+ * paper: #adaaa5 · accent: #f65311 · display: Oswald · body: Archivo
+ * nav: edge-aligned, wordmark, two links and sign-in · footer: a mast, the wordmark over the links · hero: Stage, head on columns 1 to 6, the contract plate on 7 to 12
+ * signature: the debt figure on the contract plate, built as the product shows it · sections: hero, pour sequence, the law as a figure, two plates for the price, statement on the ink band, footer
+ * axes: mid/display-condensed/warm · posture: restrained · imagery: product built, no photographs · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V4 · weakest: E, no photographs of a real site; the product plate carries the hero and the law carries the middle */
+/* Hallmark · dismissed 25 · .law p and .band p are one-sentence display lines, kept at 28ch on purpose */
+
+:root { --container: 1280px; --text-display: clamp(3.5rem, 2rem + 4.2vw, 6rem); --text-section: clamp(2rem, 1.4rem + 1.6vw, 3rem); --text-figure: clamp(9rem, 5rem + 10vw, 16rem); }
+h1, h2, h3 { text-transform: uppercase; }
+h2 { font-size: var(--text-section); max-width: 22ch; line-height: 1.05; }
+.num { font-family: var(--font-outlier); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+.top { display: flex; align-items: center; justify-content: space-between; min-height: 80px; border-bottom: var(--rule-bar) solid var(--color-ink); }
+.wordmark { font: 700 var(--text-2xl)/1 var(--font-display); text-transform: uppercase; color: var(--color-ink); text-decoration: none; }
+.top nav { display: flex; gap: var(--space-lg); align-items: center; }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-md); }
+.top nav a:hover { color: var(--color-accent-deep); }
+
+.hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--gap-columns); align-items: center; padding-block: var(--space-2xl) var(--space-3xl); }
+.hero h1 { font-size: var(--text-display); line-height: 1; max-width: 11ch; }
+.hero .lead { margin-top: var(--space-lg); font-size: var(--text-xl); max-width: 30ch; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-md); margin-top: var(--space-xl); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: var(--space-sm) var(--space-xl); border: 0; border-radius: 0; font: 700 var(--text-lg)/1.2 var(--font-display); text-transform: uppercase; text-decoration: none; cursor: pointer; white-space: nowrap; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: 0 3px 0 var(--color-accent-deep); transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
+.btn--primary:active { translate: 0 3px; box-shadow: 0 0 0 var(--color-accent-deep); }
+.btn--secondary { background: var(--color-paper-2); color: var(--color-ink); border: 2px solid var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.btn--secondary:hover { background: var(--color-paper-3); }
+.btn--secondary:active { translate: 0 1px; }
+.btn:disabled { background: var(--color-paper-2); color: var(--color-muted); box-shadow: none; cursor: not-allowed; }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+
+.plate { background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-xl); }
+.contract .row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); }
+.contract .name { font: 700 var(--text-2xl)/1.1 var(--font-display); text-transform: uppercase; }
+.contract .state { font: 700 var(--text-xl)/1 var(--font-display); text-transform: uppercase; }
+.track { display: grid; grid-template-columns: 180fr 75fr; height: 28px; margin-top: var(--space-lg); border: 2px solid var(--color-ink); }
+.track .tol { background: var(--color-paper-2); }
+.track .late { background: var(--color-ink); }
+.legend { display: grid; grid-template-columns: 180fr 75fr; margin-top: var(--space-2xs); font-size: var(--text-sm); }
+.legend span:last-child { text-align: right; }
+.contract .owed { margin-top: var(--space-xl); font-size: var(--text-md); font-weight: 500; }
+.contract .figure { font: 700 4.5rem/1 var(--font-display); white-space: nowrap; margin-top: var(--space-2xs); }
+.bar-accent { width: 128px; height: 8px; margin-top: var(--space-sm); background: var(--color-accent); }
+.contract .how { margin-top: var(--space-md); font-size: var(--text-sm); }
+
+.pour { padding-block: var(--space-3xl); }
+.pour .container { border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-xl); }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: var(--space-xl) 0 0; padding: 0; list-style: none; }
+.steps li { padding: 0 var(--space-xl); border-left: var(--rule-hair) solid var(--color-paper-3); }
+.steps li:first-child { padding-left: 0; border-left: 0; }
+.steps .n { font: 700 var(--text-3xl)/1 var(--font-display); }
+.steps h3 { margin-top: var(--space-sm); font-size: var(--text-xl); }
+.steps p { margin-top: var(--space-xs); font-size: var(--text-lg); max-width: 28ch; }
+
+.law { padding-block: var(--space-3xl); background: var(--color-paper-2); }
+.law .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: center; }
+.law .figure { font: 700 var(--text-figure)/0.9 var(--font-display); }
+.law p { font-size: var(--text-xl); max-width: 28ch; }
+.law p + p { margin-top: var(--space-md); font-size: var(--text-md); color: var(--color-muted); }
+
+.price { padding-block: var(--space-3xl); }
+.plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl); margin-top: var(--space-xl); }
+.plates h3 { font-size: var(--text-2xl); }
+.plates .cost { margin-top: var(--space-xs); font: 700 var(--text-3xl)/1 var(--font-display); text-transform: uppercase; }
+.plates ul { margin: var(--space-lg) 0 0; padding: 0; list-style: none; border-top: var(--rule-hair) solid var(--color-rule); }
+.plates li { padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-lg); }
+.plates .btn { margin-top: var(--space-xl); }
+.flat { padding: var(--space-xl); border-top: var(--rule-bar) solid var(--color-ink); }
+
+.band { padding-block: var(--space-3xl); background: var(--color-ink); color: var(--color-plate-ink); }
+.band p { font: 700 var(--text-section)/1.1 var(--font-display); text-transform: uppercase; max-width: 28ch; }
+
+.foot { padding-block: var(--space-2xl); }
+.foot .mast { font: 700 var(--text-3xl)/1 var(--font-display); text-transform: uppercase; }
+.foot nav { display: flex; gap: var(--space-lg); margin-top: var(--space-md); }
+.foot nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot nav a:hover { color: var(--color-accent-deep); }
+.foot small { display: block; margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+</style>
+</head>
+<body>
+<header class="container top">
+  <a class="wordmark" href="/">ObraLupa</a>
+  <nav aria-label="Principal">
+    <a href="#como">Como funciona</a>
+    <a href="#preco">Preço</a>
+    <a href="/entrar">Entrar</a>
+  </nav>
+</header>
+<main>
+  <section class="container hero" aria-labelledby="titulo">
+    <div>
+      <h1 id="titulo">A conta da sua obra, conferida</h1>
+      <p class="lead">Parcelas, prazo e indenização do seu imóvel na planta.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="/cadastro">Cadastrar meu contrato</a>
+        <a class="btn btn--secondary" href="#como">Ver como funciona</a>
+      </div>
+    </div>
+    <figure class="plate contract" aria-label="Exemplo de contrato acompanhado no ObraLupa">
+      <div class="row"><span class="name">Vila Ipê, apto 1204</span><span class="state">Em atraso</span></div>
+      <div class="track" aria-hidden="true"><span class="tol"></span><span class="late"></span></div>
+      <div class="legend"><span>Tolerância, 180 dias</span><span>Atraso, 75 dias</span></div>
+      <p class="owed">A construtora deve até hoje</p>
+      <p class="figure num">R$ 2.460,00</p>
+      <div class="bar-accent" aria-hidden="true"></div>
+      <p class="how">1% ao mês sobre R$ 98.400,00 pagos. Contrato de exemplo.</p>
+    </figure>
+  </section>
+
+  <section class="pour" id="como" aria-labelledby="como-t">
+    <div class="container">
+      <h2 id="como-t">Do contrato à carta</h2>
+      <ol class="steps">
+        <li><span class="n num">1</span><h3>Cadastre</h3><p>Valor, índice, entrega e tolerância. Sem CPF, sem arquivo.</p></li>
+        <li><span class="n num">2</span><h3>Acompanhe</h3><p>O INCC sai do Banco Central e cada parcela é refeita.</p></li>
+        <li><span class="n num">3</span><h3>Cobre</h3><p>Passada a tolerância, a conta e a carta para a construtora.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="law" aria-labelledby="lei">
+    <div class="container">
+      <p class="figure num" aria-hidden="true">1%</p>
+      <div>
+        <h2 id="lei" class="visually-hidden">O que a lei garante</h2>
+        <p>Por mês de atraso, sobre tudo o que você já pagou.</p>
+        <p>Art. 43-A da Lei 4.591/1964, incluído pela Lei 13.786/2018. Conta a partir do fim da tolerância de 180 dias.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="price container" id="preco" aria-labelledby="preco-t">
+    <h2 id="preco-t">Você só paga se atrasar</h2>
+    <div class="plates">
+      <div class="flat">
+        <h3>Acompanhamento</h3>
+        <p class="cost">Grátis</p>
+        <ul>
+          <li>Cada parcela corrigida pelo INCC</li>
+          <li>Aviso do fim do prazo e da tolerância</li>
+          <li>Página do prédio para o grupo</li>
+        </ul>
+        <a class="btn btn--secondary" href="/cadastro">Começar grátis</a>
+      </div>
+      <div class="plate">
+        <h3>Carta da indenização</h3>
+        <p class="cost num">R$ 179 uma vez</p>
+        <ul>
+          <li>A conta mês a mês, pelo art. 43-A</li>
+          <li>A carta em PDF, nova a cada mês de atraso</li>
+          <li>Devolução em até 30 dias</li>
+        </ul>
+        <a class="btn btn--primary" href="/cadastro">Cadastrar meu contrato</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="O que o ObraLupa não faz">
+    <div class="container">
+      <p>Não indicamos advogado nem prometemos processo. Fazemos a conta. A carta é sua.</p>
+    </div>
+  </section>
+</main>
+<footer class="container foot">
+  <p class="mast">ObraLupa</p>
+  <nav aria-label="Rodapé">
+    <a href="/perguntas">Perguntas</a>
+    <a href="/contato">Contato</a>
+    <a href="/privacidade">Privacidade</a>
+    <a href="/termos">Termos</a>
+  </nav>
+  <small>Para quem comprou imóvel na planta no Brasil. Índices da série pública do Banco Central.</small>
+</footer>
+</body>
+</html>

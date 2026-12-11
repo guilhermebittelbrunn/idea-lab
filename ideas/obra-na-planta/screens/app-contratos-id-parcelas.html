@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Parcelas do contrato no ObraLupa: o valor corrigido pelo INCC ao lado do boleto, com a diferença de cada mês.">
+<meta name="capture" content="390x1640">
+<title>Parcelas, Vila Ipê 1204 (ObraLupa)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: brand (Formwork, cast)
+ * paper: #adaaa5 · accent: #f65311 · display: Oswald · body: Archivo
+ * nav: top bar · signature: the ledger of installments, INCC-corrected value against the bill, the gap in its own column · states: com diferença, vazio, índice atrasado, carregando
+ * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R5 V4 · weakest: H, four money columns on 390px; the gap column is the only one in weight 700 and the summary sits above the table */
+
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: 0 var(--space-md); min-height: 56px; background: var(--color-ink); }
+.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; color: var(--color-plate-ink); text-decoration: none; }
+.bar nav { display: flex; gap: var(--space-xs); }
+.bar nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--space-xs); color: var(--color-plate-ink); font-size: var(--text-sm); }
+.bar nav a:hover { color: var(--color-accent); }
+.bar a:focus-visible { outline-color: var(--color-accent); }
+main { padding: var(--space-md) var(--space-md) var(--space-2xl); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-sm); }
+.back:hover { color: var(--color-accent-deep); }
+h1 { text-transform: uppercase; font-size: var(--text-3xl); max-width: none; }
+.num { font-family: var(--font-outlier); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+.summary { margin-top: var(--space-md); padding: var(--space-md); background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
+.summary h2 { text-transform: uppercase; font-size: var(--text-xl); }
+.summary p { margin-top: var(--space-xs); font-size: var(--text-sm); }
+
+.tabs { display: flex; margin-top: var(--space-xl); border-bottom: 2px solid var(--color-ink); }
+.tabs a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-sm); font-size: var(--text-sm); text-decoration: none; }
+.tabs a:hover { text-decoration: underline; }
+.tabs a[aria-current="page"] { background: var(--color-ink); color: var(--color-plate-ink); font-weight: 500; }
+
+.ledger { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+.ledger th { text-align: right; font-weight: 500; padding: var(--space-xs) 0 var(--space-2xs); color: var(--color-muted); }
+.ledger th:first-child { text-align: left; }
+.ledger td { padding: var(--space-xs) 0; text-align: right; border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: top; }
+.ledger td:first-child { text-align: left; }
+.ledger td small { display: block; color: var(--color-muted); font-size: var(--text-xs); }
+.ledger .gap { font-weight: 700; font-family: var(--font-outlier); }
+.ledger .ok { color: var(--color-success); font-weight: 500; }
+.ledger tr.flag td { background: var(--color-plate); }
+.ledger tr.flag td:first-child { box-shadow: inset 4px 0 0 var(--color-accent); padding-left: var(--space-xs); }
+.typein { width: 88px; min-height: 36px; padding: 0 var(--space-2xs); border: 2px solid var(--color-ink); border-radius: 0; background: var(--color-paper-2); color: var(--color-ink); text-align: right; box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.typein::placeholder { color: var(--color-muted); }
+.typein:hover { background: var(--color-plate); }
+.typein:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 1px; }
+.foot { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+
+.btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: var(--space-md); padding: var(--space-xs) var(--space-md); border: 2px solid var(--color-ink); border-radius: 0; font: 700 var(--text-md)/1.2 var(--font-display); text-transform: uppercase; text-decoration: none; cursor: pointer; white-space: nowrap; background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { translate: 0 1px; }
+.btn:disabled { color: var(--color-muted); border-style: dashed; cursor: not-allowed; }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-sm); }
+.states > h2 { text-transform: uppercase; font-size: var(--text-lg); }
+.state { margin-top: var(--space-md); padding: var(--space-md); background: var(--color-paper-2); }
+.state h3 { text-transform: uppercase; font-size: var(--text-md); }
+.state p { margin-top: var(--space-xs); font-size: var(--text-sm); }
+.skel { height: 14px; margin-top: var(--space-xs); background: var(--color-paper-3); }
+.skel.w60 { width: 60%; } .skel.w80 { width: 80%; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="wordmark" href="/app">ObraLupa</a>
+  <nav aria-label="Conta">
+    <a href="/app/avisos">Avisos (2)</a>
+    <a href="/app/conta">Conta</a>
+  </nav>
+</header>
+<main>
+  <a class="back" href="/app/contratos/vila-ipe-1204">Vila Ipê, apto 1204</a>
+  <h1>Parcelas</h1>
+
+  <section class="summary" aria-labelledby="resumo">
+    <h2 id="resumo">1 boleto acima da conta</h2>
+    <p>Em 10/11/2026 o boleto veio <strong class="num">R$ 24,97</strong> acima do valor corrigido pelo INCC-DI. A diferença pode vir de uma cláusula do contrato. Pergunte à construtora com esta conta na mão.</p>
+  </section>
+
+  <nav class="tabs" aria-label="Filtro das parcelas">
+    <a href="?filtro=todas" aria-current="page">Todas (38)</a>
+    <a href="?filtro=diferenca">Com diferença (1)</a>
+    <a href="?filtro=sem-boleto">Sem boleto (1)</a>
+  </nav>
+
+  <table class="ledger">
+    <caption class="visually-hidden">Parcelas pagas, da mais recente para a mais antiga</caption>
+    <thead><tr><th scope="col">Parcela</th><th scope="col">Conta</th><th scope="col">Boleto</th><th scope="col">Diferença</th></tr></thead>
+    <tbody>
+      <tr><td>Mensal 34<small class="num">10/12/2026</small></td><td class="num">2.221,30</td><td class="num">2.221,30</td><td class="ok">confere</td></tr>
+      <tr class="flag"><td>Mensal 33<small class="num">10/11/2026</small></td><td class="num">2.212,46</td><td class="num">2.237,43</td><td class="gap">+24,97</td></tr>
+      <tr><td>Mensal 32<small class="num">10/10/2026</small></td><td class="num">2.204,10</td><td class="num">2.204,10</td><td class="ok">confere</td></tr>
+      <tr><td>Mensal 31<small class="num">10/09/2026</small></td><td class="num">2.195,73</td><td><label class="visually-hidden" for="b31">Valor do boleto de 10/09/2026</label><input class="typein num" id="b31" inputmode="decimal" placeholder="digitar"></td><td>falta o boleto</td></tr>
+      <tr><td>Mensal 30<small class="num">10/08/2026</small></td><td class="num">2.187,40</td><td class="num">2.187,40</td><td class="ok">confere</td></tr>
+      <tr><td>Intermediária 3<small class="num">10/07/2026</small></td><td class="num">17.712,00</td><td class="num">17.712,00</td><td class="ok">confere</td></tr>
+    </tbody>
+  </table>
+  <p class="foot">Valores em reais. Conta: R$ 1.850,00 de tabela corrigidos pelo INCC-DI desde março de 2023, série do Banco Central.</p>
+  <a class="btn" href="?pagina=2">Ver as 32 anteriores</a>
+
+  <section class="states" aria-labelledby="outros">
+    <h2 id="outros">Outros estados</h2>
+    <div class="state">
+      <h3>Vazio</h3>
+      <p>Nenhuma parcela cadastrada. Copie a tabela do contrato ou informe só o total pago até hoje; a conta da indenização já funciona com o total.</p>
+      <a class="btn" href="/app/contratos/vila-ipe-1204/parcelas/nova">Cadastrar parcelas</a>
+    </div>
+    <div class="state">
+      <h3>Índice atrasado</h3>
+      <p>O INCC-DI de dezembro ainda não saiu no Banco Central. A parcela de 10/01/2027 aparece como provisória (<span class="num">R$ 2.231,10</span>) e muda sozinha quando o índice sair. Você recebe um aviso.</p>
+    </div>
+    <div class="state" aria-busy="true">
+      <h3>Carregando</h3>
+      <div class="skel w80"></div>
+      <div class="skel"></div>
+      <div class="skel w60"></div>
+      <div class="skel"></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

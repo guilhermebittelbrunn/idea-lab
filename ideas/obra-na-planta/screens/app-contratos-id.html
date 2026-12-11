@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Painel do contrato no ObraLupa: prazo de entrega, tolerância, dias de atraso e a indenização acumulada pela Lei 13.786/2018.">
+<meta name="capture" content="390x1820">
+<title>Vila Ipê, apto 1204 (ObraLupa)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: brand (Formwork, cast)
+ * paper: #adaaa5 · accent: #f65311 · display: Oswald · body: Archivo
+ * nav: top bar · signature: the deadline ruler, tolerance against delay, with the indemnity figure · states: atraso, tolerância, carregando, erro
+ * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: P, the screen states facts only; the argument lives in the ruler that puts tolerance and delay on one scale */
+
+:root { --text-display: 2.074rem; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: 0 var(--space-md); min-height: 56px; background: var(--color-ink); }
+.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; color: var(--color-plate-ink); text-decoration: none; }
+.bar nav { display: flex; gap: var(--space-xs); }
+.bar nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--space-xs); color: var(--color-plate-ink); font-size: var(--text-sm); }
+.bar nav a:hover { color: var(--color-accent); }
+.bar a:focus-visible { outline-color: var(--color-accent); }
+main { padding: var(--space-md) var(--space-md) var(--space-2xl); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-sm); }
+.back:hover { color: var(--color-accent-deep); }
+h1 { text-transform: uppercase; max-width: none; }
+.meta { margin-top: var(--space-2xs); color: var(--color-muted); font-size: var(--text-sm); }
+.num { font-family: var(--font-outlier); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+.verdict { margin-top: var(--space-lg); display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-sm); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-xs); }
+.verdict h2 { text-transform: uppercase; font-size: var(--text-xl); }
+.verdict .num { font-size: var(--text-lg); }
+
+.ruler { margin-top: var(--space-md); }
+.track { display: grid; grid-template-columns: 180fr 75fr; height: 28px; border: 2px solid var(--color-ink); }
+.track .tol { background: var(--color-paper-2); }
+.track .late { background: var(--color-ink); }
+.track-legend { display: grid; grid-template-columns: 180fr 75fr; margin-top: var(--space-2xs); font-size: var(--text-sm); }
+.track-legend span:last-child { text-align: right; }
+.steps { list-style: none; margin: var(--space-md) 0 0; padding: 0; }
+.steps li { display: grid; grid-template-columns: 1fr auto; gap: var(--space-xs); padding: var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.steps li strong { font-weight: 500; }
+.steps li small { display: block; color: var(--color-muted); font-size: var(--text-sm); }
+
+.plate { margin-top: var(--space-xl); background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-md); }
+.plate .label { font: 500 var(--text-sm)/1.4 var(--font-body); text-transform: none; letter-spacing: 0; }
+.figure { margin-top: var(--space-2xs); font: 700 3.25rem/1 var(--font-display); color: var(--color-ink); }
+.figure-bar { width: 96px; height: 6px; margin-top: var(--space-xs); background: var(--color-accent); }
+.plate p.how { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-ink-2); }
+
+.btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: var(--space-md); padding: var(--space-xs) var(--space-md); border: 0; border-radius: 0; font: 700 var(--text-md)/1.2 var(--font-display); text-transform: uppercase; text-decoration: none; cursor: pointer; white-space: nowrap; }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--color-paper-2); color: var(--color-muted); box-shadow: none; cursor: not-allowed; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: 0 3px 0 var(--color-accent-deep); transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
+.btn--primary:active { translate: 0 3px; box-shadow: 0 0 0 var(--color-accent-deep); }
+.btn--secondary { background: var(--color-paper-2); color: var(--color-ink); border: 2px solid var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.btn--secondary:hover { background: var(--color-paper-3); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.price-note { margin-top: var(--space-xs); font-size: var(--text-sm); text-align: center; }
+
+.facts { margin: var(--space-xl) 0 0; border-top: var(--rule-bar) solid var(--color-ink); }
+.facts div { display: grid; grid-template-columns: 1fr auto; gap: var(--space-sm); padding: var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.facts dt { font-size: var(--text-sm); color: var(--color-muted); }
+.facts dd { margin: 0; text-align: right; }
+
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-sm); }
+.states > h2 { text-transform: uppercase; font-size: var(--text-lg); }
+.state { margin-top: var(--space-md); padding: var(--space-md); background: var(--color-paper-2); }
+.state h3 { text-transform: uppercase; font-size: var(--text-md); }
+.state p { margin-top: var(--space-xs); font-size: var(--text-sm); }
+.state .big { font: 700 var(--text-2xl)/1 var(--font-display); text-transform: uppercase; margin-top: var(--space-xs); }
+.skel { height: 14px; margin-top: var(--space-xs); background: var(--color-paper-3); }
+.skel.w60 { width: 60%; } .skel.w40 { width: 40%; } .skel.tall { height: 28px; }
+.error-text { color: var(--color-error); font-weight: 500; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="wordmark" href="/app">ObraLupa</a>
+  <nav aria-label="Conta">
+    <a href="/app/avisos">Avisos (2)</a>
+    <a href="/app/conta">Conta</a>
+  </nav>
+</header>
+<main>
+  <a class="back" href="/app/contratos">Meus contratos</a>
+  <h1>Vila Ipê, apto 1204</h1>
+
+  <section class="verdict" aria-labelledby="situacao">
+    <h2 id="situacao">Em atraso</h2>
+    <span class="num">75 dias</span>
+  </section>
+
+  <div class="ruler" role="img" aria-label="Tolerância de 180 dias já usada inteira e 75 dias de atraso depois dela">
+    <div class="track"><span class="tol"></span><span class="late"></span></div>
+    <div class="track-legend"><span>Tolerância, 180 dias</span><span>Atraso, 75</span></div>
+  </div>
+
+  <ol class="steps">
+    <li><div><strong>Entrega prometida</strong><small>Cláusula do contrato</small></div><span class="num">31/03/2026</span></li>
+    <li><div><strong>Fim da tolerância</strong><small>180 dias depois da entrega</small></div><span class="num">27/09/2026</span></li>
+    <li><div><strong>Hoje, sem chaves</strong><small>Conta a indenização desde 28/09</small></div><span class="num">11/12/2026</span></li>
+  </ol>
+
+  <section class="plate" aria-labelledby="indenizacao">
+    <h2 class="label" id="indenizacao">A construtora deve até hoje</h2>
+    <p class="figure num">R$ 2.460,00</p>
+    <div class="figure-bar" aria-hidden="true"></div>
+    <p class="how">1% ao mês sobre R$ 98.400,00 pagos e corrigidos, por 75 dias. Art. 43-A da Lei 4.591/1964.</p>
+    <a class="btn btn--primary" href="/app/contratos/vila-ipe-1204/carta">Ver a carta da indenização</a>
+    <p class="price-note">R$ 179 uma vez, vale enquanto durar o atraso.</p>
+  </section>
+
+  <dl class="facts">
+    <div><dt>Construtora</dt><dd>Moradia Prime, Campinas (SP)</dd></div>
+    <div><dt>Pago até hoje, corrigido</dt><dd class="num">R$ 98.400,00</dd></div>
+    <div><dt>Próxima parcela, 10/01/2027</dt><dd class="num">R$ 2.231,10</dd></div>
+    <div><dt>Índice do contrato</dt><dd>INCC-DI</dd></div>
+    <div><dt>Índice de novembro</dt><dd>saiu em 08/12</dd></div>
+  </dl>
+  <a class="btn btn--secondary" href="/app/contratos/vila-ipe-1204/parcelas">Conferir as parcelas</a>
+
+  <section class="states" aria-labelledby="outros">
+    <h2 id="outros">Outros estados</h2>
+    <div class="state">
+      <h3>Na tolerância</h3>
+      <p class="big num">Faltam 16 dias</p>
+      <p>A tolerância acaba em 27/12/2026. Se as chaves não chegarem até lá, a conta da indenização começa no dia seguinte e você recebe um aviso.</p>
+    </div>
+    <div class="state" aria-busy="true">
+      <h3>Carregando</h3>
+      <div class="skel tall w60"></div>
+      <div class="skel"></div>
+      <div class="skel w40"></div>
+    </div>
+    <div class="state">
+      <h3>Erro</h3>
+      <p class="error-text">Não deu para carregar o contrato agora.</p>
+      <p>Seus dados estão salvos. Tente de novo em alguns segundos.</p>
+      <button class="btn btn--secondary" type="button">Tentar de novo</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cadastro do contrato no ObraLupa: valor, índice, entrega prometida e tolerância, sem CPF e sem o contrato em arquivo.">
+<meta name="capture" content="390x1440">
+<title>Cadastrar contrato (ObraLupa)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: brand (Formwork, cast)
+ * paper: #adaaa5 · accent: #f65311 · display: Oswald · body: Archivo
+ * nav: top bar · signature: the building already chosen from the group link, so the form asks only the five numbers of the contract · states: preenchendo, erro de validação, salvando
+ * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V3 · weakest: V, a form is a form; each field says where in the contract the number is */
+
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: 0 var(--space-md); min-height: 56px; background: var(--color-ink); }
+.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; color: var(--color-plate-ink); text-decoration: none; }
+.bar a.out { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-plate-ink); font-size: var(--text-sm); }
+.bar a:hover { color: var(--color-accent); }
+.bar a:focus-visible { outline-color: var(--color-accent); }
+main { padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+h1 { text-transform: uppercase; font-size: var(--text-3xl); max-width: none; }
+.intro { margin-top: var(--space-xs); font-size: var(--text-sm); }
+.num { font-family: var(--font-outlier); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+.building { margin-top: var(--space-lg); display: grid; grid-template-columns: 1fr auto; gap: var(--space-sm); align-items: center; padding: var(--space-sm) var(--space-md); background: var(--color-ink); color: var(--color-plate-ink); }
+.building strong { display: block; font: 700 var(--text-lg)/1.1 var(--font-display); text-transform: uppercase; }
+.building span { font-size: var(--text-sm); }
+.building a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-plate-ink); font-size: var(--text-sm); }
+
+form { margin-top: var(--space-md); }
+.group { margin-top: var(--space-lg); padding-top: var(--space-xs); border-top: var(--rule-bar) solid var(--color-ink); }
+.group h2 { text-transform: uppercase; font-size: var(--text-lg); }
+.field { margin-top: var(--space-md); }
+.field label, .field .q { display: block; font-weight: 500; }
+.hint { display: block; margin-top: var(--space-3xs); font-size: var(--text-sm); color: var(--color-muted); }
+.input { width: 100%; min-height: 44px; margin-top: var(--space-2xs); padding: 0 var(--space-sm); border: 2px solid var(--color-ink); border-radius: 0; background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.input:hover { background: var(--color-plate); }
+.input:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 1px; background: var(--color-plate); }
+.input[aria-invalid="true"] { border-color: var(--color-error); outline: 2px solid var(--color-error); outline-offset: 0; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-sm); }
+.choice { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-top: var(--space-2xs); border: 2px solid var(--color-ink); }
+.choice label { display: flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-sm); font-weight: 400; cursor: pointer; }
+.choice label + label { border-left: 2px solid var(--color-ink); }
+.choice label:has(input:checked) { background: var(--color-ink); color: var(--color-plate-ink); }
+.choice input { accent-color: var(--color-accent); width: 18px; height: 18px; margin: 0; }
+.choice input:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.private { margin-top: var(--space-lg); font-size: var(--text-sm); }
+
+.btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: var(--space-md); padding: var(--space-xs) var(--space-md); border: 0; border-radius: 0; font: 700 var(--text-md)/1.2 var(--font-display); text-transform: uppercase; cursor: pointer; white-space: nowrap; background: var(--color-accent); color: var(--color-accent-ink); box-shadow: 0 3px 0 var(--color-accent-deep); transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out); }
+.btn:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
+.btn:active { translate: 0 3px; box-shadow: 0 0 0 var(--color-accent-deep); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.btn:disabled { background: var(--color-paper-2); color: var(--color-muted); border: 2px dashed var(--color-muted); box-shadow: none; cursor: progress; }
+
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-sm); }
+.states > h2 { text-transform: uppercase; font-size: var(--text-lg); }
+.state { margin-top: var(--space-md); padding: var(--space-md); background: var(--color-paper-2); }
+.state h3 { text-transform: uppercase; font-size: var(--text-md); }
+.state .input { background: var(--color-paper); }
+.error-text { display: block; margin-top: var(--space-2xs); color: var(--color-error); font-size: var(--text-sm); font-weight: 500; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="wordmark" href="/app">ObraLupa</a>
+  <a class="out" href="/app/contratos">Cancelar</a>
+</header>
+<main>
+  <h1>Seu contrato</h1>
+  <p class="intro">Os números estão no contrato de compra e venda. Leva uns cinco minutos.</p>
+
+  <div class="building">
+    <div><strong>Residencial Vila Ipê</strong><span>Moradia Prime, Campinas (SP)</span></div>
+    <a href="/app/contratos/novo?trocar=1">Trocar</a>
+  </div>
+
+  <form action="/app/contratos" method="post">
+    <div class="group" role="group" aria-labelledby="g-valores">
+      <h2 id="g-valores">Valores</h2>
+      <div class="field">
+        <label for="valor">Valor do contrato</label>
+        <input class="input num" id="valor" name="valor" inputmode="decimal" value="R$ 420.000,00" required>
+      </div>
+      <div class="field">
+        <span class="q" id="indice-q">Índice de reajuste</span>
+        <span class="hint">Está na cláusula de reajuste das parcelas.</span>
+        <div class="choice" role="radiogroup" aria-labelledby="indice-q">
+          <label><input type="radio" name="indice" value="incc-di" checked> INCC-DI</label>
+          <label><input type="radio" name="indice" value="incc-m"> INCC-M</label>
+        </div>
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="assinatura">Assinatura</label>
+          <input class="input num" id="assinatura" name="assinatura" value="14/03/2023" required>
+        </div>
+        <div class="field">
+          <label for="base">Mês-base do índice</label>
+          <input class="input num" id="base" name="base" value="02/2023" required>
+        </div>
+      </div>
+    </div>
+
+    <div class="group" role="group" aria-labelledby="g-prazo">
+      <h2 id="g-prazo">Prazo</h2>
+      <div class="pair">
+        <div class="field">
+          <label for="entrega">Entrega prometida</label>
+          <input class="input num" id="entrega" name="entrega" value="31/03/2026" required>
+        </div>
+        <div class="field">
+          <label for="tolerancia">Tolerância, dias</label>
+          <input class="input num" id="tolerancia" name="tolerancia" inputmode="numeric" value="180" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="unidade">Unidade, opcional</label>
+        <input class="input" id="unidade" name="unidade" value="1204">
+      </div>
+    </div>
+
+    <p class="private">Não pedimos CPF nem o contrato em arquivo. Na página do prédio, ninguém vê seu nome, unidade ou valores.</p>
+    <button class="btn" type="submit">Salvar e ver o prazo</button>
+  </form>
+
+  <section class="states" aria-labelledby="outros">
+    <h2 id="outros">Outros estados</h2>
+    <div class="state">
+      <h3>Erro de validação</h3>
+      <div class="field">
+        <label for="entrega-err">Entrega prometida</label>
+        <input class="input num" id="entrega-err" value="31/03/2022" aria-invalid="true" aria-describedby="entrega-msg">
+        <span class="error-text" id="entrega-msg">A entrega não pode ser antes da assinatura (14/03/2023).</span>
+      </div>
+    </div>
+    <div class="state">
+      <h3>Salvando</h3>
+      <button class="btn" type="button" disabled>Salvando o contrato</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>

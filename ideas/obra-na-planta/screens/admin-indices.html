@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Admin do ObraLupa: busca mensal do INCC no Banco Central, avisos de prazo enviados e pedidos de devolução da carta.">
+<meta name="capture" content="1440x1100">
+<title>Índices e avisos, admin (ObraLupa)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: brand (Formwork, cast)
+ * paper: #adaaa5 · accent: #f65311 · display: Oswald · body: Archivo
+ * nav: top bar with the core admin links · signature: the index ledger, month by month, with what the monthly job fetched and when · states: tudo em dia, busca com erro, vazio
+ * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V3 · weakest: V, admin tables look alike everywhere; the ledger says which month the parcels are waiting on */
+
+.bar { display: flex; align-items: center; gap: var(--space-xl); padding: 0 var(--space-xl); min-height: 56px; background: var(--color-ink); }
+.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; color: var(--color-plate-ink); text-decoration: none; }
+.bar nav { display: flex; gap: var(--space-2xs); flex: 1; }
+.bar nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-sm); color: var(--color-plate-ink); font-size: var(--text-sm); text-decoration: none; }
+.bar nav a:hover { text-decoration: underline; }
+.bar nav a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--color-accent); }
+.bar a:focus-visible { outline-color: var(--color-accent); }
+.bar .me { color: var(--color-plate-ink); font-size: var(--text-sm); }
+main { max-width: 1280px; margin-inline: auto; padding: var(--space-xl) var(--space-xl) var(--space-2xl); }
+h1 { text-transform: uppercase; font-size: var(--text-3xl); max-width: none; }
+h2 { text-transform: uppercase; font-size: var(--text-xl); max-width: none; }
+.num { font-family: var(--font-outlier); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+.head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-lg); }
+.head p { margin-top: var(--space-2xs); color: var(--color-muted); }
+.grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); margin-top: var(--space-xl); }
+.panel { border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-xs); }
+.panel + .panel, .aside-panel { margin-top: var(--space-xl); }
+
+table { width: 100%; margin-top: var(--space-sm); border-collapse: collapse; font-size: var(--text-sm); }
+th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-xs) var(--space-sm) var(--space-xs) 0; border-bottom: 2px solid var(--color-ink); }
+td { padding: var(--space-xs) var(--space-sm) var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-rule); height: 40px; }
+td.r, th.r { text-align: right; }
+tr.waiting td { background: var(--color-plate); }
+.ok { color: var(--color-success); font-weight: 500; }
+.wait { font-weight: 500; }
+
+.next { padding: var(--space-lg); background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
+.next p { margin-top: var(--space-xs); }
+.next .when { font: 700 var(--text-2xl)/1.1 var(--font-display); text-transform: uppercase; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 var(--space-md); border: 2px solid var(--color-ink); border-radius: 0; font: 700 var(--text-sm)/1.2 var(--font-display); text-transform: uppercase; text-decoration: none; cursor: pointer; white-space: nowrap; background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { translate: 0 1px; }
+.btn:disabled { color: var(--color-muted); border-style: dashed; cursor: not-allowed; }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.btn--primary { margin-top: var(--space-md); border: 0; background: var(--color-accent); color: var(--color-accent-ink); box-shadow: 0 3px 0 var(--color-accent-deep); transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
+.btn--primary:active { translate: 0 3px; box-shadow: 0 0 0 var(--color-accent-deep); }
+
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-xs); }
+.states .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-md); }
+.state { padding: var(--space-md); background: var(--color-paper-2); }
+.state h3 { text-transform: uppercase; font-size: var(--text-md); }
+.state p { margin-top: var(--space-xs); font-size: var(--text-sm); }
+.state .btn { margin-top: var(--space-sm); }
+.error-text { color: var(--color-error); font-weight: 500; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="wordmark" href="/admin">ObraLupa</a>
+  <nav aria-label="Admin">
+    <a href="/admin">Início</a>
+    <a href="/admin/usuarios">Usuários</a>
+    <a href="/admin/pagamentos">Pagamentos</a>
+    <a href="/admin/indices" aria-current="page">Índices e avisos</a>
+  </nav>
+  <span class="me">Admin</span>
+</header>
+<main>
+  <div class="head">
+    <div>
+      <h1>Índices e avisos</h1>
+      <p>Busca mensal no SGS do Banco Central e avisos de prazo enviados por e-mail e no sino.</p>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div>
+      <section class="panel" aria-labelledby="serie">
+        <h2 id="serie">Variação mensal do INCC</h2>
+        <table>
+          <thead><tr><th scope="col">Mês</th><th scope="col" class="r">INCC-DI</th><th scope="col" class="r">INCC-M</th><th scope="col">Buscado em</th><th scope="col">Situação</th><th scope="col" class="r">Parcelas</th></tr></thead>
+          <tbody>
+            <tr class="waiting"><td>Dezembro 2026</td><td class="r">ainda não saiu</td><td class="r num">0,21%</td><td class="num">tentativa 11/12, 06:00</td><td class="wait">Aguardando o DI</td><td class="r num">212 provisórias</td></tr>
+            <tr><td>Novembro 2026</td><td class="r num">0,38%</td><td class="r num">0,35%</td><td class="num">08/12, 06:00</td><td class="ok">OK</td><td class="r num">1.904</td></tr>
+            <tr><td>Outubro 2026</td><td class="r num">0,41%</td><td class="r num">0,44%</td><td class="num">07/11, 06:00</td><td class="ok">OK</td><td class="r num">1.871</td></tr>
+            <tr><td>Setembro 2026</td><td class="r num">0,29%</td><td class="r num">0,31%</td><td class="num">08/10, 06:00</td><td class="ok">OK</td><td class="r num">1.802</td></tr>
+            <tr><td>Agosto 2026</td><td class="r num">0,52%</td><td class="r num">0,49%</td><td class="num">08/09, 06:00</td><td class="ok">OK</td><td class="r num">1.744</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="panel" aria-labelledby="devolucoes">
+        <h2 id="devolucoes">Pedidos de devolução</h2>
+        <table>
+          <thead><tr><th scope="col">Contrato</th><th scope="col">Carta comprada</th><th scope="col">Pedido em</th><th scope="col">Prazo da garantia</th><th scope="col" class="r">Ação</th></tr></thead>
+          <tbody>
+            <tr><td class="num">C-7F3K</td><td class="num">02/12/2026</td><td class="num">10/12/2026</td><td class="num">até 01/01/2027</td><td class="r"><button class="btn" type="button">Estornar R$ 179</button></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <aside>
+      <div class="next">
+        <h2>Próxima busca</h2>
+        <p class="when num">12/12/2026, 06:00</p>
+        <p>O INCC-DI de dezembro costuma sair na primeira semana do mês seguinte. Até lá, as parcelas de janeiro ficam provisórias.</p>
+        <button class="btn btn--primary" type="button">Buscar agora</button>
+      </div>
+
+      <section class="panel aside-panel" aria-labelledby="avisos">
+        <h2 id="avisos">Avisos de hoje</h2>
+        <table>
+          <thead><tr><th scope="col">Aviso</th><th scope="col" class="r">Enviados</th><th scope="col" class="r">Falhas</th></tr></thead>
+          <tbody>
+            <tr><td>Fim da tolerância</td><td class="r num">3</td><td class="r num">0</td></tr>
+            <tr><td>Mais um mês de atraso</td><td class="r num">18</td><td class="r num">0</td></tr>
+            <tr><td>Faltam 30 dias para a tolerância</td><td class="r num">9</td><td class="r num">1</td></tr>
+            <tr><td>Faltam 30 dias para a entrega</td><td class="r num">7</td><td class="r num">0</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </aside>
+  </div>
+
+  <section class="states" aria-labelledby="outros">
+    <h2 id="outros">Outros estados</h2>
+    <div class="row">
+      <div class="state" role="alert">
+        <h3>Busca com erro</h3>
+        <p class="error-text">O SGS respondeu 503 às 06:00 de 08/12.</p>
+        <p>As parcelas de dezembro seguem provisórias. Nova tentativa automática às 07:00.</p>
+        <button class="btn" type="button">Buscar de novo agora</button>
+      </div>
+      <div class="state">
+        <h3>Vazio</h3>
+        <p>Nenhum aviso para enviar hoje. Os avisos saem às 07:00, depois da busca do índice.</p>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
