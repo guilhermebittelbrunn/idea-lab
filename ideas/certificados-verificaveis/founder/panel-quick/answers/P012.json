@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já emito os certificados da planilha e meu aluno não liga para validar nada. Só um cliente ou auditor pedir prova faria eu pagar por mês.",
+  "objection": "Meu aluno não liga para validar certificado, e R$ 108 por mês é muito para quem emite uma turma por semana ou por mês.",
+  "would_change_my_mind": "Uma empresa contratante ou auditor me exigir a verificação por QR code, ou um plano por turma emitida em vez de mensalidade.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

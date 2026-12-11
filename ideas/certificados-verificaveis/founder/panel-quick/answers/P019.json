@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O lembrete de reciclagem me interessa, porque eu perco venda por isso. Mas R$ 108 por mês pesa no meu caixa, e o plano grátis do Certifier já me dá a página de validação. Eu pagaria só pelo lembrete, e isso eu consigo fazer com planilha e WhatsApp.",
+  "objection": "O que é novo aqui, o aviso de reciclagem, não tira o peso de pagar R$ 108 por mês quando o resto eu tenho de graça. E se o aluno não clicar no e-mail, eu paguei à toa.",
+  "would_change_my_mind": "Um plano de uns R$ 40 por mês, ou um teste de uns 60 dias em que eu visse alunos voltando para uma turma de reciclagem por causa do e-mail.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}
