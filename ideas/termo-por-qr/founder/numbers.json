@@ -1,0 +1,20 @@
+{
+  "business": "Termo por QR, Brasil (lançamento). Valores em US$; câmbio PTAX de 04/12/2026, US$ 1 = R$ 5,6934",
+  "unit": "client-month",
+  "price": 6.15,
+  "variable": [
+    {"label": "Stripe, cartão nacional: 3,99% + R$ 0,50 sobre R$ 35 (R$ 1,90)", "cost": 0.333},
+    {"label": "Stripe Billing: 0,7% sobre R$ 35 (R$ 0,25)", "cost": 0.043},
+    {"label": "Firebase Blaze: Firestore e Storage de ~120 fichas em PDF por mês (estimativa)", "cost": 0.02}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro (uso comercial)", "cost": 20},
+    {"label": "Resend Pro (cópia da ficha ao cliente passa do limite grátis de 3.000 e-mails)", "cost": 20}
+  ],
+  "startup": [
+    {"label": "Domínios .com e .com.br por um ano (estimativa)", "cost": 20}
+  ],
+  "days_per_month": 1,
+  "plan_per_day": 100,
+  "ramp_per_day": [1, 3, 5, 8, 11, 14, 18, 22, 26, 30, 35, 40]
+}
