@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Con 19 € al mes por estudio no me lo compro ahora mismo. Lo que me frena no es el precio solo: si Sanidad de mi comunidad no acepta la ficha digital, pago y sigo con el papel, y encima tendría que tener las dos cosas.",
+  "objection": "No sé si mi comunidad autónoma acepta la ficha digital. Si no la acepta, esto es un gasto más encima del papel.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital como registro válido.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 12,
+  "price_too_expensive": 18
+}

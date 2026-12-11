@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Con mi papel firmado en la carpeta no me pasa nada, y meter datos de salud y de menores en una app nueva me da miedo por el RGPD. Ahora mismo no tengo un problema que esto resuelva con más seguridad que lo que ya hago.",
+  "objection": "Si algo sale mal con los datos de un menor o de un cliente, la responsabilidad es mía, y no sé quién guarda esa información ni dónde.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital y que la empresa me dé un contrato de encargado del tratamiento con servidores en la UE.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

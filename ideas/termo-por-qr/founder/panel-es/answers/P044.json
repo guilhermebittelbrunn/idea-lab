@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Tengo mis fichas en papel desde hace años y nunca me han pedido otra cosa. No me ha dado ningún problema, así que no veo por qué pagar 19 € al mes por algo que ya me funciona.",
+  "objection": "Si Sanidad de mi comunidad no acepta la ficha digital, pago cada mes y encima tengo que tener el papel igual. Eso sería tirar el dinero.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirmara por escrito que acepta la ficha digital, y que alguien me lo hubiera pedido en una inspección.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

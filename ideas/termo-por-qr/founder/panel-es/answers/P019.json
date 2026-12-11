@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi forma de recoger los datos del cliente: Google Forms o una firma digital que ya uso y conozco. Cambiar eso por un QR y una herramienta nueva me da pereza, y el cliente en el mostrador no va a escanear nada.",
+  "objection": "No sé si Sanidad de mi comunidad va a aceptar la ficha digital, y el producto dice que no sustituye el registro que me exijan. Si tengo que llevar el papel de todos modos, pagar 19 € al mes no me compensa.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital como registro válido, y poder probarlo un mes sin pagar.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

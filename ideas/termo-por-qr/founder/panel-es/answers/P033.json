@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya pago un software de estudio con ficha digital y agenda. Si ya guarda las fichas, no veo para qué pagar otra herramienta solo para el consentimiento.",
+  "objection": "Si mi software ya tiene ficha digital, ¿qué me da esto que no tengo? Y no sé si Sanidad de mi comunidad va a aceptar una ficha de un producto nuevo.",
+  "would_change_my_mind": "Que mi comunidad autónoma confirme por escrito que acepta esta ficha, y que mi software actual no guarde fecha, IP y el texto exacto aceptado.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

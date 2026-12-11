@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia de não depender do responsável estar no estúdio me chamou a atenção, mas o papel funciona e eu não sei se a vigilância da minha cidade aceita ficha digital. Sem essa resposta por escrito eu não troco a minha rotina por R$ 49 por mês.",
+  "objection": "Se a vigilância não aceitar a ficha digital, eu continuo com o papel e pago à toa; e ainda vou precisar do livro de registro de qualquer jeito.",
+  "would_change_my_mind": "Uma confirmação por escrito da vigilância sanitária da minha cidade de que aceita a ficha digital com assinatura no celular.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 69,
+  "price_too_expensive": 99
+}

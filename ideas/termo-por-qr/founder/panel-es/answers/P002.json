@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Trabajo sola y 19 euros al mes es mucho para lo que gano. Nunca me han inspeccionado y no veo a nadie pidiéndome la ficha digital, así que no lo pagaría por ahora.",
+  "objection": "Que 19 euros al mes por algo que Sanidad quizá ni acepte, y que tampoco sustituye el registro que me exija mi comunidad.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad me pidiera la ficha y que este sistema fuera aceptado de forma explícita; con eso lo pagaría.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 14,
+  "price_too_expensive": 19
+}

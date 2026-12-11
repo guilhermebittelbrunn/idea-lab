@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já perdi uma ficha e passei aperto, então entendo a dor. Mas R$ 49 por mês para guardar dado de saúde e de menor num app que eu não conheço, e sem a vigilância garantir que aceita, não fecha. Eu nunca nem fui fiscalizada; pagar por isso agora seria pagar por medo.",
+  "objection": "Dado de saúde e de menores num app novo me preocupa (LGPD), e não sei se a vigilância da minha cidade aceita ficha digital.",
+  "would_change_my_mind": "A vigilância da minha cidade aceitar a ficha digital por escrito e o produto mostrar, de forma clara, onde os dados ficam guardados e quem tem acesso.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

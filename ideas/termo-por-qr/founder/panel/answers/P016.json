@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A dor é real, já perdi uma ficha, mas não sei se a vigilância da minha cidade aceita ficha digital. Sem isso, eu continuo com o papel e não pago R$ 49 por mês para ter dois sistemas.",
+  "objection": "Se a vigilância não aceitar a ficha digital, o produto vira mais uma coisa paga ao lado do papel que eu já preciso manter.",
+  "would_change_my_mind": "Uma confirmação por escrito da vigilância da minha cidade de que aceita a ficha digital com o PDF exportado.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 69,
+  "price_too_expensive": 99
+}

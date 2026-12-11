@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya tengo lo que necesito: un Google Forms para las fichas y una firma digital que uso cuando hace falta. Pagar 19 € al mes por algo que hace lo mismo no tiene sentido para alguien que trabaja sola y gana poco.",
+  "objection": "Que Sanidad de mi comunidad no acepte la ficha digital y que, al final, tenga que seguir con el papel igual. Y pagar todos los meses por algo que no sustituye el registro que me exijan.",
+  "would_change_my_mind": "Que mi comunidad autónoma confirme por escrito que acepta esta ficha como registro válido, y que el precio baje a algo cerca de lo que ya gasto en herramientas.",
+  "price_too_cheap": 2,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 15
+}

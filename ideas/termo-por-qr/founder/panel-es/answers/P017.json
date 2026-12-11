@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No voy a meter datos de salud y de menores en una app de una empresa que no conozco. Si no sé quién guarda los PDF, dónde están los servidores ni qué me firman como responsable del tratamiento, no lo uso, aunque cueste poco.",
+  "objection": "¿Quién es el responsable de estos datos, dónde se guardan y qué contrato de encargado de tratamiento me dan? Con datos de menores y de salud no me basta con una promesa en la web.",
+  "would_change_my_mind": "Un contrato de encargado de tratamiento claro, servidores dentro de la UE y que mi comunidad autónoma me confirme por escrito que acepta la ficha digital.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

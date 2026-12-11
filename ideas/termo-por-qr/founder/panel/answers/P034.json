@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Nunca fui fiscalizada e a ficha de papel ou o Google Forms grátis já resolvem. Não vejo motivo para pagar R$ 49 por mês por algo que nunca me deu problema.",
+  "objection": "Se a vigilância da minha cidade nem aceitar ficha digital, eu pago à toa e continuo com o papel.",
+  "would_change_my_mind": "Uma fiscalização que exigisse ficha digital com assinatura e o papel ou o Google Forms deixasse de valer.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

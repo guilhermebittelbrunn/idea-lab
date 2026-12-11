@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho a ficha em papel e nunca tive problema com ela. Pagar R$ 49 por mês para fazer o mesmo que a prancheta faz, e ainda ter que guardar o livro de registro da cidade, não me convence.",
+  "objection": "Se a vigilância da minha cidade não aceitar ficha digital, eu pago e continuo com o papel. Nem sei se aceita, e o próprio produto diz que não substitui o livro.",
+  "would_change_my_mind": "A vigilância da minha cidade aceitar por escrito a ficha digital no lugar do papel, para eu não precisar manter os dois.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 90
+}

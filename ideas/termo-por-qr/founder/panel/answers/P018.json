@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Já uso agenda com CRM e a ficha digital dele já resolve o que eu preciso. Não vejo o que o QR acrescenta, e para quem tatua sozinho R$ 49 por mês é muito.",
+  "objection": "Se a minha agenda já guarda a ficha, por que pagar outra ferramenta só para colar um QR no balcão? E a vigilância da minha cidade pode nem aceitar ficha digital.",
+  "would_change_my_mind": "Se a vigilância da minha cidade aceitasse essa ficha como registro oficial e o meu CRM não exportasse o PDF com data, IP e texto aceito.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

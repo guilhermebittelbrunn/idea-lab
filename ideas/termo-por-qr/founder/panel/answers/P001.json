@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Nunca fui fiscalizada e nunca vi fiscal aparecer no estúdio, então ficha digital não resolve nada que me incomode hoje. Já tenho a agenda com a ficha, e pagar R$ 49 por mês para ter outra coisa no balcão não faz sentido pra mim.",
+  "objection": "Não sei se a vigilância da minha cidade aceita ficha digital. Se não aceitar, eu pago e continuo com o livro de registro do mesmo jeito.",
+  "would_change_my_mind": "Uma lista da minha prefeitura dizendo que a vigilância aceita essa ficha no lugar do livro, e um preço bem menor.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

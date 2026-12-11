@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No me fío de meter en una app nueva los datos de salud y de menores de mis clientes, y menos de una empresa que no conozco con el RGPD de por medio. Además, la ficha digital no sustituye lo que Sanidad me pida, así que tendría que seguir llevando el registro en papel de todos modos.",
+  "objection": "Que Sanidad de mi comunidad no acepte la ficha digital y yo acabe pagando 19 € al mes por algo que no me quita trabajo. Y lo de los menores: si el padre no está en el estudio, ¿cómo se firma y quién responde si surge un problema?",
+  "would_change_my_mind": "Que mi comunidad autónoma confirme por escrito que acepta la ficha digital y que la empresa me dé un contrato de encargado del tratamiento con el RGPD claro, con el dónde y el cuánto tiempo se guardan los datos.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}

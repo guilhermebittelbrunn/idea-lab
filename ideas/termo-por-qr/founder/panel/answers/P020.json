@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já uso o CRM e a agenda, e acho que a ficha digital já está lá. Nunca fui fiscalizado, então não vejo urgência em pagar R$ 49 por mês por uma coisa que eu acho que tenho.",
+  "objection": "Se a vigilância da minha cidade não aceitar ficha digital, eu pago à toa e ainda preciso manter o livro de registro do mesmo jeito.",
+  "would_change_my_mind": "A vigilância da minha cidade confirmar por escrito que aceita essa ficha no lugar do livro.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

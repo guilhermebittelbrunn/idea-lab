@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu tiro uns R$ 49 por mês do bolso de um MEI que tatua sozinho, e a ficha de papel que eu já uso não custa nada. Não vejo o retorno que justifique essa mensalidade.",
+  "objection": "Não sei se a vigilância da minha cidade aceita ficha digital. Se não aceitar, eu pago e continuo com o papel do mesmo jeito.",
+  "would_change_my_mind": "A vigilância sanitária da minha cidade confirmar por escrito que aceita a ficha digital, e o preço cair para algo perto de R$ 19 ou ter um período grátis.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 29,
+  "price_too_expensive": 35
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo la ficha en papel y el formulario gratis, y nunca me dio problemas con Sanidad. Cambiar de sistema para pagar 19 € al mes no lo veo necesario mientras funcione.",
+  "objection": "No sé si Sanidad de mi comunidad acepta la ficha digital como válida. Si no la aceptan, pago para tener un papel que igual tengo que imprimir.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital y el PDF por cliente, y que me ahorre tiempo real en el mostrador.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 14,
+  "price_too_expensive": 18
+}

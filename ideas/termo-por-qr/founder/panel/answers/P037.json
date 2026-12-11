@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já tenho uma ficha de anamnese grátis no Google Forms e confiro as respostas quando preciso. Não vejo o que R$ 49 por mês resolve que eu não resolvo de graça, e o cliente no balcão não quer ficar escaneando QR.",
+  "objection": "A vigilância da minha cidade pode não aceitar ficha digital. Aí eu pago todo mês e continuo com o livro de registro do mesmo jeito.",
+  "would_change_my_mind": "Uma resposta por escrito da vigilância da minha cidade dizendo que aceita a ficha digital como registro, e que o cliente preenchendo no tablet do balcão não atrapalha o atendimento.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

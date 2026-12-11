@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Sou MEI e tatuo sozinho, então R$ 49 por mês é muito dinheiro para uma ficha que hoje eu imprimo e guardo numa pasta de graça. Não vejo ganho que pague isso.",
+  "objection": "Não sei se a vigilância da minha cidade aceita ficha digital. Se não aceitar, eu pago e ainda tenho que manter o livro de registro de qualquer jeito.",
+  "would_change_my_mind": "Se a vigilância da minha cidade confirmar por escrito que aceita a ficha digital, e o preço cair bem abaixo de R$ 49.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 39
+}

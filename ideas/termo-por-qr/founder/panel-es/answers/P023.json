@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Con el papel de Sanidad no juego: si mi comunidad no acepta la ficha digital, pago 19 € al mes para seguir firmando lo de siempre. Antes de gastar en esto quiero que la inspección me diga por escrito que vale.",
+  "objection": "Que Sanidad de mi comunidad no lo acepte, o que sí lo acepte pero me pida el papel igualmente. Y lo del menor: el padre o la madre no siempre está en el estudio, y no sé cómo lo resuelve el QR si el chaval llega solo.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad o el gremio confirme por escrito que la ficha digital con firma y PDF sirve como registro.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

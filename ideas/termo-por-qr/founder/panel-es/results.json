@@ -1,0 +1,186 @@
+{
+ "business": "Termo por QR (nombre de trabajo): app web en la que el estudio monta la ficha de consentimiento informado y de salud, el cliente la firma en el móvil con un QR y el dueño guarda y busca el archivo para la inspección sanitaria",
+ "seed": 20261212,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 0,
+ "passes": 50,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Dueño de estudio de tatuaje con 2 a 6 tatuadores",
+   17,
+   0.0
+  ],
+  [
+   "Tatuador autónomo que trabaja solo o alquila cabina",
+   23,
+   0.0
+  ],
+  [
+   "Perforador de piercing o micropigmentadora, en estudio propio o alquilado",
+   10,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Usa ficha en papel",
+   14,
+   0.0
+  ],
+  [
+   "Nunca le han inspeccionado y lo deja para después",
+   7,
+   0.0
+  ],
+  [
+   "Usa un formulario gratis o ya tiene firma digital",
+   9,
+   0.0
+  ],
+  [
+   "Ya usa un software de estudio con ficha",
+   6,
+   0.0
+  ],
+  [
+   "Desconfía de apps nuevas con datos de clientes",
+   4,
+   0.0
+  ],
+  [
+   "Hace lo que mande Sanidad o la asociación",
+   5,
+   0.0
+  ],
+  [
+   "Cuenta cada euro de autónomo",
+   5,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$34,000 and up",
+   17,
+   0.0
+  ],
+  [
+   "$24,000 to $34,000",
+   18,
+   0.0
+  ],
+  [
+   "under $24,000",
+   15,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   27,
+   [
+    "Ahora todo está en papel y la inspección lo acepta. Antes de pagar 19 € al mes quiero saber que Sanidad de mi comunidad acepta la ficha digital, y esta página no me lo garantiza.",
+    "Ahora tengo la ficha en papel, la firma el cliente en el mostrador y la guardo en una carpeta. Nadie me ha pedido nunca una versión digital, y meter datos de salud y de menores en una app nueva me da más miedo que tranquilidad."
+   ],
+   [
+    "P001",
+    "P005"
+   ]
+  ],
+  [
+   "habit",
+   14,
+   [
+    "Mi ficha de papel ya funciona: el cliente firma en el mostrador y yo guardo las hojas en la carpeta. No veo por qué iba a cambiar un sistema que no me da problemas por uno en el que el cliente tiene que escanear un QR y rellenar en su móvil.",
+    "Llevo la ficha en papel y la carpeta ya está hecha. Si Sanidad de mi comunidad pide el modelo oficial en papel, pagar 19 € al mes para tener que hacer lo mismo dos veces no me compensa."
+   ],
+   [
+    "P004",
+    "P006"
+   ]
+  ],
+  [
+   "price",
+   5,
+   [
+    "Trabajo sola y 19 euros al mes es mucho para lo que gano. Nunca me han inspeccionado y no veo a nadie pidiéndome la ficha digital, así que no lo pagaría por ahora.",
+    "Con lo que gano, 19 € al mes por una ficha de consentimiento me parece mucho para un autónomo que tatúa solo. Y si la Sanidad de mi comunidad no acepta la ficha digital, lo pago para nada."
+   ],
+   [
+    "P002",
+    "P003"
+   ]
+  ],
+  [
+   "need",
+   4,
+   [
+    "No lo necesito ahora: en cuatro años nunca me ha inspeccionado nadie y la ficha solo la miro si alguien se queja. Lo dejaría para cuando me lo pidan, y 19 € al mes por algo que quizá no uso me parece tirar dinero.",
+    "Ya tengo lo que necesito: un Google Forms para las fichas y una firma digital que uso cuando hace falta. Pagar 19 € al mes por algo que hace lo mismo no tiene sentido para alguien que trabaja sola y gana poco."
+   ],
+   [
+    "P007",
+    "P015"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Que la Sanidad de mi comunidad confirme por escrito que acepta la ficha digital firmada en el móvil, también para menores.",
+  "Que Sanidad de mi comunidad me pidiera la ficha y que este sistema fuera aceptado de forma explícita; con eso lo pagaría.",
+  "Que la Sanidad de mi comunidad confirme por escrito que acepta la ficha digital.",
+  "Que la Sanidad de mi comunidad confirme por escrito que acepta la ficha digital como sustituto del papel, y que en la práctica el cliente la rellene en menos tiempo que la hoja.",
+  "Que la Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital, y que la empresa me enseñe dónde se guardan los datos y quién tiene acceso.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital como registro válido, sin pedir copia en papel.",
+  "Que Sanidad de mi comunidad me exigiera la ficha digital o que un cliente se quejara sin ficha firmada.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital y el PDF por cliente, y que me ahorre tiempo real en el mostrador.",
+  "Una confirmación por escrito de Sanidad de mi comunidad de que la ficha digital vale como registro oficial.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital como registro válido.",
+  "Una confirmación por escrito de Sanidad de mi comunidad de que acepta la ficha digital tal cual, sin papel.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital sin papel.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital y que el tratamiento de los datos cumple el RGPD.",
+  "Que la empresa me diera un contrato de encargado del tratamiento conforme al RGPD, con alojamiento en la UE y la confirmación de que mi comunidad autónoma acepta la ficha digital.",
+  "Que mi comunidad autónoma confirme por escrito que acepta esta ficha como registro válido, y que el precio baje a algo cerca de lo que ya gasto en herramientas.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital, y que me den un contrato de encargado del tratamiento con RGPD.",
+  "Un contrato de encargado de tratamiento claro, servidores dentro de la UE y que mi comunidad autónoma me confirme por escrito que acepta la ficha digital.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital como sustituto del registro, y que los clientes lo completen sin que yo tenga que insistir.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital como registro válido, y poder probarlo un mes sin pagar.",
+  "Que mi comunidad autónoma o la asociación de tatuadores la reconozca por escrito como válida para el registro, y que se pueda integrar con el software que ya uso.",
+  "Un contrato de encargado de tratamiento RGPD con servidores en la UE, y una confirmación por escrito de que mi comunidad autónoma acepta la ficha digital como registro.",
+  "Que mi comunidad autónoma confirme por escrito que acepta esta ficha digital como registro válido.",
+  "Que Sanidad de mi comunidad o el gremio confirme por escrito que la ficha digital con firma y PDF sirve como registro.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital como registro válido.",
+  "Que la Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital y que el registro de tintas y lotes ya queda cubierto sin papel.",
+  "Que mi comunidad o la asociación confirme por escrito que acepta esta ficha digital como registro válido.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha y que el software que ya uso no exporte tintas y lotes.",
+  "Que mi comunidad autonoma confirme por escrito que acepta esta ficha digital como registro valido, y que tenga una prueba gratis de un par de meses sin tener que meter tarjeta.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital, con firma de tutor válida para menores.",
+  "Que la consejería de sanidad de mi comunidad confirme por escrito que la ficha digital vale en lugar del papel, sin tener que imprimir nada.",
+  "Que Sanidad de mi comunidad confirme por escrito que la ficha digital vale, y que me ahorre tiempo de verdad en el mostrador.",
+  "Una confirmación por escrito de Sanidad de mi comunidad de que la ficha digital vale como registro oficial.",
+  "Que mi comunidad autónoma confirme por escrito que acepta esta ficha, y que mi software actual no guarde fecha, IP y el texto exacto aceptado.",
+  "Que mi comunidad autónoma confirme por escrito que acepta esta ficha como registro válido y que se pueda importar lo que ya tengo en el software actual.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital, y que la empresa me enseñe dónde se guardan los datos y me firme un contrato de encargado de tratamiento.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital como registro válido.",
+  "Que mi Sanidad confirme por escrito que acepta esta ficha digital y que la empresa me enseñe cómo cumple el RGPD con datos de salud y de menores, con contrato de encargado del tratamiento.",
+  "Que mi comunidad autónoma confirme por escrito que acepta la ficha digital y que la empresa me dé un contrato de encargado del tratamiento con el RGPD claro, con el dónde y el cuánto tiempo se guardan los datos.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital y que la empresa me dé un contrato de encargado del tratamiento con servidores en la UE.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha, y que se pueda conectar con mi software de agenda para no duplicar clientes ni firmas.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital como registro válido.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital y que la empresa me firme el contrato de tratamiento de datos.",
+  "Que la consejería de Sanidad de mi comunidad confirme por escrito que acepta esta ficha digital como registro válido.",
+  "Que Sanidad de mi comunidad confirmara por escrito que acepta la ficha digital, y que alguien me lo hubiera pedido en una inspección.",
+  "Que mi comunidad autónoma confirme por escrito que acepta la ficha digital como registro válido.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital como registro válido, y que el precio baje a algo mínimo.",
+  "Que mi comunidad confirme por escrito que acepta esta ficha digital sin papel.",
+  "Que mi comunidad autónoma confirme por escrito que acepta la ficha digital y que el proveedor me enseñe dónde se guardan los datos y quién tiene acceso.",
+  "Que mi comunidad autónoma confirme por escrito que acepta la ficha digital y que el precio baje a algo cercano a 5 € al mes.",
+  "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital tal como sale de esta herramienta."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 50
+}

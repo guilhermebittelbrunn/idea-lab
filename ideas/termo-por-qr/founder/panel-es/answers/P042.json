@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No lo compro. Guardar datos de salud y de menores en una app nueva me da miedo por el RGPD, y ni siquiera la ficha me preocupa hasta que alguien se queja.",
+  "objection": "Que suban a una web nueva los datos de salud y de menores de mis clientes y que luego me caiga una multa de protección de datos.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital y que la empresa me firme el contrato de tratamiento de datos.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 12,
+  "price_too_expensive": 15
+}

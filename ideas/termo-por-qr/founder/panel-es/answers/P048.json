@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo mis fichas en papel y la inspección me las pide así. No me convence meter datos de salud y de menores en una app nueva sin saber quién los guarda ni dónde, y el RGPD me preocupa más que el ahorro de tiempo.",
+  "objection": "Quién guarda los datos de salud de mis clientes y si eso me deja expuesto con el RGPD, sobre todo cuando firma un menor.",
+  "would_change_my_mind": "Que mi comunidad autónoma confirme por escrito que acepta la ficha digital y que el proveedor me enseñe dónde se guardan los datos y quién tiene acceso.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 25
+}

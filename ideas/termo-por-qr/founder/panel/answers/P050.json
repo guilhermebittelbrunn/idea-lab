@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Já tenho ficha digital na minha agenda/CRM. Pagar R$ 49 por mês para guardar a mesma coisa em outro lugar não faz sentido para um MEI que conta cada real.",
+  "objection": "Se a vigilância da minha cidade não aceitar ficha digital, eu continuo precisando do livro de registro, e aí pago à toa. E o produto não resolve isso sozinho.",
+  "would_change_my_mind": "Se a vigilância da minha cidade aceitar a ficha digital por escrito e a ferramenta exportar os dados direto para o meu CRM, sem eu precisar refazer nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 20,
+  "price_too_expensive": 25
+}

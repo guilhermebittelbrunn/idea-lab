@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 49 por mês é muito para quem tatua sozinho ou tem um estúdio pequeno. Eu já tenho um formulário de anamnese grátis no Google Forms e confiro as respostas quando preciso, então não vejo motivo para pagar por isso agora.",
+  "objection": "Não sei se a vigilância da minha cidade aceita ficha digital. Se não aceitar, pago por um sistema e ainda tenho que manter o livro de registro do mesmo jeito.",
+  "would_change_my_mind": "A vigilância da minha cidade confirmar por escrito que aceita a ficha digital.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 35
+}

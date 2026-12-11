@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi software de estudio con la ficha digital del cliente y me basta. No veo qué me añade un QR aparte, y con mis ingresos cada euro al mes me lo pienso.",
+  "objection": "Si Sanidad de mi comunidad pide el modelo oficial en papel, esto me da trabajo doble: tendría la ficha en el software y además el papel.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital tal como sale de esta herramienta.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 15
+}

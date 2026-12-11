@@ -1,0 +1,93 @@
+{
+ "n": 50,
+ "seed": 20261212,
+ "customer": {
+  "business": "Termo por QR (nombre de trabajo): app web en la que el estudio monta la ficha de consentimiento informado y de salud, el cliente la firma en el móvil con un QR y el dueño guarda y busca el archivo para la inspección sanitaria",
+  "target": "Dueño de estudio de tatuaje, piercing o micropigmentación, o tatuador autónomo, en España, con 30 a 300 clientes al mes",
+  "where": "España, online",
+  "age": [
+   22,
+   52
+  ],
+  "segments": [
+   {
+    "name": "Tatuador autónomo que trabaja solo o alquila cabina",
+    "share": 0.45,
+    "income": [
+     14000,
+     32000
+    ]
+   },
+   {
+    "name": "Dueño de estudio de tatuaje con 2 a 6 tatuadores",
+    "share": 0.35,
+    "income": [
+     28000,
+     70000
+    ]
+   },
+   {
+    "name": "Perforador de piercing o micropigmentadora, en estudio propio o alquilado",
+    "share": 0.2,
+    "income": [
+     14000,
+     36000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Usa ficha en papel",
+    "share": 0.28,
+    "how": "Imprime la ficha de consentimiento de la comunidad, el cliente firma en el mostrador y las hojas van a una carpeta."
+   },
+   {
+    "name": "Usa un formulario gratis o ya tiene firma digital",
+    "share": 0.17,
+    "how": "Montó un Google Forms o usa una herramienta de firma digital que ya conoce y revisa las respuestas cuando hace falta."
+   },
+   {
+    "name": "Ya usa un software de estudio con ficha",
+    "share": 0.12,
+    "how": "Tiene una agenda o un programa de estudio y cree que su ficha digital ya basta."
+   },
+   {
+    "name": "Nunca le han inspeccionado y lo deja para después",
+    "share": 0.15,
+    "how": "Nunca vio a un inspector de sanidad y solo se ocupa de la ficha si alguien se queja."
+   },
+   {
+    "name": "Hace lo que mande Sanidad o la asociación",
+    "share": 0.1,
+    "how": "Sigue el modelo oficial de su comunidad y paga lo que le recomiende la inspección o el gremio."
+   },
+   {
+    "name": "Cuenta cada euro de autónomo",
+    "share": 0.11,
+    "how": "Pesa cualquier cuota mensual contra lo que cobra por tatuaje y prefiere lo gratis."
+   },
+   {
+    "name": "Desconfía de apps nuevas con datos de clientes",
+    "share": 0.07,
+    "how": "No quiere pasar datos de salud y de menores a una empresa que no conoce (RGPD)."
+   }
+  ],
+  "objections": [
+   "La ficha en papel o el formulario gratis ya me funciona y nunca tuve problema",
+   "Sanidad de mi comunidad puede exigir el modelo oficial en papel, así que la app sería trabajo doble",
+   "19 euros al mes es mucho para un autónomo que tatúa solo",
+   "El cliente en el mostrador no quiere escanear un QR y rellenar en el móvil",
+   "Datos de salud y de menores en una app nueva me preocupan por el RGPD",
+   "El padre o tutor del menor no siempre está en el estudio",
+   "Mi software de estudio o agenda ya tiene ficha digital"
+  ],
+  "habits": [
+   "tienes una carpeta de fichas que nadie abre",
+   "alguna vez perdiste la ficha de un cliente que tuviste que enseñar",
+   "atiendes a menores con autorización de los padres de vez en cuando",
+   "la inspección de sanidad puede pedirte el registro de tintas y lotes",
+   "tus clientes llegan por Instagram y WhatsApp"
+  ]
+ },
+ "pitch": "Termo por QR: montas una vez la ficha de consentimiento informado y de salud de tu estudio y pegas un QR en el mostrador. El cliente la rellena y firma en su móvil, sin instalar nada. Si es menor, firma con su padre, madre o tutor.\nCada ficha guarda fecha, hora, IP y el texto exacto de la versión aceptada, con un PDF por cliente y campos de tinta y lote. Buscas al cliente por nombre o teléfono y exportas el archivo cuando Sanidad lo pida.\n19 € al mes por estudio. Sanidad de cada comunidad autónoma decide si acepta la ficha digital; el producto no sustituye el registro que tu comunidad exija ni da asesoramiento jurídico.\nFunciona en el navegador del móvil o en una tableta en el mostrador."
+}

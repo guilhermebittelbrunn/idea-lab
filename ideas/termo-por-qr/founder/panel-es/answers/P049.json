@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Soy tatuadora autónoma, trabajo sola y mis clientes me llegan por Instagram y WhatsApp. Ya tengo una ficha digital en el software que uso, así que 19 € al mes me parece mucho para algo que ya siento cubierto.",
+  "objection": "No sé si Sanidad de mi comunidad va a aceptar esta ficha. Si no la acepta, pago cada mes por algo que no me sirve de nada.",
+  "would_change_my_mind": "Que mi comunidad autónoma confirme por escrito que acepta la ficha digital y que el precio baje a algo cercano a 5 € al mes.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Con 19 € al mes cada cuota me pesa, y además ahora apunto las fichas en papel sin pagar nada. Antes de pagar algo que hace lo mismo tengo que ver que me ahorra tiempo de verdad.",
+  "objection": "Si Sanidad de mi comunidad no acepta la ficha digital, pago 19 € al mes para tener dos sistemas. Y en los casos de menores, el padre o tutor no siempre está en el estudio, así que no sé si el móvil lo resuelve.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital, con firma de tutor válida para menores.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

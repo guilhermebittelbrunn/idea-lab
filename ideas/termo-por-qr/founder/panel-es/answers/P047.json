@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Si mi comunidad pide el modelo en papel, tendría que hacer la ficha dos veces. No pago 19 € al mes por una cosa que todavía puede no servirme para Sanidad.",
+  "objection": "Que Sanidad de mi comunidad acepte de verdad la ficha digital. Si me exigen el papel, es trabajo doble y encima pago.",
+  "would_change_my_mind": "Que mi comunidad confirme por escrito que acepta esta ficha digital sin papel.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

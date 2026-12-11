@@ -1,0 +1,93 @@
+{
+ "n": 50,
+ "seed": 20261211,
+ "customer": {
+  "business": "Termo por QR (nome de trabalho): app web em que o estúdio monta a ficha de consentimento e de saúde, o cliente assina no celular por um QR e o dono guarda e busca o arquivo para a fiscalização",
+  "target": "Dono de estúdio de tatuagem, piercing ou micropigmentação, ou tatuador solo (quase todos MEI), com 30 a 300 clientes por mês, no Brasil",
+  "where": "Brasil, online",
+  "age": [
+   22,
+   50
+  ],
+  "segments": [
+   {
+    "name": "Tatuador solo, MEI, trabalha sozinho ou aluga cadeira",
+    "share": 0.45,
+    "income": [
+     2500,
+     8000
+    ]
+   },
+   {
+    "name": "Dono de estúdio de tatuagem com 2 a 6 tatuadores",
+    "share": 0.35,
+    "income": [
+     6000,
+     20000
+    ]
+   },
+   {
+    "name": "Perfurador de piercing ou micropigmentadora, em estúdio próprio ou alugado",
+    "share": 0.2,
+    "income": [
+     3000,
+     10000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Usa ficha em papel",
+    "share": 0.25,
+    "how": "Imprime a ficha, o cliente assina na prancheta e as folhas ficam numa pasta ou caixa."
+   },
+   {
+    "name": "Usa Google Forms ou um formulário grátis",
+    "share": 0.15,
+    "how": "Montou um formulário de anamnese grátis e confere as respostas quando precisa."
+   },
+   {
+    "name": "Já usa agenda ou CRM com ficha",
+    "share": 0.12,
+    "how": "Usa uma agenda ou CRM de estúdio e acha que a ficha digital dele já basta."
+   },
+   {
+    "name": "Nunca foi fiscalizado e deixa para depois",
+    "share": 0.18,
+    "how": "Nunca viu um fiscal aparecer e só pensa na ficha se alguém reclamar."
+   },
+   {
+    "name": "Segue o que a vigilância ou a associação mandar",
+    "share": 0.1,
+    "how": "Faz o que o alvará e a vigilância pedirem e paga se a indicação vier deles."
+   },
+   {
+    "name": "Conta cada real do MEI",
+    "share": 0.12,
+    "how": "Pesa qualquer mensalidade contra o que cobra por tatuagem e prefere o que é grátis."
+   },
+   {
+    "name": "Desconfiado de app novo com dado de cliente",
+    "share": 0.08,
+    "how": "Não quer passar dado de saúde e de menores a uma empresa que não conhece."
+   }
+  ],
+  "objections": [
+   "A ficha em papel ou o Google Forms grátis já resolve e nunca tive problema",
+   "A vigilância pode exigir o livro ou a ficha em papel, então o app seria trabalho dobrado",
+   "R$ 49 por mês é muito para um MEI que tatua sozinho",
+   "Cliente no balcão não quer ficar escaneando QR e preenchendo no celular",
+   "Dado de saúde e de menores num app novo me preocupa (LGPD)",
+   "O responsável do menor nem sempre está no estúdio na hora",
+   "Meu CRM ou agenda já tem ficha digital"
+  ],
+  "habits": [
+   "você tem uma pasta de fichas que ninguém abre",
+   "você já perdeu a ficha de um cliente que precisou mostrar",
+   "atende menores de idade com autorização dos pais de vez em quando",
+   "o alvará sanitário do estúdio vence e você precisa levar documentos",
+   "seus clientes chegam pelo Instagram e pelo WhatsApp"
+  ]
+ },
+ "pitch": "Termo por QR: você monta a ficha de consentimento e de saúde do seu estúdio uma vez e cola um QR no balcão. O cliente preenche e assina no próprio celular, sem instalar nada. Menor de idade assina com o responsável.\nCada ficha guarda data, hora, IP e o texto exato da versão aceita, com um PDF por cliente e campos de tinta e lote. Você busca o cliente por nome ou telefone e exporta o arquivo quando a vigilância pedir; a guarda padrão é de 3 anos.\nR$ 49 por mês por estúdio. A vigilância sanitária de cada cidade decide se aceita ficha digital; o produto não substitui o livro de registro que a sua cidade exigir e não dá aconselhamento jurídico.\nFunciona no navegador do celular ou num tablet no balcão."
+}

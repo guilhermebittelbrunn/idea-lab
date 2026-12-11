@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho a ficha em papel e ela nunca me deu problema fora aquela vez que perdi uma. Não vejo por que pagar R$ 49 por mês para resolver um problema que aconteceu uma vez em anos.",
+  "objection": "Se a vigilância da minha cidade não aceitar ficha digital, eu pago e ainda preciso manter o livro de registro. Aí o dinheiro some.",
+  "would_change_my_mind": "Uma confirmação por escrito da vigilância sanitária da minha cidade de que aceita a ficha digital e uma semana grátis para testar no balcão.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 70
+}

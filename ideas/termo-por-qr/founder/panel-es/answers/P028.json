@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Yo hoy firmo en papel y me sirve. Pagar 19 euros al mes por algo que Sanidad de mi comunidad todavia no me confirma que valga por el papel me parece tirar dinero, y encima me meto en datos de salud y de menores con el RGPD encima.",
+  "objection": "No se si Sanidad de mi comunidad acepta la ficha digital en vez del papel, y si me equivoco me quedo sin el registro que me piden. Y los datos de salud de mis clientes y de menores en una app que no conozco me dan miedo.",
+  "would_change_my_mind": "Que mi comunidad autonoma confirme por escrito que acepta esta ficha digital como registro valido, y que tenga una prueba gratis de un par de meses sin tener que meter tarjeta.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

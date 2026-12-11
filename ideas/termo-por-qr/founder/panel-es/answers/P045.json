@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Nunca me han inspeccionado y la ficha la archivo y me olvido; no veo que me haga falta pagar cada mes por algo que nadie me pide. Si la inspección no llega, no lo pago.",
+  "objection": "Si Sanidad de mi comunidad pide el modelo oficial en papel, esto es trabajo doble: pagaría 19 € al mes y seguiría teniendo que imprimir y firmar la ficha.",
+  "would_change_my_mind": "Que mi comunidad autónoma confirme por escrito que acepta la ficha digital como registro válido.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}

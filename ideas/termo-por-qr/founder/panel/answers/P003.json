@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu sistema de agenda já tem ficha digital, e não passo ficha de cliente, com dado de saúde e de menor, para um app que eu não conheço. Antes de pagar qualquer coisa eu precisaria ver de onde vem esse servidor e quem responde pelos dados.",
+  "objection": "Não sei se a vigilância da minha cidade aceita essa ficha digital. Se não aceitar, eu pago e continuo com o livro de registro na mão.",
+  "would_change_my_mind": "A vigilância da minha cidade aceitar a ficha por escrito e a empresa mostrar, em contrato, onde os dados ficam e quem responde por eles.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 60
+}

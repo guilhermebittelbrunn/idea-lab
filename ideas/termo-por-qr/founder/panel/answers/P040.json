@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Perder uma ficha dói, e eu sei que a bagunça de papel é um problema real. Mas não pago R$ 49 por mês sem saber se a vigilância da minha cidade aceita ficha digital. Se ela não aceitar, eu continuo com o livro e a prancheta e ainda pago a mensalidade.",
+  "objection": "Cliente no balcão não quer ficar escaneando QR e preenchendo no celular. E a vigilância pode não aceitar a ficha digital, então eu ficaria pagando para manter duas coisas.",
+  "would_change_my_mind": "Uma confirmação por escrito da vigilância sanitária da minha cidade de que aceita a ficha digital.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 120
+}

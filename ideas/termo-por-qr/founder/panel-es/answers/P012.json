@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Mi comunidad todavía puede pedir el modelo oficial en papel, y entonces la app me da trabajo doble. Tampoco me ha inspeccionado nunca nadie, así que no siento que me urja cambiar lo que ya hago.",
+  "objection": "No sé si Sanidad de mi comunidad acepta la ficha digital. Si no la acepta, pago 19 € al mes para llevar la misma ficha dos veces.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta la ficha digital sin papel.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}

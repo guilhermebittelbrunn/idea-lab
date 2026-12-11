@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo la ficha digital en mi software de estudio o agenda, y ya la uso con mis tatuadores. Pagar 19 € al mes por otra ficha en paralelo no tiene sentido si lo que quiero es sacar el papel del mostrador.",
+  "objection": "Que termine con dos sistemas: la ficha de mi agenda y este termo. Y no sé si Sanidad de mi comunidad acepta esta ficha como válida o si voy a tener que seguir con el registro de siempre.",
+  "would_change_my_mind": "Que Sanidad de mi comunidad confirme por escrito que acepta esta ficha, y que se pueda conectar con mi software de agenda para no duplicar clientes ni firmas.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 14,
+  "price_too_expensive": 25
+}

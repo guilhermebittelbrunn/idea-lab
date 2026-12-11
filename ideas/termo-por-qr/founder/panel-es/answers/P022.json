@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Yo hago lo que diga Sanidad y mi gremio. Si mi comunidad todavía no acepta la ficha digital, pagar 19 € al mes por algo que quizá no me sirva para la inspección no tiene sentido, y el propio texto dice que no sustituye el registro que pida mi comunidad.",
+  "objection": "Que Sanidad de mi comunidad no la acepte. Si la inspección me pide el libro de tintas y lotes en papel y la ficha digital no vale, me he gastado el dinero para nada.",
+  "would_change_my_mind": "Que mi comunidad autónoma confirme por escrito que acepta esta ficha digital como registro válido.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 30
+}

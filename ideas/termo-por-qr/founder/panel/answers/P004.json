@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha ficha em papel já funciona e o cliente assina na prancheta. Pagar R$ 49 por mês para mudar o balcão inteiro, sem saber se a vigilância da minha cidade aceita ficha digital, não faz sentido para mim agora.",
+  "objection": "Se a vigilância não aceitar a ficha digital, eu pago todo mês e continuo com o livro de registro em papel do mesmo jeito. O produto nem substitui o livro.",
+  "would_change_my_mind": "A vigilância sanitária da minha cidade dizer por escrito que aceita a ficha digital desse jeito.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 120
+}

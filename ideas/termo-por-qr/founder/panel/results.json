@@ -1,0 +1,186 @@
+{
+ "business": "Termo por QR (nome de trabalho): app web em que o estúdio monta a ficha de consentimento e de saúde, o cliente assina no celular por um QR e o dono guarda e busca o arquivo para a fiscalização",
+ "seed": 20261211,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 0,
+ "passes": 50,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Tatuador solo, MEI, trabalha sozinho ou aluga cadeira",
+   23,
+   0.0
+  ],
+  [
+   "Dono de estúdio de tatuagem com 2 a 6 tatuadores",
+   17,
+   0.0
+  ],
+  [
+   "Perfurador de piercing ou micropigmentadora, em estúdio próprio ou alugado",
+   10,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Nunca foi fiscalizado e deixa para depois",
+   9,
+   0.0
+  ],
+  [
+   "Usa Google Forms ou um formulário grátis",
+   7,
+   0.0
+  ],
+  [
+   "Desconfiado de app novo com dado de cliente",
+   4,
+   0.0
+  ],
+  [
+   "Usa ficha em papel",
+   13,
+   0.0
+  ],
+  [
+   "Segue o que a vigilância ou a associação mandar",
+   5,
+   0.0
+  ],
+  [
+   "Conta cada real do MEI",
+   6,
+   0.0
+  ],
+  [
+   "Já usa agenda ou CRM com ficha",
+   6,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $5,000",
+   12,
+   0.0
+  ],
+  [
+   "$5,000 to $8,000",
+   17,
+   0.0
+  ],
+  [
+   "$8,000 and up",
+   21,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   16,
+   [
+    "Meu sistema de agenda já tem ficha digital, e não passo ficha de cliente, com dado de saúde e de menor, para um app que eu não conheço. Antes de pagar qualquer coisa eu precisaria ver de onde vem esse servidor e quem responde pelos dados.",
+    "Eu nao passo dado de saude e de menor para um app que eu nao conheco. Com R$ 49 por mês, e com o meu faturamento de MEI, eu ainda ficaria sem saber se a vigilancia da minha cidade aceita ficha digital."
+   ],
+   [
+    "P003",
+    "P009"
+   ]
+  ],
+  [
+   "need",
+   15,
+   [
+    "Nunca fui fiscalizada e nunca vi fiscal aparecer no estúdio, então ficha digital não resolve nada que me incomode hoje. Já tenho a agenda com a ficha, e pagar R$ 49 por mês para ter outra coisa no balcão não faz sentido pra mim.",
+    "Nunca fui fiscalizado e sempre deixo a ficha para depois. Se eu nem sei se a vigilância vai cobrar, pagar R$ 49 por mês por uma coisa que talvez não preciso ainda me parece dinheiro jogado fora."
+   ],
+   [
+    "P001",
+    "P007"
+   ]
+  ],
+  [
+   "habit",
+   13,
+   [
+    "Já tenho um formulário grátis no Google Forms que faz o que eu preciso para a anamnese. Pagar R$ 49 por mês por algo que já resolvo de graça não faz sentido para quem trabalha sozinho e ganha pouco.",
+    "Minha ficha em papel já funciona e o cliente assina na prancheta. Pagar R$ 49 por mês para mudar o balcão inteiro, sem saber se a vigilância da minha cidade aceita ficha digital, não faz sentido para mim agora."
+   ],
+   [
+    "P002",
+    "P004"
+   ]
+  ],
+  [
+   "price",
+   6,
+   [
+    "Ficha em papel e Google Forms grátis já resolvem, e nunca tive problema com isso. R$ 49 todo mês é dinheiro que sai do meu bolso para guardar fichas que ninguém abre; não vejo o que eu ganho de volta.",
+    "R$ 49 por mês é muito para quem tatua sozinho e é MEI. Minha ficha em papel já funciona, não me custa nada, e eu pago imposto e contador sem sobrar folga para mais uma mensalidade."
+   ],
+   [
+    "P006",
+    "P013"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Uma lista da minha prefeitura dizendo que a vigilância aceita essa ficha no lugar do livro, e um preço bem menor.",
+  "Se a vigilância da minha cidade confirmar por escrito que aceita a ficha digital e tiver um período de teste grátis para eu ver se compensa.",
+  "A vigilância da minha cidade aceitar a ficha por escrito e a empresa mostrar, em contrato, onde os dados ficam e quem responde por eles.",
+  "A vigilância sanitária da minha cidade dizer por escrito que aceita a ficha digital desse jeito.",
+  "A vigilância da minha cidade passar a exigir ou aceitar por escrito a ficha digital com esse tipo de registro.",
+  "A vigilância da minha cidade aceitar a ficha digital por escrito, e eu tiver um problema com cliente que a ficha de papel não resolveu.",
+  "Se a vigilância da minha cidade aceitar a ficha digital por escrito e isso me dispensar do papel.",
+  "A vigilância da minha cidade confirmar por escrito que aceita essa ficha, e a minha agenda atual não guardar o PDF de cada cliente com data e IP.",
+  "Ver por escrito que a vigilancia da minha cidade aceita a ficha digital e que a empresa segue a LGPD como operadora, com os dados guardados no Brasil.",
+  "A vigilância da minha cidade confirmar por escrito que aceita ficha digital desse jeito, e o app mostrar um contrato de tratamento de dados que eu consiga ler.",
+  "A vigilância da minha cidade aceitar a ficha digital no lugar da de papel, e eu ver que o cliente assina sem fricção no balcão.",
+  "Uma confirmação por escrito da vigilância sanitária da minha cidade de que aceita ficha digital com assinatura no celular.",
+  "A vigilância da minha cidade confirmar por escrito que aceita a ficha digital e o preço cair bem abaixo de R$ 49.",
+  "A vigilância da minha cidade aceitar por escrito a ficha digital no lugar do papel, para eu não precisar manter os dois.",
+  "A vigilância da minha cidade dizer por escrito que aceita a ficha digital e dispensa o papel.",
+  "Uma confirmação por escrito da vigilância da minha cidade de que aceita a ficha digital com o PDF exportado.",
+  "A vigilância sanitária da minha cidade confirmar por escrito que aceita essa ficha digital, e eu ver que ela substitui o que eu já pago no CRM.",
+  "Se a vigilância da minha cidade aceitasse essa ficha como registro oficial e o meu CRM não exportasse o PDF com data, IP e texto aceito.",
+  "A vigilância da minha cidade passar a exigir ou aceitar formalmente a ficha digital, e isso ficar por escrito.",
+  "A vigilância da minha cidade confirmar por escrito que aceita essa ficha no lugar do livro.",
+  "Se a vigilância da minha cidade confirmar por escrito que aceita a ficha digital, e o preço cair bem abaixo de R$ 49.",
+  "Uma resposta escrita da vigilância sanitária da minha cidade dizendo que aceita a ficha digital desse jeito.",
+  "A vigilância da minha cidade dizer por escrito que aceita essa ficha digital no lugar do livro, e o meu CRM ou agenda não ter nada parecido.",
+  "Uma empresa conhecida no setor, ou a vigilância da minha cidade confirmando por escrito que aceita essa ficha, com contrato claro de onde os dados ficam.",
+  "Se a vigilância da minha cidade confirmar por escrito que aceita a ficha digital no lugar do livro, e o CRM que já uso não guardar a assinatura com data, IP e a versão exata do texto.",
+  "Se a vigilância da minha cidade exigisse ficha digital ou se um fiscal aparecesse no estúdio pedindo a ficha.",
+  "Uma resposta por escrito da vigilância sanitária da minha cidade aceitando a ficha digital, e uma explicação clara de onde os dados ficam guardados.",
+  "A vigilância sanitária da minha cidade confirmar por escrito que aceita a ficha digital, e o preço cair para algo perto de R$ 19 ou ter um período grátis.",
+  "A vigilância da minha cidade confirmar por escrito que aceita a ficha digital como registro, ou me indicar o produto.",
+  "Uma confirmação por escrito da vigilância sanitária da minha cidade de que aceita a ficha digital com assinatura no celular.",
+  "A vigilância da minha cidade confirmar por escrito que aceita a ficha digital e o PDF por cliente bater com o que ela pede na fiscalização.",
+  "Uma confirmação por escrito da vigilância da minha cidade de que a ficha digital substitui o papel, sem precisar manter o livro.",
+  "Uma confirmação por escrito da vigilância da minha cidade de que aceita a ficha digital, junto com uma empresa que eu conheça e que diga onde os dados ficam guardados.",
+  "Uma fiscalização que exigisse ficha digital com assinatura e o papel ou o Google Forms deixasse de valer.",
+  "Uma resposta por escrito da vigilância da minha cidade dizendo que a ficha digital com assinatura no celular vale.",
+  "Uma confirmação por escrito da vigilância sanitária da minha cidade de que aceita a ficha digital e uma semana grátis para testar no balcão.",
+  "Uma resposta por escrito da vigilância da minha cidade dizendo que aceita a ficha digital como registro, e que o cliente preenchendo no tablet do balcão não atrapalha o atendimento.",
+  "Uma confirmação por escrito da vigilância da minha cidade de que aceita esse tipo de ficha, junto com um contrato que deixe claro quem responde pelos dados.",
+  "A vigilância da minha cidade confirmar por escrito que aceita a ficha digital.",
+  "Uma confirmação por escrito da vigilância sanitária da minha cidade de que aceita a ficha digital.",
+  "Se a vigilância da minha cidade confirmar por escrito que aceita a ficha digital e o cliente realmente parar de preencher papel no balcão.",
+  "Se a minha agenda não guardasse a ficha com data, hora, IP e a versão aceita, e a vigilância da minha cidade exigisse isso.",
+  "A vigilância da minha cidade confirmar por escrito que aceita a ficha digital e dispensa o livro.",
+  "A vigilância da minha cidade aceitar a ficha digital sem exigir o livro de papel, e o preço cair bem abaixo de R$ 49.",
+  "A vigilância da minha cidade aceitar por escrito essa ficha digital como substituta do livro de registro, e eu ver que ela guarda mais do que o formulário grátis que eu já uso.",
+  "A vigilância da minha cidade aceitar a ficha digital por escrito e o produto mostrar, de forma clara, onde os dados ficam guardados e quem tem acesso.",
+  "Uma confirmação por escrito da vigilância da minha cidade de que aceita a ficha digital, somada a um ganho claro de tempo no balcão.",
+  "Se a vigilância da minha cidade exigisse ficha digital com data e assinatura guardada, eu pagaria.",
+  "A vigilância sanitária da minha cidade aceitar a ficha digital por escrito, e eu conseguir achar um cliente pelo nome em menos de um minuto quando alguém reclamar.",
+  "Se a vigilância da minha cidade aceitar a ficha digital por escrito e a ferramenta exportar os dados direto para o meu CRM, sem eu precisar refazer nada."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 50
+}
