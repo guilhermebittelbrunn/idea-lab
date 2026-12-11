@@ -2,16 +2,16 @@
 etapa: brand
 veredito: continue
 data: 2026-12-11
-resumo: Escolha do nome em aberto. Recomendo "Cartas de Domingo", que se escreve igual em português e espanhol, tem .com, .com.br e .pt livres, nenhuma marca no INPI nem no USPTO e o @ livre no X. Tema visual Solstice: papel creme, tinta marrom e um vermelho.
+resumo: Aprovada: o produto se chama Cartas de Domingo, igual em português e espanhol, com .com, .com.br e .pt livres, nenhuma marca no INPI nem no USPTO e o @ livre no X. Tema visual Solstice: papel creme, tinta marrom e um vermelho.
 ---
 
-# Marca: Cartas de Domingo (recomendado, à espera da escolha)
+# Marca: Cartas de Domingo
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-11
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-11
 >
-> Escolha do nome em aberto. Recomendo "Cartas de Domingo", que se escreve igual em português e espanhol, tem .com, .com.br e .pt livres, nenhuma marca no INPI nem no USPTO e o @ livre no X. Tema visual Solstice: papel creme, tinta marrom e um vermelho.
+> Aprovada: o produto se chama Cartas de Domingo, igual em português e espanhol, com .com, .com.br e .pt livres, nenhuma marca no INPI nem no USPTO e o @ livre no X. Tema visual Solstice: papel creme, tinta marrom e um vermelho.
 >
-> **Próximo passo:** escolher o nome no board. Com a resposta, esta etapa grava o nome no `kickoff.json` e o `/screens` desenha as telas com a marca.
+> **Próximo passo:** o `/screens` desenha as telas com o nome, as cores e a fonte daqui; antes do `/graduate`, alguém confere à mão as marcas no EUIPO, na OEPM, no IMPI e na WIPO.
 
 O trabalho é sobre a versão vigente da ideia, a `teste-3-respostas`: as três primeiras perguntas são grátis e o
 pagamento único de R$ 219 só abre depois da terceira resposta do pai (`pricing.md`).
@@ -35,11 +35,11 @@ Os três que passaram:
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Cartas de Domingo** | Natural no Brasil e em Portugal: carta é o que o filho e o pai trocam, domingo é o dia da família | "Sunday letters"; não atrapalha, mas o inglês está fora | Igual, letra por letra: "cartas de domingo" | INPI: nenhuma. USPTO: nenhuma. EUIPO, OEPM, IMPI e WIPO não consultados | `cartasdedomingo.com`, `.com.br` e `.pt` livres; `.app`, `.es` e `.mx` sem servidor de nomes | X: `@cartasdedomingo` livre. Instagram e TikTok não verificáveis | Nenhuma com MyStories, Storyworth, Weera, Remento, Memorygram ou My Life in a Book | **Passou. Recomendado** |
+| **Cartas de Domingo** | Natural no Brasil e em Portugal: carta é o que o filho e o pai trocam, domingo é o dia da família | "Sunday letters"; não atrapalha, mas o inglês está fora | Igual, letra por letra: "cartas de domingo" | INPI: nenhuma. USPTO: nenhuma. EUIPO, OEPM, IMPI e WIPO não consultados | `cartasdedomingo.com`, `.com.br` e `.pt` livres; `.app`, `.es` e `.mx` sem servidor de nomes | X: `@cartasdedomingo` livre. Instagram e TikTok não verificáveis | Nenhuma com MyStories, Storyworth, Weera, Remento, Memorygram ou My Life in a Book | **Passou. Escolhido** |
 | Prosa de Domingo | Muito brasileiro ("dois dedos de prosa"); em Portugal, prosa é mais o texto que a conversa | "Sunday prose"; não atrapalha | "Prosa" é o texto escrito: lê-se "a prosa de domingo", bonito, mas sem a ideia de conversa | INPI: nenhuma. USPTO: nenhuma. Os outros não consultados | `prosadedomingo.com`, `.com.br` e `.pt` livres; `.app` ocupado | X: `@prosadedomingo` já existe; pediria `@prosadedomingo.br` ou parecido | Nenhuma | Passou, com o @ do X ocupado |
 | Contavida | "Conta a vida", mas "conta" também é a conta a pagar, e o nome soa a contabilidade | Opaco | "Conta" não é palavra em espanhol (seria "cuenta"); fica um nome inventado | INPI: nenhuma. USPTO: nenhuma | `contavida.com`, `.com.br` e `.pt` livres; `.app` ocupado | X: `@ContaVida` usado por uma conta pessoal | Nenhuma com concorrente; parece Contavilla e Contabilix, que são de contabilidade | Passou só no Brasil |
 
-**Escolhido (a confirmar no board): Cartas de Domingo.** Três motivos:
+**Escolhido no board em 2026-12-11: Cartas de Domingo.** Era o recomendado, por três motivos:
 
 1. É o único dos três que se escreve, se diz e significa a mesma coisa no Brasil, em Portugal, na Espanha e no
    México, sem descritor nem nome local. A mesma marca entra nos quatro mercados.
@@ -152,6 +152,6 @@ SaaS ("Comece agora", "Descubra"). O botão principal da compra é "Mandar a pri
 
 ## Perguntas em aberto
 
-- **Nome:** Cartas de Domingo (recomendado), Prosa de Domingo ou Contavida. Pergunta feita no board.
+- **Nome:** respondida. Cartas de Domingo, escolhido no board em 2026-12-11.
 - **Para conferir à mão antes do `/graduate`:** EUIPO, OEPM, IMPI e WIPO nas classes 9, 35, 41 e 42; o @ no
   Instagram e no TikTok; o `.app`, o `.es` e o `.mx` no registrador.
