@@ -2,7 +2,7 @@
   "version": 1,
   "product": {
     "name": "",
-    "tagline": "",
+    "tagline": "A ficha do cliente, assinada no celular e achada em segundos.",
     "problem": "O estúdio de tatuagem, piercing ou micropigmentação precisa guardar o termo de consentimento e a anamnese de cada cliente, que a vigilância sanitária cobra na ficha; o papel se perde, vem sem a assinatura do responsável do menor e não prova qual texto a pessoa leu.",
     "audience": "Dono de estúdio de tatuagem, piercing ou micropigmentação com 2 a 6 profissionais, num município em que a vigilância já pede o termo anexado à ficha, que decide e paga sozinho; o tatuador solo é público secundário. O cliente assina no celular sem pagar.",
     "valueProposition": "",
@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
+    "primaryColor": "#007948",
+    "accentColor": "#a9e8c6",
     "radius": "md",
-    "font": "Geist",
+    "font": "Schibsted Grotesk",
     "style": "minimal",
-    "tone": "",
-    "references": "",
+    "tone": "Exata, calma e do balcão: fala de data, hora, versão e nome, sem assustar com multa e sem prometer que a vigilância aceita a ficha digital.",
+    "references": "Tema Dose da hallmark (papel quente, etiqueta de farmácia em DM Mono, carimbo verde de assinado); texto em Instrument Sans; página de assinatura do cliente com o selo da marca no rodapé.",
     "logoUrl": ""
   }
 }
