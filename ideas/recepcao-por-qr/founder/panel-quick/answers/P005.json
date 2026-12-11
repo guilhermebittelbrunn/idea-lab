@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "A auditoria me pediu o registro de prestadores do ano inteiro e o caderno não me deixa tranquila na hora de provar nada. Por US$ 25 ao mês, com termo, aviso de dados e exclusão automática, eu testaria numa sede.",
+  "objection": "Onde ficam guardados os dados dos visitantes e quem responde por eles se vazar? Se o jurídico ou o auditor não aceitar a assinatura no celular como prova, eu troquei o caderno por mais um problema.",
+  "would_change_my_mind": "Uma página clara dizendo onde os dados ficam, quem é o controlador e o operador, e um modelo de contrato de tratamento de dados que o meu jurídico possa assinar.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

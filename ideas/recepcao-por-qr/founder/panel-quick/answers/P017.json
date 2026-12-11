@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already use a free visitor tool and I only pay if it breaks. The QR sign-in is nice, but not enough for me to start paying $25 a month when the free one works.",
+  "objection": "Elderly visitors or people with no data on their phone will not fill it in, so I would still need a paper log or a tablet at the front desk. Then I am paying for a tool and keeping the old way too.",
+  "would_change_my_mind": "A free plan that covers one site, or a fallback where the receptionist can fill in the form for a visitor who has no phone.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

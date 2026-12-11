@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Visitante assinando no próprio celular e dado indo para um serviço novo que eu não conheço é exatamente o que a auditoria vai questionar. Eu precisaria de crachá impresso e catraca, e isso não vem aqui.",
+  "objection": "Onde os dados ficam, quem é o operador, se tem contrato de tratamento de dados e se a assinatura no celular vale para o jurídico e para a auditoria. Sem crachá nem integração com a catraca, não substitui o que eu uso hoje.",
+  "would_change_my_mind": "Contrato de operador de dados com servidor no Brasil, relatório de auditoria exportável de 12 meses com valor de prova, e emissão de crachá impresso.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

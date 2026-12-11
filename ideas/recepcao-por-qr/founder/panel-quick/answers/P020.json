@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "A auditoria me pediu o registro de prestadores do ano inteiro e hoje eu não tenho nada confiável. US$ 25 por mês é pouco perto do problema, e o prazo de guarda com exclusão automática me ajuda a explicar o tratamento de dados ao jurídico.",
+  "objection": "Não sei onde os dados dos visitantes ficam guardados nem quem é o operador deles perante a LGPD. Também não vejo crachá impresso nem integração com a catraca, e prestador de obra nem sempre tem celular à mão.",
+  "would_change_my_mind": "Um contrato de operador de dados e a indicação de onde os dados ficam guardados, mais um jeito de imprimir crachá ou de a portaria cadastrar o visitante que não tem celular.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 60,
+  "price_too_expensive": 150
+}

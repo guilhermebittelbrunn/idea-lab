@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Tess",
+  "age": 33,
+  "segment": "Empresa média com uma sede (50 a 200 pessoas)",
+  "income": 36000,
+  "behaviour": "Compara três ferramentas",
+  "behaviour_how": "Abre Capterra, lê as avaliações e pede preço.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "o simulado de evacuação não tem lista de quem estava no prédio"
+ },
+ {
+  "id": "P002",
+  "name": "Emil",
+  "age": 34,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 41000,
+  "behaviour": "Precisa de aprovação de TI ou diretoria",
+  "behaviour_how": "Não pode contratar software novo sem outra pessoa aprovar.",
+  "objection": "Não sei se a assinatura na tela vale como prova",
+  "habit": "o anfitrião só descobre a visita quando ela liga do térreo"
+ },
+ {
+  "id": "P003",
+  "name": "Celine",
+  "age": 34,
+  "segment": "Empresa média com uma sede (50 a 200 pessoas)",
+  "income": 47000,
+  "behaviour": "Caderno na portaria e satisfeito",
+  "behaviour_how": "Usa o caderno há anos e só muda se algo apertar.",
+  "objection": "Visitante idoso ou sem internet no celular não vai preencher",
+  "habit": "a auditoria de segurança pediu o registro de prestadores do último ano"
+ },
+ {
+  "id": "P004",
+  "name": "Wes",
+  "age": 34,
+  "segment": "Empresa média com uma sede (50 a 200 pessoas)",
+  "income": 35000,
+  "behaviour": "Caderno na portaria e satisfeito",
+  "behaviour_how": "Usa o caderno há anos e só muda se algo apertar.",
+  "objection": "O caderno ou o Google Forms já resolvem",
+  "habit": "a auditoria de segurança pediu o registro de prestadores do último ano"
+ },
+ {
+  "id": "P005",
+  "name": "Olivia",
+  "age": 37,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 19000,
+  "behaviour": "Preocupado com dados pessoais",
+  "behaviour_how": "Já foi cobrado por jurídico ou auditoria sobre o registro de visitas.",
+  "objection": "O caderno ou o Google Forms já resolvem",
+  "habit": "a auditoria de segurança pediu o registro de prestadores do último ano"
+ },
+ {
+  "id": "P006",
+  "name": "Jonah",
+  "age": 42,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 24000,
+  "behaviour": "Preocupado com dados pessoais",
+  "behaviour_how": "Já foi cobrado por jurídico ou auditoria sobre o registro de visitas.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "a auditoria de segurança pediu o registro de prestadores do último ano"
+ },
+ {
+  "id": "P007",
+  "name": "Leila",
+  "age": 55,
+  "segment": "Empresa média com uma sede (50 a 200 pessoas)",
+  "income": 62000,
+  "behaviour": "Caderno na portaria e satisfeito",
+  "behaviour_how": "Usa o caderno há anos e só muda se algo apertar.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "o visitante chega e a recepção está vazia ou dividida com outro andar"
+ },
+ {
+  "id": "P008",
+  "name": "Dev",
+  "age": 35,
+  "segment": "Empresa média com uma sede (50 a 200 pessoas)",
+  "income": 41000,
+  "behaviour": "Compara três ferramentas",
+  "behaviour_how": "Abre Capterra, lê as avaliações e pede preço.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "a auditoria de segurança pediu o registro de prestadores do último ano"
+ },
+ {
+  "id": "P009",
+  "name": "Rhys",
+  "age": 49,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 29000,
+  "behaviour": "Google Forms ou planilha",
+  "behaviour_how": "Montou um formulário próprio e acha que basta.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "a auditoria de segurança pediu o registro de prestadores do último ano"
+ },
+ {
+  "id": "P010",
+  "name": "Keisha",
+  "age": 45,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 32000,
+  "behaviour": "Já usa plano grátis de outra ferramenta",
+  "behaviour_how": "Usa o plano grátis de um concorrente e só paga se ele falhar.",
+  "objection": "Não sei se a assinatura na tela vale como prova",
+  "habit": "o anfitrião só descobre a visita quando ela liga do térreo"
+ },
+ {
+  "id": "P011",
+  "name": "Tomas",
+  "age": 58,
+  "segment": "Indústria leve ou prestador de serviço com termo de segurança",
+  "income": 34000,
+  "behaviour": "Compra rápido pelo cartão",
+  "behaviour_how": "Resolve problema pequeno com assinatura no cartão sem pedir aprovação.",
+  "objection": "O plano grátis do concorrente já registra e avisa",
+  "habit": "o visitante chega e a recepção está vazia ou dividida com outro andar"
+ },
+ {
+  "id": "P012",
+  "name": "Jordan",
+  "age": 33,
+  "segment": "Indústria leve ou prestador de serviço com termo de segurança",
+  "income": 44000,
+  "behaviour": "Precisa de aprovação de TI ou diretoria",
+  "behaviour_how": "Não pode contratar software novo sem outra pessoa aprovar.",
+  "objection": "Visitante idoso ou sem internet no celular não vai preencher",
+  "habit": "a auditoria de segurança pediu o registro de prestadores do último ano"
+ },
+ {
+  "id": "P013",
+  "name": "Mason",
+  "age": 46,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 26000,
+  "behaviour": "Compra rápido pelo cartão",
+  "behaviour_how": "Resolve problema pequeno com assinatura no cartão sem pedir aprovação.",
+  "objection": "Visitante idoso ou sem internet no celular não vai preencher",
+  "habit": "o anfitrião só descobre a visita quando ela liga do térreo"
+ },
+ {
+  "id": "P014",
+  "name": "Lucia",
+  "age": 37,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 38000,
+  "behaviour": "Caderno na portaria e satisfeito",
+  "behaviour_how": "Usa o caderno há anos e só muda se algo apertar.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "o anfitrião só descobre a visita quando ela liga do térreo"
+ },
+ {
+  "id": "P015",
+  "name": "Aria",
+  "age": 57,
+  "segment": "Indústria leve ou prestador de serviço com termo de segurança",
+  "income": 55000,
+  "behaviour": "Compara três ferramentas",
+  "behaviour_how": "Abre Capterra, lê as avaliações e pede preço.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "o visitante chega e a recepção está vazia ou dividida com outro andar"
+ },
+ {
+  "id": "P016",
+  "name": "Fatima",
+  "age": 38,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 42000,
+  "behaviour": "Google Forms ou planilha",
+  "behaviour_how": "Montou um formulário próprio e acha que basta.",
+  "objection": "Meus dados de visitantes ficam com uma empresa que não conheço",
+  "habit": "o visitante chega e a recepção está vazia ou dividida com outro andar"
+ },
+ {
+  "id": "P017",
+  "name": "Anya",
+  "age": 34,
+  "segment": "Indústria leve ou prestador de serviço com termo de segurança",
+  "income": 51000,
+  "behaviour": "Já usa plano grátis de outra ferramenta",
+  "behaviour_how": "Usa o plano grátis de um concorrente e só paga se ele falhar.",
+  "objection": "Visitante idoso ou sem internet no celular não vai preencher",
+  "habit": "o anfitrião só descobre a visita quando ela liga do térreo"
+ },
+ {
+  "id": "P018",
+  "name": "Ivy",
+  "age": 41,
+  "segment": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+  "income": 24000,
+  "behaviour": "Caderno na portaria e satisfeito",
+  "behaviour_how": "Usa o caderno há anos e só muda se algo apertar.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "o visitante chega e a recepção está vazia ou dividida com outro andar"
+ },
+ {
+  "id": "P019",
+  "name": "Elle",
+  "age": 35,
+  "segment": "Empresa média com uma sede (50 a 200 pessoas)",
+  "income": 43000,
+  "behaviour": "Google Forms ou planilha",
+  "behaviour_how": "Montou um formulário próprio e acha que basta.",
+  "objection": "O plano grátis do concorrente já registra e avisa",
+  "habit": "o simulado de evacuação não tem lista de quem estava no prédio"
+ },
+ {
+  "id": "P020",
+  "name": "Noor",
+  "age": 33,
+  "segment": "Empresa média com uma sede (50 a 200 pessoas)",
+  "income": 32000,
+  "behaviour": "Preocupado com dados pessoais",
+  "behaviour_how": "Já foi cobrado por jurídico ou auditoria sobre o registro de visitas.",
+  "objection": "Preciso de crachá impresso e integração com a catraca",
+  "habit": "a auditoria de segurança pediu o registro de prestadores do último ano"
+ }
+]

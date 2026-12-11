@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O caderno funciona há anos e ninguém reclama. Não tenho um problema apertando que me faça trocar, e o visitante ainda ia ter que mexer no celular na portaria.",
+  "objection": "Preciso de crachá impresso e integração com a catraca, e isso não está na oferta. Sem isso, o QR vira mais uma coisa para a segurança conferir além do caderno.",
+  "would_change_my_mind": "Crachá impresso na hora e integração com a catraca, ou uma auditoria/exigência de segurança que obrigue a ter registro digital.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}

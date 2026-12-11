@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não posso contratar software novo sozinho, preciso da aprovação da diretoria e de TI, e não sei se a assinatura no celular vale como prova do termo. Hoje o caderno resolve, mesmo mal.",
+  "objection": "Não sei se a assinatura na tela vale como prova se der problema, e sem esse aval jurídico a diretoria não vai aprovar.",
+  "would_change_my_mind": "Um parecer ou exemplo de que a assinatura digital tem validade para termo de confidencialidade, e um teste grátis para eu mostrar à diretoria.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

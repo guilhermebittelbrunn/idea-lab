@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O caderno na portaria funciona há anos e ninguém reclamou. A auditoria me incomodou, mas foi um aperto pontual e eu resolvo organizando o caderno, não trocando de sistema.",
+  "objection": "Visitante idoso ou sem internet no celular não vai preencher, e aí eu fico com dois sistemas: o QR e o caderno de papel para quem não consegue.",
+  "would_change_my_mind": "Um teste grátis de 30 dias com opção de o porteiro preencher pelo próprio celular para quem não consegue, e a auditoria aceitando o registro digital como prova.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

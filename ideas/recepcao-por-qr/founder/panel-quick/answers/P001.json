@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "O simulado de evacuação me deixou exposta: não tenho lista de quem estava no prédio. US$ 25 por mês é pouco perto do risco, e dá para testar no cartão e cancelar quando quiser.",
+  "objection": "Meus visitantes e prestadores vão realmente ler o QR e preencher no celular sem ninguém ajudando? Se a recepcionista tiver que apoiar todo mundo, a lista fica furada e não serve na evacuação. Também não sei se vale sem crachá impresso.",
+  "would_change_my_mind": "Um teste grátis de 14 dias para eu ver os visitantes usando de verdade e a lista de evacuação funcionando.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 50,
+  "price_too_expensive": 120
+}

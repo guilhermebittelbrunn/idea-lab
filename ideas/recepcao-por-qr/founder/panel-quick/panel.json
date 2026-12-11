@@ -1,0 +1,91 @@
+{
+ "n": 20,
+ "seed": 158939,
+ "customer": {
+  "business": "Recepção por QR (nome de trabalho): registro de visitantes pelo celular, com termo assinado, aviso ao anfitrião e lista de quem está no prédio",
+  "target": "Gerente administrativo, responsável por facilities ou recepcionista de empresa de 10 a 200 funcionários (escritório, indústria leve, coworking) que recebe visitantes e prestadores todos os dias",
+  "where": "Espanha, México, Brasil, Portugal; compra online com cartão",
+  "age": [
+   28,
+   58
+  ],
+  "segments": [
+   {
+    "name": "Escritório ou coworking pequeno (10 a 50 pessoas)",
+    "share": 0.45,
+    "income": [
+     18000,
+     45000
+    ]
+   },
+   {
+    "name": "Empresa média com uma sede (50 a 200 pessoas)",
+    "share": 0.35,
+    "income": [
+     30000,
+     70000
+    ]
+   },
+   {
+    "name": "Indústria leve ou prestador de serviço com termo de segurança",
+    "share": 0.2,
+    "income": [
+     25000,
+     60000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Caderno na portaria e satisfeito",
+    "share": 0.25,
+    "how": "Usa o caderno há anos e só muda se algo apertar."
+   },
+   {
+    "name": "Google Forms ou planilha",
+    "share": 0.15,
+    "how": "Montou um formulário próprio e acha que basta."
+   },
+   {
+    "name": "Preocupado com dados pessoais",
+    "share": 0.15,
+    "how": "Já foi cobrado por jurídico ou auditoria sobre o registro de visitas."
+   },
+   {
+    "name": "Compara três ferramentas",
+    "share": 0.15,
+    "how": "Abre Capterra, lê as avaliações e pede preço."
+   },
+   {
+    "name": "Compra rápido pelo cartão",
+    "share": 0.1,
+    "how": "Resolve problema pequeno com assinatura no cartão sem pedir aprovação."
+   },
+   {
+    "name": "Precisa de aprovação de TI ou diretoria",
+    "share": 0.12,
+    "how": "Não pode contratar software novo sem outra pessoa aprovar."
+   },
+   {
+    "name": "Já usa plano grátis de outra ferramenta",
+    "share": 0.08,
+    "how": "Usa o plano grátis de um concorrente e só paga se ele falhar."
+   }
+  ],
+  "objections": [
+   "O caderno ou o Google Forms já resolvem",
+   "O plano grátis do concorrente já registra e avisa",
+   "Não sei se a assinatura na tela vale como prova",
+   "Meus dados de visitantes ficam com uma empresa que não conheço",
+   "Visitante idoso ou sem internet no celular não vai preencher",
+   "Preciso de crachá impresso e integração com a catraca"
+  ],
+  "habits": [
+   "o visitante chega e a recepção está vazia ou dividida com outro andar",
+   "o anfitrião só descobre a visita quando ela liga do térreo",
+   "a auditoria de segurança pediu o registro de prestadores do último ano",
+   "o simulado de evacuação não tem lista de quem estava no prédio"
+  ]
+ },
+ "pitch": "Recepção por QR (nome de trabalho): o visitante lê um QR na entrada, preenche os dados e assina o termo de confidencialidade ou de segurança no próprio celular, sem baixar app e sem tablet na recepção.\nO anfitrião recebe o aviso por e-mail na hora, e você vê a lista de quem está no prédio agora, com saída registrada e exportação para evacuação.\nTermo pronto em espanhol e português, com aviso de dados no formato do RGPD e da LGPD, prazo de guarda configurável e exclusão automática.\nUS$ 25 por sede e por mês (R$ 143), US$ 300 no ano. Cobrança no cartão, cancela quando quiser."
+}

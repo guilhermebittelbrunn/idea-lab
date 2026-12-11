@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O caderno na portaria funciona há anos e custa quase nada. Não tenho dor grande o bastante para trocar, e ainda teria que convencer visitante e recepção a usar o QR.",
+  "objection": "Preciso de crachá impresso e integração com a catraca, e isso não aparece aqui. Sem crachá, o visitante entra sem identificação visível e eu não ganho nada sobre o caderno.",
+  "would_change_my_mind": "Impressão de crachá e integração com a catraca, mais um teste grátis de 30 dias para ver se os visitantes realmente preenchem pelo celular.",
+  "price_too_cheap": 4,
+  "price_cheap": 10,
+  "price_expensive": 28,
+  "price_too_expensive": 45
+}

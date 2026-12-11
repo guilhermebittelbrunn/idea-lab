@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Hoje o anfitrião só fica sabendo da visita quando ela liga do térreo, e US$ 25 no cartão eu resolvo sem pedir aprovação. Assino um mês para testar com os visitantes de verdade.",
+  "objection": "Visitante idoso ou sem internet no celular não vai preencher, e aí eu fico com recepção em dois sistemas: o QR e o caderno.",
+  "would_change_my_mind": "Um modo em que eu mesmo preencha pelo visitante num celular ou tablet da recepção, para quem não consegue ler o QR.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

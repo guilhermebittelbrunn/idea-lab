@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não posso contratar software novo sem TI ou diretoria aprovar, e a auditoria pede registro de prestadores com validade que eu consiga defender. Um serviço novo de US$ 25 por mês, sem referência, eu não levo para aprovação só por uma oferta que vi uma vez.",
+  "objection": "Prestador idoso ou sem internet no celular não vai preencher, e aí tenho de ter o caderno de papel de qualquer jeito. Ainda preciso saber se a assinatura no celular vale para a auditoria e para o jurídico.",
+  "would_change_my_mind": "Um modo de a recepção preencher pelo visitante quando ele não tem celular ou internet, e um parecer curto que a TI e a diretoria aceitem sobre a validade da assinatura e onde os dados ficam.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}
