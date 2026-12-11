@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago uma ferramenta de vigilância e ela cobre o que preciso. Não consigo repassar esse custo ao cliente e não vou tirar do meu bolso para trocar de fornecedor.",
+  "objection": "Não vejo por que trocar o que já uso. Só valeria se fosse bem mais barato ou muito melhor, e a cobertura do INPI que eu já tenho cumpre o papel.",
+  "would_change_my_mind": "Preço claramente abaixo do que pago hoje, com importação fácil da minha carteira e prova de que não perde pedido que a ferramenta atual perde.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 80,
+  "price_too_expensive": 130
+}

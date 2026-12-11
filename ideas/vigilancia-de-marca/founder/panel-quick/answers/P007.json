@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já confiro a RPI toda semana pelo Busca Web e pelo que o escritório tem, e pago assinatura demais. Não vou pôr a carteira dos clientes num serviço novo só para ganhar uma fila.",
+  "objection": "Se o serviço fechar ou errar um prazo de 60 dias, o prejuízo é meu com o cliente. E tenho de entregar a lista de marcas dos clientes a um software que não conheço.",
+  "would_change_my_mind": "Ver o serviço pegar, num teste de um mês, um pedido parecido que eu não tinha visto, com a lista de marcas exportável a qualquer hora.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 80,
+  "price_too_expensive": 130
+}
