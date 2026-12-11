@@ -7,7 +7,7 @@
     "audience": "Nicho: filho ou filha adulta de 28 a 45 anos que quer dar à mãe ou ao pai um presente que emocione. Persona: Camila, 34, analista de marketing em São Paulo, que procura um presente diferente uma semana antes da data e decide sozinha a compra.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "",
+    "pricing": "Compra avulsa por música (modelo recomendado, à espera da escolha no board). Brasil: prévia grátis de 30 segundos; Música R$ 39,90 (duas versões, letra, página do presente com QR, refazer ou devolver em 7 dias); extras: versão instrumental R$ 6,90, outro estilo R$ 9,90; pacote Datas do ano com 3 músicas por R$ 89,90, oferecido depois da primeira compra. EUA: Música US$ 19,99; extras US$ 2,99 e US$ 4,99; pacote de 3 músicas US$ 44,99.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "Songfinch\nCustomSong\nFlowSong\nGiftSong\nmusicmake.ai\nSongifted\nInnovario\nSuno grátis com ChatGPT",
@@ -15,7 +15,7 @@
   },
   "features": {
     "onboarding": true,
-    "payments": false,
+    "payments": true,
     "organizations": false,
     "notifications": true,
     "uploads": false,

@@ -1,0 +1,28 @@
+{
+  "business": "Música de Presente, Brasil (R$ 39,90 por música, câmbio R$ 5,68 por US$ em 2026-12-07)",
+  "unit": "música vendida",
+  "price": 7.02,
+  "variable": [
+    {"label": "Duas versões de 3 min na API de música (6 min x US$ 0,15)", "cost": 0.90},
+    {"label": "Prévias de quem não compra (3 por venda, 3 min x US$ 0,15)", "cost": 1.35},
+    {"label": "Letra por modelo de linguagem (estimativa, 5 rascunhos)", "cost": 0.10},
+    {"label": "Stripe cartão nacional (3,99% + R$ 0,39 = R$ 1,98)", "cost": 0.35},
+    {"label": "Garantia: refazer em 15% das vendas (US$ 0,90 x 0,15)", "cost": 0.14},
+    {"label": "Garantia: devolver em 5% das vendas", "cost": 0.35},
+    {"label": "Armazenamento de áudio e fotos e e-mails (estimativa)", "cost": 0.02}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro", "cost": 20},
+    {"label": "ElevenLabs Starter (licença comercial da API)", "cost": 6},
+    {"label": "Firebase Blaze (Storage, estimativa)", "cost": 1},
+    {"label": "Resend grátis (3.000 e-mails por mês)", "cost": 0},
+    {"label": "Domínio (estimativa, US$ 12 por ano)", "cost": 1}
+  ],
+  "startup": [
+    {"label": "Músicas de exemplo para a landing (20 x US$ 0,90)", "cost": 18},
+    {"label": "Testes de letra e pronúncia na API antes do lançamento (estimativa)", "cost": 30}
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 5,
+  "ramp_per_day": [0.3, 0.5, 0.8, 1.0, 3.0, 1.5, 1.5, 2.0, 2.0, 2.5, 3.0, 4.5]
+}
