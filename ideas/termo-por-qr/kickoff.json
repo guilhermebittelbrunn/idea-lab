@@ -1,50 +1,474 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Inkfirma",
-    "tagline": "A ficha do cliente, assinada no celular e achada em segundos.",
-    "problem": "O estúdio de tatuagem, piercing ou micropigmentação precisa guardar o termo de consentimento e a anamnese de cada cliente, que a vigilância sanitária cobra na ficha; o papel se perde, vem sem a assinatura do responsável do menor e não prova qual texto a pessoa leu.",
-    "audience": "Dono de estúdio de tatuagem, piercing ou micropigmentação com 2 a 6 profissionais, num município em que a vigilância já pede o termo anexado à ficha, que decide e paga sozinho; o tatuador solo é público secundário. O cliente assina no celular sem pagar.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Assinatura mensal por tamanho do estúdio, com 30 dias de teste e plano anual de dez mensalidades.\nBrasil (BRL): Solo R$ 29/mês ou R$ 290/ano (1 profissional); Estúdio R$ 39/mês ou R$ 390/ano (2 a 6 profissionais).\nEspanha (EUR, expansão): Solo € 12/mês; Estúdio € 19/mês, sem IVA.\nEUA e Austrália (USD, expansão): Solo US$ 19/mês; Estúdio US$ 29/mês.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "InkDesk\nTattoo Studio Pro\nTatTool\nVagaro\nTattoo Studio System\nInk on Sky Pro\nTattoogenda\nGoogle Forms, Jotform e papel (substitutos grátis)",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Inkfirma",
+        "tagline": "A ficha do cliente, assinada no celular e achada em segundos.",
+        "problem": "O estúdio de tatuagem, piercing ou micropigmentação precisa guardar o termo de consentimento e a anamnese de cada cliente, que a vigilância sanitária cobra na ficha; o papel se perde, vem sem a assinatura do responsável do menor e não prova qual texto a pessoa leu.",
+        "audience": "Dono de estúdio de tatuagem, piercing ou micropigmentação com 2 a 6 profissionais, num município em que a vigilância já pede o termo anexado à ficha, que decide e paga sozinho; o tatuador solo é público secundário. O cliente assina no celular sem pagar.",
+        "valueProposition": "O cliente assina a ficha de consentimento e de saúde no próprio celular pelo QR do balcão, o menor assina com o responsável, e cada ficha fica presa à versão do texto aceita, com data, hora e PDF, num arquivo por cliente que se acha em segundos e se exporta para a fiscalização.",
+        "mode": "subscription",
+        "pricing": "Assinatura mensal por tamanho do estúdio, com 30 dias de teste e plano anual de dez mensalidades.\nBrasil (BRL): Solo R$ 29/mês ou R$ 290/ano (1 profissional); Estúdio R$ 39/mês ou R$ 390/ano (2 a 6 profissionais).\nEspanha (EUR, expansão): Solo € 12/mês; Estúdio € 19/mês, sem IVA.\nEUA e Austrália (USD, expansão): Solo US$ 19/mês; Estúdio US$ 29/mês.",
+        "successMetric": "Estúdios pagantes com pelo menos 30 fichas assinadas no mês; meta de 7 estúdios pagantes (equilíbrio) em 90 dias.",
+        "outOfScope": "Aviso de vencimento (a ficha é por visita), agenda e CRM de estúdio, livro de registro autenticado pela vigilância, assinatura com certificado ICP-Brasil, nota fiscal, modelos jurídicos por estado, app nativo, WhatsApp por API.",
+        "competitors": "InkDesk\nTattoo Studio Pro\nTatTool\nVagaro\nTattoo Studio System\nInk on Sky Pro\nTattoogenda\nGoogle Forms, Jotform e papel (substitutos grátis)",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": true,
+        "notifications": true,
+        "uploads": false,
+        "magicLink": false,
+        "emails": true,
+        "analytics": true
+    },
+    "roles": [
+        {
+            "name": "Dono do estúdio",
+            "description": "Assina o plano, edita a ficha, imprime o QR, convida a equipe, consulta e exporta o arquivo de clientes."
+        },
+        {
+            "name": "Profissional",
+            "description": "Membro do estúdio (plano Estúdio): vê as fichas, preenche tinta e lote e baixa o PDF; não edita a ficha nem exporta."
+        },
+        {
+            "name": "Cliente (sem conta)",
+            "description": "Abre a ficha pelo QR, responde a anamnese e assina no celular; não tem login."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia estúdios e assinaturas e acompanha a operação."
+        }
+    ],
+    "rules": "Editar o texto da ficha cria uma versão nova; uma versão que já tem assinatura nunca muda.\nCada ficha assinada guarda a versão aceita, data, hora com fuso, IP, aparelho e o hash do texto, e não pode ser editada depois de assinada; só os campos do tatuador (tinta, lote, procedimento, profissional) aceitam edição, com registro de quem e quando.\nCliente com menos de 18 anos pela data de nascimento só tem a ficha concluída com a assinatura do responsável legal (nome, CPF ou documento, parentesco); até lá a ficha fica \"Aguardando responsável\".\nO responsável pode assinar no mesmo aparelho ou por um link próprio que expira em 48 horas.\nAnamnese com resposta de risco (anticoagulante, gravidez, doença de pele, alergia a pigmento) marca a ficha com um alerta para o profissional ver antes de começar; o produto não bloqueia o atendimento.\nA ficha fica guardada pelo prazo de guarda do estúdio (3 anos por padrão, configurável de 1 a 10); depois do prazo ela sai do arquivo e o estúdio recebe aviso 30 dias antes.\nO cliente pode pedir a exclusão dos dados; a ficha é apagada antes do prazo só por ação do dono, que registra o motivo.\nO estúdio é uma organização do core: o plano Solo tem só o dono, e o Estúdio aceita até 6 membros com acesso próprio (convite por e-mail); o número de fichas por mês não tem limite.\nSó o dono edita a ficha, publica versão, exporta e apaga ficha; o profissional vê as fichas e preenche tinta e lote.\nSem assinatura ativa, a página pública continua recebendo fichas por 7 dias e depois mostra que o estúdio está com a ficha digital pausada; o arquivo continua legível e exportável.\nO texto inicial da ficha é um exemplo; o dono confirma que revisou o texto antes de publicar a primeira versão.\nA página da ficha mostra \"feito com Inkfirma\" no rodapé em todos os planos.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "nome",
+                    "type": "texto",
+                    "required": true
+                },
+                {
+                    "name": "endereço curto (slug)",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "usado no link e no QR: inkfirma.com/f/<slug>"
+                },
+                {
+                    "name": "cidade e UF",
+                    "type": "texto",
+                    "required": true
+                },
+                {
+                    "name": "tipo",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "tatuagem, piercing, micropigmentação"
+                },
+                {
+                    "name": "prazo de guarda (anos)",
+                    "type": "número",
+                    "required": true,
+                    "notes": "padrão 3"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "formVersion",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "client",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "organization",
+            "role": "O negócio que assina o plano e recebe as fichas",
+            "id": "studio",
+            "name": "Estúdio"
+        },
+        {
+            "fields": [
+                {
+                    "name": "número da versão",
+                    "type": "número",
+                    "required": true
+                },
+                {
+                    "name": "texto do consentimento",
+                    "type": "texto longo",
+                    "required": true
+                },
+                {
+                    "name": "perguntas de anamnese",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "lista de perguntas sim/não com campo de detalhe"
+                },
+                {
+                    "name": "pede tinta e lote",
+                    "type": "sim/não",
+                    "required": true
+                },
+                {
+                    "name": "publicada em",
+                    "type": "data",
+                    "required": false
+                },
+                {
+                    "name": "hash do texto",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "calculado ao publicar"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "signature",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "organization",
+            "role": "O texto de consentimento e as perguntas de anamnese numa versão congelada",
+            "id": "formVersion",
+            "name": "Versão da ficha"
+        },
+        {
+            "fields": [
+                {
+                    "name": "nome completo",
+                    "type": "texto",
+                    "required": true
+                },
+                {
+                    "name": "data de nascimento",
+                    "type": "data",
+                    "required": true
+                },
+                {
+                    "name": "telefone",
+                    "type": "texto",
+                    "required": true
+                },
+                {
+                    "name": "e-mail",
+                    "type": "e-mail",
+                    "required": false
+                },
+                {
+                    "name": "documento",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "CPF ou RG"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "signature",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "organization",
+            "role": "A pessoa atendida, com todas as fichas dela no estúdio",
+            "id": "client",
+            "name": "Cliente"
+        },
+        {
+            "fields": [
+                {
+                    "name": "status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "assinada, aguardando responsável, excluída"
+                },
+                {
+                    "name": "respostas da anamnese",
+                    "type": "texto longo",
+                    "required": true
+                },
+                {
+                    "name": "alerta de saúde",
+                    "type": "sim/não",
+                    "required": true
+                },
+                {
+                    "name": "assinatura (traço)",
+                    "type": "arquivo",
+                    "required": true,
+                    "notes": "imagem do traço, guardada no próprio registro"
+                },
+                {
+                    "name": "assinada em",
+                    "type": "data",
+                    "required": true,
+                    "notes": "data e hora com fuso"
+                },
+                {
+                    "name": "IP e aparelho",
+                    "type": "texto",
+                    "required": true
+                },
+                {
+                    "name": "profissional",
+                    "type": "texto",
+                    "required": false
+                },
+                {
+                    "name": "procedimento e região do corpo",
+                    "type": "texto",
+                    "required": false
+                },
+                {
+                    "name": "tinta, marca e lote",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "preenchido pelo profissional"
+                },
+                {
+                    "name": "PDF",
+                    "type": "arquivo",
+                    "required": false,
+                    "notes": "gerado ao concluir"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "guardian",
+                    "kind": "1-1"
+                }
+            ],
+            "access": "organization",
+            "role": "Uma visita: o aceite de uma versão, a anamnese e o registro técnico",
+            "id": "signature",
+            "name": "Ficha assinada"
+        },
+        {
+            "fields": [
+                {
+                    "name": "nome completo",
+                    "type": "texto",
+                    "required": true
+                },
+                {
+                    "name": "documento",
+                    "type": "texto",
+                    "required": true
+                },
+                {
+                    "name": "parentesco",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "mãe, pai, tutor legal, outro"
+                },
+                {
+                    "name": "assinatura (traço)",
+                    "type": "arquivo",
+                    "required": true
+                },
+                {
+                    "name": "assinada em",
+                    "type": "data",
+                    "required": true
+                },
+                {
+                    "name": "link de assinatura",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "token que expira em 48 horas"
+                }
+            ],
+            "relations": [],
+            "access": "organization",
+            "role": "Quem assina pelo cliente menor de idade",
+            "id": "guardian",
+            "name": "Responsável"
+        },
+        {
+            "fields": [
+                {
+                    "name": "período",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "de, até"
+                },
+                {
+                    "name": "filtro",
+                    "type": "lista de opções",
+                    "required": false,
+                    "notes": "todas, só menores, só com alerta"
+                },
+                {
+                    "name": "formato",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "PDF único, ZIP com um PDF por cliente, planilha"
+                },
+                {
+                    "name": "gerada em",
+                    "type": "data",
+                    "required": true
+                },
+                {
+                    "name": "quantidade de fichas",
+                    "type": "número",
+                    "required": true
+                }
+            ],
+            "relations": [],
+            "access": "organization",
+            "role": "O pacote de fichas de um período entregue à fiscalização",
+            "id": "export",
+            "name": "Exportação"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeira venda: do cadastro à primeira ficha assinada",
+            "steps": "O dono chega pela busca de \"termo de consentimento tatuagem\" ou pelo selo numa ficha de outro estúdio e cria a conta.\nNo onboarding, informa nome do estúdio, cidade, tipo e escolhe o endereço da ficha.\nAbre o editor com o texto de exemplo, ajusta consentimento e anamnese, confirma que revisou e publica a versão 1.\nImprime o QR do balcão (A5 ou adesivo) e abre o teste de 30 dias.\nO primeiro cliente lê o QR, preenche dados, responde a anamnese e assina com o dedo.\nA ficha aparece em \"Hoje\" com o carimbo de assinada; o dono abre, preenche tinta e lote e baixa o PDF.\nAntes do fim do teste, o dono escolhe Solo ou Estúdio e paga pela Stripe."
+        },
+        {
+            "name": "Cliente menor de idade",
+            "steps": "O cliente informa a data de nascimento e o sistema vê que tem menos de 18 anos.\nA ficha pede os dados e a assinatura do responsável.\nSe o responsável está no balcão, assina no mesmo celular; se não, o cliente manda o link do responsável.\nAté a assinatura do responsável, a ficha aparece como \"Aguardando responsável\" no painel.\nCom a assinatura, a ficha fica completa e o PDF traz as duas assinaturas."
+        },
+        {
+            "name": "Fiscalização",
+            "steps": "O fiscal pede as fichas de um período.\nO dono busca por nome ou telefone, ou abre Exportar.\nEscolhe o período e o formato e baixa o pacote com as fichas e as versões do texto aceitas."
+        },
+        {
+            "name": "Texto novo",
+            "steps": "O dono muda o texto da ficha.\nO sistema mostra a diferença para a versão atual e cria a versão seguinte ao publicar.\nAs fichas antigas continuam presas à versão que cada cliente aceitou."
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Landing",
+            "route": "/",
+            "purpose": "Explicar a ficha assinada no celular para o dono de estúdio e levar ao teste de 30 dias",
+            "notes": "Seções: herói com a ficha no celular, como funciona em três passos, a ficha na fiscalização (com o aviso de que a regra é municipal), preços Solo e Estúdio, perguntas. 1440 de largura.",
+            "design": "landing.html"
+        },
+        {
+            "states": [
+                "preenchendo",
+                "alerta de saúde",
+                "menor de idade",
+                "enviando",
+                "assinada",
+                "link inválido",
+                "estúdio pausado"
+            ],
+            "panel": "web",
+            "name": "Ficha do cliente (assinatura)",
+            "route": "/f/[estudio]",
+            "entityId": "signature",
+            "purpose": "O cliente preenche dados, anamnese e assina no celular, sem conta",
+            "notes": "Pública, sem login, aberta pelo QR. 390 de largura. Selo \"feito com Inkfirma\" no rodapé.",
+            "design": "f-estudio.html"
+        },
+        {
+            "states": [
+                "lendo",
+                "assinada",
+                "link expirado"
+            ],
+            "panel": "web",
+            "name": "Assinatura do responsável",
+            "route": "/f/[estudio]/responsavel/[token]",
+            "entityId": "guardian",
+            "purpose": "O responsável do menor lê a ficha e assina pelo link",
+            "notes": "Pública, por link de 48 horas. 390 de largura.",
+            "design": "f-estudio-responsavel-token.html"
+        },
+        {
+            "states": [
+                "com fichas",
+                "vazio",
+                "carregando",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Hoje",
+            "route": "/hoje",
+            "entityId": "signature",
+            "purpose": "O balcão do dia: fichas que chegaram, alertas de saúde e menores aguardando responsável",
+            "notes": "Tela inicial do painel. Usada no tablet ou no computador do estúdio.",
+            "design": "hoje.html"
+        },
+        {
+            "states": [
+                "lista",
+                "busca sem resultado",
+                "vazio",
+                "carregando"
+            ],
+            "panel": "app",
+            "name": "Arquivo de clientes",
+            "route": "/clientes",
+            "entityId": "client",
+            "purpose": "Achar um cliente por nome ou telefone e abrir as fichas dele",
+            "notes": "Busca no topo, filtros por período, menores e alerta.",
+            "design": "clientes.html"
+        },
+        {
+            "states": [
+                "assinada",
+                "aguardando responsável",
+                "salvando tinta e lote",
+                "erro ao gerar PDF"
+            ],
+            "panel": "app",
+            "name": "Ficha assinada",
+            "route": "/clientes/[id]/fichas/[fichaId]",
+            "entityId": "signature",
+            "purpose": "Ver a ficha com o carimbo, a versão aceita, a anamnese e preencher tinta e lote",
+            "notes": "Botão de baixar PDF; trilha de quem editou os campos do profissional.",
+            "design": "clientes-id-fichas-ficha-id.html"
+        },
+        {
+            "states": [
+                "rascunho",
+                "diferença para a versão atual",
+                "publicada",
+                "erro de validação"
+            ],
+            "panel": "app",
+            "name": "Editor da ficha",
+            "route": "/ficha",
+            "entityId": "formVersion",
+            "purpose": "Editar consentimento e anamnese e publicar uma versão nova",
+            "notes": "Lista de versões com o número de assinaturas de cada uma. A versão com assinatura não muda.",
+            "design": "ficha.html"
+        },
+        {
+            "states": [
+                "pronto",
+                "gerando exportação",
+                "exportação pronta",
+                "período sem fichas"
+            ],
+            "panel": "app",
+            "name": "QR e exportação",
+            "route": "/balcao",
+            "entityId": "export",
+            "purpose": "Imprimir o QR do balcão e exportar as fichas de um período para a fiscalização",
+            "notes": "Duas seções na mesma tela: o QR com o cartaz A5 e a exportação.",
+            "design": "balcao.html"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#007948",
+        "accentColor": "#a9e8c6",
+        "radius": "md",
+        "font": "Schibsted Grotesk",
+        "style": "minimal",
+        "tone": "Exata, calma e do balcão: fala de data, hora, versão e nome, sem assustar com multa e sem prometer que a vigilância aceita a ficha digital.",
+        "references": "Tema Dose da hallmark (papel quente, etiqueta de farmácia em DM Mono, carimbo verde de assinado); texto em Instrument Sans; página de assinatura do cliente com o selo da marca no rodapé.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#007948",
-    "accentColor": "#a9e8c6",
-    "radius": "md",
-    "font": "Schibsted Grotesk",
-    "style": "minimal",
-    "tone": "Exata, calma e do balcão: fala de data, hora, versão e nome, sem assustar com multa e sem prometer que a vigilância aceita a ficha digital.",
-    "references": "Tema Dose da hallmark (papel quente, etiqueta de farmácia em DM Mono, carimbo verde de assinado); texto em Instrument Sans; página de assinatura do cliente com o selo da marca no rodapé.",
-    "logoUrl": ""
-  }
 }

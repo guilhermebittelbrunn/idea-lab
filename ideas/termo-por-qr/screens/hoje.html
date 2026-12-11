@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1200">
+<meta name="description" content="Fichas assinadas hoje no Estúdio Agulha Fina, com alertas de saúde e menores aguardando responsável.">
+<title>Hoje | Inkfirma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Schibsted+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (Dose, from brand.md)
+ * paper: #faf7ef · accent: #007948 · display: Schibsted Grotesk · body: Instrument Sans
+ * nav: top bar with four destinations · signature: the day's ficha ledger, time first in DM Mono · states: full, empty, loading, error
+ * axes: warm paper/grotesk/pharmacy green · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, eight rows of equal weight; the two that need action repeat in the side column */
+
+.topbar { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.topbar .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; padding-inline: var(--space-xl); }
+.mark { font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; }
+.mark span { color: var(--color-accent); }
+.nav { display: flex; gap: var(--space-2xs); }
+.nav a { min-height: 40px; display: inline-flex; align-items: center; padding: 0 var(--space-sm); border-radius: var(--radius-input); text-decoration: none; color: var(--color-ink-2); font-weight: 500; font-size: var(--text-sm); }
+.nav a:hover { background: var(--color-paper-2); color: var(--color-ink); }
+.nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.nav a[aria-current="page"] { background: var(--color-paper-3); color: var(--color-ink); }
+.who { margin-left: auto; display: flex; align-items: center; gap: var(--space-sm); font-size: var(--text-sm); }
+.who strong { font-weight: 500; }
+.tag { display: inline-flex; align-items: center; padding: var(--space-3xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-3); color: var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
+.tag-ok { background: var(--color-accent-soft); color: var(--color-on-soft); }
+.tag-alert { background: var(--color-alert-bg); color: var(--color-alert-ink); }
+.tag-wait { background: var(--color-paper-2); color: var(--color-muted); border: var(--rule-hair) dashed var(--color-rule-strong); }
+.page { padding: var(--space-xl); }
+.page-head { display: flex; align-items: end; justify-content: space-between; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.page-head h1 { font-size: var(--text-2xl); max-width: none; }
+.sub { color: var(--color-muted); margin-top: var(--space-2xs); }
+.mono { font-family: var(--font-outlier); }
+.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-input); font-weight: 500; font-size: var(--text-sm); text-decoration: none; border: var(--rule-hair) solid transparent; }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: inset 0 -2px 0 var(--color-accent-deep); }
+.btn-primary:hover { background: var(--color-accent-deep); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-quiet { background: var(--color-surface); color: var(--color-ink); border-color: var(--color-rule-strong); }
+.btn-quiet:hover { border-color: var(--color-accent); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--color-paper-3); color: var(--color-muted); box-shadow: none; }
+.panel { background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.panel-head h2 { font-size: var(--text-lg); max-width: none; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: var(--color-paper-2); }
+td a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
+td a:hover { text-decoration: underline; color: var(--color-accent-deep); }
+td a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.muted { color: var(--color-muted); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field .lbl { font-size: var(--text-sm); font-weight: 500; }
+input, select, textarea { width: 100%; min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-surface); color: var(--color-ink); }
+textarea { padding: var(--space-sm); line-height: 1.55; resize: vertical; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.err-field { border-color: var(--color-error); }
+.err-text { color: var(--color-error); font-size: var(--text-sm); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule-strong); }
+.states > h2 { font-size: var(--text-xl); max-width: none; margin-bottom: var(--space-lg); }
+.states-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-xs); }
+.state-box { background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); padding: var(--space-lg); min-height: 180px; }
+.state-box h3 { font-size: var(--text-lg); margin-bottom: var(--space-2xs); }
+.state-box p { font-size: var(--text-sm); color: var(--color-ink-2); }
+.state-box .btn { margin-top: var(--space-md); }
+.skeleton { height: 12px; border-radius: 6px; background: var(--color-paper-3); margin-top: var(--space-sm); }
+.w40 { width: 40%; } .w60 { width: 60%; } .w80 { width: 80%; }
+.note { display: grid; grid-template-columns: 4px minmax(0, 1fr); gap: var(--space-sm); background: var(--color-alert-bg); border-radius: var(--radius-input); padding: var(--space-sm); font-size: var(--text-sm); }
+.note::before { content: ""; background: var(--color-alert-ink); border-radius: 2px; }
+.note-err { background: var(--color-error-bg); }
+.note-err::before { background: var(--color-error); }
+.note-info { background: var(--color-paper-2); }
+.note-info::before { background: var(--color-accent); }
+.stamp { display: inline-block; transform: rotate(-2deg); border: 2px solid var(--color-accent); outline: 1px solid var(--color-accent); outline-offset: 2px; border-radius: 8px; padding: var(--space-2xs) var(--space-sm); color: var(--color-accent-deep); font-family: var(--font-outlier); font-size: var(--text-xs); line-height: 1.35; text-align: center; background: var(--color-surface); }
+.stamp b { display: block; font-weight: 500; font-size: var(--text-sm); }
+.stamp-wait { border-style: dashed; border-color: var(--color-rule-strong); outline: 0; color: var(--color-muted); }
+.spinner { width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--color-paper-3); border-top-color: var(--color-accent); animation: spin 900ms linear infinite; flex: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+
+.today { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: var(--space-lg); align-items: start; }
+.side { display: grid; gap: var(--space-lg); }
+.attn { padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.attn:last-child { border-bottom: 0; }
+.attn p { font-size: var(--text-sm); color: var(--color-ink-2); margin-top: var(--space-2xs); }
+.attn .btn { margin-top: var(--space-sm); }
+.attn h3 { font-size: var(--text-md); }
+.qrline { padding: var(--space-md) var(--space-lg); font-size: var(--text-sm); }
+.qrline p + p { margin-top: var(--space-xs); }
+.count { font-family: var(--font-display); font-weight: 700; font-size: var(--text-3xl); letter-spacing: var(--tracking-display); line-height: 1; font-variant-numeric: tabular-nums; }
+.counts { display: flex; gap: var(--space-xl); }
+.counts div p { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-2xs); }
+td:first-child { width: 80px; }
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container"><a class="mark" href="#hoje">Ink<span>firma</span></a><nav class="nav" aria-label="Principal"><a href="#hoje" aria-current="page">Hoje</a><a href="#clientes">Clientes</a><a href="#ficha">Ficha</a><a href="#balcao">QR e exportação</a></nav><div class="who"><span class="tag">Estúdio, teste até 08/01</span><strong>Estúdio Agulha Fina</strong></div></div></header>
+<main class="page container">
+
+<div class="page-head">
+  <div><h1>Hoje, sexta 11 de dezembro</h1><p class="sub">Fichas que chegaram pelo QR do balcão desde a abertura.</p></div>
+  <div class="counts"><div><span class="count">7</span><p>assinadas</p></div><div><span class="count">1</span><p>aguardando</p></div></div>
+</div>
+<div class="today">
+  <section class="panel" aria-labelledby="t-fichas">
+    <div class="panel-head"><h2 id="t-fichas">Fichas de hoje</h2><a class="btn btn-quiet" href="#clientes">Buscar cliente</a></div>
+    <table><thead><tr><th>Hora</th><th>Cliente</th><th>Ficha</th><th>Serviço</th><th>Profissional</th><th>Situação</th></tr></thead><tbody><tr><td class="mono">09:42</td><td><a href="#f0412">Renata Kohler Lima</a></td><td class="mono muted">0412</td><td>tatuagem, antebraço</td><td>Thiago</td><td><span class="tag tag-ok">Assinada</span></td></tr><tr><td class="mono">10:15</td><td><a href="#f0413">Bruno Taketomi</a></td><td class="mono muted">0413</td><td>tatuagem, panturrilha</td><td>Thiago</td><td><span class="tag tag-ok">Assinada</span></td></tr><tr><td class="mono">11:03</td><td><a href="#f0414">Ana Clara Weiss</a></td><td class="mono muted">0414</td><td>micropigmentação, sobrancelha</td><td>Júlia</td><td><span class="tag tag-ok">Assinada</span> <span class="tag tag-alert">Saúde: anticoagulante</span></td></tr><tr><td class="mono">11:40</td><td><a href="#f0415">Felipe Duarte Rocha</a></td><td class="mono muted">0415</td><td>piercing, septo</td><td>Júlia</td><td><span class="tag tag-ok">Assinada</span></td></tr><tr><td class="mono">13:12</td><td><a href="#f0416">Mirela Bortolini</a></td><td class="mono muted">0416</td><td>tatuagem, costela</td><td>Thiago</td><td><span class="tag tag-ok">Assinada</span></td></tr><tr><td class="mono">13:55</td><td><a href="#f0421">Pedro Henrique Saldanha</a></td><td class="mono muted">0421</td><td>piercing, hélix</td><td>Júlia</td><td><span class="tag tag-wait">Aguardando responsável</span></td></tr><tr><td class="mono">14:20</td><td><a href="#f0417">Gustavo Nakamura</a></td><td class="mono muted">0417</td><td>tatuagem, ombro</td><td>Rafael</td><td><span class="tag tag-ok">Assinada</span></td></tr><tr><td class="mono">14:32</td><td><a href="#f0418">Larissa Moreira Prado</a></td><td class="mono muted">0418</td><td>tatuagem, tornozelo</td><td>Rafael</td><td><span class="tag tag-ok">Assinada</span></td></tr></tbody></table>
+  </section>
+  <aside class="side">
+    <section class="panel" aria-labelledby="t-attn">
+      <div class="panel-head"><h2 id="t-attn">Antes de começar</h2></div>
+      <div class="attn"><h3>Ana Clara Weiss, 11:03</h3><p>Respondeu que usa anticoagulante: Xarelto 20 mg. Converse antes da micropigmentação.</p><a class="btn btn-quiet" href="#f0414">Abrir ficha 0414</a></div>
+      <div class="attn"><h3>Pedro Henrique Saldanha, 16 anos</h3><p>O link do responsável foi para a mãe às 13:57 e vale até 13/12, 13:57.</p><a class="btn btn-quiet" href="#f0421">Ver ficha 0421</a></div>
+    </section>
+    <section class="panel" aria-labelledby="t-qr">
+      <div class="panel-head"><h2 id="t-qr">Seu QR</h2><a class="btn btn-quiet" href="#balcao">Imprimir</a></div>
+      <div class="qrline"><p class="mono">inkfirma.com/f/agulhafina</p><p class="muted">Ficha em uso: versão 3, publicada em 02/12/2026.</p></div>
+    </section>
+  </aside>
+</div>
+<section class="states" aria-label="Outros estados">
+  <h2>Outros estados</h2>
+  <div class="states-grid">
+    <div><p class="state-name">Vazio (nenhuma ficha hoje)</p><div class="state-box"><h3>Nenhuma ficha ainda hoje</h3><p>Quando um cliente ler o QR do balcão e assinar, a ficha aparece aqui com a hora.</p><a class="btn btn-primary" href="#balcao">Imprimir o QR do balcão</a></div></div>
+    <div><p class="state-name">Carregando</p><div class="state-box" aria-busy="true"><div class="skeleton w40"></div><div class="skeleton w80"></div><div class="skeleton w60"></div><div class="skeleton w80"></div><div class="skeleton w60"></div></div></div>
+    <div><p class="state-name">Erro</p><div class="state-box"><div class="note note-err">Não deu para carregar as fichas de hoje. As assinaturas dos clientes continuam sendo recebidas.</div><a class="btn btn-quiet" href="#hoje">Tentar de novo</a></div></div>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

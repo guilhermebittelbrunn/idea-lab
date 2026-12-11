@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1300">
+<meta name="description" content="Ficha 0418 de Larissa Moreira Prado, assinada em 11/12/2026, com o registro de tinta e lote.">
+<title>Ficha 0418 | Inkfirma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Schibsted+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (Dose, from brand.md)
+ * paper: #faf7ef · accent: #007948 · display: Schibsted Grotesk · body: Instrument Sans
+ * nav: top bar with four destinations · signature: the signed ficha as a pharmacy label with the green stamp · states: signed, waiting for guardian, saving, PDF error
+ * axes: warm paper/grotesk/pharmacy green · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the record and the professional's form sit side by side so the signed part never looks editable */
+
+.topbar { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.topbar .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; padding-inline: var(--space-xl); }
+.mark { font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; }
+.mark span { color: var(--color-accent); }
+.nav { display: flex; gap: var(--space-2xs); }
+.nav a { min-height: 40px; display: inline-flex; align-items: center; padding: 0 var(--space-sm); border-radius: var(--radius-input); text-decoration: none; color: var(--color-ink-2); font-weight: 500; font-size: var(--text-sm); }
+.nav a:hover { background: var(--color-paper-2); color: var(--color-ink); }
+.nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.nav a[aria-current="page"] { background: var(--color-paper-3); color: var(--color-ink); }
+.who { margin-left: auto; display: flex; align-items: center; gap: var(--space-sm); font-size: var(--text-sm); }
+.who strong { font-weight: 500; }
+.tag { display: inline-flex; align-items: center; padding: var(--space-3xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-3); color: var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
+.tag-ok { background: var(--color-accent-soft); color: var(--color-on-soft); }
+.tag-alert { background: var(--color-alert-bg); color: var(--color-alert-ink); }
+.tag-wait { background: var(--color-paper-2); color: var(--color-muted); border: var(--rule-hair) dashed var(--color-rule-strong); }
+.page { padding: var(--space-xl); }
+.page-head { display: flex; align-items: end; justify-content: space-between; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.page-head h1 { font-size: var(--text-2xl); max-width: none; }
+.sub { color: var(--color-muted); margin-top: var(--space-2xs); }
+.mono { font-family: var(--font-outlier); }
+.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-input); font-weight: 500; font-size: var(--text-sm); text-decoration: none; border: var(--rule-hair) solid transparent; }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: inset 0 -2px 0 var(--color-accent-deep); }
+.btn-primary:hover { background: var(--color-accent-deep); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-quiet { background: var(--color-surface); color: var(--color-ink); border-color: var(--color-rule-strong); }
+.btn-quiet:hover { border-color: var(--color-accent); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--color-paper-3); color: var(--color-muted); box-shadow: none; }
+.panel { background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.panel-head h2 { font-size: var(--text-lg); max-width: none; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: var(--color-paper-2); }
+td a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
+td a:hover { text-decoration: underline; color: var(--color-accent-deep); }
+td a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.muted { color: var(--color-muted); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field .lbl { font-size: var(--text-sm); font-weight: 500; }
+input, select, textarea { width: 100%; min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-surface); color: var(--color-ink); }
+textarea { padding: var(--space-sm); line-height: 1.55; resize: vertical; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.err-field { border-color: var(--color-error); }
+.err-text { color: var(--color-error); font-size: var(--text-sm); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule-strong); }
+.states > h2 { font-size: var(--text-xl); max-width: none; margin-bottom: var(--space-lg); }
+.states-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-xs); }
+.state-box { background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); padding: var(--space-lg); min-height: 180px; }
+.state-box h3 { font-size: var(--text-lg); margin-bottom: var(--space-2xs); }
+.state-box p { font-size: var(--text-sm); color: var(--color-ink-2); }
+.state-box .btn { margin-top: var(--space-md); }
+.skeleton { height: 12px; border-radius: 6px; background: var(--color-paper-3); margin-top: var(--space-sm); }
+.w40 { width: 40%; } .w60 { width: 60%; } .w80 { width: 80%; }
+.note { display: grid; grid-template-columns: 4px minmax(0, 1fr); gap: var(--space-sm); background: var(--color-alert-bg); border-radius: var(--radius-input); padding: var(--space-sm); font-size: var(--text-sm); }
+.note::before { content: ""; background: var(--color-alert-ink); border-radius: 2px; }
+.note-err { background: var(--color-error-bg); }
+.note-err::before { background: var(--color-error); }
+.note-info { background: var(--color-paper-2); }
+.note-info::before { background: var(--color-accent); }
+.stamp { display: inline-block; transform: rotate(-2deg); border: 2px solid var(--color-accent); outline: 1px solid var(--color-accent); outline-offset: 2px; border-radius: 8px; padding: var(--space-2xs) var(--space-sm); color: var(--color-accent-deep); font-family: var(--font-outlier); font-size: var(--text-xs); line-height: 1.35; text-align: center; background: var(--color-surface); }
+.stamp b { display: block; font-weight: 500; font-size: var(--text-sm); }
+.stamp-wait { border-style: dashed; border-color: var(--color-rule-strong); outline: 0; color: var(--color-muted); }
+.spinner { width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--color-paper-3); border-top-color: var(--color-accent); animation: spin 900ms linear infinite; flex: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+
+.crumbs { font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-sm); }
+.crumbs a { color: var(--color-ink-2); }
+.crumbs a:hover { color: var(--color-accent-deep); }
+.crumbs a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--space-lg); align-items: start; }
+.doc { position: relative; padding: var(--space-xl); box-shadow: var(--shadow-card); }
+.doc .stamp { position: absolute; right: var(--space-xl); top: var(--space-xl); }
+.doc h2 { font-size: var(--text-xl); max-width: 22ch; }
+.meta { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-md); margin-top: var(--space-lg); padding: var(--space-md) 0; border-top: 1.5px dashed var(--color-rule-strong); border-bottom: 1.5px dashed var(--color-rule-strong); }
+.meta dt { font-size: var(--text-xs); color: var(--color-muted); }
+.meta dd { margin: var(--space-3xs) 0 0; font-family: var(--font-outlier); font-size: var(--text-sm); }
+.block { margin-top: var(--space-lg); }
+.block h3 { font-size: var(--text-md); margin-bottom: var(--space-xs); }
+.qa { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2xs) var(--space-md); font-size: var(--text-sm); }
+.qa b { font-weight: 500; }
+.quote { font-size: var(--text-sm); color: var(--color-ink-2); background: var(--color-paper-2); border-radius: var(--radius-input); padding: var(--space-sm) var(--space-md); }
+.sig { display: flex; align-items: end; gap: var(--space-lg); margin-top: var(--space-lg); }
+.sig svg { width: 220px; height: 64px; }
+.sig path { stroke: var(--color-ink); }
+.sig p { font-size: var(--text-xs); color: var(--color-muted); font-family: var(--font-outlier); }
+.tech { font-family: var(--font-outlier); font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-md); }
+.form { padding: var(--space-lg); display: grid; gap: var(--space-md); }
+.grid2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-sm); }
+.ink { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 0.8fr); gap: var(--space-sm); align-items: end; }
+.form-foot { display: flex; justify-content: space-between; align-items: center; padding-top: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
+.trail { padding: var(--space-md) var(--space-lg); font-size: var(--text-sm); }
+.trail li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: var(--space-sm); padding: var(--space-2xs) 0; }
+.trail ol { margin: 0; padding: 0; list-style: none; }
+.right { display: grid; gap: var(--space-lg); }
+.saving { display: flex; align-items: center; gap: var(--space-sm); font-size: var(--text-sm); }
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container"><a class="mark" href="#hoje">Ink<span>firma</span></a><nav class="nav" aria-label="Principal"><a href="#hoje">Hoje</a><a href="#clientes" aria-current="page">Clientes</a><a href="#ficha">Ficha</a><a href="#balcao">QR e exportação</a></nav><div class="who"><span class="tag">Estúdio, teste até 08/01</span><strong>Estúdio Agulha Fina</strong></div></div></header>
+<main class="page container">
+
+<p class="crumbs"><a href="#clientes">Clientes</a> / <a href="#c0">Larissa Moreira Prado</a> / Ficha 0418</p>
+<div class="page-head">
+  <div><h1>Ficha 0418</h1><p class="sub">Tatuagem no tornozelo com Rafael. Terceira ficha da Larissa no estúdio.</p></div>
+  <a class="btn btn-primary" href="#pdf">Baixar PDF</a>
+</div>
+<div class="split">
+  <article class="panel doc" aria-label="Ficha assinada">
+    <span class="stamp"><b>Assinada</b>11/12 14:32</span>
+    <h2>Larissa Moreira Prado</h2>
+    <dl class="meta">
+      <div><dt>Nascimento</dt><dd>14/03/1998</dd></div>
+      <div><dt>Celular</dt><dd>(41) 99812-4470</dd></div>
+      <div><dt>Termo aceito</dt><dd>versão 3</dd></div>
+      <div><dt>Guardar até</dt><dd>11/12/2029</dd></div>
+    </dl>
+    <div class="block"><h3>Saúde</h3>
+      <div class="qa"><span>Usa anticoagulante ou AAS?</span><b>Não</b><span>Está grávida ou amamentando?</span><b>Não</b><span>Tem alergia a pigmento, látex ou metal?</span><b>Não</b><span>Tem doença de pele na região?</span><b>Não</b></div>
+    </div>
+    <div class="block"><h3>Termo, versão 3</h3>
+      <p class="quote">Declaro que fui informada sobre o procedimento de tatuagem, os cuidados depois dele e os riscos de inflamação, alergia e cicatrização diferente da esperada. <a href="#v3">Texto inteiro</a></p>
+    </div>
+    <div class="sig">
+      <svg viewBox="0 0 300 90" fill="none" aria-label="Assinatura de Larissa Moreira Prado" role="img"><path d="M6 62c14-30 26-44 32-38 7 7-12 44-4 46 9 2 22-40 34-40 9 0-4 36 6 36 12 0 20-28 30-28 8 0 2 22 12 22 14 0 26-30 44-30 10 0 4 18 16 18 18 0 34-18 54-18 14 0 28 8 46 6" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <p>11/12/2026 14:32:07 (UTC-3)</p>
+    </div>
+    <p class="tech">IP 177.92.14.203, iPhone, Safari 19. Hash do texto 9f2c…e41a.</p>
+  </article>
+  <div class="right">
+    <section class="panel" aria-labelledby="h-reg">
+      <div class="panel-head"><h2 id="h-reg">Registro do profissional</h2><span class="muted" style="font-size: var(--text-sm)">Só esta parte aceita edição</span></div>
+      <form class="form" action="#" onsubmit="return false">
+        <div class="grid2">
+          <div class="field"><label for="pro">Profissional</label><select id="pro"><option>Rafael Coutinho</option></select></div>
+          <div class="field"><label for="reg">Procedimento e região</label><input id="reg" value="Fineline, tornozelo esquerdo"></div>
+        </div>
+        <div class="ink"><div class="field"><label for="t1">Tinta</label><input id="t1" value="Electric Ink, preto linework"></div><div class="field"><label for="l1">Lote</label><input id="l1" class="mono" value="EI-2408-117"></div><div class="field"><label for="v1">Validade</label><input id="v1" class="mono" value="08/2027"></div></div>
+        <div class="ink"><div class="field"><label for="t2" class="visually-hidden">Tinta 2</label><input id="t2" value="Solid Ink, cinza médio"></div><div class="field"><label for="l2" class="visually-hidden">Lote 2</label><input id="l2" class="mono" value="SL-25-0931"></div><div class="field"><label for="v2" class="visually-hidden">Validade 2</label><input id="v2" class="mono" value="03/2027"></div></div>
+        <div class="form-foot"><a class="btn btn-quiet" href="#mais">Adicionar tinta</a><button class="btn btn-primary" type="submit">Salvar registro</button></div>
+      </form>
+    </section>
+    <section class="panel" aria-labelledby="h-trail">
+      <div class="panel-head"><h2 id="h-trail">Histórico desta ficha</h2></div>
+      <div class="trail"><ol>
+        <li><span class="mono">11/12 14:32</span><span>Larissa assinou pelo QR do balcão</span></li>
+        <li><span class="mono">11/12 14:41</span><span>Rafael Coutinho preencheu tinta e lote</span></li>
+        <li><span class="mono">11/12 16:05</span><span>PDF baixado por Marina Teixeira (dona)</span></li>
+      </ol></div>
+    </section>
+  </div>
+</div>
+<section class="states" aria-label="Outros estados">
+  <h2>Outros estados</h2>
+  <div class="states-grid">
+    <div><p class="state-name">Aguardando responsável</p><div class="state-box"><span class="stamp stamp-wait"><b>Falta o responsável</b>link até 13/12</span><p style="margin-top: var(--space-md)">Pedro tem 16 anos. A ficha 0421 fica incompleta até a mãe assinar pelo link.</p><a class="btn btn-quiet" href="#reenviar">Copiar o link de novo</a></div></div>
+    <div><p class="state-name">Salvando tinta e lote</p><div class="state-box"><div class="saving"><span class="spinner" aria-hidden="true"></span>Salvando o registro do Rafael…</div><p style="margin-top: var(--space-md)">A parte assinada pela cliente não muda.</p></div></div>
+    <div><p class="state-name">Erro ao gerar PDF</p><div class="state-box"><div class="note note-err">O PDF da ficha 0418 não foi gerado. A ficha está guardada; tente baixar de novo em alguns segundos.</div><a class="btn btn-quiet" href="#pdf">Tentar de novo</a></div></div>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

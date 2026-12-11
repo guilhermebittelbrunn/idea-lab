@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x1860">
+<meta name="description" content="Assinatura do responsável pela ficha de um cliente menor de idade no Estúdio Agulha Fina.">
+<title>Assinatura do responsável | Estúdio Agulha Fina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Schibsted+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (Dose, from brand.md)
+ * paper: #faf7ef · accent: #007948 · display: Schibsted Grotesk · body: Instrument Sans
+ * nav: studio header, no menu · signature: the minor's ficha label waiting for the guardian's stamp · states: reading, signed, expired
+ * axes: warm paper/grotesk/pharmacy green · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the guardian sees the minor's answers read-only so nothing reads as editable */
+:root { --pad: 20px; }
+.head { padding: var(--space-lg) var(--pad) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.studio { font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); letter-spacing: var(--tracking-display); line-height: 1.1; }
+.where { color: var(--color-muted); font-size: var(--text-sm); margin-top: var(--space-2xs); }
+main { padding: var(--space-lg) var(--pad) var(--space-xl); }
+h1 { font-size: var(--text-2xl); max-width: none; }
+.intro { color: var(--color-ink-2); margin-top: var(--space-xs); }
+.expires { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.expires span { font-family: var(--font-outlier); color: var(--color-ink); }
+.label { margin-top: var(--space-lg); background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-input); padding: var(--space-md); position: relative; }
+.label h2 { font-size: var(--text-lg); }
+.label dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-2xs) var(--space-sm); margin: var(--space-sm) 0 0; font-family: var(--font-outlier); font-size: var(--text-sm); }
+.label dt { color: var(--color-muted); }
+.label dd { margin: 0; }
+.wait { display: inline-block; margin-top: var(--space-sm); transform: rotate(-2deg); border: 2px dashed var(--color-rule-strong); border-radius: 8px; padding: var(--space-2xs) var(--space-sm); font-family: var(--font-outlier); font-size: var(--text-xs); color: var(--color-muted); text-align: center; line-height: 1.35; }
+.answers { margin-top: var(--space-md); border-top: 1.5px dashed var(--color-rule-strong); padding-top: var(--space-sm); }
+.answers p { display: flex; justify-content: space-between; gap: var(--space-sm); font-size: var(--text-sm); padding: var(--space-2xs) 0; }
+.answers b { font-weight: 500; }
+.terms-link { display: inline-block; margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-accent-deep); }
+.terms-link:hover { color: var(--color-ink); }
+.terms-link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+fieldset { border: 0; margin: var(--space-xl) 0 0; padding: 0; }
+legend { padding: 0; font-family: var(--font-display); font-weight: 700; font-size: var(--text-lg); margin-bottom: var(--space-sm); letter-spacing: var(--tracking-display); }
+.field { display: grid; gap: var(--space-2xs); margin-bottom: var(--space-md); }
+.field label { font-size: var(--text-sm); font-weight: 500; }
+input, select { width: 100%; min-height: 48px; padding: 0 var(--space-md); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-surface); color: var(--color-ink); }
+input:focus-visible, select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.chip { min-height: 44px; padding: 0 var(--space-md); display: inline-flex; align-items: center; border-radius: var(--radius-input); border: var(--rule-hair) solid var(--color-rule-strong); background: var(--color-surface); font-size: var(--text-sm); font-weight: 500; }
+.chip.on { background: var(--color-accent-soft); border-color: var(--color-accent); color: var(--color-on-soft); }
+.check { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: var(--space-sm); align-items: start; margin-top: var(--space-xs); }
+.box { width: 24px; height: 24px; border-radius: 6px; border: 2px solid var(--color-accent); background: var(--color-accent); position: relative; }
+.box::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid var(--color-accent-ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.pad { margin-top: var(--space-md); height: 140px; border: 1.5px dashed var(--color-rule-strong); border-radius: var(--radius-card); background: var(--color-surface); position: relative; }
+.pad svg { position: absolute; inset: 18px 24px 34px; width: calc(100% - 48px); height: calc(100% - 52px); }
+.pad svg path { stroke: var(--color-ink); }
+.pad .line { position: absolute; left: var(--space-lg); right: var(--space-lg); bottom: 30px; border-top: var(--rule-hair) solid var(--color-rule-strong); }
+.pad .who { position: absolute; left: var(--space-lg); bottom: var(--space-xs); font-size: var(--text-xs); color: var(--color-muted); }
+.btn { white-space: nowrap; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; border-radius: var(--radius-input); font-weight: 500; text-decoration: none; margin-top: var(--space-lg); }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: inset 0 -3px 0 var(--color-accent-deep); }
+.btn-primary:hover { background: var(--color-accent-deep); }
+.btn-primary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn-primary:active { transform: translateY(2px); }
+.fine { margin-top: var(--space-sm); font-size: var(--text-xs); color: var(--color-muted); }
+.seal { display: flex; justify-content: center; padding: var(--space-lg) var(--pad); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+.seal a { color: var(--color-ink); font-weight: 500; }
+.seal a:hover { color: var(--color-accent-deep); }
+.seal a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.states { background: var(--color-paper-2); padding: var(--space-xl) var(--pad); border-top: var(--rule-hair) solid var(--color-rule); }
+.states > h2 { font-size: var(--text-xl); }
+.state { margin-top: var(--space-lg); }
+.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-xs); }
+.sheet { background: var(--color-surface); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--space-md); position: relative; }
+.sheet h3 { font-size: var(--text-lg); margin-bottom: var(--space-2xs); }
+.sheet p { font-size: var(--text-sm); color: var(--color-ink-2); }
+.stamp { display: inline-block; margin-bottom: var(--space-sm); transform: rotate(-2deg); border: 2px solid var(--color-accent); outline: 1px solid var(--color-accent); outline-offset: 2px; border-radius: 8px; padding: var(--space-2xs) var(--space-sm); color: var(--color-accent-deep); font-family: var(--font-outlier); font-size: var(--text-xs); line-height: 1.35; text-align: center; background: var(--color-surface); }
+.stamp b { display: block; font-weight: 500; font-size: var(--text-sm); }
+</style>
+</head>
+<body>
+<header class="head">
+  <div class="studio">Estúdio Agulha Fina</div>
+  <p class="where">Tatuagem e piercing em Curitiba, PR</p>
+</header>
+
+<main>
+  <h1>Assinatura do responsável</h1>
+  <p class="intro">Pedro tem 16 anos e quer fazer um piercing. A ficha dele só vale com a sua assinatura.</p>
+  <p class="expires">Este link vale até <span>13/12/2026 13:57</span></p>
+
+  <article class="label" aria-label="Ficha 0421">
+    <h2>Pedro Henrique Saldanha</h2>
+    <p><span class="wait">Falta o responsável</span></p>
+    <dl>
+      <dt>Ficha</dt><dd>0421</dd>
+      <dt>Nasc.</dt><dd>22/05/2010</dd>
+      <dt>Serviço</dt><dd>piercing, hélix</dd>
+      <dt>Termo</dt><dd>versão 3</dd>
+    </dl>
+    <div class="answers">
+      <p><span>Anticoagulante ou AAS</span><b>Não</b></p>
+      <p><span>Alergia a pigmento, látex ou metal</span><b>Não</b></p>
+      <p><span>Doença de pele na região</span><b>Não</b></p>
+    </div>
+    <a class="terms-link" href="#termo">Ler o termo completo (versão 3)</a>
+  </article>
+
+  <fieldset>
+    <legend>Seus dados</legend>
+    <div class="field"><label for="rn">Nome completo</label><input id="rn" type="text" value="Cláudia Saldanha Ribeiro"></div>
+    <div class="field"><label for="rd">CPF ou RG</label><input id="rd" type="text" value="RG 9.481.302-7, PR"></div>
+    <div class="field">
+      <span class="field-label" style="font-size: var(--text-sm); font-weight: 500">Você é</span>
+      <div class="chips" role="radiogroup" aria-label="Parentesco"><span class="chip on" role="radio" aria-checked="true" tabindex="0">Mãe</span><span class="chip" role="radio" aria-checked="false" tabindex="-1">Pai</span><span class="chip" role="radio" aria-checked="false" tabindex="-1">Tutor legal</span><span class="chip" role="radio" aria-checked="false" tabindex="-1">Outro</span></div>
+    </div>
+    <div class="check"><span class="box" role="checkbox" aria-checked="true" tabindex="0" aria-labelledby="ac"></span><span id="ac">Li o termo e autorizo o procedimento do Pedro</span></div>
+    <div class="pad" aria-label="Área de assinatura">
+      <svg viewBox="0 0 300 90" fill="none" aria-hidden="true"><path d="M8 58c10-24 22-40 30-36 8 4-10 40 0 42 10 2 16-30 28-30 10 0-2 26 10 26 16 0 22-34 40-34 12 0 0 30 14 30 14 0 22-20 36-20 10 0 8 14 20 14 22 0 44-16 74-14" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="line"></span>
+      <span class="who">Assine com o dedo</span>
+    </div>
+    <a class="btn btn-primary" href="#ok">Assinar como responsável</a>
+    <p class="fine">A ficha guarda data, hora, o aparelho e a versão do texto junto da sua assinatura e da do Pedro.</p>
+  </fieldset>
+</main>
+
+<footer class="seal"><span>Ficha feita com <a href="#inkfirma">Inkfirma</a></span></footer>
+
+<section class="states" aria-label="Outros estados">
+  <h2>Outros estados</h2>
+  <div class="state" id="ok">
+    <p class="state-name">Assinada</p>
+    <div class="sheet">
+      <span class="stamp"><b>Completa</b>15:18</span>
+      <h3>Obrigado, Cláudia</h3>
+      <p>A ficha do Pedro está completa. O estúdio já pode atender.</p>
+    </div>
+  </div>
+  <div class="state">
+    <p class="state-name">Link expirado</p>
+    <div class="sheet">
+      <h3>Este link venceu</h3>
+      <p>O link do responsável vale 48 horas. Peça ao Pedro ou ao estúdio um link novo.</p>
+    </div>
+  </div>
+</section>
+</body>
+</html>

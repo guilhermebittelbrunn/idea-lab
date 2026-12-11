@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1380">
+<meta name="description" content="Editor da ficha de consentimento e anamnese do Estúdio Agulha Fina, com versões.">
+<title>Editor da ficha | Inkfirma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Schibsted+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (Dose, from brand.md)
+ * paper: #faf7ef · accent: #007948 · display: Schibsted Grotesk · body: Instrument Sans
+ * nav: top bar with four destinations · signature: the version list where a signed version is locked · states: draft, diff, published, validation error
+ * axes: warm paper/grotesk/pharmacy green · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: R, the editor is plain textareas; a rich editor would add nothing the ficha needs */
+
+.topbar { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.topbar .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; padding-inline: var(--space-xl); }
+.mark { font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; }
+.mark span { color: var(--color-accent); }
+.nav { display: flex; gap: var(--space-2xs); }
+.nav a { min-height: 40px; display: inline-flex; align-items: center; padding: 0 var(--space-sm); border-radius: var(--radius-input); text-decoration: none; color: var(--color-ink-2); font-weight: 500; font-size: var(--text-sm); }
+.nav a:hover { background: var(--color-paper-2); color: var(--color-ink); }
+.nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.nav a[aria-current="page"] { background: var(--color-paper-3); color: var(--color-ink); }
+.who { margin-left: auto; display: flex; align-items: center; gap: var(--space-sm); font-size: var(--text-sm); }
+.who strong { font-weight: 500; }
+.tag { display: inline-flex; align-items: center; padding: var(--space-3xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-3); color: var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
+.tag-ok { background: var(--color-accent-soft); color: var(--color-on-soft); }
+.tag-alert { background: var(--color-alert-bg); color: var(--color-alert-ink); }
+.tag-wait { background: var(--color-paper-2); color: var(--color-muted); border: var(--rule-hair) dashed var(--color-rule-strong); }
+.page { padding: var(--space-xl); }
+.page-head { display: flex; align-items: end; justify-content: space-between; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.page-head h1 { font-size: var(--text-2xl); max-width: none; }
+.sub { color: var(--color-muted); margin-top: var(--space-2xs); }
+.mono { font-family: var(--font-outlier); }
+.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-input); font-weight: 500; font-size: var(--text-sm); text-decoration: none; border: var(--rule-hair) solid transparent; }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: inset 0 -2px 0 var(--color-accent-deep); }
+.btn-primary:hover { background: var(--color-accent-deep); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-quiet { background: var(--color-surface); color: var(--color-ink); border-color: var(--color-rule-strong); }
+.btn-quiet:hover { border-color: var(--color-accent); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--color-paper-3); color: var(--color-muted); box-shadow: none; }
+.panel { background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.panel-head h2 { font-size: var(--text-lg); max-width: none; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: var(--color-paper-2); }
+td a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
+td a:hover { text-decoration: underline; color: var(--color-accent-deep); }
+td a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.muted { color: var(--color-muted); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field .lbl { font-size: var(--text-sm); font-weight: 500; }
+input, select, textarea { width: 100%; min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-surface); color: var(--color-ink); }
+textarea { padding: var(--space-sm); line-height: 1.55; resize: vertical; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.err-field { border-color: var(--color-error); }
+.err-text { color: var(--color-error); font-size: var(--text-sm); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule-strong); }
+.states > h2 { font-size: var(--text-xl); max-width: none; margin-bottom: var(--space-lg); }
+.states-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-xs); }
+.state-box { background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); padding: var(--space-lg); min-height: 180px; }
+.state-box h3 { font-size: var(--text-lg); margin-bottom: var(--space-2xs); }
+.state-box p { font-size: var(--text-sm); color: var(--color-ink-2); }
+.state-box .btn { margin-top: var(--space-md); }
+.skeleton { height: 12px; border-radius: 6px; background: var(--color-paper-3); margin-top: var(--space-sm); }
+.w40 { width: 40%; } .w60 { width: 60%; } .w80 { width: 80%; }
+.note { display: grid; grid-template-columns: 4px minmax(0, 1fr); gap: var(--space-sm); background: var(--color-alert-bg); border-radius: var(--radius-input); padding: var(--space-sm); font-size: var(--text-sm); }
+.note::before { content: ""; background: var(--color-alert-ink); border-radius: 2px; }
+.note-err { background: var(--color-error-bg); }
+.note-err::before { background: var(--color-error); }
+.note-info { background: var(--color-paper-2); }
+.note-info::before { background: var(--color-accent); }
+.stamp { display: inline-block; transform: rotate(-2deg); border: 2px solid var(--color-accent); outline: 1px solid var(--color-accent); outline-offset: 2px; border-radius: 8px; padding: var(--space-2xs) var(--space-sm); color: var(--color-accent-deep); font-family: var(--font-outlier); font-size: var(--text-xs); line-height: 1.35; text-align: center; background: var(--color-surface); }
+.stamp b { display: block; font-weight: 500; font-size: var(--text-sm); }
+.stamp-wait { border-style: dashed; border-color: var(--color-rule-strong); outline: 0; color: var(--color-muted); }
+.spinner { width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--color-paper-3); border-top-color: var(--color-accent); animation: spin 900ms linear infinite; flex: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+
+.edit { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: var(--space-lg); align-items: start; }
+.versions ol { list-style: none; margin: 0; padding: 0; }
+.versions li { padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
+.versions li:last-child { border-bottom: 0; }
+.versions li b { display: block; font-weight: 500; font-size: var(--text-md); }
+.versions li[aria-current="true"] { background: var(--color-paper-2); }
+.versions .mono { color: var(--color-muted); }
+.body { padding: var(--space-lg); display: grid; gap: var(--space-lg); }
+.qlist { display: grid; gap: var(--space-xs); }
+.qrow { display: grid; grid-template-columns: minmax(0, 1fr) 220px auto; gap: var(--space-sm); align-items: center; }
+.qrow .btn { min-height: 40px; }
+.notice { font-size: var(--text-sm); color: var(--color-ink-2); }
+.foot { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); border-radius: 0 0 var(--radius-card) var(--radius-card); }
+.check { display: flex; gap: var(--space-sm); align-items: center; font-size: var(--text-sm); }
+.box { width: 22px; height: 22px; border-radius: 6px; border: 2px solid var(--color-accent); background: var(--color-accent); position: relative; flex: none; }
+.box::after { content: ""; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px; border: solid var(--color-accent-ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+del { background: var(--color-error-bg); color: var(--color-ink); text-decoration: line-through; }
+ins { background: var(--color-accent-soft); color: var(--color-on-soft); text-decoration: none; }
+.diff { font-size: var(--text-sm); line-height: 1.7; }
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container"><a class="mark" href="#hoje">Ink<span>firma</span></a><nav class="nav" aria-label="Principal"><a href="#hoje">Hoje</a><a href="#clientes">Clientes</a><a href="#ficha" aria-current="page">Ficha</a><a href="#balcao">QR e exportação</a></nav><div class="who"><span class="tag">Estúdio, teste até 08/01</span><strong>Estúdio Agulha Fina</strong></div></div></header>
+<main class="page container">
+
+<div class="page-head">
+  <div><h1>Ficha do estúdio</h1><p class="sub">O texto e as perguntas que o cliente vê ao ler o QR. Cada mudança publicada vira uma versão nova.</p></div>
+  <span class="tag">Rascunho da versão 4</span>
+</div>
+<div class="edit">
+  <section class="panel versions" aria-labelledby="h-v">
+    <div class="panel-head"><h2 id="h-v">Versões</h2></div>
+    <ol>
+      <li aria-current="true"><b>Versão 4, rascunho</b><span class="mono">editado hoje 10:12</span></li>
+      <li><b>Versão 3, em uso</b><span class="mono">desde 02/12/2026</span><br>212 fichas, travada</li>
+      <li><b>Versão 2</b><span class="mono">18/09 a 02/12/2026</span><br>87 fichas, travada</li>
+      <li><b>Versão 1</b><span class="mono">04/09 a 18/09/2026</span><br>15 fichas, travada</li>
+    </ol>
+  </section>
+  <section class="panel" aria-label="Rascunho da versão 4">
+    <div class="body">
+      <div class="field"><label for="txt">Termo de consentimento</label>
+        <textarea id="txt" rows="9">Declaro que fui informada sobre o procedimento de tatuagem, os cuidados depois dele e os riscos de inflamação, alergia e cicatrização diferente da esperada.
+
+Confirmo que as respostas sobre a minha saúde são verdadeiras e que avisei o profissional de qualquer condição que possa interferir no procedimento.
+
+Autorizo o Estúdio Agulha Fina a guardar esta ficha pelo prazo exigido pela vigilância sanitária e a usar meu celular só para assuntos do atendimento.</textarea></div>
+      <div class="field"><span class="lbl">Perguntas de saúde</span>
+        <div class="qlist">
+          <div class="qrow"><input aria-label="Pergunta 1" value="Usa anticoagulante ou AAS?"><select aria-label="Tipo 1"><option>Sim ou não + detalhe</option></select><a class="btn btn-quiet" href="#r1">Remover</a></div>
+          <div class="qrow"><input aria-label="Pergunta 2" value="Está grávida ou amamentando?"><select aria-label="Tipo 2"><option>Sim ou não</option></select><a class="btn btn-quiet" href="#r2">Remover</a></div>
+          <div class="qrow"><input aria-label="Pergunta 3" value="Tem alergia a pigmento, látex ou metal?"><select aria-label="Tipo 3"><option>Sim ou não + detalhe</option></select><a class="btn btn-quiet" href="#r3">Remover</a></div>
+          <div class="qrow"><input aria-label="Pergunta 4" value="Tem doença de pele na região?"><select aria-label="Tipo 4"><option>Sim ou não + detalhe</option></select><a class="btn btn-quiet" href="#r4">Remover</a></div>
+          <div class="qrow"><input aria-label="Pergunta 5" value="Teve hepatite, HIV ou diabetes descompensado?"><select aria-label="Tipo 5"><option>Opcional</option></select><a class="btn btn-quiet" href="#r5">Remover</a></div>
+        </div>
+        <a class="btn btn-quiet" href="#add" style="justify-self: start; margin-top: var(--space-xs)">Adicionar pergunta</a>
+      </div>
+      <p class="notice">O texto é seu: o Inkfirma traz um exemplo e não confere se ele atende à regra da vigilância do seu município.</p>
+    </div>
+    <div class="foot">
+      <span class="check"><span class="box" role="checkbox" aria-checked="true" tabindex="0" aria-labelledby="rev"></span><span id="rev">Revisei o texto e respondo pelo conteúdo</span></span>
+      <span style="display: flex; gap: var(--space-sm)"><a class="btn btn-quiet" href="#diff">Ver diferença para a versão 3</a><button class="btn btn-primary" type="button">Publicar versão 4</button></span>
+    </div>
+  </section>
+</div>
+<section class="states" aria-label="Outros estados">
+  <h2>Outros estados</h2>
+  <div class="states-grid">
+    <div><p class="state-name">Diferença para a versão atual</p><div class="state-box"><p class="diff">… pelo prazo exigido pela vigilância sanitária<ins> e a usar meu celular só para assuntos do atendimento</ins>.</p><p class="diff"><ins>Pergunta nova: Teve hepatite, HIV ou diabetes descompensado?</ins></p></div></div>
+    <div><p class="state-name">Publicada</p><div class="state-box"><span class="stamp"><b>Versão 4 publicada</b>11/12 10:20</span><p style="margin-top: var(--space-md)">Quem ler o QR a partir de agora assina a versão 4. As 314 fichas antigas continuam presas à versão que cada cliente aceitou.</p></div></div>
+    <div><p class="state-name">Erro de validação</p><div class="state-box"><div class="field"><label for="e1">Termo de consentimento</label><textarea id="e1" class="err-field" rows="2" aria-invalid="true" aria-describedby="e1m"></textarea><span id="e1m" class="err-text">Escreva o termo antes de publicar. A ficha não sai sem ele.</span></div></div></div>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

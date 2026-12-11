@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1150">
+<meta name="description" content="Arquivo de clientes do Estúdio Agulha Fina, com busca por nome ou telefone.">
+<title>Clientes | Inkfirma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Schibsted+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (Dose, from brand.md)
+ * paper: #faf7ef · accent: #007948 · display: Schibsted Grotesk · body: Instrument Sans
+ * nav: top bar with four destinations · signature: the client archive searched by name, five matches for lar · states: list, no results, empty, loading
+ * axes: warm paper/grotesk/pharmacy green · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the filters are chips not a filter builder; three filters cover what the inspector asks for */
+
+.topbar { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.topbar .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; padding-inline: var(--space-xl); }
+.mark { font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; }
+.mark span { color: var(--color-accent); }
+.nav { display: flex; gap: var(--space-2xs); }
+.nav a { min-height: 40px; display: inline-flex; align-items: center; padding: 0 var(--space-sm); border-radius: var(--radius-input); text-decoration: none; color: var(--color-ink-2); font-weight: 500; font-size: var(--text-sm); }
+.nav a:hover { background: var(--color-paper-2); color: var(--color-ink); }
+.nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.nav a[aria-current="page"] { background: var(--color-paper-3); color: var(--color-ink); }
+.who { margin-left: auto; display: flex; align-items: center; gap: var(--space-sm); font-size: var(--text-sm); }
+.who strong { font-weight: 500; }
+.tag { display: inline-flex; align-items: center; padding: var(--space-3xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-3); color: var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
+.tag-ok { background: var(--color-accent-soft); color: var(--color-on-soft); }
+.tag-alert { background: var(--color-alert-bg); color: var(--color-alert-ink); }
+.tag-wait { background: var(--color-paper-2); color: var(--color-muted); border: var(--rule-hair) dashed var(--color-rule-strong); }
+.page { padding: var(--space-xl); }
+.page-head { display: flex; align-items: end; justify-content: space-between; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.page-head h1 { font-size: var(--text-2xl); max-width: none; }
+.sub { color: var(--color-muted); margin-top: var(--space-2xs); }
+.mono { font-family: var(--font-outlier); }
+.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-input); font-weight: 500; font-size: var(--text-sm); text-decoration: none; border: var(--rule-hair) solid transparent; }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: inset 0 -2px 0 var(--color-accent-deep); }
+.btn-primary:hover { background: var(--color-accent-deep); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-quiet { background: var(--color-surface); color: var(--color-ink); border-color: var(--color-rule-strong); }
+.btn-quiet:hover { border-color: var(--color-accent); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--color-paper-3); color: var(--color-muted); box-shadow: none; }
+.panel { background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.panel-head h2 { font-size: var(--text-lg); max-width: none; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: var(--color-paper-2); }
+td a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
+td a:hover { text-decoration: underline; color: var(--color-accent-deep); }
+td a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.muted { color: var(--color-muted); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field .lbl { font-size: var(--text-sm); font-weight: 500; }
+input, select, textarea { width: 100%; min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-surface); color: var(--color-ink); }
+textarea { padding: var(--space-sm); line-height: 1.55; resize: vertical; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.err-field { border-color: var(--color-error); }
+.err-text { color: var(--color-error); font-size: var(--text-sm); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule-strong); }
+.states > h2 { font-size: var(--text-xl); max-width: none; margin-bottom: var(--space-lg); }
+.states-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-xs); }
+.state-box { background: var(--color-surface); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); padding: var(--space-lg); min-height: 180px; }
+.state-box h3 { font-size: var(--text-lg); margin-bottom: var(--space-2xs); }
+.state-box p { font-size: var(--text-sm); color: var(--color-ink-2); }
+.state-box .btn { margin-top: var(--space-md); }
+.skeleton { height: 12px; border-radius: 6px; background: var(--color-paper-3); margin-top: var(--space-sm); }
+.w40 { width: 40%; } .w60 { width: 60%; } .w80 { width: 80%; }
+.note { display: grid; grid-template-columns: 4px minmax(0, 1fr); gap: var(--space-sm); background: var(--color-alert-bg); border-radius: var(--radius-input); padding: var(--space-sm); font-size: var(--text-sm); }
+.note::before { content: ""; background: var(--color-alert-ink); border-radius: 2px; }
+.note-err { background: var(--color-error-bg); }
+.note-err::before { background: var(--color-error); }
+.note-info { background: var(--color-paper-2); }
+.note-info::before { background: var(--color-accent); }
+.stamp { display: inline-block; transform: rotate(-2deg); border: 2px solid var(--color-accent); outline: 1px solid var(--color-accent); outline-offset: 2px; border-radius: 8px; padding: var(--space-2xs) var(--space-sm); color: var(--color-accent-deep); font-family: var(--font-outlier); font-size: var(--text-xs); line-height: 1.35; text-align: center; background: var(--color-surface); }
+.stamp b { display: block; font-weight: 500; font-size: var(--text-sm); }
+.stamp-wait { border-style: dashed; border-color: var(--color-rule-strong); outline: 0; color: var(--color-muted); }
+.spinner { width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--color-paper-3); border-top-color: var(--color-accent); animation: spin 900ms linear infinite; flex: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+
+.search { display: flex; gap: var(--space-sm); align-items: center; padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.search input { max-width: 420px; min-height: 44px; font-size: var(--text-md); }
+.chips { display: flex; gap: var(--space-xs); flex-wrap: wrap; }
+.chip { min-height: 36px; padding: 0 var(--space-sm); display: inline-flex; align-items: center; border-radius: var(--radius-pill); border: var(--rule-hair) solid var(--color-rule-strong); background: var(--color-surface); font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); text-decoration: none; }
+.chip:hover { border-color: var(--color-accent); }
+.chip:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.chip[aria-pressed="true"] { background: var(--color-accent-soft); border-color: var(--color-accent); color: var(--color-on-soft); }
+.result { padding: var(--space-sm) var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.foot { display: flex; justify-content: space-between; align-items: center; padding: var(--space-sm) var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); border-top: var(--rule-hair) solid var(--color-rule); }
+mark { background: var(--color-accent-soft); color: var(--color-on-soft); border-radius: 3px; padding: 0 1px; }
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container"><a class="mark" href="#hoje">Ink<span>firma</span></a><nav class="nav" aria-label="Principal"><a href="#hoje">Hoje</a><a href="#clientes" aria-current="page">Clientes</a><a href="#ficha">Ficha</a><a href="#balcao">QR e exportação</a></nav><div class="who"><span class="tag">Estúdio, teste até 08/01</span><strong>Estúdio Agulha Fina</strong></div></div></header>
+<main class="page container">
+
+<div class="page-head">
+  <div><h1>Clientes</h1><p class="sub">Toda pessoa que assinou uma ficha no estúdio. Guardadas por 3 anos.</p></div>
+  <a class="btn btn-quiet" href="#balcao">Exportar para a fiscalização</a>
+</div>
+<section class="panel" aria-label="Arquivo de clientes">
+  <div class="search">
+    <label class="visually-hidden" for="q">Buscar por nome ou telefone</label>
+    <input id="q" type="search" value="lar" placeholder="Nome ou telefone">
+    <div class="chips" role="group" aria-label="Filtros"><a class="chip" href="#p" aria-pressed="true">Últimos 12 meses</a><a class="chip" href="#m" aria-pressed="false">Só menores</a><a class="chip" href="#a" aria-pressed="false">Com alerta de saúde</a></div>
+  </div>
+  <p class="result">5 clientes com “lar” no nome</p>
+  <table><thead><tr><th>Nome</th><th>Celular</th><th>Idade</th><th>Última ficha</th><th>Fichas</th><th></th></tr></thead><tbody><tr><td><a href="#c0"><mark>Lar</mark>issa Moreira Prado</a></td><td class="mono">(41) 99812-4470</td><td>28 anos</td><td class="mono">11/12/2026</td><td class="mono">3</td><td></td></tr><tr><td><a href="#c1"><mark>Lar</mark>a Mendes Okamoto</a></td><td class="mono">(41) 98433-1029</td><td>31 anos</td><td class="mono">27/11/2026</td><td class="mono">2</td><td></td></tr><tr><td><a href="#c2"><mark>Lar</mark>issa Pietrobelli</a></td><td class="mono">(41) 99107-5582</td><td>17 anos</td><td class="mono">19/11/2026</td><td class="mono">1</td><td><span class="tag">Menor, com responsável</span></td></tr><tr><td><a href="#c3">C<mark>lar</mark>ice Antunes</a></td><td class="mono">(41) 99640-2218</td><td>44 anos</td><td class="mono">03/10/2026</td><td class="mono">5</td><td><span class="tag tag-alert">Alerta de saúde</span></td></tr><tr><td><a href="#c4"><mark>Lar</mark>issa Dal Pozzo</a></td><td class="mono">(41) 98872-6631</td><td>24 anos</td><td class="mono">14/08/2026</td><td class="mono">1</td><td></td></tr></tbody></table>
+  <div class="foot"><span>Mostrando 5 de 5</span><span>Busca também por telefone: digite os últimos 4 números</span></div>
+</section>
+<section class="states" aria-label="Outros estados">
+  <h2>Outros estados</h2>
+  <div class="states-grid">
+    <div><p class="state-name">Busca sem resultado</p><div class="state-box"><h3>Ninguém com “Larisa”</h3><p>Confira a grafia ou busque pelos últimos 4 números do celular.</p><a class="btn btn-quiet" href="#clientes">Limpar a busca</a></div></div>
+    <div><p class="state-name">Vazio (estúdio novo)</p><div class="state-box"><h3>O arquivo começa na primeira ficha</h3><p>Cada cliente que assinar pelo QR entra aqui, com todas as fichas dele.</p><a class="btn btn-primary" href="#ficha">Revisar a ficha antes de começar</a></div></div>
+    <div><p class="state-name">Carregando</p><div class="state-box" aria-busy="true"><div class="skeleton w60"></div><div class="skeleton w80"></div><div class="skeleton w60"></div><div class="skeleton w80"></div><div class="skeleton w40"></div></div></div>
+  </div>
+</section>
+
+</main>
+</body>
+</html>
