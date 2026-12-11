@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu faço no Canva e mando por e-mail, e para mim já basta. Emito poucas turmas por ano, então pagar assinatura mensal todo mês não compensa.",
+  "objection": "Emito poucas turmas por ano e não vale uma assinatura mensal. NR-01 e DC-3 também não são o meu caso numa escola de idiomas.",
+  "would_change_my_mind": "Pagar só quando emitir, por turma ou por certificado, sem mensalidade, e um modelo que eu possa usar para curso de idioma.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 19
+}

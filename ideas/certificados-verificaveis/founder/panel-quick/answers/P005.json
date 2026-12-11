@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso o certificado que vem na área de membros da Hotmart e funciona. Trocar por outra ferramenta, sem integração, e subir CSV na mão toda turma, é trabalho a mais por US$ 19 por mês.",
+  "objection": "Não sei se essa ferramenta vai existir daqui a um ano, e eu teria que montar a lista em CSV toda vez, já que não integra com a Hotmart.",
+  "would_change_my_mind": "Integração com Hotmart ou Kiwify, e um teste grátis com uma turma real para ver se o PDF e a página de verificação funcionam.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

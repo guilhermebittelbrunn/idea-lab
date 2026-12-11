@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso o plano grátis do Certifier e ele já tem página de validação. Só pago se estourar o limite, e o que você oferece a mais (modelo NR-01, e-mail de reciclagem) não me convence a trocar de ferramenta numa semana normal.",
+  "objection": "Se o grátis do Certifier já valida o certificado, pagar R$ 108 por mês por modelo da NR-01 e e-mail de reciclagem parece pouco para mudar o que já funciona. Também não sei se os campos da NR-01 estão certos nem se o auditor aceita.",
+  "would_change_my_mind": "Um teste grátis com uma turma minha, com o modelo da NR-01 aprovado por quem entende e o e-mail de reciclagem trazendo aluno de volta de verdade. Ou o Certifier me bloqueando por limite.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}

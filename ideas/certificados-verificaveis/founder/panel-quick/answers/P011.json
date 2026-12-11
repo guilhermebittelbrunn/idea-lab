@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu faço no Canva e mando por e-mail, e a plataforma que uso já emite certificado. Funciona, então não vou pagar US$ 19 por mês para trocar o que já resolve.",
+  "objection": "Já tenho um jeito que funciona de graça. Não sei se o aluno liga para a página de verificação, e não integra com a plataforma que eu uso, então ainda teria trabalho manual com CSV.",
+  "would_change_my_mind": "Ver um cliente grande exigindo a verificação por QR code, ou um plano grátis para testar com uma turma inteira.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}
