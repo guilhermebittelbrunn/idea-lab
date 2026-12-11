@@ -1,7 +1,7 @@
 {
   "version": 1,
   "product": {
-    "name": "",
+    "name": "Inkfirma",
     "tagline": "A ficha do cliente, assinada no celular e achada em segundos.",
     "problem": "O estúdio de tatuagem, piercing ou micropigmentação precisa guardar o termo de consentimento e a anamnese de cada cliente, que a vigilância sanitária cobra na ficha; o papel se perde, vem sem a assinatura do responsável do menor e não prova qual texto a pessoa leu.",
     "audience": "Dono de estúdio de tatuagem, piercing ou micropigmentação com 2 a 6 profissionais, num município em que a vigilância já pede o termo anexado à ficha, que decide e paga sozinho; o tatuador solo é público secundário. O cliente assina no celular sem pagar.",

@@ -2,16 +2,16 @@
 etapa: brand
 veredito: continue
 data: 2026-12-11
-resumo: Nome em aberto, com Inkfirma recomendado: "firma" é assinatura em espanhol e no "reconhecer firma" do português, e "ink" é a gíria da tatuagem nos três idiomas. Quatro nomes com .com livre; tema Dose, verde de farmácia.
+resumo: Aprovada com o nome Inkfirma: "firma" é assinatura em espanhol e no "reconhecer firma" do português, e "ink" é a gíria da tatuagem nos três idiomas. .com e .com.br livres; tema Dose, verde de farmácia.
 ---
 
-# Marca: nome em escolha (recomendado Inkfirma)
+# Marca: Inkfirma
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-11
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-11
 >
-> Nome em aberto, com Inkfirma recomendado: "firma" é assinatura em espanhol e no "reconhecer firma" do português, e "ink" é a gíria da tatuagem nos três idiomas. Quatro nomes com .com livre; tema Dose, verde de farmácia.
+> Aprovada com o nome Inkfirma: "firma" é assinatura em espanhol e no "reconhecer firma" do português, e "ink" é a gíria da tatuagem nos três idiomas. .com e .com.br livres; tema Dose, verde de farmácia.
 >
-> **Próximo passo:** escolher o nome no board. Com a resposta, a etapa grava o nome no `kickoff.json` e fecha a marca; as Telas usam o tema Dose e as cores abaixo.
+> **Próximo passo:** as Telas desenham o MVP com o nome Inkfirma, o tema Dose e as cores abaixo. Antes da Graduação, conferir à mão os registros oficiais de marca e os perfis do Instagram, TikTok e X.
 
 Idiomas-alvo, pelo `market.md`: português (Brasil, lançamento), espanhol (Espanha, expansão 1) e inglês (EUA e
 Austrália, expansão 2). Os concorrentes a evitar estão em [`founder/competitors.md`](founder/competitors.md):
@@ -48,7 +48,7 @@ conferência fica para antes da Graduação, nas classes 9 (software) e 42 (soft
 respondem igual para qualquer nome sem login, então não dá para saber por script, e a busca na web não achou perfil
 com nenhum dos quatro. Essa conferência é manual, no próprio app, antes da Graduação. Nada disso é parecer jurídico.
 
-**Recomendado: Inkfirma.** É o único dos quatro que diz o que o produto faz nos três idiomas sem descritor: em
+**Escolhido: Inkfirma**, na resposta do board em 2026-12-11, que seguiu a recomendação. É o único dos quatro que diz o que o produto faz nos três idiomas sem descritor: em
 espanhol "firma" é assinatura; em português o dono de estúdio conhece "firma" do cartório ("reconhecer firma"); em
 inglês "ink" mais "firm" soa como confirmar com tinta. "Ink" é a palavra que o próprio nicho usa nos três idiomas.
 O risco é o duplo sentido em português ("firma" também é empresa), que o descritor do site resolve, e a
@@ -60,8 +60,6 @@ estúdio brasileiro já fala, e em inglês precisa de descritor ("tattoo consent
 expansão em inglês, e o Inkfirma serve.
 
 ## Por idioma
-
-Taglines escritas para o nome recomendado; trocam pouco com outro nome.
 
 | Idioma | Como se diz | Tagline | Descritor |
 | --- | --- | --- | --- |
@@ -137,5 +135,4 @@ Hex convertidos dos tokens OKLCH do tema; contraste calculado pela fórmula do W
 
 ## Perguntas em aberto
 
-- Qual dos quatro nomes (pergunta no board).
 - Conferência nos registros oficiais de marca e nos perfis do Instagram, TikTok e X, à mão, antes da Graduação.
