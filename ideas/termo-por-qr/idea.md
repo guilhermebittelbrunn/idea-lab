@@ -4,180 +4,143 @@ title: Termo por QR
 status: proposed
 etapa: idea
 veredito: continue
-data: 2026-12-10
-resumo: Termo de responsabilidade assinado no celular por QR, com versão do texto congelada, fluxo de menor e busca no balcão, para negócios de atividade com risco. Assinatura mensal por local; 29/35 estimado, a triagem confere.
+data: 2026-12-11
+resumo: Ficha de consentimento assinada no celular por QR para estúdio de tatuagem, piercing e micropigmentação, onde a vigilância sanitária exige o termo na ficha do cliente. Assinatura mensal por estúdio; versão lapidada, a triagem confere.
 ---
 
 # Termo por QR
 
-> **Etapa:** Rascunhos (`/idea`) · **Veredito:** continue · 2026-12-10
+> **Versão lapidada** de 2026-12-11, vinda da `tatuagem-ficha-sanitaria` do [`refine.md`](refine.md). A versão
+> anterior (termo para qualquer negócio de atividade com risco) está no git e na triagem de 2026-12-10.
 >
-> Termo de responsabilidade assinado no celular por QR, com versão do texto congelada, fluxo de menor e busca no
-> balcão, para negócios de atividade com risco. Assinatura mensal por local; 29/35 estimado, a triagem confere.
+> **Etapa:** Rascunhos (`/idea`, versão lapidada) · **Veredito:** continue · 2026-12-11
 >
-> **Próximo passo:** o `/triage` testa o substituto grátis (Google Forms e o módulo de contrato dos sistemas de
-> academia) e o que um termo vale no Brasil diante do Código de Defesa do Consumidor.
+> Ficha de consentimento assinada no celular por QR para estúdio de tatuagem, piercing e micropigmentação, onde a vigilância sanitária exige o termo na ficha do cliente. Assinatura mensal por estúdio; versão lapidada, a triagem confere.
+>
+> **Próximo passo:** o `/triage` testa se o dono de estúdio, na maioria MEI, paga R$ 49 por mês e se a fiscalização aceita a ficha digital no lugar do papel.
 
-> Para o dono de negócio de atividade com risco (parque de trampolim, operador de passeio de aventura, escola de
-> surfe, escalada ou luta, box de crossfit, estúdio de tatuagem): o termo de responsabilidade é escrito uma vez,
-> cada participante assina no próprio celular por um QR no balcão, e o termo certo aparece em segundos quando
-> alguém se machuca.
+> Para o dono de estúdio de tatuagem, piercing ou micropigmentação: a ficha de consentimento e de saúde é
+> preenchida e assinada pelo cliente no próprio celular por um QR no balcão, o menor assina com o responsável, e
+> o arquivo de cada cliente fica guardado, pesquisável e pronto para a fiscalização.
 
 "Termo por QR" é nome de trabalho. O nome visível sai do `/brand`.
 
 ## Problema
 
-Todo negócio em que o cliente pode se machucar pede um termo antes da atividade: ciência dos riscos, declaração
-de saúde, autorização de uso de imagem e, para menor de idade, a assinatura do responsável. Hoje isso é papel ou
-formulário genérico.
+Quem tatua ou perfura precisa de um termo de consentimento do cliente antes de começar, e a vigilância sanitária
+local cobra isso na fiscalização. No Rio de Janeiro, a Lei 7.970/2018 manda arquivar a autorização por 3 anos no
+estúdio e manter um livro de registro das pessoas atendidas, com advertência e multa para quem descumpre
+([texto da lei](https://www.contabeis.com.br/legislacao/4851648/lei-rj-7970-2018/), consultado em 2026-12-11). No
+Mato Grosso, o Decreto 2.461/2010 manda anexar o termo à ficha de cada cliente
+([SES-MT](https://www.saude.mt.gov.br/storage/old/files/2461-[3338-120521-SES-MT].pdf)), e a Prefeitura de São
+Paulo lista o termo entre os documentos exigidos
+([orientação](https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/saude/vigilancia_em_saude/vigilancia_sanitaria/Tatuadores_perguntas-respostas.pdf)).
+Esses dois últimos vêm do resumo de uma busca; o PDF de cada um não foi lido por inteiro. A Anvisa afirma que não
+há lei nacional e que a regra é estadual ou municipal
+([Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/saloes-tatuagens-creches/tatuagem-e-piercing)).
 
-O papel falha de quatro jeitos. Fica ilegível ou incompleto, sem a assinatura do responsável do menor. Ocupa
-pastas que ninguém consulta. Não diz qual versão do texto a pessoa leu, se o termo mudou no meio do ano. E some
-quando mais importa: depois de um acidente, a seguradora ou o advogado pede a prova e alguém passa a tarde
-procurando uma folha.
+Hoje o termo é papel ou formulário genérico. O papel se perde, vem sem a assinatura do responsável do menor e
+não diz qual texto a pessoa leu. O estúdio também precisa guardar anamnese (alergia, doença de pele, gravidez,
+uso de anticoagulante) e, na Espanha, o lote e o registro da tinta usada, e junta tudo numa pasta que o fiscal
+pode pedir a qualquer hora.
 
-O formulário genérico (Google Forms, Jotform) resolve a coleta, mas não guarda o texto exato aceito por cada
-pessoa, não separa o menor do responsável, não avisa quando o termo anual vence e não tem uma busca rápida para o
-atendente confirmar, na hora do check-in, que aquela pessoa já assinou.
-
-A frequência depende do negócio. Num parque de trampolim ou num passeio de aventura, quase todo participante é
-novo e assina no dia; numa academia ou num box, a assinatura é anual, mas a conferência acontece em toda entrada.
-O custo aparece como fila no balcão, tempo do atendente e, no pior caso, um processo sem a prova de que o cliente
-foi informado do risco.
+A frequência é alta: um estúdio atende de 30 a 300 clientes por mês, quase todos novos, e cada um assina uma
+ficha por visita. Não há renovação anual.
 
 ## Público
 
-Quem paga é o dono ou o gerente do negócio, com 50 a 2.000 participantes por mês. Quem usa sem pagar é o
-participante, que assina pelo celular, e o atendente, que consulta no balcão.
-
-São dois grupos com o mesmo produto e ritmos diferentes:
-
-- **Entrada avulsa:** parque de trampolim, operador de passeio de aventura (rafting, tirolesa, rapel), escola de
-  surfe e de escalada com aula experimental, estúdio de tatuagem. Muitos participantes novos por mês, assinatura a
-  cada visita ou evento. É onde o Smartwaiver construiu o mercado nos EUA e onde o QR traz mais gente nova à
-  página do termo.
-- **Matrícula recorrente:** academia pequena, box de crossfit, escola de luta. Termo anual, renovação e busca na
-  entrada. Parte desse público já usa um sistema de gestão (EVO, Tecnofit, Next Fit) que pode ter contrato
-  digital; a triagem confere.
-
-O rascunho mantém os dois porque o produto é o mesmo. A recomendação é começar pela entrada avulsa, onde o volume
-de assinaturas e o loop são maiores e o sistema de academia não chega. O `/market` decide.
+Quem paga é o dono do estúdio de tatuagem, piercing ou micropigmentação, ou o tatuador que trabalha sozinho. O
+Brasil tem 22.568 estúdios de tatuagem e piercing nos dados da Receita reunidos pelo Sebrae
+([Agência Sebrae](https://agenciasebrae.com.br/dados/microempreendedores-individuais-representam-97-dos-estudios-de-tatuagem-e-piercing-abertos-em-2022/),
+consultado em 2026-12-11), e 97% dos abertos em 2022 eram MEI. Quem usa sem pagar é o cliente, que assina no
+celular, e o responsável do menor.
 
 ## Mercados-alvo
 
-Português, espanhol e inglês, nessa ordem.
+Português, espanhol e inglês, nessa ordem; o lançamento é no Brasil.
 
-- **Português (Brasil e Portugal):** as buscas por termo de responsabilidade em português devolvem modelos de
-  documento e formulários genéricos, sem produto do nicho
-  ([forms.app](https://forms.app/pt/modelos/formularios-de-liberacao),
-  [Rocket Lawyer](https://www.rocketlawyer.com/br/pt/familia-e-pessoal/declaracoes/guia-legal/termo-de-responsabilidade),
-  consultados em 2026-12-10). No Brasil, a validade da assinatura eletrônica entre particulares vem da MP
-  2.200-2/2001 (art. 10, § 2º), que aceita qualquer meio de comprovar autoria que as partes admitam
-  ([Planalto](https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm)). A Lei 14.063/2020 trata da
-  assinatura em interações com o poder público
-  ([Planalto](https://planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm)). Em Portugal vale o
-  regulamento europeu eIDAS e a GDPR para os dados.
-- **Espanhol (México, Espanha, Colômbia, Argentina, Chile):** há ferramentas em inglês com página traduzida
-  (aWaiver e Waiver Electronic no [Capterra Argentina](https://www.capterra.com.ar/software/205159/awaiver) e no
-  [Capterra México](https://www.capterra.mx/reviews/168335/waiverelectronic)) e sistemas de academia com contrato
-  digital ([Virtuagym](https://business.virtuagym.com/es/gestion-de-contratos-digitales/)), consultados em
-  2026-12-10. Nenhum produto do nicho nasceu em espanhol, pelo que se achou até aqui. Cada país tem a própria lei
-  de proteção ao consumidor; a triagem confere o que o termo vale no México e na Espanha.
-- **Inglês (EUA, Reino Unido, Canadá, Austrália):** mercado cheio. Smartwaiver cobra a partir de US$ 18 por mês,
-  com cobrança por termo assinado ([Software Advice](https://www.softwareadvice.com/cms/smartwaiver-profile/),
-  [Capterra](https://www.capterra.com/p/168238/Smartwaiver/)); WaiverSign, WaiverForever e outros atendem bem.
-  As reclamações no [G2](https://www.g2.com/products/smartwaiver) citam o quiosque que não roda em Android e o
-  status que demora a atualizar no check-in (consultas em 2026-12-10). O inglês entra como expansão, com esse
-  ponto fraco como argumento, não como mercado de lançamento.
+- **Português (Brasil):** a obrigação acima, por estado e por município, e nenhum produto do nicho achado em
+  português com preço publicado. A busca "termo de consentimento tatuagem" devolve modelos de forms.app, Jotform e
+  Docusign, páginas grandes e sem produto do estúdio. Há CRMs de estúdio em português, como o Tattoogenda e o
+  DUBHCORE (em pré-lançamento), sem preço nem termo confirmados nas fontes lidas.
+- **Espanhol (Espanha):** a regra é por comunidade autônoma. Aragão exige o consentimento informado com registro
+  escrito no estabelecimento e o do representante legal para menor
+  ([Aragón](https://www.aragon.es/documents/20127/674325/Orden%2012012005%20requisitos%20minimos.pdf/081cb4de-ed8e-f365-0efe-3aa78398a755)),
+  e Madrid publica o modelo oficial, que pede o registro da tinta
+  ([Comunidad de Madrid](https://www.comunidad.madrid/sites/default/files/doc/sanidad/samb/consentimiento_informado_tatuajes_2024.pdf)).
+  Há produto pago: Clic2Sign a partir de €29 e Tattoo Studio System a partir de €20
+  ([Capterra](https://www.capterra.com/p/10042434/Clic2Sign/)). Entra como expansão.
+- **Inglês (EUA, Reino Unido, Austrália):** mercado cheio de software de estúdio com termo digital incluído:
+  InkDesk a partir de US$ 35 por mês, Tattoo Studio Pro a partir de US$ 29, TatTool a partir de US$ 49
+  ([Capterra](https://www.capterra.com/p/10039007/InkDesk/), [Vagaro](https://www.vagaro.com/learn/best-tattoo-studio-software),
+  [GetApp](https://www.getapp.com/all-software/a/tattool/), consultados em 2026-12-11). Entra como expansão e
+  serve de referência de preço.
 
-A cobrança é pela Stripe nos três idiomas. Não há diferencial que dependa de um meio de pagamento local.
+A cobrança é pela Stripe nos três idiomas.
 
 ## Solução
 
 O menor produto que resolve:
 
-- editor do termo por local, com os campos padrão (dados do participante, declaração de saúde, ciência dos
-  riscos, uso de imagem) e versão: editar o texto cria uma versão nova, e as assinaturas antigas continuam presas
-  à versão que aceitaram;
-- página pública de assinatura, aberta pelo QR impresso ou num tablet no balcão, sem app para instalar e sem
-  conta para o participante;
-- fluxo do menor: o responsável assina por um ou mais filhos num só envio;
-- registro de cada assinatura com data, hora, IP, aparelho e o texto da versão, e um PDF por participante;
-- validade por termo (anual, por evento ou por pacote), com aviso ao participante quando vence e status na busca;
-- busca no balcão por nome ou telefone, com "válido", "vencido" ou "não assinou".
+- editor da ficha por estúdio, com consentimento, anamnese e declaração de saúde, e versão: editar o texto cria
+  uma versão nova, e cada assinatura fica presa à que o cliente aceitou;
+- página pública de assinatura, aberta pelo QR impresso ou num tablet no balcão, sem app e sem conta para o
+  cliente, com campo opcional para a saúde quando o texto permite;
+- fluxo do menor: o responsável assina junto, com os dados dele;
+- registro de cada assinatura com data, hora, IP, aparelho e o texto da versão, e um PDF por cliente, com campos
+  de tinta e lote para o tatuador preencher;
+- arquivo por cliente, com busca por nome ou telefone e exportação para a fiscalização, e prazo de guarda
+  configurável (3 anos como padrão).
 
-Fica de fora do MVP: integração com sistemas de academia e de reserva, check-in por catraca, assinatura com
-certificado ICP-Brasil, pagamento da atividade, app nativo de quiosque e modelos jurídicos prontos por atividade
-(o produto traz um texto inicial de exemplo, e o dono é quem responde pelo conteúdo).
+Fica de fora do MVP: aviso de vencimento (a ficha é por visita), integração com agenda e CRM de estúdio, livro
+de registro autenticado pela vigilância (ver riscos), assinatura com certificado ICP-Brasil, nota fiscal e
+modelos jurídicos por estado (o produto traz um texto inicial de exemplo, e o dono responde pelo conteúdo).
 
 ## Por que agora
 
-O celular com câmera que lê QR virou o jeito comum de entrar em qualquer coisa: cardápio, ingresso, check-in.
-Pedir ao cliente que assine no próprio aparelho já não estranha ninguém, e o balcão não precisa de tablet.
-
-O mercado em inglês está pronto há anos, com Smartwaiver e concorrentes cobrando por mês e por assinatura, mas
-nenhum deles fala português nem trata o termo como o negócio daqui escreve. Em português, quem procura um termo
-de responsabilidade acha modelo para baixar, não ferramenta (consultas em 2026-12-10, links em Mercados-alvo). A
-tecnologia já existe; falta o produto no idioma e no nicho.
+O cliente de estúdio já preenche ficha no celular em muitos lugares, e o cliente chega por Instagram e WhatsApp.
+O QR no balcão tira a prancheta. Em português não há produto do estúdio com a ficha e o arquivo para a fiscalização
+em preço aberto; quem procura acha modelo para baixar.
 
 ## Diferencial
 
-Contra o papel: o termo aparece em segundos, legível, com a versão do texto e a assinatura do responsável do
-menor.
+Contra o papel: legível, com a versão do texto e o responsável do menor, e o arquivo de 3 anos pesquisável em
+vez de uma pasta.
 
-Contra o Google Forms e o Jotform, que são grátis ou baratos, o produto faz quatro coisas que o formulário não
-faz sem montagem manual:
+Contra o Google Forms e o Jotform (o Jotform grátis trava em 10 documentos assinados por mês,
+[Jotform](https://www.jotform.com/answers/40282401-signature-limit-on-starter-plan)): prova de qual texto foi
+aceito, busca por cliente com a ficha e o PDF, e a exportação para o fiscal.
 
-- prova de qual texto foi aceito, porque a versão fica congelada em cada assinatura e vai para o PDF;
-- busca no balcão com o status de validade, em vez de abrir uma planilha de respostas;
-- validade com aviso de renovação, que o formulário não tem;
-- um envio do responsável cobrindo vários filhos, com os dados de cada um separados.
+Contra os softwares de estúdio em inglês: idioma, preço em reais e a ficha como produto principal, sem pagar por
+agenda e CRM que o dono já resolve com WhatsApp.
 
-Contra o Smartwaiver e parecidos: idioma, preço na moeda local e um quiosque que é só uma página web, e por isso
-roda em qualquer tablet, inclusive Android, que é a reclamação do G2.
-
-O que ainda não está provado, e é a pergunta central da triagem: se o dono de negócio paga por essas quatro
-coisas quando o formulário grátis já coleta o "aceito".
+O que não está provado: que o fiscal aceita a ficha digital no lugar do papel e que o dono de estúdio paga R$ 49
+por isso.
 
 ## Primeiros clientes
 
-- **Loop do produto:** todo participante abre a página do termo, que leva "termo feito com Termo por QR". Num
-  parque de trampolim são centenas de pessoas por mês, e entre elas há pais que gerenciam escolinhas, instrutores
-  e donos de outros negócios do nicho.
-- **Comunidades e diretórios:** grupos de donos de box de crossfit, a ABETA (Associação Brasileira das Empresas de
-  Turismo de Aventura) e os operadores certificados que ela lista, federações e associações de surfe e de
-  escalada, grupos de estúdios de tatuagem.
-- **Busca de cauda longa:** "termo de responsabilidade academia modelo", "termo de responsabilidade passeio menor
-  de idade", "termo de responsabilidade tatuagem". A primeira página hoje é de modelos para baixar; uma página por
-  atividade, com o modelo grátis e o botão para assinar online, disputa esses termos.
+- **Associações e eventos:** Tattoo do Bem e Associação dos Tatuadores e Perfuradores do Brasil, sem número de
+  membros achado; convenções de tatuagem (uma delas reuniu mais de 10 mil pessoas
+  ([Vermelho](https://vermelho.org.br/?p=261472))).
+- **Vigilância sanitária:** quem abre ou renova o alvará recebe a lista de documentos; um modelo gratuito com o
+  selo do produto na página do estúdio dá visibilidade.
+- **Busca de cauda longa:** "termo de consentimento tatuagem", "ficha de anamnese tatuagem", "termo de
+  responsabilidade piercing menor de idade"; a primeira página são modelos, sem produto.
+- **Loop do produto:** o cliente abre a página da ficha, que leva "feito com Termo por QR"; o alcance chega a
+  clientes, e só uma parte deles é tatuador.
 
 ## Monetização hipotética
 
-O dono paga uma assinatura mensal por local, com franquia de assinaturas por mês e um plano maior por volume.
-
-- Brasil: cerca de R$ 59 por mês (cerca de US$ 11, câmbio aproximado; o `/monetize` confere a cotação e a fonte).
-- Mercados em espanhol e inglês: cerca de US$ 19 por mês, perto do piso do Smartwaiver.
-
-No primeiro ano, de US$ 130 a US$ 230 por cliente (R$ 700 a R$ 1.250), sem contar plano maior. Na conta da
-política, é Potencial de receita entre 4 e 5. O `/monetize` valida o preço e o corte da franquia.
+Assinatura mensal por estúdio: cerca de R$ 49 por mês (R$ 588 no ano, cerca de US$ 109, câmbio aproximado). Um
+plano por número de tatuadores fica para o `/monetize` testar. Nos mercados em espanhol e inglês, de US$ 19 a
+US$ 29 por mês, perto do piso dos concorrentes. Na conta da política, Potencial de receita 4.
 
 ## Avisos das lições
 
-- **`substituto-gratis`** (caiu em todas as 8 ideias do portfólio; em especial `vencimentos-sst-consultor`, onde
-  a planilha grátis bastava, e `assinaturas-em-dia`). Aqui os substitutos são o Google Forms e o módulo de
-  contrato dos sistemas de academia. A ideia precisa mostrar, com fonte de fora do painel, que donos reais
-  reclamam do formulário genérico ou pagam por algo parecido, e que o sistema de academia não cobre a entrada
-  avulsa. Por isso a recomendação de começar pela entrada avulsa.
-- **`ticket-baixo`** (5 ideias). Evitado no desenho: assinatura mensal do negócio, não compra avulsa. O risco é o
-  plano brasileiro ficar perto dos R$ 19,90 de `aulas-em-pacote`; abaixo de R$ 40 por mês a conta volta a ficar
-  apertada.
-- **`copia-facil`** (6 ideias). O Jotform e os sistemas de academia podem lançar um modelo parecido. O que prende o
-  cliente é o arquivo de termos assinados que se acumula no produto, e isso só vale depois de alguns meses de uso.
-- **`sem-canal`** (3 ideias, entre elas `caderneta-fiado-pix`, onde o extrato por link era só desenho). O QR no
-  balcão também é desenho até alguém medir. A triagem precisa de um canal nomeado e alcançável além do loop: a
-  lista de operadores da ABETA ou um grupo de donos de box com número de membros.
-- **`area-regulada`** (nenhuma ideia ainda, mas esta toca duas áreas). Dados de menores (LGPD, art. 14, e GDPR) e
-  o valor jurídico do termo: em relação de consumo, a cláusula que exonera o fornecedor da responsabilidade é nula
-  (CDC, arts. 25 e 51, I). O termo prova que o cliente foi informado do risco e declarou a própria saúde; não
-  isenta o negócio de culpa. O produto não pode prometer "proteção contra processo". A triagem escreve a seção
-  "Área regulada" com o que a página de venda pode e não pode dizer.
+- **`substituto-gratis`**: o Google Forms e o papel já coletam o aceite. A versão se apoia na exigência da
+  vigilância e no arquivo por cliente. Falta fonte de fora do painel de dono pagando por isso.
+- **`area-regulada`**: toca dados de saúde (sensíveis na LGPD, art. 5º, II) e de menores (art. 14). O produto
+  não pode prometer proteção contra processo nem que a ficha digital substitui o livro exigido pela vigilância.
+- **`ticket-baixo`**: R$ 49 por mês passa do R$ 40 que a lição aponta como piso, mas o estúdio é MEI.
+- **`copia-facil`**: os CRMs de estúdio podem incluir a ficha. O que prende é o arquivo que se acumula.
+- **`sem-canal`**: as associações não têm número de membros; a triagem precisa nomear um canal com tamanho.
