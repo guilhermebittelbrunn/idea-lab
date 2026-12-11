@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu registro a marca, cobro a taxa e só olho de novo se o cliente reclama. Se eu quisesse vigiar, já tem ferramenta que eu uso ou o grátis do INPI, então pagar mais uma mensalidade não faz sentido pra mim.",
+  "objection": "Já tem quem faça o mesmo e eu nem vigio hoje. Pagar R$ 59 por mês por algo que meu cliente não me pediu e que eu não consigo cobrar dele não fecha a conta.",
+  "would_change_my_mind": "Se o cliente pagasse pela vigilância e eu ficasse com uma parte, ou se fosse grátis para a minha carteira pequena.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}

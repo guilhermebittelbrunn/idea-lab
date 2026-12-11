@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tenho poucos clientes com marca, não compensa pagar mensalidade. Eu usaria o teste grátis com 10 marcas e, se o limite não apertar, ficaria só nele.",
+  "objection": "Pagar R$ 59 por mês por algo que eu hoje resolvo olhando a Revista do INPI na planilha, para meia dúzia de marcas de clientes.",
+  "would_change_my_mind": "Um plano grátis fixo para até 10 ou 20 marcas, sem prazo, ou um preço bem menor que eu consiga repassar ao cliente.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}
