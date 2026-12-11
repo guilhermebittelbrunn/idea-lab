@@ -1,0 +1,23 @@
+{
+  "business": "Recepção por QR — Brasil (lançamento 2), assinatura de R$ 149 por sede e mês, em dólar a R$ 5,71",
+  "unit": "sede-mês",
+  "price": 26.09,
+  "variable": [
+    {"label": "Stripe, cartão nacional (3,99% + R$ 0,39)", "cost": 1.11},
+    {"label": "Stripe Billing (0,7% do valor cobrado)", "cost": 0.18},
+    {"label": "Resend, ~440 e-mails por sede e mês a US$ 0,90 por mil", "cost": 0.40},
+    {"label": "Firebase Blaze, leituras, gravações e assinaturas guardadas (estimativa)", "cost": 0.10}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro", "cost": 20},
+    {"label": "Resend Pro (50 mil e-mails)", "cost": 20},
+    {"label": "Domínio .com (US$ 12 por ano)", "cost": 1}
+  ],
+  "startup": [
+    {"label": "Revisão do modelo de DPA e dos termos em espanhol e português por advogado (estimativa)", "cost": 400},
+    {"label": "Domínio, primeiro ano", "cost": 12}
+  ],
+  "days_per_month": 1,
+  "plan_per_day": 25,
+  "ramp_per_day": [1, 1, 2, 3, 4, 6, 7, 9, 10, 12, 13, 15]
+}
