@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu mesmo faço no Suno com o ChatGPT de graça, então não vejo por que pagar R$ 39,90 por algo que consigo montar sozinho. Presente pessoal também me dá medo de ficar genérico.",
+  "objection": "Se eu faço de graça, o que estou pagando? Não sei se a qualidade chega perto do que eu faria, e a letra de IA geralmente soa genérica.",
+  "would_change_my_mind": "Ver uma música real feita com uma história parecida com a minha, com letra que soe pessoal e não de robô, e poder ouvir a prévia de graça antes de pagar.",
+  "price_too_cheap": 5,
+  "price_cheap": 9.9,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

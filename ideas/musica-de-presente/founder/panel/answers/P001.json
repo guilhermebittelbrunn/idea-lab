@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Gosto da ideia de uma música feita com a história da pessoa, mas a minha primeira reação é desconfiança: não sei se o site é confiável nem se vou receber a tempo. Só compro se a prévia de 30 segundos me convencer e o prazo de entrega estiver claro.",
+  "objection": "Não sei se o site é confiável nem se a música chega antes da data. Não tenho como testar antes de pagar a música completa.",
+  "would_change_my_mind": "Ouvir exemplos de canções reais feitas para outras pessoas e ter prazo de entrega garantido por escrito com data.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 39.9,
+  "price_expensive": 59.9,
+  "price_too_expensive": 80
+}

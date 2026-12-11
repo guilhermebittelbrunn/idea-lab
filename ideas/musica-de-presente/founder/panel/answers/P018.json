@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já testei o Suno e o ChatGPT e sei fazer uma música sozinha, de graça ou quase. Pagar R$ 39,90 por algo que eu mesma consigo fazer me parece dinheiro mal gasto.",
+  "objection": "Uma música feita por IA pode soar genérica e errar nome, apelido ou a história que eu contei. Se errar, o presente perde o sentido.",
+  "would_change_my_mind": "Ouvir a prévia de 30 segundos e perceber que a música soa claramente melhor e mais pessoal do que eu conseguiria fazer no Suno, com os nomes certos.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 15,
+  "price_expensive": 29.9,
+  "price_too_expensive": 35
+}

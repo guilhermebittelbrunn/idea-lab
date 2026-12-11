@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Até gosto da ideia de uma música com a história da minha mãe, mas eu não conheço esse site e não sei se a música vai ficar boa nem se chega a tempo do Dia das Mães. Pagar R$ 39,90 num lugar que nunca ouvi falar é um risco que eu não quero correr de madrugada no celular.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo.",
+  "would_change_my_mind": "Ouvir uma música de outra pessoa completa, com prazo garantido e alguma avaliação de quem já comprou.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

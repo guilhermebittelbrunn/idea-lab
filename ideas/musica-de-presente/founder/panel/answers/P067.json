@@ -1,0 +1,13 @@
+{
+  "id": "P067",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Achei a ideia bonita, mas não conheço o site e não sei se a música chega a tempo da data. Já mando áudio e vídeo pelo WhatsApp e isso me resolve sem arriscar R$ 40.",
+  "objection": "Não sei se é confiável nem se vou receber a tempo. Pago antes de saber se o site funciona direito.",
+  "would_change_my_mind": "Ver uma música de verdade de outra pessoa, com entrega garantida e reembolso fácil se atrasar.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

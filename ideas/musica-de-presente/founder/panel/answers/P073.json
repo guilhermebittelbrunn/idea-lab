@@ -1,0 +1,13 @@
+{
+  "id": "P073",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Site novo me deixa desconfiada, mas a prévia de 30 segundos e a garantia de refazer ou reembolsar tiram boa parte do risco. Pago uma vez para testar, se a letra e a voz forem boas eu fecho o pacote completo para o meu pai.",
+  "objection": "Eu consigo fazer uma música de graça no Suno com o ChatGPT. Por que pagar um site que nunca ouvi falar, sem avaliação nenhuma?",
+  "would_change_my_mind": "Ver avaliações reais de outras pessoas que receberam a música e gostaram, de preferência com foto ou áudio.",
+  "price_too_cheap": 2.99,
+  "price_cheap": 9.99,
+  "price_expensive": 24.99,
+  "price_too_expensive": 39.99
+}

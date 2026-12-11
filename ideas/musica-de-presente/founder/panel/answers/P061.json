@@ -1,0 +1,13 @@
+{
+  "id": "P061",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Acho a ideia bonita, mas nunca ouvi falar desse site e não sei se é confiável. Só compro presente grande quando a data já está marcada e eu tenho certeza de que vai chegar a tempo.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo para o Dia dos Namorados.",
+  "would_change_my_mind": "Ver uma música completa de outra pessoa, com a história real, e ter um prazo de entrega garantido por escrito.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 90
+}

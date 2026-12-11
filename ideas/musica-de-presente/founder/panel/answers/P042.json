@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu compararia com o que consigo fazer de graça no Suno com o ChatGPT. Pagar 19,99 por uma música que eu mesmo poderia gerar não faz sentido para mim, e não tenho o hábito de pagar por presente digital.",
+  "objection": "Por que pagar se dá para fazer sozinho em alguns minutos, sem precisar confiar num serviço novo com meus dados e as histórias do casal?",
+  "would_change_my_mind": "Uma música que claramente saísse melhor do que o que eu faria sozinho, com a letra cheia de detalhes nossos, e um preço abaixo de 10 dólares.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 20,
+  "price_too_expensive": 30
+}

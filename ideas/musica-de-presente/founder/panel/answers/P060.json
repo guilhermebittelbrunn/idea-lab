@@ -1,0 +1,13 @@
+{
+  "id": "P060",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Minha mãe e meu pai ouvem meus áudios e vídeos de aniversário há anos. Uma música feita por IA com a minha história parece presente sem esforço, e eu não quero que eles achem que foi só clique.",
+  "objection": "Vai parecer que eu terceirizei a emoção. Num site novo, com preço de música completa de R$ 39,90, não tenho como saber se a letra vai ficar boa de verdade.",
+  "would_change_my_mind": "Ouvir uma música completa de exemplo, com nomes e uma história real, que me faça sentir que é coisa que eu mandaria com orgulho, e ver avaliações de gente de verdade.",
+  "price_too_cheap": 5,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

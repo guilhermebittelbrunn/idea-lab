@@ -1,0 +1,13 @@
+{
+  "id": "P092",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já sei que dá para fazer uma música no Suno com o ChatGPT de graça. Pagar R$ 39,90 por algo que eu consigo montar sozinha, num fim de semana, não faz sentido para o meu orçamento.",
+  "objection": "Se eu mesma consigo fazer, por que pagar? E ainda tenho dúvida se uma música feita por serviço sai com a emoção que eu quero, ou se fica genérica.",
+  "would_change_my_mind": "Ver uma música de exemplo com histórias reais de outras pessoas que ficou boa de verdade, e ter certeza de que eu não passaria a semana brigando com a ferramenta.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

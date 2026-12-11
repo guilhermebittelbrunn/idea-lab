@@ -1,0 +1,13 @@
+{
+  "id": "P055",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The song idea is nice, and I do leave gifts to the last minute. But I'd have to type in our names, how we met and inside jokes on a site I've never heard of, and maybe upload photos. I don't want my personal stories sitting on some new site.",
+  "objection": "Who runs this, what happens to my photos and our story after I upload them, and will my card be charged twice?",
+  "would_change_my_mind": "A known company name, a clear privacy policy on the page, and a way to delete my data. Hearing the preview first would help, but I'd still want those.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

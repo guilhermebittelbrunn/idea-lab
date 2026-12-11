@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A ideia é fofa, mas R$ 39,90 por uma música que a pessoa ouve duas vezes e esquece me parece caro para um presente. Eu gastaria esse valor em algo que ela usa todo dia, a não ser que a prévia me fizesse sentir que a música é mesmo dela.",
+  "objection": "Medo de a música sair genérica, com o nome da pessoa colado no meio de uma letra que serve para qualquer um. Sem ouvir a prévia não tenho como saber se vale o preço.",
+  "would_change_my_mind": "Uma prévia de 30 segundos já com o nome, um apelido e uma piada interna do casal, e que me fizesse sentir que foi feita para mim.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 19.9,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

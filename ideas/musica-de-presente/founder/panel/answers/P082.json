@@ -1,0 +1,13 @@
+{
+  "id": "P082",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "other",
+  "reason": "I hate giving the same gift every year, and a song with our inside jokes would stand out. I would pay for one occasion, not as a regular habit.",
+  "objection": "An AI song could feel like the lazy version of a personal gift. If my sister figures out it was generated, the effort looks fake.",
+  "would_change_my_mind": "A preview that sounds like a real song and gets our story right, so I can trust the result before paying $19.99.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

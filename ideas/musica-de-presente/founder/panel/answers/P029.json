@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already make songs with Suno for free, so paying $19.99 for something I could make myself in an afternoon doesn't make sense to me. The personal part is what I'd want to pay for, and this doesn't convince me it's better than what I'd write and produce myself.",
+  "objection": "If I'm paying for a song about my dad, I want it to sound like something I couldn't have made, and I doubt a generated song in English gets there.",
+  "would_change_my_mind": "Hearing a full sample that sounds clearly better than what I get from Suno on my own, with names and inside jokes that actually land.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}

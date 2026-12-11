@@ -1,0 +1,13 @@
+{
+  "id": "P086",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Minha mãe guarda tudo que é meu, então se a prévia tiver a história dela com a cara certa, pago na hora pela música completa. Não compararia preço, só ouviria e decidiria.",
+  "objection": "Uma música feita por máquina com a história da minha mãe pode parecer presente sem esforço. Se ela perceber que eu só preenchi um formulário, o gesto perde o sentido.",
+  "would_change_my_mind": "Ouvir a prévia e perceber que a letra soa como a nossa família de verdade, com as piadas internas, e não como uma música genérica de parabéns.",
+  "price_too_cheap": 15,
+  "price_cheap": 29.9,
+  "price_expensive": 59.9,
+  "price_too_expensive": 89.9
+}

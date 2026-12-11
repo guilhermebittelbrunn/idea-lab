@@ -1,0 +1,13 @@
+{
+  "id": "P053",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Pagar US$ 20 a 30 por uma música que eu vou ouvir poucas vezes me parece caro. Já mando áudio e vídeo de felicitações pelo WhatsApp, que saem de graça e chegam na hora.",
+  "objection": "Sinceramente, não sei se a música fica boa de verdade com a minha história. E se eu gastar esse dinheiro e ela parecer genérica, perdi o dinheiro e o presente.",
+  "would_change_my_mind": "Ouvir a música completa de graça ou por um valor bem baixo, e ver que ela ficou emocionante de verdade, antes de decidir pagar.",
+  "price_too_cheap": 3,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 20
+}

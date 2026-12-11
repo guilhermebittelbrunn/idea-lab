@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I like the idea of a song for my partner, but $19.99 to $24.99 for something I'd hear a couple of times feels like too much for a gift. I'd rather spend that on a nice dinner or a real experience.",
+  "objection": "A custom song is a one-time thing I'd listen to a few times and then forget. At $20 to $25 I'm paying a lot for that, and I'm not sure the English lyrics would feel personal enough to justify it.",
+  "would_change_my_mind": "A cheaper price, around $10 for the full song, or a preview that clearly shows the lyrics are personal and well written.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 25
+}

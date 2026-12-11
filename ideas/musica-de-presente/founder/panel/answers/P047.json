@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Eu deixo pra véspera, então a ideia de uma música pronta me atrai. Mas dar uma canção feita por IA com a minha história parece presente sem esforço, e quem recebe percebe isso na hora.",
+  "objection": "Vai parecer que eu não me dediquei; uma música que não fui eu que fiz não vai soar como carta de amor de verdade.",
+  "would_change_my_mind": "Uma prévia de 30 segundos que soe como a nossa história, com os detalhes certos, e que eu consiga ouvir antes de pagar.",
+  "price_too_cheap": 9,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

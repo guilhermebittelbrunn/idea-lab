@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço esse site e tenho medo de mandar fotos e histórias pessoais para uma empresa nova. Antes de pagar, eu abriria três abas para comparar e ainda não vejo nada que me faça confiar.",
+  "objection": "Não sei para onde vão as fotos e as histórias da minha família, nem se alguém vai ver ou usar isso.",
+  "would_change_my_mind": "Ver avaliações de pessoas reais e saber claramente onde os dados ficam guardados e quem tem acesso.",
+  "price_too_cheap": 5,
+  "price_cheap": 19.9,
+  "price_expensive": 49.9,
+  "price_too_expensive": 70
+}

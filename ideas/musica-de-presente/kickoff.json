@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "product": {
+    "name": "",
+    "tagline": "",
+    "problem": "Dar um presente pessoal e emocionante a quem se ama custa caro (compositor humano: US$ 179 a US$ 300) ou dá trabalho (gerador de IA grátis exige prompt, letra e erra nomes), e quase ninguém entrega o resultado como um presente pronto para abrir.",
+    "audience": "Nicho: filho ou filha adulta de 28 a 45 anos que quer dar à mãe ou ao pai um presente que emocione. Persona: Camila, 34, analista de marketing em São Paulo, que procura um presente diferente uma semana antes da data e decide sozinha a compra.",
+    "valueProposition": "",
+    "mode": "subscription",
+    "pricing": "",
+    "successMetric": "",
+    "outOfScope": "",
+    "competitors": "Songfinch\nCustomSong\nFlowSong\nGiftSong\nmusicmake.ai\nSongifted\nInnovario\nSuno grátis com ChatGPT",
+    "defaultLocale": "pt-br"
+  },
+  "features": {
+    "onboarding": true,
+    "payments": false,
+    "organizations": false,
+    "notifications": true,
+    "uploads": false,
+    "magicLink": false,
+    "emails": true,
+    "analytics": false
+  },
+  "roles": [
+    {
+      "name": "Usuário",
+      "description": "Usa o produto no painel comum."
+    },
+    {
+      "name": "Admin",
+      "description": "Gerencia usuários e acompanha a operação."
+    }
+  ],
+  "rules": "",
+  "entities": [],
+  "flows": [],
+  "screens": [],
+  "brand": {
+    "primaryColor": "#18181b",
+    "accentColor": "#f4f4f5",
+    "radius": "md",
+    "font": "Geist",
+    "style": "minimal",
+    "tone": "",
+    "references": "",
+    "logoUrl": ""
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P068",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Eu esqueço presente até poucos dias antes, então pagar e ter a música pronta em minutos, com a página para agendar no dia, resolve meu problema. Eu compraria uma vez para o meu pai ou minha mãe se o preview me convencesse.",
+  "objection": "Vinte e poucos dólares por uma música que a pessoa vai ouvir umas poucas vezes ainda parece caro, e não sei se a letra vai soar bem de verdade.",
+  "would_change_my_mind": "Ouvir um preview que soe natural e com os nomes e as piadas certas; sem isso eu fico só no lyrics de 4,99 ou desisto.",
+  "price_too_cheap": 4.99,
+  "price_cheap": 12,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}

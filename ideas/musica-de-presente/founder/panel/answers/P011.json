@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I'd want to hear the preview first, but I don't know this site, and I'd need to be sure the song arrives before the date. I'd rather send a voice note from my phone, which is free and I know it works.",
+  "objection": "I don't know if the site is trustworthy and whether the song will arrive in time for the date. I'd also open three other tabs and compare with cheaper options.",
+  "would_change_my_mind": "Reviews from real couples who got the song on time, plus a clear delivery date before I pay.",
+  "price_too_cheap": 2.99,
+  "price_cheap": 9.99,
+  "price_expensive": 24.99,
+  "price_too_expensive": 35
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P084",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Gosto da ideia de uma música com a história da pessoa, e pra data grande, aniversário ou casamento, eu pagaria por algo que ela vai lembrar. Só compro se o preview me convencer de que a letra tem os detalhes certos.",
+  "objection": "Uma música feita por IA pode parecer genérica e sem esforço. Se a pessoa perceber que eu só preenchi um formulário, o presente perde o sentido.",
+  "would_change_my_mind": "Um preview ruim, com letra genérica ou sem os nomes e detalhes que eu coloquei.",
+  "price_too_cheap": 9.99,
+  "price_cheap": 14.99,
+  "price_expensive": 24.99,
+  "price_too_expensive": 39.99
+}

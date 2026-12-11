@@ -1,0 +1,338 @@
+{
+ "business": "Música de Presente: canção personalizada com página do presente, em pt, es e en",
+ "seed": 4242,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 26,
+ "passes": 74,
+ "buy_rate": 0.26,
+ "by_segment": [
+  [
+   "EUA amigo ou colega, aniversário e casamento (22-40)",
+   12,
+   0.5
+  ],
+  [
+   "BR filho adulto presenteando pai ou mãe (28-45)",
+   15,
+   0.4666666666666667
+  ],
+  [
+   "EUA renda alta (30-45)",
+   5,
+   0.4
+  ],
+  [
+   "EUA filho adulto presenteando pai ou mãe (28-45)",
+   15,
+   0.26666666666666666
+  ],
+  [
+   "BR renda alta (30-45)",
+   5,
+   0.2
+  ],
+  [
+   "BR casal jovem (20-30)",
+   18,
+   0.16666666666666666
+  ],
+  [
+   "BR amigo ou colega, aniversário e casamento (22-40)",
+   12,
+   0.16666666666666666
+  ],
+  [
+   "EUA casal jovem (20-30)",
+   18,
+   0.05555555555555555
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Compra por emoção",
+   10,
+   0.7
+  ],
+  [
+   "Procura presente diferente",
+   20,
+   0.45
+  ],
+  [
+   "Deixa para a véspera da data",
+   20,
+   0.4
+  ],
+  [
+   "Presenteia só em datas grandes",
+   10,
+   0.1
+  ],
+  [
+   "Desconfia de site novo",
+   10,
+   0.1
+  ],
+  [
+   "Compara preço",
+   15,
+   0.0
+  ],
+  [
+   "Usa IA grátis por conta própria",
+   15,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$49,000 and up",
+   34,
+   0.3235294117647059
+  ],
+  [
+   "under $15,000",
+   33,
+   0.24242424242424243
+  ],
+  [
+   "$15,000 to $49,000",
+   33,
+   0.21212121212121213
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   40,
+   [
+    "Eu até acho a ideia bonitinha, mas pagar R$ 39,90 num site que eu nunca vi, sem saber se a música chega antes do aniversário, é arriscado. Prefiro gastar R$ 30 num presente que eu sei que vai chegar.",
+    "I'd want to hear the preview first, but I don't know this site, and I'd need to be sure the song arrives before the date. I'd rather send a voice note from my phone, which is free and I know it works."
+   ],
+   [
+    "P009",
+    "P011"
+   ]
+  ],
+  [
+   "price",
+   20,
+   [
+    "Eu consigo fazer uma música de graça no Suno com o ChatGPT escrevendo a letra. Já mando áudio e vídeo de felicitações e não pago por isso. Pagar 19,99 dólares por algo que eu faço numa tarde não fecha a conta.",
+    "I can already make a custom song for free with Suno and ChatGPT, so paying $19.99 or $24.99 feels like paying for something I could do myself. I compare prices before I buy anything and this doesn't look cheaper than that."
+   ],
+   [
+    "P002",
+    "P003"
+   ]
+  ],
+  [
+   "habit",
+   4,
+   [
+    "Eu já testei o Suno e o ChatGPT e sei fazer uma música sozinha, de graça ou quase. Pagar R$ 39,90 por algo que eu mesma consigo fazer me parece dinheiro mal gasto.",
+    "I already make songs with Suno for free, so paying $19.99 for something I could make myself in an afternoon doesn't make sense to me. The personal part is what I'd want to pay for, and this doesn't convince me it's better than what I'd write and produce myself."
+   ],
+   [
+    "P018",
+    "P029"
+   ]
+  ],
+  [
+   "values",
+   4,
+   [
+    "A song made by AI for my dad's birthday feels like I outsourced the thinking. He would notice the difference, and I'd feel like I skipped the part that makes a gift matter. I also compare prices, and I don't see why a new service should get $19.99 from me when I can't compare it against anything.",
+    "Eu deixo pra véspera, então a ideia de uma música pronta me atrai. Mas dar uma canção feita por IA com a minha história parece presente sem esforço, e quem recebe percebe isso na hora."
+   ],
+   [
+    "P031",
+    "P047"
+   ]
+  ],
+  [
+   "quality",
+   4,
+   [
+    "Eu já testei ChatGPT e Suno e sei que dá para fazer uma música sozinho em uns minutos. Pagar R$ 39,90 por uma canção que pode sair genérica, com a história do meu pai ou da minha mãe no meio, não me convence.",
+    "A ideia de uma música com a nossa história é bonita, mas música feita por IA pode parecer presente sem esforço. Não quero que a pessoa sinta que eu fiz o mínimo num dia que é importante."
+   ],
+   [
+    "P087",
+    "P088"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Eu mesmo faço no Suno com o ChatGPT de graça, então não vejo por que pagar R$ 39,90 por algo que consigo montar sozinho. Presente pessoal também me dá medo de ficar genérico.",
+    "Eu já sei que dá para fazer uma música no Suno com o ChatGPT de graça. Pagar R$ 39,90 por algo que eu consigo montar sozinha, num fim de semana, não faz sentido para o meu orçamento."
+   ],
+   [
+    "P033",
+    "P092"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "values",
+   12,
+   [
+    "Odeio dar o presente de sempre, e uma música com o nome e a história da pessoa parece algo que ela guardaria. Compraria uma vez, para uma data específica, se a prévia soasse bem.",
+    "Compro por emoção: se a prévia de 30 segundos me pegar, pago na hora sem comparar. Já mando áudio e vídeo de parabéns no WhatsApp, então um presente com a história da pessoa faz sentido para mim, mas só se a música for boa de verdade."
+   ],
+   [
+    "P010",
+    "P012"
+   ]
+  ],
+  [
+   "convenience",
+   5,
+   [
+    "I forget gifts until the last few days, and a song with my dad's name in it, ready in minutes, is exactly the kind of thing I'd grab. I'd pay for one, probably the full song with the gift page, since a link I can schedule for his birthday is what makes it feel finished.",
+    "Eu deixo tudo para a véspera e quero algo pronto na hora. Uma música com a história do casal, com prévia antes de pagar, resolve isso melhor que uma caixa de chocolate. Eu compraria uma vez, não todo mês."
+   ],
+   [
+    "P008",
+    "P041"
+   ]
+  ],
+  [
+   "trust",
+   4,
+   [
+    "Gosto da ideia de uma música feita com a história da pessoa, mas a minha primeira reação é desconfiança: não sei se o site é confiável nem se vou receber a tempo. Só compro se a prévia de 30 segundos me convencer e o prazo de entrega estiver claro.",
+    "I hate giving the same gift every year, and a song with the person's name and our story in it is the kind of thing people film for TikTok. The preview before paying and the redo-or-refund promise make it feel less like a gamble."
+   ],
+   [
+    "P001",
+    "P058"
+   ]
+  ],
+  [
+   "timing",
+   2,
+   [
+    "I always forget gifts until the last few days, and a song I can get in minutes that is about the person's own story is the kind of thing that makes a birthday feel personal. I would pay the $24.99 version with the gift page, but only for someone I really care about.",
+    "I always remember the date two or three days before, so a song I can get in minutes is the only way I'd pull off something personal. I'd try the $4.99 lyrics first, and only pay for the full song if the preview sounds like them."
+   ],
+   [
+    "P027",
+    "P052"
+   ]
+  ],
+  [
+   "quality",
+   1,
+   [
+    "I hate giving the same gift every year, and a song with the real names and our inside jokes would be different. I would only pay for the full song if the preview sounds good and the names are right."
+   ],
+   [
+    "P004"
+   ]
+  ],
+  [
+   "need",
+   1,
+   [
+    "Estou procurando um presente que não seja o de sempre para o aniversário do meu marido. Uma música com a nossa história, em português, me parece diferente, e R$ 39,90 cabe no orçamento se a prévia for boa."
+   ],
+   [
+    "P038"
+   ]
+  ],
+  [
+   "other",
+   1,
+   [
+    "I hate giving the same gift every year, and a song with our inside jokes would stand out. I would pay for one occasion, not as a regular habit."
+   ],
+   [
+    "P082"
+   ]
+  ]
+ ],
+ "flip": [
+  "Ouvir uma música inteira feita com a história de outra pessoa e perceber que ficou bem melhor do que eu conseguiria fazer sozinho no Suno.",
+  "A preview that sounds clearly better than my Suno version, plus a gift page good enough that my sister would notice the difference.",
+  "Uma prévia de 30 segundos já com o nome, um apelido e uma piada interna do casal, e que me fizesse sentir que foi feita para mim.",
+  "Ver uma prévia que soe claramente melhor do que o que eu consigo gerar sozinho, com os nomes e as piadas internas da minha família do jeito certo.",
+  "Ouvir uma prévia completa com a história de alguém parecida com a minha e ver que a letra usa detalhes reais, não frases de modelo.",
+  "Ver a música de alguém conhecido ou uma avaliação de gente real que recebeu no prazo, com a entrega garantida antes da data.",
+  "Reviews from real couples who got the song on time, plus a clear delivery date before I pay.",
+  "Ouvir o preview de 30 segundos e achar que a voz e a letra soam como a pessoa e a nossa história, e ver um vídeo de alguém recebendo o presente e chorando.",
+  "A cheaper price, around $10 for the full song, or a preview that clearly shows the lyrics are personal and well written.",
+  "Ver avaliações reais de outras pessoas que receberam a música e acharam boa, com a prévia de 30 segundos convencendo de verdade.",
+  "Ouvir a prévia com o nome certo e um detalhe nosso, soando bem, e ter garantia de refazer antes da data.",
+  "Ouvir a prévia de 30 segundos e perceber que a música soa claramente melhor e mais pessoal do que eu conseguiria fazer no Suno, com os nomes certos.",
+  "Ver avaliações de gente real que recebeu a música no prazo, com garantia de entrega na data.",
+  "Se a música ficasse claramente melhor do que o que eu faço no Suno, com voz e produção que eu não consigo, e eu tivesse ouvido isso na prévia antes de pagar.",
+  "Reviews from real couples I can find outside the site, and a clear privacy page that says what happens to the photos and how to delete them.",
+  "Ver avaliações de clientes reais e saber quem administra o site, antes de enviar qualquer foto ou história.",
+  "Proof that the result is clearly better than what I get from Suno, for example a sample for my own story that sounds professional and personal, not generic.",
+  "Reading real samples from couples and hearing a full song with our details spelled right before paying.",
+  "Ouvir a prévia de 30 segundos e a letra com detalhes reais que eu contei, como um apelido e a história do nosso primeiro encontro, soando como algo escrito por gente.",
+  "A known brand or a friend's recommendation, plus a clear privacy page saying who sees the photos and that they can be deleted.",
+  "Hearing a full sample that sounds clearly better than what I get from Suno on my own, with names and inside jokes that actually land.",
+  "Hearing a preview that sounds clearly personal and natural, with our real inside jokes in it, before I pay anything more than the preview.",
+  "Ver uma música pronta com a nossa história, com letra boa e a voz cantando o nome da minha companheira, antes de pagar, e achar que sai melhor do que o que eu faria no Suno.",
+  "Ver uma música real feita com uma história parecida com a minha, com letra que soe pessoal e não de robô, e poder ouvir a prévia de graça antes de pagar.",
+  "Ver avaliações reais de gente que deu a música para pai ou mãe, e ouvir uma prévia que soe como a minha história de verdade.",
+  "Ouvir uma música de outra pessoa completa, com prazo garantido e alguma avaliação de quem já comprou.",
+  "Avaliações de clientes reais e um exemplo completo de música feita para outra pessoa, com nomes e detalhes certos.",
+  "Se eu ouvisse a versão completa com a minha história e achasse que ficou mesmo melhor que o que eu faria sozinho, por um preço de 5 dólares ou menos.",
+  "Ver avaliações de pessoas reais e saber claramente onde os dados ficam guardados e quem tem acesso.",
+  "Uma música que claramente saísse melhor do que o que eu faria sozinho, com a letra cheia de detalhes nossos, e um preço abaixo de 10 dólares.",
+  "Ver um exemplo real de música e página de presente de outra pessoa, de preferência com depoimento de quem recebeu, e uma prévia antes de preencher o formulário inteiro.",
+  "Uma prévia que me fizesse chorar ou que soasse claramente melhor que o que eu consigo gerar sozinho, com a história dos nossos nomes e piadas internas.",
+  "A known brand or a review from someone I trust, plus a clear privacy policy that says my photos get deleted.",
+  "Se a música ficasse com a qualidade de um estúdio e eu não tivesse tempo nem paciência para fazer sozinha, ou se a página com as fotos e a data fosse algo que o presente não teria de outro jeito.",
+  "Uma prévia de 30 segundos que soe como a nossa história, com os detalhes certos, e que eu consiga ouvir antes de pagar.",
+  "Uma prévia de 30 segundos que fosse claramente melhor do que o que eu consigo no Suno, com explicação clara de onde ficam meus dados e fotos.",
+  "Ouvir a prévia de 30 segundos e reconhecer nela a nossa história, com a letra cantada do jeito que a gente fala, e ver avaliações de casais reais.",
+  "Uma política de privacidade clara em português, com exemplos reais de música feita e a possibilidade de apagar tudo depois.",
+  "A clear privacy policy on what happens to my photos and stories, plus a preview that shows the song is clearly better than what I'd make myself in Suno.",
+  "Ouvir a música completa de graça ou por um valor bem baixo, e ver que ela ficou emocionante de verdade, antes de decidir pagar.",
+  "Ver nome de empresa, CNPJ e uma política de privacidade clara de como as fotos e os dados são guardados e apagados, ou indicação de alguém que já comprou.",
+  "A known company name, a clear privacy policy on the page, and a way to delete my data. Hearing the preview first would help, but I'd still want those.",
+  "Ouvir a prévia de 30 segundos já com os nomes e a história da pessoa, e ver que a letra fica melhor do que eu faria sozinha.",
+  "Ver avaliações reais de quem já recebeu a música e uma garantia clara de entrega na data escolhida.",
+  "Ver avaliacoes de outras pessoas reais, com a empresa identificada, e uma politica clara de privacidade das fotos e das historias.",
+  "Ouvir uma música completa de exemplo, com nomes e uma história real, que me faça sentir que é coisa que eu mandaria com orgulho, e ver avaliações de gente de verdade.",
+  "Ver uma música completa de outra pessoa, com a história real, e ter um prazo de entrega garantido por escrito.",
+  "Ver avaliações reais de outras pessoas que receberam a música no prazo e ouvir a prévia de 30 segundos com a história da minha família.",
+  "If it sounded clearly better than what I can make on Suno and the gift page made a real moment out of it, like a surprise she could open on the day without me having to set anything up.",
+  "Avaliações de casais reais, com fotos ou vídeos da reação de quem ganhou, e a prévia de 30 segundos mostrando que a letra e a voz são melhores do que eu conseguiria fazer.",
+  "Ver uma música real de outra pessoa, com a história de alguém parecido comigo, saindo melhor do que o que eu conseguiria fazer no Suno.",
+  "Ver uma música de verdade de outra pessoa, com entrega garantida e reembolso fácil se atrasar.",
+  "Ouvir a música completa de graça, com nomes e detalhes certos, antes de pagar qualquer valor.",
+  "Ver avaliações reais de clientes e uma prévia que mostre a qualidade da música antes de eu pagar, com prazo de entrega garantido por escrito.",
+  "Uma prévia de 30 segundos que soe claramente melhor do que o que eu gero sozinho e que tenha os detalhes certos da história.",
+  "Ouvir a prévia de 30 segundos com o nome e um detalhe da minha história cantados corretamente e soando bem.",
+  "Ver avaliações de clientes reais com a música recebida e uma garantia de entrega com data marcada.",
+  "A real customer's full song and gift page, from a site I can verify, with a delivery date I can count on in writing.",
+  "Avaliações reais de casais e famílias que já compraram, com uma empresa identificada e contato de atendimento que eu consiga achar.",
+  "Ouvir a prévia e ver avaliações de outras pessoas que receberam a música a tempo, com garantia de entrega na data.",
+  "Ouvir uma prévia completa, com a minha história reconhecível na letra e uma voz que pareça de gente, e saber que dá para pedir refazer sem pagar de novo.",
+  "Ouvir a prévia de 30 segundos e reconhecer nossos detalhes na letra, com uma voz e uma melodia que pareçam uma música de verdade.",
+  "Ver um exemplo completo de música feita com uma história real, de uma empresa conhecida, com política de privacidade clara e a opção de apagar tudo depois.",
+  "Ouvir uma prévia completa da música com os nomes e as piadas internas da minha família e achar que ficou emocionante de verdade.",
+  "Ouvir o prévia de 30 segundos com os nomes certos e com uma melodia que pareça de verdade.",
+  "Ver uma música de exemplo com histórias reais de outras pessoas que ficou boa de verdade, e ter certeza de que eu não passaria a semana brigando com a ferramenta.",
+  "Ver um exemplo real de música já entregue e uma política clara de privacidade sobre fotos e dados.",
+  "Ouvir a prévia de 30 segundos e perceber que soa realmente bem, com meu nome e a nossa história certos.",
+  "Ouvir uma amostra completa, com nome e história certos, que soe como música de verdade e não de robô, e ver exemplos de clientes reais.",
+  "Ouvir a prévia de 30 segundos e reconhecer nela a minha história e o jeito de falar da pessoa.",
+  "Uma garantia clara de prazo de entrega, com data de chegada, e alguma prova de que outras pessoas receberam a música no prazo.",
+  "Ver exemplos reais de músicas entregues e uma garantia clara de prazo de entrega antes da data.",
+  "Ver outras pessoas que já receberam a música, uma política clara de privacidade e a opção de apagar fotos e histórias depois.",
+  "Hearing the free preview and it clearly using our real inside jokes and the story I typed in, not generic rhymes."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 100
+}

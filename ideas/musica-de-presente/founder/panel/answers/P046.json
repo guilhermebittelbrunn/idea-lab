@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já testei ChatGPT e Suno e acho que consigo fazer uma música para o meu amigo sozinha. Pagar 20 a 30 dólares por uma canção que vou ouvir umas duas vezes me parece caro demais.",
+  "objection": "Por que pagar 20 dólares se eu mesma faço uma música no Suno de graça? Não vejo o que muda além da história, e a história eu consigo escrever.",
+  "would_change_my_mind": "Se a música ficasse com a qualidade de um estúdio e eu não tivesse tempo nem paciência para fazer sozinha, ou se a página com as fotos e a data fosse algo que o presente não teria de outro jeito.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

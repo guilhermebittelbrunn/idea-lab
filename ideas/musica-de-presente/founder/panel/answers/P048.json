@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já testei ChatGPT e Suno e acho que consigo fazer a letra e a música sozinho. Não quero mandar fotos e histórias da minha família para um site novo que não conheço.",
+  "objection": "Medo de entregar fotos, nomes e histórias pessoais para um site novo, sem saber onde isso fica guardado.",
+  "would_change_my_mind": "Uma prévia de 30 segundos que fosse claramente melhor do que o que eu consigo no Suno, com explicação clara de onde ficam meus dados e fotos.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 20,
+  "price_too_expensive": 25
+}

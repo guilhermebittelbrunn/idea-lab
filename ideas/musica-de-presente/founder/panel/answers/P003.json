@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I can already make a custom song for free with Suno and ChatGPT, so paying $19.99 or $24.99 feels like paying for something I could do myself. I compare prices before I buy anything and this doesn't look cheaper than that.",
+  "objection": "Why pay $20 for a song when the free tools give me one in ten minutes? Will it actually be better than what I'd make, or just the same thing with a nicer page?",
+  "would_change_my_mind": "A preview that sounds clearly better than my Suno version, plus a gift page good enough that my sister would notice the difference.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 20
+}

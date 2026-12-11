@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu consigo fazer uma música de graça no Suno com o ChatGPT escrevendo a letra. Já mando áudio e vídeo de felicitações e não pago por isso. Pagar 19,99 dólares por algo que eu faço numa tarde não fecha a conta.",
+  "objection": "Uma música feita por desconhecido com a minha história vai soar genérica ou com cara de robô, e eu não tenho como saber antes de pagar além do preview de 30 segundos.",
+  "would_change_my_mind": "Ouvir uma música inteira feita com a história de outra pessoa e perceber que ficou bem melhor do que eu conseguiria fazer sozinho no Suno.",
+  "price_too_cheap": 1.99,
+  "price_cheap": 4.99,
+  "price_expensive": 9.99,
+  "price_too_expensive": 12.99
+}

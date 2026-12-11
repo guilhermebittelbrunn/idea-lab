@@ -1,32 +1,120 @@
 {
-  "business": "Música de Presente: canção personalizada com página do presente, em pt, es e en",
-  "target": "Pessoa de 20 a 45 anos que quer dar um presente pessoal e emocionante (parceiro, mãe, pai, amigo, casamento) e paga por uma canção feita com a história de quem recebe",
-  "segments": [
-    {"name": "Casal jovem (20-30)", "share": 0.35, "income": [1800, 5000]},
-    {"name": "Filho adulto presenteando pai ou mãe (28-45)", "share": 0.30, "income": [3000, 9000]},
-    {"name": "Amigo ou colega para aniversário e casamento (22-40)", "share": 0.20, "income": [2500, 7000]},
-    {"name": "Comprador de renda alta em inglês ou espanhol (30-45)", "share": 0.15, "income": [6000, 15000]}
-  ],
-  "behaviours": [
-    {"name": "Deixa para a véspera da data", "share": 0.2, "how": "Lembra do presente poucos dias antes e quer algo pronto na hora"},
-    {"name": "Procura presente diferente", "share": 0.2, "how": "Odeia dar o presente de sempre e pesquisa ideias em redes sociais"},
-    {"name": "Usa IA grátis por conta própria", "share": 0.15, "how": "Já testou ChatGPT e Suno e acha que consegue fazer sozinho"},
-    {"name": "Compara preço", "share": 0.15, "how": "Abre três abas com concorrentes antes de pagar e prefere o mais barato"},
-    {"name": "Desconfia de site novo", "share": 0.1, "how": "Só compra com avaliações, prévia e garantia de reembolso"},
-    {"name": "Compra por emoção", "share": 0.1, "how": "Se a prévia emociona, paga na hora sem comparar"},
-    {"name": "Presenteia só em datas grandes", "share": 0.1, "how": "Compra duas ou três vezes por ano, em Dia dos Namorados, Dia das Mães e Natal"}
-  ],
-  "objections": [
-    "Consigo fazer de graça no Suno com o ChatGPT",
-    "A música de IA pode soar genérica ou errar o nome da pessoa",
-    "Não sei se o site é confiável nem se vou receber a tempo",
-    "US$ 20 a 30 por uma música que se ouve poucas vezes é caro",
-    "Dar música de IA pode parecer presente sem esforço",
-    "Tenho medo de mandar fotos e histórias pessoais a um site novo"
-  ],
-  "habits": [
-    "Vê vídeos de reação a presentes no TikTok e no Instagram",
-    "Pesquisa ideias de presente no Google uma semana antes da data",
-    "Já mandou áudio e vídeo de felicitações por WhatsApp"
-  ]
+ "business": "Música de Presente: canção personalizada com página do presente, em pt, es e en",
+ "target": "Pessoa de 20 a 45 anos que quer dar um presente pessoal e emocionante (parceiro, mãe, pai, amigo, casamento) e paga por uma canção feita com a história de quem recebe",
+ "segments": [
+  {
+   "name": "BR casal jovem (20-30)",
+   "share": 0.18,
+   "income": [
+    5000,
+    14000
+   ]
+  },
+  {
+   "name": "BR filho adulto presenteando pai ou mãe (28-45)",
+   "share": 0.15,
+   "income": [
+    8000,
+    24000
+   ]
+  },
+  {
+   "name": "BR amigo ou colega, aniversário e casamento (22-40)",
+   "share": 0.12,
+   "income": [
+    6000,
+    18000
+   ]
+  },
+  {
+   "name": "BR renda alta (30-45)",
+   "share": 0.05,
+   "income": [
+    25000,
+    50000
+   ]
+  },
+  {
+   "name": "EUA casal jovem (20-30)",
+   "share": 0.18,
+   "income": [
+    30000,
+    70000
+   ]
+  },
+  {
+   "name": "EUA filho adulto presenteando pai ou mãe (28-45)",
+   "share": 0.15,
+   "income": [
+    45000,
+    100000
+   ]
+  },
+  {
+   "name": "EUA amigo ou colega, aniversário e casamento (22-40)",
+   "share": 0.12,
+   "income": [
+    35000,
+    80000
+   ]
+  },
+  {
+   "name": "EUA renda alta (30-45)",
+   "share": 0.05,
+   "income": [
+    100000,
+    200000
+   ]
+  }
+ ],
+ "behaviours": [
+  {
+   "name": "Deixa para a véspera da data",
+   "share": 0.2,
+   "how": "Lembra do presente poucos dias antes e quer algo pronto na hora"
+  },
+  {
+   "name": "Procura presente diferente",
+   "share": 0.2,
+   "how": "Odeia dar o presente de sempre e pesquisa ideias em redes sociais"
+  },
+  {
+   "name": "Usa IA grátis por conta própria",
+   "share": 0.15,
+   "how": "Já testou ChatGPT e Suno e acha que consegue fazer sozinho"
+  },
+  {
+   "name": "Compara preço",
+   "share": 0.15,
+   "how": "Abre três abas com concorrentes antes de pagar e prefere o mais barato"
+  },
+  {
+   "name": "Desconfia de site novo",
+   "share": 0.1,
+   "how": "Só compra com avaliações, prévia e garantia de reembolso"
+  },
+  {
+   "name": "Compra por emoção",
+   "share": 0.1,
+   "how": "Se a prévia emociona, paga na hora sem comparar"
+  },
+  {
+   "name": "Presenteia só em datas grandes",
+   "share": 0.1,
+   "how": "Compra duas ou três vezes por ano, em Dia dos Namorados, Dia das Mães e Natal"
+  }
+ ],
+ "objections": [
+  "Consigo fazer de graça no Suno com o ChatGPT",
+  "A música de IA pode soar genérica ou errar o nome da pessoa",
+  "Não sei se o site é confiável nem se vou receber a tempo",
+  "US$ 20 a 30 por uma música que se ouve poucas vezes é caro",
+  "Dar música de IA pode parecer presente sem esforço",
+  "Tenho medo de mandar fotos e histórias pessoais a um site novo"
+ ],
+ "habits": [
+  "Vê vídeos de reação a presentes no TikTok e no Instagram",
+  "Pesquisa ideias de presente no Google uma semana antes da data",
+  "Já mandou áudio e vídeo de felicitações por WhatsApp"
+ ]
 }
