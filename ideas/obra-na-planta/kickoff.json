@@ -1,50 +1,450 @@
 {
-  "version": 1,
-  "product": {
-    "name": "ObraLupa",
-    "tagline": "A conta da sua obra, conferida.",
-    "problem": "Quem comprou imóvel na planta paga parcelas corrigidas pelo INCC durante 2 a 3 anos sem conseguir conferir o boleto, e quando a entrega passa da tolerância de 180 dias não sabe quanto a construtora deve (1% ao mês do valor pago, Lei 13.786/2018) nem como cobrar.",
-    "audience": "Comprador pessoa física de médio padrão (e pequeno investidor) que paga parcelas direto à construtora, a menos de um ano da entrega ou já dentro da tolerância; Rafael, 34, analista, apartamento de R$ 420 mil comprado em 2023, atento ao grupo de WhatsApp do prédio.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Brasil (BRL): Acompanhamento grátis (cadastro do contrato, correção das parcelas pelo INCC, avisos de fim do prazo e da tolerância, página do empreendimento). Carta da indenização: R$ 179 em pagamento único, liberado quando a tolerância acaba (conta do art. 43-A mês a mês e carta em PDF atualizada enquanto durar o atraso), com garantia de devolução de 30 dias. Cartão e Boleto pela Stripe; Pix se liberado na conta.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Calculadora do cidadão do Banco Central (grátis)\nCalculadoras de INCC da MySide e da Partnr (grátis)\nApps das construtoras (Meu MRV, Cury Cliente, Tenda): boleto e extrato, sem conferir o índice\nAdvogados de direito imobiliário que cobram só no êxito\nGuias do Idec e do Creci-ES (grátis)",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "ObraLupa",
+        "tagline": "A conta da sua obra, conferida.",
+        "problem": "Quem comprou imóvel na planta paga parcelas corrigidas pelo INCC durante 2 a 3 anos sem conseguir conferir o boleto, e quando a entrega passa da tolerância de 180 dias não sabe quanto a construtora deve (1% ao mês do valor pago, Lei 13.786/2018) nem como cobrar.",
+        "audience": "Comprador pessoa física de médio padrão (e pequeno investidor) que paga parcelas direto à construtora, a menos de um ano da entrega ou já dentro da tolerância; Rafael, 34, analista, apartamento de R$ 420 mil comprado em 2023, atento ao grupo de WhatsApp do prédio.",
+        "valueProposition": "Guarda o contrato inteiro, corrige cada parcela pelo INCC do Banco Central, avisa o fim do prazo e da tolerância e entrega a conta da indenização do art. 43-A com a carta pronta para enviar à construtora.",
+        "mode": "subscription",
+        "pricing": "Brasil (BRL): Acompanhamento grátis (cadastro do contrato, correção das parcelas pelo INCC, avisos de fim do prazo e da tolerância, página do empreendimento). Carta da indenização: R$ 179 em pagamento único, liberado quando a tolerância acaba (conta do art. 43-A mês a mês e carta em PDF atualizada enquanto durar o atraso), com garantia de devolução de 30 dias. Cartão e Boleto pela Stripe; Pix se liberado na conta.",
+        "successMetric": "Cartas vendidas por contrato que passou da tolerância; meta do ano 1 no pricing.md.",
+        "outOfScope": "Leitura automática de boleto ou contrato; taxa de evolução de obra da Caixa; ação judicial e indicação de advogado; México e Espanha; aplicativo nativo; WhatsApp por API.",
+        "competitors": "Calculadora do cidadão do Banco Central (grátis)\nCalculadoras de INCC da MySide e da Partnr (grátis)\nApps das construtoras (Meu MRV, Cury Cliente, Tenda): boleto e extrato, sem conferir o índice\nAdvogados de direito imobiliário que cobram só no êxito\nGuias do Idec e do Creci-ES (grátis)",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": true,
+        "uploads": false,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Usuário",
+            "description": "Usa o produto no painel comum."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia usuários e acompanha a operação."
+        }
+    ],
+    "rules": "A correção de cada parcela usa o índice do contrato (INCC-M ou INCC-DI) do mês-base até o mês anterior ao vencimento, pela série pública do Banco Central (SGS).\nO app nunca afirma que o boleto está errado: mostra o valor calculado, o do boleto e a diferença, e diz que a diferença pode vir de cláusula do contrato.\nA tolerância padrão é de 180 dias corridos depois da data de entrega prometida; o comprador pode mudar se o contrato disser outro prazo.\nIndenização (art. 43-A da Lei 4.591/1964, incluído pela Lei 13.786/2018): 1% ao mês sobre o valor pago corrigido, pro rata die (1/30 do mês por dia), contada a partir do dia seguinte ao fim da tolerância até a entrega das chaves.\nA carta só pode ser comprada quando a tolerância acaba; antes disso o botão mostra a data em que libera.\nA compra da carta é um pagamento único de R$ 179 por contrato e vale enquanto durar o atraso: a carta se atualiza a cada mês sem nova cobrança.\nGarantia de 30 dias: o comprador pede a devolução pelo painel e o admin estorna pela Stripe.\nA carta traz só as contas e o artigo da lei, assinada pelo próprio comprador; nada de indicar advogado nem prometer resultado.\nA página do empreendimento mostra prazo, tolerância, dias de atraso e o número de contratos acompanhados; nunca nome, e-mail, unidade ou valor de ninguém.\nO empreendimento é criado pelo primeiro comprador que cadastra o contrato; os seguintes escolhem o mesmo pela busca ou pelo link.\nAvisos por e-mail e no sino: 30 dias antes da entrega prometida, no dia da entrega, 30 dias antes do fim da tolerância, no fim da tolerância e uma vez por mês durante o atraso.\nÍndice publicado com atraso: a parcela fica marcada como provisória até a série do mês sair.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "Nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Ex.: Residencial Vila Ipê"
+                },
+                {
+                    "name": "Construtora",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Nome que está no contrato"
+                },
+                {
+                    "name": "Cidade e UF",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Entrega prometida",
+                    "type": "data",
+                    "required": true,
+                    "notes": "A mais citada nos contratos do prédio"
+                },
+                {
+                    "name": "Endereço da página",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Slug do link público"
+                },
+                {
+                    "name": "Entrega realizada",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Preenchida quando um comprador informa as chaves"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "contrato",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "public",
+            "role": "O prédio ou condomínio; junta os contratos do mesmo lugar e tem a página pública que circula no grupo dos compradores.",
+            "id": "empreendimento",
+            "name": "Empreendimento"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Empreendimento",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Unidade",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "Só o dono vê"
+                },
+                {
+                    "name": "Valor do contrato",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Data de assinatura",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Índice",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "INCC-M ou INCC-DI"
+                },
+                {
+                    "name": "Mês-base do índice",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Entrega prometida",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Tolerância em dias",
+                    "type": "número",
+                    "required": true,
+                    "notes": "Padrão 180"
+                },
+                {
+                    "name": "Chaves recebidas em",
+                    "type": "data",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Situação",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "Em obra, na tolerância, em atraso, entregue; calculada"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "parcela",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "carta",
+                    "kind": "1-1"
+                }
+            ],
+            "access": "owner",
+            "role": "O contrato de compra na planta de um comprador: valor, índice, datas e o estado do prazo.",
+            "id": "contrato",
+            "name": "Contrato"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Tipo",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "Sinal, mensal, intermediária, chaves"
+                },
+                {
+                    "name": "Número",
+                    "type": "número",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Vencimento",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Valor de tabela",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": "Sem correção"
+                },
+                {
+                    "name": "Valor corrigido",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": "Calculado"
+                },
+                {
+                    "name": "Valor do boleto",
+                    "type": "dinheiro",
+                    "required": false,
+                    "notes": "O comprador digita para comparar"
+                },
+                {
+                    "name": "Paga",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Provisória",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "Índice do mês ainda não publicado"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "indice",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Cada pagamento da tabela do contrato, com o valor corrigido pelo índice e o do boleto para comparar.",
+            "id": "parcela",
+            "name": "Parcela"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Série",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "INCC-M ou INCC-DI"
+                },
+                {
+                    "name": "Mês",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Variação",
+                    "type": "número",
+                    "required": true,
+                    "notes": "Em %"
+                },
+                {
+                    "name": "Buscado em",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Situação da busca",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "OK, atrasado, erro"
+                }
+            ],
+            "relations": [],
+            "access": "admin",
+            "role": "Variação mensal do INCC-M e do INCC-DI buscada no SGS do Banco Central pela tarefa agendada.",
+            "id": "indice",
+            "name": "Índice mensal"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Contrato",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Comprada em",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Valor pago",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": "R$ 179"
+                },
+                {
+                    "name": "Situação",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "Liberada, devolvida"
+                },
+                {
+                    "name": "Valor pago corrigido",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": "Base da conta"
+                },
+                {
+                    "name": "Dias de atraso",
+                    "type": "número",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Indenização acumulada",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Último PDF gerado em",
+                    "type": "data",
+                    "required": false,
+                    "notes": ""
+                }
+            ],
+            "relations": [],
+            "access": "owner",
+            "role": "A compra única que libera a conta do art. 43-A mês a mês e a carta em PDF, atualizada enquanto o atraso durar.",
+            "id": "carta",
+            "name": "Carta da indenização"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Do link do grupo à carta paga (primeira venda)",
+            "steps": "Um comprador manda o link da página do empreendimento no grupo de WhatsApp do prédio\nO comprador abre a página e vê a entrega prometida, a tolerância e os dias de atraso\nToca em acompanhar o meu contrato e cria a conta (e-mail ou Google)\nCadastra o contrato: valor, índice, entrega prometida e tolerância, com o empreendimento já escolhido\nInforma as parcelas pagas (tabela ou valor pago até hoje)\nO painel mostra a régua do prazo e a indenização acumulada\nPassada a tolerância, compra a carta por R$ 179 no Stripe Checkout\nBaixa o PDF, assina e envia à construtora"
+        },
+        {
+            "name": "Conferir o boleto do mês",
+            "steps": "Chega o e-mail de que o índice do mês saiu\nO comprador abre as parcelas\nDigita o valor do boleto ao lado do valor corrigido\nO app mostra a diferença e diz de onde ela pode vir"
+        },
+        {
+            "name": "Busca mensal do índice e avisos",
+            "steps": "A tarefa agendada busca INCC-M e INCC-DI no SGS\nGrava o mês e recalcula as parcelas provisórias\nEnvia os avisos de prazo do dia por e-mail e no sino\nFalha na busca aparece para o admin, que pode buscar de novo"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Landing",
+            "route": "/",
+            "purpose": "Explicar em uma tela o que o comprador ganha e levar ao cadastro do contrato; mostrar o preço da carta e quando ela é cobrada.",
+            "notes": "Desktop 1440. Sem depoimento nem número de clientes. HTML: screens/index.html.",
+            "design": "index.png"
+        },
+        {
+            "states": [
+                "no prazo",
+                "na tolerância",
+                "em atraso",
+                "não encontrado"
+            ],
+            "panel": "web",
+            "name": "Página do empreendimento",
+            "route": "/e/[slug]",
+            "entityId": "empreendimento",
+            "purpose": "Página pública que circula no grupo do prédio: prazo, tolerância, dias de atraso e quantos contratos acompanham; leva ao cadastro.",
+            "notes": "Celular 390. Nenhum dado pessoal. HTML: screens/e-slug.html.",
+            "design": "e-slug.png"
+        },
+        {
+            "states": [
+                "preenchendo",
+                "erro de validação",
+                "salvando"
+            ],
+            "panel": "app",
+            "name": "Cadastro do contrato",
+            "route": "/app/contratos/novo",
+            "entityId": "contrato",
+            "purpose": "Cadastrar o contrato com o empreendimento já escolhido pelo link: valor, índice, datas e tolerância.",
+            "notes": "Celular 390. HTML: screens/app-contratos-novo.html.",
+            "design": "app-contratos-novo.png"
+        },
+        {
+            "states": [
+                "em atraso",
+                "na tolerância",
+                "carregando",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Painel do contrato",
+            "route": "/app/contratos/[id]",
+            "entityId": "contrato",
+            "purpose": "A régua do prazo (entrega, tolerância, atraso) e a indenização acumulada; leva às parcelas e à carta.",
+            "notes": "Celular 390. É a tela que o produto é. HTML: screens/app-contratos-id.html.",
+            "design": "app-contratos-id.png"
+        },
+        {
+            "states": [
+                "com diferença",
+                "vazio",
+                "índice atrasado",
+                "carregando"
+            ],
+            "panel": "app",
+            "name": "Parcelas",
+            "route": "/app/contratos/[id]/parcelas",
+            "entityId": "parcela",
+            "purpose": "Tabela das parcelas com o valor de tabela, o corrigido e o do boleto, e a diferença de cada uma.",
+            "notes": "Celular 390. HTML: screens/app-contratos-id-parcelas.html.",
+            "design": "app-contratos-id-parcelas.png"
+        },
+        {
+            "states": [
+                "liberada para compra",
+                "comprada",
+                "ainda na tolerância",
+                "pagamento recusado"
+            ],
+            "panel": "app",
+            "name": "Carta da indenização",
+            "route": "/app/contratos/[id]/carta",
+            "entityId": "carta",
+            "purpose": "Antes da compra: a conta resumida e o botão de R$ 179. Depois: a conta mês a mês e o PDF da carta.",
+            "notes": "Celular 390. HTML: screens/app-contratos-id-carta.html.",
+            "design": "app-contratos-id-carta.png"
+        },
+        {
+            "states": [
+                "tudo em dia",
+                "busca com erro",
+                "vazio"
+            ],
+            "panel": "admin",
+            "name": "Admin: índices e avisos",
+            "route": "/admin/indices",
+            "entityId": "indice",
+            "purpose": "Acompanhar a busca mensal do INCC no Banco Central, buscar de novo quando falha, ver os avisos enviados e as cartas devolvidas.",
+            "notes": "Desktop 1440. HTML: screens/admin-indices.html.",
+            "design": "admin-indices.png"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#111114",
+        "accentColor": "#f65311",
+        "radius": "none",
+        "font": "Archivo",
+        "style": "bold",
+        "tone": "Exata e calma, do lado do comprador: mostra o número, a data e o artigo da lei, sem prometer processo nem resultado.",
+        "references": "Tema Formwork da hallmark (versão cast): papel cinza concreto #adaaa5, títulos em Oswald 700 caixa alta, números em Archivo Narrow tabular, sombras duras sem desfoque, laranja de sinalização só no botão principal e no número da indenização; texto escuro sobre o laranja (branco não passa AA). Fotos de concreto em preto e branco.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#111114",
-    "accentColor": "#f65311",
-    "radius": "none",
-    "font": "Archivo",
-    "style": "bold",
-    "tone": "Exata e calma, do lado do comprador: mostra o número, a data e o artigo da lei, sem prometer processo nem resultado.",
-    "references": "Tema Formwork da hallmark (versão cast): papel cinza concreto #adaaa5, títulos em Oswald 700 caixa alta, números em Archivo Narrow tabular, sombras duras sem desfoque, laranja de sinalização só no botão principal e no número da indenização; texto escuro sobre o laranja (branco não passa AA). Fotos de concreto em preto e branco.",
-    "logoUrl": ""
-  }
 }
