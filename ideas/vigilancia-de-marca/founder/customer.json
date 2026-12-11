@@ -1,0 +1,34 @@
+{
+  "business": "Marca Vigiada (nome de trabalho): painel de vigilância da RPI do INPI para a carteira de marcas de um escritório, com fila de oposição e relatório com a marca do escritório",
+  "target": "Contador, despachante de marca ou escritório pequeno de propriedade industrial no Brasil, com 20 a 200 marcas de clientes na carteira",
+  "where": "Brasil, online",
+  "age": [28, 62],
+  "segments": [
+    {"name": "Contador com clientes MEI e ME que têm marca própria", "share": 0.45, "income": [6000, 20000]},
+    {"name": "Despachante ou agente de marca autônomo", "share": 0.30, "income": [5000, 18000]},
+    {"name": "Escritório pequeno de PI com 2 a 5 pessoas", "share": 0.25, "income": [15000, 50000]}
+  ],
+  "behaviours": [
+    {"name": "Confere a RPI à mão", "share": 0.20, "how": "Baixa a revista, busca o nome de cada cliente no Busca Web e anota numa planilha."},
+    {"name": "Já usa uma ferramenta de vigilância", "share": 0.20, "how": "Paga Nicio, Wallip ou Monitor Brasil e só troca se for muito melhor ou mais barato."},
+    {"name": "Não vigia depois do registro", "share": 0.20, "how": "Registra a marca, cobra a taxa e deixa o cliente sozinho; só olha se o cliente reclama."},
+    {"name": "Terceiriza a vigilância", "share": 0.10, "how": "Manda a carteira para um escritório parceiro ou para um sistema do próprio registro."},
+    {"name": "Caçador de plano grátis", "share": 0.15, "how": "Prefere o plano grátis ou de teste e só paga se o limite apertar."},
+    {"name": "Compra por indicação de colega", "share": 0.10, "how": "Só assina software depois que um colega de confiança recomenda."},
+    {"name": "Desconfia de software novo", "share": 0.05, "how": "Teme perder dado de cliente num app que pode fechar."}
+  ],
+  "objections": [
+    "Já pago Nicio, Wallip ou Monitor Brasil, ou uso o grátis, e faz o mesmo",
+    "Tenho poucos clientes com marca, não compensa pagar mensalidade",
+    "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme",
+    "Não posso cobrar o cliente por vigilância e não vou pagar do meu bolso",
+    "Dados dos meus clientes num software que não conheço",
+    "Posso conferir a RPI à mão ou pelo Busca Web de graça"
+  ],
+  "habits": [
+    "você atende vários clientes e controla prazos em planilha ou no sistema do escritório",
+    "você paga assinaturas de software para o escritório e cancela o que não usa",
+    "você acompanha colegas em grupos de WhatsApp e comunidades de contadores ou de PI",
+    "você recebe ofertas de ferramentas de vigilância por e-mail e anúncio"
+  ]
+}
