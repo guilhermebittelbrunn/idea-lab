@@ -2,26 +2,26 @@
 etapa: monetize
 veredito: continue
 data: 2026-12-11
-resumo: Aprovada: assinatura em dois planos, Solo a R$ 29 e Estúdio a R$ 39 por mês (US$ 61 e US$ 82 no 1º ano). Cada mês deixa US$ 5,75 (94%) e o equilíbrio é de 7 clientes. Falta escolher o modelo de cobrança.
+resumo: Aprovada: assinatura em dois planos, Solo a R$ 29 e Estúdio a R$ 39 por mês (US$ 61 e US$ 82 no 1º ano). Cada mês deixa US$ 5,75 (94%) e o equilíbrio é de 7 clientes. Modelo escolhido no board.
 ---
 
 # Monetização: Termo por QR
 
 > **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-11
 >
-> Aprovada: assinatura em dois planos, Solo a R$ 29 e Estúdio a R$ 39 por mês (US$ 61 e US$ 82 no 1º ano). Cada mês deixa US$ 5,75 (94%) e o equilíbrio é de 7 clientes. Falta escolher o modelo de cobrança.
+> Aprovada: assinatura em dois planos, Solo a R$ 29 e Estúdio a R$ 39 por mês (US$ 61 e US$ 82 no 1º ano). Cada mês deixa US$ 5,75 (94%) e o equilíbrio é de 7 clientes. Modelo escolhido no board.
 >
-> **Próximo passo:** escolher o modelo de cobrança no board. A recomendação é a assinatura por tamanho do estúdio; com a resposta, os planos fecham e o SEO usa o preço na página de preços.
+> **Próximo passo:** o `/seo` usa os planos Solo e Estúdio na página de preços e calcula o CAC máximo a partir da margem de US$ 5,75 por mês.
 
 ## Modelo de cobrança
 
-Recomendado: **assinatura mensal por tamanho do estúdio**, com plano anual de dez mensalidades. O Solo cobra R$ 29
+Escolhido: **assinatura mensal por tamanho do estúdio**, com plano anual de dez mensalidades. O Solo cobra R$ 29
 por mês do tatuador que trabalha sozinho, e o Estúdio cobra R$ 39 de quem tem de 2 a 6 profissionais. Esse modelo
 põe cada grupo abaixo da mediana de "caro" que ele mesmo deu no painel completo (R$ 30 para o solo, R$ 40 para o
 estúdio com equipe), é o que os concorrentes de estúdio fazem e acompanha o custo, que continua enquanto a ficha
 fica guardada por 3 anos.
 
-A escolha final está em aberto no board (pergunta "Modelo de cobrança"). Os números abaixo usam a recomendação.
+O board escolheu este modelo em 2026-12-11, a opção recomendada pelos números. Os planos abaixo estão fechados.
 
 ## Modelos comparados
 
@@ -29,7 +29,7 @@ Receita por cliente no 1º ano, no Brasil, com US$ 1 = R$ 5,6934 (PTAX de 04/12/
 
 | Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 | --- | --- | --- | --- |
-| Assinatura por tamanho: Solo R$ 29 e Estúdio R$ 39 por mês (recomendado) | Dono do estúdio; o solo paga menos | Estúdio R$ 468 (US$ 82); Solo R$ 348 (US$ 61); no anual, R$ 390 (US$ 69) e R$ 290 (US$ 51) | O Tattoo Studio Pro cobra de US$ 29 a US$ 239 por mês conforme a equipe ([Capterra](https://www.capterra.com/p/186802/TattooPro/)) |
+| Assinatura por tamanho: Solo R$ 29 e Estúdio R$ 39 por mês (escolhido) | Dono do estúdio; o solo paga menos | Estúdio R$ 468 (US$ 82); Solo R$ 348 (US$ 61); no anual, R$ 390 (US$ 69) e R$ 290 (US$ 51) | O Tattoo Studio Pro cobra de US$ 29 a US$ 239 por mês conforme a equipe ([Capterra](https://www.capterra.com/p/186802/TattooPro/)) |
 | Assinatura única de R$ 49 por mês, a do rascunho | Dono do estúdio | R$ 588 (US$ 103) | InkDesk a partir de US$ 35, TatTool a partir de US$ 49 ([Capterra](https://www.capterra.com/p/10039007/InkDesk/), [GetApp](https://www.getapp.com/all-software/a/tattool/)). No painel, 29 de 50 compradores brasileiros põem R$ 49 no "caro demais" |
 | Pacote de fichas: 100 fichas assinadas por R$ 35, válidas por 12 meses | Dono do estúdio, conforme o movimento | Estúdio com 120 clientes por mês: 15 pacotes, R$ 525 (US$ 92). Estúdio com 30 por mês: 4 pacotes, R$ 140 (US$ 25) | O Smartwaiver cobra por termo novo assinado acima da franquia ([Software Advice](https://www.softwareadvice.com/cms/smartwaiver-profile/)) |
 | Grátis até 15 fichas por mês e Estúdio a R$ 39 acima disso | Só quem passa da franquia | R$ 468 (US$ 82) por pagante; a maioria dos solos fica no grátis | O Jotform grátis para em 10 documentos assinados por mês ([Jotform](https://www.jotform.com/answers/40282401-signature-limit-on-starter-plan)) |
@@ -48,7 +48,7 @@ o 4.
 
 ## Planos
 
-Estes planos valem para a recomendação e fecham com a resposta do board. As bonificações respondem às objeções do
+Planos fechados com a escolha do board. As bonificações respondem às objeções do
 painel completo (`market.md`).
 
 | Plano | O que inclui | Para quem |
@@ -143,10 +143,8 @@ Fora do MVP.
 
 ## Perguntas em aberto
 
-1. **Modelo de cobrança** (no board): assinatura por tamanho (recomendada), preço único de R$ 49, pacote de fichas
-   ou grátis até 15 fichas com Estúdio pago.
-2. **A vigilância aceita a ficha digital?** Segue sem resposta desde a triagem, e nenhum preço resolve isso.
-3. **Taxa da Stripe no Brasil para assinatura:** usei 3,99% + R$ 0,50 mais 0,7% do Billing, o caso mais caro. Confira
+1. **A vigilância aceita a ficha digital?** Segue sem resposta desde a triagem, e nenhum preço resolve isso.
+2. **Taxa da Stripe no Brasil para assinatura:** usei 3,99% + R$ 0,50 mais 0,7% do Billing, o caso mais caro. Confira
    na conta da Stripe antes de lançar.
-4. **A oferta não passou por um painel novo.** As bonificações respondem às objeções do painel completo, mas não foram
+3. **A oferta não passou por um painel novo.** As bonificações respondem às objeções do painel completo, mas não foram
    testadas com compradores. O `/simulate` pode usar esta oferta.
