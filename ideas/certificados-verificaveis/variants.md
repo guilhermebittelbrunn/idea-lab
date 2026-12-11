@@ -49,7 +49,7 @@ Painel para o RH do contratante: 3, 2, 3, 2, 4, 4, 3 = 21. É o produto de `venc
 O modelo DC-3, a validação e o arquivo DC-4 para a carga massiva do SIRCE: 3, 2, 4, 3, 4, 4, 4 = 24. A lista de DC-3
 é reportada ao SIRCE em formato DC-4 por carga massiva (fonte de fornecedor de curso, consulta em 2026-12-11:
 [capacitaciondepersonal.com.mx](https://capacitaciondepersonal.com.mx/curso-sirce-stps/)), e a exportação soma 1,5 dia (MVP de 15 dias, nota 3).
-O conselho rodeu só nesta: 3 investiriam com condições, média 5,7 de 10 (Offers 6, Monopoly 5, Product 6, contra 4,3
+O conselho rodou só nesta: 3 investiriam com condições, média 5,7 de 10 (Offers 6, Monopoly 5, Product 6, contra 4,3
 da original). Os riscos: o arquivo só tem valor se o SIRCE o aceitar, e nenhum teste contra o formato real existe; a
 cobrança anual enfraquece a mensalidade. Precisa ser verdade: um agente capacitador real confirma que o DC-4
 exportado sobe no SIRCE e paga por isso. Detalhe em `founder/variant-mx-dc3-sirce/`.
