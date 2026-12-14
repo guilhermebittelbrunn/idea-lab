@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1500">
+<meta name="description" content="Pantalla del MVP de Visiporta, registro de visitas por QR.">
+<title>Dentro ahora, Oficina Chamberí</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&family=Red+Hat+Mono:wght@400;500&family=Red+Hat+Text:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Furrow (by request)
+ * paper: #f5f1ea · accent: #fc6b33 · display: Red Hat Display · body: Red Hat Text
+ * nav: sidebar with four destinations, top bar with breadcrumb · signature: the visitor book page of who is inside, ruled, with the evacuation print as the one primary · states: full, loading, empty, error
+ * axes: light/grotesk/warm · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the evidence is the brand theme and the visitor book, no reference archive in this run */
+
+.wordmark { display: inline-flex; align-items: center; gap: var(--space-xs); font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; }
+.wordmark::before { content: ""; width: 5px; height: 1.05em; background: var(--color-accent); border-radius: 1px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-control); border: 1px solid var(--color-rule); background: var(--color-paper-2); color: var(--color-ink); font-weight: 500; font-size: var(--text-sm); text-decoration: none; cursor: pointer; white-space: nowrap; box-shadow: var(--shadow-key); transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out); white-space: nowrap; }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: translateY(1px); box-shadow: none; }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 1; background: var(--color-paper-3); color: var(--color-muted); box-shadow: none; cursor: not-allowed; }
+.btn-primary { background: var(--color-accent); border-color: color-mix(in oklab, var(--color-accent) 80%, var(--color-ink)); color: var(--color-accent-ink); }
+.btn-primary:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
+.btn-primary:disabled, .btn-primary[aria-disabled="true"] { background: var(--color-accent-soft); border-color: var(--color-rule); color: var(--color-muted); }
+.btn-lg { min-height: 48px; padding: 0 20px; font-size: var(--text-md); }
+.btn-block { width: 100%; }
+.btn-quiet { background: transparent; border-color: transparent; box-shadow: none; text-decoration: underline; text-underline-offset: 0.18em; }
+.btn-quiet:hover { background: var(--color-paper-3); }
+.spinner { width: 16px; height: 16px; border-radius: 50%; border: 2px solid color-mix(in oklab, var(--color-ink) 25%, transparent); border-top-color: var(--color-ink); animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.mono { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-muted); }
+.chip { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-xs); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 500; background: var(--color-paper-3); color: var(--color-ink-2); white-space: nowrap; }
+.chip-in { background: var(--color-green-soft); color: var(--color-ink); }
+.chip-signed { background: var(--color-green); color: var(--color-green-ink); }
+.chip-wait { background: var(--color-accent-soft); color: var(--color-ink); }
+.chip-error { background: var(--color-error-soft); color: var(--color-error-ink); }
+.field { display: block; position: relative; background: var(--color-paper-2); border: 1px solid var(--color-muted); border-radius: var(--radius-control); padding: var(--space-xs) var(--space-sm) var(--space-xs); min-height: 52px; }
+.field:focus-within { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.field .lbl { display: block; font-size: var(--text-xs); color: var(--color-muted); font-weight: 500; line-height: 1.3; }
+.field input, .field select, .field textarea { display: block; width: 100%; border: 0; padding: 0; margin: var(--space-3xs) 0 0; background: transparent; color: var(--color-ink); font-size: var(--text-md); outline: none; }
+.field input::placeholder { color: color-mix(in oklab, var(--color-muted) 80%, var(--color-paper)); }
+.field.is-error { border-color: var(--color-error); box-shadow: inset 0 0 0 1px var(--color-error); }
+.field-msg { font-size: var(--text-sm); color: var(--color-error-ink); margin-top: var(--space-2xs); }
+.field-hint { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-2xs); }
+.req { color: var(--color-error-ink); }
+.sheet { background: var(--color-paper-2); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.entry { background: var(--color-paper-2); border-radius: var(--radius-entry); box-shadow: 0 0 0 1px var(--color-ink), var(--shadow-lift); overflow: hidden; }
+.entry-head { background: var(--color-ink); color: var(--color-paper-2); padding: var(--space-sm) var(--space-md); display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); }
+.entry-head .k { font-weight: 500; }
+.entry-head .t { font-family: var(--font-outlier); }
+.entry-grid { background-color: var(--color-paper-2); background-image: linear-gradient(var(--color-grid) 1px, transparent 1px), linear-gradient(90deg, var(--color-grid) 1px, transparent 1px); background-size: 8px 8px; }
+.cells { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.cell { padding: var(--space-sm) var(--space-md); border-top: 1px solid var(--color-ink); background: color-mix(in oklab, var(--color-paper-2) 86%, transparent); }
+.cell:nth-child(odd) { border-right: 1px solid var(--color-ink); }
+.cell.wide { grid-column: 1 / -1; border-right: 0; }
+.cell .lbl { display: block; font-size: var(--text-xs); color: var(--color-muted); font-weight: 500; }
+.cell .v { font-weight: 500; }
+.sig { width: 100%; height: auto; color: var(--color-ink); }
+.qr-bg { fill: var(--color-paper-2); }
+.qr-dots { fill: var(--color-ink); }
+.state-label { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; letter-spacing: 0; color: var(--color-muted); margin: 0 0 var(--space-xs); max-width: none; }
+.state-h { font-family: var(--font-display); font-weight: 600; letter-spacing: var(--tracking-display); font-size: var(--text-lg); line-height: 1.2; color: var(--color-ink); }
+.skel { display: block; background: var(--color-skeleton); border-radius: 4px; height: 12px; }
+.notice { border-radius: var(--radius-card); padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); }
+.notice-error { background: var(--color-error-soft); color: var(--color-error-ink); }
+.notice-ok { background: var(--color-green-soft); color: var(--color-ink); }
+.notice-info { background: var(--color-paper-3); color: var(--color-ink-2); }
+
+.shell { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: 100vh; }
+.side { background: var(--color-paper-3); border-right: 1px solid var(--color-rule); padding: 20px var(--space-md); display: flex; flex-direction: column; gap: var(--space-lg); }
+.side nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3xs); }
+.side nav a { display: flex; justify-content: space-between; align-items: center; min-height: 40px; padding: 0 var(--space-sm); border-radius: var(--radius-control); color: var(--color-ink-2); text-decoration: none; font-weight: 500; font-size: var(--text-sm); }
+.side nav a:hover { background: color-mix(in oklab, var(--color-paper-2) 70%, transparent); }
+.side nav a[aria-current="page"] { background: var(--color-accent); color: var(--color-accent-ink); }
+.side nav .count { font-family: var(--font-outlier); font-size: var(--text-xs); }
+.side-site { font-size: var(--text-sm); }
+.side-site strong { display: block; font-weight: 500; }
+.side-foot { margin-top: auto; font-size: var(--text-sm); color: var(--color-ink-2); border-top: 1px solid var(--color-rule); padding-top: var(--space-md); display: grid; gap: var(--space-xs); }
+.side-foot a { font-weight: 500; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); padding: var(--space-sm) 32px; border-bottom: 1px solid var(--color-rule); background: var(--color-paper); }
+.crumb { font-size: var(--text-sm); color: var(--color-muted); }
+.crumb ol { list-style: none; display: flex; gap: var(--space-xs); margin: 0; padding: 0; }
+.crumb li + li::before { content: "/"; margin-right: var(--space-xs); color: var(--color-rule); }
+.crumb [aria-current] { color: var(--color-ink); font-weight: 500; }
+.top-tools { display: flex; align-items: center; gap: var(--space-xs); }
+.tool { min-height: 36px; padding: 0 var(--space-sm); font-size: var(--text-sm); }
+.avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--color-ink); color: var(--color-paper-2); display: grid; place-items: center; font-size: var(--text-xs); font-weight: 500; }
+.main { padding: var(--space-lg) 32px 48px; display: grid; gap: var(--space-lg); align-content: start; max-width: 1192px; }
+.page-head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-lg); }
+.page-head h1 { font-size: var(--text-3xl); max-width: none; }
+.page-head p { color: var(--color-muted); margin-top: var(--space-xs); }
+.actions { display: flex; gap: var(--space-xs); flex-wrap: wrap; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+thead th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-sm); border-bottom: 1px solid var(--color-ink); white-space: nowrap; }
+tbody td { padding: var(--space-sm); border-bottom: 1px solid var(--color-rule); vertical-align: middle; }
+tbody tr:hover { background: color-mix(in oklab, var(--color-paper-3) 55%, transparent); }
+td .who { font-weight: 500; color: var(--color-ink); display: block; }
+td .sub { color: var(--color-muted); display: block; }
+td.num, th.num { text-align: right; }
+.ledger { background: var(--color-paper-2); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--space-2xs) var(--space-xs) var(--space-xs); }
+.ledger-foot { display: flex; justify-content: space-between; padding: var(--space-sm) var(--space-sm) var(--space-2xs); border-top: 2px solid var(--color-ink); margin-top: -1px; font-weight: 500; }
+.states { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); }
+.state { background: var(--color-paper-2); border-radius: var(--radius-card); padding: var(--space-md); box-shadow: 0 0 0 1px var(--color-rule); display: grid; gap: var(--space-sm); align-content: start; }
+.state .state-h { font-size: var(--text-md); }
+.state p { font-size: var(--text-sm); color: var(--color-ink-2); }
+.section-title { font-size: var(--text-xl); max-width: none; }
+.row-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); margin-bottom: var(--space-xs); }
+
+.mono-head { font-family: var(--font-display); font-variant-numeric: tabular-nums; }
+td:first-child.mono { font-size: var(--text-md); font-weight: 500; }
+
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+  <a class="wordmark" href="app-dentro.html">Visiporta</a>
+  <div class="side-site"><strong>Oficina Chamberí</strong><span class="muted">Calle de Santa Engracia 54, Madrid</span></div>
+  <nav aria-label="Panel"><ul><li><a href="app-dentro.html" aria-current="page"><span>Dentro ahora</span><span class="count">7</span></a></li><li><a href="app-visitas.html"><span>Visitas</span></a></li><li><a href="app-visitas-nueva.html"><span>Nueva visita</span></a></li><li><a href="app-sede.html"><span>Sede</span></a></li></ul></nav>
+  <div class="side-foot"><span>Prueba gratuita: quedan 18 días</span><a href="#">Activar suscripción, 29 € al mes</a></div>
+</aside>
+<div>
+  <header class="top">
+    <nav class="crumb" aria-label="Ruta"><ol><li>Oficina Chamberí</li><li aria-current="page">Dentro ahora</li></ol></nav>
+    <div class="top-tools">
+      <button class="btn tool" type="button" aria-label="Idioma: español">ES</button>
+      <button class="btn tool" type="button" aria-label="Cambiar a tema oscuro">Tema oscuro</button>
+      <span class="avatar" aria-label="Lucía Ferrer, responsable de la sede">LF</span>
+    </div>
+  </header>
+  <main class="main">
+
+<div class="page-head">
+  <div>
+    <h1>Dentro ahora: <span class="mono-head">7 visitas</span></h1>
+    <p>Lunes 14 de diciembre de 2026, 12:27. Quien no marque salida sale a las <span class="mono">20:00</span>.</p>
+  </div>
+  <div class="actions">
+    <a class="btn" href="app-visitas-nueva.html">Nueva visita</a>
+    <button class="btn" type="button">Descargar CSV</button>
+    <button class="btn btn-primary btn-lg" type="button">Imprimir lista de evacuación</button>
+  </div>
+</div>
+<section class="ledger" aria-labelledby="t-dentro">
+  <h2 id="t-dentro" class="visually-hidden">Visitas dentro del edificio</h2>
+  <table>
+    <thead><tr><th scope="col">Entrada</th><th scope="col">Visitante</th><th scope="col">Viene a ver</th><th scope="col">Acuerdo</th><th scope="col">Origen</th><th scope="col" class="num">Lleva dentro</th><th scope="col" class="num"><span class="visually-hidden">Acciones</span></th></tr></thead>
+    <tbody><tr>
+<td class="mono">08:52</td>
+<td><span class="who">Raúl Ortega Méndez</span><span class="sub">Climatización Ortega</span></td>
+<td><span class="who">Marta Ibáñez</span><span class="sub">Administración</span></td>
+<td><span class="chip chip-signed">Acuerdo v3 firmado</span></td>
+<td>QR</td>
+<td class="num mono">3 h 35 min</td>
+<td class="num"><button class="btn tool" type="button">Marcar salida</button></td>
+</tr><tr>
+<td class="mono">09:40</td>
+<td><span class="who">Ana Ruiz Calvo</span><span class="sub">Gestoría Ruiz</span></td>
+<td><span class="who">Jorge Salvatierra</span><span class="sub">Ventas</span></td>
+<td><span class="chip chip-signed">Acuerdo v3 firmado</span></td>
+<td>Pre-registro</td>
+<td class="num mono">2 h 47 min</td>
+<td class="num"><button class="btn tool" type="button">Marcar salida</button></td>
+</tr><tr>
+<td class="mono">10:05</td>
+<td><span class="who">Bartolomé Fernández de Córdoba y Valenzuela</span><span class="sub">Instalaciones Eléctricas del Henares S.L.</span></td>
+<td><span class="who">Marta Ibáñez</span><span class="sub">Administración</span></td>
+<td><span class="chip chip-signed">Acuerdo v3 firmado</span></td>
+<td>Recepción</td>
+<td class="num mono">2 h 22 min</td>
+<td class="num"><button class="btn tool" type="button">Marcar salida</button></td>
+</tr><tr>
+<td class="mono">10:31</td>
+<td><span class="who">Clara Montiel</span><span class="sub">Estudio Montiel</span></td>
+<td><span class="who">Iñaki Etxeberria</span><span class="sub">Proyectos</span></td>
+<td><span class="chip chip-signed">Acuerdo v3 firmado</span></td>
+<td>QR</td>
+<td class="num mono">1 h 56 min</td>
+<td class="num"><button class="btn tool" type="button">Marcar salida</button></td>
+</tr><tr>
+<td class="mono">11:12</td>
+<td><span class="who">Samuel Okafor</span><span class="sub">Okafor Traducciones</span></td>
+<td><span class="who">Jorge Salvatierra</span><span class="sub">Ventas</span></td>
+<td><span class="chip chip-signed">Acuerdo v3 firmado</span></td>
+<td>QR</td>
+<td class="num mono">1 h 15 min</td>
+<td class="num"><button class="btn tool" type="button">Marcar salida</button></td>
+</tr><tr>
+<td class="mono">11:48</td>
+<td><span class="who">Lucía Prieto</span><span class="sub">Limpiezas Prieto</span></td>
+<td><span class="who">Marta Ibáñez</span><span class="sub">Administración</span></td>
+<td><span class="chip chip-signed">Acuerdo v3 firmado</span></td>
+<td>QR</td>
+<td class="num mono">39 min</td>
+<td class="num"><button class="btn tool" type="button">Marcar salida</button></td>
+</tr><tr>
+<td class="mono">12:20</td>
+<td><span class="who">Hugo Navas</span><span class="sub">Mensajería Navas</span></td>
+<td><span class="who">Recepción</span><span class="sub"></span></td>
+<td><span class="chip chip-signed">Acuerdo v3 firmado</span></td>
+<td>QR</td>
+<td class="num mono">7 min</td>
+<td class="num"><button class="btn tool" type="button">Marcar salida</button></td>
+</tr></tbody>
+  </table>
+  <div class="ledger-foot"><span>7 personas dentro, todas con el acuerdo firmado</span><span class="muted">Actualizado a las <span class="mono">12:27</span></span></div>
+</section>
+<section aria-labelledby="t-esperadas">
+  <div class="row-head"><h2 id="t-esperadas" class="section-title">Esperadas hoy</h2><span class="muted">Visitas programadas que aún no han llegado</span></div>
+  <div class="ledger">
+    <table>
+      <thead><tr><th scope="col">Hora</th><th scope="col">Visitante</th><th scope="col">Viene a ver</th><th scope="col">Acuerdo</th><th scope="col" class="num"><span class="visually-hidden">Acciones</span></th></tr></thead>
+      <tbody><tr>
+<td class="mono">13:00</td>
+<td><span class="who">Teresa Gil</span><span class="sub">Asesoría Gil y Asociados</span></td>
+<td>Iñaki Etxeberria</td>
+<td><span class="chip chip-in">Firmó el acuerdo ayer</span></td>
+<td class="num"><button class="btn btn-quiet tool" type="button">Reenviar enlace</button></td>
+</tr><tr>
+<td class="mono">16:30</td>
+<td><span class="who">Pablo Durán</span><span class="sub">Durán Seguros</span></td>
+<td>Jorge Salvatierra</td>
+<td><span class="chip chip-wait">Aún no ha firmado</span></td>
+<td class="num"><button class="btn btn-quiet tool" type="button">Reenviar enlace</button></td>
+</tr></tbody>
+    </table>
+  </div>
+</section>
+<section aria-labelledby="t-estados">
+  <h2 id="t-estados" class="section-title" style="margin-bottom:12px">Otros estados de esta pantalla</h2>
+  <div class="states">
+    <div class="state">
+      <h3 class="state-label">Cargando</h3>
+      <span class="skel" style="width:40%"></span>
+      <span class="skel" style="width:92%;height:36px"></span>
+      <span class="skel" style="width:92%;height:36px"></span>
+      <span class="skel" style="width:70%;height:36px"></span>
+    </div>
+    <div class="state">
+      <h3 class="state-label">Vacío</h3>
+      <p class="state-h">No hay nadie dentro</p>
+      <p>El QR de la entrada está activo. Cuando un visitante firme, aparece aquí con su hora de entrada.</p>
+      <div class="actions"><a class="btn" href="app-sede.html">Ver el cartel del QR</a><a class="btn" href="app-visitas-nueva.html">Programar una visita</a></div>
+    </div>
+    <div class="state">
+      <h3 class="state-label">Error</h3>
+      <div class="notice notice-error">No pudimos cargar la lista. La conexión se cortó a las <span class="mono">12:27</span>.</div>
+      <p>Si suena una alarma, la última lista impresa sigue valiendo. Pruebe de nuevo en unos segundos.</p>
+      <div class="actions"><button class="btn btn-primary" type="button">Reintentar</button></div>
+    </div>
+  </div>
+</section>
+
+  </main>
+</div>
+</div>
+</body>
+</html>

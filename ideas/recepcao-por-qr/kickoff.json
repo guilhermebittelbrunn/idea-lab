@@ -1,50 +1,468 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Visiporta",
-    "tagline": "Registro de visitas que o seu DPO aceita.",
-    "problem": "Escritórios e coworkings pequenos registram visitantes num caderno ou numa planilha: o anfitrião não sabe que a visita chegou, o termo fica sem assinatura, os nomes ficam à vista do visitante seguinte e, quando o DPO, o jurídico ou um simulado de evacuação pergunta, ninguém prova quem entrou nem quem ainda está no prédio.",
-    "audience": "Escritório ou coworking de 10 a 50 pessoas, na Espanha e no Brasil, que recebe clientes e prestadores todos os dias e já foi cobrado por DPO, jurídico ou auditoria sobre o registro de visitas. Persona: a office manager ou responsável administrativa que escolhe e paga a ferramenta no cartão da empresa, sem pedir aprovação de TI.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Espanha: Sede, € 29 por mês ou € 290 por ano, por sede, sem imposto.\nBrasil: Sede, R$ 149 por mês ou R$ 1.490 por ano, por sede, sem imposto.\nAnual com dois meses de desconto. 30 dias de teste sem cartão; cancelamento a qualquer momento pelo portal da Stripe. Um plano só no MVP; sede extra e plano com integrações ficam para depois.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Vizito (€ 29,95 por sede e mês, QR e termo, sem exclusão de registros)\nVillo (US$ 15 a US$ 20 por mês, QR e termo, em inglês)\nInstaCheckin (grátis numa sede; termo e pré-registro no pago, a partir de US$ 49)\nKisi (Basic grátis; termo no Pro, a partir de US$ 199)\nSwipedOn (US$ 55 a US$ 169 por mês)\nEnvoy (a partir de US$ 131 por mês)\nIRIGuest, SignInSafe, Lobbipad, Archie (Espanha e México)\nTimeTec VMS e Visitor PASS (grátis, Brasil)\nHID Visitor Manager, Wise Offices e Senior (prédios e grandes empresas, Brasil)\nCaderno, Google Forms e planilha",
-    "defaultLocale": "es"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Visiporta",
+        "tagline": "Registro de visitas que o seu DPO aceita.",
+        "problem": "Escritórios e coworkings pequenos registram visitantes num caderno ou numa planilha: o anfitrião não sabe que a visita chegou, o termo fica sem assinatura, os nomes ficam à vista do visitante seguinte e, quando o DPO, o jurídico ou um simulado de evacuação pergunta, ninguém prova quem entrou nem quem ainda está no prédio.",
+        "audience": "Escritório ou coworking de 10 a 50 pessoas, na Espanha e no Brasil, que recebe clientes e prestadores todos os dias e já foi cobrado por DPO, jurídico ou auditoria sobre o registro de visitas. Persona: a office manager ou responsável administrativa que escolhe e paga a ferramenta no cartão da empresa, sem pedir aprovação de TI.",
+        "valueProposition": "O visitante lê o QR, assina o termo no próprio celular e o anfitrião é avisado por e-mail; a recepção vê quem está no prédio agora e os registros se apagam no prazo que a empresa define. Sem tablet na recepção.",
+        "mode": "subscription",
+        "pricing": "Espanha: Sede, € 29 por mês ou € 290 por ano, por sede, sem imposto.\nBrasil: Sede, R$ 149 por mês ou R$ 1.490 por ano, por sede, sem imposto.\nAnual com dois meses de desconto. 30 dias de teste sem cartão; cancelamento a qualquer momento pelo portal da Stripe. Um plano só no MVP; sede extra e plano com integrações ficam para depois.",
+        "successMetric": "Sedes que registram ao menos 20 visitas nos 30 dias de teste e assinam no fim dele; meta do primeiro trimestre: 40 sedes pagantes.",
+        "outOfScope": "Impressão de crachá, tablet ou quiosque de recepção, integração com catraca ou fechadura, aviso por Slack, Teams ou WhatsApp, foto e documento do visitante, várias sedes num painel e equipe com vários usuários por sede.",
+        "competitors": "Vizito (€ 29,95 por sede e mês, QR e termo, sem exclusão de registros)\nVillo (US$ 15 a US$ 20 por mês, QR e termo, em inglês)\nInstaCheckin (grátis numa sede; termo e pré-registro no pago, a partir de US$ 49)\nKisi (Basic grátis; termo no Pro, a partir de US$ 199)\nSwipedOn (US$ 55 a US$ 169 por mês)\nEnvoy (a partir de US$ 131 por mês)\nIRIGuest, SignInSafe, Lobbipad, Archie (Espanha e México)\nTimeTec VMS e Visitor PASS (grátis, Brasil)\nHID Visitor Manager, Wise Offices e Senior (prédios e grandes empresas, Brasil)\nCaderno, Google Forms e planilha",
+        "defaultLocale": "es"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": false,
+        "uploads": false,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Responsável pela sede",
+            "description": "Office manager ou recepção: cria a sede, cadastra anfitriões e termos, pré-registra visitas, vê quem está dentro, exporta a lista e paga a assinatura."
+        },
+        {
+            "name": "Visitante",
+            "description": "Sem conta: lê o QR, preenche os dados, assina o termo no celular e registra a saída pelo link do e-mail."
+        },
+        {
+            "name": "Anfitrião",
+            "description": "Sem conta: só recebe o aviso por e-mail quando a visita chega."
+        },
+        {
+            "name": "Admin",
+            "description": "Dono do produto: gerencia usuários, cobrança e suporte pelo admin do core."
+        }
+    ],
+    "rules": "Nome e e-mail do visitante são obrigatórios; empresa e telefone só se a sede ligar o campo. Nada de documento nem foto.\nO aviso de dados (quem trata, finalidade, prazo, como pedir exclusão) aparece antes da assinatura e não pode ser desligado.\nUma visita sem termo assinado não entra em 'Dentro agora'.\nCada visita guarda a versão do termo que foi assinada; editar o termo cria uma versão nova e não muda as visitas antigas.\nA visita é apagada (com a assinatura) quando passa o prazo de guarda da sede, contado da entrada. Prazo de 7 a 730 dias.\nQuem não marcou saída sai na hora de saída automática da sede, com a saída marcada como automática.\nO link de saída vale uma vez e só até a saída; depois mostra que a saída já foi registrada.\nO e-mail ao visitante leva só a cópia do termo, o link de saída e o nome do produto no rodapé; o e-mail dele não é usado para mais nada.\nO produto não diz que a assinatura vale como prova em juízo nem que deixa a empresa em conformidade; diz que registra data, hora e o texto mostrado.\nSem assinatura ativa depois dos 30 dias, o QR mostra 'registro indisponível, fale com a recepção' e o painel fica só para leitura e exportação.\nUma assinatura cobre uma sede; o MVP tem uma sede por conta.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "ex.: Oficina Chamberí"
+                },
+                {
+                    "name": "endereço",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "aparece no cartaz e no termo"
+                },
+                {
+                    "name": "código do QR",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "gerado, 8 caracteres, entra na rota pública /v/<código>; pode ser trocado, o que invalida o cartaz antigo"
+                },
+                {
+                    "name": "idioma padrão",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "es, pt ou en; o visitante pode trocar no formulário"
+                },
+                {
+                    "name": "prazo de guarda (dias)",
+                    "type": "número",
+                    "required": true,
+                    "notes": "de 7 a 730; padrão 30"
+                },
+                {
+                    "name": "saída automática",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "hora do dia em que quem não marcou saída sai sozinho; padrão 20:00"
+                },
+                {
+                    "name": "campos pedidos",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "empresa e telefone ligáveis; nome e e-mail sempre"
+                },
+                {
+                    "name": "encarregado de dados",
+                    "type": "e-mail",
+                    "required": false,
+                    "notes": "aparece no aviso de dados ao visitante"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "host",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "term",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "visit",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "O local que recebe visitas; cada sede tem um QR fixo e é a unidade da assinatura.",
+            "id": "site",
+            "name": "Sede"
+        },
+        {
+            "fields": [
+                {
+                    "name": "nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "e-mail",
+                    "type": "e-mail",
+                    "required": true,
+                    "notes": "recebe o aviso de chegada"
+                },
+                {
+                    "name": "área",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "ajuda o visitante a achar a pessoa na lista"
+                },
+                {
+                    "name": "ativo",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "inativo some da lista do visitante"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "site",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "visit",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Pessoa da empresa que recebe a visita e o aviso por e-mail.",
+            "id": "host",
+            "name": "Anfitrião"
+        },
+        {
+            "fields": [
+                {
+                    "name": "título",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "ex.: Acuerdo de confidencialidad"
+                },
+                {
+                    "name": "idioma",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "es, pt ou en"
+                },
+                {
+                    "name": "texto",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "parte de um modelo pronto; editável"
+                },
+                {
+                    "name": "versão",
+                    "type": "número",
+                    "required": true,
+                    "notes": "sobe a cada edição; a visita guarda a versão assinada"
+                },
+                {
+                    "name": "ativo",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "um ativo por idioma"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "site",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "visit",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Texto que o visitante lê e assina: confidencialidade, regras de segurança e o aviso de dados.",
+            "id": "term",
+            "name": "Termo"
+        },
+        {
+            "fields": [
+                {
+                    "name": "nome do visitante",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "e-mail do visitante",
+                    "type": "e-mail",
+                    "required": true,
+                    "notes": "recebe a cópia do termo e o link de saída"
+                },
+                {
+                    "name": "empresa",
+                    "type": "texto",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "telefone",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "só se a sede ligar o campo"
+                },
+                {
+                    "name": "anfitrião",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "origem",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "QR, pré-registro ou recepção"
+                },
+                {
+                    "name": "status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "esperada, dentro, saiu"
+                },
+                {
+                    "name": "data marcada",
+                    "type": "data",
+                    "required": false,
+                    "notes": "só no pré-registro"
+                },
+                {
+                    "name": "entrada",
+                    "type": "data",
+                    "required": false,
+                    "notes": "data e hora"
+                },
+                {
+                    "name": "saída",
+                    "type": "data",
+                    "required": false,
+                    "notes": "data e hora; marca se foi pelo visitante, pela recepção ou automática"
+                },
+                {
+                    "name": "versão do termo assinada",
+                    "type": "referência",
+                    "required": false,
+                    "notes": "termo e versão"
+                },
+                {
+                    "name": "assinatura",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "traço em SVG; sem upload de arquivo"
+                },
+                {
+                    "name": "token de saída",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "aleatório, vale até a saída"
+                },
+                {
+                    "name": "apagar em",
+                    "type": "data",
+                    "required": true,
+                    "notes": "entrada + prazo de guarda da sede"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "site",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "host",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "term",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Um registro de entrada e saída, com o termo assinado.",
+            "id": "visit",
+            "name": "Visita"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeira venda: do cadastro à assinatura",
+            "steps": "A responsável chega pela busca (\"libro de visitas digital\") e começa o teste de 30 dias sem cartão.\nNo onboarding dá nome e idioma, cria a sede com endereço e prazo de guarda.\nCadastra os anfitriões (nome e e-mail).\nEscolhe o termo pronto em espanhol ou português e ajusta o texto.\nBaixa o cartaz A5 com o QR e cola na entrada.\nA primeira visita entra; o anfitrião recebe o aviso e a lista 'Dentro agora' mostra a pessoa.\nPerto do fim do teste, recebe o e-mail com o número de visitas e assina pela Stripe (€ 29 ou R$ 149 por mês, por sede)."
+        },
+        {
+            "name": "Entrada pelo QR",
+            "steps": "O visitante lê o QR com a câmera do celular e abre /v/<código>.\nPreenche nome, e-mail, empresa e escolhe o anfitrião na lista.\nLê o aviso de dados e o termo no idioma dele.\nAssina com o dedo e confirma.\nO anfitrião recebe o e-mail de chegada; o visitante recebe a cópia do termo com data, hora e o link de saída.\nA visita entra em 'Dentro agora'."
+        },
+        {
+            "name": "Visita marcada (pré-registro)",
+            "steps": "A responsável cria a visita com nome, e-mail, anfitrião e data.\nO visitante recebe o link, preenche e assina antes de vir.\nNa chegada, lê o QR, digita o e-mail e confirma a entrada com um toque.\nO anfitrião recebe o aviso."
+        },
+        {
+            "name": "Visitante sem celular",
+            "steps": "A recepção abre 'Nova visita' no painel e escolhe 'Registrar agora'.\nPreenche os dados com o visitante, vira a tela para ele assinar.\nA visita entra como dentro, com origem recepção."
+        },
+        {
+            "name": "Saída e evacuação",
+            "steps": "O visitante toca 'Registrar saída' no e-mail ou na tela de confirmação.\nOu a recepção marca a saída na lista.\nNa hora de saída automática da sede, quem ficou sai sozinho, marcado como automático.\nNum alarme, a recepção abre 'Dentro agora' e imprime ou baixa a lista em PDF pelo navegador ou CSV."
+        },
+        {
+            "name": "Exclusão no prazo",
+            "steps": "Uma rotina diária apaga as visitas cuja data 'apagar em' passou, com assinatura e e-mail.\nO painel mostra quantas visitas saem na próxima semana."
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão",
+                "formulário de contato enviado",
+                "erro no envio"
+            ],
+            "panel": "web",
+            "name": "Landing (es)",
+            "route": "/es",
+            "purpose": "Levar a office manager que foi cobrada pelo DPO a começar o teste de 30 dias sem cartão; mostra o registro como ele chega, o preço de € 29 por sede e o prazo de guarda",
+            "notes": "Termo principal: libro de visitas digital. Sem logos, números ou depoimentos inventados.",
+            "design": "es.html"
+        },
+        {
+            "states": [
+                "vazio",
+                "erro de validação",
+                "visita marcada encontrada",
+                "sede sem assinatura ativa",
+                "carregando"
+            ],
+            "panel": "web",
+            "name": "Entrada do visitante",
+            "route": "/v/[codigo]",
+            "purpose": "O visitante, no próprio celular, diz quem é e quem veio ver",
+            "notes": "Sem conta. Idioma trocável no topo. Lista de anfitriões com busca.",
+            "entityId": "visit",
+            "design": "v-codigo.html"
+        },
+        {
+            "states": [
+                "sem assinatura",
+                "assinado",
+                "enviando",
+                "confirmado",
+                "erro no envio"
+            ],
+            "panel": "web",
+            "name": "Termo e assinatura",
+            "route": "/v/[codigo]/firma",
+            "purpose": "O visitante lê o aviso de dados e o termo e assina com o dedo; ao confirmar, vê que o anfitrião foi avisado e o link de saída",
+            "notes": "O aviso de dados vem antes do termo e não pode ser pulado.",
+            "entityId": "visit",
+            "design": "v-codigo-firma.html"
+        },
+        {
+            "states": [
+                "pronto para sair",
+                "saída registrada",
+                "link já usado",
+                "link inválido"
+            ],
+            "panel": "web",
+            "name": "Saída do visitante",
+            "route": "/v/salida/[token]",
+            "purpose": "O visitante registra a saída pelo link do e-mail, sem tablet nem recepção",
+            "entityId": "visit",
+            "design": "v-salida-token.html"
+        },
+        {
+            "states": [
+                "com visitas",
+                "vazio",
+                "carregando",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Dentro agora",
+            "route": "/app/dentro",
+            "purpose": "A recepção vê quem está no prédio agora, marca saídas e, num alarme, imprime ou baixa a lista de evacuação",
+            "notes": "Tela principal do painel. A planta não entra no MVP: a lista é o objeto.",
+            "entityId": "visit",
+            "design": "app-dentro.html"
+        },
+        {
+            "states": [
+                "com visitas",
+                "vazio",
+                "carregando",
+                "erro",
+                "filtro sem resultado"
+            ],
+            "panel": "app",
+            "name": "Registro de visitas",
+            "route": "/app/visitas",
+            "purpose": "Histórico das visitas com termo assinado, filtro por dia e anfitrião, exportação para auditoria e quantas visitas se apagam na próxima semana",
+            "entityId": "visit",
+            "design": "app-visitas.html"
+        },
+        {
+            "states": [
+                "vazio",
+                "erro de validação",
+                "enviando",
+                "link enviado"
+            ],
+            "panel": "app",
+            "name": "Nova visita",
+            "route": "/app/visitas/nueva",
+            "purpose": "Pré-registrar uma visita marcada (o visitante recebe o link) ou registrar agora quem chegou sem celular",
+            "entityId": "visit",
+            "design": "app-visitas-nueva.html"
+        },
+        {
+            "states": [
+                "configurada",
+                "sem anfitriões",
+                "salvando",
+                "erro ao salvar"
+            ],
+            "panel": "app",
+            "name": "Sede",
+            "route": "/app/sede",
+            "purpose": "Configurar a sede: cartaz com o QR, anfitriões, termo ativo por idioma, prazo de guarda e saída automática",
+            "entityId": "site",
+            "design": "app-sede.html"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#fc6b33",
+        "accentColor": "#246e3a",
+        "radius": "md",
+        "font": "Red Hat Text",
+        "style": "minimal",
+        "tone": "Clara, exata e calma: fala de datas, prazos e pessoas, com número e unidade, sem alarme nem promessa vaga.",
+        "references": "Tema Furrow da hallmark: papel manila #f5f1ea, tinta #14110f, tangerina #fc6b33 só como fundo com texto em tinta, verde #246e3a para dentro agora e termo assinado. Red Hat Display 600 nos títulos, Red Hat Text no texto, Red Hat Mono nas horas e datas. Material: livro de visitas de portaria e caderno de campo; a planta do escritório no lugar do mapa.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#fc6b33",
-    "accentColor": "#246e3a",
-    "radius": "md",
-    "font": "Red Hat Text",
-    "style": "minimal",
-    "tone": "Clara, exata e calma: fala de datas, prazos e pessoas, com número e unidade, sem alarme nem promessa vaga.",
-    "references": "Tema Furrow da hallmark: papel manila #f5f1ea, tinta #14110f, tangerina #fc6b33 só como fundo com texto em tinta, verde #246e3a para dentro agora e termo assinado. Red Hat Display 600 nos títulos, Red Hat Text no texto, Red Hat Mono nas horas e datas. Material: livro de visitas de portaria e caderno de campo; a planta do escritório no lugar do mapa.",
-    "logoUrl": ""
-  }
 }
