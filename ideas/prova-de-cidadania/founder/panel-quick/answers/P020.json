@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já tem app de loja que faz isso, e o USCIS e o YouTube dão as 128 perguntas de graça. Eu pagaria por algo em português que eu veja funcionando antes, mas não vou tirar dinheiro por um site que não conheço.",
+  "objection": "Por que pagar se já existe app que faz isso, e o material oficial é grátis? Não sei se esse site é melhor.",
+  "would_change_my_mind": "Poder testar umas perguntas de graça em português, no celular, e ver que abre rápido e que o áudio ajuda de verdade.",
+  "price_too_cheap": 1.99,
+  "price_cheap": 4.99,
+  "price_expensive": 14.99,
+  "price_too_expensive": 29.99
+}
