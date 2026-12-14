@@ -1,28 +1,27 @@
 ---
 etapa: monetize
 veredito: continue
-data: 2026-12-11
-resumo: "Aprovada: cada música deixa US$ 15,60 nos EUA (US$ 19,99) e US$ 3,81 no Brasil (R$ 39,90) depois dos custos. Recomendação: compra avulsa com pacote de 3 depois. A receita por cliente no ano fica perto de US$ 23, ainda abaixo de US$ 30."
+data: 2026-12-14
+resumo: "Aprovada: cobrança avulsa por música, com extras e pacote de 3 depois. Cada música deixa US$ 15,60 nos EUA (US$ 19,99) e US$ 3,81 no Brasil (R$ 39,90). A receita por cliente no ano fica perto de US$ 23, abaixo de US$ 30."
 ---
 
 # Monetização: Música de Presente
 
-> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-11
+> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-14
 >
-> Aprovada: cada música deixa US$ 15,60 nos EUA (US$ 19,99) e US$ 3,81 no Brasil (R$ 39,90) depois dos custos.
-> Recomendação: compra avulsa com pacote de 3 depois. A receita por cliente no ano fica perto de US$ 23, ainda
-> abaixo de US$ 30.
+> Aprovada: cobrança avulsa por música, com extras e pacote de 3 depois. Cada música deixa US$ 15,60 nos EUA
+> (US$ 19,99) e US$ 3,81 no Brasil (R$ 39,90). A receita por cliente no ano fica perto de US$ 23, abaixo de US$ 30.
 >
-> **Próximo passo:** em aberto, a escolha do modelo de cobrança no board. Com a resposta, o SEO calcula o custo
-> máximo por cliente a partir da contribuição por venda de cada mercado.
+> **Próximo passo:** o SEO calcula o custo máximo por cliente a partir da contribuição por venda de cada mercado.
 
 Câmbio usado em todo o arquivo: R$ 5,68 por dólar, fechamento de 2026-12-07
 ([Brasil 61](https://brasil61.com/n/dolar-fecha-em-queda-de-0-43-e-e-cotado-a-r-5-68-bras2617580.amp)).
 
 ## Modelo de cobrança
 
-**Recomendado: compra avulsa por música**, com a página do presente incluída, dois extras no checkout e um pacote de
-3 músicas oferecido depois da primeira compra. Ainda falta a escolha no board.
+**Compra avulsa por música**, com a página do presente incluída, dois extras no checkout e um pacote de 3 músicas
+oferecido depois da primeira compra. Era o modelo recomendado pelos números e foi o escolhido no board em
+2026-12-14.
 
 Por que avulsa: quem compra presente compra para uma data. Nenhum dos 100 compradores simulados disse que compraria
 mais de uma vez no primeiro mês, e várias respostas dizem "uma vez, para uma data específica, não todo mês". Os
@@ -36,7 +35,7 @@ recompra nem no painel nem nos concorrentes.
 
 | Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 | --- | --- | --- | --- |
-| **Avulso por música, com extras e pacote depois** (recomendado) | quem dá o presente, a cada data | EUA: US$ 19,99 x 1,1 + cerca de US$ 0,80 em extras ≈ **US$ 23** (R$ 131). Brasil: R$ 39,90 x 1,1 + R$ 2 ≈ R$ 46 (**US$ 8**) | CustomSong e FlowSong cobram US$ 24,99 por música; GiftSong, a partir de US$ 17,99; Innovario, R$ 89 |
+| **Avulso por música, com extras e pacote depois** (escolhido) | quem dá o presente, a cada data | EUA: US$ 19,99 x 1,1 + cerca de US$ 0,80 em extras ≈ **US$ 23** (R$ 131). Brasil: R$ 39,90 x 1,1 + R$ 2 ≈ R$ 46 (**US$ 8**) | CustomSong e FlowSong cobram US$ 24,99 por música; GiftSong, a partir de US$ 17,99; Innovario, R$ 89 |
 | Escada de três preços do rascunho (letra US$ 4,99, música US$ 19,99, música com página US$ 29,99) | quem dá o presente | EUA: cerca de US$ 22, porque o degrau de US$ 29,99 passa do teto que o painel aceita (US$ 25,03) e o de US$ 4,99 vende a letra que um chatbot dá de graça. Brasil: parecido com o avulso, cerca de US$ 8 | Songfinch tem música humana a partir de US$ 179 e "Instant Song" mais barata; ninguém achado vende só a letra |
 | Pacote de 3 músicas como oferta principal (US$ 44,99 ou R$ 89,90) | quem presenteia mãe, pai e mais alguém no ano | US$ 45 (R$ 256) para quem compra o pacote; Brasil R$ 89,90 (US$ 15,83). Exige decidir três presentes de uma vez, na primeira visita | Songfinch tem página de pacotes ([play.songfinch.com/os-bundles](https://play.songfinch.com/os-bundles), conteúdo não lido: a página falhou); FlowSong vende volume a outro público |
 | Assinatura anual "Calendário de datas" (US$ 19,99 por ano, 3 músicas) | quem cadastra várias datas | **US$ 19,99** (R$ 114); Brasil R$ 39,90 por ano (US$ 7,02). Rende menos que uma música avulsa e entrega três: o custo de API triplica | nenhum concorrente achado vende isso a quem presenteia |
@@ -141,7 +140,7 @@ Consulta em 2026-12-11. Fontes também em [`founder/cfo-sources.md`](founder/cfo
 
 ## Perguntas em aberto
 
-- **Modelo de cobrança** (no board): compra avulsa com pacote depois (recomendada), escada de três preços,
-  pacote de 3 como oferta principal ou assinatura anual.
+- Quantos clientes compram o pacote de 3 depois da primeira música. Com 15% nos EUA, a receita média chega a cerca
+  de US$ 29 e o Potencial de receita pode subir para 3; o lançamento mede.
 - O teste cego da letra e da pronúncia contra o CustomSong e o Suno grátis ainda não foi feito. Sem ele, a nota de
   Disposição a pagar fica em 3.
