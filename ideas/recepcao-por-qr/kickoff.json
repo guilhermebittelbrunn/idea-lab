@@ -1,7 +1,7 @@
 {
   "version": 1,
   "product": {
-    "name": "",
+    "name": "Visiporta",
     "tagline": "Registro de visitas que o seu DPO aceita.",
     "problem": "Escritórios e coworkings pequenos registram visitantes num caderno ou numa planilha: o anfitrião não sabe que a visita chegou, o termo fica sem assinatura, os nomes ficam à vista do visitante seguinte e, quando o DPO, o jurídico ou um simulado de evacuação pergunta, ninguém prova quem entrou nem quem ainda está no prédio.",
     "audience": "Escritório ou coworking de 10 a 50 pessoas, na Espanha e no Brasil, que recebe clientes e prestadores todos os dias e já foi cobrado por DPO, jurídico ou auditoria sobre o registro de visitas. Persona: a office manager ou responsável administrativa que escolhe e paga a ferramenta no cartão da empresa, sem pedir aprovação de TI.",

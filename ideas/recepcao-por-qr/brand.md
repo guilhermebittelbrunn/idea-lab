@@ -2,16 +2,16 @@
 etapa: brand
 veredito: continue
 data: 2026-12-14
-resumo: "Escolha do nome em aberto: quatro nomes passaram, dois funcionam em espanhol, português e inglês. Recomendado: Visiporta, com .com, .es, .com.br, .com.mx e .pt livres. Voz, cores (contraste AA) e fonte já definidas, no tema Furrow."
+resumo: "Aprovada: o produto se chama Visiporta, que se diz igual em espanhol, português e inglês, com .com, .com.br, .es, .com.mx e .pt livres. Tema Furrow, tangerina e verde com contraste AA, Red Hat Display e Text."
 ---
 
-# Marca: nome em aberto (recomendado Visiporta)
+# Marca: Visiporta
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-14
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-14
 >
-> Escolha do nome em aberto: quatro nomes passaram, dois funcionam em espanhol, português e inglês. Recomendado: Visiporta, com .com, .es, .com.br, .com.mx e .pt livres. Voz, cores (contraste AA) e fonte já definidas, no tema Furrow.
+> Aprovada: o produto se chama Visiporta, que se diz igual em espanhol, português e inglês, com .com, .com.br, .es, .com.mx e .pt livres. Tema Furrow, tangerina e verde com contraste AA, Red Hat Display e Text.
 >
-> **Próximo passo:** a pessoa escolhe o nome no board; com a resposta, a Marca grava o nome aqui e no `kickoff.json`, e as Telas desenham com ele.
+> **Próximo passo:** as Telas desenham o MVP com o nome Visiporta, as cores e a fonte daqui. Os registros oficiais de marca e os perfis nas redes ficam para conferir antes da Graduação.
 
 ## Nome
 
@@ -49,21 +49,19 @@ Perfis: o GitHub responde 404 para os quatro nomes (livre). Instagram, LinkedIn 
 nome sem login, então não dá para saber por script, e a busca na web não achou perfil com nenhum dos quatro. Essa
 conferência é manual, no próprio app, antes da Graduação. Nada disso é parecer jurídico.
 
-**Recomendado: Visiporta.** É o único dos quatro com o `.com` e o domínio de todos os países de lançamento e de
+**Escolhido: Visiporta**, a recomendação, aprovada no board em 2026-12-14. É o único dos quatro com o `.com` e o domínio de todos os países de lançamento e de
 expansão livres, e se diz igual nos três idiomas. Em português é literal: a visita na porta. Em espanhol, "porta"
 não é a palavra para porta, mas "portal" é como se chama a entrada do prédio na Espanha, e o nome lê como
 "portal de visitas". Em inglês, visit + portal. O risco é o prefixo "Visi", comum na categoria; o nome inteiro não
 se parece com nenhum concorrente do [`founder/competitors.md`](founder/competitors.md), e o VisiPORT da CommScope
 é hardware de cabeamento, outro produto.
 
-Entrario é a segunda opção global e diz mais ("o livro de entradas", como diário), mas o `.com` já tem dono e o
-começo "Entr" aparece em apps de acesso, como o Entrify. Entralista e Aquidentro são nomes locais, claros na
-Espanha e no Brasil e opacos em inglês. Se um deles for o escolhido, a política pede um nome global já checado
-para a expansão em inglês, e o Visiporta serve.
+Entrario era a segunda opção global e diz mais ("o livro de entradas", como diário), mas o `.com` já tem dono e o
+começo "Entr" aparece em apps de acesso, como o Entrify. Entralista e Aquidentro eram nomes locais, claros na
+Espanha e no Brasil e opacos em inglês. Como o Visiporta funciona nos três idiomas, não há nome local nem
+descritor obrigatório por mercado: o descritor abaixo acompanha o nome só na página e no cartaz do QR.
 
 ## Por idioma
-
-Com o nome recomendado. Se a escolha for outra, a tagline e o descritor continuam os mesmos.
 
 | Idioma | Como se diz | Tagline | Descritor |
 | --- | --- | --- | --- |
@@ -152,8 +150,8 @@ Do tema, a marca leva a cor, a letra e as superfícies; o layout de cada tela é
 
 ## Perguntas em aberto
 
-1. **Nome:** Visiporta (recomendado), Entrario, Entralista ou Aquidentro. Pergunta feita no board.
-2. **Marca nos registros oficiais:** INPI, USPTO, EUIPO, IMPI e WIPO, nas classes 9 e 42, antes da Graduação.
-3. **Perfis:** Instagram, LinkedIn e X conferidos à mão no app, antes da Graduação.
-4. **Parecer jurídico** sobre a assinatura na tela, por país, que o `market.md` já deixou como pendência: até lá a
+1. **Marca nos registros oficiais:** Visiporta no INPI, USPTO, EUIPO, IMPI e WIPO, nas classes 9 e 42, antes da
+   Graduação.
+2. **Perfis:** `visiporta` no Instagram, LinkedIn e X, conferido à mão no app, antes da Graduação.
+3. **Parecer jurídico** sobre a assinatura na tela, por país, que o `market.md` já deixou como pendência: até lá a
    copy não promete validade jurídica.
