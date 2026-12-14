@@ -2,12 +2,12 @@
   "id": "P015",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu uso o que o consultor de ISO indicou e não troco sem ele falar. Hoje mando o procedimento por e-mail e peço confirmação, funciona e não custa nada.",
-  "objection": "O auditor aceita registro de ciência sem assinatura ou login? Se ele reclamar, eu me exponho, e ainda são R$ 223 por mês que eu teria de justificar.",
-  "would_change_my_mind": "Meu consultor de ISO indicar a ferramenta e confirmar que o auditor aceita o 'li e entendi' por link.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 30,
-  "price_too_expensive": 60
+  "reason_code": "trust",
+  "reason": "Eu uso o que o meu consultor de ISO indica e não troco sem ele. Vendo isso solto, sem ele ter falado dessa ferramenta, eu não assino nada: continuo com a pasta do Drive e a planilha da lista mestra.",
+  "objection": "Eu preciso das não conformidades e da auditoria interna no mesmo sistema. Só controle de documentos me deixa com duas ferramentas, e 'sem módulos que você não usa' soa como sistema incompleto.",
+  "would_change_my_mind": "Meu consultor de ISO me dizer que é essa a ferramenta que ele quer que eu use, e a promessa de que não conformidades e auditoria interna entram depois no mesmo sistema.",
+  "price_too_cheap": 9,
+  "price_cheap": 20,
+  "price_expensive": 50,
+  "price_too_expensive": 90
 }

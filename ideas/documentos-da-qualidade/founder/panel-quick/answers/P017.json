@@ -1,13 +1,13 @@
 {
   "id": "P017",
-  "buys": false,
-  "purchases_first_month": 0,
+  "buys": true,
+  "purchases_first_month": 1,
   "reason_code": "trust",
-  "reason": "Hoje eu resolvo com pasta no Drive e planilha, e funciona. Pagar R$ 223 por mês só faz sentido se eu tiver certeza de que o auditor aceita o registro de ciência sem login nem assinatura.",
-  "objection": "O auditor aceita um 'li e entendi' por link, sem assinatura ou login? Sem isso, o relatório de evidências não vale nada para mim.",
-  "would_change_my_mind": "Um caso de empresa certificada que passou na auditoria com esse registro, ou um teste gratuito em que eu monte a lista mestra e mostre ao meu auditor.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 49,
-  "price_too_expensive": 89
+  "reason": "Se o consultor de ISO indicou, eu uso. Ele sabe o que o auditor quer ver e eu já não tenho tempo de ficar comparando ferramenta.",
+  "objection": "A planilha e o Google Forms já resolvem e são de graça. US$ 39 em dólar pesa, e eu teria de convencer a diretoria a pagar todo mês.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 70
 }

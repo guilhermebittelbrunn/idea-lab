@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Minha lista mestra está no Excel e as pastas no Drive, e o auditor nunca reclamou. Pagar R$ 223 por mês para trocar uma coisa que já funciona eu só faço se alguém me cobrar.",
-  "objection": "O auditor aceita registro de ciência sem assinatura ou login? Se ele quiser ver quem leu com identificação de verdade, esse 'li e entendi' por link não vale e eu pago por nada.",
-  "would_change_my_mind": "Ver um relatório de evidências desse sistema aprovado por um auditor da ISO 9001 de verdade, ou meu auditor dizendo que prefere isso ao que eu já mando por e-mail.",
+  "reason": "Hoje a planilha e o Google Forms resolvem e não custam nada, e o consultor só passa a cada dois ou três meses. Não vou trocar o que funciona por uma mensalidade em dólar sem comparar com outros dois sistemas.",
+  "objection": "R$ 223 por mês, em dólar, para fazer o que a planilha já faz de graça. Não sei se o auditor aceita o relatório do sistema nem se vou usar o bastante para compensar.",
+  "would_change_my_mind": "Uma versão grátis ou teste de 30 dias para migrar meus procedimentos, ou o meu consultor de ISO dizendo que o auditor já aceita esse relatório.",
   "price_too_cheap": 8,
-  "price_cheap": 18,
-  "price_expensive": 40,
-  "price_too_expensive": 75
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
 }

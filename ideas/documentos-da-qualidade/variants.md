@@ -46,3 +46,9 @@ Combina o plano do consultor com pt e es. Aquisição 3: diretório de consultor
 ## Escolha
 
 Nenhuma passou. Todas ficaram em 24: a Aquisição barata sobe de 2 para 3 só no canal do consultor, e a subida custa a Demanda (de 4 para 3), porque nenhum dado mostra quantos consultores existem nem que eles indicam ferramenta. A melhor para uma nova rodada é `consultor-es`, porque ataca os dois critérios mais baixos ao mesmo tempo. O que a faria passar: uma prova de canal (um consultor real, um programa de parceiros ou uma pré-venda) e um auditor que aceite o relatório de evidências.
+
+## Depois da lapidação (2026-12-14)
+
+A resposta do board foi "Lapidar e triar de novo". A lapidação (`refine.md`) trouxe a versão `indicacao`, que virou
+o `idea.md` atual: a PME paga e o consultor que indica ganha comissão. As notas acima são da ideia original e
+ficam como registro; a nota que vale é a do `triage.md` desta rodada.

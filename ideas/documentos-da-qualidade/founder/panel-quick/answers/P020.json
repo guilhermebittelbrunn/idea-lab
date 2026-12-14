@@ -2,12 +2,12 @@
   "id": "P020",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Eu uso a pasta do Drive e a planilha e funciona. Só trocaria se o consultor de ISO indicasse, e não conheço essa empresa.",
-  "objection": "Não conheço a empresa. E se o produto sumir com os meus documentos, o que eu falo na auditoria?",
-  "would_change_my_mind": "Meu consultor de ISO indicar e me garantir que posso exportar tudo a qualquer momento.",
-  "price_too_cheap": 10,
-  "price_cheap": 20,
-  "price_expensive": 40,
-  "price_too_expensive": 70
+  "reason_code": "habit",
+  "reason": "Minha lista mestra está no Excel e as pastas no Drive, e o auditor nunca reclamou. Só troco de ferramenta se ele exigir, então hoje não vejo motivo para pagar R$ 223 por mês.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login? Se ele não aceitar o 'li e entendi' por link, eu teria que manter o que já faço e pagaria em dobro.",
+  "would_change_my_mind": "Meu consultor de ISO ou o auditor dizer que a evidência gerada pelo sistema é aceita e que ele prefere assim.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 89
 }

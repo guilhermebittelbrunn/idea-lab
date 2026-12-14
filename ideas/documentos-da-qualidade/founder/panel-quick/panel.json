@@ -1,6 +1,6 @@
 {
  "n": 20,
- "seed": 21501,
+ "seed": 569607,
  "customer": {
   "business": "Documentos da Qualidade (controle de documentos da ISO 9001 para PMEs)",
   "target": "Responsável pela qualidade de PME certificada ou em certificação na ISO 9001, de 30 a 100 funcionários, no Brasil, que acumula a função com outras",
@@ -44,7 +44,7 @@
    {
     "name": "Segue o consultor",
     "share": 0.2,
-    "how": "Usa a ferramenta que o consultor de ISO indicou e não troca sem ele."
+    "how": "Usa a ferramenta que o consultor de ISO indicou e não troca sem ele; o consultor indicou esta ferramenta e recebe comissão por isso."
    },
    {
     "name": "Pesquisa preço",
@@ -82,5 +82,5 @@
    "o consultor de ISO visita a empresa a cada dois ou três meses"
   ]
  },
- "pitch": "Controle de documentos da ISO 9001 para a sua empresa, num único lugar e sem pagar por usuário.\nCada procedimento com versão vigente, quem elaborou, quem aprovou (um clique, por link no e-mail) e quando entrou em vigor.\nSeus funcionários recebem um link, leem e dão \"li e entendi\" sem criar conta; você vê quem leu e quem falta.\nO sistema avisa quando um documento precisa de revisão e gera a lista mestra e o relatório de evidências para a auditoria.\nUS$ 39 por mês (cerca de R$ 223) por empresa, com leitores e aprovadores ilimitados. Sem módulos que você não usa."
+ "pitch": "Controle de documentos da ISO 9001 para a sua empresa, num único lugar e sem limite de leitores nem de acessos ao mesmo tempo.\nCada procedimento com versão vigente, quem elaborou, quem aprovou (um clique, por link no e-mail) e quando entrou em vigor.\nSeus funcionários recebem um link, leem e dão \"li e entendi\" sem criar conta; você vê quem leu e quem falta.\nO sistema avisa quando um documento precisa de revisão e gera a lista mestra e o relatório de evidências para a auditoria.\nUS$ 39 por mês (cerca de R$ 223) por empresa, com leitores e aprovadores ilimitados. Sem módulos que você não usa.\nSeu consultor de ISO pode indicar a ferramenta e acompanhar a sua conta; ele recebe uma comissão do sistema, que não aumenta o seu preço."
 }

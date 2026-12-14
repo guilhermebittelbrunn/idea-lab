@@ -2,12 +2,12 @@
   "id": "P008",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Não conheço a empresa e acumulo a qualidade com outras funções; já tenho meus documentos em pasta e planilha, e o consultor aparece a cada dois ou três meses. Não vou colocar a base de procedimentos num produto novo sem saber se o auditor aceita.",
-  "objection": "E se o produto sumir com os meus documentos? Quem é a empresa por trás e o certificador aceita esse registro como evidência?",
-  "would_change_my_mind": "Teste grátis com exportação completa dos documentos, e o meu consultor de ISO ou um auditor confirmando que aceita o relatório.",
+  "reason_code": "habit",
+  "reason": "Minha lista mestra no Excel e as pastas no Drive funcionam e o auditor nunca reclamou. Pagar R$ 223 por mês por uma coisa que eu já resolvo de graça não faz sentido agora.",
+  "objection": "Não conheço a empresa. E se o produto sumir e eu perder os meus documentos e o histórico de aprovações?",
+  "would_change_my_mind": "O auditor ou o meu consultor dizer que a planilha não basta, ou um teste grátis em que eu importe os meus documentos e consiga exportar tudo de volta.",
   "price_too_cheap": 8,
-  "price_cheap": 20,
-  "price_expensive": 40,
-  "price_too_expensive": 80
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
 }

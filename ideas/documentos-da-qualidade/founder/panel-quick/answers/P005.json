@@ -2,12 +2,12 @@
   "id": "P005",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já pago um sistema de qualidade e tenho tudo no Drive e na planilha. Trocar dá trabalho de migrar, e eu acumulo a qualidade com outras funções, não tenho tempo para isso.",
-  "objection": "A planilha e o Google Forms já resolvem e são de graça. Para trocar, teria de migrar tudo e ter certeza de que o auditor aceita o relatório.",
-  "would_change_my_mind": "Importação dos meus documentos atuais em um dia e um mês grátis para testar numa auditoria interna.",
-  "price_too_cheap": 10,
-  "price_cheap": 20,
-  "price_expensive": 50,
-  "price_too_expensive": 90
+  "reason_code": "price",
+  "reason": "Minha lista mestra no Excel e as pastas no Drive funcionam, e só uso isso de verdade perto da auditoria. R$ 223 por mês o ano todo para isso eu não justifico para a diretoria.",
+  "objection": "Pagar mensalidade o ano inteiro por algo que eu abro só na semana da auditoria, quando já tenho planilha e Drive de graça.",
+  "would_change_my_mind": "O auditor apontar não conformidade no meu controle atual, ou um plano barato só para a época da auditoria, ou um teste grátis que importe minha planilha.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 20,
+  "price_too_expensive": 35
 }

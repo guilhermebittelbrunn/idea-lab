@@ -1,34 +1,35 @@
 # Product lens
 
-Score: 7/10 | Vote: FUND IF
+Score: 5/10 | Vote: FUND IF
 
 ## What is strong
 
-- Foco já cortado. O brief joga fora não conformidades, indicadores, auditoria interna, editor e assinatura com certificado. Sobra só o controle de documentos da cláusula 7.5. É o "dizer não" que a lente pede.
-- A frase única existe: controle de documentos da ISO 9001, com versão vigente, aprovação por link e ciência de leitura, por preço fixo por empresa. Cabe em uma linha.
-- Leitor sem login. Quem lê o procedimento clica no link e pronto. Esse é o momento de uso que mais conta, e a promessa de fricção zero para o funcionário combina com o "leitores ilimitados".
-- O relatório de evidências para a auditoria dá um fim claro para a experiência: o responsável abre a auditoria com a prova pronta. É o resultado que ele compra, não a lista de recursos.
-- O brief diz que não achou, em pt ou es, autoatendimento com preço fixo por empresa e leitores ilimitados. O produto começa por uma lacuna de experiência, não só de preço.
+- **O foco já é estreito.** O brief corta tudo que não é a cláusula 7.5: sem não conformidades, sem indicadores, sem auditoria interna, sem editor, sem painel de consultor no MVP. Isso é dizer não, que é o que esta lente pede.
+- **Uma frase serve de pitch.** "Controle de documentos da ISO 9001, com ciência de leitura sem limite de acessos e relatório pronto para a auditoria." Não exige parágrafo.
+- **A experiência de quem lê é curta de verdade.** O funcionário recebe um link, lê, confirma e sai, sem login. Esse é o momento do produto, e o brief o põe como diferencial frente ao teto de 5 acessos simultâneos do Portal ISO.
+- **O relatório de evidências fecha o ciclo.** O que o responsável da qualidade precisa no dia da auditoria é abrir uma tela e mostrar quem aprovou, quem leu e qual é a versão vigente. O brief trata isso como entrega central, não como extra.
+- **O loop do link enviado** faz de cada ciência de leitura um ponto de contato com o produto, o que está dentro da experiência e não colado nela.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. A experiência do primeiro uso não está descrita. O brief lista funções (versão, aprovação, ciência, revisão, lista mestra), mas não conta os primeiros cinco minutos do responsável de qualidade: ele tem dezenas de documentos em pasta e planilha, e precisa chegar à primeira lista mestra vigente. Se a importação for trabalhosa, o produto perde para a planilha que ele já tem.
-2. Costuras entre pessoas e sistemas. O fluxo passa por aprovador, funcionário leitor e auditor, tudo por link e e-mail. A ciência de leitura só vale se o responsável vê quem não leu e consegue cobrar sem sair da ferramenta. Se a cobrança fica fora, a promessa se quebra exatamente na emenda. O brief também não diz o que o auditor externo vê: um PDF de evidências que ele aceite é parte do produto.
-3. Escopo de 3 semanas contra uma lista longa de entregas visíveis: versões, aprovação, ciência, revisão agendada, lista mestra, relatório, painel do consultor e três idiomas. Cortar o que o cliente não vê (histórico, trilha, permissões) é o risco real de qualidade. A lente pede cuidado justamente com as partes que ninguém vê, e a trilha de versões é o que a auditoria examina.
+1. **O substituto grátis tem uma experiência que o produto não supera nos primeiros cinco minutos.** Pasta no Drive, planilha de lista mestra e Google Forms já fazem o trabalho, e o responsável já os domina. O brief traz 0 de 20 compradores simulados dispostos a comprar na versão sem comissão. Se o primeiro uso exigir cadastrar documentos, convidar pessoas e configurar revisão antes de qualquer valor aparecer, a planilha ganha. O produto precisa entregar a lista mestra pronta e o primeiro link de ciência enviado em poucos minutos, sem cadastro longo.
+2. **A experiência fica partida entre duas pessoas que nunca se encontram: o consultor e o responsável.** O consultor indica e ganha comissão, mas o MVP não tem painel dele. Quem indica não vê o que indicou, e o responsável recebe um produto que não foi desenhado para o consultor que o trouxe. O ponto de entrega entre os dois é a costura onde isso quebra, e o brief admite não ter acesso a nenhum consultor.
+3. **Valor que só aparece no dia da auditoria.** Ciência de leitura e revisão agendada são úteis semana a semana, mas o momento que justifica a assinatura é a auditoria, que acontece uma ou duas vezes por ano. Fora disso o produto é uma obrigação burocrática, e quem paga US$ 39 por mês por algo que abre duas vezes ao ano cancela. Sem um motivo de uso recorrente, a retenção cai.
 
 ## The questions I would ask the founder
 
-- Qual é a única coisa que o produto faz de forma brilhante: a ciência de leitura, a lista mestra ou o relatório de auditoria? Se tiver de lançar com uma só, qual?
-- Como o primeiro cliente sai de "tenho 40 arquivos numa pasta" para "lista mestra vigente"? Quanto tempo, e quem digita?
-- O que o funcionário vê ao abrir o link, e o que acontece se ele não confirmar a leitura?
-- O que o auditor recebe? Quem já mostrou esse relatório a um auditor de verdade e ouviu que serve?
-- O painel do consultor entra no MVP ou é segunda fase? O brief admite que não há acesso conhecido a consultores.
-- O que você cortaria se a semana 3 chegasse sem tudo pronto?
+- Descreva os primeiros cinco minutos: o que o responsável vê ao entrar, o que ele faz e o que já está pronto sem ele digitar?
+- Qual é a única coisa que o produto precisa fazer de forma brilhante: ciência de leitura, lista mestra ou relatório de auditoria? Se só uma entrasse, qual seria?
+- O que o responsável faz hoje com a planilha e o Forms, e o que acontece no produto que ele não consegue replicar em uma tarde?
+- Como é a tela que o funcionário abre pelo link? Quantos toques entre abrir e confirmar a leitura?
+- O que o consultor vê depois de indicar? Se nada, por que ele continuaria indicando?
+- Como o responsável traz os documentos que já tem? Importar uma pasta existente é parte do MVP ou ele recomeça do zero?
+- O relatório de evidências foi mostrado a algum auditor? Ele aceita o formato?
 
 ## If FUND IF: the conditions
 
-- Definir em uma frase o produto e a única função principal, e cortar o painel do consultor e os idiomas es e en do MVP se o prazo apertar.
-- Desenhar e testar com um responsável de qualidade real o caminho dos primeiros cinco minutos, incluindo a entrada dos documentos existentes.
-- Fechar o ciclo de ciência de leitura dentro da ferramenta: ver quem não leu e lembrar, sem planilha ao lado.
-- Mostrar o relatório de evidências a pelo menos uma pessoa que já passou por auditoria ISO 9001 e confirmar que ele serve como prova.
-- Manter a trilha de versão e aprovação no MVP, mesmo sem tela bonita, porque é o que a auditoria lê.
+- **Primeiro uso em menos de dez minutos**, com importação dos documentos existentes e lista mestra gerada, medido num teste com pelo menos três responsáveis de qualidade reais antes de construir o resto.
+- **Um protótipo do relatório de evidências validado por alguém que já passou por auditoria ISO 9001** (responsável de qualidade ou auditor), com aceite explícito do formato. Sem isso, o diferencial central é suposição.
+- **Um piloto com pelo menos um consultor real** antes de gastar o MVP inteiro, para saber o que ele precisa ver depois de indicar. Se nenhum consultor aceitar, o canal de indicação sai do plano e o produto precisa vender direto.
+- **Uma razão de uso entre auditorias** definida e visível no MVP (por exemplo, lembrete de revisão e pendências de ciência), para a assinatura não parecer um custo de duas vezes por ano.
+- **Escopo congelado nas três entregas** (documento vigente com aprovação, ciência de leitura, relatório). O resto do brief fica fora até um cliente pagar.

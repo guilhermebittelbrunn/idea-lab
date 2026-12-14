@@ -2,12 +2,12 @@
   "id": "P019",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu uso a ferramenta que o consultor de ISO indicou e não troco sem ele. Auditoria é uma vez por ano, então não sinto urgência de mexer nisso agora.",
-  "objection": "Só documentos não resolve: preciso de não conformidades e auditoria interna no mesmo sistema, e não vou manter dois sistemas.",
-  "would_change_my_mind": "O meu consultor de ISO recomendar a ferramenta e ela ter também não conformidades e auditoria interna.",
-  "price_too_cheap": 10,
+  "reason_code": "need",
+  "reason": "Já pago um sistema de qualidade completo e não vou manter dois só para documentos. Eu preciso de não conformidades e auditoria interna no mesmo lugar, e aqui só tem controle de documentos.",
+  "objection": "Só cobre documentos. Teria que pagar este e continuar pagando o outro, e ainda migrar tudo e treinar o pessoal.",
+  "would_change_my_mind": "Ter não conformidades e auditoria interna no mesmo sistema, por um preço total menor do que pago hoje, com importação dos meus documentos.",
+  "price_too_cheap": 8,
   "price_cheap": 20,
-  "price_expensive": 50,
-  "price_too_expensive": 90
+  "price_expensive": 45,
+  "price_too_expensive": 70
 }

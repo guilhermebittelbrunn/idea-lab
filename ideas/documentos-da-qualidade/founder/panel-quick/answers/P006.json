@@ -2,12 +2,12 @@
   "id": "P006",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Eu só abro isso na semana da auditoria. Pagar R$ 223 por mês o ano inteiro para usar uma semana não fecha. Hoje mando o procedimento por e-mail e peço confirmação, é chato mas não custa nada.",
-  "objection": "Pago o ano todo por uma ferramenta que uso uma semana. E ainda teria que cadastrar todos os documentos, e não tenho tempo para isso.",
-  "would_change_my_mind": "Um plano mais barato ou pago só no mês da auditoria, e importar meus documentos já existentes sem eu digitar tudo.",
-  "price_too_cheap": 15,
-  "price_cheap": 45,
-  "price_expensive": 110,
-  "price_too_expensive": 180
+  "reason_code": "habit",
+  "reason": "Meu consultor já cuida dos documentos e eu só olho isso na semana da auditoria. Não vou trocar o que já funciona por mais uma assinatura mensal.",
+  "objection": "Meu consultor ou meu sistema atual já cobre documentos, e eu não tenho tempo de migrar tudo e treinar o pessoal para um sistema novo.",
+  "would_change_my_mind": "Meu consultor me indicar a ferramenta e fazer a migração dos documentos por mim.",
+  "price_too_cheap": 10,
+  "price_cheap": 18,
+  "price_expensive": 40,
+  "price_too_expensive": 70
 }

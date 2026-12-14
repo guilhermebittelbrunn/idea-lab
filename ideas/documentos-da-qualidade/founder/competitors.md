@@ -1,6 +1,6 @@
 # Concorrentes: Documentos da Qualidade
 
-Consulta em 2026-12-11. A tabela completa está em `competitors.csv`. Preços de diretórios de software (Capterra, Software Advice, Hackceleration) e das páginas dos fornecedores; podem estar defasados.
+Consulta em 2026-12-11, atualizada em 2026-12-14 para a versão `indicacao`. A tabela completa está em `competitors.csv`. Preços de diretórios de software (Capterra, Software Advice, Hackceleration) e das páginas dos fornecedores; podem estar defasados.
 
 ## Quem cobra, do mais direto ao menos
 
@@ -49,3 +49,10 @@ Existe uma casa vazia: autoatendimento, preço fixo, pt e es, só documentos. Pe
 ## Quem copia mais rápido
 
 Portal ISO ou Isodoc lançando um plano só de documentos; o QuicklyDoc traduzindo e cortando o preço. Versão, aprovação e ciência são funções simples. Nada no produto se acumula com o uso, exceto o histórico de aprovações da empresa.
+
+## Atualização de 2026-12-14 (versão com comissão ao consultor)
+
+- **Teto de acessos no Portal ISO:** o Pacote Básico traz "10 usuários, 5 acessos simultâneos" e a Hack'celeration diz que o limite aperta na semana da auditoria ([Hackceleration](https://hackceleration.com/pt/labs/funcionalidades/sistema-de-gestao-da-qualidade-iso-9001), 2026-12-14). Quem diz é um concorrente; não achei reclamação de cliente.
+- **Quem paga comissão a consultor:** QMS2GO (participação recorrente enquanto o cliente indicado ficar ativo, com painéis de vários clientes, [QMS2GO](https://qms2go.com/partners)) e MyActiv (nível de revendedor para consultores de ISO, [MyActiv](https://myactiv.co.uk/?p=273)). Os dois só em inglês. Nenhum programa assim no Brasil nas buscas, em nenhum dos sistemas brasileiros listados acima.
+- **Onde achar o consultor no Brasil:** o oHub diz listar 645 consultorias para certificação ISO (número da plataforma, de várias normas) e o diretório da Advisera lista poucos consultores brasileiros ([oHub](https://www.ohub.com.br/empresas/consultoria-para-certificacao-iso/21), [Advisera](https://marketplace.advisera.com/brazil), 2026-12-14).
+- Reclamação sobre teto de usuários no Reclame Aqui: a página que parecia tratar do caso (BSoft Sistemas, 10 usuários cadastrados e 5 acessos simultâneos) não abriu (HTTP 403) e é de outro produto; não conta como evidência.

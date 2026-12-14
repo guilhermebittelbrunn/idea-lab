@@ -5,18 +5,23 @@ status: proposed
 etapa: idea
 veredito: continue
 data: 2026-12-11
-resumo: Rascunho pronto para a Triagem. Controle de documentos da ISO 9001 para PMEs, a US$ 39 por mês com leitores ilimitados (US$ 468 no primeiro ano). No Brasil, sistemas completos custam R$ 283 a R$ 290 por mês, então o preço sozinho não diferencia.
+resumo: Versão ajustada para a nova Triagem. Controle de documentos da ISO 9001 para PMEs, a US$ 39 por mês com leitores ilimitados, e o consultor de ISO que indica ganha comissão recorrente. A mudança ataca o canal, a nota mais baixa da triagem anterior.
 ---
 
 # Documentos da Qualidade
 
-> **Etapa:** Rascunhos (`/idea`) · **Resultado:** rascunho pronto, sem nota (a nota sai na Triagem) · 2026-12-11
+> **Etapa:** Rascunhos (`/idea`), ajustado na Triagem · **Resultado:** versão `indicacao`, sem nota (a nota sai na nova triagem) · 2026-12-14
 >
-> Controle de documentos da ISO 9001 para PMEs, a US$ 39 por mês com leitores ilimitados (US$ 468 no primeiro
-> ano). No Brasil, sistemas completos custam R$ 283 a R$ 290 por mês, então o preço sozinho não diferencia.
+> Controle de documentos da ISO 9001 para PMEs, a US$ 39 por mês com leitores ilimitados, e o consultor de ISO
+> que indica ganha comissão recorrente. No Brasil, sistemas completos custam R$ 283 a R$ 290 por mês, então o
+> preço sozinho não diferencia.
 >
-> **Próximo passo:** a Triagem precisa provar duas coisas: que os sistemas por usuário cobram ou travam a ciência
-> de leitura do funcionário, e que o consultor de ISO indica ferramenta aos clientes.
+> **Próximo passo:** a Triagem confere se a comissão muda a decisão de quem segue o consultor e se o consultor
+> de ISO indica ferramenta aos clientes.
+
+Versão `indicacao`, vinda do ajuste da ideia (`refine.md`). O que mudou em relação ao rascunho de 2026-12-11: o
+consultor que levar uma empresa ganha comissão recorrente, a ciência de leitura não tem teto de acessos
+simultâneos e o MVP ganha um link de indicação. A PME continua a pagar.
 
 > Para o responsável pela qualidade de uma PME certificada na ISO 9001: cada procedimento com a versão vigente,
 > quem aprovou e quem leu, e o relatório que o auditor pede pronto em um clique, sem pagar por usuário nem por
@@ -75,9 +80,12 @@ O menor produto que resolve:
   leitor, com o relatório de quem leu e quem falta.
 - Revisão periódica agendada, com aviso ao dono do documento.
 - Lista mestra gerada sozinha e relatório de evidências para a auditoria.
-- Painel do consultor: as empresas que ele atende, cada uma com as pendências de aprovação, leitura e revisão.
+- Link de indicação do consultor e a lista dos clientes indicados, cada um com o estado da conta (ativa,
+  cancelada) e o valor da comissão do mês. Sem teto de acessos simultâneos: 80 funcionários podem abrir o
+  procedimento ao mesmo tempo.
 
-Fica de fora: não conformidades, indicadores, auditorias internas, calibração, fornecedores e riscos (os outros
+Fica de fora: o painel do consultor com as pendências de aprovação, leitura e revisão de cada empresa (segunda
+fase), não conformidades, indicadores, auditorias internas, calibração, fornecedores e riscos (os outros
 módulos de um sistema de gestão da qualidade completo), edição do documento dentro do app (o arquivo continua
 sendo feito no Word ou no Google Docs) e assinatura com certificado digital.
 
@@ -105,9 +113,12 @@ empresa sem registro de quem aprovou e de quem leu.
   inclui 10 usuários; o 1factory exige no mínimo 10 a US$ 20 cada). A ciência de leitura de 80 funcionários do
   chão de fábrica estoura esse teto, ou fica de fora e volta para o papel. Aqui o leitor é ilimitado e não
   precisa de conta.
-- **Para o consultor:** nas páginas consultadas dos sistemas listados não aparece um painel com várias empresas
-  (a Triagem confere). Sem ele, o consultor que mantém dez clientes repete o trabalho em dez planilhas ou dez
-  contas.
+- **Contra o teto de acessos:** o Portal ISO inclui "10 usuários, 5 acessos simultâneos", e uma página de
+  comparação diz que o limite aperta na semana da auditoria, quando todo mundo entra ao mesmo tempo
+  ([Hackceleration](https://hackceleration.com/pt/labs/funcionalidades/sistema-de-gestao-da-qualidade-iso-9001),
+  consulta em 2026-12-14). A fonte é um concorrente, não um cliente reclamando.
+- **Para o consultor:** QMS2GO, ISO4docs e Conformio têm painel de vários clientes, só em inglês. Em pt e es, a
+  oferta é a indicação com comissão: o consultor leva a empresa e recebe enquanto ela assinar.
 
 O preço mais baixo não entra como diferencial: no Brasil, a diferença para o Portal ISO é de R$ 60 por mês, e o
 Portal ISO entrega mais módulos. O que a Triagem precisa confirmar é se a ciência de leitura sem limite de
@@ -115,9 +126,13 @@ leitores e o painel do consultor pesam mais que os módulos que ficam de fora.
 
 ## Primeiros clientes
 
-1. **Consultores de ISO como parceiros.** Cada consultor mantém o sistema de várias PMEs; um consultor que adota
-   traz de 5 a 20 empresas. Ele chega pelo LinkedIn, por grupos de consultores de qualidade e por associações
-   locais. Hipótese: a Triagem precisa achar evidência de que consultores indicam ferramenta aos clientes.
+1. **Consultores de ISO como indicadores, com comissão recorrente** (hipótese de 25%, igual ao que o QMS2GO
+   paga a quem indica; o percentual fecha no `/monetize`). Cada consultor mantém o sistema de várias PMEs; um
+   consultor que adota traz de 5 a 20 empresas. O oHub diz listar 645 fornecedores de consultoria para
+   certificação ISO no Brasil, número da própria plataforma e de várias normas
+   ([oHub](https://www.ohub.com.br/empresas/consultoria-para-certificacao-iso/21), consulta em 2026-12-14), e o
+   diretório da Advisera lista consultores em pt e es. Hipótese que a Triagem testa: o consultor aceita indicar
+   ferramenta por comissão. Não achei programa de parceiros desse tipo no Brasil.
 2. **Busca de cauda longa** em pt e es: "lista mestra de documentos modelo", "controle de documentos ISO 9001
    planilha", "control de documentos ISO 9001 plantilla", "ISO 9001 2026 transição documentos". Um modelo grátis
    da lista mestra para baixar leva ao cadastro.
@@ -162,6 +177,9 @@ de leitura.
 - **Quanto:** US$ 39 por mês (R$ 223). No primeiro ano, US$ 468 (R$ 2.672).
 - **Por que renova:** a assinatura vale enquanto a empresa mantiver o certificado, e a auditoria de manutenção
   é anual. A transição para a versão 2026 dá motivo para entrar agora.
+- **Comissão:** o consultor que indicar recebe parte da assinatura enquanto a empresa pagar (hipótese de 25%,
+  cerca de US$ 9,75 por mês sobre US$ 39). Com a comissão, a receita líquida por cliente indicado no primeiro ano
+  é de cerca de US$ 351 (R$ 2.004).
 - **Expansão possível, sem evidência ainda:** um plano para o consultor, com várias empresas no mesmo painel.
 
 O `/monetize` valida o preço por mercado. No Brasil, R$ 223 fica perto do Portal ISO (R$ 283), que entrega mais
