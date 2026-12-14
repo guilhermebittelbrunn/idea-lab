@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu faço no Canva e mando por e-mail, e a plataforma que uso já emite certificado. Pago US$ 19 por mês para resolver algo que hoje me custa só uns minutos por turma.",
+  "objection": "Não tem integração com a plataforma de curso, então eu ia exportar CSV e subir à mão toda turma, além de pagar por cima do que já uso. Também não sei se aluno liga para página de verificação.",
+  "would_change_my_mind": "Um plano grátis ou bem barato para poucas turmas por mês, ou prova de que certificado errado ou falsificado já me custou um cliente.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso o certificado que vem na área de membros da Hotmart e funciona. E o plano grátis do Certifier já tem página de validação, então não vou pagar US$ 19 por mês por isso.",
+  "objection": "Não integra com Hotmart nem Kiwify, então eu teria que exportar planilha toda vez, e a validação eu já consigo de graça em outro lugar.",
+  "would_change_my_mind": "Integração direta com Hotmart/Kiwify e um preço bem menor, tipo uns US$ 5 por mês.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 19
+}
