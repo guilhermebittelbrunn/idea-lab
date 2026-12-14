@@ -2,18 +2,18 @@
 etapa: brand
 veredito: continue
 data: 2026-12-14
-resumo: "Escolha do nome em aberto: quatro nomes passaram na checagem de domínio e de uso, e o recomendado é Almacanto (canto da alma), que se lê igual em português, espanhol e inglês e tem .com, .com.br e .app livres."
+resumo: "Aprovada: o nome é Canticor (cântico + coração), escolhido no card. Tem .com, .com.br e .app livres em 2026-12-14; o registro de marca no INPI, USPTO, EUIPO e IMPI fica para conferir antes da Graduação."
 ---
 
-# Marca: Música de Presente (nome em aberto)
+# Marca: Canticor
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-14
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-14
 >
-> Escolha do nome em aberto: quatro nomes passaram na checagem de domínio e de uso, e o recomendado é Almacanto
-> (canto da alma), que se lê igual em português, espanhol e inglês e tem .com, .com.br e .app livres.
+> Aprovada: o nome é Canticor (cântico + coração), escolhido no card. Tem .com, .com.br e .app livres em
+> 2026-12-14; o registro de marca no INPI, USPTO, EUIPO e IMPI fica para conferir antes da Graduação.
 >
-> **Próximo passo:** quem acompanha escolhe o nome no card. Com a resposta, a Marca grava o nome e a tagline no
-> `kickoff.json`, e as Telas desenham com o tema Spore descrito abaixo.
+> **Próximo passo:** as Telas desenham o site e a página do presente com o nome Canticor e o tema Spore descrito
+> abaixo.
 
 Idiomas-alvo, pelo [`market.md`](market.md): português (Brasil no lançamento, Portugal na expansão 1), inglês (EUA no
 lançamento; Reino Unido, Canadá e Austrália na expansão 3) e espanhol (México e Espanha na expansão 2; Colômbia,
@@ -57,26 +57,37 @@ Isto não é parecer jurídico: só um advogado de marcas confirma, e nada está
 
 **Perfis.** Instagram, TikTok e X exigem login para mostrar se um identificador existe, e esta etapa não tem
 navegador. A busca na web não achou perfil com nenhum dos quatro nomes, o que é indício, não confirmação. Confira
-`@almacanto` (ou o escolhido) no Instagram e no TikTok, onde o nicho está, antes do lançamento.
+`@canticor` no Instagram e no TikTok, onde o nicho está, antes do lançamento.
 
-### Escolhido: Almacanto (recomendado, à espera da resposta)
+### Escolhido: Canticor
 
-Almacanto junta duas palavras que existem iguais em português e espanhol e diz o que o presente é: uma canção que sai
-da história da família, não um arquivo de IA. Em inglês, "alma" já circula e o nome se diz e se escreve como se
-ouve, sem letra muda nem acento. É o único dos quatro que tem sentido nos dois idiomas do lançamento e no espanhol
-da expansão. O risco é soar espiritual demais; a voz abaixo puxa para o concreto (nomes, datas, a lembrança) para
-compensar.
+Quem acompanha escolheu Canticor no card, em 2026-12-14. Recomendei Almacanto; o board preferiu Canticor, e a
+marca segue com ele. Reconferi o domínio na mesma data: `canticor.com` (whois da Verisign), `canticor.com.br`
+(RDAP do Registro.br) e `canticor.app` (RDAP do Google Registry) continuam livres. Nada foi registrado.
 
-Contacanto descreve melhor o produto, mas só em português. Cantelia viaja bem e não diz nada. Canticor tem o peso
-religioso de "cântico".
+Como funciona em cada idioma:
+
+- **Português:** "cântico" é canção, e "cor" é coração em latim (o mesmo de "de cor", saber de coração). Lê-se
+  can-ti-CÓR, sem acento no nome.
+- **Espanhol:** "cántico" existe igual, e "cor" lembra "corazón". Lê-se can-ti-CÓR, como em português.
+- **Inglês:** lembra "canticle" e se escreve como se ouve: can-tih-CORE. Não tem sentido ruim.
+
+O risco é o peso religioso de "cântico" (canto de igreja). A voz compensa: fala do nome, da data e da lembrança,
+nunca de "louvor" ou "bênção", e o descritor ao lado do nome diz "música de presente" em cada idioma. Datas
+religiosas (Natal, batizado) não são o mote do lançamento; o calendário de entrada é Dia das Mães, Dia dos
+Namorados e aniversário.
+
+As alternativas que ficaram para trás: Almacanto (a recomendação, com sentido nos três idiomas), Contacanto (forte
+só em português) e Cantelia (viaja bem e não diz nada). Se a checagem de marca antes da Graduação barrar Canticor,
+Almacanto é a reserva, já com domínios checados.
 
 ## Por idioma
 
 | Idioma | Como se diz | Tagline | Descritor |
 | --- | --- | --- | --- |
-| pt (Brasil e Portugal) | al-ma-CAN-to | Você conta a história. A gente canta. | músicas de presente com a história de quem você ama |
-| en (EUA, Reino Unido, Canadá, Austrália) | al-muh-CAN-toe | You tell the story. We sing it. | custom songs for the people you love |
-| es (México, Espanha e demais) | al-ma-CAN-to | Tú cuentas la historia. Nosotros la cantamos. | canciones de regalo con la historia de quien quieres |
+| pt (Brasil e Portugal) | can-ti-CÓR | Você conta a história. A gente canta. | músicas de presente com a história de quem você ama |
+| en (EUA, Reino Unido, Canadá, Austrália) | can-tih-CORE | You tell the story. We sing it. | custom songs for the people you love |
+| es (México, Espanha e demais) | can-ti-CÓR | Tú cuentas la historia. Nosotros la cantamos. | canciones de regalo con la historia de quien quieres |
 
 Em Portugal, troque "a gente canta" por "nós cantamos". O descritor vai ao lado do nome no título das páginas e no
 perfil das redes, porque o nome sozinho não diz "música de presente".
@@ -153,7 +164,7 @@ Contraste calculado a partir dos tokens OKLCH do tema, pela fórmula da WCAG 2. 
   onda sonora, nota musical desenhada ou brilho neon de "IA".
 - **Movimento:** só de estado (o chip escolhido, o botão que clareia). A letra sincronizada na página do presente é
   a única coisa que se move sozinha, porque é o produto.
-- **Logo (briefing):** o nome em Young Serif, em minúsculas, sem símbolo no lançamento. O ícone de 32px é o "a" da
+- **Logo (briefing):** o nome em Young Serif, em minúsculas, sem símbolo no lançamento. O ícone de 32px é o "c" da
   Young Serif em rosa sobre o fundo `cellar`. Evite clave de sol, coração, fone de ouvido e onda sonora: são o que
   todo concorrente usa.
 - **Referências:** a imagem do tema em `.claude/skills/hallmark/references/themes/spore.jpg` (só a paleta, o tipo
@@ -166,6 +177,6 @@ autorização; a resposta à primeira reclamação oferece refazer antes de devo
 
 ## Perguntas em aberto
 
-- Qual nome: Almacanto (recomendado), Contacanto, Cantelia ou Canticor. Está no card.
-- Antes do `/graduate`: consultar o nome escolhido no INPI, USPTO, EUIPO, IMPI e WIPO, e os perfis no Instagram e
-  no TikTok, que esta etapa não conseguiu ver sem navegador.
+- Antes do `/graduate`: consultar Canticor no INPI, USPTO, EUIPO, IMPI e WIPO (classes 9, 41 e 42), e `@canticor`
+  no Instagram e no TikTok, que esta etapa não conseguiu ver sem navegador. Se a marca estiver tomada, Almacanto é
+  a reserva.
