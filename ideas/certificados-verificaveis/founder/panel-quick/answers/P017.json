@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A ideia de avisar o aluno na hora da reciclagem é boa, mas emito poucas turmas por ano e pagar assinatura mensal todo mês para usar duas ou três vezes não fecha. Hoje faço no Canva e na planilha e não gasto nada.",
+  "objection": "Pago mensalidade o ano inteiro e uso o serviço em poucos meses. Com o que eu ganho, US$ 19 por mês pesa.",
+  "would_change_my_mind": "Um plano por turma ou pacote de certificados avulso, sem mensalidade, e eu ver uma escola parecida com a minha que recuperou alunos para a reciclagem.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 19,
+  "price_too_expensive": 35
+}
