@@ -1,0 +1,24 @@
+{
+  "business": "Documentos da Qualidade — Espanha (lançamento), assinatura de € 29 por empresa e mês, em dólar a US$ 1,09 por euro",
+  "unit": "empresa-mês",
+  "price": 31.61,
+  "variable": [
+    {"label": "Comissão de 25% ao consultor que indicou (conservador: toda empresa indicada)", "cost": 7.90},
+    {"label": "Stripe, cartão europeu cobrado de conta brasileira (estimativa: 3,99% + 2% internacional + 2% conversão + R$ 0,39)", "cost": 2.60},
+    {"label": "Stripe Billing (0,7% do valor cobrado)", "cost": 0.22},
+    {"label": "Resend, ~200 e-mails por empresa e mês a US$ 0,90 por mil", "cost": 0.18},
+    {"label": "Firebase Blaze, Firestore e Storage de ~2 GB de documentos (estimativa)", "cost": 0.15}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro", "cost": 20},
+    {"label": "Resend Pro (50 mil e-mails)", "cost": 20},
+    {"label": "Domínio .com (US$ 12 por ano)", "cost": 1}
+  ],
+  "startup": [
+    {"label": "Revisão dos termos, do DPA e do contrato de parceria do consultor em espanhol e português por advogado (estimativa)", "cost": 400},
+    {"label": "Domínio, primeiro ano", "cost": 12}
+  ],
+  "days_per_month": 1,
+  "plan_per_day": 30,
+  "ramp_per_day": [1, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14]
+}

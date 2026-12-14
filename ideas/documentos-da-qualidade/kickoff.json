@@ -7,7 +7,7 @@
     "audience": "Pyme industrial ou de serviços com ISO 9001 e de 30 a 100 funcionários, na Espanha; a pessoa é o responsável pela qualidade (muitas vezes também administrativo), que acumula funções, usa planilha e Drive, e recebe indicação de um consultor externo de ISO.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "",
+    "pricing": "Espanha (lançamento): plano Empresa a € 29 por mês ou € 290 por ano, com 30 dias grátis; leitores e aprovadores ilimitados, até 3 editores.\nBrasil (expansão): plano Empresa a R$ 149 por mês ou R$ 1.490 por ano, com 30 dias grátis.\nArquivo grátis por 12 meses depois de cancelar (só leitura e exportação).\nParceiro (consultor de ISO) grátis: 25% de comissão recorrente ou 20% de desconto para o cliente indicado.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "Kawak (a partir de US$ 238 por mês, por módulo)\nIsolución Calidad (a partir de US$ 280 por mês)\nISOTools e Pensemos (por proposta)\nPortal ISO, Isodoc, Docnix e Qualisys (Brasil, R$ 283 a R$ 597 por mês)\nisoTracker e 1factory (por usuário, em inglês)\nQuicklyDoc (US$ 10.000 por ano, usuários ilimitados, em inglês)\nPasta compartilhada, planilha e Google Forms (grátis)",
@@ -15,7 +15,7 @@
   },
   "features": {
     "onboarding": true,
-    "payments": false,
+    "payments": true,
     "organizations": false,
     "notifications": true,
     "uploads": false,
