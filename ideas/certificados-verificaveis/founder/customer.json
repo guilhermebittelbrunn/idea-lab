@@ -1,0 +1,34 @@
+{
+  "business": "Emissão de certificados de treinamento com página de validação e aviso de vencimento (web app, assinatura mensal)",
+  "target": "Dono ou coordenador de empresa de treinamento, escola ou organizadora de eventos que emite certificados para turmas toda semana ou todo mês, no Brasil e no México",
+  "where": "Brasil e México, online",
+  "age": [26, 60],
+  "segments": [
+    {"name": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)", "share": 0.40, "income": [6000, 25000]},
+    {"name": "Escola de idiomas ou curso livre presencial", "share": 0.25, "income": [5000, 18000]},
+    {"name": "Produtor de curso ao vivo ou mentor", "share": 0.20, "income": [4000, 20000]},
+    {"name": "Organizador de eventos e congressos", "share": 0.15, "income": [5000, 25000]}
+  ],
+  "behaviours": [
+    {"name": "Canva com mala direta", "share": 0.30, "how": "Faz o certificado no Canva ou no Google Slides e manda por e-mail; já está acostumado e acha suficiente."},
+    {"name": "Usa a plataforma de curso", "share": 0.15, "how": "Vende pela Hotmart ou Kiwify e usa o certificado que já vem na área de membros."},
+    {"name": "Já testou ferramenta grátis", "share": 0.15, "how": "Conhece o plano grátis do Certifier ou do Wix e só paga se estourar o limite."},
+    {"name": "Perde venda de reciclagem", "share": 0.15, "how": "Treinamento vence em um a dois anos e ele não lembra o aluno na hora certa."},
+    {"name": "Cliente exige prova", "share": 0.15, "how": "A empresa contratante ou o auditor pede para conferir se o certificado é verdadeiro."},
+    {"name": "Cuidadoso com dados", "share": 0.10, "how": "Teme subir nome e e-mail dos alunos numa ferramenta nova."}
+  ],
+  "objections": [
+    "O Canva já resolve e é de graça",
+    "O plano grátis do Certifier já tem página de validação",
+    "Emito poucas turmas por ano e não vale uma assinatura mensal",
+    "A plataforma de curso que eu uso já emite o certificado",
+    "Meu aluno não liga para validar certificado",
+    "Não sei se essa ferramenta vai existir daqui a um ano"
+  ],
+  "habits": [
+    "você emite certificados de uma turma por semana ou por mês, a partir de uma planilha de presença",
+    "você já reenviou o mesmo certificado por e-mail ou WhatsApp para um aluno que perdeu o arquivo",
+    "você já corrigiu nome errado em certificado depois de impresso ou enviado",
+    "você participa de grupos de empresas de treinamento ou de produtores de curso no WhatsApp e no LinkedIn"
+  ]
+}

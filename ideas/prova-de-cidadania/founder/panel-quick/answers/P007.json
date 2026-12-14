@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Yo ya veo videos gratis en YouTube para prepararme y mi caso ni tiene fecha de entrevista todavía. No compro algo en internet que no me recomendó mi iglesia o el grupo de WhatsApp.",
+  "objection": "No conozco esta página y no sé si de verdad sirve, ni si es lo mismo que me van a preguntar. Si todavía no tengo fecha de entrevista, ¿para qué pago ahora?",
+  "would_change_my_mind": "Que mi iglesia, una ONG o alguien del grupo de WhatsApp que ya se naturalizó me diga que lo usó y le sirvió, y que haya una parte gratis para probar.",
+  "price_too_cheap": 2,
+  "price_cheap": 6,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}
