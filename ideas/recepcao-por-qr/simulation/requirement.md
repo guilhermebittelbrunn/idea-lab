@@ -1,0 +1,5 @@
+Who: Marta, an office manager at a 25-person agency or consultancy in Madrid (first launch market) or Belo Horizonte (second market). She decides and pays on her own with a company card.
+
+What: Visiporta is a visitor registration product. Visitors scan a fixed QR code at reception, fill in their details and sign the confidentiality or safety terms on their own phone, with no app or account. The host gets an email alert, and the company sees who is in the building at any moment, with automatic deletion of records after the retention period. Promise: every visit comes in with the terms signed, the host knows, and the record disappears on schedule. Price: 29 euros per site per month in Spain, 149 reais per site per month in Brazil, 30-day free trial without a card, annual plan with two months free.
+
+Questions: Would these buyers adopt it and pay that price, given free tools like InstaCheckin and cheaper ones like Villo at 15 to 20 dollars? Which objections appear most often (data trust, DPA, price in Brazil)? Which segment reacts best? What would turn a "no" into a "yes"?
