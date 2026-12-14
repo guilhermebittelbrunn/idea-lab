@@ -1,50 +1,459 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Canticor",
-    "tagline": "Você conta a história. A gente canta.",
-    "problem": "Dar um presente pessoal e emocionante a quem se ama custa caro (compositor humano: US$ 179 a US$ 300) ou dá trabalho (gerador de IA grátis exige prompt, letra e erra nomes), e quase ninguém entrega o resultado como um presente pronto para abrir.",
-    "audience": "Nicho: filho ou filha adulta de 28 a 45 anos que quer dar à mãe ou ao pai um presente que emocione. Persona: Camila, 34, analista de marketing em São Paulo, que procura um presente diferente uma semana antes da data e decide sozinha a compra.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Compra avulsa por música, com extras no checkout e pacote de 3 depois da primeira compra. Brasil: prévia grátis de 30 segundos; Música R$ 39,90 (duas versões, letra, página do presente com QR, refazer ou devolver em 7 dias); extras: versão instrumental R$ 6,90, outro estilo R$ 9,90; pacote Datas do ano com 3 músicas por R$ 89,90, oferecido depois da primeira compra. EUA: Música US$ 19,99; extras US$ 2,99 e US$ 4,99; pacote de 3 músicas US$ 44,99.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Songfinch\nCustomSong\nFlowSong\nGiftSong\nmusicmake.ai\nSongifted\nInnovario\nSuno grátis com ChatGPT",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Canticor",
+        "tagline": "Você conta a história. A gente canta.",
+        "problem": "Dar um presente pessoal e emocionante a quem se ama custa caro (compositor humano: US$ 179 a US$ 300) ou dá trabalho (gerador de IA grátis exige prompt, letra e erra nomes), e quase ninguém entrega o resultado como um presente pronto para abrir.",
+        "audience": "Nicho: filho ou filha adulta de 28 a 45 anos que quer dar à mãe ou ao pai um presente que emocione. Persona: Camila, 34, analista de marketing em São Paulo, que procura um presente diferente uma semana antes da data e decide sozinha a compra.",
+        "valueProposition": "A pessoa responde uma entrevista curta sobre quem vai receber, revisa a letra com os nomes do jeito que a família fala, ouve 30 segundos de graça e recebe a música em duas versões dentro de uma página do presente aberta por link ou QR, sem prompt e sem compositor.",
+        "mode": "subscription",
+        "pricing": "Compra avulsa por música, com extras no checkout e pacote de 3 depois da primeira compra. Brasil: prévia grátis de 30 segundos; Música R$ 39,90 (duas versões, letra, página do presente com QR, refazer ou devolver em 7 dias); extras: versão instrumental R$ 6,90, outro estilo R$ 9,90; pacote Datas do ano com 3 músicas por R$ 89,90, oferecido depois da primeira compra. EUA: Música US$ 19,99; extras US$ 2,99 e US$ 4,99; pacote de 3 músicas US$ 44,99.",
+        "successMetric": "Primeira venda em até 30 dias após o lançamento; depois, 1 compra a cada 4 prévias geradas e pelo menos 1 em cada 20 páginas do presente abertas virando prévia nova.",
+        "outOfScope": "Entrega agendada para a data\nLetra sincronizada com a música na página do presente\nPacote Datas do ano (3 músicas) e calendário de datas\nVídeo com fotos e a música\nVoz de artista real ou pedido \"na voz de\"\nApp nativo",
+        "competitors": "Songfinch\nCustomSong\nFlowSong\nGiftSong\nmusicmake.ai\nSongifted\nInnovario\nSuno grátis com ChatGPT",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": false,
+        "payments": true,
+        "organizations": false,
+        "notifications": false,
+        "uploads": true,
+        "magicLink": true,
+        "emails": true,
+        "analytics": true
+    },
+    "roles": [
+        {
+            "name": "Comprador",
+            "description": "Conta a história, revisa a letra, paga e envia a página do presente."
+        },
+        {
+            "name": "Admin",
+            "description": "Acompanha pedidos, gerações que falharam, refações e devoluções."
+        }
+    ],
+    "rules": "A prévia tem 30 segundos e cada e-mail gera no máximo duas prévias sem pagar.\nA letra só fica editável até o pagamento; depois, mudar a letra conta como a refação.\nCada compra dá direito a uma refação em até 7 dias; depois dela, ou no lugar dela, a devolução integral em até 7 dias.\nAs duas versões completas só são geradas depois que a Stripe confirma o pagamento (webhook), inclusive no Pix.\nA página do presente é pública por um endereço aleatório de 10 caracteres, não aparece em busca (noindex) e não pede conta.\nPedidos com nome de artista real, \"na voz de\" ou letra de música existente são recusados antes da geração.\nO modelo de música tem licença comercial; o comprador recebe o MP3 para uso pessoal.\nPreço por região: R$ 39,90 no Brasil (cartão ou Pix) e US$ 19,99 nos EUA (cartão).\nGeração que falha duas vezes vira status \"falhou\", avisa o admin e não cobra de novo.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "Nome de quem recebe",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "como aparece na página do presente"
+                },
+                {
+                    "name": "Como se fala",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "pronúncia escrita pelo comprador, ex.: Dulce = DUL-ci; vai para o modelo de música"
+                },
+                {
+                    "name": "Relação",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "mãe, pai, parceiro ou parceira, avó ou avô, amigo ou amiga, outro"
+                },
+                {
+                    "name": "Ocasião",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "aniversário, Dia das Mães, Dia dos Pais, Dia dos Namorados, aniversário de casamento, outra"
+                },
+                {
+                    "name": "Data do presente",
+                    "type": "data",
+                    "required": false,
+                    "notes": "aparece na página; não agenda envio no MVP"
+                },
+                {
+                    "name": "Apelidos",
+                    "type": "texto",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Lembranças",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "duas ou três memórias; mínimo de 80 caracteres"
+                },
+                {
+                    "name": "Coisas que só vocês entendem",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "piadas internas, frases da casa"
+                },
+                {
+                    "name": "Estilo",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "MPB acústico, sertanejo romântico, samba leve, pop, balada ao piano, forró"
+                },
+                {
+                    "name": "Idioma",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "pt-br, en, es"
+                },
+                {
+                    "name": "Letra",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "gerada pelo modelo de texto e editável até o pagamento"
+                },
+                {
+                    "name": "Status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "rascunho, letra pronta, prévia pronta, paga, gerando, pronta, falhou, devolvida"
+                },
+                {
+                    "name": "Recado",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "bilhete do comprador no topo da página do presente; até 280 caracteres"
+                },
+                {
+                    "name": "Endereço público",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "slug aleatório de 10 caracteres da página /p/<slug>; nasce no pagamento"
+                },
+                {
+                    "name": "Refações usadas",
+                    "type": "número",
+                    "required": true,
+                    "notes": "0 ou 1"
+                },
+                {
+                    "name": "Aberta em",
+                    "type": "data",
+                    "required": false,
+                    "notes": "primeira abertura da página do presente por quem recebe"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "version",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "photo",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "purchase",
+                    "kind": "1-1"
+                }
+            ],
+            "access": "owner",
+            "role": "O pedido: a história de quem recebe, a letra e a página do presente que nasce dela.",
+            "id": "song",
+            "name": "Música"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Música",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Tipo",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "prévia, completa A, completa B, instrumental"
+                },
+                {
+                    "name": "Arquivo",
+                    "type": "arquivo",
+                    "required": false,
+                    "notes": "MP3 no Cloud Storage; a prévia sai com 30 segundos"
+                },
+                {
+                    "name": "Duração",
+                    "type": "número",
+                    "required": false,
+                    "notes": "em segundos"
+                },
+                {
+                    "name": "Status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "na fila, gerando, pronta, falhou"
+                },
+                {
+                    "name": "Escolhida",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "só uma completa por música vai para a página do presente"
+                },
+                {
+                    "name": "Custo",
+                    "type": "dinheiro",
+                    "required": false,
+                    "notes": "custo da chamada à API de música, em US$, para o admin"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "song",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Um áudio gerado para a música: a prévia de 30 segundos ou uma das duas versões completas.",
+            "id": "version",
+            "name": "Versão"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Música",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Arquivo",
+                    "type": "arquivo",
+                    "required": true,
+                    "notes": "JPEG ou PNG até 8 MB; até 6 por música"
+                },
+                {
+                    "name": "Legenda",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "até 80 caracteres"
+                },
+                {
+                    "name": "Ordem",
+                    "type": "número",
+                    "required": true,
+                    "notes": ""
+                }
+            ],
+            "relations": [
+                {
+                    "target": "song",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Fotos que aparecem na página do presente.",
+            "id": "photo",
+            "name": "Foto"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Música",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Valor",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": "R$ 39,90 no Brasil, US$ 19,99 nos EUA, mais extras"
+                },
+                {
+                    "name": "Moeda",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "BRL, USD"
+                },
+                {
+                    "name": "Extras",
+                    "type": "lista de opções",
+                    "required": false,
+                    "notes": "instrumental (R$ 6,90 / US$ 2,99), outro estilo (R$ 9,90 / US$ 4,99)"
+                },
+                {
+                    "name": "Meio de pagamento",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "cartão, Pix"
+                },
+                {
+                    "name": "Status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "pendente, paga, devolvida"
+                },
+                {
+                    "name": "Id da sessão na Stripe",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Devolvida em",
+                    "type": "data",
+                    "required": false,
+                    "notes": ""
+                }
+            ],
+            "relations": [
+                {
+                    "target": "song",
+                    "kind": "1-1"
+                }
+            ],
+            "access": "admin",
+            "role": "O pagamento de uma música na Stripe, com os extras e a devolução.",
+            "id": "purchase",
+            "name": "Compra"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeira venda: da história à página do presente",
+            "steps": "Na landing, a pessoa ouve a música de exemplo e toca em \"Começar a história\"\nEntra com Google ou link no e-mail (a prévia é limitada a duas por e-mail)\nResponde a entrevista em cinco passos: quem recebe, como se fala o nome, lembranças, coisas que só vocês entendem, estilo\nO modelo de texto escreve a letra; a pessoa lê, edita e confirma\nO modelo de música gera a prévia de 30 segundos com o nome e uma lembrança\nA pessoa ouve, escolhe os extras e paga R$ 39,90 (cartão ou Pix pela Stripe)\nO webhook da Stripe marca a compra como paga e dispara as duas versões completas\nA pessoa escolhe a versão, sobe até 6 fotos, escreve o recado e copia o link ou baixa o QR\nUm e-mail confirma a compra com o link da página do presente"
+        },
+        {
+            "name": "Quem recebe abre o presente",
+            "steps": "Abre /p/<slug> pelo link ou QR, sem conta\nVê o nome, o recado e as fotos, e toca a música com a letra embaixo\nO primeiro acesso grava \"Aberta em\" e avisa o comprador por e-mail\nNo fim da página, \"Fazer uma para alguém\" leva à landing com a origem marcada"
+        },
+        {
+            "name": "Refazer ou devolver",
+            "steps": "Em até 7 dias da compra, o comprador pede para refazer na tela da música\nEscolhe o que mudar (estilo ou letra) e uma nova geração roda, uma vez só\nSe ainda não gostar, pede a devolução; o admin confirma e a Stripe devolve o valor\nA página do presente da música devolvida sai do ar"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão",
+                "exemplo tocando"
+            ],
+            "panel": "web",
+            "name": "Página inicial",
+            "route": "/",
+            "purpose": "Vender a primeira música: tocar a música de exemplo com a letra, dizer o preço, o prazo e a garantia, e levar à entrevista",
+            "notes": "A prévia de exemplo é o centro da página. Preço e garantia de 7 dias à vista, porque confiança é a maior trava do painel (37 de 100).",
+            "design": "index.png"
+        },
+        {
+            "states": [
+                "preenchendo",
+                "erro de validação",
+                "salvando",
+                "rascunho salvo"
+            ],
+            "panel": "app",
+            "name": "Entrevista",
+            "route": "/musicas/nova",
+            "entityId": "song",
+            "purpose": "Coletar a história de quem recebe em cinco passos curtos, com o campo \"como se fala\" ao lado do nome",
+            "notes": "Celular primeiro. Um passo por tela, barra de progresso em texto (passo 2 de 5).",
+            "design": "musicas-nova.png"
+        },
+        {
+            "states": [
+                "gerando letra",
+                "letra pronta",
+                "editando",
+                "erro na geração",
+                "pedido recusado"
+            ],
+            "panel": "app",
+            "name": "Revisar a letra",
+            "route": "/musicas/[id]/letra",
+            "entityId": "song",
+            "purpose": "Mostrar a letra gerada com os nomes destacados para a pessoa editar antes da prévia",
+            "notes": "Nomes e apelidos destacados em rosa para conferir a grafia.",
+            "design": "musicas-id-letra.png"
+        },
+        {
+            "states": [
+                "gerando prévia",
+                "prévia pronta",
+                "limite de prévias",
+                "pagamento pendente (Pix)",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Prévia e pagamento",
+            "route": "/musicas/[id]/previa",
+            "entityId": "song",
+            "purpose": "Tocar os 30 segundos, oferecer os extras e levar ao checkout da Stripe",
+            "notes": "Preço em Young Serif, rosa. Garantia em texto curto ao lado do botão.",
+            "design": "musicas-id-previa.png"
+        },
+        {
+            "states": [
+                "gerando versões",
+                "versões prontas",
+                "publicada",
+                "refação em andamento",
+                "falhou"
+            ],
+            "panel": "app",
+            "name": "Música pronta",
+            "route": "/musicas/[id]",
+            "entityId": "song",
+            "purpose": "Escolher entre as duas versões, subir fotos, escrever o recado e copiar o link ou baixar o QR",
+            "notes": "A ação principal é copiar o link do presente.",
+            "design": "musicas-id.png"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "com músicas",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Minhas músicas",
+            "route": "/musicas",
+            "entityId": "song",
+            "purpose": "Listar os pedidos com status, data do presente e se quem recebeu já abriu",
+            "notes": "",
+            "design": "musicas.png"
+        },
+        {
+            "states": [
+                "fechada (antes de tocar)",
+                "tocando",
+                "indisponível (devolvida)",
+                "não encontrada"
+            ],
+            "panel": "web",
+            "name": "Página do presente",
+            "route": "/p/[slug]",
+            "entityId": "song",
+            "purpose": "Entregar o presente: nome, recado, fotos, a música com a letra e o convite para fazer uma para alguém",
+            "notes": "Tema cellar (escuro). Sem conta, noindex.",
+            "design": "p-slug.png"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "com pedidos",
+                "erro"
+            ],
+            "panel": "admin",
+            "name": "Pedidos (admin)",
+            "route": "/admin/musicas",
+            "entityId": "purchase",
+            "purpose": "Acompanhar compras, gerações que falharam, refações e devoluções do dia",
+            "notes": "Tabela densa com filtro por status na URL.",
+            "design": "admin-musicas.png"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#140e09",
+        "accentColor": "#c86556",
+        "radius": "lg",
+        "font": "Instrument Sans",
+        "style": "friendly",
+        "tone": "Concreta, calorosa sem melar e franca sobre a IA e o prazo: fala do nome, da data e da lembrança, como alguém da família que sabe escrever.",
+        "references": "Tema Spore da hallmark (spore): versão lab (fundo #f1eadc) no site e cellar (fundo #0f0a06, rosa #e89f92) na página do presente. Young Serif nos títulos, nomes e preços; Instrument Sans no texto. Rosa #a74639 para link e texto pequeno no fundo claro. Fotos de casa à noite, luz de abajur; sem nota musical, onda sonora ou neon.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#140e09",
-    "accentColor": "#c86556",
-    "radius": "lg",
-    "font": "Instrument Sans",
-    "style": "friendly",
-    "tone": "Concreta, calorosa sem melar e franca sobre a IA e o prazo: fala do nome, da data e da lembrança, como alguém da família que sabe escrever.",
-    "references": "Tema Spore da hallmark (spore): versão lab (fundo #f1eadc) no site e cellar (fundo #0f0a06, rosa #e89f92) na página do presente. Young Serif nos títulos, nomes e preços; Instrument Sans no texto. Rosa #a74639 para link e texto pequeno no fundo claro. Fotos de casa à noite, luz de abajur; sem nota musical, onda sonora ou neon.",
-    "logoUrl": ""
-  }
 }

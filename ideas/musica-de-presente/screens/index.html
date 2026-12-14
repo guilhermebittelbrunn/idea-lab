@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x2480">
+<title>Canticor: músicas de presente com a história de quem você ama</title>
+<meta name="description" content="Canticor: músicas de presente com a história de quem você ama.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: Stage hero, Letter shape · genre: atmospheric · theme: spore (by request, from brand.md) · spore: lab
+ * paper: #f1eadc · accent: #c86556 · display: Young Serif · body: Instrument Sans
+ * nav: edge-aligned, wordmark with descriptor and one action · signature: the example song for Dona Dú, lyric with names highlighted · states: default, example playing
+ * axes: light-warm/roman-serif/warm-30 · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, conteúdo de exemplo escrito à mão para o nicho */
+@import url("./tokens.css");
+@import url("./base.css");
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font-family: var(--font-body); font-size: var(--text-md); font-weight: 600; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-accent-2); }
+.btn--secondary { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1.5px var(--color-ink-2); }
+.btn--secondary:hover { background: var(--color-paper-2); }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; transform: none; }
+.btn--block { width: 100%; }
+.link { color: var(--color-link); text-decoration: underline; text-underline-offset: 0.18em; }
+.link:hover { color: var(--color-ink); }
+.well { background: var(--color-paper-2); border-radius: var(--radius-card); }
+.grained { position: relative; isolation: isolate; }
+.grained::after { content: ""; position: absolute; inset: 0; z-index: var(--z-base); border-radius: inherit; pointer-events: none; opacity: var(--grain); mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.cellar .grained::after { mix-blend-mode: screen; }
+.grained > * { position: relative; z-index: calc(var(--z-base) + 1); }
+.label { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.muted { color: var(--color-muted); }
+.name { background: color-mix(in oklab, var(--color-accent) 30%, var(--color-paper)); color: var(--color-ink); border-radius: 4px; padding: 0 var(--space-2xs); }
+.chip { display: inline-flex; align-items: center; min-height: 32px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 500; background: var(--color-paper-3); color: var(--color-ink); }
+.chip--live { background: var(--color-accent); color: var(--color-accent-ink); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); }
+.field .hint { font-size: var(--text-sm); color: var(--color-muted); }
+.input, .textarea, .select { width: 100%; min-height: 44px; padding: var(--space-xs) var(--space-sm); border: 0; border-radius: 0; box-shadow: inset 0 0 0 1.5px var(--color-ink-2); background: var(--color-paper); color: var(--color-ink); font-size: var(--text-md); }
+.textarea { min-height: 112px; line-height: 1.5; resize: vertical; }
+.input:focus-visible, .textarea:focus-visible, .select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.input[aria-invalid="true"], .textarea[aria-invalid="true"] { box-shadow: inset 0 0 0 2px var(--color-error); }
+.error-text { font-size: var(--text-sm); color: var(--color-error); }
+.skeleton { background: var(--color-paper-3); border-radius: 6px; }
+.figure { font-family: var(--font-display); font-variant-numeric: lining-nums tabular-nums; line-height: 0.9; }
+.price { color: var(--color-link); }
+.cellar .price { color: var(--color-accent); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); display: grid; gap: var(--space-lg); }
+.states > h2 { font-size: var(--text-lg); }
+.state { display: grid; gap: var(--space-sm); padding: var(--space-md); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.state > .label { color: var(--color-ink-2); }
+.state > .btn:not(.btn--block) { justify-self: start; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-sm) var(--gutter); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-xl); color: var(--color-ink); text-decoration: none; letter-spacing: var(--tracking-display); }
+.avatar { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--color-paper-3); font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); text-decoration: none; }
+.play { display: inline-grid; place-items: center; width: 52px; height: 52px; flex: none; border: 0; border-radius: 50%; background: var(--color-accent); color: var(--color-accent-ink); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.play:hover { background: var(--color-accent-2); }
+.play:active { transform: scale(0.97); }
+.play svg { width: 20px; height: 20px; }
+.track { height: 4px; border-radius: 2px; background: var(--color-rule); position: relative; overflow: hidden; }
+.track > span { position: absolute; inset: 0 auto 0 0; background: var(--color-ink-2); border-radius: 2px; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows > li { display: flex; justify-content: space-between; gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.app { max-width: 480px; margin-inline: auto; padding: var(--space-lg) var(--gutter) var(--space-2xl); }
+.app h1 { font-size: var(--text-2xl); }
+
+:root { --text-display: clamp(2.6rem, 4.6vw, 4.4rem); --text-section: clamp(1.8rem, 2.6vw, 2.5rem); }
+.site-nav { display: flex; align-items: center; justify-content: space-between; padding-block: var(--space-md); }
+.brand { display: flex; align-items: baseline; gap: var(--space-sm); }
+.brand .wordmark { font-size: var(--text-2xl); }
+.site-nav ul { display: flex; align-items: center; gap: var(--space-lg); list-style: none; margin: 0; padding: 0; }
+.site-nav a:not(.btn):not(.wordmark) { color: var(--color-ink); text-decoration: none; font-size: var(--text-md); }
+.site-nav a:not(.btn):not(.wordmark):hover { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: center; padding-block: var(--space-2xl) var(--space-3xl); }
+.hero h1 { font-size: var(--text-display); max-width: 11ch; }
+.hero .lead { margin-top: var(--space-lg); font-size: var(--text-lg); color: var(--color-ink-2); max-width: 30ch; }
+.actions { display: flex; gap: var(--space-sm); margin-top: var(--space-xl); flex-wrap: wrap; }
+.terms { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.example { padding: var(--space-xl); box-shadow: var(--shadow-card); }
+.example-head { display: flex; justify-content: space-between; align-items: start; gap: var(--space-md); }
+.example h2 { font-size: var(--text-2xl); }
+.player { display: flex; align-items: center; gap: var(--space-md); margin-block: var(--space-lg); }
+.player .bar { flex: 1; display: grid; gap: var(--space-2xs); }
+.time { font-size: var(--text-sm); color: var(--color-muted); font-variant-numeric: tabular-nums; display: flex; justify-content: space-between; }
+.lyric { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.45; color: var(--color-ink); }
+.lyric p + p { margin-top: var(--space-2xs); }
+.lyric .now { color: var(--color-ink); }
+.lyric .later { color: var(--color-muted); }
+.note { margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); }
+section.band { padding-block: var(--section-gap-s); border-top: var(--rule-hair) solid var(--color-rule); }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-3xl); align-items: start; }
+.split h2 { font-size: var(--text-section); max-width: 16ch; }
+.answers { margin-top: var(--space-xl); }
+.answers dt { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); padding-top: var(--space-sm); }
+.answers dd { margin: 0; padding-bottom: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-lg); }
+.verse { padding: var(--space-xl); }
+.verse .lyric p { color: var(--color-ink); }
+.offer { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: center; padding: var(--space-2xl); background: var(--color-paper-3); border-radius: var(--radius-card); }
+.offer .figure { font-size: clamp(4.5rem, 7vw, 6.5rem); white-space: nowrap; color: var(--color-accent); font-variant-numeric: lining-nums tabular-nums; }
+.offer .per { margin-top: var(--space-sm); color: var(--color-ink-2); }
+.offer .rows li { font-size: var(--text-lg); }
+.faq { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); margin-top: var(--space-xl); }
+.faq h3 { font-size: var(--text-xl); margin-bottom: var(--space-sm); }
+.faq p { color: var(--color-ink-2); }
+footer { padding-block: var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); display: flex; justify-content: space-between; gap: var(--space-xl); align-items: end; }
+footer ul { display: flex; gap: var(--space-lg); list-style: none; margin: 0; padding: 0; }
+footer a { color: var(--color-ink-2); }
+
+</style>
+</head>
+<body>
+<div class="container">
+<header class="site-nav">
+  <div class="brand"><a class="wordmark" href="/">canticor</a><span class="label">músicas de presente</span></div>
+  <ul>
+    <li><a href="#como">Como funciona</a></li>
+    <li><a href="#preco">Preço</a></li>
+    <li><a href="/entrar">Entrar</a></li>
+    <li><a class="btn btn--primary" href="/musicas/nova">Começar a história</a></li>
+  </ul>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div>
+    <h1 id="hero-title">Você conta a história. A gente canta.</h1>
+    <p class="lead">A música com o nome de quem você ama, pronta em minutos.</p>
+    <div class="actions"><a class="btn btn--primary" href="/musicas/nova">Começar a história</a><a class="btn btn--secondary" href="#exemplo">Ouvir um exemplo</a></div>
+    <p class="terms">Você ouve 30 segundos antes de pagar.</p>
+  </div>
+  <article class="example well grained" id="exemplo" aria-label="Música de exemplo">
+    <div class="example-head">
+      <h2>Para Dona Dú, da Camila</h2>
+      <span class="chip">MPB acústico</span>
+    </div>
+    <div class="player">
+      <button class="play" type="button" aria-label="Tocar o exemplo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a.5.5 0 0 0 .76.43l12-7.5a.5.5 0 0 0 0-.86l-12-7.5A.5.5 0 0 0 7 4.5Z" fill="currentColor"/></svg></button>
+      <div class="bar"><div class="track"><span style="width:38%"></span></div><div class="time"><span>0:11</span><span>0:30</span></div></div>
+    </div>
+    <div class="lyric">
+      <p class="now">Seis da manhã e o café já passou,</p>
+      <p class="now"><span class="name">Dona Dú</span> cantando o rádio que não tocou,</p>
+      <p class="later">bolo de fubá queimado de novo,</p>
+      <p class="later">e a gente fingindo que é o melhor do povo.</p>
+    </div>
+    <p class="note">Exemplo para o Dia das Mães, feito pela Canticor com uma história de teste.</p>
+  </article>
+</section>
+
+<section class="band" id="como" aria-labelledby="como-title">
+  <div class="split">
+    <div>
+      <h2 id="como-title">O que você conta vira o verso.</h2>
+      <dl class="answers">
+        <dt>Quem recebe</dt><dd>Dulce, minha mãe</dd>
+        <dt>Como se fala</dt><dd>DUL-ci, mas todo mundo chama de Dona Dú</dd>
+        <dt>Uma lembrança</dt><dd>O bolo de fubá que queima em todo aniversário</dd>
+        <dt>Só vocês entendem</dt><dd>“Liga não, é o Wi-Fi da vizinha”</dd>
+      </dl>
+    </div>
+    <div class="verse well">
+      <p class="label">O refrão que saiu dessas respostas</p>
+      <div class="lyric" style="margin-top:var(--space-md)">
+        <p>Liga não, é o Wi-Fi da vizinha,</p>
+        <p>a casa inteira cabe na sua cozinha,</p>
+        <p><span class="name">Dona Dú</span>, se o bolo queimar outra vez,</p>
+        <p>a gente come rindo, como sempre fez.</p>
+      </div>
+      <p class="note">Você lê e muda a letra antes de a música ser feita.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="preco" aria-labelledby="preco-title">
+  <div class="offer grained">
+    <div>
+      <h2 id="preco-title" class="visually-hidden">Preço</h2>
+      <p class="figure">R$ 39,90</p>
+      <p class="per">por música, no Pix ou no cartão</p>
+    </div>
+    <div>
+      <ul class="rows">
+        <li><span>Prévia de 30 segundos antes de pagar</span><span class="muted">grátis</span></li>
+        <li><span>Duas versões de cerca de 3 minutos</span><span class="muted">MP3</span></li>
+        <li><span>Página do presente com fotos, link e QR</span><span class="muted">sem conta</span></li>
+        <li><span>Refazer uma vez ou devolver o dinheiro</span><span class="muted">7 dias</span></li>
+      </ul>
+      <div class="actions"><a class="btn btn--primary" href="/musicas/nova">Começar a história</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="faq-title">
+  <h2 id="faq-title">Perguntas francas</h2>
+  <div class="faq">
+    <div><h3>É feita por IA?</h3><p>É. A letra sai da sua história e a música é feita por um modelo com licença comercial. Você revisa tudo antes.</p></div>
+    <div><h3>E se o nome sair errado?</h3><p>Você escreve como se fala, ouve a prévia e só paga se gostar. Depois, ainda pode refazer uma vez.</p></div>
+    <div><h3>Quanto tempo leva?</h3><p>A prévia sai em cerca de um minuto. As duas versões completas chegam logo depois do pagamento.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div><a class="wordmark" href="/">canticor</a><p class="muted">músicas de presente com a história de quem você ama</p></div>
+  <ul><li><a href="/termos">Termos</a></li><li><a href="/privacidade">Privacidade</a></li><li><a href="/contato">Contato</a></li></ul>
+</footer>
+</div>
+</body>
+</html>
