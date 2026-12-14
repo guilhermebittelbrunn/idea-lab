@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Keisha",
+  "age": 32,
+  "segment": "Falante de português (brasileiro), renda média",
+  "income": 77000,
+  "behaviour": "Segue indicação da comunidade",
+  "behaviour_how": "Confia em igreja, ONG, grupo de Facebook ou WhatsApp e compra o que eles indicam.",
+  "objection": "Prefiro pagar um advogado ou uma ONG e ter alguém de verdade",
+  "habit": "você participa de um grupo de WhatsApp ou Facebook da sua comunidade"
+ },
+ {
+  "id": "P002",
+  "name": "Beatriz",
+  "age": 56,
+  "segment": "Falante de espanhol, renda média (técnico, pequeno negócio)",
+  "income": 61000,
+  "behaviour": "Decora no YouTube e no PDF grátis",
+  "behaviour_how": "Usa só material grátis e só paga se achar um buraco claro.",
+  "objection": "Será que a prova muda de novo e o conteúdo fica velho?",
+  "habit": "você assiste a vídeos de preparação no YouTube"
+ },
+ {
+  "id": "P003",
+  "name": "Raj",
+  "age": 29,
+  "segment": "Falante de português (brasileiro), renda média",
+  "income": 47000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara apps na loja, escolhe o mais barato ou o vitalício.",
+  "objection": "Prefiro pagar um advogado ou uma ONG e ter alguém de verdade",
+  "habit": "você assiste a vídeos de preparação no YouTube"
+ },
+ {
+  "id": "P004",
+  "name": "Julian",
+  "age": 43,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 38000,
+  "behaviour": "Desconfia de marca nova",
+  "behaviour_how": "Teme golpe de notário e não dá dados pessoais a quem não conhece.",
+  "objection": "Meu pedido está parado na fila, nem sei quando é a entrevista",
+  "habit": "você assiste a vídeos de preparação no YouTube"
+ },
+ {
+  "id": "P005",
+  "name": "Sol",
+  "age": 34,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 53000,
+  "behaviour": "Decora no YouTube e no PDF grátis",
+  "behaviour_how": "Usa só material grátis e só paga se achar um buraco claro.",
+  "objection": "Será que a prova muda de novo e o conteúdo fica velho?",
+  "habit": "você participa de um grupo de WhatsApp ou Facebook da sua comunidade"
+ },
+ {
+  "id": "P006",
+  "name": "Rosa",
+  "age": 65,
+  "segment": "Falante de espanhol, renda média (técnico, pequeno negócio)",
+  "income": 101000,
+  "behaviour": "Estuda no celular, pouco tempo",
+  "behaviour_how": "Estuda 15 minutos por dia no intervalo; só usa o que abre rápido.",
+  "objection": "Será que a prova muda de novo e o conteúdo fica velho?",
+  "habit": "você já pagou US$ 710 de taxa e conta cada dólar extra"
+ },
+ {
+  "id": "P007",
+  "name": "Nora",
+  "age": 56,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 37000,
+  "behaviour": "Segue indicação da comunidade",
+  "behaviour_how": "Confia em igreja, ONG, grupo de Facebook ou WhatsApp e compra o que eles indicam.",
+  "objection": "Meu pedido está parado na fila, nem sei quando é a entrevista",
+  "habit": "você assiste a vídeos de preparação no YouTube"
+ },
+ {
+  "id": "P008",
+  "name": "Ethan",
+  "age": 35,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 41000,
+  "behaviour": "Segue indicação da comunidade",
+  "behaviour_how": "Confia em igreja, ONG, grupo de Facebook ou WhatsApp e compra o que eles indicam.",
+  "objection": "Não sei se a simulação com IA é confiável",
+  "habit": "você ouve o inglês no trabalho, mas não lê formulários com facilidade"
+ },
+ {
+  "id": "P009",
+  "name": "Freya",
+  "age": 43,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 31000,
+  "behaviour": "Decora no YouTube e no PDF grátis",
+  "behaviour_how": "Usa só material grátis e só paga se achar um buraco claro.",
+  "objection": "Já existe um app da loja que faz isso em espanhol",
+  "habit": "você participa de um grupo de WhatsApp ou Facebook da sua comunidade"
+ },
+ {
+  "id": "P010",
+  "name": "Lena",
+  "age": 43,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 28000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara apps na loja, escolhe o mais barato ou o vitalício.",
+  "objection": "Tem o PDF e o teste do USCIS de graça, por que pagar?",
+  "habit": "você já pagou US$ 710 de taxa e conta cada dólar extra"
+ },
+ {
+  "id": "P011",
+  "name": "Zoe",
+  "age": 52,
+  "segment": "Falante de espanhol, renda média (técnico, pequeno negócio)",
+  "income": 109000,
+  "behaviour": "Desconfia de marca nova",
+  "behaviour_how": "Teme golpe de notário e não dá dados pessoais a quem não conhece.",
+  "objection": "Já existe um app da loja que faz isso em espanhol",
+  "habit": "você assiste a vídeos de preparação no YouTube"
+ },
+ {
+  "id": "P012",
+  "name": "Ana",
+  "age": 53,
+  "segment": "Cônjuge ou familiar que pede junto",
+  "income": 32000,
+  "behaviour": "Ansioso, quer garantia",
+  "behaviour_how": "Pagou US$ 710 de taxa e tem medo de reprovar; compraria qualquer coisa que reduza o risco.",
+  "objection": "Tem o PDF e o teste do USCIS de graça, por que pagar?",
+  "habit": "você participa de um grupo de WhatsApp ou Facebook da sua comunidade"
+ },
+ {
+  "id": "P013",
+  "name": "Rohan",
+  "age": 38,
+  "segment": "Falante de espanhol, renda média (técnico, pequeno negócio)",
+  "income": 63000,
+  "behaviour": "Decora no YouTube e no PDF grátis",
+  "behaviour_how": "Usa só material grátis e só paga se achar um buraco claro.",
+  "objection": "Tem o PDF e o teste do USCIS de graça, por que pagar?",
+  "habit": "você já pagou US$ 710 de taxa e conta cada dólar extra"
+ },
+ {
+  "id": "P014",
+  "name": "Sara",
+  "age": 45,
+  "segment": "Falante de português (brasileiro), renda média",
+  "income": 77000,
+  "behaviour": "Ansioso, quer garantia",
+  "behaviour_how": "Pagou US$ 710 de taxa e tem medo de reprovar; compraria qualquer coisa que reduza o risco.",
+  "objection": "Não sei se a simulação com IA é confiável",
+  "habit": "você assiste a vídeos de preparação no YouTube"
+ },
+ {
+  "id": "P015",
+  "name": "Sienna",
+  "age": 56,
+  "segment": "Falante de português (brasileiro), renda média",
+  "income": 61000,
+  "behaviour": "Ansioso, quer garantia",
+  "behaviour_how": "Pagou US$ 710 de taxa e tem medo de reprovar; compraria qualquer coisa que reduza o risco.",
+  "objection": "Será que a prova muda de novo e o conteúdo fica velho?",
+  "habit": "você ouve o inglês no trabalho, mas não lê formulários com facilidade"
+ },
+ {
+  "id": "P016",
+  "name": "Adrian",
+  "age": 31,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 41000,
+  "behaviour": "Segue indicação da comunidade",
+  "behaviour_how": "Confia em igreja, ONG, grupo de Facebook ou WhatsApp e compra o que eles indicam.",
+  "objection": "Já existe um app da loja que faz isso em espanhol",
+  "habit": "você participa de um grupo de WhatsApp ou Facebook da sua comunidade"
+ },
+ {
+  "id": "P017",
+  "name": "Ben",
+  "age": 37,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 28000,
+  "behaviour": "Ansioso, quer garantia",
+  "behaviour_how": "Pagou US$ 710 de taxa e tem medo de reprovar; compraria qualquer coisa que reduza o risco.",
+  "objection": "Não sei se a simulação com IA é confiável",
+  "habit": "você já pagou US$ 710 de taxa e conta cada dólar extra"
+ },
+ {
+  "id": "P018",
+  "name": "Luca",
+  "age": 30,
+  "segment": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+  "income": 49000,
+  "behaviour": "Decora no YouTube e no PDF grátis",
+  "behaviour_how": "Usa só material grátis e só paga se achar um buraco claro.",
+  "objection": "Não quero dar as respostas do meu N-400 a um site que não conheço",
+  "habit": "você já pagou US$ 710 de taxa e conta cada dólar extra"
+ },
+ {
+  "id": "P019",
+  "name": "Andre",
+  "age": 34,
+  "segment": "Cônjuge ou familiar que pede junto",
+  "income": 42000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara apps na loja, escolhe o mais barato ou o vitalício.",
+  "objection": "Prefiro pagar um advogado ou uma ONG e ter alguém de verdade",
+  "habit": "você participa de um grupo de WhatsApp ou Facebook da sua comunidade"
+ },
+ {
+  "id": "P020",
+  "name": "Pablo",
+  "age": 59,
+  "segment": "Falante de português (brasileiro), renda média",
+  "income": 73000,
+  "behaviour": "Estuda no celular, pouco tempo",
+  "behaviour_how": "Estuda 15 minutos por dia no intervalo; só usa o que abre rápido.",
+  "objection": "Já existe um app da loja que faz isso em espanhol",
+  "habit": "você assiste a vídeos de preparação no YouTube"
+ }
+]
