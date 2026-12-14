@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O Canva já resolve e é de graça, e o plano grátis do Certifier cobre minhas turmas pequenas. Com uns US$ 1.500 por mês, pagar US$ 19 todo mês por certificado que hoje eu faço de graça não fecha.",
+  "objection": "Por que pagar se eu faço o certificado no Canva e mando em PDF? Se o aluno perde o arquivo eu reenvio em um minuto, isso não me custa tanto.",
+  "would_change_my_mind": "Um plano grátis de verdade para umas 30 emissões por mês, e eu só pagaria se estourasse o limite.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

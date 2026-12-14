@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu faço no Canva e mando por e-mail, já funciona. O Certifier tem plano grátis com página de validação, então pagar US$ 19 por mês não faz sentido pra mim.",
+  "objection": "Já tem coisa grátis que faz o mesmo, e eu ganho pouco pra assinar mais uma ferramenta todo mês.",
+  "would_change_my_mind": "Se fosse grátis ou bem barato pra turmas pequenas e eu visse na prática o modelo da NR-01 já pronto, sem eu ter que montar nada.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}
