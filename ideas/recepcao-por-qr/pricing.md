@@ -1,25 +1,25 @@
 ---
 etapa: monetize
 veredito: continue
-data: 2026-12-11
-resumo: "Aprovada: assinatura mensal por sede, € 29 na Espanha (US$ 31,61) e R$ 149 no Brasil (US$ 26,09), com 30 dias de teste sem cartão. Cada sede deixa US$ 28 por mês (89%); 2 sedes pagam a infra. Falta escolher o modelo de cobrança."
+data: 2026-12-14
+resumo: "Aprovada: assinatura mensal por sede, € 29 na Espanha (US$ 31,61) e R$ 149 no Brasil (US$ 26,09), 30 dias de teste sem cartão e anual com dois meses de desconto. Cada sede deixa US$ 28 por mês (89%); 2 sedes pagam a infra."
 ---
 
 # Monetização: Recepção por QR
 
-> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-11
+> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-14
 >
-> Aprovada: assinatura mensal por sede, € 29 na Espanha (US$ 31,61) e R$ 149 no Brasil (US$ 26,09), com 30 dias de teste sem cartão. Cada sede deixa US$ 28 por mês (89%); 2 sedes pagam a infra. Falta escolher o modelo de cobrança.
+> Aprovada: assinatura mensal por sede, € 29 na Espanha (US$ 31,61) e R$ 149 no Brasil (US$ 26,09), 30 dias de teste sem cartão e anual com dois meses de desconto. Cada sede deixa US$ 28 por mês (89%); 2 sedes pagam a infra.
 >
-> **Próximo passo:** escolher o modelo de cobrança no board. Com a resposta, os planos fecham e o `/seo` calcula o custo máximo por cliente a partir destes números.
+> **Próximo passo:** o `/seo` calcula o custo máximo por cliente a partir destes números.
 
 Câmbio: US$ 1 = R$ 5,71 em 2026-12-09 ([brapi](https://brapi.dev/news/dolar-recua-0-28-a-r-5-709-antes-de-decisoes-do-e438a3af)); € 1 ≈ US$ 1,09, com o EUR/USD entre 1,082 e 1,093 em 2 e 3 de dezembro de 2026 ([OANDA](https://www.oanda.com/eu-pt/node/370359)).
 
 ## Modelo de cobrança
 
-**Recomendado: assinatura mensal por sede, com 30 dias de teste sem cartão e plano anual com dois meses de desconto.** Fica para a pessoa confirmar no board.
+**Assinatura mensal por sede, com 30 dias de teste sem cartão e plano anual com dois meses de desconto.** Era a recomendação desta etapa e foi a escolha no board em 2026-12-14.
 
-Os números que sustentam a recomendação:
+Os números que sustentam a escolha:
 
 - Quem compra no painel paga no cartão e cancela quando quiser ("24 euros al mes, con cancelación libre, lo pruebo un mes", P004). O grupo "compra rápido pelo cartão" comprou 8 de 10.
 - Cerca de três quartos dos 100 compradores simulados citam um teste grátis como o que os faria mudar de ideia, e o Villo já oferece 30 dias de teste (`founder/competitors.md`).
@@ -42,7 +42,7 @@ Receita por cliente no primeiro ano, sem cancelamento, no preço deste arquivo.
 
 ## Planos
 
-Provisórios até a resposta do board. O MVP tem um plano só; o que muda é a forma de pagar.
+O MVP tem um plano só; o que muda é a forma de pagar. Ao fim do teste, o cliente informa o cartão e escolhe mensal ou anual.
 
 | Plano | O que inclui | Para quem |
 | --- | --- | --- |
@@ -135,7 +135,6 @@ Fora do MVP.
 
 ## Perguntas em aberto
 
-1. **Modelo de cobrança** (pergunta no board): assinatura mensal com teste de 30 dias e anual com desconto (recomendado), só anual, plano grátis limitado ou pacote por visita.
-2. **Conta da Stripe:** cobrar a Espanha de uma conta brasileira custa cerca de US$ 1,85 a mais por sede e mês do que de uma conta na UE. Fica para a Graduação, com um contador.
-3. **Prova de pagamento:** a condição do conselho continua aberta. Uma pré-venda testando € 25 contra € 29 e R$ 129 contra R$ 149 fecharia a condição e o preço.
-4. **Impostos:** IVA de 21% na Espanha e ISS, PIS e COFINS no Brasil não entram nos números; os preços são sem imposto.
+1. **Conta da Stripe:** cobrar a Espanha de uma conta brasileira custa cerca de US$ 1,85 a mais por sede e mês do que de uma conta na UE. Fica para a Graduação, com um contador.
+2. **Prova de pagamento:** a condição do conselho continua aberta. Uma pré-venda testando € 25 contra € 29 e R$ 129 contra R$ 149 fecharia a condição e o preço.
+3. **Impostos:** IVA de 21% na Espanha e ISS, PIS e COFINS no Brasil não entram nos números; os preços são sem imposto.
