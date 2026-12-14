@@ -2,7 +2,7 @@
 etapa: monetize
 veredito: continue
 data: 2026-12-14
-resumo: Aprovada. Assinatura por empresa a € 29 por mês na Espanha (US$ 31,61) e R$ 149 no Brasil, com anual de 10 meses. Cada empresa deixa US$ 20,56 por mês já pagando 25% ao consultor; 2 empresas cobrem a infra. Falta escolher o modelo.
+resumo: Aprovada. Assinatura por empresa a € 29 por mês na Espanha (US$ 31,61) e R$ 149 no Brasil, com anual de 10 meses. Cada empresa deixa US$ 20,56 por mês já pagando 25% ao consultor; 2 empresas cobrem a infra. Modelo escolhido no board.
 ---
 
 # Monetização: Documentos da Qualidade
@@ -10,11 +10,10 @@ resumo: Aprovada. Assinatura por empresa a € 29 por mês na Espanha (US$ 31,61
 > **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-14
 >
 > Aprovada. Assinatura por empresa a € 29 por mês na Espanha (US$ 31,61) e R$ 149 no Brasil, com anual de 10
-> meses. Cada empresa deixa US$ 20,56 por mês já pagando 25% ao consultor; 2 empresas cobrem a infra. Falta
-> escolher o modelo.
+> meses. Cada empresa deixa US$ 20,56 por mês já pagando 25% ao consultor; 2 empresas cobrem a infra. Modelo
+> escolhido no board.
 >
-> **Próximo passo:** quem acompanha escolhe o modelo de cobrança no board. Com a resposta, os planos se fecham e o
-> `/seo` usa o preço para calcular o CAC máximo.
+> **Próximo passo:** o `/seo` usa o preço de € 29 e a margem de US$ 20,56 por mês para calcular o CAC máximo.
 
 ## Modelo de cobrança
 
@@ -24,7 +23,11 @@ empresa pagar, ou troca a comissão por 20% de desconto para o cliente.
 
 É o modelo com a maior receita por cliente no primeiro ano (US$ 379, ou US$ 284 depois da comissão), e o anual
 responde a quem tem medo de cancelar depois da auditoria. O passe de auditoria responde melhor à objeção de pagar o
-ano inteiro, mas rende um terço e põe o Potencial de receita em 4. A escolha final é a pergunta desta etapa.
+ano inteiro, mas rende um terço e põe o Potencial de receita em 4.
+
+**Escolhido no board em 2026-12-14:** assinatura mensal ou anual, a recomendação. Os planos abaixo ficam fechados
+assim, e a cobrança no app usa assinatura recorrente da Stripe nos dois intervalos (`product.mode: subscription`,
+`features.payments: true` no `kickoff.json`).
 
 ## Modelos comparados
 
@@ -131,8 +134,6 @@ Nada disso entra no MVP.
 
 ## Perguntas em aberto
 
-- **Modelo de cobrança** (pergunta no board): assinatura mensal ou anual (recomendada), só anual, passe de auditoria
-  ou atacado para o consultor.
 - Para a Decisão, as mesmas do `/market`: um consultor real aceita indicar por US$ 7,90 por mês por empresa, e um
   auditor aceita o registro por link. A garantia de 3 meses só faz sentido se o auditor aceitar.
 - Conta da Stripe na UE ou no Brasil: muda cerca de US$ 2 por cobrança e a oferta do SEPA. Fica para o `/graduate`.
