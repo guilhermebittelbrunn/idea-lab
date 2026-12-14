@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
-    "radius": "md",
-    "font": "Geist",
-    "style": "minimal",
-    "tone": "",
-    "references": "",
+    "primaryColor": "#140e09",
+    "accentColor": "#c86556",
+    "radius": "lg",
+    "font": "Instrument Sans",
+    "style": "friendly",
+    "tone": "Concreta, calorosa sem melar e franca sobre a IA e o prazo: fala do nome, da data e da lembrança, como alguém da família que sabe escrever.",
+    "references": "Tema Spore da hallmark (spore): versão lab (fundo #f1eadc) no site e cellar (fundo #0f0a06, rosa #e89f92) na página do presente. Young Serif nos títulos, nomes e preços; Instrument Sans no texto. Rosa #a74639 para link e texto pequeno no fundo claro. Fotos de casa à noite, luz de abajur; sem nota musical, onda sonora ou neon.",
     "logoUrl": ""
   }
 }
