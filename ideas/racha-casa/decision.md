@@ -2,26 +2,26 @@
 etapa: decide
 veredito: kill
 nota: 23
-data: 2026-12-10
+data: 2026-12-14
 motivo: 23/35 abaixo do corte de 25; Disposição a pagar e Potencial de receita ficam em 2 (0 de 100 compras no painel, Tricount grátis, US$ 20,92 por casa no ano 1). O eixo que poderia salvar é "onde vende"/"como cobra", com prova de pagamento real.
-resumo: Kill com 23 de 35, dois pontos abaixo do corte. A conta fecha (margem de US$ 1,59 por casa, equilíbrio em 13 casas, ano 1 de US$ 54), mas 0 de 100 compradores simulados pagam e a receita por casa é de US$ 20,92 no ano.
+resumo: Reprovada: nota 23 de 35 (mínimo 25). A conta fecha (margem de US$ 1,59 por casa), mas 0 de 100 compradores simulados pagam. A lapidação pedida não achou versão acima de 23.
 ---
 
 # Decisão: Racha Casa
 
-> **Etapa:** Decisão (`/decide`) · **Veredito:** kill · 2026-12-10
+> **Etapa:** Decisão (`/decide`) · **Resultado:** Reprovada: nota 23 de 35 (mínimo 25) · 2026-12-14
 >
-> Kill com 23 de 35, dois pontos abaixo do corte. A conta fecha (margem de US$ 1,59 por casa, equilíbrio em 13 casas, ano 1 de US$ 54), mas 0 de 100 compradores simulados pagam e a receita por casa é de US$ 20,92 no ano.
+> Reprovada: nota 23 de 35 (mínimo 25). A conta fecha (margem de US$ 1,59 por casa), mas 0 de 100 compradores simulados pagam. A lapidação pedida não achou versão acima de 23.
 >
-> **Pergunta em aberto:** descartar a ideia (recomendado) ou seguir mesmo assim para a Graduação.
+> **Próximo passo:** descartar a ideia (recomendado) ou seguir mesmo assim para a Graduação.
 
-## Veredito
+## Resultado
 
-Kill: a ideia termina as etapas com 23 de 35, abaixo do corte de 25, porque ninguém mostrou que paga por um rateio que o Tricount, a planilha e o WhatsApp já fazem de graça.
+**Reprovada: nota 23 de 35 (mínimo 25).** A ideia termina as etapas com 23 de 35, abaixo do corte de 25, porque ninguém mostrou que paga por um rateio que o Tricount, a planilha e o WhatsApp já fazem de graça.
 
 A triagem já tinha dado `kill` com 24, e o card seguiu porque foi arrastado. Nenhuma etapa depois trouxe evidência que subisse um critério: o painel completo repetiu o 0 de 20 da triagem com 0 de 100, o preço subiu para R$ 9,90 sem prova de compra, e o MVP cresceu de 10 para 14 dias.
 
-## Scorecard final
+## Notas por critério
 
 | Critério | Triagem | Final | O que mudou |
 | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ A triagem já tinha dado `kill` com 24, e o card seguiu porque foi arrastado. Ne
 | Operação enxuta | 4 | 4 | Pelo fluxo do `kickoff.json`: autoatendimento, cobrança pela Stripe, lembrete disparado pelo próprio organizador e nada a produzir. Com 100 casas, cerca de 2 horas por semana de suporte por e-mail (chave Pix errada, rateio contestado). Não é 5 porque a baixa do Pix é manual, ainda que do lado do cliente. |
 | **Total** | **24** | **23/35** | Corte: 25. Nenhum critério com 1. |
 
-## Gate C
+## Checagem da Decisão
 
 - [x] founder-plan: Not yet (não é "Incomplete"). A margem e o ano 1 passam; a taxa de compra do painel falha: 0 de 100, contra 25% ([`founder/business-plan.md`](founder/business-plan.md)).
 - [x] Margem por venda: US$ 1,59 (R$ 9,05) por casa pagante no mês, 91%, com a Vercel Pro de US$ 20 no custo fixo.
@@ -91,6 +91,14 @@ Os itens da seção "Expansão" do [`pricing.md`](pricing.md) que seguem de pé,
 3. Plano para quem aluga quartos e rateia luz e água entre inquilinos (variante `locador-quartos`, 20 de 35, sem preço achado).
 
 Os grupos de viagem e eventos saíram da lista: o Tricount faz isso de graça, e não há sinal de que alguém pague.
+
+## Lapidação pedida (2026-12-14)
+
+A resposta à pergunta da Decisão pediu para lapidar a ideia e ver se as mudanças no motor subiam a nota. O detalhe está em [`refine.md`](refine.md).
+
+- **Mudanças no motor:** mudaram o processo (lapidação, versão combinada, de onde vêm as ideias, palavras do board), não a régua do scorecard. A mesma versão dá os mesmos 23 de 35. Pela regra nova da seção 12 da política, que pede Disposição a pagar e Potencial de receita a partir de 3, o Racha Casa nem seria proposto pela descoberta.
+- **Versões testadas:** locador por quarto nos EUA (21 de 35: o Avail e o TurboTenant dão cobrança de aluguel de graça), pacote de contas no Reino Unido (17 de 35: exige revender energia e internet, fora do core) e plano Casa em dólar e euro (23 de 35: a receita sobe, mas o diferencial do Pix some e o Tricount continua grátis).
+- **Resultado:** nenhuma passou do corte, e a rodada subiu 0 ponto. A nota continua 23 de 35, e o `idea.md` não muda.
 
 ## Regra dos 90 dias
 

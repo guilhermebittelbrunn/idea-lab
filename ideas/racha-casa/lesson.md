@@ -10,7 +10,7 @@ resumo: Seguir com uma ideia reprovada na triagem não traz evidência nova sozi
 
 # Racha Casa: um diferencial que só existe até o concorrente grátis copiar não sustenta uma assinatura
 
-> **Etapa:** Decisão (`/decide`) · **Veredito:** kill · 2026-12-10
+> **Etapa:** Decisão (`/decide`) · **Resultado:** Reprovada · 2026-12-14
 >
 > Seguir com uma ideia reprovada na triagem não traz evidência nova sozinho; sem uma venda real no meio do caminho, a Decisão reprova pelos mesmos motivos (24 na triagem, 23 no fim).
 >
@@ -29,3 +29,10 @@ resumo: Seguir com uma ideia reprovada na triagem não traz evidência nova sozi
 - **Variantes testadas:** nenhuma nova; a Decisão não testa variantes (política, seção 7). O plano Casa já incorpora a `cobranca-fechada`.
 - **O que teria mudado o resultado:** uma pré-venda real entre a Triagem e a Decisão. As etapas de Mercado, Monetização e SEO pediram esse teste, e nenhuma o fez porque nenhuma pode cobrar.
 - **Para a próxima ideia:** se a triagem reprova por Disposição a pagar e o card segue mesmo assim, as etapas seguintes só refinam o mesmo produto: preço, marca e telas não sobem a nota sem um sinal de compra de fora do painel.
+
+## Lapidação na Decisão (2026-12-14)
+
+- **Por que falhou de novo:** nenhuma das três versões passou de 23 de 35 ([`refine.md`](refine.md)). Mudar o mercado (EUA, Espanha, Reino Unido) ou o comprador (locador por quarto) não tirou o substituto grátis do caminho: o Tricount é grátis em todos os mercados, e o Avail e o TurboTenant dão cobrança de aluguel de graça ao locador.
+- **Variantes testadas:** `locador-quarto-eua` (quem paga, onde vende e como cobra, 21 de 35), `pacote-contas-uk` (o que soma e onde vende, 17 de 35, fora do core) e `casa-en-es` (onde vende e como cobra, 23 de 35).
+- **O que teria mudado o resultado:** o mesmo da Decisão: uma venda real, ou um trabalho pago que caiba no core.
+- **Para a próxima ideia:** lapidar no fim do funil não salva uma ideia que já entrou com Disposição a pagar 2. O filtro certo é o da entrada (política, seção 12): sem fonte para Disposição a pagar 3 e Potencial de receita 3, a ideia não vira rascunho.
