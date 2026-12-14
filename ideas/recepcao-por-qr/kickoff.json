@@ -2,7 +2,7 @@
   "version": 1,
   "product": {
     "name": "",
-    "tagline": "",
+    "tagline": "Registro de visitas que o seu DPO aceita.",
     "problem": "Escritórios e coworkings pequenos registram visitantes num caderno ou numa planilha: o anfitrião não sabe que a visita chegou, o termo fica sem assinatura, os nomes ficam à vista do visitante seguinte e, quando o DPO, o jurídico ou um simulado de evacuação pergunta, ninguém prova quem entrou nem quem ainda está no prédio.",
     "audience": "Escritório ou coworking de 10 a 50 pessoas, na Espanha e no Brasil, que recebe clientes e prestadores todos os dias e já foi cobrado por DPO, jurídico ou auditoria sobre o registro de visitas. Persona: a office manager ou responsável administrativa que escolhe e paga a ferramenta no cartão da empresa, sem pedir aprovação de TI.",
     "valueProposition": "",
@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
+    "primaryColor": "#fc6b33",
+    "accentColor": "#246e3a",
     "radius": "md",
-    "font": "Geist",
+    "font": "Red Hat Text",
     "style": "minimal",
-    "tone": "",
-    "references": "",
+    "tone": "Clara, exata e calma: fala de datas, prazos e pessoas, com número e unidade, sem alarme nem promessa vaga.",
+    "references": "Tema Furrow da hallmark: papel manila #f5f1ea, tinta #14110f, tangerina #fc6b33 só como fundo com texto em tinta, verde #246e3a para dentro agora e termo assinado. Red Hat Display 600 nos títulos, Red Hat Text no texto, Red Hat Mono nas horas e datas. Material: livro de visitas de portaria e caderno de campo; a planta do escritório no lugar do mapa.",
     "logoUrl": ""
   }
 }
