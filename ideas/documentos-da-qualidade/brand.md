@@ -2,19 +2,19 @@
 etapa: brand
 veredito: continue
 data: 2026-12-14
-resumo: Escolha do nome em aberto. Recomendo Versiona, que se lê igual em espanhol e português e lembra "versão" em inglês; getversiona.com está livre. Actado e Docvigente também passaram. A aparência segue o tema Wayfind, com azul cobalto, âmbar e Chivo Mono.
+resumo: Aprovada. O nome é Versiona, que se lê igual em espanhol e português e lembra "version" em inglês; getversiona.com está livre. A aparência segue o tema Wayfind, com azul cobalto, âmbar e Chivo Mono. Falta conferir a marca nas bases oficiais e os perfis antes da Graduação.
 ---
 
-# Marca: Documentos da Qualidade (nome em aberto)
+# Marca: Versiona
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-14
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-14
 >
-> Escolha do nome em aberto. Recomendo Versiona, que se lê igual em espanhol e português e lembra "versão" em
-> inglês; getversiona.com está livre. Actado e Docvigente também passaram. A aparência segue o tema Wayfind, com
-> azul cobalto, âmbar e Chivo Mono.
+> Aprovada. O nome é Versiona, que se lê igual em espanhol e português e lembra "version" em inglês;
+> getversiona.com está livre. A aparência segue o tema Wayfind, com azul cobalto, âmbar e Chivo Mono. Falta
+> conferir a marca nas bases oficiais e os perfis antes da Graduação.
 >
-> **Próximo passo:** escolher o nome no board. Com a resposta, esta etapa grava o nome no `kickoff.json` e as Telas
-> desenham com ele.
+> **Próximo passo:** as Telas desenham o MVP com o nome Versiona, o descritor "Control de documentos ISO 9001" e
+> o tema Wayfind.
 
 Idiomas-alvo, pelo `market.md`: espanhol no lançamento (Espanha) e na expansão 2 (México, Colômbia, Argentina,
 Chile); português na expansão 1 (Brasil) e na 3 (Portugal); inglês como expansão tardia.
@@ -43,7 +43,7 @@ Ficaram três:
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Versiona** | "ver-si-Ô-na"; "versiona" é o verbo versionar, "ele versiona" | "ver-SHO-na"; opaco como palavra, mas "version" aparece na leitura | "ver-SIO-na"; mesmo verbo, "versiona" | Sem registro achado em busca aberta; bases oficiais não consultadas (abaixo) | getversiona.com livre (whois); versiona.app sem DNS; versiona.com, .es e .com.br com dono | Não conferidos | Nenhum concorrente parecido; o mais perto é Versio.io (inventário de versões de TI, outro ramo) | **Passa, recomendado** |
+| **Versiona** | "ver-si-Ô-na"; "versiona" é o verbo versionar, "ele versiona" | "ver-SHO-na"; opaco como palavra, mas "version" aparece na leitura | "ver-SIO-na"; mesmo verbo, "versiona" | Sem registro achado em busca aberta; bases oficiais não consultadas (abaixo) | getversiona.com livre (whois); versiona.app sem DNS; versiona.com, .es e .com.br com dono | Não conferidos | Nenhum concorrente parecido; o mais perto é Versio.io (inventário de versões de TI, outro ramo) | **Passa, escolhido** |
 | **Actado** | "ac-TA-do"; lembra "acta" (grafia de Portugal) e "ata" | "ac-TAH-do"; lembra "act" | "ac-TA-do"; lembra "consta en acta" | Sem registro achado em busca aberta | getactado.com livre (whois); actado.app, .es e .com.br sem DNS; actado.com à venda na BrandBucket | Não conferidos | Actio Software (gestão empresarial, Espanha) fica a duas letras, em outro produto | **Passa** |
 | **Docvigente** | "doc vi-GEN-te"; "documento vigente" | "doc vi-JEN-tee"; só "doc" se entende | "doc vi-JEN-te"; "documento vigente", o termo da ISO | Descritivo: pode ser recusado como marca por falta de distinção | docvigente.com, .app, .es e .com.br sem DNS | Não conferidos | Nenhum | **Passa, com risco de marca** |
 
@@ -61,7 +61,11 @@ Como cada coisa foi conferida:
   automática. O nicho está no LinkedIn (responsáveis pela qualidade e consultores de ISO), que é o perfil a
   conferir primeiro.
 
-**Recomendado: Versiona.** É uma palavra só, curta, que se pronuncia igual em espanhol e em português e que
+**Escolhido no board em 2026-12-14: Versiona**, o nome que a etapa recomendou. Uma segunda busca aberta no dia
+da escolha (nome com "software", "app", "marca", "LinkedIn" e "Instagram") não achou produto nem perfil com esse
+nome; o mais perto é "Versionne", um app da App Store sem avaliações e sem ramo claro, com outra grafia.
+
+O motivo da recomendação: é uma palavra só, curta, que se pronuncia igual em espanhol e em português e que
 descreve o que o produto faz sem ser genérica: guarda as versões. Em inglês não tem sentido próprio, mas
 "version" aparece na leitura e não há sentido ruim. Funciona como marca global, sem descritor por idioma. O
 `.com` direto tem dono; getversiona.com está livre e serve de endereço principal até alguém negociar o
@@ -153,6 +157,9 @@ Os hex vêm dos tokens OKLCH do tema, convertidos para sRGB; os contrastes foram
 
 ## Perguntas em aberto
 
-- **Nome:** Versiona (recomendado), Actado ou Docvigente. Perguntado no board.
-- **Marca registrada:** a busca nas bases oficiais (TMview, INPI, WIPO) fica para uma pessoa antes do `/graduate`.
-- **Perfis:** conferir o identificador no LinkedIn, no Instagram e no X depois da escolha.
+- **Marca registrada:** a busca nas bases oficiais (TMview, que cobre OEPM e EUIPO, INPI, IMPI, USPTO e WIPO),
+  nas classes 9 e 42, fica para uma pessoa antes do `/graduate`. Se Versiona aparecer registrado em software,
+  Actado é o reserva já checado.
+- **Perfis:** conferir `versiona` (ou `getversiona`) no LinkedIn, no Instagram e no X. A busca aberta não achou
+  perfil com o nome, mas isso não prova que o identificador está livre.
+- **Domínio:** getversiona.com é o endereço principal; versiona.com tem dono e pode ser negociado depois.

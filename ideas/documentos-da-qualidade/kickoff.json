@@ -1,7 +1,7 @@
 {
   "version": 1,
   "product": {
-    "name": "",
+    "name": "Versiona",
     "tagline": "Cada procedimiento vigente, aprobado y leído.",
     "problem": "A PME certificada na ISO 9001 controla procedimentos numa pasta compartilhada e numa planilha, sem registro de quem aprovou cada versão nem de quem leu, e monta as provas à mão na semana da auditoria.",
     "audience": "Pyme industrial ou de serviços com ISO 9001 e de 30 a 100 funcionários, na Espanha; a pessoa é o responsável pela qualidade (muitas vezes também administrativo), que acumula funções, usa planilha e Drive, e recebe indicação de um consultor externo de ISO.",
