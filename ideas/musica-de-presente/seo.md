@@ -1,0 +1,160 @@
+---
+etapa: seo
+veredito: continue
+data: 2026-12-14
+resumo: "Aprovada: há canal sem anúncio nos dois mercados (busca de cauda longa e o convite na página do presente), mas a primeira página já é de geradores e do Suno. Custo máximo por cliente: US$ 5,70 nos EUA e US$ 1,40 no Brasil."
+---
+
+# SEO: Música de Presente
+
+> **Etapa:** SEO (`/seo`) · **Resultado:** Aprovada · 2026-12-14
+>
+> Aprovada: há canal sem anúncio nos dois mercados (busca de cauda longa e o convite na página do presente), mas a
+> primeira página já é de geradores e do Suno. Custo máximo por cliente: US$ 5,70 nos EUA e US$ 1,40 no Brasil.
+>
+> **Próximo passo:** a Marca escolhe o nome, que precisa caber nas rotas e nos títulos abaixo. Antes do `/decide`,
+> vale conferir o volume dos termos no Search Console de um site de teste: não há volume com fonte pública.
+
+## Posicionamento
+
+Para o filho ou a filha adulta que quer dar à mãe ou ao pai um presente que emocione, a Música de Presente é a
+canção que sai da história da família: você conta, revisa a letra e ouve uma prévia com o nome certo antes de pagar.
+Ao contrário do gerador que pede prompt e entrega um arquivo solto. Versões e evidência em
+[`founder/marketing.md`](founder/marketing.md).
+
+## Palavras-chave
+
+Consulta em 2026-12-14. **Volume de busca: não há fonte pública gratuita para nenhum termo abaixo**; a coluna
+traz o que a primeira página mostra. Termos com "(sugerido)" são hipóteses a validar, não resultado de busca.
+
+### Português (Brasil)
+
+| Termo | Intenção | Volume (fonte) | Página |
+| --- | --- | --- | --- |
+| música personalizada para mãe | solução | sem fonte; primeira página: Suno, CustomSong, musicmake.ai, Hotmart ([busca](https://suno.com/pt-br/music-library/occasions/mothers-day)) | `/musica-personalizada-para-mae` |
+| presente diferente para mãe | problema | sem fonte (sugerido) | `/presente-diferente-para-mae` |
+| presente para mãe que tem tudo | problema | sem fonte (sugerido) | `/presente-para-mae-que-tem-tudo` |
+| música de aniversário personalizada para pai | solução | sem fonte (sugerido) | `/musica-personalizada-para-pai` |
+| criar música para mãe com IA | problema | sem fonte; guias da [Jovem Pan](https://jovempan.com.br/brasil/dia-das-maes-conheca-aplicativos-e-sites-para-homenagear-com-cartoes-videos-e-cancoes/) e da [Folha PE](https://www.folhape.com.br/cultura/dia-das-maes-conheca-apps-e-sites-para-homenagear-com-cartoes-videos/334873/) | `/como-fazer-musica-para-mae` |
+| alternativa ao Suno para presente | comparação | sem fonte (sugerido) | `/comparar/suno` |
+| Innovario música personalizada | comparação | sem fonte (sugerido) | `/comparar/innovario` |
+
+### Inglês (EUA)
+
+| Termo | Intenção | Volume (fonte) | Página |
+| --- | --- | --- | --- |
+| custom song for mom | solução | sem fonte; primeira página: ForeverSongs, Suno, Songlorious, Fiverr e blogs ([busca](https://foreversongs.com/custom-songs/for-mom)) | `/custom-song-for-mom` |
+| personalized song for mom's birthday | solução | sem fonte; Fiverr, Stan e Suno aparecem | `/custom-song-for-mom` |
+| unique gift for mom who has everything | problema | sem fonte (sugerido) | `/gift-for-mom-who-has-everything` |
+| Songfinch alternative | comparação | sem fonte (sugerido) | `/compare/songfinch` |
+| CustomSong alternative | comparação | sem fonte (sugerido) | `/compare/customsong` |
+| how to make a custom song for dad | problema | sem fonte (sugerido) | `/custom-song-for-dad` |
+
+### Espanhol (expansão, só termos principais)
+
+| Termo | Intenção | Quem ocupa a primeira página |
+| --- | --- | --- |
+| canción personalizada para mamá | solução | UnoTV (guia com Udio), CustomSong, FlowSong, Hotmart, Wondera ([busca](https://www.unotv.com/estilo-de-vida/cancion-personalizada-para-mama-usando-ia-gratis-y-hecha-con-amor/)) |
+
+**Onde o concorrente forte de um mercado não aparece no outro:** o Songfinch só trabalha em inglês e a Innovario só
+no Brasil. No Brasil, a primeira página de "música personalizada para mãe" é de ferramentas em inglês traduzidas
+(Suno, CustomSong, musicmake.ai) e de um produto do Hotmart. Uma página em português com preço em reais e prévia grátis
+é o que falta nela. Nos EUA, a mesma busca já é disputada por serviços com anos de conteúdo (ForeverSongs, Songlorious,
+Fiverr), por isso o termo "custom song for mom" é mais difícil e os termos de comparação ("Songfinch alternative")
+têm mais chance de ranquear primeiro.
+
+**Resposta de IA (ai-seo):** o Suno e o CustomSong já escrevem páginas por ocasião. Para uma resposta de IA citar a
+nossa, a página de problema traz: a pergunta no título, uma resposta direta nas duas primeiras linhas, preço e prazo
+em texto (não em imagem) e um exemplo real de letra com nome e lembrança trocados por dados fictícios.
+
+## Páginas da landing
+
+| Página | Rota | Termo principal | Objetivo |
+| --- | --- | --- | --- |
+| Home | `/` | música personalizada para mãe | prévia grátis |
+| Preço | `/preco` | preço música personalizada | mostrar R$ 39,90, prazo e garantia |
+| Música para mãe | `/musica-personalizada-para-mae` | música personalizada para mãe | captar a busca da data |
+| Música para pai | `/musica-personalizada-para-pai` | música personalizada para pai | idem, Dia dos Pais |
+| Presente diferente | `/presente-diferente-para-mae` | presente diferente para mãe | captar quem ainda não sabe o que dar |
+| Como fazer | `/como-fazer-musica-para-mae` | criar música para mãe com IA | responder ao substituto grátis e levar à prévia |
+| Comparar com o Suno | `/comparar/suno` | alternativa ao Suno para presente | mostrar entrevista, nome certo e página |
+| Comparar com a Innovario | `/comparar/innovario` | Innovario música personalizada | preço e prazo |
+| Privacidade | `/privacidade` | | tirar a objeção de enviar foto e história |
+
+Para o inglês, as mesmas páginas sob `/en/`, com `/en/compare/songfinch` e `/en/compare/customsong`. Total do MVP:
+9 páginas em português e 8 em inglês (sem a Innovario).
+
+## Copy da home
+
+### Português
+
+- **Título:** Ouça a música da sua mãe antes de pagar.
+- **Subtítulo:** Conte a história dela, revise a letra e receba uma canção com o nome certo, numa página para
+  mandar por link. Prévia grátis, pronta em minutos.
+- **Chamada principal:** Criar a prévia grátis.
+- **Sob o botão:** R$ 39,90 por música. Refazemos ou devolvemos em 7 dias.
+
+### Inglês
+
+- **Title:** Hear your mom's song before you pay.
+- **Subtitle:** Tell her story, edit the lyrics, and get a song with her name said right, on a page you can send by
+  link. Free preview, ready in minutes.
+- **Main call:** Make the free preview.
+- **Under the button:** US$ 19.99 per song. Redo it or refund within 7 days.
+
+## CAC máximo
+
+Regra adotada: **um terço da contribuição do primeiro ano** (sem fonte externa; é a convenção do dossiê, para
+sobrar margem para o custo fixo e para a compra que não acontece).
+
+| | Brasil | EUA |
+| --- | ---: | ---: |
+| Contribuição por venda ([`pricing.md`](pricing.md)) | US$ 3,81 | US$ 15,60 |
+| Músicas por cliente no ano (hipótese, sem fonte) | 1,1 | 1,1 |
+| Contribuição por cliente no ano | cerca de US$ 4,20 | cerca de US$ 17,20 |
+| **CAC máximo** | **cerca de US$ 1,40 (R$ 8)** | **cerca de US$ 5,70 (R$ 32)** |
+
+Câmbio R$ 5,68 por dólar, 2026-12-07 (mesmo do `pricing.md`). A cobrança de cada número vem de
+`founder/numbers.json` e `founder/numbers-us.json`.
+
+**Leitura:** um canal grátis, com custo só de tempo, cabe nos dois mercados. Qualquer coisa paga (anúncio, criador
+pago) estoura o limite no Brasil: R$ 8 por cliente não compra clique num mês de Dia das Mães. Por isso o Brasil
+depende de SEO e do convite; nos EUA, sobra margem para testar cerca de US$ 5 em conteúdo patrocinado, mas a
+política do dossiê não conta anúncio.
+
+## Idiomas de expansão
+
+| Idioma | Termo principal | Quem ocupa a primeira página | Abertura |
+| --- | --- | --- | --- |
+| Português (Portugal) | música personalizada para mãe | os mesmos do Brasil; nenhum com preço em euro achado | reaproveitar as páginas do Brasil, com vocabulário e € 14,90 |
+| Espanhol | canción personalizada para mamá | UnoTV, CustomSong, FlowSong, Hotmart, Wondera | páginas em espanhol com MX$ 249 e € 14,90; OXXO e Bizum a conferir |
+
+## Canais além do SEO
+
+- **Brasil:** grupos de Facebook e comunidades de presentes e de Dia das Mães, subreddits em português, TikTok e Reels
+  com reação de quem recebe. O diretório Casamentos.com.br fica fora do primeiro corte (nicho é mãe e pai).
+- **EUA:** subreddits de presentes (r/GiftIdeas), Pinterest para "gift ideas for mom" (pins de página, sem anúncio)
+  e TikTok. Product Hunt tem concorrente listado ([One Custom Song](https://www.producthunt.com/p/one-custom-song/one-custom-song)),
+  então um lançamento lá serve de fonte de links.
+- **Loop do produto:** a página do presente mostra "crie uma para alguém". A conversão dele é hipótese; o primeiro
+  mês mede.
+
+## Variantes
+
+Nenhuma testada: há canal nomeado dentro do CAC máximo nos dois mercados, então o critério "aquisição barata" não
+cai para 1. O `variants.md` não foi criado.
+
+## O que o `/decide` precisa saber
+
+- A nota de Aquisição barata da Triagem (4) apoiava-se no loop do produto, que não tem fonte. A primeira página
+  dos termos principais não é fraca (geradores e Suno ocupam), e o que sustenta a nota 3 é a cauda longa e a
+  comparação. O `/decide` decide se mantém 4 ou volta para 3, que com a nota atual põe a ideia em 24 de 35, abaixo do
+  corte.
+- Volume de busca: nenhum termo tem número. Um mês de Search Console num site de teste dá o primeiro dado.
+
+## Decisões tomadas sem você
+
+- **Rota dos termos em inglês sob `/en/`** e não em domínio separado: o core tem i18n por pasta. (`repo_pattern`)
+- **Foco em mãe e pai, não em casamento:** segue o nicho do `/market`. (`policy`)
+- **CAC máximo em um terço da contribuição:** convenção do dossiê, sem fonte externa. (`least_impact`)
+- **Sem variante:** o canal existe e cabe no CAC máximo, então a etapa não precisa de variante. (`policy`)
