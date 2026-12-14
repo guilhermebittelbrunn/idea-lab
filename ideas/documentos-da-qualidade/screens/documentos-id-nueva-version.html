@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1620">
+<title>Nueva versión de PR-07, Versiona</title>
+<meta name="description" content="Nueva versión de PR-07, Versiona">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (wayfind: platform)
+ * paper: #EDF0F4 · accent: #2055E1 · display: Chivo Mono · body: Chivo Mono
+ * nav: top bar, four destinations · signature: the route a version takes, as plates on ink: approvers, effective, readers, reminder · states: filling, sending, validation error, file too large
+ * axes: light/mono/cool · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, every figure is the screen's own data and adds up across screens */
+/* waive 64: mono is the material of the Wayfind theme the brand chose; every glyph is Chivo Mono */
+
+body { font-variant-numeric: tabular-nums; }
+.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 800 var(--text-sm)/1 var(--font-body); text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) steps(1), color var(--dur-micro) steps(1); }
+.btn:hover { background: var(--color-paper-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
+.pill { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); border: var(--rule-bar) solid var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
+.pill--live { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.pill--wait { background: var(--color-accent-2); border-color: var(--color-accent-2); color: var(--color-ink); }
+.pill--draft { border-color: var(--color-muted); color: var(--color-ink-2); }
+.pill--old { border-color: var(--color-rule); color: var(--color-muted); }
+.pill--bad { background: var(--color-error); border-color: var(--color-error); color: var(--color-accent-ink); }
+.vplate { display: inline-flex; align-items: baseline; gap: var(--space-2xs); min-width: 52px; padding: var(--space-3xs) var(--space-xs); background: var(--color-ink); color: var(--color-paper); font-size: var(--text-xs); font-weight: 500; }
+.vplate b { color: var(--color-accent-2); font-weight: 800; font-size: var(--text-md); }
+.muted { color: var(--color-muted); }
+.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-sm); }
+.skel { display: block; height: 14px; background: var(--color-paper-2); }
+input[type=text], input[type=search], input[type=date], select, textarea { min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); border-radius: 0; background: var(--color-paper-3); color: var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-body); }
+textarea { padding: var(--space-sm); min-height: 96px; resize: vertical; width: 100%; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+label { font-size: var(--text-sm); font-weight: 500; }
+
+
+.top { border-bottom: var(--rule-bar) solid var(--color-ink); background: var(--color-paper); }
+.top .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; padding-inline: var(--space-xl); }
+.mark { display: inline-flex; align-items: stretch; border: var(--rule-bar) solid var(--color-ink); text-decoration: none; font-weight: 800; font-size: var(--text-md); }
+.mark i { width: 28px; background: var(--color-accent); font-style: normal; }
+.mark span { padding: var(--space-2xs) var(--space-xs); }
+.nav { display: flex; gap: var(--space-lg); font-size: var(--text-sm); font-weight: 500; }
+.nav a { text-decoration: none; padding: var(--space-xs) 0; border-bottom: var(--rule-bar) solid transparent; }
+.nav a:hover { border-bottom-color: var(--color-muted); }
+.nav a[aria-current=page] { border-bottom-color: var(--color-accent); }
+.org { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); }
+.org .plan { color: var(--color-muted); }
+.bell { position: relative; min-width: 40px; min-height: 40px; padding: 0 var(--space-sm); display: inline-flex; align-items: center; justify-content: center; border: var(--rule-bar) solid var(--color-ink); background: transparent; font: 800 var(--text-sm)/1 var(--font-body); color: var(--color-ink); }
+.bell b { position: absolute; top: -8px; right: -8px; min-width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; background: var(--color-accent-2); color: var(--color-ink); font-size: var(--text-xs); }
+main.container { padding: var(--space-xl); }
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-lg); }
+.states > h2 { margin-bottom: var(--space-md); }
+.state-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state { border: var(--rule-bar) solid var(--color-ink); padding: var(--space-lg); background: var(--color-paper-3); min-width: 0; }
+
+.crumb { font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-sm); }
+.crumb a { color: var(--color-ink); }
+h1 { margin-bottom: var(--space-xs); }
+.sub { color: var(--color-muted); font-size: var(--text-sm); margin-bottom: var(--space-xl); }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: var(--space-2xl); align-items: start; }
+.field { margin-bottom: var(--space-xl); }
+.field > label, .field > .lbl { display: block; margin-bottom: var(--space-xs); }
+.hint { font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-xs); }
+.file { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-md); align-items: center; border: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-3); padding: var(--space-md); }
+.file .ext { background: var(--color-ink); color: var(--color-accent-2); font-weight: 800; font-size: var(--text-sm); padding: var(--space-xs) var(--space-sm); }
+.file small { display: block; color: var(--color-muted); }
+input.wide { width: 100%; }
+.people { border: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-3); }
+.people label { display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; gap: var(--space-sm); align-items: center; padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); font-weight: 400; min-height: 44px; }
+.people label:last-child { border-bottom: 0; }
+.people small { color: var(--color-muted); }
+input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--color-accent); margin: 0; }
+.areas { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.areas label { display: flex; flex-direction: column; gap: var(--space-3xs); padding: var(--space-sm) var(--space-md); border: var(--rule-bar) solid var(--color-ink); margin-left: calc(var(--space-3xs) * -1); font-weight: 500; cursor: pointer; min-height: 64px; }
+.areas label:first-child { margin-left: 0; }
+.areas label.on { background: var(--color-ink); color: var(--color-paper); }
+.areas label.on + label.on { border-left-color: var(--color-ink-rule); }
+.areas label.on small { color: var(--color-paper-2); }
+.areas small { font-weight: 400; color: var(--color-muted); }
+.areas input { position: absolute; opacity: 0; }
+.areas label:focus-within { outline: 2px solid var(--color-focus); outline-offset: 2px; position: relative; z-index: 1; }
+.summary { position: sticky; top: var(--space-lg); background: var(--color-ink); color: var(--color-paper); border: var(--rule-bar) solid var(--color-ink); padding: var(--space-lg); }
+.summary h2 { margin-bottom: var(--space-md); }
+.summary .route { list-style: none; margin: 0 0 var(--space-lg); padding: 0; }
+.summary .route li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-ink-rule); font-size: var(--text-sm); }
+.summary .route b { font-size: var(--text-2xl); color: var(--color-accent-2); font-weight: 800; line-height: 1; }
+.summary .btn--primary:hover { background: var(--color-paper); color: var(--color-ink); border-color: var(--color-paper); }
+.summary .btn--ghost { border-color: var(--color-paper); color: var(--color-paper); }
+.summary .btn--ghost:hover { background: var(--color-ink-2); }
+.summary .btns { display: grid; gap: var(--space-sm); }
+.summary p { font-size: var(--text-xs); margin-top: var(--space-md); color: var(--color-paper-2); }
+.state h3 { margin-bottom: var(--space-xs); }
+.state p { font-size: var(--text-sm); margin-bottom: var(--space-md); }
+.state--error { border-color: var(--color-error); }
+.err { color: var(--color-error); font-size: var(--text-xs); font-weight: 500; margin-top: var(--space-xs); }
+.state textarea.bad { border-color: var(--color-error); min-height: 64px; }
+.loadbar { height: 12px; border: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-2); margin-bottom: var(--space-sm); }
+.loadbar span { display: block; height: 100%; width: 64%; background: var(--color-accent); }
+
+</style>
+</head>
+<body>
+<header class="top"><div class="container">
+<a class="mark" href="/documentos" aria-label="Versiona, inicio"><i></i><span>Versiona</span></a>
+<nav class="nav" aria-label="Principal"><a href="/documentos" aria-current="page">Lista maestra</a><a href="/informe">Informe</a><a href="/personas">Personas</a><a href="/ajustes">Ajustes</a></nav>
+<div class="org"><span class="plan">Prueba: quedan 19 días</span><span>Talleres Arnedo S.L.</span><button class="bell" type="button" aria-label="Avisos, 3 sin leer">Avisos<b>3</b></button></div>
+</div></header>
+<main class="container">
+<p class="crumb"><a href="/documentos">Lista maestra</a> / <a href="/documentos/pr-07">PR-07</a> / Nueva versión</p>
+<h1>Versión 5 de PR-07</h1>
+<p class="sub">Control de producción y trazabilidad. La v4 sigue vigente hasta que la v5 tenga todas las aprobaciones.</p>
+<div class="layout">
+<form action="#" onsubmit="return false">
+<div class="field"><span class="lbl">Archivo de la versión</span>
+<div class="file"><span class="ext">PDF</span><span>PR-07_trazabilidad_v5.pdf<small>1,2 MB, 9 páginas</small></span><button class="btn" type="button">Cambiar</button></div>
+<p class="hint">PDF o DOCX hasta 20 MB. Lo editas en Word o Google Docs, como siempre.</p>
+</div>
+<div class="field"><label for="cambio">Qué cambió respecto a la v4</label>
+<textarea id="cambio">Se añade el control de primera pieza en cada cambio de lote de colada y se fija quién firma la hoja de ruta en el turno de noche.</textarea>
+<p class="hint">Lo verán quienes aprueban y quienes leen, antes de abrir el archivo.</p>
+</div>
+<div class="field"><label for="elab">Elaborado por</label><input id="elab" class="wide" type="text" value="Marta Ibáñez"></div>
+<div class="field"><span class="lbl">Quién aprueba</span>
+<div class="people" role="group" aria-label="Aprobadores"><label><input type="checkbox" checked><span>Andrés Sola</span><small>Jefe de producción</small></label><label><input type="checkbox" checked><span>Lucía Ferrer</span><small>Gerente</small></label><label><input type="checkbox"><span>Marta Ibáñez</span><small>Responsable de calidad</small></label><label><input type="checkbox"><span>Javier Ortega</span><small>Encargado de turno</small></label></div>
+<p class="hint">Cada aprobador recibe un enlace por correo. Aprueba sin cuenta y sin contraseña.</p>
+</div>
+<div class="field"><span class="lbl">Quién debe leerla cuando entre en vigor</span>
+<div class="areas" role="group" aria-label="Áreas lectoras"><label class="on"><input type="checkbox" checked>Producción<small>41 personas</small></label><label class="on"><input type="checkbox" checked>Calidad<small>4 personas</small></label><label class="on"><input type="checkbox" checked>Almacén<small>5 personas</small></label><label class=""><input type="checkbox">Mantenimiento<small>6 personas</small></label><label class=""><input type="checkbox">Oficina<small>6 personas</small></label></div>
+<p class="hint">Quien no tenga correo recibe el enlace por la vía que elijas: lo copias desde la ficha del documento.</p>
+</div>
+</form>
+<aside class="summary" aria-labelledby="ruta">
+<h2 id="ruta">Lo que pasará</h2>
+<ol class="route">
+<li><b>2</b><span>aprobadores reciben el enlace hoy</span></li>
+<li><b>v5</b><span>entra en vigor con la última aprobación; la v4 pasa a sustituida</span></li>
+<li><b>50</b><span>personas reciben el enlace de lectura</span></li>
+<li><b>7</b><span>días hasta el recordatorio a quien no haya leído</span></li>
+</ol>
+<div class="btns"><button class="btn btn--primary" type="submit">Enviar a aprobación</button><button class="btn btn--ghost" type="button">Guardar borrador</button></div>
+<p>Próxima revisión: 12 meses después de la entrada en vigor.</p>
+</aside>
+</div>
+
+<section class="states" aria-labelledby="otros">
+<h2 id="otros">Otros estados de esta pantalla</h2>
+<div class="state-grid">
+<div class="state" aria-busy="true"><p class="state-name">Enviando</p>
+<div class="loadbar" aria-hidden="true"><span></span></div>
+<p>Subiendo PR-07_trazabilidad_v5.pdf y preparando 2 enlaces de aprobación.</p>
+<button class="btn btn--primary" type="button" disabled>Enviando</button>
+</div>
+<div class="state state--error"><p class="state-name">Error de validación</p>
+<label for="c2">Qué cambió respecto a la v4</label>
+<textarea id="c2" class="bad" aria-invalid="true" aria-describedby="e2"></textarea>
+<p class="err" id="e2">Escribe qué cambió. El auditor lo busca en el historial de versiones.</p>
+</div>
+<div class="state state--error" role="alert"><p class="state-name">Archivo demasiado grande</p>
+<h3>PR-07_planos_anexo.pdf pesa 34 MB</h3>
+<p>El límite es 20 MB por versión. Separa los planos en un anexo o comprime el PDF.</p>
+<button class="btn" type="button">Elegir otro archivo</button>
+</div>
+</div>
+</section>
+</main>
+</body>
+</html>

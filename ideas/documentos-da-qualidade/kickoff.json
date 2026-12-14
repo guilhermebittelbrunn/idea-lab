@@ -1,50 +1,501 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Versiona",
-    "tagline": "Cada procedimiento vigente, aprobado y leído.",
-    "problem": "A PME certificada na ISO 9001 controla procedimentos numa pasta compartilhada e numa planilha, sem registro de quem aprovou cada versão nem de quem leu, e monta as provas à mão na semana da auditoria.",
-    "audience": "Pyme industrial ou de serviços com ISO 9001 e de 30 a 100 funcionários, na Espanha; a pessoa é o responsável pela qualidade (muitas vezes também administrativo), que acumula funções, usa planilha e Drive, e recebe indicação de um consultor externo de ISO.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Espanha (lançamento): plano Empresa a € 29 por mês ou € 290 por ano, com 30 dias grátis; leitores e aprovadores ilimitados, até 3 editores.\nBrasil (expansão): plano Empresa a R$ 149 por mês ou R$ 1.490 por ano, com 30 dias grátis.\nArquivo grátis por 12 meses depois de cancelar (só leitura e exportação).\nParceiro (consultor de ISO) grátis: 25% de comissão recorrente ou 20% de desconto para o cliente indicado.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Kawak (a partir de US$ 238 por mês, por módulo)\nIsolución Calidad (a partir de US$ 280 por mês)\nISOTools e Pensemos (por proposta)\nPortal ISO, Isodoc, Docnix e Qualisys (Brasil, R$ 283 a R$ 597 por mês)\nisoTracker e 1factory (por usuário, em inglês)\nQuicklyDoc (US$ 10.000 por ano, usuários ilimitados, em inglês)\nPasta compartilhada, planilha e Google Forms (grátis)",
-    "defaultLocale": "es"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Versiona",
+        "tagline": "Cada procedimiento vigente, aprobado y leído.",
+        "problem": "A PME certificada na ISO 9001 controla procedimentos numa pasta compartilhada e numa planilha, sem registro de quem aprovou cada versão nem de quem leu, e monta as provas à mão na semana da auditoria.",
+        "audience": "Pyme industrial ou de serviços com ISO 9001 e de 30 a 100 funcionários, na Espanha; a pessoa é o responsável pela qualidade (muitas vezes também administrativo), que acumula funções, usa planilha e Drive, e recebe indicação de um consultor externo de ISO.",
+        "valueProposition": "A versão vigente de cada procedimento, quem aprovou e quem leu, com o relatório para o auditor pronto em um clique, por um preço fixo por empresa e leitores ilimitados.",
+        "mode": "subscription",
+        "pricing": "Espanha (lançamento): plano Empresa a € 29 por mês ou € 290 por ano, com 30 dias grátis; leitores e aprovadores ilimitados, até 3 editores.\nBrasil (expansão): plano Empresa a R$ 149 por mês ou R$ 1.490 por ano, com 30 dias grátis.\nArquivo grátis por 12 meses depois de cancelar (só leitura e exportação).\nParceiro (consultor de ISO) grátis: 25% de comissão recorrente ou 20% de desconto para o cliente indicado.",
+        "successMetric": "Empresas pagantes depois dos 30 dias de teste; sinal intermediário: procedimentos com ciência de leitura completa na primeira semana.",
+        "outOfScope": "Painel do consultor com as pendências de cada empresa (segunda fase)\nNão conformidades, indicadores, auditorias internas, calibração, fornecedores e riscos\nEdição do documento dentro do app (o arquivo continua no Word ou no Google Docs)\nAssinatura com certificado digital\nEnvio por WhatsApp ou SMS por API",
+        "competitors": "Kawak (a partir de US$ 238 por mês, por módulo)\nIsolución Calidad (a partir de US$ 280 por mês)\nISOTools e Pensemos (por proposta)\nPortal ISO, Isodoc, Docnix e Qualisys (Brasil, R$ 283 a R$ 597 por mês)\nisoTracker e 1factory (por usuário, em inglês)\nQuicklyDoc (US$ 10.000 por ano, usuários ilimitados, em inglês)\nPasta compartilhada, planilha e Google Forms (grátis)",
+        "defaultLocale": "es"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": true,
+        "notifications": true,
+        "uploads": true,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Responsável pela qualidade",
+            "description": "Dono da conta da empresa. Cadastra documentos, sobe versões, escolhe aprovadores e leitores, gera o relatório e paga a assinatura. Até 3 editores por empresa (membros da organização)."
+        },
+        {
+            "name": "Consultor parceiro",
+            "description": "Consultor de ISO com conta própria e plano Parceiro grátis. Vê o link de indicação, as empresas indicadas, o estado de cada conta e a comissão do mês."
+        },
+        {
+            "name": "Admin",
+            "description": "Equipe do Versiona: gerencia usuários, empresas, parceiros e o pagamento das comissões."
+        }
+    ],
+    "rules": "Uma versão só fica vigente depois que todos os aprovadores escolhidos aprovam; uma recusa devolve a versão a rascunho, com o comentário.\nAo entrar em vigor, a versão nova substitui a anterior, que passa a obsoleta e continua no histórico, só para leitura.\nCada documento tem no máximo uma versão vigente e um código único na empresa (ex.: PR-07).\nAprovadores e leitores não têm conta: cada um recebe um link pessoal, que vale só para aquela versão e expira em 30 dias ou quando a versão é substituída.\nA ciência de leitura registra pessoa, versão, data, hora e IP, e não pode ser apagada nem editada.\nLeitores e aprovadores são ilimitados; editores são no máximo 3 por empresa no plano Empresa.\nA revisão periódica é calculada a partir da data de vigência mais o período do documento (padrão 12 meses); o dono recebe aviso 30 dias antes e no dia do vencimento.\nO relatório de evidências mostra, para cada documento vigente, a versão, quem elaborou, quem aprovou e quando, e a ciência de leitura (lidos e pendentes) na data escolhida.\nNo teste de 30 dias, tudo do plano Empresa fica liberado; ao fim, sem assinatura, a conta passa a Arquivo (só leitura e exportação) por 12 meses.\nA indicação vale quando a empresa entra pelo link do consultor e paga a primeira fatura; o consultor recebe 25% de cada fatura paga enquanto a empresa assinar, ou a empresa recebe 20% de desconto, conforme a escolha do consultor no link.\nA exportação completa (arquivos e registros em CSV) fica disponível a qualquer momento, inclusive no Arquivo.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "code",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Código único na empresa, ex.: PR-07"
+                },
+                {
+                    "name": "title",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "process",
+                    "type": "lista de opções",
+                    "required": false,
+                    "notes": "Processo ou área: Compras, Producción, Calidad, Logística, Comercial..."
+                },
+                {
+                    "name": "ownerName",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Responsável pelo documento, que recebe o aviso de revisão"
+                },
+                {
+                    "name": "ownerEmail",
+                    "type": "e-mail",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "reviewMonths",
+                    "type": "número",
+                    "required": true,
+                    "notes": "Período de revisão; padrão 12"
+                },
+                {
+                    "name": "nextReviewAt",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Calculado: vigência da versão atual + período"
+                },
+                {
+                    "name": "status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "borrador, en aprobación, vigente, obsoleto"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "version",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "organization",
+            "role": "Procedimento, instrução ou formulário controlado pela ISO 9001; uma linha da lista mestra.",
+            "id": "document",
+            "name": "Documento"
+        },
+        {
+            "fields": [
+                {
+                    "name": "number",
+                    "type": "número",
+                    "required": true,
+                    "notes": "Sequencial por documento"
+                },
+                {
+                    "name": "file",
+                    "type": "arquivo",
+                    "required": true,
+                    "notes": "PDF ou DOCX, até 20 MB"
+                },
+                {
+                    "name": "changeSummary",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "O que mudou em relação à versão anterior"
+                },
+                {
+                    "name": "preparedBy",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Quem elaborou"
+                },
+                {
+                    "name": "status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "borrador, pendiente de aprobación, vigente, sustituida"
+                },
+                {
+                    "name": "effectiveAt",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Preenchido quando a última aprovação chega"
+                },
+                {
+                    "name": "document",
+                    "type": "referência",
+                    "required": true,
+                    "notes": "Documento"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "document",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "approval",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "acknowledgement",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "organization",
+            "role": "Cada edição de um documento, com arquivo, autor, aprovação e vigência.",
+            "id": "version",
+            "name": "Versão"
+        },
+        {
+            "fields": [
+                {
+                    "name": "name",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "email",
+                    "type": "e-mail",
+                    "required": false,
+                    "notes": "Sem e-mail, o responsável copia o link e entrega por outro meio"
+                },
+                {
+                    "name": "area",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "Usada para distribuir uma versão a uma área inteira"
+                },
+                {
+                    "name": "position",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "Cargo"
+                },
+                {
+                    "name": "active",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "Inativo sai das distribuições novas e fica no histórico"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "acknowledgement",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "approval",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "organization",
+            "role": "Funcionário que lê procedimentos ou aprova versões, sem conta no sistema.",
+            "id": "person",
+            "name": "Pessoa"
+        },
+        {
+            "fields": [
+                {
+                    "name": "version",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "approver",
+                    "type": "referência",
+                    "required": true,
+                    "notes": "Pessoa"
+                },
+                {
+                    "name": "decision",
+                    "type": "lista de opções",
+                    "required": false,
+                    "notes": "pendiente, aprobada, rechazada"
+                },
+                {
+                    "name": "comment",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "Obrigatório na recusa"
+                },
+                {
+                    "name": "decidedAt",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Data e hora"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "version",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "person",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "organization",
+            "role": "Pedido de aprovação de uma versão a uma pessoa, respondido pelo link.",
+            "id": "approval",
+            "name": "Aprovação"
+        },
+        {
+            "fields": [
+                {
+                    "name": "version",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "reader",
+                    "type": "referência",
+                    "required": true,
+                    "notes": "Pessoa"
+                },
+                {
+                    "name": "sentAt",
+                    "type": "data",
+                    "required": true,
+                    "notes": "Quando o link foi enviado"
+                },
+                {
+                    "name": "readAt",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Vazio = pendente; data, hora e IP quando confirma"
+                },
+                {
+                    "name": "remindersSent",
+                    "type": "número",
+                    "required": false,
+                    "notes": "Lembretes enviados (máximo 2)"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "version",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "person",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "organization",
+            "role": "Registro de que uma pessoa leu e entendeu uma versão.",
+            "id": "acknowledgement",
+            "name": "Ciência de leitura"
+        },
+        {
+            "fields": [
+                {
+                    "name": "companyName",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "mode",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "comisión 25% ou descuento 20% al cliente"
+                },
+                {
+                    "name": "accountStatus",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "en prueba, activa, cancelada"
+                },
+                {
+                    "name": "monthCommission",
+                    "type": "dinheiro",
+                    "required": false,
+                    "notes": "25% das faturas pagas no mês, em EUR"
+                },
+                {
+                    "name": "joinedAt",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                }
+            ],
+            "relations": [],
+            "access": "owner",
+            "role": "Empresa que entrou pelo link de um consultor parceiro, com a comissão do mês.",
+            "id": "referral",
+            "name": "Indicação"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeira venda: do teste à assinatura",
+            "steps": "O consultor manda o link de indicação, ou a responsável chega pela busca ou pela plantilla da lista maestra.\nCria a conta e a empresa (onboarding do core) e começa o teste de 30 dias.\nImporta a planilha da lista mestra (CSV ou XLSX): código, título, processo, responsável e período de revisão viram documentos.\nCadastra as pessoas (ou importa da mesma planilha) e sobe o PDF da versão vigente do primeiro procedimento.\nEscolhe aprovadores e áreas leitoras; cada um recebe o link por e-mail.\nOs aprovadores aprovam, a versão entra em vigor e os leitores confirmam a leitura pelo celular.\nA responsável gera o relatório de evidências e vê o que o auditor vai pedir.\nAntes do fim do teste, assina o plano Empresa (€ 29 por mês ou € 290 por ano) pelo Stripe Checkout."
+        },
+        {
+            "name": "Nova versão de um procedimento",
+            "steps": "Na ficha do documento, a responsável sobe o arquivo novo e escreve o que mudou.\nEscolhe os aprovadores; a versão fica pendiente de aprobación.\nCada aprovador abre o link, vê o arquivo e o resumo da mudança e aprova ou recusa com comentário.\nCom todas as aprovações, a versão nova fica vigente e a anterior, sustituida.\nAs áreas escolhidas recebem o link de leitura; quem não confirma em 7 dias recebe lembrete."
+        },
+        {
+            "name": "Revisão periódica",
+            "steps": "Uma rotina diária procura documentos com revisão em 30 dias ou vencida.\nO dono do documento recebe e-mail e o aviso aparece no sino do painel.\nEle confirma que o documento segue válido (nova data de revisão, sem versão nova) ou sobe uma versão nova."
+        },
+        {
+            "name": "Semana da auditoria",
+            "steps": "A responsável abre o informe para o auditor e escolhe a data de corte e os processos.\nVê documentos vigentes, aprovações e ciência de leitura, com os pendentes destacados.\nBaixa o PDF e a exportação em CSV para entregar ao auditor."
+        },
+        {
+            "name": "Indicação do consultor",
+            "steps": "O consultor cria a conta Parceiro e escolhe entre 25% de comissão e 20% de desconto ao cliente.\nCopia o link de indicação e manda às empresas que atende.\nAcompanha as empresas indicadas, o estado de cada conta e a comissão do mês; o admin paga as comissões por transferência no início do mês seguinte."
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Landing",
+            "route": "/es",
+            "purpose": "Explicar em 10 segundos o que muda em relação à pasta e à planilha e levar ao teste de 30 dias com a lista mestra",
+            "notes": "Copy da home do seo.md. Mostra a lista mestra construída como prova do produto; sem depoimento, logo ou número inventado. Preço € 29 por mês.",
+            "design": "es.png"
+        },
+        {
+            "states": [
+                "cheio",
+                "carregando",
+                "vazio (importar a lista mestra)",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Lista maestra",
+            "route": "/documentos",
+            "entityId": "document",
+            "purpose": "Ver de relance cada documento, a versão vigente, a aprovação, quem falta ler e a próxima revisão; é a tela principal do produto",
+            "notes": "Painel de partidas: uma linha por documento, estado na borda direita. Filtros por processo e estado na URL. O vazio é a importação da planilha do teste.",
+            "design": "documentos.png"
+        },
+        {
+            "states": [
+                "vigente com leituras pendentes",
+                "carregando",
+                "versão em aprovação",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Ficha do documento",
+            "route": "/documentos/[id]",
+            "entityId": "document",
+            "purpose": "Ver a versão vigente, o histórico de versões, as aprovações e a ciência de leitura por pessoa, e lembrar quem falta",
+            "notes": "A versão como número grande numa placa. Lista de leitura com lidos e pendentes.",
+            "design": "documentos-id.png"
+        },
+        {
+            "states": [
+                "preenchendo",
+                "enviando",
+                "erro de validação",
+                "arquivo grande demais"
+            ],
+            "panel": "app",
+            "name": "Nova versão",
+            "route": "/documentos/[id]/nueva-version",
+            "entityId": "version",
+            "purpose": "Subir o arquivo da versão nova, escrever o que mudou e escolher aprovadores e áreas leitoras",
+            "notes": "Formulário em uma coluna; o resumo mostra quantas pessoas vão receber o link.",
+            "design": "documentos-id-nueva-version.png"
+        },
+        {
+            "states": [
+                "pendente",
+                "aprovada",
+                "link expirado",
+                "recusa sem comentário"
+            ],
+            "panel": "web",
+            "name": "Aprovar versão",
+            "route": "/aprobar/[token]",
+            "entityId": "approval",
+            "purpose": "O aprovador, sem conta, vê o arquivo e o que mudou e aprova ou recusa com comentário",
+            "notes": "Página pública por link, no celular.",
+            "design": "aprobar-token.png"
+        },
+        {
+            "states": [
+                "pendente",
+                "confirmada",
+                "versão substituída",
+                "erro ao abrir o arquivo"
+            ],
+            "panel": "web",
+            "name": "Confirmar leitura",
+            "route": "/leer/[token]",
+            "entityId": "acknowledgement",
+            "purpose": "O funcionário, sem conta, abre o procedimento e confirma que leu e entendeu esta versão",
+            "notes": "Página pública por link, no celular, para o chão de fábrica.",
+            "design": "leer-token.png"
+        },
+        {
+            "states": [
+                "pronto",
+                "gerando PDF",
+                "com pendências",
+                "sem documentos vigentes"
+            ],
+            "panel": "app",
+            "name": "Informe para el auditor",
+            "route": "/informe",
+            "purpose": "Montar o relatório de evidências de uma data de corte: documentos vigentes, aprovações e ciência de leitura, e baixar PDF e CSV",
+            "notes": "Também é a exportação completa.",
+            "design": "informe.png"
+        },
+        {
+            "states": [
+                "com indicações",
+                "carregando",
+                "sem indicações",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Panel de socio",
+            "route": "/socios",
+            "entityId": "referral",
+            "purpose": "O consultor parceiro copia o link de indicação e acompanha as empresas indicadas, o estado de cada conta e a comissão do mês",
+            "notes": "Escolha entre 25% de comissão e 20% de desconto ao cliente.",
+            "design": "socios.png"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#2055E1",
+        "accentColor": "#F4B522",
+        "radius": "none",
+        "font": "Chivo Mono",
+        "style": "minimal",
+        "tone": "Exata, sóbria e prática, como um registro: diz qual versão vale, quem aprovou e quem falta ler, sem prometer tranquilidade.",
+        "references": "Tema Wayfind da hallmark (colourway platform): papel cinza frio #EDF0F4, tinta #0A0D13, bordas de 2 px, placas de tinta com números em âmbar, painel de partidas como padrão da lista mestra.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#2055E1",
-    "accentColor": "#F4B522",
-    "radius": "none",
-    "font": "Chivo Mono",
-    "style": "minimal",
-    "tone": "Exata, sóbria e prática, como um registro: diz qual versão vale, quem aprovou e quem falta ler, sem prometer tranquilidade.",
-    "references": "Tema Wayfind da hallmark (colourway platform): papel cinza frio #EDF0F4, tinta #0A0D13, bordas de 2 px, placas de tinta com números em âmbar, painel de partidas como padrão da lista mestra.",
-    "logoUrl": ""
-  }
 }

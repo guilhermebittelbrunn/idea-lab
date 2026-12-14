@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1660">
+<title>Lista maestra, Versiona</title>
+<meta name="description" content="Lista maestra, Versiona">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (wayfind: platform)
+ * paper: #EDF0F4 · accent: #2055E1 · display: Chivo Mono · body: Chivo Mono
+ * nav: top bar, four destinations · signature: the master list as a departure board, one row per document, state at the right edge · states: full, loading, empty (import), error
+ * axes: light/mono/cool · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, every figure is the screen's own data and adds up across screens */
+/* waive 64: mono is the material of the Wayfind theme the brand chose; every glyph is Chivo Mono */
+
+body { font-variant-numeric: tabular-nums; }
+.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 800 var(--text-sm)/1 var(--font-body); text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) steps(1), color var(--dur-micro) steps(1); }
+.btn:hover { background: var(--color-paper-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
+.pill { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); border: var(--rule-bar) solid var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
+.pill--live { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.pill--wait { background: var(--color-accent-2); border-color: var(--color-accent-2); color: var(--color-ink); }
+.pill--draft { border-color: var(--color-muted); color: var(--color-ink-2); }
+.pill--old { border-color: var(--color-rule); color: var(--color-muted); }
+.pill--bad { background: var(--color-error); border-color: var(--color-error); color: var(--color-accent-ink); }
+.vplate { display: inline-flex; align-items: baseline; gap: var(--space-2xs); min-width: 52px; padding: var(--space-3xs) var(--space-xs); background: var(--color-ink); color: var(--color-paper); font-size: var(--text-xs); font-weight: 500; }
+.vplate b { color: var(--color-accent-2); font-weight: 800; font-size: var(--text-md); }
+.muted { color: var(--color-muted); }
+.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-sm); }
+.skel { display: block; height: 14px; background: var(--color-paper-2); }
+input[type=text], input[type=search], input[type=date], select, textarea { min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); border-radius: 0; background: var(--color-paper-3); color: var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-body); }
+textarea { padding: var(--space-sm); min-height: 96px; resize: vertical; width: 100%; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+label { font-size: var(--text-sm); font-weight: 500; }
+
+
+.top { border-bottom: var(--rule-bar) solid var(--color-ink); background: var(--color-paper); }
+.top .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; padding-inline: var(--space-xl); }
+.mark { display: inline-flex; align-items: stretch; border: var(--rule-bar) solid var(--color-ink); text-decoration: none; font-weight: 800; font-size: var(--text-md); }
+.mark i { width: 28px; background: var(--color-accent); font-style: normal; }
+.mark span { padding: var(--space-2xs) var(--space-xs); }
+.nav { display: flex; gap: var(--space-lg); font-size: var(--text-sm); font-weight: 500; }
+.nav a { text-decoration: none; padding: var(--space-xs) 0; border-bottom: var(--rule-bar) solid transparent; }
+.nav a:hover { border-bottom-color: var(--color-muted); }
+.nav a[aria-current=page] { border-bottom-color: var(--color-accent); }
+.org { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); }
+.org .plan { color: var(--color-muted); }
+.bell { position: relative; min-width: 40px; min-height: 40px; padding: 0 var(--space-sm); display: inline-flex; align-items: center; justify-content: center; border: var(--rule-bar) solid var(--color-ink); background: transparent; font: 800 var(--text-sm)/1 var(--font-body); color: var(--color-ink); }
+.bell b { position: absolute; top: -8px; right: -8px; min-width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; background: var(--color-accent-2); color: var(--color-ink); font-size: var(--text-xs); }
+main.container { padding: var(--space-xl); }
+.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-lg); }
+.states > h2 { margin-bottom: var(--space-md); }
+.state-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state { border: var(--rule-bar) solid var(--color-ink); padding: var(--space-lg); background: var(--color-paper-3); min-width: 0; }
+
+.head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.head p { margin-top: var(--space-xs); color: var(--color-muted); font-size: var(--text-sm); }
+.actions { display: flex; gap: var(--space-sm); }
+.board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--color-ink); color: var(--color-paper); border: var(--rule-bar) solid var(--color-ink); margin-bottom: var(--space-lg); }
+.board > div { padding: var(--space-md) var(--space-lg); border-right: var(--rule-hair) solid var(--color-ink-rule); }
+.board > div:last-child { border-right: 0; }
+.board b { display: block; font-size: var(--text-3xl); font-weight: 800; line-height: 1; color: var(--color-accent-2); }
+.board span { font-size: var(--text-sm); }
+.filters { display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md); }
+.cells { display: inline-flex; }
+.cells a { min-height: 40px; display: inline-flex; align-items: center; gap: var(--space-xs); padding: 0 var(--space-md); border: var(--rule-bar) solid var(--color-ink); margin-left: calc(var(--space-3xs) * -1); text-decoration: none; font-size: var(--text-sm); font-weight: 500; }
+.cells a:first-child { margin-left: 0; }
+.cells a[aria-current=true] { background: var(--color-ink); color: var(--color-paper); }
+.cells a:hover:not([aria-current=true]) { background: var(--color-paper-2); }
+.filters input[type=search] { width: 300px; margin-left: auto; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); background: var(--color-paper-3); border: var(--rule-bar) solid var(--color-ink); }
+th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-bar) solid var(--color-ink); background: var(--color-paper); }
+td { padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+td a { font-weight: 500; text-decoration: none; }
+td a:hover { text-decoration: underline; color: var(--color-accent); }
+td.code { font-weight: 800; white-space: nowrap; }
+tr.late td { background: var(--color-accent-2); }
+tr.late .rnote { color: var(--color-ink); font-weight: 800; }
+.note { display: block; margin-top: var(--space-2xs); font-size: var(--text-xs); color: var(--color-muted); }
+.vplate--draft { background: transparent; color: var(--color-ink-2); border: var(--rule-hair) solid var(--color-muted); }
+.vplate--draft b { color: var(--color-ink-2); }
+.read { display: grid; grid-template-columns: 96px auto auto; align-items: center; gap: var(--space-sm); }
+.bar { height: 8px; background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-ink); }
+.bar span { display: block; height: 100%; background: var(--color-accent); }
+.readnum { font-weight: 500; }
+.pend { font-weight: 800; }
+.ok { color: var(--color-muted); }
+.rev { white-space: nowrap; }
+.rnote { display: block; font-size: var(--text-xs); font-weight: 500; }
+.rnote--soon { color: var(--color-ink); }
+.foot { display: flex; justify-content: space-between; margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.skelrow { display: grid; grid-template-columns: 64px 1fr 80px; gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.state h3 { margin-bottom: var(--space-xs); }
+.state p { font-size: var(--text-sm); margin-bottom: var(--space-md); }
+.drop { border-style: dashed; }
+.drop .btns { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.state--error { border-color: var(--color-error); }
+.state--error h3 { color: var(--color-error); }
+
+</style>
+</head>
+<body>
+<header class="top"><div class="container">
+<a class="mark" href="/documentos" aria-label="Versiona, inicio"><i></i><span>Versiona</span></a>
+<nav class="nav" aria-label="Principal"><a href="/documentos" aria-current="page">Lista maestra</a><a href="/informe">Informe</a><a href="/personas">Personas</a><a href="/ajustes">Ajustes</a></nav>
+<div class="org"><span class="plan">Prueba: quedan 19 días</span><span>Talleres Arnedo S.L.</span><button class="bell" type="button" aria-label="Avisos, 3 sin leer">Avisos<b>3</b></button></div>
+</div></header>
+<main class="container">
+<div class="head">
+<div><h1>Lista maestra</h1><p>11 documentos controlados. Actualizada sola con cada aprobación y cada lectura.</p></div>
+<div class="actions"><a class="btn" href="/importar">Importar planilla</a><a class="btn btn--primary" href="/documentos/nuevo">Nuevo documento</a></div>
+</div>
+<section class="board" aria-label="Pendientes de hoy">
+<div><b>21</b><span>lecturas pendientes en 4 documentos</span></div>
+<div><b>2</b><span>versiones esperando aprobación</span></div>
+<div><b>1</b><span>revisión vencida: PR-09</span></div>
+<div><b>1</b><span>revisión en los próximos 30 días</span></div>
+</section>
+<div class="filters">
+<nav class="cells" aria-label="Filtrar por estado"><a href="?estado=todos" aria-current="true">Todos 11</a><a href="?estado=vigente">Vigentes 8</a><a href="?estado=aprobacion">En aprobación 2</a><a href="?estado=borrador">Borrador 1</a></nav>
+<label class="visually-hidden" for="proc">Proceso</label>
+<select id="proc"><option>Todos los procesos</option><option>Producción</option><option>Calidad</option><option>Compras</option></select>
+<label class="visually-hidden" for="q">Buscar documento</label>
+<input id="q" type="search" placeholder="Buscar por código o título">
+</div>
+<table>
+<thead><tr><th scope="col">Código</th><th scope="col">Documento</th><th scope="col">Proceso</th><th scope="col">Versión vigente</th><th scope="col">Estado</th><th scope="col">Lectura</th><th scope="col">Próxima revisión</th></tr></thead>
+<tbody><tr><td class="code">MC-01</td><td><a href="/documentos/mc-01">Manual de calidad</a></td><td>Dirección</td><td><span class="vplate">v<b>5</b></span></td><td><span class="pill pill--wait">En aprobación</span><span class="note">v6: 1 de 3 aprobaciones</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:100%"></span></span><span class="readnum">62/62</span><span class="ok">todos</span></div></td><td class="rev">15/01/2027</td></tr><tr><td class="code">PR-01</td><td><a href="/documentos/pr-01">Control de la información documentada</a></td><td>Calidad</td><td><span class="vplate">v<b>4</b></span></td><td><span class="pill pill--live">Vigente</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:100%"></span></span><span class="readnum">4/4</span><span class="ok">todos</span></div></td><td class="rev">10/03/2027</td></tr><tr><td class="code">PR-04</td><td><a href="/documentos/pr-04">Compras y evaluación de proveedores</a></td><td>Compras</td><td><span class="vplate">v<b>3</b></span></td><td><span class="pill pill--live">Vigente</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:82%"></span></span><span class="readnum">9/11</span><span class="pend">faltan 2</span></div></td><td class="rev">22/05/2027</td></tr><tr><td class="code">PR-07</td><td><a href="/documentos/pr-07">Control de producción y trazabilidad</a></td><td>Producción</td><td><span class="vplate">v<b>4</b></span></td><td><span class="pill pill--live">Vigente</span><span class="note">desde 02/12/2026</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:76%"></span></span><span class="readnum">37/49</span><span class="pend">faltan 12</span></div></td><td class="rev">02/12/2027</td></tr><tr class="late"><td class="code">PR-09</td><td><a href="/documentos/pr-09">Mantenimiento de equipos</a></td><td>Mantenimiento</td><td><span class="vplate">v<b>2</b></span></td><td><span class="pill pill--live">Vigente</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:100%"></span></span><span class="readnum">14/14</span><span class="ok">todos</span></div></td><td class="rev">30/11/2026<span class="rnote">vencida</span></td></tr><tr><td class="code">PR-11</td><td><a href="/documentos/pr-11">Control de equipos de medición</a></td><td>Calidad</td><td><span class="vplate">v<b>3</b></span></td><td><span class="pill pill--live">Vigente</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:100%"></span></span><span class="readnum">18/18</span><span class="ok">todos</span></div></td><td class="rev">08/09/2027</td></tr><tr><td class="code">PR-12</td><td><a href="/documentos/pr-12">Gestión de no conformidades</a></td><td>Calidad</td><td><span class="vplate">v<b>3</b></span></td><td><span class="pill pill--live">Vigente</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:94%"></span></span><span class="readnum">58/62</span><span class="pend">faltan 4</span></div></td><td class="rev">19/04/2027</td></tr><tr><td class="code">PR-14</td><td><a href="/documentos/pr-14">Formación y competencia</a></td><td>RR. HH.</td><td><span class="vplate">v<b>2</b></span></td><td><span class="pill pill--live">Vigente</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:100%"></span></span><span class="readnum">6/6</span><span class="ok">todos</span></div></td><td class="rev">11/01/2027<span class="rnote rnote--soon">en 28 días</span></td></tr><tr><td class="code">IT-07.2</td><td><a href="/documentos/it-07.2">Torneado CNC: inspección de primera pieza</a></td><td>Producción</td><td><span class="vplate">v<b>5</b></span></td><td><span class="pill pill--wait">En aprobación</span><span class="note">v6: 1 de 2 aprobaciones</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:100%"></span></span><span class="readnum">21/21</span><span class="ok">todos</span></div></td><td class="rev">17/06/2027</td></tr><tr><td class="code">IT-07.5</td><td><a href="/documentos/it-07.5">Soldadura MIG: parámetros por espesor</a></td><td>Producción</td><td><span class="vplate">v<b>2</b></span></td><td><span class="pill pill--live">Vigente</span></td><td><div class="read"><span class="bar" aria-hidden="true"><span style="width:83%"></span></span><span class="readnum">15/18</span><span class="pend">faltan 3</span></div></td><td class="rev">03/10/2027</td></tr><tr><td class="code">FO-04.1</td><td><a href="/documentos/fo-04.1">Registro de evaluación de proveedores</a></td><td>Compras</td><td><span class="vplate vplate--draft">v<b>1</b></span></td><td><span class="pill pill--draft">Borrador</span><span class="note">sin enviar</span></td><td><span class="muted">sin distribuir</span></td><td class="rev"><span class="muted">al entrar en vigor</span></td></tr></tbody>
+</table>
+<div class="foot"><span>Ordenado por código</span><a href="/exportar">Exportar lista maestra (CSV)</a></div>
+
+<section class="states" aria-labelledby="otros">
+<h2 id="otros">Otros estados de esta pantalla</h2>
+<div class="state-grid">
+<div class="state" aria-busy="true"><p class="state-name">Cargando</p>
+<div class="skelrow"><span class="skel"></span><span class="skel"></span><span class="skel"></span></div>
+<div class="skelrow"><span class="skel"></span><span class="skel" style="width:70%"></span><span class="skel"></span></div>
+<div class="skelrow"><span class="skel"></span><span class="skel" style="width:85%"></span><span class="skel"></span></div>
+<div class="skelrow"><span class="skel"></span><span class="skel" style="width:60%"></span><span class="skel"></span></div>
+</div>
+<div class="state drop"><p class="state-name">Vacía, primer día de prueba</p>
+<h3>Trae tu lista maestra</h3>
+<p>Sube la planilla que ya usas (CSV o XLSX). Código, título, proceso, responsable y periodo de revisión pasan a documentos; los PDF se suben después.</p>
+<div class="btns"><a class="btn btn--primary" href="/importar">Subir planilla</a><a class="btn" href="/plantilla">Descargar plantilla</a></div>
+</div>
+<div class="state state--error" role="alert"><p class="state-name">Error</p>
+<h3>No pudimos cargar la lista</h3>
+<p>La conexión se cortó antes de recibir los documentos. Tus datos no cambiaron.</p>
+<button class="btn" type="button">Reintentar</button>
+</div>
+</div>
+</section>
+</main>
+</body>
+</html>
