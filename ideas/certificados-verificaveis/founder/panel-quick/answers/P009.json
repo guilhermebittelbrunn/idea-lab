@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho uns 15 mil dólares por ano e já tenho um jeito de emitir a partir da planilha. O Certifier grátis já tem página de validação, então pagar 19 dólares por mês por isso não fecha na minha conta.",
+  "objection": "Se o plano grátis de outra ferramenta já prova que o certificado é verdadeiro, por que eu pagaria todo mês? Só emito uma turma por semana ou por mês, o volume não justifica.",
+  "would_change_my_mind": "Um plano grátis ou bem barato para poucas turmas, ou um cliente meu exigindo a validação no modelo da NR-01 que as outras ferramentas não entregam.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 19
+}
