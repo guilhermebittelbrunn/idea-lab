@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não compro agora. Preciso saber se o auditor e o certificador aceitam o relatório gerado por essa ferramenta, e a oferta não diz isso. Também não sei quem está por trás do sistema.",
+  "objection": "Se o auditor da certificadora não aceitar as evidências geradas pelo sistema, eu pago e ainda tenho que refazer tudo na mão antes da auditoria.",
+  "would_change_my_mind": "Uma confirmação por escrito do meu certificador de que aceita o relatório de evidências, e a identificação clara da empresa responsável.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 300
+}

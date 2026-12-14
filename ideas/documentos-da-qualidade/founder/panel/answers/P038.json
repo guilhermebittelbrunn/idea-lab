@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Controle de documento é só uma parte do que eu preciso na ISO 9001. Quando eu olho a oferta, a primeira coisa que penso é que eu ainda ia ter que pagar outra ferramenta para não conformidades e auditoria interna, então eu não resolvo tudo num lugar só.",
+  "objection": "Se eu comprar só o controle de documentos, vou continuar com planilha e e-mail para o resto, e ainda vou pagar mais uma assinatura.",
+  "would_change_my_mind": "Ter não conformidades e auditoria interna no mesmo sistema, pelo mesmo preço por empresa.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 190,
+  "price_too_expensive": 260
+}

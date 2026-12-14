@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já pago um sistema de qualidade e o meu problema não é só o controle de documentos: preciso de não conformidades e auditoria interna no mesmo lugar. Se eu trocar por uma ferramenta que só faz documentos, vou ter dois sistemas para o mesmo trabalho.",
+  "objection": "Não fica claro se consigo migrar os documentos que já tenho e se os outros módulos vão existir no futuro. Sem isso, não sei se estou trocando um custo por outro.",
+  "would_change_my_mind": "Ter não conformidades e auditoria interna no mesmo sistema, com preço por empresa que seja menor do que o que eu pago hoje.",
+  "price_too_cheap": 50,
+  "price_cheap": 100,
+  "price_expensive": 180,
+  "price_too_expensive": 200
+}

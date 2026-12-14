@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo una planilla y Google Forms que no cuestan nada y que el auditor ya conoce. No sé quién hay detrás de esta empresa, y no voy a cambiar el sistema de documentos de la calidad por una herramienta que el certificador quizá no acepte.",
+  "objection": "¿Lo aceptan el auditor y el certificador? ¿Quién está detrás de la empresa y cuánto tiempo va a seguir existiendo?",
+  "would_change_my_mind": "Que el certificador o el auditor confirme por escrito que acepta el registro, y que la empresa tenga nombre y trayectoria conocida.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

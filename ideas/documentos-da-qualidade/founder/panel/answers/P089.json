@@ -1,0 +1,13 @@
+{
+  "id": "P089",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi lista maestra en Excel y los procedimientos en Drive, y mientras el auditor no me diga nada no veo motivo para cambiar. Pagar 36 euros al mes por algo que solo resuelve una parte me parece dinero que no necesito gastar ahora.",
+  "objection": "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema: si voy a pagar una herramienta mensual, quiero que cubra todo el sistema de calidad y no tener que buscar otra para las no conformidades y la auditoría interna.",
+  "would_change_my_mind": "Que el auditor de certificación me pida evidencias de control documental que hoy no puedo sacar de mi Excel y Drive, o que el sistema incluya no conformidades y auditoría interna en el mismo precio.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

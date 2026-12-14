@@ -1,0 +1,13 @@
+{
+  "id": "P062",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu gosto da ideia de deixar de guardar procedimento em pasta e planilha, mas R$ 223 por mês é dinheiro que eu não consigo justificar sozinho. Antes de assinar eu preciso ver uma proposta com a lista de módulos e saber se o auditor aceita o relatório.",
+  "objection": "Se o auditor da certificadora aceita o relatório e a lista mestra gerados pelo sistema, e se a comissão do consultor não está influenciando a indicação.",
+  "would_change_my_mind": "O consultor confirmar por escrito que a certificadora aceita o relatório, com uma proposta que mostre módulos e preço.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 250,
+  "price_too_expensive": 330
+}

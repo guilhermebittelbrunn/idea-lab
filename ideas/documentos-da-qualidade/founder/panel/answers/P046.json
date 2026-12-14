@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Controle de documentos é uma dor real na ISO 9001, mas não conheço quem está por trás dessa ferramenta. Antes de pagar, quero saber se o auditor e a certificadora aceitam o registro que sai dela.",
+  "objection": "Quem é a empresa por trás e o auditor aceita o relatório de evidências sem perguntar mais nada?",
+  "would_change_my_mind": "Ver uma PME certificada que passou na auditoria usando o sistema, com a empresa dona identificada e com não conformidades e auditoria interna no mesmo lugar.",
+  "price_too_cheap": 49,
+  "price_cheap": 110,
+  "price_expensive": 190,
+  "price_too_expensive": 300
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já controlo os procedimentos numa planilha e no Google Forms, e isso é de graça. Pagar R$ 223 por mês por uma coisa que eu faço hoje sem custo não faz sentido para o meu orçamento de analista.",
+  "objection": "Se eu pagar, preciso ver que o sistema faz algo que a planilha não faz. Um preço por mês sem uma lista clara de módulos me deixa desconfiada de que estou pagando por recursos que não vou usar.",
+  "would_change_my_mind": "Uma demonstração com a minha planilha atual migrando sem retrabalho, mostrando que a auditoria sai mais rápida e que a diretoria aceita o relatório de evidências.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 260
+}

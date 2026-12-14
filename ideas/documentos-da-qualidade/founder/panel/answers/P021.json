@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Uso la herramienta que me indica el consultor y no la cambio sin él, pero él cobra comisión por esta, así que desconfío. La auditoría de mantenimiento es una vez al año; ahora llevo los procedimientos en Word y en la carpeta compartida, y eso me basta para pasar la auditoría.",
+  "objection": "¿El auditor acepta el registro de conocimiento sin firma ni login? Si no lo acepta, pago por algo que no sirve para la auditoría.",
+  "would_change_my_mind": "Que el organismo certificador confirme por escrito que acepta el registro de lectura por enlace, sin login, y que el consultor deje claro que la comisión no sale de mi bolsillo.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 42,
+  "price_too_expensive": 65
+}

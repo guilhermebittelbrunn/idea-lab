@@ -1,0 +1,258 @@
+{
+ "business": "Documentos da Qualidade (controle de documentos da ISO 9001 para PMEs)",
+ "seed": 516080,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 0,
+ "passes": 100,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Brasil: gerente administrativo que também cuida da qualidade",
+   15,
+   0.0
+  ],
+  [
+   "Espanha: responsable de calidad en pyme industrial",
+   22,
+   0.0
+  ],
+  [
+   "Brasil: analista ou coordenador de qualidade em indústria",
+   23,
+   0.0
+  ],
+  [
+   "Espanha: gerente o administrativo que también lleva la calidad",
+   15,
+   0.0
+  ],
+  [
+   "Brasil: dono ou diretor de PME de serviços ou logística",
+   13,
+   0.0
+  ],
+  [
+   "Espanha: dueño o director de pyme de servicios o logística",
+   12,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Planilheiro",
+   25,
+   0.0
+  ],
+  [
+   "Pesquisa preço",
+   15,
+   0.0
+  ],
+  [
+   "Segue o consultor",
+   20,
+   0.0
+  ],
+  [
+   "Desconfia de produto novo",
+   15,
+   0.0
+  ],
+  [
+   "Sem tempo",
+   13,
+   0.0
+  ],
+  [
+   "Já usa sistema completo",
+   12,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $14,000",
+   33,
+   0.0
+  ],
+  [
+   "$21,000 and up",
+   34,
+   0.0
+  ],
+  [
+   "$14,000 to $21,000",
+   33,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   38,
+   [
+    "Não compro de um sistema que não conheço, ainda mais com o consultor ganhando comissão para me indicar. Antes de pagar, quero saber quem é a empresa por trás e se o certificador aceita esse registro eletrônico como evidência.",
+    "Ahora mismo no la compraría. Antes de pagar nada necesito que mi consultor confirme que el auditor acepta los informes de esta herramienta, y que la indique él, no un anuncio."
+   ],
+   [
+    "P004",
+    "P006"
+   ]
+  ],
+  [
+   "habit",
+   36,
+   [
+    "Minha lista mestra está no Excel e as pastas no Drive, e o auditor não reclamou. Só mudo de ferramenta se ele reclamar, e pagar R$ 223 por mês por algo que eu já faço não resolve nenhum problema que eu tenho hoje.",
+    "Já guardo os procedimentos no Drive e a lista mestra na planilha, e o meu consultor de ISO costuma cuidar disso. Não vejo o que este sistema resolve que eu não resolva já sem gastar mais."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "need",
+   17,
+   [
+    "Eu já pago um sistema de qualidade e o meu problema não é só o controle de documentos: preciso de não conformidades e auditoria interna no mesmo lugar. Se eu trocar por uma ferramenta que só faz documentos, vou ter dois sistemas para o mesmo trabalho.",
+    "Eu já guardo os procedimentos no Drive e a lista mestra na planilha, e funciona para a auditoria. Não vejo o que um sistema pago resolve que isso não resolva, e R$ 223 por mês é dinheiro que não sai da minha conta sem uma dor clara."
+   ],
+   [
+    "P008",
+    "P013"
+   ]
+  ],
+  [
+   "price",
+   7,
+   [
+    "Eu já controlo os procedimentos numa planilha e no Google Forms, e isso é de graça. Pagar R$ 223 por mês por uma coisa que eu faço hoje sem custo não faz sentido para o meu orçamento de analista.",
+    "Já tenho a planilha e o Google Forms, e eles resolvem de graça. Só uso a ferramenta na semana da auditoria, então pagar R$ 223 por mês todo mês não se justifica para mim."
+   ],
+   [
+    "P029",
+    "P032"
+   ]
+  ],
+  [
+   "timing",
+   2,
+   [
+    "Uso a ferramenta uma semana por ano, na auditoria. Pagar todo mês o ano inteiro por isso não faz sentido para o meu orçamento, que é apertado.",
+    "Eu só abro a ferramenta na semana da auditoria, que é uma vez por ano. Pagar € 36 por mês para usar isso uma semana por ano não faz sentido para mim, e a minha empresa também não tem orçamento sobrando para isso agora."
+   ],
+   [
+    "P048",
+    "P050"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Se o auditor apontar falta de controle de versão ou de evidência de leitura e a planilha não der conta, eu olho de novo. Se o próprio consultor exigir a ferramenta, também.",
+  "Uma lista clara dos módulos com preço fechado e um período de teste em que eu importe os meus próprios procedimentos e veja a lista mestra e o relatório de auditoria saírem certos.",
+  "Se o próprio consultor me pedisse para trocar e a empresa bancasse o custo mensal.",
+  "Uma confirmação por escrito da certificadora de que aceita os registros, mais a identificação da empresa (CNPJ e clientes de referência).",
+  "Se a auditoria de certificação ou renovação estiver perto e o consultor não conseguir entregar a lista mestra e as evidências de leitura a tempo.",
+  "Que mi consultor me confirme por escrito que el certificador acepta los registros de esta herramienta y que el precio no sube por su comisión.",
+  "Que el auditor o la certificadora confirmen por escrito que aceptan el registro y los informes, y que pueda ver la empresa detrás con referencias de otras PYMEs certificadas.",
+  "Ter não conformidades e auditoria interna no mesmo sistema, com preço por empresa que seja menor do que o que eu pago hoje.",
+  "Ver o auditor da certificadora aceitar os registros desse sistema numa auditoria de verdade, e um preço anual ou por uso que faça sentido para quem audita só uma vez por ano.",
+  "Que el certificador o el auditor confirme por escrito que acepta el registro, y que la empresa tenga nombre y trayectoria conocida.",
+  "Um período de teste com a minha própria lista de documentos da ISO 9001, sem cartão, e a confirmação de que o consultor não ganha nada que saia do meu bolso.",
+  "Se o auditor da certificadora exigir um sistema de controle de documentos ou se a empresa me der verba para isso, e se a ferramenta importar a minha lista mestra do Excel sem retrabalho.",
+  "Se a auditoria reprovasse por falta de controle de versão e de evidência de leitura, e a ferramenta me provasse que resolve isso de forma mais simples do que eu faço hoje.",
+  "Uma confirmação por escrito do meu organismo certificador de que aceita aprovação por link no e-mail e leitura registrada sem conta, mais uma lista de módulos com preço.",
+  "Se o mesmo preço já incluísse não conformidades e auditoria interna, ou se eu pudesse testar a lista mestra e o relatório de evidências com a minha documentação real antes de pagar.",
+  "O auditor passar a exigir o sistema, ou uma garantia clara de exportação dos documentos e de que a empresa existe e vai continuar.",
+  "Uma confirmação por escrito do meu certificador de que aceita o relatório de evidências, e a identificação clara da empresa responsável.",
+  "Que el consultor me confirme por escrito que los módulos de no conformidades y auditoría interna están incluidos en el mismo precio y que él me ayuda a migrar los documentos.",
+  "Se o auditor exigisse um sistema de controle de documentos ou se a planilha começasse a falhar nas revisões e nas aprovações.",
+  "Um certificador ou auditor de ISO dizer por escrito que aceita o relatório de evidências e os registros de leitura gerados pelo sistema, e a empresa mostrar CNPJ, contrato e como exportar meus dados.",
+  "Que el organismo certificador confirme por escrito que acepta el registro de lectura por enlace, sin login, y que el consultor deje claro que la comisión no sale de mi bolsillo.",
+  "Um auditor pedindo registro de leitura e aprovação que eu não consigo mostrar hoje, ou um teste grátis que importe minhas pastas e planilha sem eu refazer nada.",
+  "Uma confirmação por escrito de que o certificador aceita o registro de ciência por link, junto com um período de teste para eu ver os relatórios de evidência antes de migrar.",
+  "Que el auditor o el certificador exijan un registro que mi Excel y el Drive no den, y que el sistema me lo entregue listo para la auditoría sin trabajo extra.",
+  "Ver a empresa identificada, confirmação de que o auditor e a certificadora aceitam o registro, e a possibilidade de exportar todos os documentos.",
+  "Que el sistema incluya no conformidades y auditoría interna sin pagar más, o que el consultor me lo pida de forma clara y me explique por qué le conviene a mi empresa.",
+  "O auditor exigir evidência de leitura, ou o sistema trazer não conformidades e auditoria interna no mesmo plano, sem custo extra.",
+  "Poder exportar todos los documentos y el historial de aprobaciones en cualquier momento, y que lo recomiende mi consultor sin que él cobre nada por dentro.",
+  "Uma demonstração com a minha planilha atual migrando sem retrabalho, mostrando que a auditoria sai mais rápida e que a diretoria aceita o relatório de evidências.",
+  "Ver por escrito que o auditor da certificadora aceita esse registro de leitura e aprovação por link, de preferência com um exemplo de relatório de evidências.",
+  "Que el auditor exigiera un registro de lectura y aprobación electrónica que mi Excel y mi Drive no pueden dar, y que la migración me llevara menos de una tarde.",
+  "Se a auditoria exigisse a ferramenta e eu pudesse pagar só pelo período da auditoria, sem mensalidade fixa.",
+  "Que mi consultor me lo pida por escrito y que la empresa tenga un período de prueba con exportación completa de los documentos.",
+  "Ver, por escrito, que não conformidades e auditoria interna estão no mesmo sistema pelo mesmo preço, com uma proposta e a lista de módulos.",
+  "Se a certificadora exigir comprovante de leitura por funcionário e eu não conseguir gerar isso com o Drive e a planilha.",
+  "O auditor da certificação exigir um sistema com registro de leitura e aprovação, ou o consultor de ISO pagar a conta para mim.",
+  "Que el consultor confirme por escrito que el auditor acepta las evidencias de este sistema y que me den una lista de módulos y precio cerrado para comparar con los otros tres.",
+  "Ter não conformidades e auditoria interna no mesmo sistema, pelo mesmo preço por empresa.",
+  "Se o preço fosse bem menor que o do meu sistema atual e eu pudesse importar meus documentos sem refazer nada.",
+  "Que mi certificador confirme por escrito que acepta el registro y el informe de evidencias, y que la empresa tenga una identidad clara con referencias de otras PYMES certificadas.",
+  "Que el auditor de la certificadora exigiera un sistema concreto o que la empresa me obligara a controlar lecturas de todo el personal sin que el Excel lo permita.",
+  "Se o meu consultor mesmo me pedisse para usar, com uma auditoria marcada e sem eu precisar montar nada do zero.",
+  "Um período de teste com a minha lista de documentos importada, sem cartão, mostrando que eu consigo migrar sem refazer tudo.",
+  "Que mi sistema actual no pudiera sacar la lista maestra ni el reporte de evidencias para la auditoría, y que migrar los documentos me costara poco tiempo.",
+  "Que el mismo sistema incluya no conformidades y auditoría interna, o que pueda contratarlo solo para la semana de la auditoría sin pagar todos los meses.",
+  "Ver uma PME certificada que passou na auditoria usando o sistema, com a empresa dona identificada e com não conformidades e auditoria interna no mesmo lugar.",
+  "O consultor confirmar por escrito que o auditor da certificadora aceita o relatório de evidências gerado pelo sistema.",
+  "Um plano que eu pague só no mês da auditoria, ou um valor anual pequeno.",
+  "Se o auditor da certificadora exigisse uma ferramenta específica ou se o consultor mostrasse que a planilha já não passa na auditoria.",
+  "Que o sistema também tivesse não conformidades e auditoria interna no mesmo preço, ou que desse para pagar só no ano da auditoria.",
+  "Uma confirmação por escrito de um auditor certificador de que aceita o registro de leitura sem assinatura, e um plano anual bem mais barato.",
+  "Que la auditoría de certificación exigiera un registro de lectura y aprobación que la planilla no pueda dar, y que la empresa aceptara pagarlo.",
+  "Que el certificador confirme por escrito que acepta los registros y el informe de evidencias de la herramienta, y que haya una empresa identificable con referencias de otras PYMES certificadas.",
+  "Una prueba gratuita con mi propio listado de procedimientos, donde vea que el informe de evidencias lo acepta el certificador y que me ahorra horas reales de seguimiento de lecturas.",
+  "Ver uma empresa conhecida, com referências de PMEs certificadas e uma garantia clara de exportar todos os documentos a qualquer momento.",
+  "Um plano que eu possa ativar só no mês da auditoria, ou um preço anual bem menor que o mensal.",
+  "Se o sistema tivesse não conformidades e auditoria interna no mesmo preço, eu testaria no próximo ciclo de auditoria.",
+  "Que el proveedor me entregue por escrito la lista de módulos con precio y una confirmación de que el registro de lectura sin login es aceptado por el organismo certificador que usamos.",
+  "Que mi sistema actual no me deje dar acceso sin límite a los lectores o que me cobre por cada usuario que lee, y que esta herramienta me deje importar mis procedimientos sin rehacer nada.",
+  "O organismo certificador ou o auditor confirmar por escrito que o link de leitura e a evidência gerada são aceitos na auditoria, e o consultor me apoiar nessa troca.",
+  "Que mi consultor me diga por escrito que la usa en sus clientes y que la auditoría la acepta sin problemas.",
+  "O consultor confirmar por escrito que a certificadora aceita o relatório, com uma proposta que mostre módulos e preço.",
+  "Que el certificador o mi auditor confirme por escrito que acepta ese registro como evidencia.",
+  "Un mes de prueba gratis con mis documentos importados, y que el auditor de mi certificadora confirme que el informe de evidencias vale.",
+  "Se o auditor da certificadora exigir um sistema para controle de documentos, ou se a ferramenta trouxer não conformidades e auditoria interna no mesmo plano.",
+  "Ter não conformidades e auditoria interna no mesmo sistema e o certificador confirmar por escrito que aceita o relatório de evidências.",
+  "Que el organismo certificador o el auditor pidiera expresamente evidencia de lectura y aprobación electrónica que mi planilla no puede dar, y que el consultor lo pidiera como requisito, no como sugerencia.",
+  "Se o auditor apontasse falha no controle de versões ou nas evidências de leitura e a ferramenta resolvesse isso com um teste gratuito antes de eu pagar.",
+  "Uma confirmação por escrito do certificador de que aceita o sistema como registro, e um cliente de PME certificada que eu possa procurar e conferir.",
+  "Testar o sistema de graça com os meus próprios procedimentos, sem cartão, e poder comparar a proposta com a de outros dois fornecedores.",
+  "Um período de teste com exportação completa dos documentos e um contrato com dados guardados na União Europeia.",
+  "O consultor de ISO confirmar por escrito que a certificadora aceita o registro de leitura por link, sem login, e que o auditor pede uma evidência que a planilha não consegue dar.",
+  "Se o consultor de ISO ou o auditor de certificação pedir a ferramenta ou disser que o registro de ciência sem login não serve, eu mudo de ideia na hora.",
+  "Uma confirmação por escrito do organismo certificador de que o registro de leitura por link, sem assinatura nem login, serve como evidência na auditoria.",
+  "Que el auditor o el certificador confirme por escrito que acepta el registro, y que la empresa tenga nombre, dirección y referencias verificables.",
+  "Que mi consultor de ISO me confirme por escrito que el auditor acepta ese registro como evidencia y que me lo pida para la próxima revisión.",
+  "O auditor passar a exigir registro de leitura e aprovação com trilha de evidências que a planilha não entrega, e o sistema provar que atende isso.",
+  "Que el auditor me pida evidencia de lectura y aprobación que mi Excel y mi formulario no puedan dar, y que el sistema demuestre que la cumple sin que yo tenga que migrar todo a mano.",
+  "Ver clientes certificados que usam o sistema há mais de um ano, uma política clara de exportação dos documentos e a lista de módulos com preço fechado em proposta.",
+  "Ter no mesmo sistema, com preço fechado, os módulos de não conformidades e auditoria interna, ou uma proposta por escrito com a lista de módulos incluídos.",
+  "Poder exportar todos os documentos e registros a qualquer momento, com um período de teste e referências de outras PMEs certificadas.",
+  "Que incluyera no conformidades y auditoría interna en el mismo sistema, con migración de mis documentos y sin cobrarme por usuario extra.",
+  "Que incluya no conformidades y auditoría interna en el mismo sistema, o que mi consultor me lo pida de forma expresa y me lo deje probar sin compromiso.",
+  "Meu consultor de ISO ou o auditor confirmar por escrito que o registro de leitura e a aprovação por link são aceitos na certificação.",
+  "Se o auditor apontar que a planilha não basta para a evidência da certificação, ou se a empresa pagar a ferramenta e eu não precisar tirar do meu bolso.",
+  "Se a auditoria exigisse o registro de quem leu cada procedimento e eu não conseguisse gerar isso no Drive.",
+  "Que el auditor de certificación me pida control de versiones y registro de lectura, o que mi empresa me obligue a cambiar, y que el sistema me garantice que la lista maestra y el informe de evidencias sirven tal cual para la auditoría.",
+  "Migrar meus documentos atuais por eles, com um mês de teste grátis antes da próxima auditoria, e mostrar um relatório de evidências aceito por um certificador.",
+  "Que el auditor de certificación me pida evidencias de control documental que hoy no puedo sacar de mi Excel y Drive, o que el sistema incluya no conformidades y auditoría interna en el mismo precio.",
+  "Que el consultor me demostrara que el Drive y la hoja ya no sirven para la auditoría, por ejemplo con el aviso de revisión y el informe de evidencias generados solos.",
+  "Se o auditor de certificação passasse a exigir um sistema de controle de documentos ou se o consultor deixasse de receber comissão sobre a ferramenta.",
+  "Uma confirmação por escrito de organismo certificador ou de auditor, de que o registro de ciência por link sem login vale como evidência na ISO 9001.",
+  "Uma confirmação por escrito do meu certificador de que aceita as evidências geradas pelo sistema, mais a identificação clara da empresa responsável.",
+  "Um teste gratuito com a minha lista mestra importada, mostrando que o relatório de evidências sai pronto para a auditoria.",
+  "Se eu pudesse importar os meus procedimentos e a lista mestra de uma vez e o preço ficasse abaixo do que pago hoje por usuário no sistema atual.",
+  "Ter os módulos de não conformidades e auditoria interna no mesmo sistema, com prova de que o certificador aceita os registros e quem está por trás da empresa.",
+  "Um teste gratuito com a migração dos meus procedimentos feita pelo consultor, sem custo nem compromisso, mostrando que o histórico de versões entra inteiro.",
+  "Que mi consultor confirme por escrito que el auditor acepta el informe, y poder probarlo antes de pagar.",
+  "O consultor confirmar por escrito que o auditor aceita o relatório e a lista mestra dessa ferramenta.",
+  "Uma garantia de exportação completa dos documentos a qualquer momento, com um período de teste que eu possa usar com a minha lista mestra real antes de pagar."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 100
+}

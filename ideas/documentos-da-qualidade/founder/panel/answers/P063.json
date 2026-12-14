@@ -1,0 +1,13 @@
+{
+  "id": "P063",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Lo que más me preocupa es si el auditor acepta un registro de lectura sin firma ni login, y la oferta no lo aclara. Además, que el consultor cobre comisión por recomendar la herramienta me hace desconfiar de la recomendación.",
+  "objection": "¿El auditor de certificación acepta como evidencia el registro de 'li y entendí' sin firma ni login? Si no lo acepta, no me sirve de nada aunque sea barato.",
+  "would_change_my_mind": "Que el certificador o mi auditor confirme por escrito que acepta ese registro como evidencia.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

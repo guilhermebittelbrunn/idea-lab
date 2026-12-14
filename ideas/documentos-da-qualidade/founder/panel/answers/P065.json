@@ -1,0 +1,13 @@
+{
+  "id": "P065",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha lista mestra está no Excel e as pastas no Drive, e só mudo de ferramenta se o auditor reclamar. Um sistema só para documentos me obriga a manter não conformidades e auditoria interna em outro lugar, então não resolve a minha rotina.",
+  "objection": "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema. Se eu pagar por documentos e ainda tiver que usar outra ferramenta para o resto, vou ter duas planilhas e duas contas para controlar.",
+  "would_change_my_mind": "Se o auditor da certificadora exigir um sistema para controle de documentos, ou se a ferramenta trouxer não conformidades e auditoria interna no mesmo plano.",
+  "price_too_cheap": 15,
+  "price_cheap": 45,
+  "price_expensive": 90,
+  "price_too_expensive": 120
+}

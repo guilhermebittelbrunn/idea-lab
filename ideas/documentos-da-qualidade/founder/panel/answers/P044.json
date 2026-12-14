@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo un sistema de calidad completo con módulos y usuarios limitados, y mi consultor se encarga de los documentos. Otra herramienta sería duplicar lo que ya pago, y no quiero otra cuenta para administrar.",
+  "objection": "Ya pago por un sistema que cubre los documentos y me cobra por usuario. Si añado otra herramienta, ¿qué pasa con lo que ya tengo y con el trabajo de migrar todo?",
+  "would_change_my_mind": "Que mi sistema actual no pudiera sacar la lista maestra ni el reporte de evidencias para la auditoría, y que migrar los documentos me costara poco tiempo.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 40,
+  "price_too_expensive": 55
+}

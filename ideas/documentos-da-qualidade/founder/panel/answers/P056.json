@@ -1,0 +1,13 @@
+{
+  "id": "P056",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Pagar todo mês o ano inteiro por uma ferramenta que eu só abro na semana da auditoria não faz sentido para mim. Com a equipe pequena e o tempo que tenho, prefiro algo que eu pague só na época da auditoria ou que seja uma compra única.",
+  "objection": "Estou pagando 12 meses para usar uma semana por ano. Além disso, não sei se o sistema vai realmente ajudar com o procedimento novo ou só guardar os arquivos.",
+  "would_change_my_mind": "Um plano que eu possa ativar só no mês da auditoria, ou um preço anual bem menor que o mensal.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

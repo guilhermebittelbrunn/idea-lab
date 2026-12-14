@@ -1,0 +1,13 @@
+{
+  "id": "P086",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já guardo os procedimentos no Drive e a lista mestra na planilha, e funciona. Não pago €36 por mês para trocar uma coisa que funciona, indicada por alguém que ganha comissão com a venda.",
+  "objection": "Por que pagar todo mês se o Drive e a planilha já resolvem, e o consultor ganha comissão com a venda?",
+  "would_change_my_mind": "Se a auditoria exigisse o registro de quem leu cada procedimento e eu não conseguisse gerar isso no Drive.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

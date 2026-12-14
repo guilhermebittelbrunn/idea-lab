@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já guardo os procedimentos no Drive e a lista mestra na planilha, e funciona. Não vou pagar todo mês por outra ferramenta enquanto o auditor não reclamar do que eu tenho.",
+  "objection": "Não vejo o que muda na prática: se eu continuo fazendo a lista e as revisões do mesmo jeito, o sistema só duplica trabalho. E não fica claro se a auditoria aceita o relatório dele no lugar do que eu já tenho.",
+  "would_change_my_mind": "Um auditor pedindo registro de leitura e aprovação que eu não consigo mostrar hoje, ou um teste grátis que importe minhas pastas e planilha sem eu refazer nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

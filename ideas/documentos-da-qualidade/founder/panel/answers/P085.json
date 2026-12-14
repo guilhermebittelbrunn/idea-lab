@@ -1,0 +1,13 @@
+{
+  "id": "P085",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já guardo os procedimentos no Drive e a lista mestra numa planilha, e isso funciona. Só troco de ferramenta se o auditor reclamar, e hoje ele não reclama. Pagar R$ 223 por mês para mudar algo que funciona não me parece urgente.",
+  "objection": "Quem indica a ferramenta é o consultor, e ele recebe comissão do sistema. Mesmo que não aumente o preço, eu não sei se a recomendação é para o meu bem ou para a comissão dele.",
+  "would_change_my_mind": "Se o auditor apontar que a planilha não basta para a evidência da certificação, ou se a empresa pagar a ferramenta e eu não precisar tirar do meu bolso.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 150,
+  "price_too_expensive": 180
+}

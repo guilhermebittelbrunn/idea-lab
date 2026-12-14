@@ -1,0 +1,13 @@
+{
+  "id": "P095",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago um sistema de qualidade e o meu consultor cuida dos documentos. Trocar de ferramenta no meio do ano dá trabalho de migração e não resolve o que me incomoda de verdade, que é pagar por usuário.",
+  "objection": "Se eu acrescentar outra ferramenta, pago duas coisas para fazer o mesmo. Não sei se os leitores ilimitados compensam a migração dos meus procedimentos do Drive e da planilha.",
+  "would_change_my_mind": "Se eu pudesse importar os meus procedimentos e a lista mestra de uma vez e o preço ficasse abaixo do que pago hoje por usuário no sistema atual.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 45,
+  "price_too_expensive": 75
+}

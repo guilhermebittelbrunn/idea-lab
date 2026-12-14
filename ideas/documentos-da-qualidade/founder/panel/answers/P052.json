@@ -1,0 +1,13 @@
+{
+  "id": "P052",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya tengo una planilla y Google Forms para los procedimientos, y son gratis. Con 36 euros al mes no veo qué me resuelve que no pueda hacer ya, y no quiero pagar por leer y firmar documentos.",
+  "objection": "Si el consultor cobra comisión por indicar esta herramienta, ¿cuánto de su recomendación es un criterio técnico y cuánto es dinero para él? No sé si me conviene o si me conviene a él.",
+  "would_change_my_mind": "Que la auditoría de certificación exigiera un registro de lectura y aprobación que la planilla no pueda dar, y que la empresa aceptara pagarlo.",
+  "price_too_cheap": 3,
+  "price_cheap": 10,
+  "price_expensive": 20,
+  "price_too_expensive": 30
+}

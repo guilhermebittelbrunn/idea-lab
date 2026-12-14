@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ya tengo la lista maestra en Excel y las carpetas en Drive, y el auditor solo me pide que estén al día una vez al año. No voy a pagar 36 euros al mes por una herramienta que uso una vez al año; me parece gastar dinero en lo que ya hago gratis.",
+  "objection": "Si la planilla y el Google Forms ya cubren lo que el auditor pide, ¿qué me aporta este sistema que justifique pagarlo todos los meses?",
+  "would_change_my_mind": "Que el auditor de la certificadora exigiera un sistema concreto o que la empresa me obligara a controlar lecturas de todo el personal sin que el Excel lo permita.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 20
+}

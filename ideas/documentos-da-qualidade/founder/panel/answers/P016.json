@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha lista mestra está no Excel e as pastas no Drive, e funciona. Só troco de ferramenta se o auditor reclamar, e a auditoria de manutenção é uma vez por ano. Não vejo por que pagar R$ 223 por mês agora para resolver um problema que não me cobrou ainda.",
+  "objection": "Não conheço a empresa. E se o produto sumir com os meus documentos, ou se eu não conseguir tirar tudo de lá quando precisar sair?",
+  "would_change_my_mind": "O auditor passar a exigir o sistema, ou uma garantia clara de exportação dos documentos e de que a empresa existe e vai continuar.",
+  "price_too_cheap": 25,
+  "price_cheap": 90,
+  "price_expensive": 170,
+  "price_too_expensive": 260
+}

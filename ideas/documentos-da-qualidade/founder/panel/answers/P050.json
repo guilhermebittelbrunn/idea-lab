@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Eu só abro a ferramenta na semana da auditoria, que é uma vez por ano. Pagar € 36 por mês para usar isso uma semana por ano não faz sentido para mim, e a minha empresa também não tem orçamento sobrando para isso agora.",
+  "objection": "Preciso de não conformidades e auditoria interna no mesmo sistema, e a oferta só fala de controle de documentos. Se eu tiver que assinar outra ferramenta para esses módulos, perco a vantagem de ter tudo num lugar só. Também não confio muito que o consultor indique a ferramenta com uma comissão por trás.",
+  "would_change_my_mind": "Que o sistema também tivesse não conformidades e auditoria interna no mesmo preço, ou que desse para pagar só no ano da auditoria.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 24,
+  "price_too_expensive": 30
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pago uma vez por ano na auditoria e não vejo a necessidade de uma mensalidade de R$ 223 para isso. Além disso, o consultor recebe comissão, e isso me deixa desconfiado de que a indicação é mais sobre ele do que sobre a minha empresa.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login? Se não aceitar, não adianta nada o sistema.",
+  "would_change_my_mind": "Ver o auditor da certificadora aceitar os registros desse sistema numa auditoria de verdade, e um preço anual ou por uso que faça sentido para quem audita só uma vez por ano.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 150,
+  "price_too_expensive": 180
+}

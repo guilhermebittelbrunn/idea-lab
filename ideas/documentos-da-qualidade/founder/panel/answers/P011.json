@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não compro nada antes de pedir proposta de pelo menos três sistemas, e aqui o consultor que me indica ganha comissão da ferramenta. Mesmo que o preço não aumente, eu fico com a pulga atrás da orelha de que a indicação dele não é neutra.",
+  "objection": "Por que eu pagaria R$ 223 por mês o ano todo se a auditoria de manutenção é uma vez por ano? Ainda não vejo quanto disso eu realmente uso.",
+  "would_change_my_mind": "Um período de teste com a minha própria lista de documentos da ISO 9001, sem cartão, e a confirmação de que o consultor não ganha nada que saia do meu bolso.",
+  "price_too_cheap": 30,
+  "price_cheap": 70,
+  "price_expensive": 120,
+  "price_too_expensive": 150
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já guardo os procedimentos no Drive e a lista mestra na planilha, e o meu consultor de ISO costuma cuidar disso. Não vejo o que este sistema resolve que eu não resolva já sem gastar mais.",
+  "objection": "O consultor ganha comissão se eu contratar esta ferramenta. Quem indica o sistema ganha com a minha conta, então não sei se a recomendação é para o meu bem ou para a dele.",
+  "would_change_my_mind": "Uma lista clara dos módulos com preço fechado e um período de teste em que eu importe os meus próprios procedimentos e veja a lista mestra e o relatório de auditoria saírem certos.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha lista mestra está no Excel e as pastas no Drive, e funciona. Só troco de ferramenta se o auditor reclamar, e nenhum auditor reclamou até hoje.",
+  "objection": "Preciso de não conformidades e auditoria interna no mesmo sistema. Se eu pagar para ter controle de documentos, vou ter que controlar as outras coisas em outro lugar, então vai ser mais uma ferramenta para lançar.",
+  "would_change_my_mind": "O auditor exigir evidência de leitura, ou o sistema trazer não conformidades e auditoria interna no mesmo plano, sem custo extra.",
+  "price_too_cheap": 15,
+  "price_cheap": 50,
+  "price_expensive": 110,
+  "price_too_expensive": 150
+}

@@ -1,34 +1,58 @@
 {
   "business": "Documentos da Qualidade (controle de documentos da ISO 9001 para PMEs)",
-  "target": "Responsável pela qualidade de PME certificada ou em certificação na ISO 9001, de 30 a 100 funcionários, no Brasil, que acumula a função com outras",
-  "where": "Brasil (pt), com parte do painel na Espanha e no México",
+  "target": "Responsável pela qualidade de PME certificada ou em certificação na ISO 9001, de 30 a 100 funcionários, que acumula a função com outras. Metade no Brasil (pt) e metade na Espanha (es)",
+  "where": "Brasil (pt) e Espanha (es), metade do painel em cada; o preço do pitch é o do país do comprador",
   "age": [
     28,
     55
   ],
   "segments": [
     {
-      "name": "Analista ou coordenador de qualidade em indústria",
-      "share": 0.45,
+      "name": "Brasil: analista ou coordenador de qualidade em indústria",
+      "share": 0.225,
       "income": [
         4500,
         9000
       ]
     },
     {
-      "name": "Gerente administrativo que também cuida da qualidade",
-      "share": 0.3,
+      "name": "Brasil: gerente administrativo que também cuida da qualidade",
+      "share": 0.15,
       "income": [
         8000,
         15000
       ]
     },
     {
-      "name": "Dono ou diretor de PME de serviços ou logística",
-      "share": 0.25,
+      "name": "Brasil: dono ou diretor de PME de serviços ou logística",
+      "share": 0.125,
       "income": [
         15000,
         40000
+      ]
+    },
+    {
+      "name": "Espanha: responsable de calidad en pyme industrial",
+      "share": 0.225,
+      "income": [
+        12000,
+        22000
+      ]
+    },
+    {
+      "name": "Espanha: gerente o administrativo que también lleva la calidad",
+      "share": 0.15,
+      "income": [
+        16000,
+        28000
+      ]
+    },
+    {
+      "name": "Espanha: dueño o director de pyme de servicios o logística",
+      "share": 0.125,
+      "income": [
+        25000,
+        60000
       ]
     }
   ],
@@ -70,7 +94,8 @@
     "O auditor aceita registro de ciência sem assinatura ou login?",
     "Não conheço a empresa; e se o produto sumir com os meus documentos?",
     "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema",
-    "R$ 223 por mês é caro para quem só usa na auditoria"
+    "Preço: US$ 39 por mês o ano todo para usar mais perto da auditoria",
+    "Meu consultor precisa indicar e confirmar que o auditor aceita o relatório"
   ],
   "habits": [
     "você guarda os procedimentos numa pasta do Drive e a lista mestra numa planilha",

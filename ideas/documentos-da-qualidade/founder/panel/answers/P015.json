@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Controle de documentos eu até entendo, mas a minha rotina de ISO passa por não conformidades e auditoria interna, e se eu tiver que pagar outro sistema para isso o custo vira duas assinaturas. Sem esses módulos no mesmo lugar, não fecha a conta para mim.",
+  "objection": "Preciso dos outros módulos (não conformidades, auditoria interna) no mesmo sistema, senão vou ter que juntar ferramentas e ninguém quer isso.",
+  "would_change_my_mind": "Se o mesmo preço já incluísse não conformidades e auditoria interna, ou se eu pudesse testar a lista mestra e o relatório de evidências com a minha documentação real antes de pagar.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 170,
+  "price_too_expensive": 200
+}

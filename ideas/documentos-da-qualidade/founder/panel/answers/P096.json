@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu preciso de não conformidades e auditoria interna no mesmo sistema, e o controle de documentos sozinho não resolve o meu dia. Com um módulo só, eu teria de manter outra ferramenta para o resto.",
+  "objection": "Não sei se o auditor e o certificador aceitam esse registro, e não sei quem é a empresa por trás do sistema.",
+  "would_change_my_mind": "Ter os módulos de não conformidades e auditoria interna no mesmo sistema, com prova de que o certificador aceita os registros e quem está por trás da empresa.",
+  "price_too_cheap": 50,
+  "price_cheap": 120,
+  "price_expensive": 200,
+  "price_too_expensive": 300
+}

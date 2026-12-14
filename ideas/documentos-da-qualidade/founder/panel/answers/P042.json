@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho meu consultor de ISO cuidando dos documentos e do sistema atual. Sem tempo, não vou aprender uma ferramenta nova só porque ela promete organizar o que já funciona; eu só olharia isso na semana da auditoria, e nessa semana não tenho cabeça para migrar nada.",
+  "objection": "Ele diz que o consultor recebe comissão por indicar. Isso me deixa desconfiada: quem indica quer vender, e eu não sei se a recomendação do meu consultor vai ser pelo que é melhor para a minha empresa.",
+  "would_change_my_mind": "Se o meu consultor mesmo me pedisse para usar, com uma auditoria marcada e sem eu precisar montar nada do zero.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 260
+}

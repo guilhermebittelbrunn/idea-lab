@@ -1,0 +1,13 @@
+{
+  "id": "P060",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu uso o que o consultor de ISO indica e não troco sem ele. Essa ferramenta só me interessa se o auditor aceitar o registro de ciência sem assinatura nem login; sem essa garantia, não compro, e R$ 223 por mês é caro para uma empresa de 30 a 100 funcionários.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login?",
+  "would_change_my_mind": "O organismo certificador ou o auditor confirmar por escrito que o link de leitura e a evidência gerada são aceitos na auditoria, e o consultor me apoiar nessa troca.",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 200
+}

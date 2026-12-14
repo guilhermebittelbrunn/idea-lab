@@ -1,0 +1,13 @@
+{
+  "id": "P099",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não compro agora. A ferramenta até resolve o controle de versões, mas quem decide é o auditor, e a oferta não diz que ele aceita o relatório de evidências gerado pelo sistema. Sem o meu consultor confirmar isso, não arrisco a certificação por R$ 223 por mês.",
+  "objection": "Se o auditor da certificadora não aceitar o relatório e a lista mestra gerados pelo sistema, eu perco tempo e dinheiro na auditoria anual.",
+  "would_change_my_mind": "O consultor confirmar por escrito que o auditor aceita o relatório e a lista mestra dessa ferramenta.",
+  "price_too_cheap": 50,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 350
+}

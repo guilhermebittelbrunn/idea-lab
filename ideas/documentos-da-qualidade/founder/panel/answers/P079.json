@@ -1,0 +1,13 @@
+{
+  "id": "P079",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço a empresa. Antes de colocar os procedimentos da ISO num sistema de quem eu nunca ouvi falar, quero saber quem está por trás, se tem CNPJ de verdade e o que acontece com os meus documentos se a empresa fechar. Não compro nada sem pedir pelo menos duas propostas.",
+  "objection": "E se o produto sumir com os meus documentos? Não vejo nada sobre exportação, backup ou contrato de saída, e o consultor ganhar comissão me faz desconfiar da indicação.",
+  "would_change_my_mind": "Ver clientes certificados que usam o sistema há mais de um ano, uma política clara de exportação dos documentos e a lista de módulos com preço fechado em proposta.",
+  "price_too_cheap": 35,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 320
+}

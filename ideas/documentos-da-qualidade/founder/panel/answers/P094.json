@@ -1,0 +1,13 @@
+{
+  "id": "P094",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu uso a pasta do Drive e a planilha e isso funciona. A ferramenta chega pelo meu consultor, que ganha comissão com ela, então eu não sei se ele está indicando o que é melhor para a minha empresa ou o que paga mais para ele.",
+  "objection": "Se o consultor recebe comissão, o preço de R$ 223 por mês pode estar inflado para pagar a indicação. Eu queria ver a conta antes de trocar o Drive por um sistema pago.",
+  "would_change_my_mind": "Um teste gratuito com a minha lista mestra importada, mostrando que o relatório de evidências sai pronto para a auditoria.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 250
+}

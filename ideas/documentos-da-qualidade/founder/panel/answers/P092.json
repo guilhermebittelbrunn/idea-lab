@@ -1,0 +1,13 @@
+{
+  "id": "P092",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ferramenta resolve uma dor real, mas eu não compro sem antes saber se o auditor aceita o registro de ciência sem assinatura ou login. Se ele não aceitar, eu pago R$ 223 por mês e continuo com a pasta do Drive e a planilha.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login? E o consultor ganha comissão com a ferramenta que ele mesmo indicou, então não sei se a recomendação é para o meu caso ou para a comissão dele.",
+  "would_change_my_mind": "Uma confirmação por escrito de organismo certificador ou de auditor, de que o registro de ciência por link sem login vale como evidência na ISO 9001.",
+  "price_too_cheap": 40,
+  "price_cheap": 120,
+  "price_expensive": 200,
+  "price_too_expensive": 260
+}

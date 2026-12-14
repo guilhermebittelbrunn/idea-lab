@@ -1,0 +1,13 @@
+{
+  "id": "P073",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha lista mestra está no Excel e as pastas no Drive, e isso funciona. Só troco de ferramenta se o auditor reclamar, e até hoje ele não reclamou. Pagar R$ 223 por mês para mudar algo que funciona é difícil de justificar para a empresa.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login? Se o 'li e entendi' por link não tiver valor de evidência na auditoria, a ferramenta não resolve nada para mim.",
+  "would_change_my_mind": "Se o consultor de ISO ou o auditor de certificação pedir a ferramenta ou disser que o registro de ciência sem login não serve, eu mudo de ideia na hora.",
+  "price_too_cheap": 35,
+  "price_cheap": 90,
+  "price_expensive": 150,
+  "price_too_expensive": 200
+}

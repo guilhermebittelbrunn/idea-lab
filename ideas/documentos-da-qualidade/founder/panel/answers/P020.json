@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu gostaria que o controle de documentos fosse mais simples do que o Drive e a planilha, mas não troco o que funciona por um sistema de uma empresa que eu não conheço sem antes ver o auditor aceitar. Se a ferramenta não for aceita na auditoria, o problema fica comigo, não com ela.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login? E quem é a empresa por trás do sistema, e por quanto tempo ela vai existir?",
+  "would_change_my_mind": "Um certificador ou auditor de ISO dizer por escrito que aceita o relatório de evidências e os registros de leitura gerados pelo sistema, e a empresa mostrar CNPJ, contrato e como exportar meus dados.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 180,
+  "price_too_expensive": 300
+}

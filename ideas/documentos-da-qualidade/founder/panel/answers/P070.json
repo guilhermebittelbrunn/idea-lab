@@ -1,0 +1,13 @@
+{
+  "id": "P070",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O problema é real: hoje guardo os procedimentos no Drive e a lista mestra na planilha, e sei que isso dá trabalho na hora da auditoria. Mas não conheço quem fabrica este sistema, e o consultor recebe comissão por indicá-lo, o que me faz desconfiar da recomendação antes de testar qualquer coisa.",
+  "objection": "Não sei quem está por trás do sistema nem se ele vai existir daqui a dois anos. E a indicação vem com comissão para o meu consultor, então não sei se ele está me recomendando a ferramenta certa ou a que paga mais.",
+  "would_change_my_mind": "Testar o sistema de graça com os meus próprios procedimentos, sem cartão, e poder comparar a proposta com a de outros dois fornecedores.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P072",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha lista mestra está no Excel e as pastas no Drive, e funciona. Só troco de ferramenta se o auditor reclamar, e até agora ele não reclamou. Pagar R$ 223 por mês para fazer o que já faço de graça não faz sentido para mim agora.",
+  "objection": "Não sei se o auditor aceita o 'li e entendi' sem assinatura nem login. Se a evidência não for aceita, eu pago e não resolvo nada.",
+  "would_change_my_mind": "O consultor de ISO confirmar por escrito que a certificadora aceita o registro de leitura por link, sem login, e que o auditor pede uma evidência que a planilha não consegue dar.",
+  "price_too_cheap": 35,
+  "price_cheap": 90,
+  "price_expensive": 150,
+  "price_too_expensive": 180
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço a empresa por trás do sistema. Se ele sumir com os documentos da ISO, quem responde na auditoria sou eu, e nem sei se o auditor aceita o registro.",
+  "objection": "E se o produto sumir com os meus documentos? Quem é a empresa por trás e a certificadora aceita esse registro?",
+  "would_change_my_mind": "Ver a empresa identificada, confirmação de que o auditor e a certificadora aceitam o registro, e a possibilidade de exportar todos os documentos.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 260
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P064",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya pago un sistema de calidad y mi equipo ya lee los procedimientos. Cambiar significa migrar documentos, volver a enseñar a todos y pagar dos herramientas un mes. Lo de los lectores ilimitados sí me interesa, pero no me basta para mover todo.",
+  "objection": "Que el consultor reciba comisión. Si me recomienda esta herramienta, ¿es porque sirve o porque le pagan? Y no sé si el auditor aceptará el informe de evidencias de una herramienta nueva.",
+  "would_change_my_mind": "Un mes de prueba gratis con mis documentos importados, y que el auditor de mi certificadora confirme que el informe de evidencias vale.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

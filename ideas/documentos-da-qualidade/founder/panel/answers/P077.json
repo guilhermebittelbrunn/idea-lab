@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho a lista mestra no Excel e as pastas no Drive. Só mudo de ferramenta se o auditor reclamar, e até agora ele não reclamou. Pagar R$ 223 por mês para fazer o que a planilha já faz não me convence.",
+  "objection": "Se o consultor de ISO ganha comissão com a ferramenta, ele pode estar me empurrando um sistema por causa do dinheiro dele, não porque é melhor para a minha empresa.",
+  "would_change_my_mind": "O auditor passar a exigir registro de leitura e aprovação com trilha de evidências que a planilha não entrega, e o sistema provar que atende isso.",
+  "price_too_cheap": 15,
+  "price_cheap": 50,
+  "price_expensive": 100,
+  "price_too_expensive": 150
+}

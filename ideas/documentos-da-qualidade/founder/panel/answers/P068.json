@@ -1,0 +1,13 @@
+{
+  "id": "P068",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já controlo tudo na lista mestra do Excel e nas pastas do Drive, e só troco de ferramenta se o auditor reclamar. Pagar R$ 223 por mês para mudar algo que funciona até a próxima auditoria não me parece justificado.",
+  "objection": "O consultor de ISO indica a ferramenta e ganha comissão. Quem recomenda também recebe por isso, então não sei se a indicação é para a minha empresa ou para a dele.",
+  "would_change_my_mind": "Se o auditor apontasse falha no controle de versões ou nas evidências de leitura e a ferramenta resolvesse isso com um teste gratuito antes de eu pagar.",
+  "price_too_cheap": 39,
+  "price_cheap": 89,
+  "price_expensive": 189,
+  "price_too_expensive": 250
+}

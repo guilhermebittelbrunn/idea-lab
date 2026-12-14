@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu consultor de ISO já cuida dos documentos e das revisões, e eu só olho ferramentas na semana da auditoria. Pagar todo mês por um sistema que eu não abro no dia a dia não faz sentido para mim.",
+  "objection": "Mais um sistema para os funcionários aprenderem e para eu manter atualizado; hoje o consultor já faz esse papel e eu não sei se o software vai realmente reduzir o meu trabalho.",
+  "would_change_my_mind": "Se a auditoria de certificação ou renovação estiver perto e o consultor não conseguir entregar a lista mestra e as evidências de leitura a tempo.",
+  "price_too_cheap": 9,
+  "price_cheap": 18,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

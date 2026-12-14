@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Compro se a ferramenta cobrir o que eu preciso de verdade: não conformidades e auditoria interna no mesmo sistema. Pelo que está escrito, só controle de documentos, e eu ainda teria que pagar outra ferramenta ou manter planilhas para o resto.",
+  "objection": "Não sei se o preço de € 36 por mês vale a pena se eu vou ter que usar outra coisa para não conformidades e auditoria interna. Sem a lista de módulos completa, não compro.",
+  "would_change_my_mind": "Ver, por escrito, que não conformidades e auditoria interna estão no mesmo sistema pelo mesmo preço, com uma proposta e a lista de módulos.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P069",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não compro de um anúncio que cai na minha frente. Meu consultor e o sistema que já uso cobrem os documentos, e eu só mudaria isso se o auditor e o certificador aceitassem a ferramenta sem problema.",
+  "objection": "Quem está por trás dessa empresa e se o auditor e o certificador aceitam um registro feito nessa ferramenta. Se não aceitarem, eu perco a certificação.",
+  "would_change_my_mind": "Uma confirmação por escrito do certificador de que aceita o sistema como registro, e um cliente de PME certificada que eu possa procurar e conferir.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 250
+}

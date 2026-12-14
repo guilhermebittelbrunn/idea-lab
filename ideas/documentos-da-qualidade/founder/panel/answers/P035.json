@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já guardo os procedimentos no Drive e a lista mestra na planilha, e isso passa nas auditorias. O consultor indicou a ferramenta, mas ele ganha comissão por ela e eu não vejo o que ela faz que o meu método não faz. Pagar R$ 223 por mês fora de uma auditoria marcada não se justifica para mim.",
+  "objection": "Por que pagar todo mês o ano inteiro se a auditoria é uma vez por ano e o Drive já funciona?",
+  "would_change_my_mind": "Se a certificadora exigir comprovante de leitura por funcionário e eu não conseguir gerar isso com o Drive e a planilha.",
+  "price_too_cheap": 25,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 180
+}

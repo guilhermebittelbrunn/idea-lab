@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No conozco la empresa y no sé qué pasa con mis documentos si el producto desaparece. Mi consultor me recomienda la herramienta, pero no me hace falta cambiar de sistema ahora; tendría que pedir aprobación en la empresa antes de firmar nada.",
+  "objection": "¿Quién está detrás de esta herramienta y qué pasa con mis procedimientos si la empresa cierra o sube el precio?",
+  "would_change_my_mind": "Que mi consultor me lo pida por escrito y que la empresa tenga un período de prueba con exportación completa de los documentos.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 65
+}

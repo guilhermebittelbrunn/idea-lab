@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Entiendo lo que ofrecen, pero yo no necesito una herramienta para leer procedimientos todo el año. Solo la miro la semana de la auditoría, y por eso no pagaría 36 euros al mes por ella. Lo que me quita el sueño son las no conformidades y la auditoría interna, y esto no las cubre.",
+  "objection": "Si pago cada mes y uso el sistema una semana al año, es dinero tirado. Y si después tengo que contratar otra herramienta para las no conformidades y la auditoría interna, pago dos sistemas.",
+  "would_change_my_mind": "Que el mismo sistema incluya no conformidades y auditoría interna, o que pueda contratarlo solo para la semana de la auditoría sin pagar todos los meses.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 60
+}

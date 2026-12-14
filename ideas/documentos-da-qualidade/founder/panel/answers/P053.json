@@ -1,0 +1,13 @@
+{
+  "id": "P053",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo un sistema de control de documentos con hojas de cálculo y formularios, y no lo cambio por un producto que no conozco. Antes de pagar necesito saber quién está detrás de la empresa y si el auditor y el organismo certificador aceptan sus registros.",
+  "objection": "¿El auditor y el certificador aceptan el informe de evidencias de esta herramienta? Si no lo aceptan, pago una suscripción mensual para tener que rehacer todo a mano.",
+  "would_change_my_mind": "Que el certificador confirme por escrito que acepta los registros y el informe de evidencias de la herramienta, y que haya una empresa identificable con referencias de otras PYMES certificadas.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Tengo el control de documentos en un sistema que ya funciona y no me voy a jugar la auditoría con una herramienta de una empresa que no conozco. Lo que me ofrecen suena bien, pero la duda es si el auditor y la certificadora la aceptan.",
+  "objection": "No sé quién está detrás de esta empresa. Si el producto desaparece o cambia de precio, ¿qué pasa con mis procedimientos y con las evidencias de la ISO?",
+  "would_change_my_mind": "Que el auditor o la certificadora confirmen por escrito que aceptan el registro y los informes, y que pueda ver la empresa detrás con referencias de otras PYMEs certificadas.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

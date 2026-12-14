@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No conozco la empresa y no tengo motivo para meter todos mis procedimientos ISO en un sitio que nunca he visto. Mi lista mestra vive en Excel y en el Drive, y no la cambio porque sí; solo cambiaría si el auditor me lo pidiera.",
+  "objection": "Y si el producto desaparece o cambia de precio con mis documentos dentro? No tengo forma de sacarlos de ahí sin perder el control de versiones.",
+  "would_change_my_mind": "Poder exportar todos los documentos y el historial de aprobaciones en cualquier momento, y que lo recomiende mi consultor sin que él cobre nada por dentro.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

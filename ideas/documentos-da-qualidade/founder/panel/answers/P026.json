@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Me interesa tener los documentos ordenados, pero lo primero que pienso es que necesito las no conformidades y la auditoría interna en el mismo sistema, y esta oferta no las trae. Con 36 euros al mes, prefiero esperar a ver si el consultor me propone algo más completo.",
+  "objection": "Si tengo que usar una herramienta para documentos y otra para no conformidades, acabo con dos sistemas y más trabajo. Además, el consultor cobra comisión por recomendarla, y eso me hace dudar de si la indica por lo que me conviene.",
+  "would_change_my_mind": "Que el sistema incluya no conformidades y auditoría interna sin pagar más, o que el consultor me lo pida de forma clara y me explique por qué le conviene a mi empresa.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

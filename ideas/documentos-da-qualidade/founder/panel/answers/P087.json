@@ -1,0 +1,13 @@
+{
+  "id": "P087",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Yo llevo la lista maestra en Excel y los procedimientos en una carpeta de Drive, y solo cambiaría si el auditor me lo exigiera. Pagar 36 euros al mes por algo que todavía no me piden no me convence.",
+  "objection": "Lo que más pesa es que me dicen que solo sirve para documentos y que yo necesito las no conformidades y la auditoría interna en el mismo sistema; si luego tengo que pagar aparte por eso, o migrar, pierdo el tiempo y el dinero.",
+  "would_change_my_mind": "Que el auditor de certificación me pida control de versiones y registro de lectura, o que mi empresa me obligue a cambiar, y que el sistema me garantice que la lista maestra y el informe de evidencias sirven tal cual para la auditoría.",
+  "price_too_cheap": 4,
+  "price_cheap": 10,
+  "price_expensive": 20,
+  "price_too_expensive": 30
+}

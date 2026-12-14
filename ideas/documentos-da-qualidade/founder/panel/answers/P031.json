@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo la lista maestra en Excel y las carpetas en Drive, y el auditor solo me pide evidencias una vez al año. Mientras mi consultor o mi sistema actual cubran los documentos, no veo por qué pagar 36 euros al mes por una herramienta nueva.",
+  "objection": "Que me obligue a migrar todo mi control documental a otra plataforma para un uso que solo pasa una vez al año, y que el consultor tenga una comisión con el sistema me hace dudar de que la recomendación sea neutral.",
+  "would_change_my_mind": "Que el auditor exigiera un registro de lectura y aprobación electrónica que mi Excel y mi Drive no pueden dar, y que la migración me llevara menos de una tarde.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P090",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya guardo los procedimientos en la carpeta de Drive y la lista maestra en la hoja de cálculo, y con eso aguanto las auditorías. No tengo tiempo para aprender una herramienta nueva si solo la miro una semana al año.",
+  "objection": "Si pago 36 euros al mes para algo que uso una semana al año, prefiero seguir con el Drive y la hoja. Además, que el consultor cobre comisión por recomendarlo me hace desconfiar de si me conviene o le conviene a él.",
+  "would_change_my_mind": "Que el consultor me demostrara que el Drive y la hoja ya no sirven para la auditoría, por ejemplo con el aviso de revisión y el informe de evidencias generados solos.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

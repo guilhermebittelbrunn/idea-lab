@@ -1,0 +1,13 @@
+{
+  "id": "P100",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não conheço essa empresa e não vou colocar os procedimentos da ISO da minha empresa num sistema que nunca ouvi falar. Hoje está tudo no Drive e na planilha, e funciona o suficiente para a auditoria.",
+  "objection": "E se o produto sumir com os meus documentos? Eu ainda não sei quem está por trás e o consultor recebe comissão, o que me deixa desconfiada da indicação.",
+  "would_change_my_mind": "Uma garantia de exportação completa dos documentos a qualquer momento, com um período de teste que eu possa usar com a minha lista mestra real antes de pagar.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 230,
+  "price_too_expensive": 280
+}

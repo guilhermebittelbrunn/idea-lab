@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pago uma vez por ano pela auditoria e não troco o sistema sem comparar. Esta oferta tem cara de vendedor: sem lista de módulos e com comissão do consultor no meio. Antes de pedir proposta, quero saber se o auditor aceita o registro de ciência sem assinatura.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login? Se não aceitar, o sistema não me serve de nada.",
+  "would_change_my_mind": "Uma confirmação por escrito do meu organismo certificador de que aceita aprovação por link no e-mail e leitura registrada sem conta, mais uma lista de módulos com preço.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

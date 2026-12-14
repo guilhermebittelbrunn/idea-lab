@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "product": {
+    "name": "",
+    "tagline": "",
+    "problem": "A PME certificada na ISO 9001 controla procedimentos numa pasta compartilhada e numa planilha, sem registro de quem aprovou cada versão nem de quem leu, e monta as provas à mão na semana da auditoria.",
+    "audience": "Pyme industrial ou de serviços com ISO 9001 e de 30 a 100 funcionários, na Espanha; a pessoa é o responsável pela qualidade (muitas vezes também administrativo), que acumula funções, usa planilha e Drive, e recebe indicação de um consultor externo de ISO.",
+    "valueProposition": "",
+    "mode": "subscription",
+    "pricing": "",
+    "successMetric": "",
+    "outOfScope": "",
+    "competitors": "Kawak (a partir de US$ 238 por mês, por módulo)\nIsolución Calidad (a partir de US$ 280 por mês)\nISOTools e Pensemos (por proposta)\nPortal ISO, Isodoc, Docnix e Qualisys (Brasil, R$ 283 a R$ 597 por mês)\nisoTracker e 1factory (por usuário, em inglês)\nQuicklyDoc (US$ 10.000 por ano, usuários ilimitados, em inglês)\nPasta compartilhada, planilha e Google Forms (grátis)",
+    "defaultLocale": "es"
+  },
+  "features": {
+    "onboarding": true,
+    "payments": false,
+    "organizations": false,
+    "notifications": true,
+    "uploads": false,
+    "magicLink": false,
+    "emails": true,
+    "analytics": false
+  },
+  "roles": [
+    {
+      "name": "Usuário",
+      "description": "Usa o produto no painel comum."
+    },
+    {
+      "name": "Admin",
+      "description": "Gerencia usuários e acompanha a operação."
+    }
+  ],
+  "rules": "",
+  "entities": [],
+  "flows": [],
+  "screens": [],
+  "brand": {
+    "primaryColor": "#18181b",
+    "accentColor": "#f4f4f5",
+    "radius": "md",
+    "font": "Geist",
+    "style": "minimal",
+    "tone": "",
+    "references": "",
+    "logoUrl": ""
+  }
+}

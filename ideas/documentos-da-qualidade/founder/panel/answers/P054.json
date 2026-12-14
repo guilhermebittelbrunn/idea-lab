@@ -1,0 +1,13 @@
+{
+  "id": "P054",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ya tengo el control en una hoja de cálculo y Google Forms para las lecturas, y no cuesta nada. Pagar 36 euros al mes por algo que ya funciona me parece difícil de justificar sin ver antes que el informe de auditoría es mejor.",
+  "objection": "Si el consultor de ISO recibe comisión por recomendar esta herramienta, ¿cuánto de su recomendación es para mí y cuánto para él? Y el certificador, ¿acepta este informe de evidencias sin problema?",
+  "would_change_my_mind": "Una prueba gratuita con mi propio listado de procedimientos, donde vea que el informe de evidencias lo acepta el certificador y que me ahorra horas reales de seguimiento de lecturas.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

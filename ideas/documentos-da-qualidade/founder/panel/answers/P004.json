@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não compro de um sistema que não conheço, ainda mais com o consultor ganhando comissão para me indicar. Antes de pagar, quero saber quem é a empresa por trás e se o certificador aceita esse registro eletrônico como evidência.",
+  "objection": "Se a certificadora e o auditor aceitam os registros dessa ferramenta e quem é a empresa responsável por ela.",
+  "would_change_my_mind": "Uma confirmação por escrito da certificadora de que aceita os registros, mais a identificação da empresa (CNPJ e clientes de referência).",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 250,
+  "price_too_expensive": 350
+}

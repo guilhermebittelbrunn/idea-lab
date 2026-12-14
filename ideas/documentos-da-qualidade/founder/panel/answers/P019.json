@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A planilha mestra e o Drive já guardam os procedimentos e a auditoria acontece uma vez por ano. Pagar R$ 223 por mês por um sistema para isso não me parece necessário, e eu não mudo de ferramenta sem o auditor pedir.",
+  "objection": "Se eu cadastro tudo num sistema pago, o consultor que indica a ferramenta recebe comissão. Isso me deixa desconfiada de que a indicação é mais pelo bolso dele do que pela minha empresa.",
+  "would_change_my_mind": "Se o auditor exigisse um sistema de controle de documentos ou se a planilha começasse a falhar nas revisões e nas aprovações.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 180
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P097",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago um sistema de qualidade completo e a troca dá trabalho: migrar documentos, reensinar a equipe e refazer a lista mestra. Para uma auditoria por ano, não me parece justificativa suficiente para mudar agora.",
+  "objection": "Se eu migrar agora, perco tempo e risco o histórico de versões na auditoria. E não sei se a ferramenta nova cobre tudo que o sistema atual já faz.",
+  "would_change_my_mind": "Um teste gratuito com a migração dos meus procedimentos feita pelo consultor, sem custo nem compromisso, mostrando que o histórico de versões entra inteiro.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

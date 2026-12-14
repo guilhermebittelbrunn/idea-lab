@@ -1,0 +1,13 @@
+{
+  "id": "P078",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya llevo la lista maestra en Excel y las carpetas en Drive, y mientras el auditor no se queje no veo motivo para cambiar. Pagar 36 euros al mes por algo que la hoja y Google Forms ya hacen gratis me parece difícil de justificar.",
+  "objection": "¿Qué tengo que mover y reconfigurar para que mi equipo y el auditor acepten el sistema nuevo, y si tengo que volver a montar todo, ¿cuánto tiempo me robará?",
+  "would_change_my_mind": "Que el auditor me pida evidencia de lectura y aprobación que mi Excel y mi formulario no puedan dar, y que el sistema demuestre que la cumple sin que yo tenga que migrar todo a mano.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 40
+}

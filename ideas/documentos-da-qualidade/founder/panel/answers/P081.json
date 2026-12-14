@@ -1,0 +1,13 @@
+{
+  "id": "P081",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já pago um sistema de qualidade e reclamo do custo por usuário, então sem limite de leitores me interessa. Mas não conheço essa empresa e não vou colocar os procedimentos da ISO num lugar que eu não sei se vai continuar existindo.",
+  "objection": "E se o produto sumir com os meus documentos? Sem conhecer a empresa, não confio em deixar a documentação inteira lá.",
+  "would_change_my_mind": "Poder exportar todos os documentos e registros a qualquer momento, com um período de teste e referências de outras PMEs certificadas.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 260,
+  "price_too_expensive": 300
+}

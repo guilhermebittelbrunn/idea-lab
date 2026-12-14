@@ -1,0 +1,13 @@
+{
+  "id": "P093",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não compro ferramenta nova de qualidade sem antes saber se o auditor e o certificador aceitam o registro. Sem a empresa por trás e sem certeza do aceite, não arrisco R$ 223 por mês com a auditoria batendo na porta.",
+  "objection": "O auditor aceita registro de ciência sem assinatura ou login?",
+  "would_change_my_mind": "Uma confirmação por escrito do meu certificador de que aceita as evidências geradas pelo sistema, mais a identificação clara da empresa responsável.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 200,
+  "price_too_expensive": 280
+}

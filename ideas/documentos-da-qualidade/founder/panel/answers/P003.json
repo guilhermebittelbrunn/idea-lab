@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Uso a ferramenta que o meu consultor de ISO indicou e não troco sem ele. Não pago R$ 223 por mês por outro sistema de documentos enquanto o que eu tenho já cobre isso.",
+  "objection": "Se o consultor recebe comissão por indicar a ferramenta, quem garante que ela é a melhor para a minha empresa e não a que paga mais para ele?",
+  "would_change_my_mind": "Se o próprio consultor me pedisse para trocar e a empresa bancasse o custo mensal.",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 140,
+  "price_too_expensive": 180
+}

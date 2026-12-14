@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Gestiono la calidad de una PME que está en certificación y no me voy a arriesgar a cambiar la forma de controlar los documentos sin antes ver que el auditor lo acepta. Además, el precio sin lista de módulos me hace desconfiar: tengo que comparar tres sistemas y pedir propuesta antes de decidir nada.",
+  "objection": "Que mi consultor de ISO tenga que confirmar que el auditor acepta el relatório de evidencias. Si el auditor no lo acepta, pierdo tiempo y dinero y me quedo en la misma situación.",
+  "would_change_my_mind": "Que el consultor confirme por escrito que el auditor acepta las evidencias de este sistema y que me den una lista de módulos y precio cerrado para comparar con los otros tres.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}
