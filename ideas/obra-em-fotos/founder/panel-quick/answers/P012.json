@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha equipe já manda foto no grupo do WhatsApp e isso resolve 95% do tempo. Pagar US$ 24 todo mês por algo que eu só abriria numa disputa não fecha a conta pra mim.",
+  "objection": "Assinatura mensal fixa pra um app que fica parado até dar problema com cliente. Se eu não usar, pago igual, e minha equipe não vai largar o WhatsApp.",
+  "would_change_my_mind": "Um plano grátis que cubra 2 ou 3 obras, ou um preço só quando eu gerar o relatório em PDF.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

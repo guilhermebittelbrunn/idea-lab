@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha equipe já manda foto no grupo de WhatsApp da obra, que tem data e hora, e o Timemark e o Google Fotos fazem a marca de data de graça. Já perdi dinheiro numa discussão de piso, mas não vou fazer cinco pessoas mudarem de hábito por causa disso.",
+  "objection": "Meu pessoal não vai abrir mais um app para tirar foto. Se não usarem, pago 24 dólares por mês e continuo sem prova na hora da discussão.",
+  "would_change_my_mind": "Um teste grátis de uma obra inteira, com a foto entrando direto do WhatsApp sem ninguém abrir outro app, e o PDF de antes e depois pronto para mandar ao cliente.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 60
+}

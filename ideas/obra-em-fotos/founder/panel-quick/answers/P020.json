@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já perdi dinheiro com discussão de piso, então a dor é real, mas não conheço o app, não vi avaliação e meu pessoal já manda foto no WhatsApp. Eu procuraria um nome conhecido antes de trocar o jeito da equipe.",
+  "objection": "Não sei se a equipe vai usar no campo toda obra, e se a prova do servidor vale de verdade numa reclamação. Sem avaliação de outra empresa como a minha, não confio.",
+  "would_change_my_mind": "Um teste grátis numa obra minha e a indicação de outro dono de empresa de reforma que já use.",
+  "price_too_cheap": 6,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

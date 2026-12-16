@@ -1,0 +1,141 @@
+{
+ "business": "Obra em Fotos: app web que organiza fotos de obra por obra e cômodo e dá ao cliente um link com a marca da empresa",
+ "seed": 494531,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 2,
+ "passes": 18,
+ "buy_rate": 0.1,
+ "by_segment": [
+  [
+   "Dono de reforma média (10 a 20 pessoas)",
+   4,
+   0.5
+  ],
+  [
+   "Dono de reforma pequena (2 a 5 pessoas)",
+   9,
+   0.0
+  ],
+  [
+   "Dono de instalação (ar-condicionado, solar, marcenaria), 5 a 10 pessoas",
+   7,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Cliente exigente",
+   3,
+   0.3333333333333333
+  ],
+  [
+   "Sofreu disputa com cliente",
+   3,
+   0.3333333333333333
+  ],
+  [
+   "Pouco digital",
+   2,
+   0.0
+  ],
+  [
+   "Cortador de custo",
+   3,
+   0.0
+  ],
+  [
+   "Já usa um app de campo",
+   2,
+   0.0
+  ],
+  [
+   "Tudo no WhatsApp",
+   5,
+   0.0
+  ],
+  [
+   "Pesquisa avaliações",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$126,000 and up",
+   7,
+   0.2857142857142857
+  ],
+  [
+   "$60,000 to $126,000",
+   7,
+   0.0
+  ],
+  [
+   "under $60,000",
+   6,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   17,
+   [
+    "Já mando as fotos pelo WhatsApp todo dia e meu pessoal de campo tem celular simples e pouca paciência com app. Não vou mudar um jeito que funciona por mais um sistema.",
+    "Meu pessoal tira foto no WhatsApp e pronto, ninguem vai ficar escolhendo obra e comodo antes de cada foto. Assinatura mensal pra isso eu nao pago sem ter visto funcionar."
+   ],
+   [
+    "P001",
+    "P003"
+   ]
+  ],
+  [
+   "trust",
+   1,
+   [
+    "Já perdi dinheiro com discussão de piso, então a dor é real, mas não conheço o app, não vi avaliação e meu pessoal já manda foto no WhatsApp. Eu procuraria um nome conhecido antes de trocar o jeito da equipe."
+   ],
+   [
+    "P020"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   2,
+   [
+    "Eu já perdi dinheiro numa discussão sobre piso e parede, e o cliente liga todo dia pedindo foto. Foto com data e autor gravados pelo servidor, mais o link com a minha logo, resolve as duas coisas. US$ 24 por mês é pouco perto de uma reclamação perdida, então eu testo.",
+    "Já perdi dinheiro em disputa com cliente por falta de prova, e foto com data gravada pelo servidor, organizada por cômodo, com PDF de antes e depois, resolve isso. Por R$ 137 eu testo em uma obra, já que a equipe hoje joga foto solta no WhatsApp."
+   ],
+   [
+    "P002",
+    "P014"
+   ]
+  ]
+ ],
+ "flip": [
+  "Teste grátis em que minha equipe consiga tirar a foto sem digitar nada e o link do cliente saia só com a minha marca.",
+  "Plano gratis de verdade pra testar uma obra, e a foto entrar no comodo certo sem a equipe precisar fazer nada extra.",
+  "Um mês grátis para testar numa obra real e importar as fotos que já tenho do app atual, sem a equipe ter que mudar o jeito de trabalhar.",
+  "Poder mandar a foto pelo próprio WhatsApp e ela cair sozinha na obra e no cômodo certos, e um mês de teste grátis com uma obra minha.",
+  "Um teste grátis de uma obra inteira, com exportação de todas as fotos, e um caso de uma empresa de reforma parecida com a minha que usou para se defender de uma reclamação.",
+  "Se a foto pudesse entrar direto do grupo de WhatsApp da obra, sem a equipe fazer nada, ou se eu perdesse uma reclamação de cliente por falta de prova.",
+  "Um teste grátis de uma obra inteira, com a foto entrando direto do WhatsApp sem ninguém abrir outro app, e o PDF de antes e depois pronto para mandar ao cliente.",
+  "Uma reclamação de cliente que eu perdesse por falta de prova, ou ver que a foto do WhatsApp entra sozinha na obra e no cômodo certos, sem a equipe mudar o jeito de trabalhar.",
+  "Um plano grátis que funcione de verdade para uma ou duas obras, para eu testar com a equipe antes de pagar.",
+  "Se funcionasse junto com o app de campo que já uso, sem a equipe ter que mudar de rotina, e tivesse teste grátis de uma obra inteira.",
+  "Um plano grátis que cubra 2 ou 3 obras, ou um preço só quando eu gerar o relatório em PDF.",
+  "Um teste de duas semanas numa obra real em que a equipe só tira a foto e o app já coloca no cômodo certo, sem ninguém do escritório arrumar nada.",
+  "Testar de graça numa obra e ver a equipe usando sem eu ficar cobrando, com a foto já caindo no cômodo certo quase sozinha.",
+  "Um teste grátis de um mês numa obra minha, com a equipe usando no celular que já tem, e poder baixar todas as fotos quando quiser.",
+  "Um teste grátis de uns 30 dias com a minha equipe e avaliações de outros donos de reforma dizendo que o relatório em PDF resolveu uma reclamação de verdade.",
+  "Testar de graça numa obra e ver a equipe usando sem eu ficar cobrando, com o link do cliente funcionando com a minha logo.",
+  "Um mês grátis para testar numa obra real, e a garantia de que o link do cliente não leva nenhuma marca de vocês.",
+  "Um teste grátis numa obra minha e a indicação de outro dono de empresa de reforma que já use."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

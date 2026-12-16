@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já perdi dinheiro em disputa com cliente por falta de prova, e foto com data gravada pelo servidor, organizada por cômodo, com PDF de antes e depois, resolve isso. Por R$ 137 eu testo em uma obra, já que a equipe hoje joga foto solta no WhatsApp.",
+  "objection": "Se a equipe não usar de verdade, vira mais um app abandonado. O Google Fotos e o Timemark já fazem parte disso de graça, e eu não sei se o carimbo do servidor vale como prova numa briga.",
+  "would_change_my_mind": "Teste grátis numa obra real e um exemplo de relatório em PDF que eu mostraria a um cliente bravo.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}
