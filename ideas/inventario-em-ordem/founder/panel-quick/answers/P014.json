@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "R$ 297 não pesa pra mim, o problema é outro: com patrimônio grande eu vou entregar tudo a um advogado de confiança de qualquer jeito, e não vou apostar prazo e multa em um app que nunca ouvi falar. Talvez use a calculadora grátis pra ter uma ideia, só isso.",
+  "objection": "Se o prazo ou a multa do app estiver errado e eu confiar nele, o prejuízo é muito maior que R$ 297, e o app mesmo diz que não dá orientação jurídica.",
+  "would_change_my_mind": "Meu advogado ou contador me indicar o app e confirmar que o cálculo do meu estado está certo, ou o app mostrar a lei e a fonte de cada prazo e multa.",
+  "price_too_cheap": 49,
+  "price_cheap": 150,
+  "price_expensive": 500,
+  "price_too_expensive": 1200
+}

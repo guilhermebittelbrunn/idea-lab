@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu usaria a calculadora grátis para ver a multa, mas pagar e confiar no prazo de um app eu não faço. Quem decide isso é o advogado, e eu só começo a mexer quando alguém fala em multa ou venda do imóvel.",
+  "objection": "Se o prazo ou a multa do app estiver errado e eu confiar nele, pago caro. O app diz que não dá orientação jurídica, então a culpa seria minha.",
+  "would_change_my_mind": "Um advogado de inventário que eu conheça indicando o app, ou o prazo e a multa mostrados com a lei do meu estado citada e a data da última atualização.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 800
+}
