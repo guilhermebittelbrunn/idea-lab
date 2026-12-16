@@ -1,29 +1,34 @@
 # Monopoly lens
 
-Score: 3/10 | Vote: PASS
+Score: 4 | Vote: FUND IF
 
 ## What is strong
 
-- O comprador é nítido: dono de empresa de reforma ou instalação com 2 a 20 pessoas em campo. É um nicho pequeno o bastante para ser dominado, em vez de "construção" inteira.
-- O link da obra enviado ao cliente final, com marca da empresa e rodapé do produto, é o único mecanismo de distribuição embutido no produto. Cada obra pode gerar visitas de novos compradores (outros prestadores da mesma obra).
-- Português do Brasil e de Portugal está pouco servido pelos concorrentes de preço baixo citados no brief; a CompanyCam não tem interface em português nas fontes.
-- O preço (US$ 24 para 5 usuários) fica abaixo do CompanyCam por uma margem grande.
+- O nicho de partida é pequeno e definido: dono de empresa de reforma ou instalação com 2 a 20 pessoas em campo, no Brasil. Dá para dominar um grupo assim antes de olhar para fora.
+- A distribuição não depende de anúncio. Cada link de obra enviado ao cliente final leva a marca da empresa e é visto por quem contrata e por outros prestadores da mesma obra. O produto se divulga quando é usado.
+- A primeira obra grátis, sem teto e sem marca d'água, deixa o dono ver o valor antes de pagar. O gerador grátis de relatório atrai busca de cauda longa em português.
+- Há um espaço real em português: o CompanyCam não tem fonte em português e custa de US$ 63 a 79. O Timemark é barato, mas genérico.
+- Data, hora e autor gravados pelo servidor dão um registro que o cliente final pode tratar como prova. Isso é mais do que a galeria do WhatsApp entrega.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **Sem nenhuma vantagem durável.** O próprio brief diz "nenhuma rede ou nicho próprio". Não há tecnologia dez vezes melhor, economia de escala nem marca. Timemark já tem link sem conta, PDF com logo e carimbo de data e GPS, grátis até 100 fotos; Fieldwire é grátis até 5 usuários. Em preço, a concorrência está em zero ou perto dele. Um copiador (ou o próprio Timemark) iguala o produto em semanas.
-2. **O loop do link é hipótese, e é copiável.** O brief assume que a taxa do loop não foi medida. O Timemark já oferece a mesma mecânica. Se o rodapé do produto não converte, o canal vira só grupos de Facebook e busca de cauda longa, que são caros e lentos para os 100 primeiros clientes.
-3. **O concorrente real é o WhatsApp e o Google Fotos, grátis.** A dor (tempo procurando foto, disputa com cliente) nunca foi medida. Sem dor provada, o preço de US$ 24 é uma disputa contra "grátis e já instalado", e o mercado pequeno não se transforma em monopólio.
+1. **Nada impede a cópia no mês seis.** Foto por obra e cômodo, linha do tempo e PDF de antes e depois são recursos que o Timemark ou o CompanyCam entregam com uma tradução e um preço em reais. Não há tecnologia própria, rede de empresas nem escala. O MVP é de 7,5 dias sobre o core: quem copia gasta o mesmo.
+2. **O concorrente que importa é grátis.** WhatsApp e Google Fotos já recebem a foto, e o Timemark dá 100 fotos e 3 projetos de graça. O produto pede ao dono que mude um hábito que funciona, por R$ 79 por mês. Sem um ganho dez vezes maior em algo que importa, ele fica como incremental.
+3. **O efeito de rede é fraco e o custo de troca é baixo.** O link chega ao cliente final, que não paga e não escolhe a ferramenta. Outros prestadores só veem a marca; isso gera curiosidade, não migração. A obra termina e o dado fica parado, então não há retenção estrutural. O dono sai quando a obra acaba.
 
 ## The questions I would ask the founder
 
-- Qual é o segredo: o que você sabe sobre empresa de reforma que CompanyCam e Timemark não sabem?
-- Por que isso não é uma função que o Timemark ou o CompanyCam adicionam em português em um trimestre?
-- Quem são os primeiros 100 clientes, quanto custa cada um e por qual canal chegam?
-- Qual mercado pequeno você domina primeiro: reformistas do Brasil? De Portugal? Por que um e não os três idiomas de uma vez?
-- O que impede um cliente de sair no mês seis? Onde ficam os dados que ele não quer perder?
-- Daqui a dez anos, o que você terá que o WhatsApp não tem?
+- Qual é o segredo? O que você sabe sobre obra de reforma que o time do Timemark não sabe?
+- Se o Timemark lançar português e preço em reais amanhã, o que você ainda tem?
+- Quantos donos de empresa você consegue nomear hoje, e quanto custa cada um dos primeiros 100 clientes sem rede própria?
+- Qual é o recorte pequeno que você domina primeiro: ar-condicionado, energia solar ou marcenaria? Um só, ou os três ao mesmo tempo?
+- Por que a obra seguinte seria aberta no seu app e não no grupo de WhatsApp de sempre?
+- O que fica guardado no fim da obra que o dono não queira perder?
 
 ## If FUND IF: the conditions
 
-Não se aplica (voto PASS). Para reabrir: escolher um único nicho e idioma (por exemplo, reformistas no Brasil), mostrar o segredo ou uma vantagem acumulativa (histórico de obras que prende o cliente, rede de prestadores) e medir o loop do link com pelo menos algumas dezenas de obras reais.
+- Escolher um único ofício (por exemplo, instalação de ar-condicionado) e provar 30 empresas pagando nele antes de abrir para os outros.
+- Mostrar que o link de obra traz cliente novo: pelo menos 1 em cada 5 empresas chega por um link visto em outra obra, medido nos primeiros 90 dias.
+- Construir algo que acumule: histórico por endereço ou por cliente, com valor para a próxima venda (garantia, manutenção, indicação), para criar custo de troca.
+- Provar que o dono troca o WhatsApp: ao menos 40% das empresas da primeira obra grátis abrem uma segunda obra.
+- Ter um canal nomeado e medido para os 100 primeiros clientes, com custo por cliente abaixo de 3 meses de assinatura.

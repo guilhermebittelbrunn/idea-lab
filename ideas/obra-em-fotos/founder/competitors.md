@@ -29,3 +29,8 @@ O que a ideia dizia que ninguém tinha (link sem conta e relatório com a marca)
 
 ## Quem copia mais rápido
 O Timemark, que já tem os recursos e o plano grátis, e o CompanyCam, que pode baixar o preço ou lançar português.
+
+
+## Atualização da rodada lapidada (2026-12-16)
+- Timemark grátis: 100 fotos para o Teamspace inteiro, 3 projetos, com marca d'água do desenvolvedor; o plano pago tira a marca e cobra US$ 5 por usuário por mês ([g2.com](https://www.g2.com/products/ocean-galaxy-pte-ltd-timemark/pricing), [timemark.com](https://www.timemark.com/marketing/no1-job-photo-tool), [capterra.com](https://www.capterra.com/p/10031628/Timemark/)). Uma obra de reforma costuma passar de 100 fotos, então o grátis não guarda uma obra inteira. O idioma em português continua sem confirmação, e as avaliações são poucas (1 a 2 por listagem), sem reclamação do plano grátis.
+- Para 1 ou 2 pessoas, o Timemark pago (US$ 5 a 10) sai mais barato que R$ 79 (US$ 14); a vantagem de preço só existe a partir de 3 usuários.

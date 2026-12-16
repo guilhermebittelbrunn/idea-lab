@@ -1,21 +1,73 @@
 {
-  "business": "Obra em Fotos: app web que organiza fotos de obra por obra e cômodo e dá ao cliente um link com a marca da empresa",
+  "business": "Obra em Fotos: app web que organiza fotos de obra por obra e cômodo e dá ao cliente um link com a marca da empresa, com a primeira obra grátis e envio do link pelo WhatsApp",
   "target": "Dono de empresa de reforma ou instalação com 2 a 20 pessoas em campo e várias obras abertas",
-  "where": "Brasil, Portugal, Espanha e México",
-  "age": [28, 58],
+  "where": "Brasil",
+  "age": [
+    28,
+    58
+  ],
   "segments": [
-    {"name": "Dono de reforma pequena (2 a 5 pessoas)", "share": 0.45, "income": [25000, 90000]},
-    {"name": "Dono de instalação (ar-condicionado, solar, marcenaria), 5 a 10 pessoas", "share": 0.35, "income": [60000, 160000]},
-    {"name": "Dono de reforma média (10 a 20 pessoas)", "share": 0.20, "income": [120000, 300000]}
+    {
+      "name": "Dono de reforma pequena (2 a 5 pessoas)",
+      "share": 0.45,
+      "income": [
+        25000,
+        90000
+      ]
+    },
+    {
+      "name": "Dono de instalação (ar-condicionado, solar, marcenaria), 5 a 10 pessoas",
+      "share": 0.35,
+      "income": [
+        60000,
+        160000
+      ]
+    },
+    {
+      "name": "Dono de reforma média (10 a 20 pessoas)",
+      "share": 0.2,
+      "income": [
+        120000,
+        300000
+      ]
+    }
   ],
   "behaviours": [
-    {"name": "Tudo no WhatsApp", "share": 0.25, "how": "Grupos de WhatsApp por obra, e só paga ferramenta que resolva um problema que já doeu."},
-    {"name": "Já usa um app de campo", "share": 0.12, "how": "Usa planilha ou app barato e compara preço antes de trocar."},
-    {"name": "Sofreu disputa com cliente", "share": 0.15, "how": "Já cedeu desconto ou refez serviço por falta de prova."},
-    {"name": "Cliente exigente", "share": 0.15, "how": "Cliente liga todo dia e quer foto; quer mostrar profissionalismo."},
-    {"name": "Cortador de custo", "share": 0.15, "how": "Prefere o plano grátis e desconfia de assinatura mensal."},
-    {"name": "Pouco digital", "share": 0.10, "how": "Equipe de campo com celular simples e pouca paciência com app."},
-    {"name": "Pesquisa avaliações", "share": 0.08, "how": "Procura o concorrente conhecido antes de testar algo novo."}
+    {
+      "name": "Tudo no WhatsApp",
+      "share": 0.25,
+      "how": "Grupos de WhatsApp por obra, e só paga ferramenta que resolva um problema que já doeu."
+    },
+    {
+      "name": "Já usa um app de campo",
+      "share": 0.12,
+      "how": "Usa planilha ou app barato e compara preço antes de trocar."
+    },
+    {
+      "name": "Sofreu disputa com cliente",
+      "share": 0.15,
+      "how": "Já cedeu desconto ou refez serviço por falta de prova."
+    },
+    {
+      "name": "Cliente exigente",
+      "share": 0.15,
+      "how": "Cliente liga todo dia e quer foto; quer mostrar profissionalismo."
+    },
+    {
+      "name": "Cortador de custo",
+      "share": 0.15,
+      "how": "Prefere o plano grátis e desconfia de assinatura mensal."
+    },
+    {
+      "name": "Pouco digital",
+      "share": 0.1,
+      "how": "Equipe de campo com celular simples e pouca paciência com app."
+    },
+    {
+      "name": "Pesquisa avaliações",
+      "share": 0.08,
+      "how": "Procura o concorrente conhecido antes de testar algo novo."
+    }
   ],
   "objections": [
     "O Timemark e o Google Fotos já fazem isso de graça",

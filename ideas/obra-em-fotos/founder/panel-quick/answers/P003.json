@@ -2,12 +2,12 @@
   "id": "P003",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Meu pessoal tira foto no WhatsApp e pronto, ninguem vai ficar escolhendo obra e comodo antes de cada foto. Assinatura mensal pra isso eu nao pago sem ter visto funcionar.",
-  "objection": "Minha equipe nao vai classificar foto por comodo. Se der trabalho a mais pra eles, o app morre em uma semana e eu fico pagando.",
-  "would_change_my_mind": "Plano gratis de verdade pra testar uma obra, e a foto entrar no comodo certo sem a equipe precisar fazer nada extra.",
-  "price_too_cheap": 6,
-  "price_cheap": 12,
-  "price_expensive": 25,
-  "price_too_expensive": 40
+  "reason_code": "trust",
+  "reason": "Não conheço a marca e as fotos dos meus clientes ficariam no servidor deles. Hoje a gente resolve no grupo de WhatsApp e não pago nada, então não vou assinar sem ver que vale. Até testo a obra grátis, mas daí a pagar mensalidade é outra conversa.",
+  "objection": "Não conheço a marca, e as fotos dos meus clientes ficam lá. Se eles sumirem ou cobrarem mais, perco o histórico das obras.",
+  "would_change_my_mind": "Poder exportar todas as fotos e relatórios quando eu quiser, e um plano grátis que continue valendo para uma ou duas obras ao mesmo tempo, sem prazo.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 79,
+  "price_too_expensive": 150
 }

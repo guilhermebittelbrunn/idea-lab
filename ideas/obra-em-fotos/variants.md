@@ -1,14 +1,42 @@
 ---
-resumo: Reprovada: nenhuma das 5 versões alternativas passa; a melhor fica em 24 de 35 (mínimo 25), igual à original, e a combinada tem o conselho contra.
+resumo: Reprovada: depois da lapidação, nenhuma das 3 variantes novas passa; a melhor, só instalação no Brasil, fica em 24 de 35 (mínimo 25), igual à ideia lapidada.
 ---
 
 # Variantes: Obra em Fotos
 
 > **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-16
 >
-> Reprovada: nenhuma das 5 versões alternativas passa; a melhor fica em 24 de 35 (mínimo 25), igual à original, e a combinada tem o conselho contra.
+> Reprovada: depois da lapidação, nenhuma das 3 variantes novas passa; a melhor, só instalação no Brasil, fica em 24 de 35 (mínimo 25), igual à ideia lapidada.
 >
-> **Próximo passo:** o ajuste da ideia (lapidação) ataca Disposição a pagar e Aquisição; o `brasil-pix` é a versão que o card oferece caso a pessoa queira seguir.
+> **Próximo passo:** o card oferece o `instalacao-brasil` em "seguir com a versão alternativa". A tabela e as notas da primeira triagem estão mais abaixo, em "Rodada anterior".
+
+## Rodada atual (sobre a versão lapidada: só Brasil, primeira obra grátis, R$ 79, `wa.me`)
+
+| id | Eixo | O que muda | Nota (mínimo 25) | Passa? |
+| --- | --- | --- | --- | --- |
+| lapidada | | a ideia como está no idea.md | 24 de 35 | não |
+| instalacao-brasil | quem paga | só empresa de instalação (ar-condicionado, solar, marcenaria), nenhuma reforma | 24 de 35 | não |
+| brasil-por-obra | como cobra | sem mensalidade: primeira obra grátis e R$ 49 por obra entregue | 23 de 35 | não |
+| instalacao-por-obra | combinada: quem paga + como cobra | instalação com R$ 49 por obra entregue | 23 de 35 | não |
+
+Ordem de notas: Demanda, Disposição a pagar, Aquisição, Tamanho, Encaixe, Receita, Operação.
+
+### instalacao-brasil
+3, 2, 3, 4, 4, 4, 4 = 24. Vem da condição do conselho (um ofício só) e do painel: 3 de 7 compradores do segmento de instalação compram, contra 1 de 9 na reforma pequena e 0 de 4 na reforma média. A amostra é pequena e simulada, por isso nenhum critério sobe só com isso. Demanda 3: a homologação é obrigatória para sistema solar ligado à rede ([canalsolar.com.br](https://canalsolar.com.br/homologacao-energia-solar), 2026-12-16), mas não achei a lista de fotos da distribuidora nem a taxa de reprovação por foto faltando. Disposição a pagar 2: o Timemark e o WhatsApp valem igual para instalador. Precisa ser verdade: a vistoria ou a garantia gera disputa medida, e o instalador paga R$ 79.
+
+### brasil-por-obra
+3, 2, 3, 4, 4, 3, 4 = 23. Dois compradores pedem cobrança só por obra ou plano grátis contínuo (P013, P006). Receita 3: R$ 49 vezes as 3 a 8 obras por ano do painel dá de R$ 147 a R$ 392 (US$ 26 a US$ 69), hipótese sem fonte do volume. Tamanho 4: medição por obra soma 1 dia (8,5 dias).
+
+### instalacao-por-obra
+3, 2, 3, 4, 4, 3, 4 = 23. Soma as duas mudanças e herda a queda de Receita da cobrança por obra.
+
+O conselho não rodou de novo para nenhuma delas: o passo só vale para a melhor que passa no corte, e nenhuma passou.
+
+## Escolha
+Nenhuma passou. A de menor mudança que o painel destaca é a `instalacao-brasil` (24), a que o card oferece em "seguir com a versão alternativa". O que a mataria: nenhum sinal, no `/market`, de que o instalador paga o que o Timemark grátis não entrega.
+
+## Rodada anterior (sobre a ideia original, antes da lapidação)
+
 
 | id | Eixo | O que muda | Nota (mínimo 25) | Passa? |
 | --- | --- | --- | --- | --- |
@@ -36,5 +64,5 @@ Ordem de notas: Demanda, Disposição a pagar, Aquisição, Tamanho, Encaixe, Re
 ## solar-por-obra
 3, 2, 3, 4, 4, 3, 4 = 23. Combina `solar-vistoria` e `por-obra`. O conselho rodou de novo só para ela: Offers 3 (não investiria), Monopoly 3 (não investiria), Product 4 (investiria com condições), em `founder/variant-solar-por-obra/board/`. Os três apontam que a vistoria sem lista oficial da distribuidora não tem promessa que se sustente e que a lista de fotos é copiável em semanas.
 
-## Escolha
+## Escolha da rodada anterior
 Nenhuma passou. A original e as duas melhores versões (`solar-vistoria` e `brasil-pix`) ficam em 24 de 35, uma abaixo do corte. A de menor mudança é a `brasil-pix`: é a que o card oferece em "seguir com a versão alternativa". O que mataria a ideia de vez: confirmar que o Timemark já está em português e com preço que cabe na reforma pequena.

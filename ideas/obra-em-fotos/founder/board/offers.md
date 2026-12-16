@@ -1,34 +1,33 @@
 # Offers lens
 
-Score: 4/10 | Vote: FUND IF
+Score: 5 | Vote: FUND IF
 
 ## What is strong
 
-- Mercado com dor e dinheiro: empresa de reforma com 2 a 20 pessoas em campo e várias obras já paga por ferramenta de campo (CompanyCam cobra US$ 63 a 79 por mês). O comprador existe e é fácil de achar em grupos de reformistas.
-- Preço abaixo do líder: US$ 24 por mês para 5 usuários contra US$ 119 a 149 do Crew com 3 usuários. Sozinho isso é preço, não oferta, mas mostra que há folga.
-- Resultado que o dono entende: foto que cai na obra e no cômodo certos, com autor e hora gravados pelo servidor, e relatório de antes e depois para mostrar ao cliente. Pouco esforço do comprador.
-- Prova embutida: o link da obra mostra a marca da empresa ao cliente final, o que faz o produto trabalhar como argumento de venda do dono.
-- Lacuna possível em português: nas fontes do brief, o CompanyCam não tem interface em português e os concorrentes brasileiros são para engenharia e obra grande, sem preço público.
+- Mercado com dinheiro e dor reais. Dono de empresa de reforma ou instalação com várias obras abertas paga por disputa de prazo e garantia. Quem cobra mil reais por obra não sofre com R$ 79 por mês.
+- Fácil de achar. Grupos de reformistas e instaladores no Facebook e no Instagram existem, e o link da obra circula entre cliente final e outros prestadores.
+- A primeira obra inteira grátis, sem teto e sem marca d'água, derruba o esforço e o risco de comprar. O comprador prova o resultado antes de pagar.
+- Tempo curto até o resultado: a primeira foto já cai na obra e no cômodo certos, e o cliente vê o link no mesmo dia.
+- O pagamento vem de quem tem o problema (a empresa), e o cliente final que recebe o link não paga. Isso evita atrito.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. Oferta que compete em preço. O Timemark já tem link sem conta para o cliente, PDF com logo e carimbo de data e GPS, a partir de US$ 5 a 7 por pessoa, e plano grátis até 100 fotos. Fieldwire é grátis até 5 usuários. WhatsApp e Google Fotos custam zero. Se a diferença é só ser mais barato que o CompanyCam e igual ao Timemark, é commodity.
-2. Resultado sem prova e sem medida. O brief admite que ninguém mediu quanto tempo o escritório perde procurando foto nem quanto a empresa cede em disputas. Sem esse número, o resultado dos sonhos (menos disputa, menos tempo) é hipótese, e a probabilidade percebida de funcionar é baixa. Não há garantia nem depoimento.
-3. Esforço do lado do comprador. A foto só cai no cômodo certo se a equipe de campo escolhe a obra e o cômodo ao fotografar. O brief não diz como isso fica fácil. Se a equipe não adota, o dono paga e não recebe o resultado.
+1. **O preço compete com o grátis.** O concorrente direto (Timemark) dá 100 fotos e 3 projetos de graça, e o WhatsApp e o Google Fotos já resolvem o "mandar foto". A oferta se diferencia por organização e carimbo do servidor, mas o dono só sente isso quando tem uma disputa. Até lá, parece só uma pasta organizada que ele já tem. É risco de commodity.
+2. **Falta o resultado dos sonhos, com prova.** "Foto organizada" é meio, não resultado. O resultado que o comprador quer é não perder dinheiro em disputa, receber a parcela final sem discussão e parecer profissional. A oferta não diz isso, não tem número e não tem garantia. Probabilidade percebida de dar certo: baixa.
+3. **Esforço alto para a equipe de campo.** O valor depende de cada funcionário tirar a foto no app e marcar o cômodo. Se a equipe não adota, o dono não vê nada no link e cancela. A primeira obra grátis ajuda a testar, mas também deixa o dono ir embora sem pagar se a adoção falhar.
 
 ## The questions I would ask the founder
 
-- Quem exatamente compra: o dono de qual tipo de empresa, em qual país primeiro? Três idiomas e quatro países pulverizam o mercado.
-- Qual a prova de que funciona: alguma empresa de reforma usou e disse o que mudou?
-- Em quanto tempo o dono vê o primeiro resultado depois de se cadastrar?
-- Qual a garantia? Devolver o dinheiro se a equipe não usar em 30 dias?
-- Por que o dono escolheria isto e não o Timemark grátis ou o WhatsApp?
-- Dobrando o preço para US$ 48, ainda seria a escolha óbvia? Se a resposta é não, a oferta é só preço.
+- Quem exatamente paga? O dono, o encarregado ou o cliente final? Quantos donos você conhece pelo nome que pagariam R$ 79 amanhã?
+- Qual é a história de dor que faz o dono abrir a carteira: disputa de garantia, cliente que alega que não foi feito, parcela retida? Você tem três casos reais?
+- Por que o dono não fica no Timemark grátis? O que ele ganha de concreto que justifique pagar?
+- Qual é a garantia? Dá para devolver o dinheiro se a primeira obra paga não gerar um link que o cliente final abra?
+- E se o preço fosse o dobro? Por que não cobrar por obra entregue em vez de por usuário?
+- A obra grátis é inteira e sem teto. Quando o dono vira pagante, e o que o empurra para o plano?
 
 ## If FUND IF: the conditions
 
-- Escolher um mercado único (por exemplo, empresa de reforma no Brasil, onde o brief não registra concorrente com preço público para esse porte) e ancorar a oferta nele antes de abrir os outros idiomas.
-- Medir antes de construir: entrevistar ao menos 10 donos e registrar quanto tempo gastam procurando foto e quanto já cederam em disputa, para dar número ao resultado prometido.
-- Definir uma oferta que não seja preço: resultado nomeado (por exemplo, prova de obra pronta para disputa com o cliente), prazo para o primeiro relatório e garantia de reembolso.
-- Mostrar que a equipe de campo adota: um teste com 3 empresas em que a foto chega ao cômodo certo sem esforço extra, com a taxa de uso registrada.
-- Responder, com a lista de recursos do Timemark na mão, o que este produto entrega que ele não entrega.
+1. Falar com pelo menos 10 donos de empresa de reforma ou instalação antes de construir, e sair com 3 que aceitem pagar R$ 79 por mês, ou pré-pagar o primeiro mês.
+2. Reescrever a oferta em torno do resultado (menos disputa, parcela final paga, imagem profissional), com um número ou caso real, e uma garantia de devolução no primeiro mês pago.
+3. Definir o gatilho de upgrade: o que na segunda obra obriga a assinar (relatório de antes e depois em PDF, marca da empresa no link, mais de um usuário), para a obra grátis não ser o produto inteiro.
+4. Medir a adoção da equipe de campo na primeira obra de teste: se menos da metade das fotos entra pelo app, o esforço mata a oferta e o projeto para.

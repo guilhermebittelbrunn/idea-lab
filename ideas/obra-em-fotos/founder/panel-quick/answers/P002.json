@@ -1,13 +1,13 @@
 {
   "id": "P002",
-  "buys": true,
-  "purchases_first_month": 1,
-  "reason_code": "need",
-  "reason": "Eu já perdi dinheiro numa discussão sobre piso e parede, e o cliente liga todo dia pedindo foto. Foto com data e autor gravados pelo servidor, mais o link com a minha logo, resolve as duas coisas. US$ 24 por mês é pouco perto de uma reclamação perdida, então eu testo.",
-  "objection": "O Timemark e o Google Fotos já fazem isso de graça. Preciso ver o que esse aqui faz que eles não fazem, principalmente o relatório em PDF por cômodo e o link do cliente, e se a equipe vai mesmo usar sem reclamar.",
-  "would_change_my_mind": "Um teste grátis de uma obra inteira em que eu veja o PDF de antes e depois e o link do cliente funcionando com a minha marca.",
-  "price_too_cheap": 5,
-  "price_cheap": 15,
-  "price_expensive": 40,
-  "price_too_expensive": 80
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso um app de campo e a equipe não vai ficar classificando foto por cômodo. Trocar de ferramenta dá trabalho, e hoje eu me viro com WhatsApp e planilha.",
+  "objection": "Minha equipe não vai classificar foto por cômodo; se a foto entrar bagunçada, o relatório não serve de prova numa discussão.",
+  "would_change_my_mind": "Testar numa obra grátis e ver que a equipe tira a foto e ela cai no cômodo certo sem esforço, e que o relatório em PDF resolve uma reclamação de piso ou parede.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 149
 }

@@ -1,10 +1,10 @@
 {
  "n": 20,
- "seed": 494531,
+ "seed": 133216,
  "customer": {
-  "business": "Obra em Fotos: app web que organiza fotos de obra por obra e cômodo e dá ao cliente um link com a marca da empresa",
+  "business": "Obra em Fotos: app web que organiza fotos de obra por obra e cômodo e dá ao cliente um link com a marca da empresa, com a primeira obra grátis e envio do link pelo WhatsApp",
   "target": "Dono de empresa de reforma ou instalação com 2 a 20 pessoas em campo e várias obras abertas",
-  "where": "Brasil, Portugal, Espanha e México",
+  "where": "Brasil",
   "age": [
    28,
    58
@@ -87,5 +87,5 @@
    "você já perdeu dinheiro numa discussão sobre o estado de um piso ou de uma parede"
   ]
  },
- "pitch": "Obra em Fotos: aplicativo no navegador do celular para empresas de reforma e instalação.\nCada foto que a equipe tira entra na obra e no cômodo certos, com data, hora e autor gravados pelo servidor.\nO cliente acompanha a obra por um link com a logo e as cores da sua empresa, sem criar conta, e você gera em PDF o relatório de antes e depois por cômodo para entregar a obra ou responder a uma reclamação.\nUS$ 24 por mês (R$ 137 no Brasil) para até 5 usuários, obras ilimitadas dentro de uma franquia de fotos. Cobrança mensal por cartão ou Pix."
+ "pitch": "Obra em Fotos: aplicativo no navegador do celular para empresas de reforma e instalação.\nCada foto que a equipe tira entra na obra e no cômodo certos, com data, hora e autor gravados pelo servidor.\nO cliente acompanha a obra por um link com a logo e as cores da sua empresa, sem criar conta; um botão abre o WhatsApp com o link e a mensagem prontos. Você gera em PDF o relatório de antes e depois por cômodo para entregar a obra ou responder a uma reclamação.\nA primeira obra inteira é grátis, sem limite de fotos. Depois, R$ 79 por mês para até 5 usuários, com obras ilimitadas dentro de uma franquia de fotos. Cobrança mensal por cartão ou Pix."
 }

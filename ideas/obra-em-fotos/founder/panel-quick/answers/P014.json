@@ -1,13 +1,13 @@
 {
   "id": "P014",
-  "buys": true,
-  "purchases_first_month": 1,
-  "reason_code": "need",
-  "reason": "Já perdi dinheiro em disputa com cliente por falta de prova, e foto com data gravada pelo servidor, organizada por cômodo, com PDF de antes e depois, resolve isso. Por R$ 137 eu testo em uma obra, já que a equipe hoje joga foto solta no WhatsApp.",
-  "objection": "Se a equipe não usar de verdade, vira mais um app abandonado. O Google Fotos e o Timemark já fazem parte disso de graça, e eu não sei se o carimbo do servidor vale como prova numa briga.",
-  "would_change_my_mind": "Teste grátis numa obra real e um exemplo de relatório em PDF que eu mostraria a um cliente bravo.",
-  "price_too_cheap": 5,
-  "price_cheap": 15,
-  "price_expensive": 40,
-  "price_too_expensive": 80
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha equipe já joga foto no grupo de WhatsApp da obra e funciona. Eu até testaria a obra grátis se um cliente reclamasse, mas pagar eu só pago depois que doer de novo, e hoje não tá doendo.",
+  "objection": "Não conheço a marca e as fotos dos meus clientes ficam lá. Se o app sumir, ou vazar, quem responde sou eu. Além disso tenho que convencer o pessoal de campo a largar o grupo.",
+  "would_change_my_mind": "Uma reclamação de cliente que eu perca por falta de prova, ou um colega do ramo que já usa e me mostra o relatório funcionando, com a garantia de que posso baixar todas as fotos se eu sair.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 250
 }

@@ -1,32 +1,31 @@
 # Product lens
 
-Score: 5 | Vote: FUND IF
+Score: 6/10 | Vote: FUND IF
 
 ## What is strong
 
-- A frase única é clara: a foto cai na obra e no cômodo certos, com data, hora e autor gravados pelo servidor. O dono de empresa de reforma entende sem parágrafo.
-- O link da obra para o cliente final, sem conta e com a marca da empresa, é o ponto de contato que o cliente de fato vê. É onde a experiência é entregue, e o rodapé do produto aparece ali.
-- O antes e depois em PDF por cômodo é um resultado concreto que o dono mostra ao cliente.
-- O público é estreito: 2 a 20 pessoas em campo, várias obras ao mesmo tempo. Isso ajuda a cortar funcionalidade.
+- A promessa cabe numa frase: a foto cai na obra e no cômodo certos, com data, hora e autor gravados pelo servidor, e o cliente acompanha por um link. Isso é produto, não lista de recursos.
+- A experiência começa pelo momento certo: o instalador tira a foto no celular, o dono manda o link pelo WhatsApp, o cliente vê a obra com a marca da empresa. O cliente final é parte do produto, e o link é o ponto de contato mais visível.
+- Os cortes são bons: sem app nativo, sem orçamento, cronograma, vídeo ou IA. Quem escreveu o escopo disse não à maior parte da lista.
+- A primeira obra inteira grátis, sem marca d'água e sem teto de fotos, deixa o dono sentir o produto de verdade antes de pagar.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **A experiência central já existe em quem está do lado.** O Timemark entrega link sem conta, PDF com logo e carimbo de data e GPS, e é grátis até 100 fotos e 3 projetos. Nada no brief mostra que o primeiro uso aqui é melhor, só que é mais barato que o CompanyCam. Sem um momento que o concorrente não tem, o produto é uma pele em cima do mesmo fluxo.
-2. **O ponto de entrega mais frágil é a foto chegar no cômodo certo.** O brief não diz como o autor classifica a foto no campo, com a mão suja e pressa. Se exigir mais de um toque ou uma escolha de cômodo a cada foto, a equipe volta ao WhatsApp, que é grátis. Se a classificação falhar, o relatório e o link mostram o erro ao cliente final.
-3. **Escopo espalhado.** Foto, cômodo, link, PDF, comentário por foto, três idiomas e três mercados de lançamento. Não há uma coisa que precise ser feita com perfeição. O comentário por foto e o multi-idioma parecem cortáveis na primeira versão.
+1. **A emenda com o WhatsApp.** A foto nasce na câmera ou na galeria do celular e o produto só abre o WhatsApp no fim. Se o instalador precisa abrir o navegador, escolher a obra, escolher o cômodo e só então fotografar, ele volta a mandar a foto no grupo. O produto perde o hábito no primeiro dia de obra suja, com mão ocupada e sinal ruim.
+2. **O cômodo certo dá trabalho em campo.** "Cada foto cai no cômodo certo" só vale se o instalador escolher o cômodo sem pensar. Se a escolha custa mais de dois toques, ele pula, as fotos ficam sem classificação e o relatório de antes e depois por cômodo sai vazio. É a parte que o dono paga para ver.
+3. **Sem rede de câmera nem uso offline, a primeira impressão quebra.** Obra tem subsolo e sinal fraco. Sendo web app, uma foto perdida no envio é um motivo concreto para o instalador largar. A prova de data e autor só convence se nenhuma foto some.
 
 ## The questions I would ask the founder
 
-- Descreva os primeiros cinco minutos de um encarregado de obra no celular: quantos toques entre abrir o app e a foto estar no cômodo certo?
-- O que o cliente final sente ao abrir o link, e por que isso é melhor do que a galeria do Timemark?
-- Se você tivesse que tirar duas das funções (PDF, comentário, link, cômodo), quais seriam, e o que sobra como "a única coisa"?
-- Quem edita ou corrige uma foto que caiu no cômodo errado, e o cliente final vê o erro antes?
-- O dono de reforma realmente quer o rodapé do produto no link que ele manda ao cliente dele?
-- Qual das três línguas e dos mercados é o primeiro? Qual você lançaria sozinho?
+- Quantos toques vão do celular na mão até a foto na obra e no cômodo certos? Você já cronometrou isso com um instalador de verdade?
+- O que acontece com a foto quando não há sinal? Ela fica na fila e sobe depois, ou se perde?
+- Qual é a única coisa que o produto faz melhor que um grupo de WhatsApp com pasta por obra? Diga em uma frase, sem "organizado".
+- Como é a página que o cliente final vê nos primeiros cinco segundos? Ela mostra a obra ou mostra uma lista de arquivos?
+- O relatório em PDF é o recurso que faz o dono pagar, ou é um extra? Se for o principal, por que o primeiro uso grátis não o inclui?
 
 ## If FUND IF: the conditions
 
-- Um protótipo testado com um encarregado real, em obra, mostrando que classificar a foto no cômodo leva um toque ou nenhum, e que o erro se corrige fácil.
-- Uma frase de diferença contra o Timemark que um dono de reforma repete sem ajuda, vinda de conversa com compradores e não de hipótese.
-- Primeira versão cortada ao que sustenta o link do cliente e o PDF por cômodo, num só idioma e mercado, com o restante fora até haver uso.
-- Confirmar se o link com a marca da empresa e o rodapé do produto é aceito pelo dono, antes de contar com ele como canal.
+- Teste de campo antes de construir o resto: um instalador registra 20 fotos em uma obra real, e pelo menos 80% chegam ao cômodo certo sem ajuda e em no máximo dois toques cada.
+- Envio em fila com retentativa, para que uma foto tirada sem sinal suba depois sem perda.
+- A página do cliente final tem de ser a melhor tela do produto: linha do tempo limpa, marca da empresa, nada que pareça painel interno.
+- Um dono de empresa de reforma, de fora da sua rede, manda o link a um cliente dele na primeira semana sem que você peça.

@@ -1,13 +1,13 @@
 {
   "id": "P017",
-  "buys": false,
-  "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Minha equipe já manda foto no grupo do WhatsApp e funciona, tem data e hora ali. Já perdi dinheiro numa discussão de piso, mas não vou trocar o jeito da equipe por um app que ninguém conhece sem ver gente do meu ramo usando.",
-  "objection": "Meu pessoal vai esquecer de usar e as fotos continuam no WhatsApp. Aí pago mensalidade por nada, e ainda tenho que ensinar a equipe toda.",
-  "would_change_my_mind": "Um teste grátis de uns 30 dias com a minha equipe e avaliações de outros donos de reforma dizendo que o relatório em PDF resolveu uma reclamação de verdade.",
-  "price_too_cheap": 5,
-  "price_cheap": 15,
-  "price_expensive": 39,
-  "price_too_expensive": 79
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já perdi dinheiro e refiz serviço por não ter prova de como estava a parede ou o piso. Foto com data e hora que a equipe não consegue mexer, e o relatório em PDF, resolvem isso. A primeira obra de graça me deixa testar sem risco.",
+  "objection": "Não quero o rodapé de outra marca no link que mando ao meu cliente. Se aparecer o nome do app em vez do meu, não uso. E tenho medo de a equipe não tirar a foto no dia a dia.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 249
 }

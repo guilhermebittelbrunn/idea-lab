@@ -1,21 +1,7 @@
-# Brief para o conselho: Obra em Fotos
+# Obra em Fotos
 
-Todo o material é do dossiê. Fatos abaixo vêm de pesquisa pública feita em 2026-12-16.
-
-- O que é: app web (celular) em que a foto de obra cai na obra e no cômodo certos, com data, hora e autor gravados pelo servidor; o cliente final acompanha a obra por um link com a marca da empresa, sem criar conta; relatório de antes e depois em PDF por cômodo; comentário por foto.
-- Para quem: dono de empresa de reforma ou de instalação com 2 a 20 pessoas em campo e várias obras ao mesmo tempo. O cliente final não paga.
-- Preço: US$ 24 por mês (R$ 137) para até 5 usuários. US$ 288 no primeiro ano.
-- Mercados: espanhol (Espanha, México), português (Brasil, Portugal) e inglês (expansão).
-- Canal: o link da obra enviado ao cliente final, que vê a marca da empresa e o rodapé do produto; outros prestadores da mesma obra também veem. Grupos de reformistas no Facebook e Instagram. Busca de cauda longa.
-- Vantagem de quem faz: nenhuma rede ou nicho próprio.
-
-Concorrentes (pesquisa em 2026-12-16):
-- CompanyCam: US$ 63 a 79 por mês, 1 usuário; Crew US$ 119 a 149 com 3 usuários; usuário extra US$ 29; cerca de 103 avaliações na Capterra, nota 4,7; já atende em espanhol; sem plano grátis; sem interface em português nas fontes.
-- Timemark: grátis até 100 fotos e 3 projetos; Business US$ 5 a 7 por pessoa por mês; já tem link compartilhável sem conta para o cliente (galeria, planilha e mapa), PDF com logo da empresa de até 1000 fotos e carimbo de data e GPS; mais de 20 idiomas (a confirmar português).
-- Fieldwire (Hilti): grátis até 5 usuários e 3 projetos, com fotos; Pro US$ 39 a 54 por usuário.
-- SiteCam: US$ 29 por usuário por mês.
-- iNeo (Espanha): 8,49 € por mês, diário de obra com PDF.
-- Brasil: OrçaFascio Diário de Obras, Produttivo, Softplan Diário de Obras, SeeSnap (cerca de US$ 15 por mês, não confirmado), Em Obras App (grátis na App Store) e Diário de Obra Online. Sem preço público, em geral para engenharia e obra grande.
-- Grátis: WhatsApp, Google Fotos, modelo de relatório da SafetyCulture.
-
-Incertezas assumidas: ninguém mediu quanto tempo o escritório gasta procurando fotos, nem o quanto uma empresa de reforma cede em disputas; a taxa do loop do link é hipótese.
+- What it is: aplicativo web para celular em que cada foto de obra cai na obra e no cômodo certos, com data, hora e autor gravados pelo servidor, e o cliente final acompanha por um link com a marca da empresa. Um botão abre o WhatsApp com o link da obra e a mensagem prontos.
+- Who it is for: dono de empresa de reforma ou de instalação (ar-condicionado, energia solar, marcenaria) no Brasil, com 2 a 20 pessoas em campo e várias obras abertas ao mesmo tempo. O cliente final recebe o link e não paga.
+- What it sells, at what price: a primeira obra inteira é grátis (sem teto de fotos e sem marca d'água). Depois, assinatura de R$ 79 por mês (US$ 14) para até 5 usuários, com obras ilimitadas dentro de uma franquia de armazenamento, no cartão ou no Pix. Inclui linha do tempo por link, relatório de antes e depois em PDF por cômodo e comentário por foto.
+- Where and how: online, em português do Brasil. O link da obra enviado ao cliente final pelo WhatsApp é o canal principal (outros prestadores da mesma obra veem a marca); grupos de reformistas e instaladores no Facebook e no Instagram; busca de cauda longa ("relatório fotográfico de obra modelo") com um gerador grátis de relatório. Concorrentes: Timemark (grátis até 100 fotos e 3 projetos; US$ 5 por usuário), CompanyCam (US$ 63 a 79, sem português nas fontes), WhatsApp e Google Fotos grátis.
+- Budget and constraints: MVP em cerca de 7,5 dias de construção sobre o core (Next.js, Firebase, Stripe); sem app nativo, sem foto entrando pela API do WhatsApp, orçamento, cronograma, vídeo ou IA. Sem rede própria de empresas de reforma.

@@ -1,13 +1,13 @@
 {
   "id": "P009",
-  "buys": false,
-  "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já mando foto no WhatsApp todo dia e o cliente já está no grupo. Pagar R$ 137 por mês para trocar isso, sem ter tido um problema que doeu, não fecha.",
-  "objection": "O cliente não vai abrir link nenhum, ele já está no grupo do WhatsApp. Minha equipe também não vai lembrar de tirar foto dentro de outro aplicativo.",
-  "would_change_my_mind": "Uma reclamação de cliente que eu perdesse por falta de prova, ou ver que a foto do WhatsApp entra sozinha na obra e no cômodo certos, sem a equipe mudar o jeito de trabalhar.",
-  "price_too_cheap": 8,
-  "price_cheap": 15,
-  "price_expensive": 30,
-  "price_too_expensive": 50
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Cliente me liga todo dia pedindo foto e eu já mando pelo WhatsApp na mão. Um link com a minha logo, sem o cliente criar conta, me deixa mais profissional, e R$ 79 é pouco perto do que uma obra rende. Como a primeira obra é grátis, testo sem risco.",
+  "objection": "Minha equipe vai ter que tirar foto pelo app em vez do WhatsApp. Se o pessoal de campo esquecer ou achar chato, vira app que só uso em disputa e eu pago à toa.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 249
 }

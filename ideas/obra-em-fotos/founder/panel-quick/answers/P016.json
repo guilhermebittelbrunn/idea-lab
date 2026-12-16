@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Minha equipe usa celular simples e já manda foto no WhatsApp, e eu não tenho paciência pra ensinar app novo. Não conheço a marca e não sei se uso isso o suficiente pra valer 137 reais por mês.",
-  "objection": "Não conheço a marca, e as fotos dos meus clientes ficam lá. Se o app sumir ou eu parar de pagar, perco o registro das obras.",
-  "would_change_my_mind": "Um teste grátis de um mês numa obra minha, com a equipe usando no celular que já tem, e poder baixar todas as fotos quando quiser.",
-  "price_too_cheap": 40,
-  "price_cheap": 70,
-  "price_expensive": 110,
-  "price_too_expensive": 160
+  "reason": "Eu uso grupo de WhatsApp e a galeria do celular, e minha equipe não vai mudar o hábito só por causa de um app. Posso até testar a primeira obra de graça, mas pagar mensalidade por algo que só uso quando há disputa eu penso duas vezes.",
+  "objection": "Minha equipe vai esquecer de tirar a foto no app e, na hora da disputa, a prova não vai estar lá. Aí eu paguei por nada.",
+  "would_change_my_mind": "Ver um concorrente conhecido ou outra empresa do meu ramo usando, e uma obra de teste que mostre que a equipe realmente usa sem dar trabalho.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 199
 }

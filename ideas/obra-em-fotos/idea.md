@@ -19,6 +19,8 @@ resumo: Rascunho sem nota; a nota sai na Triagem. O CompanyCam (US$ 63 a 79 por 
 > **Próximo passo:** a Triagem confere os concorrentes por país e idioma (principalmente em português, onde o
 > CompanyCam não atende) e testa se o dono de uma empresa de reforma paga pelo link do cliente.
 
+> **Versão lapidada em 2026-12-16** (`obra-gratis-wame`, ver `refine.md`): só Brasil, primeira obra inteira grátis, R$ 79 por mês e botão de envio pelo WhatsApp.
+
 > Para o dono de uma empresa de reforma ou de instalação com equipe em campo: cada foto tirada no celular cai
 > na obra e no cômodo certos, com data e autor, e o cliente acompanha a obra por um link com a marca da empresa.
 
@@ -50,26 +52,16 @@ grande, que já usa diário de obra com engenheiro responsável.
 
 ## Mercados-alvo
 
-Os três idiomas do core, na ordem que o pedido sugere: espanhol, português e inglês.
+Só o Brasil, em português do Brasil. O espanhol e o inglês saem do MVP: em espanhol o CompanyCam já atende e a
+única diferença seria preço, e em inglês o mercado está cheio.
 
-- **Espanhol (Espanha, México, depois Colômbia, Argentina e Chile).** O pedido supunha que não havia
-  CompanyCam em espanhol. Não é o caso: o app, a central de ajuda, o suporte e a página compartilhada com o
-  cliente têm espanhol
-  ([help.companycam.com](https://help.companycam.com/en/articles/10983877-using-companycam-in-spanish-faq),
-  consulta em 2026-12-11). Na App Store da Espanha a assinatura individual aparece a 59,99 €
-  ([apps.apple.com/es](https://apps.apple.com/es/app/companycam/id960043499)). O que sobra de espaço é preço:
-  o plano de entrada custa mais do que muitas empresas pequenas de reforma pagam por qualquer software. Na
-  Espanha há apps locais de diário de obra, como o iNeo, a 8,49 € por mês
-  ([apps.apple.com/es](https://apps.apple.com/es/app/ineo-informes-diarios-de-obra/id1072145917)). Pagamento
-  por cartão; Bizum (Espanha) e OXXO ou SPEI (México) ficam para o `/monetize` conferir na Stripe.
-- **Português (Brasil e Portugal).** O CompanyCam não aparece com interface em português nas fontes
-  consultadas. No Brasil há diários de obra pensados para engenharia (OrçaFascio, Produttivo, Diário de Obra
-  Online), sem preço público, e um comparativo cita um módulo de diário de obras a R$ 60 por mês
+- **Brasil.** O CompanyCam não aparece com interface em português nas fontes consultadas. Os diários de obra
+  daqui são pensados para engenharia (OrçaFascio, Produttivo, Diário de Obra Online), sem preço público, e um
+  comparativo cita um módulo de diário de obras a R$ 60 por mês
   ([hackceleration.com](https://hackceleration.com/pt/labs/melhor/erp-para-pequenas-construtoras)). Pix e
-  boleto pela Stripe já estão no core. Pela concorrência, o português pode ser um lançamento melhor que o
-  espanhol; o `/market` decide.
-- **Inglês (EUA, Reino Unido, Canadá, Austrália).** O CompanyCam domina, com Fieldwire, SiteCam e Timemark
-  logo atrás. Fica como expansão, com o motivo: mercado cheio e sem diferencial de idioma.
+  boleto pela Stripe já estão no core. O idioma do Timemark está sem confirmação; a triagem confere.
+- **Expansão, só com o Brasil pagando:** espanhol (Espanha e México, contra CompanyCam a 59,99 € e iNeo a
+  8,49 €) e inglês.
 
 ## Solução
 
@@ -78,11 +70,19 @@ O menor produto que resolve:
 - obras divididas em cômodos ou etapas; a foto tirada pelo navegador do celular entra direto na obra certa, com
   data, hora e autor gravados pelo servidor;
 - linha do tempo da obra por link, sem conta para o cliente, com logo e cores da empresa;
+- botão que abre o WhatsApp com o link da obra e a mensagem prontos (`wa.me`, sem a API), para o dono mandar a
+  atualização ao cliente com um toque;
 - relatório de antes e depois em PDF, por cômodo, para entregar a obra ou responder a uma reclamação;
 - comentário por foto entre equipe e escritório.
 
-Fica de fora: app nativo (o MVP é web no celular), orçamento, cronograma, vídeo, marcação na planta e leitura
-de foto por IA. O upload usa o Cloud Storage do core; o PDF pede uma biblioteca nova, de 1 a 2 dias segundo a
+A primeira obra é grátis por inteiro, sem teto de fotos e sem marca d'água, para a equipe testar com uma obra
+real. O plano grátis do Timemark tem 100 fotos para a conta toda e 3 projetos
+([g2.com](https://www.g2.com/products/ocean-galaxy-pte-ltd-timemark/pricing), 2026-12-16), menos do que uma obra
+de reforma costuma tirar.
+
+Fica de fora: app nativo (o MVP é web no celular), foto que entra pelo WhatsApp (a API da Meta está fora do core
+e o contorno não cobre o iPhone), orçamento, cronograma, vídeo, marcação na planta e leitura de foto por IA. O
+upload usa o Cloud Storage do core; o PDF pede uma biblioteca nova, de 1 a 2 dias segundo a
 [`core-stack.md`](../../.claude/core-stack.md).
 
 ## Por que agora
@@ -110,7 +110,7 @@ Contra os pagos e os planos grátis, a diferença ainda é hipótese, e a triage
 - o Fieldwire grátis (até 5 usuários e 3 projetos, com fotos) é feito para obra com planta e tarefa; a diferença
   seria a simplicidade para reforma e a página do cliente.
 
-O que o produto faz e nenhum dos três foi confirmado fazer em português: linha do tempo por cômodo, com a marca
+O que o produto faz e nenhum dos três foi confirmado fazer em português, com a primeira obra inteira grátis: linha do tempo por cômodo, com a marca
 da empresa, aberta pelo cliente sem conta.
 
 ## Primeiros clientes
@@ -118,9 +118,9 @@ da empresa, aberta pelo cliente sem conta.
 - **Loop do produto:** cada obra manda um link ao cliente final, que vê a marca da empresa e o rodapé do
   produto. O cliente de reforma contrata outros prestadores (eletricista, marceneiro, vidraceiro) na mesma obra,
   e cada um vê o link. É o canal principal, ainda sem taxa medida.
-- **Grupos de reformistas e instaladores** no Facebook e no Instagram, nos dois idiomas, e associações de
+- **Grupos de reformistas e instaladores** no Facebook e no Instagram, e associações de
   instaladores de energia solar.
-- **Busca de cauda longa:** "relatório fotográfico de obra modelo", "informe fotográfico de obra plantilla",
+- **Busca de cauda longa:** "relatório fotográfico de obra modelo",
   com um gerador grátis de relatório como porta de entrada. Há conteúdo de OrçaFascio, Produttivo e SafetyCulture
   nesses termos, o que mostra procura e também quem ocupa a primeira página.
 
@@ -151,14 +151,14 @@ substituto grátis.
 
 ## Monetização hipotética
 
-Assinatura mensal paga pelo dono da empresa: US$ 24 por mês para até 5 usuários (R$ 137), com obras e fotos
-ilimitadas dentro de uma franquia de armazenamento. Primeiro ano: US$ 288 (R$ 1.644). Câmbio: US$ 1 = R$ 5,71 em
-2026-12-09 ([brapi.dev](https://brapi.dev/news/dolar-recua-0-28-a-r-5-709-antes-de-decisoes-do-e438a3af)).
+Primeira obra grátis; depois, assinatura mensal de R$ 79 (US$ 14) para até 5 usuários, com obras e fotos
+ilimitadas dentro de uma franquia de armazenamento, no cartão ou no Pix. Em 12 meses sem queda: US$ 166
+(R$ 948). Câmbio: US$ 1 = R$ 5,71 em 2026-12-09
+([brapi.dev](https://brapi.dev/news/dolar-recua-0-28-a-r-5-709-antes-de-decisoes-do-e438a3af)).
 
-O cliente paga todo mês porque usa toda semana: cada obra nova gera fotos, link e relatório. Duas ressalvas para o
-`/monetize`: com 5 pessoas, o Timemark Business custa de US$ 25 a 35 por mês, então US$ 24 não é mais barato que
-ele, só que o CompanyCam; e o armazenamento de centenas de fotos por obra é custo que cresce com o uso e entra na
-conta do plano.
+Ressalvas para o `/monetize`: para 1 ou 2 pessoas o Timemark pago (US$ 5 por usuário) sai mais barato que
+US$ 14; a vantagem de preço só existe a partir de 3 usuários. O armazenamento de centenas de fotos por obra é
+custo que cresce com o uso e entra na conta do plano.
 
 ## Avisos das lições
 
