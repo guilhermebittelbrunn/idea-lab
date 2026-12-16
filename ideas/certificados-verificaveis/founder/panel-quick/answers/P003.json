@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoje eu faço no Canva, de graça, e já sei como funciona. Pagar R$ 108 por mês para trocar uma coisa que não me custa nada, e ainda subir a lista de alunos numa ferramenta que não conheço, não compensa.",
+  "objection": "Tenho medo de subir nome e e-mail dos alunos numa ferramenta nova. E o Canva já resolve e é de graça. Não sei se o QR code e a página pública valem R$ 108 por mês para quem não é fiscalizado toda semana.",
+  "would_change_my_mind": "Um teste grátis com a minha turma real, explicação clara de onde ficam os dados dos alunos (LGPD), e a prova de que o modelo NR-01 sai certo de primeira, sem eu ter que corrigir nome depois.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 22,
+  "price_too_expensive": 35
+}

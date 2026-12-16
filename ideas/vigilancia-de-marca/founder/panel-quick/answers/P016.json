@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já pago uma ferramenta de vigilância e funciona. Não vou colocar a carteira dos meus clientes num software que não conheço só por R$ 59, e trocar dá trabalho.",
+  "objection": "Dados dos meus clientes num software que não conheço. Se errar um prazo de 60 dias, o problema é meu com o cliente, não de vocês.",
+  "would_change_my_mind": "Mostrar na prática, com o teste de 10 marcas rodando em paralelo à minha ferramenta atual, que pega pedidos que ela deixa passar, e ser bem mais barato que o que pago hoje.",
+  "price_too_cheap": 19,
+  "price_cheap": 45,
+  "price_expensive": 110,
+  "price_too_expensive": 200
+}
