@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu só assino software depois que um colega de confiança me indica, e ninguém do meu grupo falou disso. Além do mais, ainda consigo olhar a RPI à mão ou no Busca Web de graça, mesmo dando trabalho.",
+  "objection": "Não conheço o serviço e ninguém que eu conheço usa. Se ele deixar passar uma marca parecida de cliente meu, o problema cai em cima de mim, e eu pagando por isso.",
+  "would_change_my_mind": "Um colega de confiança do meu grupo me dizer que usa e que pegou um caso real que ele não teria visto.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 80,
+  "price_too_expensive": 130
+}
