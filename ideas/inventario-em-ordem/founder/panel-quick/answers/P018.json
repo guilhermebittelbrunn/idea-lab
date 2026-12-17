@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu entrego tudo ao advogado e ele que cobre meus irmãos pelos documentos. Não vou pagar por um app e ainda mandar CPF e papel da família inteira para um site que não conheço.",
+  "objection": "Não confio em subir documentos de toda a família com CPF num site que não conheço, e o advogado já faz essa parte.",
+  "would_change_my_mind": "Meu advogado me dizer que usa e recomenda o app, ou ele mesmo oferecer isso no escritório dele.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 600
+}

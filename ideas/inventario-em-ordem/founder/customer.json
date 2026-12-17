@@ -1,0 +1,33 @@
+{
+  "business": "Inventário em Ordem (nome de trabalho): app web que organiza o inventário de um parente falecido para a família",
+  "target": "Brasileiros de 30 a 65 anos que ficaram responsáveis por organizar o inventário de um pai, mãe, cônjuge ou parente, com herdeiros em cidades diferentes",
+  "where": "Brasil, online",
+  "age": [30, 65],
+  "segments": [
+    {"name": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis", "share": 0.50, "income": [48000, 180000]},
+    {"name": "Cônjuge sobrevivente ou inventariante idoso, ajudado pelos filhos", "share": 0.25, "income": [36000, 120000]},
+    {"name": "Herdeiro com patrimônio maior (vários imóveis, empresa, investimentos)", "share": 0.25, "income": [120000, 480000]}
+  ],
+  "behaviours": [
+    {"name": "Entrega tudo ao advogado", "share": 0.25, "how": "Contrata o advogado e deixa a lista de documentos e a cobrança dos irmãos por conta dele."},
+    {"name": "Organiza no WhatsApp e no Drive", "share": 0.20, "how": "Cria um grupo da família e uma pasta compartilhada e cobra os irmãos por mensagem."},
+    {"name": "Pesquisa tudo no Google e em vídeos", "share": 0.15, "how": "Lê blogs jurídicos e assiste vídeos para entender prazo, imposto e documentos antes de ligar para alguém."},
+    {"name": "Adia por luto e conflito", "share": 0.15, "how": "Demora a abrir o inventário, só age quando alguém fala em multa ou venda do imóvel."},
+    {"name": "Desconfia de site novo com documentos", "share": 0.15, "how": "Não manda CPF e certidões para empresa que não conhece."},
+    {"name": "Pede indicação de conhecido", "share": 0.10, "how": "Só usa serviço que o advogado, o cartório ou um amigo recomendou."}
+  ],
+  "objections": [
+    "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes",
+    "Uma pasta no Drive e o grupo da família resolvem de graça",
+    "Não confio em subir documentos de toda a família com CPF num site que não conheço",
+    "Meus irmãos não vão abrir link nem cadastrar nada",
+    "Tenho medo de o prazo ou a multa do app estar errado e eu confiar nele",
+    "R$ 297 é caro para uma lista de documentos que o cartório me entrega"
+  ],
+  "habits": [
+    "você já teve que juntar certidões e documentos para resolver algo de família (inventário, venda de imóvel, financiamento)",
+    "você usa WhatsApp para falar com parentes e com o advogado",
+    "você pesquisou no Google o que fazer quando alguém morre e deixa bens",
+    "você sabe que existe um prazo e multa de imposto sobre herança, mas não sabe os números do seu estado"
+  ]
+}
