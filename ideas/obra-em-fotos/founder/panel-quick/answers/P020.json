@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A primeira obra é grátis, então eu testaria, mas pagar R$ 79 todo mês por algo que só uso quando tem briga com cliente eu não me vejo fazendo. Minha equipe já manda foto no WhatsApp e ninguém vai mudar o costume só por isso.",
+  "objection": "Vou pagar mensalidade por um app que a equipe não vai lembrar de usar, e na hora da disputa a foto não está lá.",
+  "would_change_my_mind": "Ver que a equipe tira foto sem trabalho extra e que o relatório em PDF já resolveu uma discussão de verdade na minha primeira obra grátis.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 100,
+  "price_too_expensive": 200
+}

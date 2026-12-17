@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu só uso o que o advogado ou o cartório indicam, e esse app eu não conheço. Subir documento e CPF de toda a família num site desconhecido me deixa com o pé atrás.",
+  "objection": "Não confio em subir documentos de toda a família com CPF num site que não conheço. Se vaza, o problema é meu com meus irmãos.",
+  "would_change_my_mind": "Meu advogado me indicar o app e dizer que já recebe as pastas nesse formato.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 700
+}

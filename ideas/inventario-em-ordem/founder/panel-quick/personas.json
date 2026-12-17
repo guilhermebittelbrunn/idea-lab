@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Fatima",
+  "age": 57,
+  "segment": "Cônjuge sobrevivente ou inventariante idoso, ajudado pelos filhos",
+  "income": 43000,
+  "behaviour": "Desconfia de site novo com documentos",
+  "behaviour_how": "Não manda CPF e certidões para empresa que não conhece.",
+  "objection": "Uma pasta no Drive e o grupo da família resolvem de graça",
+  "habit": "você usa WhatsApp para falar com parentes e com o advogado"
+ },
+ {
+  "id": "P002",
+  "name": "Farah",
+  "age": 52,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 105000,
+  "behaviour": "Entrega tudo ao advogado",
+  "behaviour_how": "Contrata o advogado e deixa a lista de documentos e a cobrança dos irmãos por conta dele.",
+  "objection": "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes",
+  "habit": "você pesquisou no Google o que fazer quando alguém morre e deixa bens"
+ },
+ {
+  "id": "P003",
+  "name": "Ana",
+  "age": 51,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 139000,
+  "behaviour": "Organiza no WhatsApp e no Drive",
+  "behaviour_how": "Cria um grupo da família e uma pasta compartilhada e cobra os irmãos por mensagem.",
+  "objection": "Tenho medo de o prazo ou a multa do app estar errado e eu confiar nele",
+  "habit": "você já teve que juntar certidões e documentos para resolver algo de família (inventário, venda de imóvel, financiamento)"
+ },
+ {
+  "id": "P004",
+  "name": "Esme",
+  "age": 63,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 77000,
+  "behaviour": "Organiza no WhatsApp e no Drive",
+  "behaviour_how": "Cria um grupo da família e uma pasta compartilhada e cobra os irmãos por mensagem.",
+  "objection": "R$ 297 é caro para uma lista de documentos que o cartório me entrega",
+  "habit": "você usa WhatsApp para falar com parentes e com o advogado"
+ },
+ {
+  "id": "P005",
+  "name": "Iris",
+  "age": 41,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 56000,
+  "behaviour": "Pesquisa tudo no Google e em vídeos",
+  "behaviour_how": "Lê blogs jurídicos e assiste vídeos para entender prazo, imposto e documentos antes de ligar para alguém.",
+  "objection": "Meus irmãos não vão abrir link nem cadastrar nada",
+  "habit": "você usa WhatsApp para falar com parentes e com o advogado"
+ },
+ {
+  "id": "P006",
+  "name": "Idris",
+  "age": 34,
+  "segment": "Herdeiro com patrimônio maior (vários imóveis, empresa, investimentos)",
+  "income": 337000,
+  "behaviour": "Entrega tudo ao advogado",
+  "behaviour_how": "Contrata o advogado e deixa a lista de documentos e a cobrança dos irmãos por conta dele.",
+  "objection": "R$ 297 é caro para uma lista de documentos que o cartório me entrega",
+  "habit": "você pesquisou no Google o que fazer quando alguém morre e deixa bens"
+ },
+ {
+  "id": "P007",
+  "name": "Yusuf",
+  "age": 41,
+  "segment": "Cônjuge sobrevivente ou inventariante idoso, ajudado pelos filhos",
+  "income": 83000,
+  "behaviour": "Desconfia de site novo com documentos",
+  "behaviour_how": "Não manda CPF e certidões para empresa que não conhece.",
+  "objection": "Uma pasta no Drive e o grupo da família resolvem de graça",
+  "habit": "você usa WhatsApp para falar com parentes e com o advogado"
+ },
+ {
+  "id": "P008",
+  "name": "Freya",
+  "age": 53,
+  "segment": "Cônjuge sobrevivente ou inventariante idoso, ajudado pelos filhos",
+  "income": 69000,
+  "behaviour": "Organiza no WhatsApp e no Drive",
+  "behaviour_how": "Cria um grupo da família e uma pasta compartilhada e cobra os irmãos por mensagem.",
+  "objection": "Uma pasta no Drive e o grupo da família resolvem de graça",
+  "habit": "você pesquisou no Google o que fazer quando alguém morre e deixa bens"
+ },
+ {
+  "id": "P009",
+  "name": "Wes",
+  "age": 61,
+  "segment": "Cônjuge sobrevivente ou inventariante idoso, ajudado pelos filhos",
+  "income": 76000,
+  "behaviour": "Pede indicação de conhecido",
+  "behaviour_how": "Só usa serviço que o advogado, o cartório ou um amigo recomendou.",
+  "objection": "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes",
+  "habit": "você usa WhatsApp para falar com parentes e com o advogado"
+ },
+ {
+  "id": "P010",
+  "name": "Liam",
+  "age": 60,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 142000,
+  "behaviour": "Pesquisa tudo no Google e em vídeos",
+  "behaviour_how": "Lê blogs jurídicos e assiste vídeos para entender prazo, imposto e documentos antes de ligar para alguém.",
+  "objection": "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes",
+  "habit": "você pesquisou no Google o que fazer quando alguém morre e deixa bens"
+ },
+ {
+  "id": "P011",
+  "name": "Malik",
+  "age": 50,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 94000,
+  "behaviour": "Entrega tudo ao advogado",
+  "behaviour_how": "Contrata o advogado e deixa a lista de documentos e a cobrança dos irmãos por conta dele.",
+  "objection": "Não confio em subir documentos de toda a família com CPF num site que não conheço",
+  "habit": "você pesquisou no Google o que fazer quando alguém morre e deixa bens"
+ },
+ {
+  "id": "P012",
+  "name": "Elena",
+  "age": 43,
+  "segment": "Herdeiro com patrimônio maior (vários imóveis, empresa, investimentos)",
+  "income": 161000,
+  "behaviour": "Entrega tudo ao advogado",
+  "behaviour_how": "Contrata o advogado e deixa a lista de documentos e a cobrança dos irmãos por conta dele.",
+  "objection": "R$ 297 é caro para uma lista de documentos que o cartório me entrega",
+  "habit": "você pesquisou no Google o que fazer quando alguém morre e deixa bens"
+ },
+ {
+  "id": "P013",
+  "name": "Arjun",
+  "age": 35,
+  "segment": "Herdeiro com patrimônio maior (vários imóveis, empresa, investimentos)",
+  "income": 163000,
+  "behaviour": "Desconfia de site novo com documentos",
+  "behaviour_how": "Não manda CPF e certidões para empresa que não conhece.",
+  "objection": "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes",
+  "habit": "você já teve que juntar certidões e documentos para resolver algo de família (inventário, venda de imóvel, financiamento)"
+ },
+ {
+  "id": "P014",
+  "name": "Diego",
+  "age": 42,
+  "segment": "Herdeiro com patrimônio maior (vários imóveis, empresa, investimentos)",
+  "income": 129000,
+  "behaviour": "Adia por luto e conflito",
+  "behaviour_how": "Demora a abrir o inventário, só age quando alguém fala em multa ou venda do imóvel.",
+  "objection": "Tenho medo de o prazo ou a multa do app estar errado e eu confiar nele",
+  "habit": "você já teve que juntar certidões e documentos para resolver algo de família (inventário, venda de imóvel, financiamento)"
+ },
+ {
+  "id": "P015",
+  "name": "Adrian",
+  "age": 63,
+  "segment": "Cônjuge sobrevivente ou inventariante idoso, ajudado pelos filhos",
+  "income": 85000,
+  "behaviour": "Pesquisa tudo no Google e em vídeos",
+  "behaviour_how": "Lê blogs jurídicos e assiste vídeos para entender prazo, imposto e documentos antes de ligar para alguém.",
+  "objection": "R$ 297 é caro para uma lista de documentos que o cartório me entrega",
+  "habit": "você pesquisou no Google o que fazer quando alguém morre e deixa bens"
+ },
+ {
+  "id": "P016",
+  "name": "Andre",
+  "age": 40,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 173000,
+  "behaviour": "Adia por luto e conflito",
+  "behaviour_how": "Demora a abrir o inventário, só age quando alguém fala em multa ou venda do imóvel.",
+  "objection": "Tenho medo de o prazo ou a multa do app estar errado e eu confiar nele",
+  "habit": "você já teve que juntar certidões e documentos para resolver algo de família (inventário, venda de imóvel, financiamento)"
+ },
+ {
+  "id": "P017",
+  "name": "Raj",
+  "age": 53,
+  "segment": "Herdeiro com patrimônio maior (vários imóveis, empresa, investimentos)",
+  "income": 267000,
+  "behaviour": "Adia por luto e conflito",
+  "behaviour_how": "Demora a abrir o inventário, só age quando alguém fala em multa ou venda do imóvel.",
+  "objection": "Uma pasta no Drive e o grupo da família resolvem de graça",
+  "habit": "você usa WhatsApp para falar com parentes e com o advogado"
+ },
+ {
+  "id": "P018",
+  "name": "Callum",
+  "age": 51,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 171000,
+  "behaviour": "Entrega tudo ao advogado",
+  "behaviour_how": "Contrata o advogado e deixa a lista de documentos e a cobrança dos irmãos por conta dele.",
+  "objection": "Não confio em subir documentos de toda a família com CPF num site que não conheço",
+  "habit": "você usa WhatsApp para falar com parentes e com o advogado"
+ },
+ {
+  "id": "P019",
+  "name": "Ruby",
+  "age": 55,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 108000,
+  "behaviour": "Organiza no WhatsApp e no Drive",
+  "behaviour_how": "Cria um grupo da família e uma pasta compartilhada e cobra os irmãos por mensagem.",
+  "objection": "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes",
+  "habit": "você pesquisou no Google o que fazer quando alguém morre e deixa bens"
+ },
+ {
+  "id": "P020",
+  "name": "Grace",
+  "age": 58,
+  "segment": "Filho adulto, herdeiros espalhados, patrimônio de um ou dois imóveis",
+  "income": 89000,
+  "behaviour": "Pede indicação de conhecido",
+  "behaviour_how": "Só usa serviço que o advogado, o cartório ou um amigo recomendou.",
+  "objection": "Não confio em subir documentos de toda a família com CPF num site que não conheço",
+  "habit": "você usa WhatsApp para falar com parentes e com o advogado"
+ }
+]

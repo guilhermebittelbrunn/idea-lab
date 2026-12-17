@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu contrato o advogado e deixo a lista de documentos e a cobrança dos irmãos com ele, que já cobra honorários por isso. Não vou pagar duas vezes por uma coisa que ele faz.",
+  "objection": "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes. E ainda teria que explicar o app para meus irmãos.",
+  "would_change_my_mind": "O meu advogado me indicar o app e dizer que ele abate do honorário ou que trabalha melhor com a pasta organizada assim.",
+  "price_too_cheap": 49,
+  "price_cheap": 129,
+  "price_expensive": 297,
+  "price_too_expensive": 497
+}
