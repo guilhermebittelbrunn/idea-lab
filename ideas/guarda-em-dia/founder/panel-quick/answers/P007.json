@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya resuelvo todo por WhatsApp y guardo capturas, y es gratis. Pagar 65 dólares por algo que ni siquiera promete que el juez lo acepte no me convence, y además mi ex tendría que instalarlo y usarlo.",
+  "objection": "No sé si el juez acepta ese informe, y si el otro padre no entra a la app, no sirve de nada.",
+  "would_change_my_mind": "Que mi abogado o mediador me dijera que sí lo aceptan en mi país, y que el otro padre pudiera usarlo gratis.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 65
+}
