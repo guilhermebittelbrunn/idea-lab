@@ -1,0 +1,35 @@
+{
+  "business": "Prova de Cidadania (nome de trabalho): treino web da prova de naturalização dos EUA explicado em espanhol ou português",
+  "target": "Residente permanente nos EUA, falante de espanhol ou português, que já pediu ou vai pedir a naturalização (N-400) e tem inglês como segunda língua",
+  "where": "Estados Unidos (Florida, Massachusetts, Nova York, Califórnia, Texas, Nova Jersey)",
+  "age": [28, 68],
+  "segments": [
+    {"name": "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)", "share": 0.45, "income": [28000, 60000]},
+    {"name": "Falante de espanhol, renda média (técnico, pequeno negócio)", "share": 0.20, "income": [60000, 110000]},
+    {"name": "Falante de português (brasileiro), renda média", "share": 0.25, "income": [35000, 90000]},
+    {"name": "Cônjuge ou familiar que pede junto", "share": 0.10, "income": [30000, 80000]}
+  ],
+  "behaviours": [
+    {"name": "Decora no YouTube e no PDF grátis", "share": 0.25, "how": "Usa só material grátis e só paga se achar um buraco claro."},
+    {"name": "Ansioso, quer garantia", "share": 0.20, "how": "Pagou US$ 710 de taxa e tem medo de reprovar; compraria qualquer coisa que reduza o risco."},
+    {"name": "Segue indicação da comunidade", "share": 0.20, "how": "Confia em igreja, ONG, grupo de Facebook ou WhatsApp e compra o que eles indicam."},
+    {"name": "Caçador de preço", "share": 0.15, "how": "Compara apps na loja, escolhe o mais barato ou o vitalício."},
+    {"name": "Desconfia de marca nova", "share": 0.10, "how": "Teme golpe de notário e não dá dados pessoais a quem não conhece."},
+    {"name": "Estuda no celular, pouco tempo", "share": 0.10, "how": "Estuda 15 minutos por dia no intervalo; só usa o que abre rápido."}
+  ],
+  "objections": [
+    "Tem o PDF e o teste do USCIS de graça, por que pagar?",
+    "Já existe um app da loja que faz isso em espanhol",
+    "Não quero dar as respostas do meu N-400 a um site que não conheço",
+    "Será que a prova muda de novo e o conteúdo fica velho?",
+    "Não sei se a simulação com IA é confiável",
+    "Prefiro pagar um advogado ou uma ONG e ter alguém de verdade",
+    "Meu pedido está parado na fila, nem sei quando é a entrevista"
+  ],
+  "habits": [
+    "você assiste a vídeos de preparação no YouTube",
+    "você participa de um grupo de WhatsApp ou Facebook da sua comunidade",
+    "você já pagou US$ 710 de taxa e conta cada dólar extra",
+    "você ouve o inglês no trabalho, mas não lê formulários com facilidade"
+  ]
+}

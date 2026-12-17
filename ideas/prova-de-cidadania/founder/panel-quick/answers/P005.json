@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Yo estudio con YouTube y el PDF gratis de inmigración, y con eso me alcanza. No veo un hueco claro que me haga pagar, y $20 o $30 es mucho para mi semana.",
+  "objection": "¿Y si la prueba cambia otra vez y el contenido queda viejo? Pagar por algo que el PDF gratis ya me da con las mismas 128 preguntas no me convence.",
+  "would_change_my_mind": "Que me dejen probar gratis varias preguntas con la explicación en español y el audio, y que garanticen actualizaciones si cambia la prueba.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}
