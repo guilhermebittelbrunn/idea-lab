@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Quem cuida do plano APPCC é o meu consultor, e eu compro o que ele indicar. Eu abro às 7h e fecho à meia-noite, não tenho tempo de montar sistema novo.",
+  "objection": "Meus funcionários não vão usar o celular na cozinha. Com a mão suja e correndo, o papel continua sendo o que funciona.",
+  "would_change_my_mind": "Meu consultor me dizer que usa e recomenda, e o app funcionar sem eu precisar ensinar a equipe.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}
