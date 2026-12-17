@@ -4,16 +4,17 @@
   --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: #c0262d; --color-success: #1d7a4b;
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: #adaaa5; --color-paper-2: #9e9b95; --color-paper-3: #8f8c86;
-  --color-plate: #c6c4bf; --color-plate-ink: #f1eeea;
-  --color-ink: #111114; --color-ink-2: #1f1d1b; --color-muted: #34312d;
-  --color-rule: #8f8c86;
-  --color-accent: #f65311; --color-accent-ink: #111114; --color-focus: #a72900; --color-accent-deep: #a72900;
-  --color-error: #5a0f08; --color-success: #133d22;
-  --font-display: "Oswald", ui-sans-serif, sans-serif; --font-body: "Archivo", ui-sans-serif, system-ui, sans-serif; --font-outlier: "Archivo Narrow", ui-sans-serif, sans-serif;
-  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 3px; --shadow-card: 6px 6px 0 var(--color-ink);
+  --color-paper: #f6f5f2; --color-paper-2: #fffefb; --color-paper-3: #ecebe6;
+  --color-ink: #111114; --color-ink-2: #2c2b30; --color-muted: #66635d;
+  --color-rule: #e4e2dc; --color-rule-strong: #8a8780;
+  --color-accent: #f65311; --color-accent-ink: #111114; --color-accent-text: #b8400b; --color-accent-soft: #fff1ea; --color-focus: #b8400b; --color-on-ink: #fbfaf7;
+  --color-success-soft: #e8f4ed; --color-error-soft: #fdecec;
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif; --font-body: "Archivo", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --radius-card: 16px; --radius-control: 10px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 1px 2px color-mix(in oklab, var(--color-ink) 6%, transparent), 0 12px 32px -16px color-mix(in oklab, var(--color-ink) 18%, transparent);
   --display-weight: 700;
-  --tracking-display: -0.005em;
+  --tracking-display: -0.02em;
 }

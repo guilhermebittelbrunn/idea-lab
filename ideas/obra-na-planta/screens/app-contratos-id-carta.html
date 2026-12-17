@@ -3,129 +3,152 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Carta da indenização no ObraLupa: a conta do art. 43-A mês a mês e a carta em PDF para enviar à construtora, por R$ 179 uma vez.">
-<meta name="capture" content="390x1960">
-<title>Carta da indenização (ObraLupa)</title>
+<meta name="capture" content="390x2010">
+<title>Carta da indenização do apto 1204: ObraLupa</title>
+<meta name="description" content="ObraLupa confere as parcelas do imóvel na planta pelo INCC e faz a conta da indenização por atraso.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,500;100,600;100,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./tokens.css">
 <link rel="stylesheet" href="./base.css">
 <style>
-/* Hallmark · shape: app screen · genre: editorial · theme: brand (Formwork, cast)
- * paper: #adaaa5 · accent: #f65311 · display: Oswald · body: Archivo
- * nav: top bar · signature: the first lines of the buyer's own letter, with the debt figure above the buy button · states: liberada, comprada, na tolerância, pagamento recusado
- * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: H, figure and letter compete; the letter sits below the action on a lighter sheet so the figure wins */
+/* Hallmark · shape: app screen · genre: editorial · theme: brand (ObraLupa, light)
+ * paper: #f6f5f2 · accent: #f65311 · display: Archivo · body: Archivo
+ * nav: top bar, segmented tabs per contract · signature: the opening of the buyer's own letter, with the law's sum · states: open to buy, bought, still in tolerance, payment declined
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V4 · weakest: E, letter text is a template over the example contract; the month table sums to the figure above */
+.bar { position: sticky; top: 0; z-index: var(--z-sticky); display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); padding: var(--space-xs) var(--space-md); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.wordmark { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; font-weight: 700; font-size: var(--text-lg); letter-spacing: -0.02em; color: var(--color-ink); text-decoration: none; }
+.mark { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: var(--color-ink); color: var(--color-accent); }
+.bar-actions { display: flex; align-items: center; gap: var(--space-2xs); }
+.iconlink { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2xs); min-width: 44px; min-height: 44px; padding: 0 var(--space-xs); border-radius: var(--radius-control); color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; text-decoration: none; }
+.iconlink:hover { background: var(--color-paper-3); }
+.iconlink:focus-visible, .btn:focus-visible, .tabs a:focus-visible, .link:focus-visible, .filters a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.count { min-width: 20px; padding: 0 var(--space-2xs); border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-on-ink); font-size: var(--text-xs); font-weight: 600; line-height: 20px; text-align: center; }
+main { padding: var(--space-md) var(--space-md) var(--space-xl); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
+.crumb { color: var(--color-muted); font-size: var(--text-sm); }
+.head h1 { font-size: var(--text-2xl); letter-spacing: -0.025em; margin-top: var(--space-3xs); }
+.head .chip { margin-top: var(--space-xs); }
+.chip { display: inline-flex; align-items: center; gap: var(--space-2xs); padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 600; line-height: 1.3; }
+.chip--late { background: var(--color-accent-soft); color: var(--color-accent-text); }
+.chip--tol { background: var(--color-paper-3); color: var(--color-ink-2); }
+.chip--ok { background: var(--color-success-soft); color: var(--color-success); }
+.tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: var(--space-3xs); border-radius: var(--radius-control); background: var(--color-paper-3); }
+.tabs a { display: flex; align-items: center; justify-content: center; min-height: 40px; border-radius: 8px; color: var(--color-muted); font-size: var(--text-sm); font-weight: 600; text-decoration: none; }
+.tabs a[aria-current="page"] { background: var(--color-paper-2); color: var(--color-ink); box-shadow: 0 1px 2px color-mix(in oklab, var(--color-ink) 10%, transparent); }
+.card { background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--space-lg) var(--space-md); }
+.card h2 { font-size: var(--text-lg); letter-spacing: -0.015em; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid transparent; border-radius: var(--radius-control); font-size: var(--text-md); font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:active { transform: translateY(1px); }
+.btn--block { display: flex; width: 100%; }
+.btn--primary { background: var(--color-ink); color: var(--color-on-ink); }
+.btn--primary:hover { background: var(--color-ink-2); }
+.btn--accent { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--accent:hover { background: color-mix(in oklab, var(--color-accent) 90%, var(--color-ink)); }
+.btn--ghost { background: var(--color-paper-2); color: var(--color-ink); border-color: var(--color-rule-strong); }
+.btn--ghost:hover { background: var(--color-paper-3); }
+.btn[aria-busy="true"], .btn:disabled { background: var(--color-paper-3); color: var(--color-muted); cursor: progress; }
+.link { color: var(--color-ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--color-rule-strong); }
+.rows { margin: 0; padding: 0; list-style: none; }
+.rows li, .rows div { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); padding: var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); }
+.rows li:first-child, .rows div:first-child { border-top: 0; }
+.rows dt, .rows .k { color: var(--color-muted); font-size: var(--text-sm); }
+.rows dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+.note { color: var(--color-muted); font-size: var(--text-sm); }
+.states { margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: var(--rule-hair) dashed var(--color-rule-strong); display: grid; gap: var(--space-md); }
+.states > h2 { font-size: var(--text-md); color: var(--color-muted); font-weight: 600; letter-spacing: 0; }
+.state h3 { font-size: var(--text-sm); color: var(--color-muted); font-weight: 600; margin-bottom: var(--space-sm); }
+.state p + p, .state p + .btn, .state p + .chip { margin-top: var(--space-xs); }
+.skel { display: block; height: 14px; border-radius: 6px; background: var(--color-paper-3); }
+.skel + .skel { margin-top: var(--space-xs); }
+.skel--big { height: 36px; width: 70%; }
+.err { color: var(--color-error); font-weight: 600; }
 
-.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: 0 var(--space-md); min-height: 56px; background: var(--color-ink); }
-.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; color: var(--color-plate-ink); text-decoration: none; }
-.bar nav { display: flex; gap: var(--space-xs); }
-.bar nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--space-xs); color: var(--color-plate-ink); font-size: var(--text-sm); }
-.bar nav a:hover { color: var(--color-accent); }
-.bar a:focus-visible { outline-color: var(--color-accent); }
-main { padding: var(--space-md) var(--space-md) var(--space-2xl); }
-.back { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-sm); }
-.back:hover { color: var(--color-accent-deep); }
-h1 { text-transform: uppercase; font-size: var(--text-3xl); max-width: none; }
-.num { font-family: var(--font-outlier); font-weight: 500; font-variant-numeric: tabular-nums; }
-
-.plate { margin-top: var(--space-lg); background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-md); }
-.plate .label { font: 500 var(--text-sm)/1.4 var(--font-body); text-transform: none; letter-spacing: 0; }
-.figure { margin-top: var(--space-2xs); font: 700 3.25rem/1 var(--font-display); }
-.figure-bar { width: 96px; height: 6px; margin-top: var(--space-xs); background: var(--color-accent); }
-.plate ul { margin: var(--space-md) 0 0; padding: 0; list-style: none; border-top: var(--rule-hair) solid var(--color-rule); }
-.plate li { padding: var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
-
-.btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: var(--space-md); padding: var(--space-xs) var(--space-md); border: 0; border-radius: 0; font: 700 var(--text-md)/1.2 var(--font-display); text-transform: uppercase; text-decoration: none; cursor: pointer; white-space: nowrap; }
-.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: 0 3px 0 var(--color-accent-deep); transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out); }
-.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); }
-.btn--primary:active { translate: 0 3px; box-shadow: 0 0 0 var(--color-accent-deep); }
-.btn--secondary { background: var(--color-paper-2); color: var(--color-ink); border: 2px solid var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); }
-.btn--secondary:hover { background: var(--color-paper-3); }
-.btn:disabled, .btn[aria-disabled="true"] { background: var(--color-paper-2); color: var(--color-muted); border: 2px dashed var(--color-muted); box-shadow: none; cursor: not-allowed; }
-.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
-.note { margin-top: var(--space-xs); font-size: var(--text-sm); }
-
-.letter { margin-top: var(--space-xl); }
-.letter h2 { max-width: none; text-transform: uppercase; font-size: var(--text-lg); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-xs); }
-.sheet { margin-top: var(--space-sm); padding: var(--space-md); background: var(--color-plate-ink); color: var(--color-ink); border: 2px solid var(--color-ink); font-size: var(--text-sm); }
+.buy .owed { color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; }
+.buy .figure { margin-top: var(--space-2xs); font-size: 2.75rem; font-weight: 700; letter-spacing: -0.035em; line-height: 1; font-variant-numeric: tabular-nums; }
+.gets { margin: var(--space-lg) 0 0; padding: 0; list-style: none; display: grid; gap: var(--space-sm); font-size: var(--text-sm); color: var(--color-ink-2); }
+.gets li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: var(--space-xs); align-items: start; }
+.gets svg { margin-top: var(--space-3xs); color: var(--color-success); }
+.buy .btn { margin-top: var(--space-lg); }
+.buy .note { margin-top: var(--space-xs); text-align: center; }
+.sheet { padding: var(--space-lg); font-size: var(--text-sm); line-height: 1.6; color: var(--color-ink-2); }
+.sheet h2 { font-size: var(--text-md); color: var(--color-ink); margin-bottom: var(--space-md); }
 .sheet p + p { margin-top: var(--space-sm); }
-.sheet .cut { color: var(--color-muted); }
-
-.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-sm); }
-.states > h2 { text-transform: uppercase; font-size: var(--text-lg); }
-.state { margin-top: var(--space-md); padding: var(--space-md); background: var(--color-paper-2); }
-.state h3 { text-transform: uppercase; font-size: var(--text-md); }
-.state p { margin-top: var(--space-xs); font-size: var(--text-sm); }
-.months { width: 100%; margin-top: var(--space-sm); border-collapse: collapse; font-size: var(--text-sm); }
-.months th { text-align: left; font-weight: 500; padding: var(--space-2xs) 0; border-bottom: 2px solid var(--color-ink); }
-.months td { padding: var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
-.months th:last-child, .months td:last-child { text-align: right; }
-.months tfoot td { font-weight: 500; border-bottom: 0; }
-.error-text { color: var(--color-error); font-weight: 500; }
+.sheet .fade { color: var(--color-muted); }
+.sheet .after { margin-top: var(--space-md); padding-top: var(--space-sm); border-top: var(--rule-hair) dashed var(--color-rule-strong); color: var(--color-muted); font-size: var(--text-xs); }
+.months { width: 100%; border-collapse: collapse; font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
+.months th { padding: var(--space-xs) 0; text-align: right; color: var(--color-muted); font-weight: 500; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.months td { padding: var(--space-xs) 0; text-align: right; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.months th:first-child, .months td:first-child { text-align: left; }
+.months tfoot td { border-bottom: 0; font-weight: 700; color: var(--color-ink); }
+.state .months + .btn { margin-top: var(--space-md); }
 </style>
 </head>
 <body>
 <header class="bar">
-  <a class="wordmark" href="/app">ObraLupa</a>
-  <nav aria-label="Conta">
-    <a href="/app/avisos">Avisos (2)</a>
-    <a href="/app/conta">Conta</a>
+  <a class="wordmark" href="/app"><span class="mark"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="6.8" cy="6.8" r="4.3"/><path d="M10 10l3.6 3.6" stroke-linecap="round"/></svg></span>ObraLupa</a>
+  <nav class="bar-actions" aria-label="Conta">
+    <a class="iconlink" href="/app/avisos" aria-label="Avisos, 2 novos"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8a5 5 0 0 1 10 0v4l1.5 2.5h-13L5 12z"/><path d="M8 17h4" stroke-linecap="round"/></svg><span class="count">2</span></a>
+    <a class="iconlink" href="/app/conta">Conta</a>
   </nav>
 </header>
 <main>
-  <a class="back" href="/app/contratos/vila-ipe-1204">Vila Ipê, apto 1204</a>
-  <h1>Carta da indenização</h1>
+  <div class="head">
+    <p class="crumb">Residencial Vila Ipê, Campinas</p>
+    <h1>Apto 1204</h1>
+  </div>
 
-  <section class="plate" aria-labelledby="deve">
-    <h2 class="label" id="deve">Em 11/12/2026, a Moradia Prime deve</h2>
-    <p class="figure num">R$ 2.460,00</p>
-    <div class="figure-bar" aria-hidden="true"></div>
-    <ul>
-      <li>A conta mês a mês desde 28/09/2026, pelo art.&nbsp;43&#8209;A</li>
-      <li>A carta em PDF com seus dados, pronta para assinar</li>
-      <li>Uma carta nova a cada mês de atraso, sem cobrar de novo</li>
+  <nav class="tabs" aria-label="Contrato">
+    <a href="/app/contratos/c-7f3k">Resumo</a>
+    <a href="/app/contratos/c-7f3k/parcelas">Parcelas</a>
+    <a href="/app/contratos/c-7f3k/carta" aria-current="page">Carta</a>
+  </nav>
+
+  <section class="card buy" aria-labelledby="deve">
+    <h2 id="deve" class="owed">Em 17/12/2026, a Moradia Prime deve</h2>
+    <p class="figure">R$ 2.656,80</p>
+    <ul class="gets">
+      <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>A conta mês a mês desde 28/09/2026, pelo art. 43-A</li>
+      <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>A carta em PDF com seus dados, pronta para assinar</li>
+      <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>Uma carta nova a cada mês de atraso, sem pagar de novo</li>
     </ul>
-    <a class="btn btn--primary" href="/checkout/carta/vila-ipe-1204">Comprar por R$ 179</a>
-    <p class="note">Pagamento único no cartão, Pix ou boleto. Se não servir, devolvemos em até 30 dias.</p>
+    <a class="btn btn--accent btn--block" href="/app/contratos/c-7f3k/carta/comprar">Comprar a carta por R$ 179</a>
+    <p class="note">Cartão, Pix ou boleto. Se não servir, devolvemos em até 30 dias.</p>
   </section>
 
-  <section class="letter" aria-labelledby="previa">
-    <h2 id="previa">Como a carta começa</h2>
-    <div class="sheet">
-      <p>Campinas, 11 de dezembro de 2026.</p>
-      <p>À Moradia Prime Incorporações. Ref.: Residencial Vila Ipê, unidade 1204.</p>
-      <p>A entrega prometida para 31/03/2026, somada à tolerância de 180 dias, venceu em 27/09/2026. Até hoje as chaves não foram entregues. Pelo art. 43-A da Lei 4.591/1964, peço o pagamento de 1% ao mês sobre os R$ 98.400,00 que paguei, corrigidos pelo INCC-DI…</p>
-      <p class="cut">O restante, com a tabela mês a mês, sai no PDF.</p>
-    </div>
+  <section class="card sheet" aria-labelledby="comeco">
+    <h2 id="comeco">Como a carta começa</h2>
+    <p>Campinas, 17 de dezembro de 2026.</p>
+    <p>À Moradia Prime Incorporações. Ref.: Residencial Vila Ipê, unidade 1204.</p>
+    <p>A entrega prometida para 31/03/2026, somada à tolerância de 180 dias, venceu em 27/09/2026, e até hoje as chaves não foram entregues. Pelo art. 43-A da Lei 4.591/1964, peço o pagamento de 1% ao mês sobre os R$ 98.400,00 que paguei, <span class="fade">corrigidos pelo INCC-DI, proporcional aos dias de atraso…</span></p>
+    <p class="after">O restante, com a tabela mês a mês, sai no PDF. Quem envia a carta é você.</p>
   </section>
 
   <section class="states" aria-labelledby="outros">
-    <h2 id="outros">Outros estados</h2>
-    <div class="state">
+    <h2 id="outros">Outros estados desta tela</h2>
+    <div class="card state">
       <h3>Comprada</h3>
       <table class="months">
         <thead><tr><th scope="col">Período</th><th scope="col">Dias</th><th scope="col">Valor</th></tr></thead>
         <tbody>
-          <tr><td class="num">28/09 a 27/10</td><td class="num">30</td><td class="num">R$ 984,00</td></tr>
-          <tr><td class="num">28/10 a 26/11</td><td class="num">30</td><td class="num">R$ 984,00</td></tr>
-          <tr><td class="num">27/11 a 11/12</td><td class="num">15</td><td class="num">R$ 492,00</td></tr>
+          <tr><td>28/09 a 27/10</td><td>30</td><td>R$ 984,00</td></tr>
+          <tr><td>28/10 a 26/11</td><td>30</td><td>R$ 984,00</td></tr>
+          <tr><td>27/11 a 17/12</td><td>21</td><td>R$ 688,80</td></tr>
         </tbody>
-        <tfoot><tr><td>Total</td><td class="num">75</td><td class="num">R$ 2.460,00</td></tr></tfoot>
+        <tfoot><tr><td>Total</td><td>81</td><td>R$ 2.656,80</td></tr></tfoot>
       </table>
-      <a class="btn btn--secondary" href="/app/contratos/vila-ipe-1204/carta.pdf">Baixar a carta em PDF</a>
+      <a class="btn btn--primary btn--block" href="/app/contratos/c-7f3k/carta.pdf">Baixar a carta em PDF</a>
     </div>
-    <div class="state">
+    <div class="card state">
       <h3>Ainda na tolerância</h3>
-      <p>A tolerância do seu contrato acaba em 27/12/2026. A carta só tem conta a fazer depois disso.</p>
-      <button class="btn" type="button" disabled>Libera em 28/12/2026</button>
+      <p>A tolerância do seu contrato acaba em 27/12/2026. Antes disso, não há indenização a calcular.</p>
+      <button class="btn btn--ghost btn--block" type="button" disabled>Libera em 28/12/2026</button>
     </div>
-    <div class="state" role="alert">
+    <div class="card state">
       <h3>Pagamento recusado</h3>
-      <p class="error-text">O banco recusou o cartão final 4417.</p>
-      <p>Nada foi cobrado. Tente outro cartão, ou pague com Pix ou boleto.</p>
-      <a class="btn btn--secondary" href="/checkout/carta/vila-ipe-1204">Pagar de outro jeito</a>
+      <p class="err">O banco recusou o cartão final 4417.</p>
+      <p class="note">Nada foi cobrado. Tente outro cartão, ou pague com Pix ou boleto.</p>
+      <a class="btn btn--ghost btn--block" href="/app/contratos/c-7f3k/carta/comprar">Pagar de outro jeito</a>
     </div>
   </section>
 </main>

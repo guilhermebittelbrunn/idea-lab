@@ -13,11 +13,11 @@ Você vai desenhar as telas do MVP de "ObraLupa".
 - Tom de voz: Exata e calma, do lado do comprador: mostra o número, a data e o artigo da lei, sem prometer processo nem resultado.
 
 ## Direção visual
-- Estilo: marcante, contraste alto, títulos grandes, cor principal saturada
+- Estilo: minimalista, muito espaço em branco, poucas cores, tipografia em destaque
 - Cor principal: #111114; cor de apoio: #f65311
-- Raio dos cantos: 0rem
+- Raio dos cantos: 0.625rem
 - Fonte: Archivo (sans) e Geist Mono para números e código
-- Referências: Tema Formwork da hallmark (versão cast): papel cinza concreto #adaaa5, títulos em Oswald 700 caixa alta, números em Archivo Narrow tabular, sombras duras sem desfoque, laranja de sinalização só no botão principal e no número da indenização; texto escuro sobre o laranja (branco não passa AA). Fotos de concreto em preto e branco.
+- Referências: Ajuste de 2026-12-17, a pedido no card (o tema Formwork parecia site antigo): fundo claro #f6f5f2 e superfícies #fffefb, tinta #111114 no texto e no botão principal, laranja #f65311 só no atraso, no valor que cresce e na compra da carta (texto escuro sobre o laranja; laranja em texto vira #b8400b). Archivo em tudo, títulos em caixa normal com espaçamento justo e números tabulares. Cantos de 10 px nos controles e 16 px nos cartões, sombra leve, sem sombra dura nem caixa alta. Ícone: lupa laranja num quadrado de tinta. Referência das telas: ideas/obra-na-planta/screens/.
 
 ## Restrições técnicas (obrigatórias)
 - A implementação usa shadcn/ui sobre Tailwind v4, com tokens em variáveis CSS. Use só estes

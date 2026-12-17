@@ -98,6 +98,13 @@ Regras de copy: número antes de adjetivo; a lei aparece com o artigo (art. 43-A
 
 ## Aparência
 
+> **Ajuste de 2026-12-17, na coluna Telas:** quem aprova pediu telas novas porque o Formwork parecia "uma página web
+> antiga". Continuam o nome, a tinta `#111114`, o laranja `#f65311` e a Archivo. Mudam o fundo, que passa a claro
+> (`#f6f5f2`, superfícies `#fffefb`), os títulos, que saem da Oswald em caixa alta para a Archivo em caixa normal, os
+> cantos, que ganham raio de 10 px nos controles e 16 px nos cartões, e as sombras, que ficam leves e sem as duras de
+> 6 px. O laranja em texto sobre fundo claro passa a ser `#b8400b` (5,1:1). O que vale para o produto está no bloco
+> `brand` do `kickoff.json` e em `screens/tokens.css`. O texto abaixo registra a escolha original.
+
 **Tema da hallmark: Formwork (`formwork`), na versão "cast".** Sorteado com
 `theme.mjs deal --genre editorial` (seed `app-para-comprador-apartamento-4227·cd9cf77c·2026-12-10·r0`). Os três
 temas foram Loom, Formwork e Studio. Fiquei com o Formwork porque o material dele é a própria obra: papel cinza de
