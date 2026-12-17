@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago um sistema e tenho o rastreador. US$ 3 não é o problema, trocar é. Teria de migrar cadastro e histórico dos meus veículos e convencer a equipe a usar outra coisa, e o ganho que vejo é pequeno.",
+  "objection": "O motorista não vai preencher o checklist. Hoje eles me mandam foto no WhatsApp, e um link a mais para abrir todo dia vai ser ignorado. Aí o km fica velho e o aviso de revisão erra.",
+  "would_change_my_mind": "Ver que o motorista preenche mesmo, por exemplo com lembrete pelo WhatsApp, ou importar meus dados do Fleetio ou Drivvo sem trabalho e ter um aviso de documento melhor que o que já tenho.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}
