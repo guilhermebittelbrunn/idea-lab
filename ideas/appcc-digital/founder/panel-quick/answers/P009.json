@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho o consultor trimestral e o papel que a equipe preenche. Meus funcionários não vão mexer no celular na cozinha, e eu acabaria pagando por um app que ninguém preenche.",
+  "objection": "Meus funcionários não vão usar o celular na cozinha, com a mão suja e o ritmo do serviço. Com 4 unidades eu pagaria 100 euros por mês por um registro que fica em branco.",
+  "would_change_my_mind": "Ver funcionando numa cozinha parecida com a minha, com registro em poucos toques, e um mês de teste em que meu consultor aprove o relatório como prova na inspeção.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}
