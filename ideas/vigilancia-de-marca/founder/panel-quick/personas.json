@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Yara",
+  "age": 57,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 20000,
+  "behaviour": "Não vigia depois do registro",
+  "behaviour_how": "Registra a marca, cobra a taxa e deixa o cliente sozinho; só olha se o cliente reclama.",
+  "objection": "Já pago Nicio, Wallip ou Monitor Brasil, ou uso o grátis, e faz o mesmo",
+  "habit": "você recebe ofertas de ferramentas de vigilância por e-mail e anúncio"
+ },
+ {
+  "id": "P002",
+  "name": "Ethan",
+  "age": 37,
+  "segment": "Escritório pequeno de PI com 2 a 5 pessoas",
+  "income": 22000,
+  "behaviour": "Já usa uma ferramenta de vigilância",
+  "behaviour_how": "Paga Nicio, Wallip ou Monitor Brasil e só troca se for muito melhor ou mais barato.",
+  "objection": "Não posso cobrar o cliente por vigilância e não vou pagar do meu bolso",
+  "habit": "você recebe ofertas de ferramentas de vigilância por e-mail e anúncio"
+ },
+ {
+  "id": "P003",
+  "name": "Priya",
+  "age": 28,
+  "segment": "Despachante ou agente de marca autônomo",
+  "income": 11000,
+  "behaviour": "Não vigia depois do registro",
+  "behaviour_how": "Registra a marca, cobra a taxa e deixa o cliente sozinho; só olha se o cliente reclama.",
+  "objection": "Tenho poucos clientes com marca, não compensa pagar mensalidade",
+  "habit": "você atende vários clientes e controla prazos em planilha ou no sistema do escritório"
+ },
+ {
+  "id": "P004",
+  "name": "Nadia",
+  "age": 35,
+  "segment": "Despachante ou agente de marca autônomo",
+  "income": 17000,
+  "behaviour": "Não vigia depois do registro",
+  "behaviour_how": "Registra a marca, cobra a taxa e deixa o cliente sozinho; só olha se o cliente reclama.",
+  "objection": "Posso conferir a RPI à mão ou pelo Busca Web de graça",
+  "habit": "você acompanha colegas em grupos de WhatsApp e comunidades de contadores ou de PI"
+ },
+ {
+  "id": "P005",
+  "name": "Diego",
+  "age": 32,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 17000,
+  "behaviour": "Confere a RPI à mão",
+  "behaviour_how": "Baixa a revista, busca o nome de cada cliente no Busca Web e anota numa planilha.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme",
+  "habit": "você atende vários clientes e controla prazos em planilha ou no sistema do escritório"
+ },
+ {
+  "id": "P006",
+  "name": "Keisha",
+  "age": 39,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 10000,
+  "behaviour": "Terceiriza a vigilância",
+  "behaviour_how": "Manda a carteira para um escritório parceiro ou para um sistema do próprio registro.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme",
+  "habit": "você recebe ofertas de ferramentas de vigilância por e-mail e anúncio"
+ },
+ {
+  "id": "P007",
+  "name": "Ruby",
+  "age": 51,
+  "segment": "Escritório pequeno de PI com 2 a 5 pessoas",
+  "income": 16000,
+  "behaviour": "Desconfia de software novo",
+  "behaviour_how": "Teme perder dado de cliente num app que pode fechar.",
+  "objection": "Posso conferir a RPI à mão ou pelo Busca Web de graça",
+  "habit": "você paga assinaturas de software para o escritório e cancela o que não usa"
+ },
+ {
+  "id": "P008",
+  "name": "Luis",
+  "age": 46,
+  "segment": "Despachante ou agente de marca autônomo",
+  "income": 18000,
+  "behaviour": "Já usa uma ferramenta de vigilância",
+  "behaviour_how": "Paga Nicio, Wallip ou Monitor Brasil e só troca se for muito melhor ou mais barato.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme",
+  "habit": "você atende vários clientes e controla prazos em planilha ou no sistema do escritório"
+ },
+ {
+  "id": "P009",
+  "name": "Sara",
+  "age": 54,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 6000,
+  "behaviour": "Compra por indicação de colega",
+  "behaviour_how": "Só assina software depois que um colega de confiança recomenda.",
+  "objection": "Posso conferir a RPI à mão ou pelo Busca Web de graça",
+  "habit": "você acompanha colegas em grupos de WhatsApp e comunidades de contadores ou de PI"
+ },
+ {
+  "id": "P010",
+  "name": "Poppy",
+  "age": 62,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 8000,
+  "behaviour": "Já usa uma ferramenta de vigilância",
+  "behaviour_how": "Paga Nicio, Wallip ou Monitor Brasil e só troca se for muito melhor ou mais barato.",
+  "objection": "Posso conferir a RPI à mão ou pelo Busca Web de graça",
+  "habit": "você atende vários clientes e controla prazos em planilha ou no sistema do escritório"
+ },
+ {
+  "id": "P011",
+  "name": "Tess",
+  "age": 41,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 16000,
+  "behaviour": "Confere a RPI à mão",
+  "behaviour_how": "Baixa a revista, busca o nome de cada cliente no Busca Web e anota numa planilha.",
+  "objection": "Já pago Nicio, Wallip ou Monitor Brasil, ou uso o grátis, e faz o mesmo",
+  "habit": "você recebe ofertas de ferramentas de vigilância por e-mail e anúncio"
+ },
+ {
+  "id": "P012",
+  "name": "Esme",
+  "age": 31,
+  "segment": "Escritório pequeno de PI com 2 a 5 pessoas",
+  "income": 38000,
+  "behaviour": "Caçador de plano grátis",
+  "behaviour_how": "Prefere o plano grátis ou de teste e só paga se o limite apertar.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme",
+  "habit": "você paga assinaturas de software para o escritório e cancela o que não usa"
+ },
+ {
+  "id": "P013",
+  "name": "Mateo",
+  "age": 28,
+  "segment": "Despachante ou agente de marca autônomo",
+  "income": 11000,
+  "behaviour": "Terceiriza a vigilância",
+  "behaviour_how": "Manda a carteira para um escritório parceiro ou para um sistema do próprio registro.",
+  "objection": "Já pago Nicio, Wallip ou Monitor Brasil, ou uso o grátis, e faz o mesmo",
+  "habit": "você paga assinaturas de software para o escritório e cancela o que não usa"
+ },
+ {
+  "id": "P014",
+  "name": "Jade",
+  "age": 44,
+  "segment": "Despachante ou agente de marca autônomo",
+  "income": 9000,
+  "behaviour": "Caçador de plano grátis",
+  "behaviour_how": "Prefere o plano grátis ou de teste e só paga se o limite apertar.",
+  "objection": "Tenho poucos clientes com marca, não compensa pagar mensalidade",
+  "habit": "você acompanha colegas em grupos de WhatsApp e comunidades de contadores ou de PI"
+ },
+ {
+  "id": "P015",
+  "name": "Min",
+  "age": 56,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 11000,
+  "behaviour": "Compra por indicação de colega",
+  "behaviour_how": "Só assina software depois que um colega de confiança recomenda.",
+  "objection": "Posso conferir a RPI à mão ou pelo Busca Web de graça",
+  "habit": "você atende vários clientes e controla prazos em planilha ou no sistema do escritório"
+ },
+ {
+  "id": "P016",
+  "name": "Lina",
+  "age": 29,
+  "segment": "Escritório pequeno de PI com 2 a 5 pessoas",
+  "income": 33000,
+  "behaviour": "Já usa uma ferramenta de vigilância",
+  "behaviour_how": "Paga Nicio, Wallip ou Monitor Brasil e só troca se for muito melhor ou mais barato.",
+  "objection": "Dados dos meus clientes num software que não conheço",
+  "habit": "você recebe ofertas de ferramentas de vigilância por e-mail e anúncio"
+ },
+ {
+  "id": "P017",
+  "name": "Emma",
+  "age": 50,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 9000,
+  "behaviour": "Caçador de plano grátis",
+  "behaviour_how": "Prefere o plano grátis ou de teste e só paga se o limite apertar.",
+  "objection": "Tenho poucos clientes com marca, não compensa pagar mensalidade",
+  "habit": "você atende vários clientes e controla prazos em planilha ou no sistema do escritório"
+ },
+ {
+  "id": "P018",
+  "name": "Levi",
+  "age": 44,
+  "segment": "Despachante ou agente de marca autônomo",
+  "income": 13000,
+  "behaviour": "Não vigia depois do registro",
+  "behaviour_how": "Registra a marca, cobra a taxa e deixa o cliente sozinho; só olha se o cliente reclama.",
+  "objection": "Posso conferir a RPI à mão ou pelo Busca Web de graça",
+  "habit": "você acompanha colegas em grupos de WhatsApp e comunidades de contadores ou de PI"
+ },
+ {
+  "id": "P019",
+  "name": "Kira",
+  "age": 55,
+  "segment": "Escritório pequeno de PI com 2 a 5 pessoas",
+  "income": 32000,
+  "behaviour": "Confere a RPI à mão",
+  "behaviour_how": "Baixa a revista, busca o nome de cada cliente no Busca Web e anota numa planilha.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme",
+  "habit": "você recebe ofertas de ferramentas de vigilância por e-mail e anúncio"
+ },
+ {
+  "id": "P020",
+  "name": "Ada",
+  "age": 41,
+  "segment": "Contador com clientes MEI e ME que têm marca própria",
+  "income": 18000,
+  "behaviour": "Confere a RPI à mão",
+  "behaviour_how": "Baixa a revista, busca o nome de cada cliente no Busca Web e anota numa planilha.",
+  "objection": "Não sei se a comparação por som e grafia acerta ou vem cheia de falso alarme",
+  "habit": "você acompanha colegas em grupos de WhatsApp e comunidades de contadores ou de PI"
+ }
+]

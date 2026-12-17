@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O advogado já cuida de prazo, documentos e imposto, e já cobra honorários por isso. Não vou pagar duas vezes por algo que ele faz; usaria só a calculadora grátis para conferir o prazo.",
+  "objection": "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes. Não sei se ele vai aceitar a pasta do app ou se vai refazer tudo do jeito dele.",
+  "would_change_my_mind": "Meu advogado dizer que usa e aceita a pasta organizada, ou um desconto nos honorários por receber tudo pronto.",
+  "price_too_cheap": 49,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

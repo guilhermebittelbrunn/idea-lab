@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu entrego tudo pro advogado, que já cuida da lista de documentos e de cobrar meus irmãos. Não vou subir documento com CPF da família inteira num site que não conheço.",
+  "objection": "Não confio em subir documentos de toda a família com CPF num site que não conheço, e o advogado já faz esse trabalho.",
+  "would_change_my_mind": "Meu advogado me indicar o app e dizer que usa a pasta que ele gera, com garantia clara de como os dados são guardados e apagados.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

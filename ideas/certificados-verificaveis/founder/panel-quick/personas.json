@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Lina",
+  "age": 28,
+  "segment": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)",
+  "income": 17000,
+  "behaviour": "Usa a plataforma de curso",
+  "behaviour_how": "Vende pela Hotmart ou Kiwify e usa o certificado que já vem na área de membros.",
+  "objection": "Não sei se essa ferramenta vai existir daqui a um ano",
+  "habit": "você já reenviou o mesmo certificado por e-mail ou WhatsApp para um aluno que perdeu o arquivo"
+ },
+ {
+  "id": "P002",
+  "name": "Ana",
+  "age": 45,
+  "segment": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)",
+  "income": 15000,
+  "behaviour": "Cuidadoso com dados",
+  "behaviour_how": "Teme subir nome e e-mail dos alunos numa ferramenta nova.",
+  "objection": "A plataforma de curso que eu uso já emite o certificado",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ },
+ {
+  "id": "P003",
+  "name": "Julian",
+  "age": 26,
+  "segment": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)",
+  "income": 15000,
+  "behaviour": "Cuidadoso com dados",
+  "behaviour_how": "Teme subir nome e e-mail dos alunos numa ferramenta nova.",
+  "objection": "O Canva já resolve e é de graça",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ },
+ {
+  "id": "P004",
+  "name": "Gabriel",
+  "age": 37,
+  "segment": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)",
+  "income": 14000,
+  "behaviour": "Canva com mala direta",
+  "behaviour_how": "Faz o certificado no Canva ou no Google Slides e manda por e-mail; já está acostumado e acha suficiente.",
+  "objection": "O plano grátis do Certifier já tem página de validação",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ },
+ {
+  "id": "P005",
+  "name": "Caleb",
+  "age": 46,
+  "segment": "Organizador de eventos e congressos",
+  "income": 14000,
+  "behaviour": "Usa a plataforma de curso",
+  "behaviour_how": "Vende pela Hotmart ou Kiwify e usa o certificado que já vem na área de membros.",
+  "objection": "Não sei se essa ferramenta vai existir daqui a um ano",
+  "habit": "você já reenviou o mesmo certificado por e-mail ou WhatsApp para um aluno que perdeu o arquivo"
+ },
+ {
+  "id": "P006",
+  "name": "Owen",
+  "age": 50,
+  "segment": "Escola de idiomas ou curso livre presencial",
+  "income": 10000,
+  "behaviour": "Já testou ferramenta grátis",
+  "behaviour_how": "Conhece o plano grátis do Certifier ou do Wix e só paga se estourar o limite.",
+  "objection": "O plano grátis do Certifier já tem página de validação",
+  "habit": "você já reenviou o mesmo certificado por e-mail ou WhatsApp para um aluno que perdeu o arquivo"
+ },
+ {
+  "id": "P007",
+  "name": "Hana",
+  "age": 34,
+  "segment": "Organizador de eventos e congressos",
+  "income": 8000,
+  "behaviour": "Canva com mala direta",
+  "behaviour_how": "Faz o certificado no Canva ou no Google Slides e manda por e-mail; já está acostumado e acha suficiente.",
+  "objection": "A plataforma de curso que eu uso já emite o certificado",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ },
+ {
+  "id": "P008",
+  "name": "Ezra",
+  "age": 30,
+  "segment": "Produtor de curso ao vivo ou mentor",
+  "income": 14000,
+  "behaviour": "Usa a plataforma de curso",
+  "behaviour_how": "Vende pela Hotmart ou Kiwify e usa o certificado que já vem na área de membros.",
+  "objection": "O plano grátis do Certifier já tem página de validação",
+  "habit": "você emite certificados de uma turma por semana ou por mês, a partir de uma planilha de presença"
+ },
+ {
+  "id": "P009",
+  "name": "Tess",
+  "age": 42,
+  "segment": "Produtor de curso ao vivo ou mentor",
+  "income": 15000,
+  "behaviour": "Cliente exige prova",
+  "behaviour_how": "A empresa contratante ou o auditor pede para conferir se o certificado é verdadeiro.",
+  "objection": "O plano grátis do Certifier já tem página de validação",
+  "habit": "você emite certificados de uma turma por semana ou por mês, a partir de uma planilha de presença"
+ },
+ {
+  "id": "P010",
+  "name": "Talia",
+  "age": 27,
+  "segment": "Produtor de curso ao vivo ou mentor",
+  "income": 18000,
+  "behaviour": "Já testou ferramenta grátis",
+  "behaviour_how": "Conhece o plano grátis do Certifier ou do Wix e só paga se estourar o limite.",
+  "objection": "O Canva já resolve e é de graça",
+  "habit": "você já reenviou o mesmo certificado por e-mail ou WhatsApp para um aluno que perdeu o arquivo"
+ },
+ {
+  "id": "P011",
+  "name": "Jade",
+  "age": 28,
+  "segment": "Escola de idiomas ou curso livre presencial",
+  "income": 7000,
+  "behaviour": "Canva com mala direta",
+  "behaviour_how": "Faz o certificado no Canva ou no Google Slides e manda por e-mail; já está acostumado e acha suficiente.",
+  "objection": "A plataforma de curso que eu uso já emite o certificado",
+  "habit": "você participa de grupos de empresas de treinamento ou de produtores de curso no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P012",
+  "name": "Olivia",
+  "age": 48,
+  "segment": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)",
+  "income": 8000,
+  "behaviour": "Cliente exige prova",
+  "behaviour_how": "A empresa contratante ou o auditor pede para conferir se o certificado é verdadeiro.",
+  "objection": "Meu aluno não liga para validar certificado",
+  "habit": "você emite certificados de uma turma por semana ou por mês, a partir de uma planilha de presença"
+ },
+ {
+  "id": "P013",
+  "name": "Darius",
+  "age": 57,
+  "segment": "Produtor de curso ao vivo ou mentor",
+  "income": 9000,
+  "behaviour": "Canva com mala direta",
+  "behaviour_how": "Faz o certificado no Canva ou no Google Slides e manda por e-mail; já está acostumado e acha suficiente.",
+  "objection": "O plano grátis do Certifier já tem página de validação",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ },
+ {
+  "id": "P014",
+  "name": "Ravi",
+  "age": 26,
+  "segment": "Escola de idiomas ou curso livre presencial",
+  "income": 9000,
+  "behaviour": "Canva com mala direta",
+  "behaviour_how": "Faz o certificado no Canva ou no Google Slides e manda por e-mail; já está acostumado e acha suficiente.",
+  "objection": "Emito poucas turmas por ano e não vale uma assinatura mensal",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ },
+ {
+  "id": "P015",
+  "name": "Beatriz",
+  "age": 50,
+  "segment": "Escola de idiomas ou curso livre presencial",
+  "income": 17000,
+  "behaviour": "Canva com mala direta",
+  "behaviour_how": "Faz o certificado no Canva ou no Google Slides e manda por e-mail; já está acostumado e acha suficiente.",
+  "objection": "O Canva já resolve e é de graça",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ },
+ {
+  "id": "P016",
+  "name": "Rohan",
+  "age": 60,
+  "segment": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)",
+  "income": 17000,
+  "behaviour": "Cliente exige prova",
+  "behaviour_how": "A empresa contratante ou o auditor pede para conferir se o certificado é verdadeiro.",
+  "objection": "Não sei se essa ferramenta vai existir daqui a um ano",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ },
+ {
+  "id": "P017",
+  "name": "Nora",
+  "age": 42,
+  "segment": "Escola de idiomas ou curso livre presencial",
+  "income": 10000,
+  "behaviour": "Perde venda de reciclagem",
+  "behaviour_how": "Treinamento vence em um a dois anos e ele não lembra o aluno na hora certa.",
+  "objection": "Emito poucas turmas por ano e não vale uma assinatura mensal",
+  "habit": "você participa de grupos de empresas de treinamento ou de produtores de curso no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P018",
+  "name": "Lena",
+  "age": 36,
+  "segment": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)",
+  "income": 14000,
+  "behaviour": "Perde venda de reciclagem",
+  "behaviour_how": "Treinamento vence em um a dois anos e ele não lembra o aluno na hora certa.",
+  "objection": "O plano grátis do Certifier já tem página de validação",
+  "habit": "você participa de grupos de empresas de treinamento ou de produtores de curso no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P019",
+  "name": "Rafael",
+  "age": 58,
+  "segment": "Organizador de eventos e congressos",
+  "income": 8000,
+  "behaviour": "Perde venda de reciclagem",
+  "behaviour_how": "Treinamento vence em um a dois anos e ele não lembra o aluno na hora certa.",
+  "objection": "O plano grátis do Certifier já tem página de validação",
+  "habit": "você participa de grupos de empresas de treinamento ou de produtores de curso no WhatsApp e no LinkedIn"
+ },
+ {
+  "id": "P020",
+  "name": "Jordan",
+  "age": 29,
+  "segment": "Empresa de treinamento de NR ou capacitação (2 a 15 pessoas)",
+  "income": 22000,
+  "behaviour": "Já testou ferramenta grátis",
+  "behaviour_how": "Conhece o plano grátis do Certifier ou do Wix e só paga se estourar o limite.",
+  "objection": "O plano grátis do Certifier já tem página de validação",
+  "habit": "você já corrigiu nome errado em certificado depois de impresso ou enviado"
+ }
+]

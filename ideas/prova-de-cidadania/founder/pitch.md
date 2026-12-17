@@ -1,0 +1,4 @@
+Prova de Cidadania: treino online (no navegador, sem instalar) da prova de naturalização dos EUA, versão de 2025 (128 perguntas, até 20 sorteadas, 12 certas para passar).
+Cada pergunta é explicada em espanhol ou português, com a resposta que o oficial aceita em inglês e o áudio para praticar a pronúncia. Simulado no formato da entrevista, leitura e ditado em inglês com correção na hora.
+Preços, compra única por processo: US$ 4,99 simulado das 128 perguntas explicado; US$ 19,99 treino completo (prova cívica, leitura e escrita); US$ 29,99 treino completo mais entrevista simulada com perguntas tiradas de um resumo que você digita das suas respostas do N-400. Cônjuge ou familiar: mais US$ 9,99.
+Não preenche o N-400 e não dá conselho de imigração; só treina a prova. Você pode apagar seus dados quando quiser.
