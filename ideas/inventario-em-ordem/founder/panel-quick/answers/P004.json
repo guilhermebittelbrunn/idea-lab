@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já organizo tudo no grupo da família e numa pasta do Drive, e o advogado me passa a lista de documentos. Pagar R$ 297 por algo que faz o que o WhatsApp já faz de graça não me convence. Talvez use só a calculadora grátis.",
+  "objection": "A lista de documentos o cartório e o advogado já me entregam, e meus irmãos respondem no grupo. Não vejo o que justifica R$ 297 a mais.",
+  "would_change_my_mind": "Se meu advogado dissesse que prefere receber a pasta nesse formato, ou se custasse perto de R$ 100.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 300
+}
