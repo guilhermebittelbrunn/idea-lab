@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já assisto vídeo de preparação no YouTube de graça e comparo tudo antes de pagar. Pagar vinte ou trinta dólares por uma prova que eu consigo treinar de graça não fecha pra mim.",
+  "objection": "Prefiro pagar um advogado ou uma ONG e ter alguém de verdade. Um site que só treina a prova não me dá segurança sobre o processo, e o que ele ensina eu acho de graça.",
+  "would_change_my_mind": "Uma versão vitalícia barata, ou um teste grátis com as perguntas e o áudio funcionando para eu ver que é melhor que o YouTube.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

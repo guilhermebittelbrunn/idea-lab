@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu ia usar a calculadora grátis para saber o prazo e a multa, e olhar o resto no Google e com o advogado. R$ 297 por uma lista de documentos que o cartório e o advogado já me dão me parece caro.",
+  "objection": "Pagar R$ 297 por uma lista de documentos que o cartório me entrega de graça, e o advogado vai organizar a pasta de qualquer jeito.",
+  "would_change_my_mind": "Se meu advogado dissesse que usa o app e que isso reduz o honorário dele, ou se o preço fosse bem menor.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 250
+}

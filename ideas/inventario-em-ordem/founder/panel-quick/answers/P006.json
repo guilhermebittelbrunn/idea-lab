@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu contrato o advogado e deixo a lista de documentos e a cobrança dos irmãos com ele, então não preciso de um app para isso. R$ 297 por uma lista que o cartório já me entrega me parece caro.",
+  "objection": "O advogado já faz isso e o cartório me dá a lista de documentos. Não vou pagar por uma ferramenta que duplica o que já delego.",
+  "would_change_my_mind": "Se o meu advogado me pedisse para usar o app porque economiza horas dele e reduz os honorários.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

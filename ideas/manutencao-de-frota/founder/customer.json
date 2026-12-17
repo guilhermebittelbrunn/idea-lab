@@ -1,0 +1,33 @@
+{
+  "business": "Frota em Dia: aviso de revisão e documentos de frota pequena, com checklist do motorista por link (web app, assinatura por veículo)",
+  "target": "Dono ou gestor de empresa com frota própria de 5 a 50 veículos leves ou utilitários (distribuidora, assistência técnica, construtora, equipe de vendas) no México, na Espanha, na Colômbia e no Brasil",
+  "where": "México, Espanha, Colômbia e Brasil, online",
+  "age": [28, 62],
+  "segments": [
+    {"name": "Dono de pequena empresa que também cuida da frota (5 a 12 veículos)", "share": 0.45, "income": [12000, 60000]},
+    {"name": "Gestor administrativo ou de logística de empresa média (12 a 30 veículos)", "share": 0.35, "income": [15000, 50000]},
+    {"name": "Gerente de operações de frota de 30 a 50 veículos", "share": 0.20, "income": [24000, 80000]}
+  ],
+  "behaviours": [
+    {"name": "Planilha raiz", "share": 0.25, "how": "Tem uma planilha montada por ele e confia nela; atualiza o km quando lembra."},
+    {"name": "Já usa Fleetio, Drivvo ou o rastreador do fornecedor", "share": 0.15, "how": "Tem um sistema pago ou o painel do rastreador e só troca por motivo forte."},
+    {"name": "Caçador de gratuito", "share": 0.15, "how": "Só testa o que é grátis ou tem teste longo; usa Simply Fleet ou Odoo."},
+    {"name": "Já foi multado ou teve veículo parado", "share": 0.15, "how": "Perdeu um documento ou uma revisão e quer que isso não se repita."},
+    {"name": "Cético quanto ao motorista", "share": 0.15, "how": "Acha que o motorista não preenche nada que não seja obrigatório."},
+    {"name": "Recomendado pela oficina ou por colega", "share": 0.15, "how": "Só adota o que a oficina de confiança ou um colega indica."}
+  ],
+  "objections": [
+    "Minha planilha resolve e é de graça",
+    "O motorista não vai preencher o checklist",
+    "Já pago o rastreador, que avisa o km sozinho",
+    "O Fleetio já faz isso e tem avaliações",
+    "Não quero depender de um produto novo que pode sumir",
+    "Preciso cadastrar todos os veículos e documentos de novo"
+  ],
+  "habits": [
+    "você confere a planilha da frota uma vez por semana, quando lembra",
+    "você recebe fotos e mensagens dos motoristas por WhatsApp",
+    "você leva os veículos à mesma oficina quando alguém avisa que passou do km",
+    "você já pagou multa ou deixou um veículo parado por documento vencido"
+  ]
+}

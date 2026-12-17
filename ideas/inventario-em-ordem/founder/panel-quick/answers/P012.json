@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu entrego tudo ao advogado, que já cuida da lista de documentos e da cobrança dos irmãos. Pagar R$ 297 por uma lista que o cartório e o advogado me dão não faz sentido para mim.",
+  "objection": "O advogado já faz isso, e o app não orienta nem substitui ele. Vou pagar duas vezes pela mesma coisa.",
+  "would_change_my_mind": "Meu advogado me pedir para usar, ou o app cobrar os herdeiros sozinho e economizar horas de honorário.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}
