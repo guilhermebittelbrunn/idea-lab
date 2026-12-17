@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoje eu mando foto no WhatsApp e guardo no Google Fotos, de graça, e o cliente já está acostumado. A obra grátis eu até testava, mas pagar R$ 79 por mês por algo que parece o que já faço eu não fecho de cara.",
+  "objection": "O Timemark e o Google Fotos já fazem isso de graça. Para eu pagar, o link do cliente com a minha logo tem de me poupar a ligação diária, e eu só acredito vendo numa obra minha.",
+  "would_change_my_mind": "Testar na primeira obra grátis e ver o cliente parar de me ligar por foto, com o PDF de antes e depois resolvendo uma reclamação sem eu ficar caçando foto no celular da equipe.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 120,
+  "price_too_expensive": 250
+}

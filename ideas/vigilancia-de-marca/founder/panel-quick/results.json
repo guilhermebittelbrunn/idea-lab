@@ -1,0 +1,164 @@
+{
+ "business": "Marca Vigiada (nome de trabalho): painel de vigilância da RPI do INPI para a carteira de marcas de um escritório, com fila de oposição e relatório com a marca do escritório",
+ "seed": 4678,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 1,
+ "passes": 19,
+ "buy_rate": 0.05,
+ "by_segment": [
+  [
+   "Contador com clientes MEI e ME que têm marca própria",
+   9,
+   0.1111111111111111
+  ],
+  [
+   "Escritório pequeno de PI com 2 a 5 pessoas",
+   5,
+   0.0
+  ],
+  [
+   "Despachante ou agente de marca autônomo",
+   6,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Confere a RPI à mão",
+   4,
+   0.25
+  ],
+  [
+   "Não vigia depois do registro",
+   4,
+   0.0
+  ],
+  [
+   "Já usa uma ferramenta de vigilância",
+   4,
+   0.0
+  ],
+  [
+   "Terceiriza a vigilância",
+   2,
+   0.0
+  ],
+  [
+   "Desconfia de software novo",
+   1,
+   0.0
+  ],
+  [
+   "Compra por indicação de colega",
+   2,
+   0.0
+  ],
+  [
+   "Caçador de plano grátis",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$11,000 to $18,000",
+   8,
+   0.125
+  ],
+  [
+   "$18,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "under $11,000",
+   5,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   9,
+   [
+    "Eu registro a marca, cobro a taxa e só olho de novo se o cliente reclama. Se eu quisesse vigiar, já tem ferramenta que eu uso ou o grátis do INPI, então pagar mais uma mensalidade não faz sentido pra mim.",
+    "Já pago uma ferramenta de vigilância e ela cobre o que preciso. Não consigo repassar esse custo ao cliente e não vou tirar do meu bolso para trocar de fornecedor."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "trust",
+   7,
+   [
+    "Já mando a carteira para um escritório parceiro, e ele cuida disso. Trocar por uma ferramenta nova que eu mesma teria que olhar toda semana não me convence sem ver se acerta.",
+    "Eu só assino software depois que um colega de confiança me indica, e ninguém do meu grupo falou disso. Além do mais, ainda consigo olhar a RPI à mão ou no Busca Web de graça, mesmo dando trabalho."
+   ],
+   [
+    "P006",
+    "P009"
+   ]
+  ],
+  [
+   "price",
+   2,
+   [
+    "Tenho poucos clientes com marca, então pagar R$ 59 por mês para vigiar meia dúzia de registros não compensa. Eu pegaria o teste grátis com 10 marcas e, se o limite não apertar, ficaria só nele.",
+    "Tenho poucos clientes com marca, não compensa pagar mensalidade. Eu usaria o teste grátis com 10 marcas e, se o limite não apertar, ficaria só nele."
+   ],
+   [
+    "P014",
+    "P017"
+   ]
+  ],
+  [
+   "need",
+   1,
+   [
+    "Eu registro a marca, cobro a taxa e o cliente segue com a vida. Não vigio depois, então mensalidade para monitorar carteira que eu nem acompanho não faz sentido. Tenho poucas marcas ativas e controlo prazo na planilha."
+   ],
+   [
+    "P003"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   1,
+   [
+    "Baixar a revista toda semana e buscar cliente por cliente na planilha come horas minhas, e R$ 59 é pouco perto disso. Eu testaria com 10 marcas e só pagaria se o alerta me poupasse trabalho de verdade."
+   ],
+   [
+    "P005"
+   ]
+  ]
+ ],
+ "flip": [
+  "Se o cliente pagasse pela vigilância e eu ficasse com uma parte, ou se fosse grátis para a minha carteira pequena.",
+  "Preço claramente abaixo do que pago hoje, com importação fácil da minha carteira e prova de que não perde pedido que a ferramenta atual perde.",
+  "Se o cliente pagasse a vigilância e eu ficasse com uma comissão, ou se fosse grátis até umas 20 marcas.",
+  "Se o cliente já me pedisse vigilância e pagasse por ela, de modo que o custo fosse repassado.",
+  "Um teste com a minha carteira real mostrando poucos falsos alarmes e pelo menos um caso verdadeiro que o parceiro atual não avisou.",
+  "Ver o serviço pegar, num teste de um mês, um pedido parecido que eu não tinha visto, com a lista de marcas exportável a qualquer hora.",
+  "Teste lado a lado com a minha carteira real mostrando que pega o que a minha ferramenta atual perde, com pouco falso alarme, e importação da planilha em minutos.",
+  "Um colega de confiança do meu grupo me dizer que usa e que pegou um caso real que ele não teria visto.",
+  "Importar a minha carteira da planilha sem trabalho, provar num teste de 30 dias que acha tudo o que a minha ferramenta atual acha, e custar claramente menos do que pago hoje.",
+  "Ver, no teste grátis com as marcas dos meus clientes, que ele pega pedidos parecidos que a minha busca manual e o grátis deixaram passar.",
+  "Ver no teste grátis, com as minhas marcas, alertas que valem a pena e poucos falsos, e o limite de 10 marcas me apertando.",
+  "Provar que acha semelhança que o meu sistema atual deixa passar, de graça no teste com 10 marcas reais minhas.",
+  "Um plano grátis permanente para até 10 a 15 marcas, ou um preço por marca bem baixo, sem mensalidade fixa.",
+  "Um colega contador ou despachante que eu conheço me dizer que usa há meses e que nunca perdeu um prazo.",
+  "Mostrar na prática, com o teste de 10 marcas rodando em paralelo à minha ferramenta atual, que pega pedidos que ela deixa passar, e ser bem mais barato que o que pago hoje.",
+  "Um plano grátis fixo para até 10 ou 20 marcas, sem prazo, ou um preço bem menor que eu consiga repassar ao cliente.",
+  "Se meus clientes passassem a cobrar vigilância de mim ou se eu pudesse revender isso como serviço com margem, sem custo fixo para mim.",
+  "Rodar o teste grátis com 10 marcas minhas contra uma RPI que eu já conferi à mão e ver que ele acha tudo o que eu achei, sem lixo demais.",
+  "Rodar o teste grátis com 10 marcas de clientes meus e ver que pegou os pedidos parecidos de verdade, sem lixo, e que o aviso chega a tempo dos 60 dias."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

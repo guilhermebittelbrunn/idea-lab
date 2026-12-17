@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu advogado já cuida do inventário e cobra honorários, não vou pagar por um app que ele não indicou. Usaria a calculadora grátis, se meus filhos me mostrassem, mas pagar eu não pago.",
+  "objection": "O advogado já faz isso e cobra pelos honorários, não vou pagar duas vezes. Nunca ouvi falar desse app e ninguém que eu conheço indicou.",
+  "would_change_my_mind": "Meu advogado ou o cartório me dizerem que usam e recomendam o app.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

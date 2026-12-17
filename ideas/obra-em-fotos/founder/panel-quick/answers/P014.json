@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha equipe já joga foto no grupo de WhatsApp da obra e funciona. Eu até testaria a obra grátis se um cliente reclamasse, mas pagar eu só pago depois que doer de novo, e hoje não tá doendo.",
+  "objection": "Não conheço a marca e as fotos dos meus clientes ficam lá. Se o app sumir, ou vazar, quem responde sou eu. Além disso tenho que convencer o pessoal de campo a largar o grupo.",
+  "would_change_my_mind": "Uma reclamação de cliente que eu perca por falta de prova, ou um colega do ramo que já usa e me mostra o relatório funcionando, com a garantia de que posso baixar todas as fotos se eu sair.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 250
+}

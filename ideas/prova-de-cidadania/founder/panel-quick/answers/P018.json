@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya gasté 710 dólares en la tarifa y estudio con YouTube y el PDF gratis del USCIS. Las 100 preguntas ya las puedo memorizar gratis; no veo un hueco claro que justifique pagar.",
+  "objection": "No quiero dar las respuestas de mi N-400 a un sitio que no conozco. Y por 4,99 o 19,99 sigo pensando que lo gratis me alcanza.",
+  "would_change_my_mind": "Que el simulado de 4,99 tenga una prueba gratis con las explicaciones en español, para ver si de verdad me ayuda a entender lo que no entiendo, sin pedir datos de mi N-400.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

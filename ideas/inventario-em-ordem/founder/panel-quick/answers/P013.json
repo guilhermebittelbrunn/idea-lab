@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não mando CPF e certidões de família para um site que eu não conheço. E o advogado já cobra honorários para organizar essa pasta, não vou pagar duas vezes.",
+  "objection": "Documento de herança, CPF e certidão num site novo, sem eu saber quem está por trás nem onde isso fica guardado. E o advogado já faz isso.",
+  "would_change_my_mind": "Meu advogado me indicar o app e dizer que usa a pasta que ele gera, com política clara de onde os dados ficam e como apagar.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 450,
+  "price_too_expensive": 900
+}

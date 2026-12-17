@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já levei multa e já tive carro parado por documento vencido, então o aviso de vencimento resolve uma dor real. Para 40 veículos dá uns US$ 120 por mês, que é pouco perto de uma multa ou de um carro parado, e o teste grátis me deixa provar sem risco.",
+  "objection": "O motorista não vai preencher o checklist. Se o km não entra, o aviso de revisão por km fica errado e eu volto a depender das fotos no WhatsApp.",
+  "would_change_my_mind": "Ver funcionando com meus motoristas no teste, com o aviso de documento valendo mesmo sem checklist preenchido, e um jeito de eu lançar o km por eles.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

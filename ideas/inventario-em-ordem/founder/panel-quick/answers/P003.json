@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu usaria a calculadora grátis para ter uma ideia, mas pagar não. O advogado já pede os documentos e eu já cobro meus irmãos no grupo da família e numa pasta do Drive, que funciona.",
+  "objection": "Tenho medo de o prazo ou a multa do app estar errado e eu confiar nele. Se errar, quem paga a multa sou eu, e o app diz que não substitui o advogado.",
+  "would_change_my_mind": "Meu advogado indicar o app, ou o app mostrar de onde vem cada prazo e cada alíquota, com a lei do meu estado citada e a data da última atualização.",
+  "price_too_cheap": 79,
+  "price_cheap": 149,
+  "price_expensive": 350,
+  "price_too_expensive": 600
+}
