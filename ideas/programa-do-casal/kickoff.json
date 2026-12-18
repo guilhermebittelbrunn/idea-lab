@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
-    "radius": "md",
-    "font": "Geist",
+    "primaryColor": "#130e0a",
+    "accentColor": "#144bb7",
+    "radius": "none",
+    "font": "Bodoni Moda (títulos) e Geist (texto)",
     "style": "minimal",
-    "tone": "",
-    "references": "",
+    "tone": "Direta, calorosa sem melar e discreta: fala com os dois, nunca promete terapia nem casamento feliz, e chama dinheiro, casa e família pelo nome.",
+    "references": "Tema Specimen da hallmark (papel aveia #f9f3e8, tinta #130e0a, azul-tinta #144bb7, filetes de 1px, sem sombra); convites de casamento tipográficos e cadernos de votos; o & da Bodoni Moda como ícone.",
     "logoUrl": ""
   }
 }
