@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho uns R$ 750 por mes e R$ 249 de uma vez e muito dinheiro pra mim, ainda mais num app que eu nao conheco. Ja pago Calm e acho que me basta; o diario gratis eu ate testo, mas pagar nao.",
+  "objection": "Pagar R$ 249 de uma vez, sem saber se funciona pra mim, num programa de texto de um app desconhecido.",
+  "would_change_my_mind": "Um preco bem menor, perto de R$ 80, ou uns 30 dias de garantia de reembolso depois de eu ter usado o diario gratis e ver resultado.",
+  "price_too_cheap": 25,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

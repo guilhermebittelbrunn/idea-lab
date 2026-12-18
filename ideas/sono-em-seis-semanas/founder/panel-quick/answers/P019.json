@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Usaria o diário grátis, porque é grátis. Mas pagar 69 euros de uma vez por um app que não conheço, às 3 da manhã, é justo o tipo de compra de que me arrependo depois. Já gastei em chá e melatonina e nada resolveu.",
+  "objection": "69 euros adiantados por um programa de uma marca desconhecida, sem saber se funciona comigo. E são seis semanas de esforço: se eu largar na terceira, perdi o dinheiro.",
+  "would_change_my_mind": "Devolução do dinheiro se eu não dormir melhor, ou um primeiro mês pago por separado, ou o diário grátis mostrar resultado em duas semanas antes de eu pagar.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

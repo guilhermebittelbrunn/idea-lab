@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu me viro sozinho. Já fiz o desafio de janeiro sem beber e sei que consigo, meu problema é o sábado, e um site que pede para eu registrar cada dose no sábado à noite eu não ia abrir.",
+  "objection": "Registrar dose por dose na hora da festa não combina comigo, e uma meta semanal some quando o sábado vira seis cervejas. Parece mais uma coisa para me sentir culpada.",
+  "would_change_my_mind": "Um lembrete que me alcance antes do sábado, sem depender de eu abrir o app, e um mês grátis para eu ver se funciona de verdade.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 40,
+  "price_too_expensive": 70
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya hay guías gratis en PDF y vídeos en YouTube sobre higiene del sueño y TCC-I, y 69 € por un programa de texto sin ver opiniones de gente real me parece mucho. Probaría el diario gratis, pero no entrego la tarjeta sin prueba social.",
+  "objection": "No veo reseñas ni resultados de gente real, y lo que ofrecen no me parece tan distinto de lo que ya encuentro gratis. Quién es el profesional que lo revisó?",
+  "would_change_my_mind": "Reseñas verificables de usuarios con insomnio parecido al mío, el nombre y credenciales del profesional del sueño, y garantía de devolución si tras las 6 semanas no mejoro.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 49,
+  "price_too_expensive": 89
+}

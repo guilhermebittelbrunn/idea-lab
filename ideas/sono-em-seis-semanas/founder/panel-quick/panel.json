@@ -1,0 +1,95 @@
+{
+ "n": 20,
+ "seed": 384011,
+ "customer": {
+  "business": "Programa de 6 semanas de hábitos de sono com diário e janela de sono semanal, em espanhol e português",
+  "target": "Adulto de 25 a 60 anos que dorme mal há semanas ou meses, já tentou chá, melatonina ou apps de meditação, e paga do próprio bolso",
+  "segments": [
+   {
+    "name": "Espanha e Portugal, classe média urbana (renda anual em US$)",
+    "share": 0.3,
+    "income": [
+     22000,
+     52000
+    ]
+   },
+   {
+    "name": "México, Colômbia, Argentina e Chile, classe média (renda anual em US$)",
+    "share": 0.3,
+    "income": [
+     8000,
+     26000
+    ]
+   },
+   {
+    "name": "Brasil, classe média (renda anual em US$)",
+    "share": 0.25,
+    "income": [
+     7000,
+     20000
+    ]
+   },
+   {
+    "name": "Hispânicos nos EUA (renda anual em US$)",
+    "share": 0.15,
+    "income": [
+     34000,
+     75000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "tenta tudo por conta própria",
+    "share": 0.2,
+    "how": "lê blogs e fóruns, testa chá, melatonina e apps antes de pagar qualquer coisa"
+   },
+   {
+    "name": "só paga se o médico indicar",
+    "share": 0.15,
+    "how": "confia em profissional de saúde, desconfia de app sem aval"
+   },
+   {
+    "name": "caçador de promoção",
+    "share": 0.15,
+    "how": "espera desconto, compara preço com assinatura mensal de meditação"
+   },
+   {
+    "name": "lê todas as avaliações",
+    "share": 0.15,
+    "how": "procura reclamações e prova social antes de entregar cartão"
+   },
+   {
+    "name": "cansado e impulsivo",
+    "share": 0.15,
+    "how": "compra à noite, depois de uma noite ruim, se a promessa parecer concreta"
+   },
+   {
+    "name": "fiel ao remédio ou à melatonina",
+    "share": 0.1,
+    "how": "já tem rotina com remédio e desconfia que hábito resolva"
+   },
+   {
+    "name": "assinante de Calm ou Headspace",
+    "share": 0.1,
+    "how": "já paga meditação e acha que é o suficiente"
+   }
+  ],
+  "objections": [
+   "Pagar € 69 de uma vez por um programa de um app que não conheço",
+   "Restringir o tempo na cama vai me deixar mais cansado nas primeiras semanas",
+   "Não sei se funciona sem um terapeuta de verdade",
+   "Meus dados de saúde ficam com quem?",
+   "Já tem guia grátis em PDF e vídeo no YouTube",
+   "Não vou ter disciplina de preencher o diário toda manhã",
+   "Prefiro assinar algo mensal e cancelar quando quiser"
+  ],
+  "habits": [
+   "olha o celular na cama e acorda às 3h sem conseguir voltar a dormir",
+   "toma café depois do almoço e uma taça de vinho à noite",
+   "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google",
+   "usa o celular para tudo e prefere página web a instalar app"
+  ]
+ },
+ "pitch": "Sono em 6 Semanas: um programa de 6 semanas para quem demora a dormir ou acorda de madrugada e não volta a dormir.\nTodo dia de manhã você preenche um diário de 30 segundos; uma vez por semana o programa calcula a eficiência do seu sono e ajusta a sua janela de sono. Uma lição curta por dia, em texto, com a técnica de terapia cognitivo-comportamental para insônia, revisada por um profissional do sono.\nUma triagem no começo avisa e manda ao médico quem tem sinais de apneia, está grávida, trabalha em turnos ou dirige profissionalmente.\nO diário é grátis. O programa completo custa € 69 (ou US$ 79, ou R$ 249) uma vez só, sem renovação automática. Depois, a manutenção custa cerca de € 3,90 por mês, só se você quiser.\nNão é tratamento médico nem substitui consulta."
+}
