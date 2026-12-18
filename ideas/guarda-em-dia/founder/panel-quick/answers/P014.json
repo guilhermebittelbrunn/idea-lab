@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Con lo que gano, 65 dólares al año es plata que no sobra, y mi ex y yo ya nos arreglamos por WhatsApp con capturas. Seguro hay algo gratis de alguna asociación de familias o en las tiendas de apps.",
+  "objection": "Pagar por algo que ya hago gratis con WhatsApp, y que el otro padre tendría que instalar y aceptar también. Encima ni garantiza que el juez lo acepte.",
+  "would_change_my_mind": "Que fuera gratis o muy barato para mí y que mi ex no tuviera que pagar nada para usarlo.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}
