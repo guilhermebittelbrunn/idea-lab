@@ -1,0 +1,33 @@
+{
+  "business": "App de registros diários de APPCC/HACCP no celular para restaurantes pequenos (assinatura mensal por unidade)",
+  "target": "Dono ou gerente de restaurante, café ou padaria pequena com 1 a 5 unidades, na Espanha, em Portugal ou no Brasil, que hoje faz os registros de temperatura e limpeza em papel ou planilha",
+  "where": "Espanha, Portugal e Brasil, online",
+  "age": [28, 62],
+  "segments": [
+    {"name": "Dono de restaurante ou bar de uma unidade", "share": 0.50, "income": [1800, 4500]},
+    {"name": "Dono de padaria, café ou cozinha central (1 a 3 unidades)", "share": 0.30, "income": [2500, 6000]},
+    {"name": "Gerente de grupo pequeno (3 a 5 unidades)", "share": 0.20, "income": [3000, 7000]}
+  ],
+  "behaviours": [
+    {"name": "Papel na parede", "share": 0.25, "how": "Tem a folha de registro pendurada, preenche quando lembra e acha que isso basta."},
+    {"name": "Consultor resolve", "share": 0.20, "how": "Paga um consultor externo que entrega o plano APPCC e vem auditar; compra o que o consultor indicar."},
+    {"name": "Caçador de gratuito", "share": 0.20, "how": "Só instala app grátis ou com teste longo e desiste se pedir cartão."},
+    {"name": "Medo da inspeção", "share": 0.15, "how": "Já levou advertência ou conhece quem levou, e quer prova de que registrou."},
+    {"name": "Já usa PDV ou sistema", "share": 0.10, "how": "Quer o que vem dentro do sistema que já paga, sem app separado."},
+    {"name": "Equipe resiste", "share": 0.10, "how": "Os funcionários não usam celular no trabalho e rotatividade é alta."}
+  ],
+  "objections": [
+    "O papel funciona e é de graça",
+    "Já existe app grátis ou plano grátis que faz o registro",
+    "O fiscal nunca me pediu registro digital nem multou por isso",
+    "Meus funcionários não vão usar o celular na cozinha",
+    "Meu consultor já me entrega os modelos de registro",
+    "Há concorrente de 20 euros e eu não sei por que pagar 25"
+  ],
+  "habits": [
+    "você abre às 7h e fecha à meia-noite e quase não senta",
+    "seus funcionários trocam com frequência e usam o WhatsApp no turno",
+    "a última inspeção olhou os registros de temperatura da câmara fria",
+    "você paga o consultor de segurança alimentar uma vez por trimestre"
+  ]
+}
