@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu consultor já me entrega os modelos de registro e a gente preenche em papel há anos. Tenho medo de inspeção, mas trocar tudo por app em 3 ou 4 unidades dá trabalho e não sei se o fiscal aceita.",
+  "objection": "Pagar por unidade vezes 4 sai caro para o que eu ganho, e eu não sei se o inspetor aceita registro no celular no lugar do papel que o consultor já valida.",
+  "would_change_my_mind": "Meu consultor dizer que aceita e recomenda o app, ou ver uma inspeção real que aceitou o PDF sem problema.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 18,
+  "price_too_expensive": 30
+}

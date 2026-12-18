@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Zara",
+  "age": 45,
+  "segment": "Dono de padaria, café ou cozinha central (1 a 3 unidades)",
+  "income": 4000,
+  "behaviour": "Consultor resolve",
+  "behaviour_how": "Paga um consultor externo que entrega o plano APPCC e vem auditar; compra o que o consultor indicar.",
+  "objection": "Há concorrente de 20 euros e eu não sei por que pagar 25",
+  "habit": "você paga o consultor de segurança alimentar uma vez por trimestre"
+ },
+ {
+  "id": "P002",
+  "name": "Talia",
+  "age": 33,
+  "segment": "Dono de padaria, café ou cozinha central (1 a 3 unidades)",
+  "income": 4000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só instala app grátis ou com teste longo e desiste se pedir cartão.",
+  "objection": "Meu consultor já me entrega os modelos de registro",
+  "habit": "você paga o consultor de segurança alimentar uma vez por trimestre"
+ },
+ {
+  "id": "P003",
+  "name": "Nadia",
+  "age": 51,
+  "segment": "Gerente de grupo pequeno (3 a 5 unidades)",
+  "income": 3000,
+  "behaviour": "Já usa PDV ou sistema",
+  "behaviour_how": "Quer o que vem dentro do sistema que já paga, sem app separado.",
+  "objection": "Há concorrente de 20 euros e eu não sei por que pagar 25",
+  "habit": "a última inspeção olhou os registros de temperatura da câmara fria"
+ },
+ {
+  "id": "P004",
+  "name": "Wes",
+  "age": 57,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 2000,
+  "behaviour": "Papel na parede",
+  "behaviour_how": "Tem a folha de registro pendurada, preenche quando lembra e acha que isso basta.",
+  "objection": "O papel funciona e é de graça",
+  "habit": "a última inspeção olhou os registros de temperatura da câmara fria"
+ },
+ {
+  "id": "P005",
+  "name": "Ana",
+  "age": 35,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 4000,
+  "behaviour": "Equipe resiste",
+  "behaviour_how": "Os funcionários não usam celular no trabalho e rotatividade é alta.",
+  "objection": "Há concorrente de 20 euros e eu não sei por que pagar 25",
+  "habit": "você paga o consultor de segurança alimentar uma vez por trimestre"
+ },
+ {
+  "id": "P006",
+  "name": "Jonah",
+  "age": 46,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 2000,
+  "behaviour": "Já usa PDV ou sistema",
+  "behaviour_how": "Quer o que vem dentro do sistema que já paga, sem app separado.",
+  "objection": "Há concorrente de 20 euros e eu não sei por que pagar 25",
+  "habit": "você paga o consultor de segurança alimentar uma vez por trimestre"
+ },
+ {
+  "id": "P007",
+  "name": "Marco",
+  "age": 32,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 2000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só instala app grátis ou com teste longo e desiste se pedir cartão.",
+  "objection": "O papel funciona e é de graça",
+  "habit": "você abre às 7h e fecha à meia-noite e quase não senta"
+ },
+ {
+  "id": "P008",
+  "name": "Adrian",
+  "age": 43,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 3000,
+  "behaviour": "Equipe resiste",
+  "behaviour_how": "Os funcionários não usam celular no trabalho e rotatividade é alta.",
+  "objection": "Há concorrente de 20 euros e eu não sei por que pagar 25",
+  "habit": "você paga o consultor de segurança alimentar uma vez por trimestre"
+ },
+ {
+  "id": "P009",
+  "name": "Keisha",
+  "age": 53,
+  "segment": "Gerente de grupo pequeno (3 a 5 unidades)",
+  "income": 4000,
+  "behaviour": "Medo da inspeção",
+  "behaviour_how": "Já levou advertência ou conhece quem levou, e quer prova de que registrou.",
+  "objection": "Meus funcionários não vão usar o celular na cozinha",
+  "habit": "você paga o consultor de segurança alimentar uma vez por trimestre"
+ },
+ {
+  "id": "P010",
+  "name": "Victor",
+  "age": 61,
+  "segment": "Gerente de grupo pequeno (3 a 5 unidades)",
+  "income": 5000,
+  "behaviour": "Medo da inspeção",
+  "behaviour_how": "Já levou advertência ou conhece quem levou, e quer prova de que registrou.",
+  "objection": "Meu consultor já me entrega os modelos de registro",
+  "habit": "a última inspeção olhou os registros de temperatura da câmara fria"
+ },
+ {
+  "id": "P011",
+  "name": "Jordan",
+  "age": 38,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 4000,
+  "behaviour": "Papel na parede",
+  "behaviour_how": "Tem a folha de registro pendurada, preenche quando lembra e acha que isso basta.",
+  "objection": "O papel funciona e é de graça",
+  "habit": "você paga o consultor de segurança alimentar uma vez por trimestre"
+ },
+ {
+  "id": "P012",
+  "name": "Julian",
+  "age": 48,
+  "segment": "Dono de padaria, café ou cozinha central (1 a 3 unidades)",
+  "income": 4000,
+  "behaviour": "Consultor resolve",
+  "behaviour_how": "Paga um consultor externo que entrega o plano APPCC e vem auditar; compra o que o consultor indicar.",
+  "objection": "O papel funciona e é de graça",
+  "habit": "você abre às 7h e fecha à meia-noite e quase não senta"
+ },
+ {
+  "id": "P013",
+  "name": "Tomas",
+  "age": 49,
+  "segment": "Gerente de grupo pequeno (3 a 5 unidades)",
+  "income": 3000,
+  "behaviour": "Papel na parede",
+  "behaviour_how": "Tem a folha de registro pendurada, preenche quando lembra e acha que isso basta.",
+  "objection": "O papel funciona e é de graça",
+  "habit": "você paga o consultor de segurança alimentar uma vez por trimestre"
+ },
+ {
+  "id": "P014",
+  "name": "Malik",
+  "age": 55,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 2000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só instala app grátis ou com teste longo e desiste se pedir cartão.",
+  "objection": "Meus funcionários não vão usar o celular na cozinha",
+  "habit": "você abre às 7h e fecha à meia-noite e quase não senta"
+ },
+ {
+  "id": "P015",
+  "name": "Grace",
+  "age": 49,
+  "segment": "Dono de padaria, café ou cozinha central (1 a 3 unidades)",
+  "income": 4000,
+  "behaviour": "Papel na parede",
+  "behaviour_how": "Tem a folha de registro pendurada, preenche quando lembra e acha que isso basta.",
+  "objection": "Meu consultor já me entrega os modelos de registro",
+  "habit": "a última inspeção olhou os registros de temperatura da câmara fria"
+ },
+ {
+  "id": "P016",
+  "name": "Liam",
+  "age": 50,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 4000,
+  "behaviour": "Papel na parede",
+  "behaviour_how": "Tem a folha de registro pendurada, preenche quando lembra e acha que isso basta.",
+  "objection": "Meus funcionários não vão usar o celular na cozinha",
+  "habit": "seus funcionários trocam com frequência e usam o WhatsApp no turno"
+ },
+ {
+  "id": "P017",
+  "name": "Celine",
+  "age": 62,
+  "segment": "Dono de padaria, café ou cozinha central (1 a 3 unidades)",
+  "income": 4000,
+  "behaviour": "Consultor resolve",
+  "behaviour_how": "Paga um consultor externo que entrega o plano APPCC e vem auditar; compra o que o consultor indicar.",
+  "objection": "O papel funciona e é de graça",
+  "habit": "a última inspeção olhou os registros de temperatura da câmara fria"
+ },
+ {
+  "id": "P018",
+  "name": "Olivia",
+  "age": 50,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 4000,
+  "behaviour": "Consultor resolve",
+  "behaviour_how": "Paga um consultor externo que entrega o plano APPCC e vem auditar; compra o que o consultor indicar.",
+  "objection": "Meus funcionários não vão usar o celular na cozinha",
+  "habit": "você abre às 7h e fecha à meia-noite e quase não senta"
+ },
+ {
+  "id": "P019",
+  "name": "Maya",
+  "age": 52,
+  "segment": "Dono de restaurante ou bar de uma unidade",
+  "income": 3000,
+  "behaviour": "Medo da inspeção",
+  "behaviour_how": "Já levou advertência ou conhece quem levou, e quer prova de que registrou.",
+  "objection": "Meus funcionários não vão usar o celular na cozinha",
+  "habit": "seus funcionários trocam com frequência e usam o WhatsApp no turno"
+ },
+ {
+  "id": "P020",
+  "name": "Oscar",
+  "age": 57,
+  "segment": "Dono de padaria, café ou cozinha central (1 a 3 unidades)",
+  "income": 3000,
+  "behaviour": "Caçador de gratuito",
+  "behaviour_how": "Só instala app grátis ou com teste longo e desiste se pedir cartão.",
+  "objection": "O fiscal nunca me pediu registro digital nem multou por isso",
+  "habit": "seus funcionários trocam com frequência e usam o WhatsApp no turno"
+ }
+]
