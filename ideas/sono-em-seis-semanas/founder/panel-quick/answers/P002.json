@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ganho 26.000 dólares por ano e 69 euros de uma vez, sem avaliações de ninguém para ler, é muito para entregar o cartão. Eu prefiro algo mensal que possa cancelar, e aqui não vejo prova social nenhuma.",
+  "objection": "Não há avaliações nem casos reais para eu comparar. Como sei que o método funciona e não é só mais uma app que vai ficar parada depois de duas semanas, com 69 euros já gastos?",
+  "would_change_my_mind": "Muitas avaliações verificadas e independentes, ou uma opção mensal de uns 10 a 12 euros com cancelamento, ou garantia de devolução se não melhorar.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 60,
+  "price_too_expensive": 90
+}

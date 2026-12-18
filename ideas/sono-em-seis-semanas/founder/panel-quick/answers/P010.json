@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "US$ 79 é muito para mim, e eu já acho de graça guia em PDF e vídeo no YouTube sobre terapia para insônia. Eu usaria o diário grátis e ficaria por aí.",
+  "objection": "Pagar US$ 79 por lições em texto que eu provavelmente consigo montar sozinho com blogs e fóruns. Não sei se o ajuste da janela de sono vale tanto.",
+  "would_change_my_mind": "Um preço perto de US$ 25 a 30, ou garantia de devolução, ou ver que o ajuste semanal funciona de verdade para alguém como eu, com depoimentos reais.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

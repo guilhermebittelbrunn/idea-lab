@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu só pago por saúde se o médico indicar, e aqui é um app/página sem aval do meu médico. A revisão por um profissional do sono que ninguém conheço não me convence.",
+  "objection": "Restringir o tempo na cama vai me deixar mais cansada nas primeiras semanas, e eu não ia fazer isso sem um médico me acompanhando.",
+  "would_change_my_mind": "Meu médico me indicar o programa ou ele ser coberto/recomendado por um profissional de saúde que eu conheço.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 80,
+  "price_too_expensive": 150
+}
