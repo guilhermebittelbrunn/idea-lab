@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo Chekin para los registros y no voy a cambiar lo que funciona por una web que no conozco. Tampoco me hace gracia que mis huéspedes suban su pasaporte a un sitio nuevo.",
+  "objection": "Que el huésped suba su documento a una web que no conozco, y que nadie me diga dónde se guardan esos datos.",
+  "would_change_my_mind": "Que se integre con Chekin o con el PMS que ya uso, para no tener que copiar nada en otro sitio.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo Chekin para el registro y no me compensa mover a los huéspedes a otra web por 5 € por vivienda. Me cuesta confiar en que un desconocido guarde pasaportes y datos sensibles, y sigo sin saber quién responde si hay un problema con la Policía.",
+  "objection": "Que el huésped suba su documento a una web que no conozco, y que el responsable de esos datos sea ellos y no yo.",
+  "would_change_my_mind": "Que estuviera integrado con Chekin o con mi PMS, o que me dieran una prueba con mis propios huéspedes sin tocar el registro que ya hago.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

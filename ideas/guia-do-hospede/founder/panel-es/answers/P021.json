@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Lo que me quitaría trabajo, que es meter los datos en el SES, no lo hace: yo tengo que subirlos igual. Y que el huésped suba el DNI o el pasaporte a un enlace de terceros me pone nervioso con el RGPD; si se queja, me lo como yo.",
+  "objection": "Si el producto solo prepara los datos y tengo que subirlos yo, ¿de qué me sirve pagar? Y los documentos de los huéspedes pasando por una web externa, ¿quién responde si hay una filtración?",
+  "would_change_my_mind": "Que envíen ellos los datos al SES por mí, con un contrato de encargado de tratamiento y una política de borrado que pueda enseñar a un huésped.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

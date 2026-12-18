@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Mi huésped no va a subir su pasaporte o DNI a una web que no conozco. Y aunque lo haga, yo todavía tengo que subir los datos al SES.Hospedajes a mano, así que el ahorro de tiempo no es claro.",
+  "objection": "Que el huésped suba su documento a una web desconocida. Si tengo que explicarle eso cada vez, pierdo más tiempo del que me ahorra.",
+  "would_change_my_mind": "Que el registro en SES.Hospedajes lo haga la propia web por mí, o que me demuestren con mis propias reservas que ahorro tiempo de verdad.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1,
+  "price_expensive": 6,
+  "price_too_expensive": 9
+}

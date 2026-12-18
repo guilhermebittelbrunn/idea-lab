@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Tengo 2 o 3 viviendas y ahora todo sale por WhatsApp; no quiero instalar ni aprender otra web. Y lo que me preocupa es que el huésped suba su documento a un sitio que no conoce.",
+  "objection": "El huésped no va a querer subir su documento a una web que no conoce.",
+  "would_change_my_mind": "Que el registro me lo dejen hacer desde WhatsApp, sin entrar en otra web, y que me muestren que los datos del huésped se borran de verdad.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

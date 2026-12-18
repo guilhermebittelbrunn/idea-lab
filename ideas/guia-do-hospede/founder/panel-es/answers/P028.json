@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tengo 2 o 3 viviendas y cada una me costaría 5 € al mes, así que pagaría 10 o 15 € al mes por algo que todavía me obliga a subir los datos al SES yo misma. Con el Wi-Fi y las normas puedo seguir mandando un mensaje como siempre y no me compensa pagar por eso.",
+  "objection": "Si al final tengo que subir yo los datos al SES, ¿cuánto tiempo me ahorra de verdad? Y no me fío de que se borren los datos de los huéspedes si lo maneja otra empresa.",
+  "would_change_my_mind": "Que el envío al SES salga solo, sin que yo suba nada, y que me enseñen cómo se borran los datos de los huéspedes.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

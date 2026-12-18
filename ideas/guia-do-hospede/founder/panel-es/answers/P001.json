@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me interesa que me quiten el registro de las once de la noche, pero no pago por una web que no conozco para que mis huéspedes suban el pasaporte. Si algo sale mal con sus datos, el problema lo tengo yo como anfitrión.",
+  "objection": "El huésped no va a querer subir su documento a una web que no conoce, y encima yo tendría que confiar en que la borran después de la estancia.",
+  "would_change_my_mind": "Que alguien de confianza en el sector (una gestora o una asociación de anfitriones) la use y me enseñe cómo guarda y borra los datos, o que se integre con el PMS que ya uso.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

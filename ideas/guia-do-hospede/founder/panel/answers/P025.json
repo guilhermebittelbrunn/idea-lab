@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho um formulário no Google Forms que monto para cada reserva e funciona. Mandar a senha do Wi-Fi e o código da porta pelo WhatsApp é chato, mas eu já faço isso e não vejo um problema grande que me force a trocar.",
+  "objection": "Não vejo o ganho suficiente para pagar R$ 19 por imóvel por mês. Com 2 ou 3 imóveis são R$ 38 a R$ 57 todo mês, e eu alugo poucas vezes, então a conta não fecha para mim.",
+  "would_change_my_mind": "Se a lista saísse direto no formato que a portaria do meu prédio pede e eu não precisasse conferir nada na mão, eu pagaria.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 19,
+  "price_too_expensive": 30
+}

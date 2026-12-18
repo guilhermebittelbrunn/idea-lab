@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya lo resuelvo por WhatsApp y copio los datos a mano en la web del Ministerio. Esto me obliga a cambiar cómo lo hago y sigo teniendo que subir los datos yo, así que no me quito el trabajo que me importa.",
+  "objection": "Que tenga que pagar cada mes por algo que no envía los datos al Ministerio por mí. Si alquilo pocas veces, el cargo mensual pesa más que el ahorro de tiempo.",
+  "would_change_my_mind": "Que el registro en SES.Hospedajes se haga solo, sin que yo tenga que subir nada a mano.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

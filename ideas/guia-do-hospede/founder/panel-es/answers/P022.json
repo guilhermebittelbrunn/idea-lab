@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Tengo pocas reservas, así que el registro me lleva poco tiempo. Y el huésped no va a querer subir su pasaporte a una web que no conoce; lo primero que pensaría es que le piden datos sensibles para una guía de Wi-Fi.",
+  "objection": "Que mis huéspedes suban su documento a una web desconocida, y no sé quién lo guarda ni cuánto tiempo.",
+  "would_change_my_mind": "Ver quién es la empresa, dónde se guardan los documentos y una confirmación clara de que se borran después de la estancia, con sello de protección de datos.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

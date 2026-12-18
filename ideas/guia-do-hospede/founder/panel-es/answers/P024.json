@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me ahorraría tiempo con el registro de las once de la noche, pero el dato que más me preocupa es el documento del huésped. Si yo no conozco esta web, menos lo va a conocer él, y no voy a meter el DNI de mis clientes en una herramienta nueva sin saber quién la tiene detrás.",
+  "objection": "El huésped no va a querer subir su documento a una web que no conoce. Y encima tengo que subir yo los datos al SES, así que no me quito el trabajo del todo.",
+  "would_change_my_mind": "Que alguien de confianza en el sector la use y me diga que los huéspedes no se echan atrás, y que el borrado de datos esté claro por escrito.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

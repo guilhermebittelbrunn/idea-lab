@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu resolvo tudo no WhatsApp e já tenho o meu jeito, que funciona. Não vou pedir para o hóspede subir documento num site que eu não conheço, e ainda ter que instalar ou cadastrar algo por causa disso.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece. Quem vai levar a bronca se algo der errado sou eu.",
+  "would_change_my_mind": "Ver a administradora do prédio aceitar esse formato da lista e um exemplo real de como os dados são apagados depois da estadia.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

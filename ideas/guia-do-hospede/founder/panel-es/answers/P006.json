@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Con 2 o 3 viviendas el registro me come tiempo a las once de la noche, y el pre-check-in me ahorraría teclear. Pero hoy lo hago gratis con WhatsApp y la web del Ministerio, y no pago 5 euros por vivienda para seguir subiendo los datos yo mismo.",
+  "objection": "Me da desconfianza meter pasaportes y datos de huéspedes en la web de un tercero, y encima tendría que subir los datos al Ministerio igual.",
+  "would_change_my_mind": "Probarlo un mes con una vivienda y comprobar que me ahorra tiempo de verdad y que los datos quedan bien protegidos y borrados después de la estancia.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 2,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já mando a lista da portaria pelo WhatsApp e o porteiro aceita. Com 4 a 20 imóveis, uso a planilha e o grupo dos anfitriões, e não vejo motivo para pagar por um link que faz o mesmo trabalho.",
+  "objection": "Se o hóspede preenche documentos num link de terceiro, quem garante que esses dados ficam seguros e que o porteiro aceita o formato sem eu precisar reenviar nada?",
+  "would_change_my_mind": "Se o porteiro do meu prédio aceitar a lista gerada direto, sem eu ter que redigitar, e se eu pagar só pelos imóveis que estiverem alugados no mês.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}

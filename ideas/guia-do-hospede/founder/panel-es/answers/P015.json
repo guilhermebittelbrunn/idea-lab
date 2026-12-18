@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Con una o dos reservas al mes, pagar 5 € todos los meses por el pre-check-in no me cuadra. Lo gratis con la marca ya me sirve para la guía, y el registro del SES lo sigo subiendo yo.",
+  "objection": "Que me cobren cada mes aunque alquile pocas veces, y que al final igual tenga que subir yo los datos al SES.",
+  "would_change_my_mind": "Que se pague solo por estancia o que el ahorro de tiempo en el registro de madrugada sea real y no lo tenga que hacer yo.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 6,
+  "price_too_expensive": 9
+}

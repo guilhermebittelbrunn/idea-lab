@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho um Google Forms e uma planilha que funcionam, e mando a lista para a portaria pelo WhatsApp sem drama. Pagar R$ 19 por imóvel por mês para trocar algo que funciona não me convence, principalmente nos meses em que alugo pouco.",
+  "objection": "Não vejo a diferença de jeito nenhum: meu formulário já coleta nome, documento e placa, e a portaria aceita. Se eu pagar, quero ver que o hóspede preenche mais rápido ou que a portaria para de reclamar.",
+  "would_change_my_mind": "Mostrar que a lista pronta evita retrabalho com a portaria ou que o hóspede preenche em menos tempo do que no meu formulário.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 19,
+  "price_too_expensive": 25
+}

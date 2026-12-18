@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya tengo forma de pasar los datos al SES y la oferta no me quita el trabajo: igual tengo que subirlos yo al registro. Lo que me ahorra, unos minutos por huésped, no me convence a pagar 5 € al mes por vivienda.",
+  "objection": "Si no envía nada al Ministerio por mí, ¿cuánto tiempo me ahorra de verdad? Me llegan los datos ordenados, pero sigo subiéndolos a mano.",
+  "would_change_my_mind": "Que la herramienta suba los datos al SES.Hospedajes sin que yo haga nada.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

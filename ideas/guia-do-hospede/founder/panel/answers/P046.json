@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho um Google Forms com os dados do hóspede e mando a lista pela planilha. Funciona, e a portaria aceita do jeito que eu mando. Não vejo motivo para pagar R$ 19 por imóvel só para trocar uma coisa que já resolve.",
+  "objection": "Não preciso de outra ferramenta para algo que o meu formulário já faz. Se eu migrar, perco tempo ajustando tudo de novo.",
+  "would_change_my_mind": "Se o síndico ou a portaria passasse a exigir um formato específico que o meu formulário não gera, e a lista pronta resolvesse isso sem trabalho meu.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

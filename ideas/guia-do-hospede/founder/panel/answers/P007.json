@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu mando a senha do Wi-Fi e o código da porta por mensagem toda reserva e ainda não vejo a economia de tempo que me faça pagar. Se o hóspede tiver que subir documento num site que não conhece, ele reclama comigo antes de chegar, e isso me dá mais trabalho do que o que eu economizo.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece.",
+  "would_change_my_mind": "Ver uma lista pronta funcionando num prédio parecido com o meu, com hóspedes preenchendo em poucos minutos sem reclamar.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

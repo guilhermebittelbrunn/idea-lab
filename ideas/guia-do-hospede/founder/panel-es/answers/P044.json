@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso Chekin para el registro y me funciona. Cambiar de herramienta me da pereza, y a las once de la noche lo que menos quiero es aprender otra cosa nueva.",
+  "objection": "Si ya tengo Chekin, ¿para qué pagar 5 € por vivienda por algo que solo me ordena datos que ya subo yo? Y no me queda claro si me ahorra tanto tiempo como para justificarlo.",
+  "would_change_my_mind": "Que se integre con Chekin o con el PMS que ya uso, para no tener que volver a subir nada a mano.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

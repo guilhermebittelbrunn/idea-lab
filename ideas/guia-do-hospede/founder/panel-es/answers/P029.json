@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo un programa que registra a los viajeros y me cuesta cambiarlo por pereza. Si mi PMS o mi gestor ya mandan los datos al SES.Hospedajes, esto me añade un paso más, no me quita trabajo.",
+  "objection": "Al final tengo que subir yo los datos al SES, así que no me ahorra el paso que más me importa. Además no sé qué pasa con mis datos de huéspedes fuera de mi programa actual.",
+  "would_change_my_mind": "Que se conecte con mi PMS o mi gestor y mande los datos al SES sin que yo tenga que hacer nada, y que cueste igual o menos que lo que pago ahora.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

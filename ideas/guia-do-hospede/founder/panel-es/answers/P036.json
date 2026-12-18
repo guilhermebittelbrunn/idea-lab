@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Tengo una vivienda y ya me cuesta bastante registrar a los huéspedes a tiempo. Pero que el huésped suba el DNI o el pasaporte a un enlace me da miedo con el RGPD, y encima tendría que subir yo los datos al SES, así que no me quitan el trabajo de noche.",
+  "objection": "Que mis huéspedes suban su DNI o pasaporte a una web que no conozco, y que me pueda caer una multa por cómo se guardan esos datos, aunque digan que se borran al terminar la estancia.",
+  "would_change_my_mind": "Que me demuestren por escrito que los documentos no se guardan en ningún sitio después de registrarlos y que el envío al Ministerio lo hacen ellos, sin que yo tenga que subir nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 4,
+  "price_too_expensive": 6
+}

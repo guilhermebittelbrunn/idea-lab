@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu resolvo tudo no WhatsApp e copio os dados para a portaria. Mandar hóspede subir RG e placa num site que eu não conheço é pedir problema, e quem leva a culpa quando vaza sou eu, não o site.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece, e eu não sei quem opera isso nem onde esses dados ficam.",
+  "would_change_my_mind": "Se a portaria do meu prédio já aceitasse a lista nesse formato e eu visse uma empresa com nome, CNPJ e política de dados clara antes de pedir qualquer documento.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

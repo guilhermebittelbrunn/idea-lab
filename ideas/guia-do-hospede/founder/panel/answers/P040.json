@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A portaria me pega de surpresa, mas eu já me viro com WhatsApp e uma planilha. Mais um link para o hóspede preencher é mais uma coisa para eu acompanhar e explicar.",
+  "objection": "Não quero mais uma ferramenta para aprender. Se eu tiver que cobrar cada hóspede para preencher o link, eu mesma vou acabar fazendo a lista.",
+  "would_change_my_mind": "Ver um hóspede real preenchendo o link sem eu precisar pedir, e a lista chegando pronta na portaria sem eu mexer em nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

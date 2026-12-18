@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Yo ya me apaño con WhatsApp y copio los datos a mano en la web del Ministerio. Lo que me ofrecen me sigue obligando a subir yo los datos, así que no me quito ningún trabajo de encima, y encima tengo que aprender una herramienta nueva.",
+  "objection": "Que al final sigo tecleando lo mismo en el Ministerio. Pagar por ordenarme datos que yo mismo tengo que subir no me parece un ahorro.",
+  "would_change_my_mind": "Que la herramienta enviara los datos al Ministerio por mí, sin que yo tenga que tocar nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 6,
+  "price_too_expensive": 10
+}

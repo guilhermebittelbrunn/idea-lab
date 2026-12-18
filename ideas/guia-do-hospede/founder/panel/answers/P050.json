@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já resolvo tudo no WhatsApp: pego os dados do hóspede e mando para o porteiro. Não vejo o que muda que valha pagar, e não quero que passaporte e placa de carro fiquem num link de terceiros.",
+  "objection": "Quem garante que os documentos dos hóspedes ficam seguros num site que eu nem conheço? E se o Airbnb já coleta isso, por que pagar de novo?",
+  "would_change_my_mind": "Se a portaria aceitasse a lista impressa ou no WhatsApp sem eu ter que digitar nada, e se os dados sumissem de verdade depois da estadia, eu experimentaria no meu imóvel de graça.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

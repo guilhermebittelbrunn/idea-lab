@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso Chekin para el registro y no quiero otra herramienta. Lo que me duele es subir los datos al SES yo, y esto tampoco lo hace por mí.",
+  "objection": "Si al final tengo que subir yo los datos al Ministerio, ¿qué me ahorra esto frente a lo que ya tengo con Chekin?",
+  "would_change_my_mind": "Que envíe los datos al SES.Hospedajes solo, sin que tenga que subirlos yo.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 3,
+  "price_too_expensive": 4
+}

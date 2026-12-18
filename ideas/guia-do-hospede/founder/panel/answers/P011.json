@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho o Google Forms e a planilha, e mando a lista pelo WhatsApp de graça. Não vejo o que eu pagaria a mais além de deixar a coisa mais bonitinha.",
+  "objection": "Se eu pago, o sistema vai ser mais uma coisa para aprender e manter. Hoje eu já sei fazer e funciona.",
+  "would_change_my_mind": "Se a portaria exigir um formato que o meu formulário não consegue gerar, e a lista pronta evitar que eu seja chamado de novo.",
+  "price_too_cheap": 0,
+  "price_cheap": 8,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

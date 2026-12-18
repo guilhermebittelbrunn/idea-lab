@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Me ahorra poco: sigo teniendo que subir los datos al SES yo mismo, y lo de la contraseña del Wi-Fi ya lo mando por mensaje sin pensarlo. Por 5 € por vivienda al mes, con 4 o 10 pisos, no veo el ahorro de tiempo claro.",
+  "objection": "Que no envía nada al Ministerio: me sigue tocando subir los datos a mano, así que no sé cuánto tiempo me quita de verdad.",
+  "would_change_my_mind": "Que el producto envíe los datos al SES por mí, o que me demuestre con mis propias reservas cuántos minutos ahorro al mes.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

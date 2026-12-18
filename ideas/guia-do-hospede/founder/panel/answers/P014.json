@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu entendo a lista pronta para a portaria, mas não quero que hóspede mande documento por link. Com 2 ou 3 imóveis e poucas locações por mês, R$ 19 por imóvel ainda pesa, e eu ficaria com o grátis de 1 imóvel para testar.",
+  "objection": "Pedir documento e placa por link me deixa com medo de LGPD e de o hóspede reclamar. Quem garante onde esses dados ficam e que alguém não vaza isso?",
+  "would_change_my_mind": "Ver que a portaria aceita a lista desse formato e que o link é seguro e apaga os dados de verdade depois da estadia, com isso escrito de forma clara.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

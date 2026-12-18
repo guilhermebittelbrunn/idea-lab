@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não vou pagar para pedir documento de hóspede por um site que eu não conheço. Se o hóspede desconfiar, quem leva a culpa sou eu, e a nota cai.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece, e eu não quero ser a dona que mandou isso sem avisar.",
+  "would_change_my_mind": "Ver que o formulário já foi usado por outros anfitriões do meu tipo e que a portaria aceita a lista sem reclamar.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

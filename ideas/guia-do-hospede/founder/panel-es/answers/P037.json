@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Yo lo resuelvo todo por WhatsApp y copio los datos a mano en la web del Ministerio. Si esto no manda nada al Ministerio por mí, sigo haciendo lo mismo y solo cambio de sitio donde miro los nombres.",
+  "objection": "Que no envíe los datos al Ministerio. Sigo copiando a mano, así que no me quito el trabajo que me importa, y encima pago cada mes.",
+  "would_change_my_mind": "Que suba los datos solos al SES.Hospedajes, sin que yo tenga que copiar nada.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1,
+  "price_expensive": 4,
+  "price_too_expensive": 8
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso Chekin para el registro de viajeros y me funciona. Otra herramienta para lo mismo me parece duplicar gasto y trabajo, aunque el registro a las once de la noche me fastidia.",
+  "objection": "No veo qué hace esto que Chekin no haga ya. Si sigo teniendo que subir los datos al SES yo, el ahorro de tiempo no está claro.",
+  "would_change_my_mind": "Que de verdad sustituya el registro en el SES o se integre con Chekin sin que yo teclee nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

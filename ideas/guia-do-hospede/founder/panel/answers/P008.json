@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho meu formulário no Google Forms e uma planilha que funcionam. Não quero pagar nem aprender mais uma ferramenta só para mudar o jeito que eu já faço.",
+  "objection": "Mais um sistema para configurar e manter, e eu ainda teria que mandar a lista para a portaria do mesmo jeito.",
+  "would_change_my_mind": "Se a lista saísse pronta no formato da portaria sem eu precisar mexer em nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

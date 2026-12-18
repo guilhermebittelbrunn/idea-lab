@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya tengo el PMS o el gestor que manda los datos al SES.Hospedajes, así que el paso que me venden ya lo hace otro. No veo qué me quitan de encima que hoy me falte, y no pago 5 € al mes por eso.",
+  "objection": "Si mi gestor ya envía los datos, esto es una segunda herramienta para lo mismo, y encima dice que no envía nada al Ministerio por mí.",
+  "would_change_my_mind": "Que me quite el trabajo de contestar al huésped por el código de la puerta y los datos de llegada, y que eso no me cueste más de lo que ya pago al gestor.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1,
+  "price_expensive": 4,
+  "price_too_expensive": 6
+}

@@ -1,0 +1,87 @@
+{
+ "n": 50,
+ "seed": 4102,
+ "customer": {
+  "business": "Guía del Huésped (guía de la casa por enlace y pre-check-in con datos listos para el registro de viajeros)",
+  "target": "Anfitrión de alquiler vacacional en España con 1 a 20 viviendas, sin PMS completo, que anuncia en Airbnb o Booking y tiene que registrar a los viajeros en el SES.Hospedajes",
+  "where": "España: ciudades de costa y grandes ciudades, anuncios en Airbnb y Booking",
+  "age": [
+   28,
+   65
+  ],
+  "segments": [
+   {
+    "name": "Dueño de 1 vivienda (ingreso extra)",
+    "share": 0.4,
+    "income": [
+     18000,
+     45000
+    ]
+   },
+   {
+    "name": "Dueño de 2 o 3 viviendas",
+    "share": 0.3,
+    "income": [
+     30000,
+     80000
+    ]
+   },
+   {
+    "name": "Pequeño gestor de 4 a 20 viviendas",
+    "share": 0.3,
+    "income": [
+     40000,
+     120000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Lo resuelve todo por WhatsApp",
+    "share": 0.25,
+    "how": "Pide los datos por el chat y los copia a mano en la web del Ministerio, sin querer instalar nada."
+   },
+   {
+    "name": "Ya usa Chekin, Check-in Scan o el PMS",
+    "share": 0.2,
+    "how": "Ya paga o usa una herramienta de registro de viajeros y cambiarla le da pereza."
+   },
+   {
+    "name": "Sensible al precio",
+    "share": 0.2,
+    "how": "Solo paga si el ahorro de tiempo es claro y no cambia lo gratis por algo de pago sin verlo."
+   },
+   {
+    "name": "Perfeccionista con las valoraciones",
+    "share": 0.15,
+    "how": "Cuida cada detalle porque una mala nota hunde el anuncio."
+   },
+   {
+    "name": "Alquila pocas veces al mes",
+    "share": 0.1,
+    "how": "Tiene fechas sueltas y pocas reservas."
+   },
+   {
+    "name": "Desconfía de pedir documentos",
+    "share": 0.1,
+    "how": "Teme el RGPD y que el huésped se queje de subir el DNI o el pasaporte por un enlace."
+   }
+  ],
+  "objections": [
+   "Ya uso Chekin o Check-in Scan para el registro y no quiero otra herramienta",
+   "Mi PMS o mi gestor ya envía los datos al SES.Hospedajes",
+   "Con WhatsApp y la web del Ministerio lo hago gratis aunque pierda tiempo",
+   "El producto solo prepara los datos: tengo que subirlos yo, no se envían solos",
+   "Pagar todos los meses pesa si alquilo pocas veces",
+   "El huésped no va a querer subir su documento a una web que no conoce",
+   "No quiero aprender otra herramienta más"
+  ],
+  "habits": [
+   "respondes al huésped por el chat de Airbnb entre una tarea y otra",
+   "has tenido que registrar a un huésped a las once de la noche para no pasarte de las 24 horas",
+   "mandas la contraseña del Wi-Fi y el código de la puerta por mensaje en cada reserva",
+   "estás en un grupo de anfitriones en Facebook o WhatsApp"
+  ]
+ },
+ "pitch": "Guía del Huésped: el huésped rellena en un enlace nombres, documento y datos de llegada antes de venir, y tú recibes los datos ya ordenados en el formato del registro de viajeros (SES.Hospedajes) para que los subas tú, sin teclearlos.\nEl mismo enlace es la guía de la casa (Wi-Fi, normas, check-out) y solo muestra el código de la puerta el día de la llegada.\nLos datos del huésped se borran después de la estancia.\nGratis para 1 vivienda solo con la guía, con la marca al pie. Con el pre-check-in y el código el día de la llegada: 5 € por vivienda al mes, sin permanencia. No envía los datos al Ministerio por ti."
+}

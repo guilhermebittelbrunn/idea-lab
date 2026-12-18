@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo un sistema para registrar a los viajeros y, aunque me canse, no pienso meter los documentos de mis huéspedes en una web que no conozco. Lo que más me preocupa es que la página pide el DNI o el pasaporte y yo tengo que responder por esos datos.",
+  "objection": "El huésped no va a querer subir su documento a una web que no conoce, y yo no sé quién hay detrás ni dónde se guardan esos datos.",
+  "would_change_my_mind": "Que la empresa sea conocida, que tenga un contrato y una política de protección de datos clara, y que se pueda probar un par de estancias sin pagar.",
+  "price_too_cheap": 0,
+  "price_cheap": 2,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

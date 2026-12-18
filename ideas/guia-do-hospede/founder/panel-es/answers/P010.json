@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Lo de registrar a los huéspedes me quita el sueño, pero no voy a pedir DNI o pasaporte por un enlace que no conozco y que me deja a mí como responsable ante la Agencia de Protección de Datos si algo sale mal. Pagar cinco euros por vivienda cada mes, sin saber de quién es la plataforma ni quién responde, no me convence.",
+  "objection": "Si el huésped sube el pasaporte a un enlace y se filtra o se queja, la responsabilidad me cae a mí, y no veo de quién es la plataforma ni qué garantías da.",
+  "would_change_my_mind": "Un contrato de encargado del tratamiento conforme al RGPD, con dónde se guardan los datos, quién los trata y la prueba de que se borran, y poder probarlo en una vivienda antes de pagar nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

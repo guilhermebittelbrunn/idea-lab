@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Me ahorra algo de tecleo, pero yo sigo subiendo los datos al SES.Hospedajes a mano, así que el trabajo que más me pesa queda igual. Por 5 € al mes por vivienda no lo veo claro.",
+  "objection": "Que el producto solo prepara los datos y yo tengo que subirlos igual; no se envían solos, así que no me quita el paso que me lleva el tiempo.",
+  "would_change_my_mind": "Que enviara los datos al SES.Hospedajes por mí, sin que yo tenga que entrar en la web del Ministerio.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 7,
+  "price_too_expensive": 10
+}

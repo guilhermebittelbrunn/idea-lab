@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya mando el Wi-Fi y el código por mensaje y no me da problemas. Pedir DNI o pasaporte por un enlace me suena a que me meto en un lío con el RGPD, y no quiero que el huésped se queje de que le pido documentos por internet.",
+  "objection": "Que el huésped suba su DNI o pasaporte a una web de un tercero y yo sea el responsable si algo sale mal. Y encima tengo que subir yo los datos al SES, así que no me quito el trabajo.",
+  "would_change_my_mind": "Que me lo confirmen por escrito: dónde se guardan los datos, quién es el responsable del tratamiento y que la empresa cumple el RGPD, y que el huésped lo vea sin problema.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 15
+}

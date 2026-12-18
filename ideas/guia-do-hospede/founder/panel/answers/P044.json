@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Alugo poucas vezes por mês, então R$ 19 por imóvel todo mês paga por um serviço que uso em poucas reservas. O guia grátis já resolve a parte de Wi-Fi e regras, e a lista da portaria eu consigo mandar pelo WhatsApp sem pagar.",
+  "objection": "Não vejo quanto isso me economiza de verdade: com pouco volume, o trabalho que sobra é pequeno e a mensalidade fixa pesa mais do que a economia.",
+  "would_change_my_mind": "Se o volume de reservas subisse a ponto de eu mandar a lista e o código toda semana, e o preço ficasse abaixo de R$ 10 por mês.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 15
+}

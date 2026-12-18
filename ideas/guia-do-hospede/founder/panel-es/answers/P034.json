@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Con una sola vivienda y pocas reservas al mes, pagar 5 € todos los meses por algo que hoy hago en diez minutos no me compensa. La guía gratis me sirve, la parte de pago no la veo clara.",
+  "objection": "Pagar todos los meses pesa si alquilo pocas veces, y además no tengo claro cuánto tiempo me ahorra de verdad frente a copiar los datos yo mismo en el SES.",
+  "would_change_my_mind": "Que me enseñaran cuántas horas al mes me quita de encima con mis reservas, o que el cobro fuera por reserva y no por mes.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 6,
+  "price_too_expensive": 10
+}

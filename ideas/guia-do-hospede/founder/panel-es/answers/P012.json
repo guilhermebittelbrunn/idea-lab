@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi sistema para el registro de viajeros y mi gestor se encarga del SES.Hospedajes. Cambiar de herramienta para ahorrarme teclear datos no me compensa, sobre todo si no envía nada al Ministerio por mí.",
+  "objection": "Si no envía los datos al SES.Hospedajes, sigo teniendo que subirlos yo. ¿Qué me ahorra de verdad frente a lo que ya hago?",
+  "would_change_my_mind": "Que se conecte con mi PMS o con mi gestor y envíe el registro al SES.Hospedajes sin que yo tenga que subir nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 6,
+  "price_too_expensive": 12
+}

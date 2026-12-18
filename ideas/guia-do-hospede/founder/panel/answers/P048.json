@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já resolvo com WhatsApp e Google Forms de graça, e o hóspede responde no chat mesmo. Pagar R$ 19 por algo que eu faço em dez minutos não faz sentido para um imóvel só.",
+  "objection": "Não quero que um hóspede mande documento por link de um site que não conheço. Com a LGPD, se algo vazar ou ele reclamar, a responsabilidade cai em mim.",
+  "would_change_my_mind": "Se a plataforma se responsabilizasse pelo tratamento dos documentos e já viesse com um termo de consentimento pronto para o hóspede aceitar.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 19,
+  "price_too_expensive": 30
+}

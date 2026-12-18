@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso Chekin para el registro y no quiero tener dos herramientas para lo mismo. Si el enlace solo sirve para mandar la guía de la casa, me sirve un PDF; no veo que me quite trabajo real.",
+  "objection": "No me queda claro si esto me ahorra algo frente a Chekin o si tengo que volver a meter los datos en otro sitio. Y el 'no envía los datos al Ministerio por ti' me suena a que sigo haciendo lo mismo.",
+  "would_change_my_mind": "Que me demuestren que puedo quitar Chekin o que el formato SES sale listo para subir sin tocar nada, probado con mis propias reservas.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

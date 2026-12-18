@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já mando o Wi-Fi e o código da porta por mensagem a cada reserva e funciona. Pelo que entendi, o básico (guia com Wi-Fi e regras) é grátis para um imóvel, e eu não tenho motivo para pagar pelo resto sem testar antes.",
+  "objection": "O Airbnb ou meu PMS vão fazer isso de graça. Se eu pagar, preciso ter certeza de que a lista da portaria não vai me dar mais trabalho do que o que eu já faço.",
+  "would_change_my_mind": "Se a lista da portaria já chegasse pronta no formato que o síndico do meu prédio exige, sem eu precisar retrabalhar nada, e se o código da porta só aparecesse no dia do check-in.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

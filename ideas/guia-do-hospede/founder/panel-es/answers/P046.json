@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "La guía gratis con la marca me vale para el Wi-Fi y las normas, pero pagar 5 € al mes para el pre-check-in pesa si alquilo pocas veces. Con 60 € al año por una sola vivienda, no lo veo claro.",
+  "objection": "Que cobren cada mes aunque alquile tres o cuatro veces al año, y que no hagan el envío al Ministerio, que es lo que de verdad me quitaría trabajo.",
+  "would_change_my_mind": "Que me lo dejaran probar varios meses sin cobrar, o que la cuota bajara mucho cuando alquilo poco.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 3,
+  "price_too_expensive": 4
+}

@@ -1,0 +1,193 @@
+{
+ "business": "Guía del Huésped (guía de la casa por enlace y pre-check-in con datos listos para el registro de viajeros)",
+ "seed": 4102,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 0,
+ "passes": 50,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Dueño de 1 vivienda (ingreso extra)",
+   20,
+   0.0
+  ],
+  [
+   "Pequeño gestor de 4 a 20 viviendas",
+   15,
+   0.0
+  ],
+  [
+   "Dueño de 2 o 3 viviendas",
+   15,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Perfeccionista con las valoraciones",
+   7,
+   0.0
+  ],
+  [
+   "Alquila pocas veces al mes",
+   5,
+   0.0
+  ],
+  [
+   "Desconfía de pedir documentos",
+   5,
+   0.0
+  ],
+  [
+   "Lo resuelve todo por WhatsApp",
+   13,
+   0.0
+  ],
+  [
+   "Sensible al precio",
+   10,
+   0.0
+  ],
+  [
+   "Ya usa Chekin, Check-in Scan o el PMS",
+   10,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $38,000",
+   16,
+   0.0
+  ],
+  [
+   "$59,000 and up",
+   17,
+   0.0
+  ],
+  [
+   "$38,000 to $59,000",
+   17,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   19,
+   [
+    "Ya uso Chekin para el registro y no quiero tener dos herramientas para lo mismo. Si el enlace solo sirve para mandar la guía de la casa, me sirve un PDF; no veo que me quite trabajo real.",
+    "Ya tengo mi gestor y ya le manda los datos al SES.Hospedajes. Si me añade una app más, tengo que pasar los datos por dos sitios y no me compensa por 5 € al mes."
+   ],
+   [
+    "P002",
+    "P007"
+   ]
+  ],
+  [
+   "trust",
+   18,
+   [
+    "Me interesa que me quiten el registro de las once de la noche, pero no pago por una web que no conozco para que mis huéspedes suban el pasaporte. Si algo sale mal con sus datos, el problema lo tengo yo como anfitrión.",
+    "Ya registro a mis huéspedes con WhatsApp y la web del Ministerio, aunque me cueste tiempo. No quiero que mis huéspedes suban el DNI o el pasaporte a un enlace de una empresa que no conozco, y con el RGPD encima no me fío de que lo borren de verdad."
+   ],
+   [
+    "P001",
+    "P004"
+   ]
+  ],
+  [
+   "convenience",
+   5,
+   [
+    "Lo que me ahorra es teclear los datos del SES, pero aun así tengo que subirlos yo al registro, así que el ahorro es parcial. Con 2 o 3 viviendas son 10 o 15 € al mes sin fin, y si alquilo pocas veces ese cargo me sale caro por lo poco que uso.",
+    "Me ahorra poco: sigo teniendo que subir los datos al SES yo mismo, y lo de la contraseña del Wi-Fi ya lo mando por mensaje sin pensarlo. Por 5 € por vivienda al mes, con 4 o 10 pisos, no veo el ahorro de tiempo claro."
+   ],
+   [
+    "P011",
+    "P020"
+   ]
+  ],
+  [
+   "need",
+   4,
+   [
+    "Ya tengo forma de pasar los datos al SES y la oferta no me quita el trabajo: igual tengo que subirlos yo al registro. Lo que me ahorra, unos minutos por huésped, no me convence a pagar 5 € al mes por vivienda.",
+    "Lo que me quita de verdad es teclear, y esto solo me ahorra copiar lo que el huésped ya escribió; yo sigo subiendo cada uno a la web del Ministerio a mano. No veo el ahorro suficiente como para pagar por viviendas, y menos instalar otra cosa."
+   ],
+   [
+    "P003",
+    "P008"
+   ]
+  ],
+  [
+   "price",
+   4,
+   [
+    "Con una o dos reservas al mes, pagar 5 € todos los meses por el pre-check-in no me cuadra. Lo gratis con la marca ya me sirve para la guía, y el registro del SES lo sigo subiendo yo.",
+    "Tengo 2 o 3 viviendas y cada una me costaría 5 € al mes, así que pagaría 10 o 15 € al mes por algo que todavía me obliga a subir los datos al SES yo misma. Con el Wi-Fi y las normas puedo seguir mandando un mensaje como siempre y no me compensa pagar por eso."
+   ],
+   [
+    "P015",
+    "P028"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Que alguien de confianza en el sector (una gestora o una asociación de anfitriones) la use y me enseñe cómo guarda y borra los datos, o que se integre con el PMS que ya uso.",
+  "Que me demuestren que puedo quitar Chekin o que el formato SES sale listo para subir sin tocar nada, probado con mis propias reservas.",
+  "Que la herramienta suba los datos al SES.Hospedajes sin que yo haga nada.",
+  "Que me lo recomiende alguien de confianza que ya lo use y me enseñe que los datos no se quedan guardados y que cumple el RGPD.",
+  "Que la propia web envíe los datos al SES.Hospedajes por mí, sin que yo tenga que copiar nada.",
+  "Probarlo un mes con una vivienda y comprobar que me ahorra tiempo de verdad y que los datos quedan bien protegidos y borrados después de la estancia.",
+  "Que mi gestor o mi PMS se pueda conectar con esto, o que me demuestren que me ahorra tiempo real sin tener que cambiar nada de lo que ya hago.",
+  "Que los datos llegaran ya subidos al SES.Hospedajes sin que yo tocara nada.",
+  "Que de verdad sustituya el registro en el SES o se integre con Chekin sin que yo teclee nada.",
+  "Un contrato de encargado del tratamiento conforme al RGPD, con dónde se guardan los datos, quién los trata y la prueba de que se borran, y poder probarlo en una vivienda antes de pagar nada.",
+  "Que me lo suba al SES yo, sin tocar nada, o que pagara por vivienda solo los meses en que tengo alquileres.",
+  "Que se conecte con mi PMS o con mi gestor y envíe el registro al SES.Hospedajes sin que yo tenga que subir nada.",
+  "Que el registro me lo dejen hacer desde WhatsApp, sin entrar en otra web, y que me muestren que los datos del huésped se borran de verdad.",
+  "Que el huésped pueda rellenar el formulario sin mandar el documento a una web de terceros, o que la plataforma me lo suba al SES.Hospedajes por mí.",
+  "Que se pague solo por estancia o que el ahorro de tiempo en el registro de madrugada sea real y no lo tenga que hacer yo.",
+  "Que la empresa sea conocida, que tenga un contrato y una política de protección de datos clara, y que se pueda probar un par de estancias sin pagar.",
+  "Que la herramienta enviara los datos al Ministerio por mí, sin que yo tenga que tocar nada.",
+  "Que me lo confirmen por escrito: dónde se guardan los datos, quién es el responsable del tratamiento y que la empresa cumple el RGPD, y que el huésped lo vea sin problema.",
+  "Que sustituya a Chekin en el registro y que suba los datos al SES sin que yo tenga que tocar nada.",
+  "Que el producto envíe los datos al SES por mí, o que me demuestre con mis propias reservas cuántos minutos ahorro al mes.",
+  "Que envíen ellos los datos al SES por mí, con un contrato de encargado de tratamiento y una política de borrado que pueda enseñar a un huésped.",
+  "Ver quién es la empresa, dónde se guardan los documentos y una confirmación clara de que se borran después de la estancia, con sello de protección de datos.",
+  "Que los datos se suban solos al SES sin que yo tenga que hacer nada.",
+  "Que alguien de confianza en el sector la use y me diga que los huéspedes no se echan atrás, y que el borrado de datos esté claro por escrito.",
+  "Que suba los datos al SES.Hospedajes por mí, sin que yo tenga que entrar a la web del Ministerio.",
+  "Que envíe los datos al SES.Hospedajes solo, sin que tenga que subirlos yo.",
+  "Que una empresa conocida y de confianza se responsabilice de los datos y que el huésped vea claramente quién los guarda y cuándo se borran.",
+  "Que el envío al SES salga solo, sin que yo suba nada, y que me enseñen cómo se borran los datos de los huéspedes.",
+  "Que se conecte con mi PMS o mi gestor y mande los datos al SES sin que yo tenga que hacer nada, y que cueste igual o menos que lo que pago ahora.",
+  "Que el registro en SES.Hospedajes lo haga la propia web por mí, o que me demuestren con mis propias reservas que ahorro tiempo de verdad.",
+  "Que se integre con Chekin o con el PMS que ya uso, para no tener que copiar nada en otro sitio.",
+  "Que envíe los datos al SES por mí, o que se conecte con Chekin y no me obligue a cambiar nada.",
+  "Que suba los datos al Ministerio por mí, sin que yo tenga que tocar nada.",
+  "Que me enseñaran cuántas horas al mes me quita de encima con mis reservas, o que el cobro fuera por reserva y no por mes.",
+  "Que suba los datos al SES.Hospedajes por mí, o que el huésped me mande todo por WhatsApp sin tener que entrar en ningún enlace.",
+  "Que me demuestren por escrito que los documentos no se guardan en ningún sitio después de registrarlos y que el envío al Ministerio lo hacen ellos, sin que yo tenga que subir nada.",
+  "Que suba los datos solos al SES.Hospedajes, sin que yo tenga que copiar nada.",
+  "Que los datos pasen solos al SES.Hospedajes sin que yo los suba, y que se pueda probar en una vivienda sin dejar Chekin.",
+  "Que lo enviara solo al Ministerio y me avisara si algo falla.",
+  "Que me quite el tecleo de los datos sin tener que dejar Chekin ni cambiar nada de mi proceso.",
+  "Que la empresa sea conocida, explique con claridad quién guarda los datos y cómo se borran, y que Airbnb o Booking lo recomienden.",
+  "Que me suba los datos al SES sin que yo tenga que tocar nada.",
+  "Que me quite el trabajo de contestar al huésped por el código de la puerta y los datos de llegada, y que eso no me cueste más de lo que ya pago al gestor.",
+  "Que se integre con Chekin o con el PMS que ya uso, para no tener que volver a subir nada a mano.",
+  "Que lo envíe al SES.Hospedajes por mí, sin que tenga que tocar nada, y que me lo cobren solo si tengo huéspedes.",
+  "Que me lo dejaran probar varios meses sin cobrar, o que la cuota bajara mucho cuando alquilo poco.",
+  "Que de verdad suba los datos al SES.Hospedajes por mí, sin que yo tenga que tocar nada.",
+  "Que el registro en SES.Hospedajes se haga solo, sin que yo tenga que subir nada a mano.",
+  "Que enviara los datos al SES.Hospedajes por mí, sin que yo tenga que entrar en la web del Ministerio.",
+  "Que estuviera integrado con Chekin o con mi PMS, o que me dieran una prueba con mis propios huéspedes sin tocar el registro que ya hago."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 50
+}

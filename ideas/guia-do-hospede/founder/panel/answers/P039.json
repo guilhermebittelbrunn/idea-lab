@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já resolvo com WhatsApp e Google Forms e não vejo o que a ferramenta faz que eu não consiga fazer de graça. Pagar mensalidade por um formulário me parece exagero para 1 imóvel.",
+  "objection": "Se eu já mando a lista para a portaria pelo WhatsApp, o que muda de verdade? Mais uma ferramenta para aprender e manter.",
+  "would_change_my_mind": "Se a portaria só aceitasse o formato pronto e isso me poupasse retrabalho todo mês, com testemunho de outro anfitrião do meu prédio.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 19,
+  "price_too_expensive": 25
+}

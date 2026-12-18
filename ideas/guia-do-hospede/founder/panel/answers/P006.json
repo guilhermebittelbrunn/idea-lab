@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já pago um sistema de gestão com check-in digital e guia, então esse link só me daria mais uma tela para cuidar. Além disso, pedir nome, documento e placa por link me deixa com medo de LGPD e de hóspede reclamando.",
+  "objection": "Documento de hóspede num link de terceiro. Se vazar ou o hóspede reclamar, a responsabilidade cai em mim, e não sei quem guarda esses dados nem por quanto tempo.",
+  "would_change_my_mind": "Ver o que a plataforma faz com os dados (onde guarda, quem acessa, prazo de exclusão) escrito de forma clara, e a lista saindo direto no formato da portaria sem eu precisar digitar nada.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

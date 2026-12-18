@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tenho 1 imóvel e alugo poucas vezes no mês, então R$ 19 por mês é dinheiro que eu pago sem ter certeza de volta. Eu até gosto da ideia da lista pronta para a portaria, mas primeiro quero usar o guia grátis e ver se o hóspede preenche mesmo.",
+  "objection": "Não sei se o hóspede vai preencher o link antes de chegar. Se eu ainda tiver que cobrar e lembrar gente toda vez, a economia de tempo some e eu pago por algo que continuo fazendo na mão.",
+  "would_change_my_mind": "Se a lista da portaria provar que me poupa tempo em cada check-in, e o plano pago custar menos quando eu alugo pouco, ou ficar grátis até a primeira estadia.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

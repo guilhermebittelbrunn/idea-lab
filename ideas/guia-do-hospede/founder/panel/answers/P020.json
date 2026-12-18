@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago um sistema de gestão com check-in digital e guia, então esse link novo me faria manter duas ferramentas para o mesmo trabalho. Não compro outra assinatura para fazer o que o sistema atual já faz.",
+  "objection": "Se eu já tenho check-in digital e guia no sistema que pago, por que pagar mais R$ 19 por imóvel para um link que faz parte do mesmo serviço? E não sei se a lista no formato da portaria vai ser aceita pelos porteiros dos meus prédios.",
+  "would_change_my_mind": "Se o sistema que eu já uso não gerar a lista no formato da portaria e isso economizar a minha troca de mensagens com o porteiro, eu testaria o plano gratuito de um imóvel.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 25,
+  "price_too_expensive": 39
+}

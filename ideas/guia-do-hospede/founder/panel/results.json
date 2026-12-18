@@ -1,0 +1,180 @@
+{
+ "business": "Guia do Hóspede (guia da casa por link e lista da portaria)",
+ "seed": 4101,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 2,
+ "passes": 48,
+ "buy_rate": 0.04,
+ "by_segment": [
+  [
+   "Dono de 2 ou 3 imóveis",
+   15,
+   0.13333333333333333
+  ],
+  [
+   "Dono de 1 imóvel (renda extra)",
+   20,
+   0.0
+  ],
+  [
+   "Pequeno gestor de 4 a 20 imóveis",
+   15,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Perfeccionista com avaliação",
+   8,
+   0.125
+  ],
+  [
+   "Resolve tudo no WhatsApp",
+   12,
+   0.08333333333333333
+  ],
+  [
+   "Aluga poucas vezes por mês",
+   7,
+   0.0
+  ],
+  [
+   "Sensível a preço",
+   10,
+   0.0
+  ],
+  [
+   "Desconfia de pedir documento",
+   5,
+   0.0
+  ],
+  [
+   "Já usa Google Forms ou planilha",
+   8,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$109,000 to $188,000",
+   16,
+   0.125
+  ],
+  [
+   "under $109,000",
+   16,
+   0.0
+  ],
+  [
+   "$188,000 and up",
+   18,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   29,
+   [
+    "Eu já mando a lista da portaria pelo WhatsApp e o porteiro aceita. Com 4 a 20 imóveis, uso a planilha e o grupo dos anfitriões, e não vejo motivo para pagar por um link que faz o mesmo trabalho.",
+    "Já resolvo tudo no WhatsApp e no Google Forms, de graça. Peço os dados, copio para o porteiro e está feito; não vejo o que um link novo resolve que eu já não resolva."
+   ],
+   [
+    "P002",
+    "P004"
+   ]
+  ],
+  [
+   "trust",
+   14,
+   [
+    "Eu não vou pagar para pedir documento de hóspede por um site que eu não conheço. Se o hóspede desconfiar, quem leva a culpa sou eu, e a nota cai.",
+    "Já pago um sistema de gestão com check-in digital e guia, então esse link só me daria mais uma tela para cuidar. Além disso, pedir nome, documento e placa por link me deixa com medo de LGPD e de hóspede reclamando."
+   ],
+   [
+    "P001",
+    "P006"
+   ]
+  ],
+  [
+   "price",
+   5,
+   [
+    "Tenho 1 imóvel e a parte que me economiza tempo, a lista para a portaria, já vem paga. Não vou pagar R$ 19 por mês por isso antes de ver se o Airbnb ou o meu sistema não resolvem de graça.",
+    "Eu aluguei poucas vezes por mês, então R$ 19 por imóvel todo mês pesa mais do que o problema que resolve. A portaria me incomoda, mas não o suficiente para pagar fixo; o guia grátis já cobre o básico."
+   ],
+   [
+    "P003",
+    "P023"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   2,
+   [
+    "Já tive a portaria me ligando porque faltava um nome na lista, e isso queima a nota do anúncio. Pagar R$ 19 por imóvel por mês é pouco perto de uma avaliação ruim, então eu testaria num imóvel.",
+    "A portaria já me ligou por causa de um nome que faltava na lista, e isso me irrita. Se a lista chega pronta no formato do prédio sem eu precisar pedir nada no WhatsApp, pago, desde que seja pouco por imóvel."
+   ],
+   [
+    "P024",
+    "P026"
+   ]
+  ]
+ ],
+ "flip": [
+  "Ver que o formulário já foi usado por outros anfitriões do meu tipo e que a portaria aceita a lista sem reclamar.",
+  "Se o porteiro do meu prédio aceitar a lista gerada direto, sem eu ter que redigitar, e se eu pagar só pelos imóveis que estiverem alugados no mês.",
+  "Se a lista da portaria saísse no WhatsApp sem eu precisar digitar nada e eu pudesse testar um mês sem pagar.",
+  "Se a portaria passasse a exigir o formato do sistema e eu deixasse de ser chamado por nome faltando na lista.",
+  "Provar que a lista chega certa na portaria sem eu ter que conferir nada, e que isso me poupa tempo de verdade em mais de um imóvel.",
+  "Ver o que a plataforma faz com os dados (onde guarda, quem acessa, prazo de exclusão) escrito de forma clara, e a lista saindo direto no formato da portaria sem eu precisar digitar nada.",
+  "Ver uma lista pronta funcionando num prédio parecido com o meu, com hóspedes preenchendo em poucos minutos sem reclamar.",
+  "Se a lista saísse pronta no formato da portaria sem eu precisar mexer em nada.",
+  "Ver por escrito, antes de pagar, onde os documentos ficam, quem acessa e quando são apagados, e o síndico aceitar a lista do jeito que vem.",
+  "O porteiro ou o síndico confirmar por escrito que aceita a lista pronta, depois de um teste num imóvel meu.",
+  "Se a portaria exigir um formato que o meu formulário não consegue gerar, e a lista pronta evitar que eu seja chamado de novo.",
+  "Testar a lista no meu prédio, com o porteiro aceitando o formato, antes de pagar qualquer coisa.",
+  "Se a portaria do meu prédio já aceitasse a lista nesse formato e eu visse uma empresa com nome, CNPJ e política de dados clara antes de pedir qualquer documento.",
+  "Ver que a portaria aceita a lista desse formato e que o link é seguro e apaga os dados de verdade depois da estadia, com isso escrito de forma clara.",
+  "Se a lista da portaria já chegasse pronta no formato que o síndico do meu prédio exige, sem eu precisar retrabalhar nada, e se o código da porta só aparecesse no dia do check-in.",
+  "Uma prova de que a portaria aceita a lista direto do sistema e que eu não fico responsável se o dado vazar.",
+  "Ver a administradora do prédio aceitar esse formato da lista e um exemplo real de como os dados são apagados depois da estadia.",
+  "Se a portaria aceitar a lista do link sem eu precisar digitar nada e se o Airbnb ou o meu PMS não fizer isso.",
+  "Ver um exemplo real da lista aceita pela portaria do meu prédio e uma explicação clara de onde os dados ficam guardados.",
+  "Se o sistema que eu já uso não gerar a lista no formato da portaria e isso economizar a minha troca de mensagens com o porteiro, eu testaria o plano gratuito de um imóvel.",
+  "Se a portaria do meu prédio exigir a lista de nomes e placas e eu tiver que mandar isso toda semana de qualquer jeito.",
+  "Ver, num hóspede real, que a portaria aceitou a lista pronta sem me pedir nada a mais e que eu gastei bem menos tempo do que com o formulário.",
+  "Se eu tivesse volume maior de reservas, ou se a lista da portaria me poupasse uma ligação real a cada estadia.",
+  "Se a lista saísse direto no formato que a portaria do meu prédio pede e eu não precisasse conferir nada na mão, eu pagaria.",
+  "Se a portaria do meu prédio exigisse a lista no formato deles e eu perdesse tempo toda vez que um hóspede chega sem documento.",
+  "Se eu mandar o link uma vez e a lista já sair pronta para o porteiro, sem eu precisar aprender nada, eu testaria no primeiro imóvel.",
+  "Ver, num teste grátis, que a lista sai pronta para a portaria sem eu digitar nada e que o código da porta só aparece no dia do check-in.",
+  "Se a lista da portaria e o código liberado no dia substituíssem o que eu já pago, com a mesma coisa por menos, e eu visse um exemplo real da lista aceita pelo porteiro.",
+  "Testar de graça com um hóspede real e ver que a lista sai pronta no formato da portaria sem eu precisar retrabalhar nada.",
+  "Se a lista da portaria provar que me poupa tempo em cada check-in, e o plano pago custar menos quando eu alugo pouco, ou ficar grátis até a primeira estadia.",
+  "Mostrar que a lista pronta evita retrabalho com a portaria ou que o hóspede preenche em menos tempo do que no meu formulário.",
+  "Se a lista chegasse pronta sem eu precisar configurar nada e o hóspede preenchesse sozinho sem eu pedir, e se o preço ficasse menor para quem tem um ou dois imóveis.",
+  "Ver que o hóspede aceita preencher sem desistir (teste com dois ou três hóspedes meus) e que a portaria aceita a lista no formato dela sem eu ter que retrabalhar nada.",
+  "Se a portaria do meu prédio aceitasse a lista direto e o site mostrasse de quem são os dados e por quanto tempo ficam guardados.",
+  "Se a portaria aceitar a lista pronta sem eu precisar mandar nada pelo WhatsApp, e o código da porta sair sozinho no dia do check-in.",
+  "Testar com um imóvel e ver a lista da portaria chegar pronta e o código sair sozinho no dia do check-in, sem eu precisar mandar nada.",
+  "Se a portaria só aceitasse o formato pronto e isso me poupasse retrabalho todo mês, com testemunho de outro anfitrião do meu prédio.",
+  "Ver um hóspede real preenchendo o link sem eu precisar pedir, e a lista chegando pronta na portaria sem eu mexer em nada.",
+  "Se eu testar com um imóvel de graça e a portaria aceitar a lista pronta sem nenhum ajuste, eu pago pelos outros.",
+  "O porteiro do meu prédio confirmar por escrito que aceita o formato, e eu conseguir testar uma estadia de graça antes de pagar.",
+  "Se o porteiro aceitasse a lista direto, sem eu precisar de nada além de mandar o link, e eu visse que me poupa tempo de verdade.",
+  "Se o volume de reservas subisse a ponto de eu mandar a lista e o código toda semana, e o preço ficasse abaixo de R$ 10 por mês.",
+  "Ver um exemplo real da lista pronta no formato do meu prédio, aprovado pela portaria, antes de pagar.",
+  "Se o síndico ou a portaria passasse a exigir um formato específico que o meu formulário não gera, e a lista pronta resolvesse isso sem trabalho meu.",
+  "Se o porteiro aceitar a lista pronta sem reclamar e o hóspede preencher sozinho, sem eu precisar lembrar.",
+  "Se a plataforma se responsabilizasse pelo tratamento dos documentos e já viesse com um termo de consentimento pronto para o hóspede aceitar.",
+  "Se a lista da portaria substituísse a planilha e o código da porta chegasse sozinho no dia do check-in, sem eu precisar mandar a cada reserva, e se isso saísse mais barato que o sistema que já pago.",
+  "Se a portaria aceitasse a lista impressa ou no WhatsApp sem eu ter que digitar nada, e se os dados sumissem de verdade depois da estadia, eu experimentaria no meu imóvel de graça."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 50
+}

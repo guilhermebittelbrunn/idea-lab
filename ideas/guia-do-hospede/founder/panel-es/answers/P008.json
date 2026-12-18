@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Lo que me quita de verdad es teclear, y esto solo me ahorra copiar lo que el huésped ya escribió; yo sigo subiendo cada uno a la web del Ministerio a mano. No veo el ahorro suficiente como para pagar por viviendas, y menos instalar otra cosa.",
+  "objection": "Que no envíe nada al Ministerio: al final sigo entrando yo, así que no me quito el trabajo del registro, solo un paso.",
+  "would_change_my_mind": "Que los datos llegaran ya subidos al SES.Hospedajes sin que yo tocara nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

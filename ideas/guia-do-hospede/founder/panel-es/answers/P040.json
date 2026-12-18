@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya uso Chekin y mi gestor ya manda los datos al SES.Hospedajes, así que no veo qué me añade esto. La guía gratis tampoco me resuelve nada que no tenga ya.",
+  "objection": "Si ya tengo un sistema que registra a los viajeros, ¿para qué pago otra cosa solo para copiar datos que ya están ahí?",
+  "would_change_my_mind": "Que me quite el tecleo de los datos sin tener que dejar Chekin ni cambiar nada de mi proceso.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 6,
+  "price_too_expensive": 10
+}

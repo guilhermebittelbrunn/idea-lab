@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Yo ya lo resuelvo por WhatsApp y copio los datos a la web del Ministerio. Esto me ahorra escribir algo de tiempo, pero sigo copiando a mano al final, y encima me cobran por vivienda cada mes.",
+  "objection": "No envía los datos al Ministerio por mí, así que el trabajo pesado sigue siendo mío. Por 5 € por vivienda al mes, con 10 viviendas son 50 € al mes por algo que aún tengo que hacer a mano.",
+  "would_change_my_mind": "Que de verdad suba los datos al SES.Hospedajes por mí, sin que yo tenga que tocar nada.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi gestor y ya le manda los datos al SES.Hospedajes. Si me añade una app más, tengo que pasar los datos por dos sitios y no me compensa por 5 € al mes.",
+  "objection": "Que mis datos de huéspedes pasen por otra plataforma más, y que al final tenga que revisar cada registro igualmente porque no sé si llega bien al Ministerio.",
+  "would_change_my_mind": "Que mi gestor o mi PMS se pueda conectar con esto, o que me demuestren que me ahorra tiempo real sin tener que cambiar nada de lo que ya hago.",
+  "price_too_cheap": 0,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 10
+}

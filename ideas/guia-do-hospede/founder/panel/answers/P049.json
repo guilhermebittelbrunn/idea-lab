@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho uma planilha e um formulário próprio que funcionam, e já pago um sistema com check-in digital e guia. Não vejo motivo para trocar nem para pagar a mais por um segundo lugar para os hóspedes preencherem dados.",
+  "objection": "Não quero que dados de documento e placa de hóspede fiquem num site de terceiro, e não sei se a lista no formato da portaria sai certa sem eu conferir tudo de novo.",
+  "would_change_my_mind": "Se a lista da portaria substituísse a planilha e o código da porta chegasse sozinho no dia do check-in, sem eu precisar mandar a cada reserva, e se isso saísse mais barato que o sistema que já pago.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}
