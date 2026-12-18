@@ -2,7 +2,7 @@
   "version": 1,
   "product": {
     "name": "",
-    "tagline": "",
+    "tagline": "A lista da portaria pronta antes do hóspede chegar.",
     "problem": "O anfitrião de temporada em prédio com portaria repete a cada reserva o Wi-Fi, o código da porta e as regras, e monta à mão a lista de nomes, documentos e placa que o porteiro exige; um nome errado barra o hóspede na entrada.",
     "audience": "Nicho: anfitrião de 2 a 20 imóveis de temporada em apartamento com portaria, no Airbnb ou no Booking, sem PMS. Persona: dono de 2 ou 3 apartamentos em capital ou cidade de praia, que já foi chamado pela portaria por nome faltando na lista; ele paga e decide sozinho, e o porteiro ou o síndico aprova o formato da lista.",
     "valueProposition": "",
@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
+    "primaryColor": "#fc6b33",
+    "accentColor": "#246e3a",
     "radius": "md",
-    "font": "Geist",
-    "style": "minimal",
-    "tone": "",
-    "references": "",
+    "font": "Red Hat Text",
+    "style": "friendly",
+    "tone": "Prático, preciso e cordial: fala de nome, documento, placa e horário, com número sempre com unidade, e escreve ao porteiro como um anfitrião num dia bom.",
+    "references": "Tema Furrow da hallmark (furrow): papel manilha #f5f1ea, tinta #14110f, tangerina só como preenchimento com texto tinta, verde para o que está liberado. Títulos em Red Hat Display 600, figuras (documento, placa, data, código) em Red Hat Mono. Livro de visitantes da portaria, ficha de hóspede em papel, crachá de visitante.",
     "logoUrl": ""
   }
 }
