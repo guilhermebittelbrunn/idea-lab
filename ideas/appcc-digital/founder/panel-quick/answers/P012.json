@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu consultor já me entrega o plano APPCC e o papel funciona, de graça. Eu fecho à meia-noite, não tenho cabeça para mais um app pra ensinar a equipe.",
+  "objection": "O papel funciona e é de graça. Pagar 25 euros por mês por unidade para fazer o que a prancheta já faz, e ainda ter que convencer a equipe a usar o celular.",
+  "would_change_my_mind": "Se meu consultor me dissesse que é isso que ele quer que eu use, ou se o fiscal começasse a exigir registro digital.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 20,
+  "price_too_expensive": 30
+}

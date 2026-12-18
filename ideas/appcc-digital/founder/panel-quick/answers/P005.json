@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Meu pessoal não usa celular na cozinha e muda toda hora, então eu teria que ensinar gente nova sempre. Já existe outro de 20 euros e eu não vejo por que pagar 25 por um papel que meu consultor confere de três em três meses.",
+  "objection": "Há concorrente de 20 euros e eu não sei por que pagar 25. E os funcionários não vão usar o celular para registrar.",
+  "would_change_my_mind": "Preço igual ou abaixo do concorrente e um jeito de registrar sem o celular pessoal do funcionário, como um tablet fixo na cozinha.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 20,
+  "price_too_expensive": 30
+}

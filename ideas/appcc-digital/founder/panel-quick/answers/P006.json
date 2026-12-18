@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago meu sistema de PDV e não quero outro app separado só para registro. Meu consultor vem uma vez por trimestre e o papel que eu tenho já serve na inspeção.",
+  "objection": "Há concorrente de 20 euros e eu não sei por que pagar 25. E se o registro não vem dentro do sistema que já pago, é mais uma mensalidade para uma coisa que o papel já resolve.",
+  "would_change_my_mind": "Vir incluído no meu PDV sem custo extra, ou custar claramente menos que o concorrente de 20 euros.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 20,
+  "price_too_expensive": 30
+}
