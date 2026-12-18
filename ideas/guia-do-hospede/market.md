@@ -28,7 +28,7 @@ porteiro" aparece, e o link do guia que cada hóspede abre. Os dois compradores 
 gatilho: a portaria já ligou por causa de um nome faltando na lista.
 
 ## Persona
-**Dono de 2 ou 3 apartamentos de temporada em capital ou cidade de praia, entre 30 e 55 anos, que responde hóspede
+**Dono de 2 ou 3 apartamentos de temporada em capital ou cidade de praia, que responde hóspede
 no chat do Airbnb entre uma tarefa e outra.** O gatilho de compra é a portaria barrar ou ligar por causa de um nome
 ou de uma placa que faltou, e a avaliação ruim que vem depois. Ele decide e paga sozinho, com cartão. Quem aprova na
 prática é o porteiro ou o síndico, que aceita ou recusa o formato da lista. Ele já resolve com WhatsApp e Google
