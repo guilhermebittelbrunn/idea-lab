@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Problema de casal eu levo para terapeuta, nao para app. R$ 199 por ano para algo que vira mais uma tarefa no celular a noite nao me convence.",
+  "objection": "Vira mais uma obrigacao diaria e nao substitui um profissional. Se o outro para de responder, eu pago por nada.",
+  "would_change_my_mind": "Um psicologo de casal de verdade assinando o conteudo, ou algo bem mais barato, tipo R$ 60 por ano.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 199
+}

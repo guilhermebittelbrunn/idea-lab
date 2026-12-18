@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu sou o que puxa assunto, e minha pareja huye de esas conversaciones. Pagar por algo que depende de ela responder todo dia é dinheiro jogado fora.",
+  "objection": "Ela não vai querer responder todo dia, e se só eu respondo, o programa não anda e eu pago por nada.",
+  "would_change_my_mind": "Ver que o parceiro entra e responde com facilidade (perguntas leves, 1 minuto) e poder testar com ele a semana grátis sem eu ter que insistir.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Com filho pequeno, a noite já é curta. Eu até pagaria pelo valor, mas minha esposa não vai responder pergunta todo dia, e sozinho o app não funciona.",
+  "objection": "O parceiro não vai querer responder todo dia. Em duas semanas eu fico mandando mensagem pedindo para ela responder, e isso vira briga, o contrário do que o app promete.",
+  "would_change_my_mind": "Ver que casais parecidos com a gente chegaram até a semana 4, ou a minha esposa topar fazer a primeira semana grátis comigo antes de eu pagar.",
+  "price_too_cheap": 50,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 450
+}

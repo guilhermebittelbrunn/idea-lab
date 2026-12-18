@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ya tengo un juego de preguntas gratis y me sirve. Pagar casi 200 reales al año por lo mismo, aunque tenga semanas y guion, no me convence todavía.",
+  "objection": "Es un juego de preguntas más; no veo qué hace que el gratis no haga y no sé si mi pareja lo va a usar después de la primera semana.",
+  "would_change_my_mind": "Ver que la conversación semanal y el acuerdo escrito realmente funcionan, con la primera semana gratis comprobada por los dos y un precio más bajo.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

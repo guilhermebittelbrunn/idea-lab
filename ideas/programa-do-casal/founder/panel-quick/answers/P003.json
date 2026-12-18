@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya pago apps de bienestar, pero para hablar de dinero y de tareas prefiero abrir ChatGPT con mi pareja o, si es serio, ir a un terapeuta. No veo por qué un programa de 8 semanas sería mejor que eso.",
+  "objection": "No sé si las preguntas y los guiones son realmente buenos o solo texto genérico que ChatGPT me daría gratis. Y mi pareja tendría que responder todos los días, y eso casi nunca se mantiene.",
+  "would_change_my_mind": "Ver contenido de muestra muy concreto sobre dividir gastos, o que lo recomiende un psicólogo de verdad, y que mi pareja quiera probar la semana gratis.",
+  "price_too_cheap": 60,
+  "price_cheap": 110,
+  "price_expensive": 220,
+  "price_too_expensive": 350
+}

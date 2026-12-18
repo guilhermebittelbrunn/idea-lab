@@ -1,0 +1,179 @@
+{
+ "business": "Programa do Casal: programa web de 8 semanas para casais, em português e espanhol",
+ "seed": 125353,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 1,
+ "passes": 19,
+ "buy_rate": 0.05,
+ "by_segment": [
+  [
+   "Casal jovem morando junto (Brasil)",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "Casal estabelecido com filhos pequenos (Brasil e Portugal)",
+   5,
+   0.0
+  ],
+  [
+   "Casal urbano na Espanha",
+   4,
+   0.0
+  ],
+  [
+   "Casal urbano no México",
+   4,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Quem puxa os assuntos",
+   4,
+   0.25
+  ],
+  [
+   "Usa o ChatGPT para tudo",
+   3,
+   0.0
+  ],
+  [
+   "Assina apps de bem-estar",
+   3,
+   0.0
+  ],
+  [
+   "Aprende com curso",
+   2,
+   0.0
+  ],
+  [
+   "Cético com privacidade",
+   2,
+   0.0
+  ],
+  [
+   "Compara com o grátis",
+   4,
+   0.0
+  ],
+  [
+   "Só paga por terapeuta",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$52,000 to $90,000",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "$90,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "under $52,000",
+   6,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   8,
+   [
+    "Se eu quiser um roteiro de conversa sobre dinheiro ou tarefas, peço pro ChatGPT de graça. Pagar R$ 199 por perguntas no app me parece algo que a gente abre três dias e esquece.",
+    "Sou eu que puxo esses assuntos, mas com filhos pequenos a gente mal tem 20 minutos livres numa noite. Tenho medo de pagar e virar mais uma tarefa que só eu cobro."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "trust",
+   7,
+   [
+    "Ya pago apps de bienestar, pero para hablar de dinero y de tareas prefiero abrir ChatGPT con mi pareja o, si es serio, ir a un terapeuta. No veo por qué un programa de 8 semanas sería mejor que eso.",
+    "Eu faria essas perguntas pro ChatGPT de graça e não pagaria por isso. Duvido que um combinado no app mude como a gente divide as contas."
+   ],
+   [
+    "P003",
+    "P004"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Eu sou o que puxa o assunto, mas minha mulher foge dele, e um app com pergunta diária não muda isso. Com dois filhos pequenos a gente mal tem 20 minutos livres numa semana, e prefiro o ChatGPT de graça ou um terapeuta de verdade.",
+    "Me gusta que tenga principio y fin, como un curso, pero para hablar de dinero y de la familia prefiero preguntarle al ChatGPT o, si fuera serio, ir a un terapeuta. Mi pareja tendría que responder cada día y eso ya me parece difícil de lograr."
+   ],
+   [
+    "P015",
+    "P018"
+   ]
+  ],
+  [
+   "values",
+   1,
+   [
+    "Problema de casal eu levo para terapeuta, nao para app. R$ 199 por ano para algo que vira mais uma tarefa no celular a noite nao me convence."
+   ],
+   [
+    "P013"
+   ]
+  ],
+  [
+   "price",
+   1,
+   [
+    "Ya tengo un juego de preguntas gratis y me sirve. Pagar casi 200 reales al año por lo mismo, aunque tenga semanas y guion, no me convence todavía."
+   ],
+   [
+    "P020"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   1,
+   [
+    "Sou eu que puxo o assunto da divisão das contas e ele foge. Responder sozinho, sem ver a resposta do outro, pode ser mais fácil pra ele do que sentar e conversar, e o combinado escrito é o que falta pra gente parar de rediscutir a mesma coisa. Testaria na semana grátis e assinaria o anual se ele respondesse."
+   ],
+   [
+    "P010"
+   ]
+  ]
+ ],
+ "flip": [
+  "Ver gente parecida com a gente contando que a conversa semanal funcionou, ou um mês inteiro grátis para testar com meu parceiro sem cartão.",
+  "Ver que a semana grátis fez minha parceira responder sozinha, sem eu cobrar, e que a conversa de 20 minutos cabe depois de os filhos dormirem.",
+  "Ver contenido de muestra muy concreto sobre dividir gastos, o que lo recomiende un psicólogo de verdad, y que mi pareja quiera probar la semana gratis.",
+  "Ver um casal de verdade dizendo que parou de brigar por dinheiro depois do programa, ou o programa inteiro grátis por mais tempo.",
+  "Ver que casais reais chegaram até a semana 8 e que o preço fica bem menor, ou que dá para testar mais de uma semana grátis.",
+  "Garantia clara de privacidade (respostas criptografadas, apagáveis, sem uso para publicidade) e um valor bem menor, ou reembolso fácil se pararmos de usar.",
+  "Ver que o parceiro entra e responde com facilidade (perguntas leves, 1 minuto) e poder testar com ele a semana grátis sem eu ter que insistir.",
+  "Ver que o roteiro da conversa de 20 minutos, montado com as respostas, é bem melhor que um jogo grátis, e que a minha mulher topou e aguentou as duas primeiras semanas sem eu ficar insistindo.",
+  "Garantia clara de privacidade (dados apagáveis, nada usado para anúncio) e reembolso se a gente não completar as duas primeiras semanas.",
+  "Ver que os dados são privados de verdade e que é bem melhor que pedir pro ChatGPT, com a semana grátis me mostrando isso.",
+  "Ver que las respuestas escondidas y el guion de 20 minutos arman algo que el juego gratis no hace, y poder probar varias semanas sin pagar.",
+  "Um psicologo de casal de verdade assinando o conteudo, ou algo bem mais barato, tipo R$ 60 por ano.",
+  "Ser indicado por uma terapeuta que a gente já consulta, junto com uma garantia clara de privacidade dos dados.",
+  "Ver que casais que são como o meu (um quer, o outro foge) realmente chegam na conversa de fim de semana, ou um teste gratuito em que meu parceiro entra sem eu ter que insistir.",
+  "Ver que casais parecidos com a gente chegaram até a semana 4, ou a minha esposa topar fazer a primeira semana grátis comigo antes de eu pagar.",
+  "Ver que os dados são criptografados e nunca usados pra nada além do casal, e uma amostra concreta de um roteiro semanal que o jogo grátis não faz.",
+  "Ver que lo hizo una pareja parecida a nosotros y que de verdad dejó de discutir por la división de gastos, o poder probar el método completo con mi pareja antes de pagar.",
+  "Ver que casais reais passam da segunda semana com os dois respondendo, ou poder pagar mensal e cancelar fácil se ele largar.",
+  "Ver que la conversación semanal y el acuerdo escrito realmente funcionan, con la primera semana gratis comprobada por los dos y un precio más bajo."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pra mim problema de casal se resolve com terapeuta, não com app. E não vou colocar respostas íntimas nossas num app que nunca ouvi falar.",
+  "objection": "Não confio num app novo com respostas íntimas, e o meu parceiro teria que topar responder todo dia, o que eu duvido.",
+  "would_change_my_mind": "Ser indicado por uma terapeuta que a gente já consulta, junto com uma garantia clara de privacidade dos dados.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

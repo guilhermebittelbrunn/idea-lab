@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Parece bom, mas eu e minha parceira já mal temos tempo, e isso vira mais uma tarefa diária que a gente abandona na terceira semana. Já paguei curso e sei como termina quando exige rotina.",
+  "objection": "R$ 199 por ano é caro para algo que pode virar mais uma tarefa. Se só um de nós responder, o resto não funciona.",
+  "would_change_my_mind": "Ver que casais reais chegaram até a semana 8 e que o preço fica bem menor, ou que dá para testar mais de uma semana grátis.",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

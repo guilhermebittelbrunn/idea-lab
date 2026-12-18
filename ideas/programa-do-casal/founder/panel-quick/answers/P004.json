@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu faria essas perguntas pro ChatGPT de graça e não pagaria por isso. Duvido que um combinado no app mude como a gente divide as contas.",
+  "objection": "Não vejo por que pagar R$ 199 por perguntas que o chatbot me dá de graça, e um combinado escrito não muda o que a gente faz na prática.",
+  "would_change_my_mind": "Ver um casal de verdade dizendo que parou de brigar por dinheiro depois do programa, ou o programa inteiro grátis por mais tempo.",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 100,
+  "price_too_expensive": 160
+}

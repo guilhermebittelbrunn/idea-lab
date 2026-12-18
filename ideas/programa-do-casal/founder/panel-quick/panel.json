@@ -1,0 +1,99 @@
+{
+ "n": 20,
+ "seed": 125353,
+ "customer": {
+  "business": "Programa do Casal: programa web de 8 semanas para casais, em português e espanhol",
+  "target": "Pessoa de 25 a 45 anos, em relação de mais de 2 anos, morando junto ou noiva, que quer conversar sobre dinheiro, tarefas da casa e família sem que vire briga",
+  "where": "Brasil, Portugal, México e Espanha, online",
+  "age": [
+   25,
+   45
+  ],
+  "segments": [
+   {
+    "name": "Casal jovem morando junto (Brasil)",
+    "share": 0.35,
+    "income": [
+     24000,
+     70000
+    ]
+   },
+   {
+    "name": "Casal estabelecido com filhos pequenos (Brasil e Portugal)",
+    "share": 0.25,
+    "income": [
+     48000,
+     130000
+    ]
+   },
+   {
+    "name": "Casal urbano no México",
+    "share": 0.2,
+    "income": [
+     120000,
+     480000
+    ]
+   },
+   {
+    "name": "Casal urbano na Espanha",
+    "share": 0.2,
+    "income": [
+     18000,
+     48000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Compara com o grátis",
+    "share": 0.2,
+    "how": "Já baixou um jogo de perguntas grátis e só paga se vir algo que ele não faz."
+   },
+   {
+    "name": "Quem puxa os assuntos",
+    "share": 0.18,
+    "how": "É quem quer conversar; o parceiro costuma fugir do assunto."
+   },
+   {
+    "name": "Assina apps de bem-estar",
+    "share": 0.15,
+    "how": "Já paga por meditação, terapia online ou fitness e aceita assinatura."
+   },
+   {
+    "name": "Só paga por terapeuta",
+    "share": 0.12,
+    "how": "Acha que problema de casal se resolve com profissional, não com app."
+   },
+   {
+    "name": "Usa o ChatGPT para tudo",
+    "share": 0.15,
+    "how": "Pede conselho e perguntas ao chatbot e desconfia de pagar por conteúdo."
+   },
+   {
+    "name": "Aprende com curso",
+    "share": 0.1,
+    "how": "Já comprou curso online (Hotmart ou similar) e valoriza método com começo e fim."
+   },
+   {
+    "name": "Cético com privacidade",
+    "share": 0.1,
+    "how": "Não quer guardar respostas íntimas num app novo."
+   }
+  ],
+  "objections": [
+   "O parceiro não vai querer responder todo dia",
+   "Já tem jogo de pergunta grátis",
+   "Prefiro o ChatGPT ou um terapeuta",
+   "Não confio num app novo com respostas íntimas",
+   "R$ 199 por ano é caro para algo que pode virar mais uma tarefa",
+   "Duvido que um combinado no app mude o que a gente faz"
+  ],
+  "habits": [
+   "vocês só conversam a sério depois de uma briga",
+   "você já viu um vídeo ou reel sobre relacionamento essa semana",
+   "o celular fica na mão à noite, no sofá, com o parceiro ao lado",
+   "vocês dividem as contas da casa e discutem a divisão"
+  ]
+ },
+ "pitch": "Programa do Casal: 8 semanas, um tema por semana (dinheiro, divisão de tarefas, família de cada um, intimidade, conflitos, planos).\nTodo dia uma pergunta curta: cada um responde sem ver a resposta do outro, e as duas aparecem quando os dois respondem.\nNo fim da semana, uma conversa de 20 minutos com roteiro montado com as respostas de vocês, e um combinado escrito que vocês revisam nas semanas seguintes.\nEm português e espanhol, no celular ou no computador. Não é terapia de casal.\nR$ 199 por ano (ou R$ 24,90 por mês) para o casal; quem assina convida o parceiro, que entra sem pagar. Primeira semana grátis."
+}
