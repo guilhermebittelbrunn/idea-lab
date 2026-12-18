@@ -1,0 +1,7 @@
+# Sono em 6 Semanas (nome de trabalho)
+
+- What it is: programa web de 6 semanas de hábitos de sono (base em TCC-I) com diário de sono de 30 segundos por manhã e janela de sono ajustada toda semana, com uma lição curta por dia.
+- Who it is for: adultos de 25 a 60 anos que demoram a dormir ou acordam de madrugada há semanas ou meses, sem apneia diagnosticada, pagando do próprio bolso. Espanhol (Espanha, México, Colômbia, Argentina, Chile, hispânicos dos EUA) e português (Brasil, Portugal).
+- What it sells, at what price: diário grátis; programa de 6 semanas em pagamento único: € 69 na Espanha, US$ 79 para hispânicos dos EUA, R$ 249 no Brasil; manutenção depois por cerca de € 3,90 ou R$ 9,90 por mês.
+- Where and how: online, web responsivo. Chega por busca de cauda longa (diário grátis com cálculo de eficiência) e por psicólogos e médicos do sono que recebem um link de acompanhamento grátis. Triagem inicial manda ao médico quem tem apneia, gestação, trabalho em turno, motorista profissional, bipolaridade ou epilepsia. Conteúdo revisado por profissional do sono; lembrete por e-mail.
+- Budget and constraints: orçamento próximo de zero, stack do core (Next.js, Stripe, Resend). MVP de cerca de 11 dias de construção. Sem acesso declarado a profissionais do sono. Concorrente brasileiro Vigilantes do Sono vende o mesmo a R$ 249 por ano, com registro na Anvisa. Dado de sono e saúde mental é sensível (LGPD art. 11, GDPR art. 9).

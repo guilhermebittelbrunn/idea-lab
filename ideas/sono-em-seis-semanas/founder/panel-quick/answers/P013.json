@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 249 de uma vez é muito para mim, é quase o que eu gasto em meses de app de meditação. Prefiro pagar mensal e cancelar quando quiser, e esperar promoção.",
+  "objection": "Pagar R$ 249 adiantado por algo que eu não sei se vai funcionar comigo. Se eu largar na terceira semana, perdi o dinheiro.",
+  "would_change_my_mind": "Cupom ou preço de lançamento perto de R$ 99, ou opção mensal que eu possa cancelar, ou garantia de reembolso.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

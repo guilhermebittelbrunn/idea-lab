@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Uso el diario gratis y miro si me sirve. 69 euros de golpe es mucho para algo que puedo leer en blogs y foros sobre terapia cognitivo-conductual del insomnio, y yo siempre pruebo todo por mi cuenta antes de pagar.",
+  "objection": "Restringir el tiempo en la cama me va a dejar más cansado las primeras semanas, y no sé si 69 euros por lecciones en texto valen más que lo que ya encuentro gratis.",
+  "would_change_my_mind": "Ver pruebas reales de que funciona (estudios o resultados de gente como yo) y un precio más cerca de 25-30 euros o una garantía de devolución.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 60
+}

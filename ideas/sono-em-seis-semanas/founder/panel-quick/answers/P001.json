@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu só pago por algo assim se o meu médico indicar, e um app que eu vi por acaso não tem esse aval. Dormir menos tempo na cama no começo me assusta, já durmo mal e trabalho cansada.",
+  "objection": "Restringir o tempo na cama vai me deixar mais cansada nas primeiras semanas, e ninguém que eu conheço na área da saúde me disse que isso funciona.",
+  "would_change_my_mind": "Meu médico ou um profissional de sono me indicar o programa pelo nome, ou ele ser coberto pelo meu plano de saúde.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 79,
+  "price_too_expensive": 120
+}

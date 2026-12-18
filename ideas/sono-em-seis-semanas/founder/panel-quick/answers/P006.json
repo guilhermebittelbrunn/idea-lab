@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já tentei chá, melatonina e app de meditação e nada colou, então R$ 249 por lição em texto me parece apostar de novo no escuro. Vou baixar o diário grátis numa noite ruim e ver, mas pagar de cara eu não pago.",
+  "objection": "Não sei se funciona sem um terapeuta de verdade. É só texto e um diário, e eu sou do tipo que larga no terceiro dia.",
+  "would_change_my_mind": "Poder testar uma ou duas semanas de graça ou com devolução do dinheiro, e ver o resultado do meu próprio diário antes de pagar.",
+  "price_too_cheap": 49,
+  "price_cheap": 119,
+  "price_expensive": 249,
+  "price_too_expensive": 399
+}
