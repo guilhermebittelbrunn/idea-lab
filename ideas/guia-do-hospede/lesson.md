@@ -28,3 +28,7 @@ resumo: "A lição: uma ferramenta que organiza o que o cliente já faz de graç
 - **Para a próxima ideia:** quando o produto depende de um terceiro que não é o cliente aceitar a saída (porteiro,
   contador, fiscal), a prova de aceite vem antes de qualquer nota. E um Google Forms mais WhatsApp que "quase faz o
   mesmo" derruba Disposição a pagar mesmo com concorrente pago ao redor.
+
+## Atualização: lapidada e aprovada (2026-12-17)
+
+A ideia foi lapidada e a segunda triagem deu 25 de 35 (`continue`). Subiu por achar sistemas brasileiros pagos que a primeira busca perdeu e por cortar o MVP de 14 para 9,5 dias, não por prova nova do porteiro ou de pagamento. A lição acima continua valendo: se a Disposição a pagar não se provar no `/market`, a ideia volta a cair no mesmo padrão.

@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Já tenho meu formulário do Google e uma planilha, e acho que está bom. O porteiro do prédio não aceita nada fora do formato dele, então não vou pagar para trocar o que funciona.",
-  "objection": "O porteiro não aceita nada fora do formato dele, e não sei se esse formato vai bater com o do meu prédio. Ainda tenho que confiar em guardar documento de hóspede num sistema novo.",
-  "would_change_my_mind": "Ver a lista saindo exatamente no modelo da portaria do meu prédio, e o porteiro aceitando sem reclamar, sem eu ter que refazer meu formulário.",
+  "reason": "Tenho só um imóvel e já pago um sistema que faz check-in digital e guia. Pagar R$ 19 por mês por algo parecido não me economiza tempo a mais. O grátis eu até testo, mas isso não é comprar.",
+  "objection": "Já tenho isso no meu sistema. Não vou pagar de novo pela lista da portaria só para economizar uns minutos por reserva, e não sei se a portaria do meu prédio aceita o formato.",
+  "would_change_my_mind": "Ver que a lista sai exatamente no formato que a minha portaria pede, e que isso me tira de pagar o outro sistema.",
   "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 35,
-  "price_too_expensive": 60
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 30
 }

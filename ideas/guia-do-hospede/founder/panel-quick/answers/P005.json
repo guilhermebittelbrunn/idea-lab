@@ -2,12 +2,12 @@
   "id": "P005",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Tenho um imóvel só e alugo pouco. Peço os dados no chat e copio pro porteiro, então R$ 29 por mês por isso é caro pro que eu uso. Talvez eu teste o plano grátis, mas não pagaria.",
-  "objection": "R$ 29 por mês por um imóvel que fica vazio boa parte do mês. Já resolvo no WhatsApp de graça e hóspede nenhum vai querer preencher link e mandar documento.",
-  "would_change_my_mind": "Cobrança só nos meses em que tenho reserva, ou algo na faixa de R$ 9 por mês.",
+  "reason_code": "habit",
+  "reason": "Alugo poucas vezes por mês, então um Google Forms e o WhatsApp já resolvem de graça. Pagar R$ 19 por mês por uma lista que eu mando em dois minutos não faz sentido pra mim.",
+  "objection": "Com tão poucas reservas, o trabalho que isso me poupa é quase nenhum, e eu já tenho meu formulário e meu grupo de anfitriões pra copiar o que funciona.",
+  "would_change_my_mind": "Se a portaria do meu prédio exigisse um formato específico e eu perdesse tempo refazendo toda vez, ou se o plano pago fosse cobrado só nos meses em que eu tiver reserva.",
   "price_too_cheap": 3,
-  "price_cheap": 8,
-  "price_expensive": 15,
-  "price_too_expensive": 25
+  "price_cheap": 7,
+  "price_expensive": 19,
+  "price_too_expensive": 35
 }

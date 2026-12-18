@@ -2,12 +2,12 @@
   "id": "P009",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Eu tenho 2 ou 3 apartamentos e alugo poucas vezes no mês. Pagar R$ 29 por imóvel todo mês dá quase R$ 90 para fazer o que eu já faço pedindo os dados no WhatsApp e copiando para o porteiro.",
-  "objection": "R$ 29 por imóvel por mês é caro para quem aluga poucas vezes. Eu pago mesmo nos meses em que não tenho hóspede, e o meu jeito de hoje não custa nada.",
-  "would_change_my_mind": "Cobrar só no mês em que houver estadia, ou por reserva, em valor bem menor, e funcionar sem eu e o hóspede instalarmos nada.",
+  "reason_code": "habit",
+  "reason": "Tenho um imóvel só e já resolvo tudo no WhatsApp: peço os dados, copio pro porteiro e mando a senha do Wi-Fi. Funciona, então pagar todo mês pra trocar isso por um link é difícil de justificar.",
+  "objection": "Meu porteiro não aceita nada fora do formato dele. Se a lista sair diferente, eu volto a copiar na mão e paguei à toa. E ainda tenho que convencer o hóspede a preencher um link.",
+  "would_change_my_mind": "Ver a lista funcionando com a portaria do meu prédio, num teste grátis com o porteiro aprovando o formato.",
   "price_too_cheap": 5,
   "price_cheap": 10,
-  "price_expensive": 20,
-  "price_too_expensive": 29
+  "price_expensive": 30,
+  "price_too_expensive": 50
 }

@@ -2,12 +2,12 @@
   "id": "P017",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já mando o formulário do Google e peço os dados pelo WhatsApp, e a portaria aceita a lista do meu jeito. Pagar por mês por imóvel para trocar uma coisa que funciona não me move.",
-  "objection": "Documento de hóspede num link de terceiro me preocupa, e não vejo o que isso faz que o meu Forms e o meu WhatsApp não façam de graça.",
-  "would_change_my_mind": "Ver o hóspede preencher tudo sozinho, a portaria do meu prédio aceitando a lista nesse formato sem eu corrigir nada, e uma explicação clara de como os dados são protegidos e apagados.",
-  "price_too_cheap": 5,
-  "price_cheap": 15,
-  "price_expensive": 40,
-  "price_too_expensive": 80
+  "reason_code": "price",
+  "reason": "O problema da portaria eu conheço, já fui chamada porque faltava um nome. Mas a parte que resolve isso é a paga, e eu só pago se vir a lista saindo no formato do meu prédio. Com 2 ou 3 imóveis que alugo poucas vezes, R$ 19 por imóvel por mês pesa mais do que o tempo que economizo.",
+  "objection": "Pagar todo mês por imóvel, mesmo nos meses em que ele fica vazio, para economizar dez minutos de mensagem no WhatsApp. E não sei se o formato serve para a portaria do meu prédio.",
+  "would_change_my_mind": "Testar de graça a lista da portaria em uma estadia real, ou cobrar só nos meses em que o imóvel teve hóspede.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
 }

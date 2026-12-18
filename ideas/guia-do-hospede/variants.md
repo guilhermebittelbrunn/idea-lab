@@ -4,6 +4,8 @@ resumo: "Cinco versões alternativas testadas; nenhuma passou. A melhor, para ge
 
 # Variantes: Guia do Hóspede
 
+> **Registro da primeira triagem (versão de R$ 29, antes da lapidação).** A segunda triagem aprovou a versão lapidada com 25 de 35; ver `refine.md` e `triage.md`.
+
 > **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-17
 >
 > Cinco versões alternativas testadas; nenhuma passou. A melhor, para gestores pequenos, chegou a 24 de 35 (mínimo 25).

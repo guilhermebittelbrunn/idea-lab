@@ -1,31 +1,34 @@
 # Monopoly lens
-Score: 3/10 | Vote: FUND IF
+
+Score: 3/10 | Vote: PASS
 
 ## What is strong
-- Small, well-defined starting market: host with 1 to 5 apartments in buildings with a doorman, in Brazil. The doorman list is a specific, local pain.
-- Distribution has a built-in loop: every guest receives the link (footer "feito com <nome>"), and the doorman or síndico receives a standardized list. Both touch people who may become hosts or recommend the tool.
-- Expansion order is explicit (Brazil, then Portugal and Spain, then Latin America), so there is a path from a narrow start.
-- Cheap to build (9 to 12 days on the core), so the cost of testing the thesis is low.
+
+- O pedaço mais estreito do produto, a lista padronizada para a portaria por prédio, não aparece em nenhum concorrente lido. É o único ponto onde a ideia não é uma cópia.
+- O mercado inicial é pequeno e bem delimitado: anfitrião de apartamento com portaria, no Brasil. Começar pequeno é o movimento certo.
+- Há um canal de distribuição embutido: o link do guia chega a cada hóspede com rodapé da marca, e a lista chega ao porteiro e ao síndico. Isso é, no máximo, um embrião de efeito de rede.
+- O escopo cortado (sem PMS, sem integração, sem tradução) mantém o custo baixo.
 
 ## What would kill it (the top 3, most dangerous first)
-1. No durable advantage. The brief itself says no declared niche access advantage. Features are ones a competitor can copy in weeks: a guide page, a pre-check-in form, a PDF list. Chekin already does check-in and police registration for about 4 to 5 EUR per property; Stays (a Brazilian PMS) already integrates with a doorman system.
-2. The substitutes are free and good enough: Airbnb's own guide, a Canva PDF, Google Forms, WhatsApp to the doorman. The product is not 10x better than these on something that matters; it is a tidier version of them. Paying R$ 29 per property per month is hard to justify against zero.
-3. Distribution is unproven and the viral loop is weak. The free tier carries the footer, but the guest sees the link once and has no reason to become a host. Doorman reach is one building at a time. Long-tail SEO and Facebook/WhatsApp groups are slow and not owned. Nothing here says how the first 100 paying properties arrive or what each costs.
+
+1. **Não há segredo nem vantagem de dez vezes.** O guia da casa já é grátis no Airbnb e no plano grátis do Hostfully, em pt-BR. O pré-check-in já existe pago no Brasil. O que sobra é um formato de lista, que um concorrente copia em semanas. O brief declara "sem vantagem declarada de acesso a nicho". Em Thiel, isso é um negócio incremental num mercado com substitutos grátis, ou seja, competição que destrói margem.
+2. **A única cunha é frágil e pode ser engolida de graça.** O Airbnb já dá ao síndico um Painel do Condomínio grátis, em mais de 50 condomínios. Se o painel passar a pedir nome e placa, a lista da portaria vira recurso da plataforma. Além disso, a exigência vem do regimento de cada prédio, não de lei: não existe obrigação que force a compra, e Google Forms mais WhatsApp resolve de graça. A Igoove, contratada pelo condomínio, ocupa o lado de quem manda na portaria.
+3. **Distribuição não provada e mercado sem tamanho.** Não há dado público de quantos anfitriões alugam em prédio com portaria. Os primeiros 100 clientes dependem de grupos do Facebook e WhatsApp e de SEO de cauda longa, sem custo de aquisição estimado. O preço é de US$ 3,60 por imóvel, então o custo de aquisição precisa ser quase zero. A triagem anterior deu nota 23 de 35, com 1 comprador em 20 simulados, e a versão nova só reduziu preço e escopo, sem mostrar que o problema central mudou. A durabilidade em dez anos é fraca: não há tecnologia própria, rede forte nem escala.
 
 ## The questions I would ask the founder
-- What is the secret: what do you know about condo doorman rules, host behavior or Iberian registration that Chekin, Stays and the free tools do not?
-- What is the small market you own first? One city, one building type, one group of hosts? Can you name 20 of them?
-- What stops a copycat, or Stays/Chekin adding a doorman list, in month six?
-- Why now? What changed that makes this possible or necessary this year?
-- How do the first 100 paying properties arrive, and at what cost each? Is the doorman a real channel or only a recipient?
-- Does the doorman list create a network effect (the building asks every host to use it), or does each host stand alone? Is there any evidence a síndico would require it?
-- What happens at the 1 to 5 property ceiling: do hosts who grow leave for a PMS? What is churn like in this segment?
-- Is the Spain/Portugal export (SES.Hospedajes format) a real differentiator without automatic submission, or does Chekin cover it better?
-- Who is the team and what is its edge in this niche? The brief does not say.
+
+- Qual é o segredo? O que você sabe sobre a relação anfitrião, porteiro e síndico que os concorrentes não sabem?
+- O que impede um concorrente de copiar a lista da portaria no mês seis, ou o Airbnb de ampliar o painel do síndico?
+- Quantos anfitriões de prédio com portaria existem na sua cidade inicial, e quantos você consegue nomear hoje?
+- Por que o anfitrião pagaria R$ 19 por algo que Google Forms mais `wa.me` entrega de graça? Quem já pagou por isso?
+- O porteiro e o síndico passam a exigir a sua lista, ou só aceitam? Se não exigirem, o que puxa o anfitrião para o produto?
+- Como chegam os primeiros 100 pagantes e quanto custa cada um?
 
 ## If FUND IF: the conditions
-- Evidence of a specific, owned niche: for example, a single city or condo type where you can reach most hosts directly, with a named list.
-- A concrete answer to "10x better than WhatsApp plus a PDF" for the host, shown in a test with real hosts (not a panel of simulated buyers).
-- Proof that the doorman side pulls hosts in: at least a few buildings or síndicos asking hosts to use the standardized list.
-- A first-100-customers plan with a measured cost per acquisition from a small real test before more build.
-- A reason a PMS or Chekin cannot follow within months, or an accepted view that this is a small lifestyle business and not a defensible one.
+
+Voto é PASS. Só reabriria com estas provas:
+
+- Mínimo de 10 anfitriões em prédios com portaria, de uma só cidade, usando a lista real por pelo menos um mês, e pelo menos 3 pagando.
+- Pelo menos um prédio ou administradora aceitando a lista como formato oficial de entrada, o que cria o início de uma rede de portarias.
+- Evidência de que o Painel do Condomínio do Airbnb não cobre o que a lista cobre (nome, documento, placa).
+- Custo de aquisição medido em canal real, abaixo de uma fração pequena do ticket anual.

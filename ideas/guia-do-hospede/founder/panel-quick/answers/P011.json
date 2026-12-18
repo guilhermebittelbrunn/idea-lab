@@ -2,12 +2,12 @@
   "id": "P011",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu já tenho meu formulário e uma planilha e acho que está bom. A lista da portaria eu mando pelo WhatsApp em dois minutos, então pagar mensalidade por isso não faz sentido pra mim.",
-  "objection": "Tenho só 1 imóvel e já resolvo de graça com Google Forms e WhatsApp. Pagar R$ 29 por mês pra economizar dois minutos não compensa, e ainda teria que confiar em documento de hóspede num sistema novo.",
-  "would_change_my_mind": "Se a portaria do meu prédio aceitasse a lista só nesse formato e eu parasse de levar bronca por falta de nome, eu pagaria. Teria que ser claramente melhor que meu formulário, sem eu ter que refazer nada.",
-  "price_too_cheap": 5,
-  "price_cheap": 10,
-  "price_expensive": 25,
-  "price_too_expensive": 40
+  "reason_code": "price",
+  "reason": "Tenho um apartamento só e alugo poucas vezes, então R$ 19 por mês pesa pra mim. Mando o nome e o documento do hóspede pro porteiro pelo WhatsApp há anos e funciona.",
+  "objection": "Pedir documento por link me deixa com medo de LGPD, e o hóspede pode reclamar ou nem preencher. Pagar todo mês por isso, alugando pouco, não compensa.",
+  "would_change_my_mind": "Cobrança só nos meses em que eu tiver hóspede, ou algo em torno de R$ 8 a R$ 10, e uma explicação clara de como os dados são protegidos.",
+  "price_too_cheap": 4,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
 }

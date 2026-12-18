@@ -4,32 +4,29 @@ Score: 5 | Vote: FUND IF
 
 ## What is strong
 
-- The experience has a clear moment: the guest opens a link, with no account, and the host gets a list the doorman accepts. The pre-check-in has a visible output (the standardized list) that someone outside the product, the doorman, receives and sees.
-- The free guide with a footer carries the brand to every guest, and the doorman sees the same format on every reservation. The touchpoints distribute the product.
-- The scope cut is explicit: no Airbnb, Booking or PMS integration, no automatic submission to SES.Hospedajes, SIBA or FNRH.
-- The paid tier follows the pain: the doorman list, the door code released on the day, no footer.
+- O momento de uso é claro: o hóspede abre um link sem conta e acha Wi-Fi e código da porta. É o tipo de experiência que dispensa explicação.
+- A lista da portaria é a única coisa que o brief diz que nenhum concorrente lido faz. Se o produto precisa fazer uma coisa com excelência, é essa.
+- O corte de escopo é honesto: sem PDF, sem tradução por IA, sem integração com plataforma, sem envio automático a órgão. Isso mantém o MVP em torno de 9,5 dias.
+- Liberar código e Wi-Fi só no dia liga o preço a um benefício que o anfitrião percebe, e não a um recurso de catálogo.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **It is not one thing.** The brief joins a house guide, a pre-check-in, a doorman list, a door code released on the day, AI translation and scheduled data deletion. The free guide competes with Airbnb's guide and a Canva PDF. The pre-check-in is the part that hurts. If the pitch needs this paragraph, the one thing has not been chosen.
-2. **The experience breaks at the handoffs.** The host creates reservations by hand, the guest fills in documents, and the doorman receives a `wa.me` message, an email or a PDF. Each seam depends on a person who is not the customer (guest, doorman, síndico). If the doorman does not accept the format, or the guest does not fill it in before arrival, the paid product delivers nothing.
-3. **Personal and identity data without a defended craft.** Document uploads and scheduled deletion are details nobody sees, and one leak ends the product. The brief does not say how this is handled or who answers for it.
+1. **O produto são dois produtos.** Guia da casa e lista da portaria têm compradores diferentes (hóspede, porteiro) e momentos diferentes (antes da viagem, na chegada). O guia é commodity grátis (Airbnb, Hostfully). A frase de uma linha só funciona para a lista, e a lista depende de um prédio que exija a lista. O brief não prova que isso é dor frequente, e o painel simulado da versão anterior deu 1 comprador em 20.
+2. **A costura entre pessoas e sistemas é manual e frágil.** O anfitrião cria cada reserva à mão, depende de o hóspede preencher e enviar documento, e depois cola a mensagem no WhatsApp. Se o hóspede não preenche, a lista sai incompleta e o porteiro não confia nela. Nenhuma etapa do fluxo está desenhada para o caso em que o hóspede ignora o pré-check-in.
+3. **O ganho não aparece nos primeiros cinco minutos.** O plano grátis (1 imóvel com guia) cobre o que o Airbnb já dá. O valor pago só aparece na primeira reserva real num prédio com portaria, dias depois do cadastro. Sem esse momento de "funcionou", o anfitrião volta para o Google Forms e o WhatsApp, que já resolvem de graça.
 
 ## The questions I would ask the founder
 
-- What is the one thing the host pays for, in one sentence? Is it the guide or the doorman list?
-- Describe the first five minutes of the host and of the guest. Where does each one stop?
-- Which doormen or síndicos accept a list that arrives by WhatsApp, email or PDF? How many of them have you checked?
-- What happens when the guest does not fill in the pre-check-in before arrival?
-- What do you cut if the MVP does not fit in 9 to 12 days? Is it translation, the code release or the deletion?
-- Why would a host pay R$ 29 per property when the Airbnb guide and Google Forms are free? The brief gives no evidence of this.
-- Is there an in-house secret or channel access? The brief says there is no declared advantage.
-- Open, not in the brief: how many hosts have said they would pay, and who handles data-protection complaints?
+- Em uma frase, sem a palavra "guia": o que o produto faz? Se a resposta for "lista da portaria", por que o guia da casa está no nome?
+- Quantos anfitriões do seu público hoje mandam a lista à portaria, e como? Você falou com algum, ou só leu guias?
+- O que acontece quando o hóspede chega sem ter preenchido o pré-check-in? O que o anfitrião e o porteiro veem?
+- O porteiro aceita a lista padronizada no lugar da que o prédio já usa? Quem decide isso, e o produto muda a decisão?
+- O rodapé "feito com <nome>" é visto por quem compra? O hóspede não é cliente.
+- O que você cortaria se o MVP precisasse caber em 5 dias?
 
 ## If FUND IF: the conditions
 
-- State the single core in one sentence (the doorman list or the guide) and cut the rest from the first version.
-- Show that at least a handful of real doormen or síndicos accepted the standardized list, before the build.
-- Walk through the full flow (host, guest, doorman) with real people and fix the handoffs that fail.
-- Define and test the handling of documents (upload, storage, deletion) before launch.
-- Keep the Spain and Portugal export out of the MVP until Brazil proves the doorman list.
+- Reposicionar em torno de uma coisa: a lista da portaria. O guia da casa vira o meio de coletar os dados, não a promessa.
+- Antes de construir, validar com anfitriões reais em prédio com portaria que a lista é dor semanal, e ver ao menos alguns pagarem ou se comprometerem por escrito.
+- Desenhar o caminho do hóspede que não preenche (lembrete, lista parcial marcada como tal, preenchimento pelo anfitrião) como parte do MVP, não como melhoria futura.
+- Mostrar o primeiro valor no cadastro: uma lista da portaria de exemplo já gerada com dados fictícios, para o anfitrião ver o resultado antes da primeira reserva.

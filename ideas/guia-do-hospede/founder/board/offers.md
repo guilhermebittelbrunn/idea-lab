@@ -1,32 +1,33 @@
 # Offers lens
-Score: 4/10 | Vote: FUND IF
 
-Lente: resumo do framework de "$100M Offers" (Hormozi). Não é a voz do autor.
+Score: 4 | Vote: FUND IF
 
 ## What is strong
-- Mercado com dor real e verificável: anfitrião de apartamento em prédio com portaria precisa passar a lista de hóspedes ao porteiro, e hoje faz isso no improviso.
-- O ponto de dor mais específico (lista padronizada para a portaria) tem substituto grátis fraco: Google Forms e WhatsApp não geram a lista pronta nem liberam código no dia.
-- Fácil de achar: grupos de anfitriões, e o link do guia circula sozinho entre hóspedes (rodapé).
-- Equação de valor: esforço baixo para o comprador (hóspede sem conta, anfitrião cria à mão) e resultado rápido (um link pronto).
-- O plano grátis com rodapé resolve a pergunta de "por que acreditar": o anfitrião testa antes de pagar.
+
+- O guia grátis com rodapé da marca é um canal embutido: cada hóspede que abre o link vê o nome do produto. Custa pouco entregar e põe o produto na frente de quem hospeda e de quem recebe a lista.
+- Há um problema específico com dono claro: a portaria do prédio pede lista de hóspedes e placa, e o anfitrião monta isso à mão. Segundo o brief, nenhum concorrente lido monta a lista da portaria.
+- O preço é baixo (R$ 19 por imóvel, abaixo dos R$ 39 a R$ 99 dos pagos brasileiros citados) e a cobrança por imóvel acompanha a receita do anfitrião.
+- A liberação do código da porta e do Wi-Fi só no dia é uma razão concreta para pagar, ligada ao medo de segurança do anfitrião, e não a um recurso genérico.
 
 ## What would kill it (the top 3, most dangerous first)
-1. **Preço contra substituto grátis e commodity.** O guia da casa, que é a entrada, tem Airbnb, Canva e Hostfully grátis. A diferença declarada é só "mais barato que Chekin". R$ 29 por imóvel por mês sem prova de que o pré-check-in poupa tempo vira comparação com custo zero.
-2. **Probabilidade percebida baixa: sem prova nem garantia.** O dossiê não traz resultado medido (tempo poupado, porteiros que aceitam a lista). Se o porteiro ou o síndico não aceitar o formato, o anfitrião paga por algo que não entrega o resultado prometido.
-3. **Mercado estreito e com churn estrutural.** 1 a 5 imóveis, pessoa física, sem PMS, em prédio com portaria: pouca receita por cliente, e quem deixa de alugar cancela. A parte da Espanha e de Portugal (SES.Hospedajes) é a mais valiosa e é a que o MVP não entrega (sem envio automático), então o preço de 6 € cobra por exportação manual.
+
+1. **Mercado fraco no critério "dor massiva".** A exigência da lista vem do regimento de cada prédio, não de lei, e o brief não traz dado de quantos anfitriões alugam em prédio com portaria. Se a dor existe só em parte dos prédios, o mercado endereçável é pequeno e desconhecido. A triagem anterior deu 1 comprador em 20 no painel simulado, e a versão atual não mostra o que mudou para reverter isso.
+2. **Equação de valor fraca em probabilidade e esforço.** O anfitrião cria o imóvel e cada reserva à mão, sem integração com Airbnb ou Booking, então o esforço recorrente é alto. A probabilidade de o porteiro ou o síndico aceitar uma lista num formato novo é pura aposta: o produto depende de um terceiro que não paga e não escolheu a ferramenta. Sem prova de aceitação na portaria, o resultado prometido não é crível.
+3. **Substitutos grátis cobrem a maior parte e a oferta vira commodity de preço.** Guia do Airbnb, plano grátis do Hostfully em pt-BR e Google Forms mais WhatsApp resolvem o guia e boa parte do pré-check-in. O Painel do Condomínio do Airbnb chega ao síndico sem custo. O que sobra pago é a lista da portaria, e o brief não mostra que isso vale R$ 19 por mês por imóvel, nem há garantia ou prova que sustente o preço. Quem compara com Hospedei a R$ 39 ou com o grátis decide por preço, e aí o produto perde para o grátis.
 
 ## The questions I would ask the founder
-- Quantos anfitriões com portaria exigente você já ouviu dizer que pagariam, e quanto? Sem número, isso fica em aberto.
-- O que o pré-check-in entrega que um Google Form mais WhatsApp não entrega, em minutos poupados por reserva?
-- Existe garantia possível (reembolso se o porteiro recusar a lista)? O que isso custaria?
-- Dá para dobrar o preço e continuar óbvio? Qual é o recurso que justifica R$ 58?
-- O código da porta e o Wi-Fi liberados no dia é o gancho principal ou um bônus? Qual é a oferta em uma frase?
-- Dos 1 a 5 imóveis, quantos o cliente médio tem? Qual é a receita por cliente e o churn esperado?
-- Que prova existe de que o rodapé gera novos anfitriões (hóspedes também são anfitriões)?
+
+- Quantos anfitriões que você conhece, de fato, entregam lista à portaria hoje, e quanto tempo isso custa por reserva? Você tem esse número ou só a hipótese?
+- Algum porteiro ou síndico já usou uma lista nesse formato e deixou de pedir o resto? Qual a evidência de que a portaria aceita?
+- Por que um anfitrião com 1 imóvel pagaria R$ 19 em vez de montar a lista num formulário grátis, uma vez, e reaproveitar?
+- Qual é a garantia? O que acontece se o prédio recusar a lista no primeiro check-in?
+- Dá para dobrar o preço e continuar sendo a escolha óbvia? Se não, qual é o resultado que justifica o preço atual?
+- Por que a faixa de 4 a 20 imóveis, a que tem mais receita, aceitaria cadastro manual de reserva sem integração?
 
 ## If FUND IF: the conditions
-- Reposicionar a oferta em torno da lista da portaria (o problema sem substituto bom), não do guia da casa.
-- Validar antes do build: ao menos alguns anfitriões e porteiros reais usando a lista em reservas reais, com o aceite do porteiro registrado.
-- Garantia explícita (reembolso se a portaria recusar) para elevar a probabilidade percebida.
-- Teste de preço que mostre disposição a pagar acima do substituto grátis; sem isso, não construir.
-- Não vender o SES.Hospedajes como diferencial enquanto o envio for manual.
+
+- Prova de demanda antes de construir: pelo menos alguns anfitriões em prédio com portaria que pagam ou assinam uma lista de espera para a lista da portaria, com preço à vista, e não apenas dizem que usariam.
+- Prova de aceitação do outro lado: ao menos um porteiro ou síndico confirmando por escrito que aceita o formato e que ele reduz o trabalho dele.
+- Uma garantia clara de devolução se a portaria recusar a lista, para baixar o risco percebido.
+- Uma forma de reduzir o esforço do anfitrião (importar reserva ou colar o texto da reserva) ou o recorte da oferta em torno de um único resultado, "portaria liberada sem retrabalho", em vez do pacote de guia mais pré-check-in.
+- Um número público ou próprio de quantos anfitriões alugam em prédio com portaria, para tirar o mercado do campo da suposição.

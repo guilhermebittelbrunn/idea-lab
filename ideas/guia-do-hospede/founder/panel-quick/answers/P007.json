@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu já resolvo tudo no WhatsApp: peço os dados, copio pro porteiro e mando a senha do Wi-Fi na mensagem. Tenho um imóvel só, então R$ 29 por mês pra trocar uma rotina que já funciona não compensa.",
-  "objection": "O porteiro do meu prédio não aceita nada fora do formato dele. Como esse app vai saber qual é o formato da minha portaria?",
-  "would_change_my_mind": "Ver a lista saindo exatamente no formato que o meu porteiro já usa e o porteiro aceitando sem reclamar, usando só o link e o WhatsApp, e ainda no plano grátis.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 29,
-  "price_too_expensive": 50
+  "reason": "Tenho um imóvel só e já resolvo com um formulário meu e a mensagem com Wi-Fi e código. Funciona, então não vou pagar mensalidade para trocar isso.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece, e eu ainda ficaria responsável por dado de terceiros.",
+  "would_change_my_mind": "A portaria do meu prédio exigir esse formato e eu ver que os hóspedes preenchem sem reclamar na versão grátis.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 25,
+  "price_too_expensive": 40
 }
