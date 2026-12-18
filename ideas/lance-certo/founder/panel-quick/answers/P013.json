@@ -2,12 +2,12 @@
   "id": "P013",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Já abro a lista da Caixa todo dia e tem serviço que dá alerta e calculadora de graça. Pagar R$ 39,90 por mês por algo que eu quase faço sozinho não fecha.",
-  "objection": "A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta. Não vejo o que o pago entrega a mais que eu não consiga de graça.",
-  "would_change_my_mind": "Provar que a conta do lance máximo com dívidas do edital e desocupação acerta mais que a planilha que eu uso, ou me avisar antes dos outros.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 69
+  "reason_code": "trust",
+  "reason": "Meu cliente não vai abrir um link de uma marca que não conhece, e eu não ponho meu nome num relatório cuja conta não conferi. Hoje a planilha resolve e refaço o lance quando o edital muda.",
+  "objection": "Se o edital muda ou o sistema erra o ITBI ou uma dívida, o cliente culpa a mim, e não tenho parecer jurídico para me apoiar.",
+  "would_change_my_mind": "Ver a conta de um imóvel real que eu já fechei bater com a minha planilha, e poder editar cada parâmetro e ver o relatório sem nenhuma marca do Lance Certo.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 249
 }

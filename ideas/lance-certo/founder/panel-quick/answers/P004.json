@@ -2,12 +2,12 @@
   "id": "P004",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Ainda nem comprei meu primeiro imóvel e já vou pagar mensalidade? Uso a versão grátis e a lista da Caixa no ônibus, e vejo o que meu influenciador indica.",
-  "objection": "R$ 39,90 por mês é caro para quem ainda não comprou nada, e existe alerta com calculadora grátis e outro por R$ 29,90.",
-  "would_change_my_mind": "O influenciador que eu sigo recomendar, ou um plano só do mês em que eu estiver de fato disputando um imóvel, por uns R$ 15.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 29,
-  "price_too_expensive": 45
+  "reason_code": "habit",
+  "reason": "Atendo dois ou três compradores por ano e fujo de mensalidade fixa. Pagar R$ 99 todo mês para usar umas poucas vezes não fecha, e a minha planilha já resolve.",
+  "objection": "Se a conta errar o ITBI ou uma dívida do edital, o cliente culpa a mim, não a ferramenta. Com o meu volume, não compensa assumir esse risco e ainda pagar todo mês.",
+  "would_change_my_mind": "Cobrança por relatório ou por cliente, sem mensalidade, e prova de que a conta do lance bate com editais reais.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
 }

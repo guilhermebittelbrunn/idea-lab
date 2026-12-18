@@ -2,12 +2,12 @@
   "id": "P019",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Ainda nem dei meu primeiro lance, só assisto vídeo. Usaria a calculadora e a busca salva grátis e só pagaria quando já estivesse mesmo perto de comprar.",
-  "objection": "Se o serviço errar o ITBI da minha cidade ou algum custo do edital, eu faço a conta errada e perco dinheiro de verdade. Pagar R$ 39,90 por mês por uma conta que pode estar errada não faz sentido.",
-  "would_change_my_mind": "Ver a conta funcionando com o ITBI e as taxas da minha cidade, com a fonte de cada número, e poder testar o pago uns dias de graça.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 69
+  "reason_code": "habit",
+  "reason": "Atendo dois ou três compradores por ano e minha planilha já faz a conta e o PDF sem custo. Pagar R$ 99 todo mês para usar umas poucas vezes não fecha.",
+  "objection": "Mensalidade fixa para quem tem poucos clientes. Se eu atendo três por ano, vou pagar a mensalidade o ano inteiro por quase nada de uso, e minha planilha já resolve.",
+  "would_change_my_mind": "Cobrança por cliente ou por relatório, sem mensalidade, ou um plano anual bem barato que eu possa pausar fora de temporada.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 59,
+  "price_too_expensive": 99
 }

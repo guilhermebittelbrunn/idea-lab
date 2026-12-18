@@ -1,49 +1,44 @@
 ---
-resumo: "Cinco versões alternativas testadas; a melhor, assessor com relatório por imóvel, fez 23 de 35 (mínimo 25). Nenhuma passou: o grátis do Arrematou e a falta de canal seguram Disposição a pagar e Aquisição."
+resumo: "Quatro versões alternativas sobre a ideia lapidada (assessor); a melhor, relatório sem lista, fez 23 de 35 (mínimo 25) e o conselho a reprovou. Nenhuma passou: faltam assessores comprometidos e um motivo para trocar a planilha."
 ---
 
 # Variantes: Lance Certo
 
-> **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-17
+> **Etapa:** Triagem (`/triage`, depois da lapidação) · **Resultado:** Reprovada · 2026-12-18
 >
-> Cinco versões alternativas testadas; a melhor, assessor com relatório por imóvel, fez 23 de 35 (mínimo 25). Nenhuma passou: o grátis do Arrematou e a falta de canal seguram Disposição a pagar e Aquisição.
+> Quatro versões alternativas sobre a ideia lapidada (assessor); a melhor, relatório sem lista, fez 23 de 35 (mínimo 25) e o conselho a reprovou. Nenhuma passou: faltam assessores comprometidos e um motivo para trocar a planilha.
 >
-> **Próximo passo:** uma nova rodada só passa com prova de que alguém paga pelo que o Arrematou grátis não entrega, ou com um canal já comprometido (assessores ou uma comunidade de compradores).
+> **Próximo passo:** uma nova rodada só passa com assessores reais comprometidos antes de construir, ou com a conta conferida em editais fechados que mostre um erro que a planilha deles não pega.
+
+As variantes da triagem anterior (comprador, Portugal, passe por imóvel, relatório por imóvel) e as da lapidação estão no `refine.md` e no git (commit `6e91534`).
 
 | id | Eixo | O que muda | Nota (mínimo 25) | Passa? |
 | --- | --- | --- | --- | --- |
-| original | | alerta, conta e checklist para o comprador, R$ 39,90 por mês | 22 de 35 | não |
-| portugal | onde vende | o mesmo produto para o e-leilões e as Finanças, em euro | 22 de 35 | não |
-| assessor | quem paga | corretor ou consultor assina R$ 99 por mês e entrega relatório ao cliente | 23 de 35 | não |
-| passe-por-imovel | como cobra | passe de 30 dias por imóvel escolhido, R$ 49 | 22 de 35 | não |
-| relatorio-por-imovel | o que soma | relatório de risco do edital por imóvel (R$ 99), entre o grátis e os R$ 499,90 | 22 de 35 | não |
-| assessor-relatorio | combinada: quem paga + o que soma | o assessor assina e gera relatórios em PDF com a marca dele | 23 de 35 | não |
-
-Notas por critério (Demanda, Disposição a pagar, Aquisição, Tamanho, Encaixe, Receita, Operação):
+| original | | assessor, R$ 99 por mês, alerta, conta, checklist e relatório com marca | 22 de 35 | não |
+| por-cliente-ativo | como cobra | R$ 29 por cliente ativo por mês, sem mensalidade | 21 de 35 | não |
+| relatorio-sem-lista | o que soma (MVP menor) | só o relatório com a marca, com dados colados pelo assessor, sem lista e sem alerta | 23 de 35 | não |
+| portugal-assessor | onde vende | o mesmo produto para assessores de e-leilões e Finanças, em euros | 20 de 35 | não |
+| combinada | combinada: como cobra + MVP menor | relatório sem lista, cobrado por cliente ativo | 22 de 35 | não |
 
 | id | Dem | DAP | Aq | MVP | Enc | Rec | Op | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| original | 4 | 2 | 2 | 4 | 4 | 3 | 3 | 22 |
-| portugal | 3 | 2 | 3 | 4 | 4 | 3 | 3 | 22 |
-| assessor | 4 | 3 | 2 | 3 | 4 | 4 | 3 | 23 |
-| passe-por-imovel | 4 | 2 | 2 | 4 | 4 | 2 | 4 | 22 |
-| relatorio-por-imovel | 4 | 3 | 2 | 3 | 4 | 3 | 3 | 22 |
-| assessor-relatorio | 4 | 3 | 2 | 3 | 4 | 4 | 3 | 23 |
+| original | 3 | 3 | 2 | 3 | 4 | 4 | 3 | 22 |
+| por-cliente-ativo | 3 | 3 | 2 | 3 | 4 | 3 | 3 | 21 |
+| relatorio-sem-lista | 3 | 2 | 2 | 4 | 4 | 4 | 4 | 23 |
+| portugal-assessor | 3 | 2 | 2 | 3 | 4 | 3 | 3 | 20 |
+| combinada | 3 | 2 | 2 | 4 | 4 | 3 | 4 | 22 |
 
-## portugal
-Muda o mercado: e-leilões e Finanças, onde a busca de 2026-12-17 não achou agregador pago com alerta. Há volume: o e-leilões registrou 404 milhões de euros em vendas de imóveis em 2025 ([Idealista](https://www.idealista.pt/news/taxonomy/term/13233)) e pouco mais de 5 mil imóveis vendidos em 2024, contra cerca de 10 mil em 2019 ([DN](https://www.dn.pt/economia/número-de-imóveis-leiloados-caiu-para-metade-desde-2019-mas-preço-médio-disparou-para-118-mil-euros)). Demanda 3: sinais indiretos de notícia, sem fonte de busca nem avaliações de concorrente. Disposição a pagar 2: não achei serviço pago, então não há prova de que alguém pague, e o e-leilões é grátis para licitar ([Santander](https://www.santander.pt/salto/como-comprar-no-e-leiloes-guia)). Aquisição 3: busca sem concorrente pago nas primeiras páginas é possível, mas sem prova. Receita 3 por estimativa: preço de 9 € por mês (faixa da Espanha) por 6 meses dá cerca de US$ 62. O mercado encolheu pela metade em unidades. Faria passar: um agregador pago em Portugal com clientes (prova de pagamento) e fonte de volume de busca.
+## por-cliente-ativo
+Muda a cobrança: R$ 29 por cliente que tem alerta ou relatório no mês, sem mensalidade. Pelo menos 8 dos 19 compradores simulados que passaram pediram preço por cliente ativo ou por relatório (P002, P004, P005, P008, P009, P014, P017, P019), então o formato responde à objeção mais repetida. Receita 3: três clientes ativos durante quatro meses são R$ 348, cerca de US$ 61 (câmbio R$ 5,71 de 2026-12-09). Disposição a pagar fica em 3 e Aquisição em 2: nada muda no canal. A evidência é o painel, que é simulado; falta um assessor real que diga o preço.
 
-## assessor
-Quem paga passa a ser o profissional. Os quatro serviços para investidor cobram R$ 79 a R$ 179,80 por mês, o que prova que há quem pague nessa faixa (Disposição a pagar 3). Receita 4: R$ 99 por mês por 12 meses são cerca de US$ 208, sem churn e sem prova de retenção. Aquisição 2: o fundador não tem acesso a corretores, e as consultorias de leilão vendem no Hotmart e em escritórios, sem canal que se compre. MVP 3: PDF por marca e multi-cliente somam cerca de 4 dias aos 9. Faria passar: dez assessores comprometidos antes de construir.
+## relatorio-sem-lista
+Tira a importação da lista da Caixa, a tarefa agendada e o alerta: o assessor cola os dados do imóvel e recebe a conta, o checklist e o relatório com a marca. MVP 4: conta 2 + checklist 1 + página pública 1,5 + PDF 1,5 + cadastro de cliente 1 = 7 dias pela `core-stack.md`. Operação 4: sem importador a quebrar e sem a dúvida sobre os termos da Caixa. Disposição a pagar cai a 2: o que sobra é o que a planilha com PDF do próprio assessor já entrega, e o painel apontou a planilha como o motivo de 10 dos 19 "não". O conselho, rodado só para esta variante (`founder/variant-relatorio-sem-lista/`), deu 1 investiria com condições (Product, 4) e 2 não investiriam (Offers e Monopoly, 3), média 3,3: reprova na checagem da Triagem.
 
-## passe-por-imovel
-Como cobra: passe de 30 dias a R$ 49 por imóvel escolhido, o que 5 dos 20 compradores simulados pediram de formas parecidas (plano só do mês em disputa, pagamento único). Receita 2: um ou dois passes dão US$ 9 a US$ 17. Disposição a pagar continua 2, porque o Arrematou grátis entrega o núcleo. Operação 4: pouca recorrência para atender.
+## portugal-assessor
+Muda o mercado: assessores de imóveis penhorados do e-leilões e das Finanças. Sem agregador pago achado em Portugal (2026-12-18), mas também sem preço de assessor, sem volume de busca e com o mercado reduzido a pouco mais de 5 mil imóveis em 2024 ([DN](https://www.dn.pt/economia/número-de-imóveis-leiloados-caiu-para-metade-desde-2019-mas-preço-médio-disparou-para-118-mil-euros)). Aquisição fica em 2 (sem canal nomeado); Receita 3 por estimativa de 9 € por mês, a faixa da Espanha.
 
-## relatorio-por-imovel
-O que soma: relatório de risco do edital por imóvel a R$ 99. Fica entre o Pro de R$ 47 por mês (IA no edital) e os R$ 499,90 do relatório jurídico do Leilão Imóvel ([página](https://www.leilaoimovel.com.br/hotsite/venda-relatorio-juridico/imovel/2911586)), então um concorrente cobra pelo mesmo problema (3). MVP 3: leitura de edital por modelo de linguagem de 1 a 2 dias, PDF de 1 a 2, mais custo por uso. Receita 3: 3 relatórios por comprador são R$ 297, cerca de US$ 52. O Arrematou Pro já faz IA no edital por R$ 47 por mês.
-
-## assessor-relatorio (combinada)
-Junta as duas mudanças que mais subiram a nota: o assessor paga a assinatura e gera os relatórios com a marca dele. O conselho votou em 2 investiriam com condições e 1 não investiria, média 3,7 de 10, o mesmo desenho da ideia original. A nota fica em 23 porque Aquisição segue em 2 e nenhum critério sobe com evidência nova.
+## combinada
+Junta as duas mudanças que mais ajudaram: cobrança por cliente ativo e MVP sem lista. Fica em 22: Receita cai a 3 pela cobrança por uso e Disposição a pagar fica em 2 pela planilha.
 
 ## Escolha
-Nenhuma passou. A melhor (`assessor-relatorio`, 23 de 35) fica a 2 pontos do corte. A original e as outras três ficaram em 22. O limite em comum é Aquisição 2 (sem canal) e Disposição a pagar de 2 ou 3 (grátis forte e dinheiro de profissional sem prova).
+Nenhuma passou. A melhor (`relatorio-sem-lista`, 23 de 35) fica a 2 pontos do corte e reprova no conselho. O limite comum é Aquisição 2 (nenhum assessor comprometido, nenhum canal) e Disposição a pagar de 2 ou 3 (a planilha do assessor entrega o mesmo documento).

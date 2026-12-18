@@ -1,23 +1,25 @@
-# Conselho: Lance Certo
+# Conselho: Lance Certo (versão assessor)
 
-**Voto:** 2 investiriam com condições, 1 não investiria. Média 4,0 de 10 (Offers 4, Monopoly 3, Product 5).
+**Votos:** 2 investiriam com condições (Offers 4, Product 5) e 1 não investiria (Monopoly 3). Média 4,0 de 10.
 
 ## Riscos que mais de um membro levantou
-1. **Substituto grátis e oferta commodity** (Offers, Monopoly): o Arrematou entrega alerta, calculadora com teto de lance e a Caixa de graça; o Aqui Leilão cobra R$ 29,90. O que sobra é o texto para iniciante.
-2. **Nada impede a cópia** (Offers, Monopoly): lista pública, conta aritmética e texto. Nenhum ativo que cresça com o uso.
-3. **Canal sem dono** (Offers, Monopoly, Product): sem loop, sem acesso à comunidade de leilão; só SEO por cidade, onde o leilaoimovel.com.br já ocupa espaço.
-4. **Confiança na conta** (Offers, Product): um ITBI ou uma dívida errada custa dinheiro ao comprador, e ninguém assume o erro.
+- Não há assessor comprometido nem canal até eles, e o fundador não tem acesso a essa comunidade (os três).
+- Sem prova de que o assessor paga R$ 99 por mês: não há preço público de assessoria de leilão para pessoa física (Offers e Monopoly).
+- A conta do lance e o resumo do edital saem com o nome do assessor em cima, e um erro vira culpa dele (Offers e Product).
+- O diferencial é uma camada de apresentação (nome e logo no relatório), fácil de copiar por quem já tem a base de dados (Monopoly e Offers).
+- A lista da Caixa é importada sem permissão expressa dos termos de uso (Offers e Product).
 
-## Condições, juntas
-- [ ] Falar com pelo menos 10 compradores reais e confirmar que pagariam por algo que o Arrematou grátis não entrega.
-- [ ] Cinco imóveis reais da Caixa com o resultado completo (lance máximo e texto), testados com compradores de primeira viagem.
-- [ ] Estudos de caso de imóveis já leiloados, com o lance calculado e o custo real depois.
-- [ ] Plano que não puna quem compra e sai (passe por período) e uma garantia com prazo e custo conhecidos.
-- [ ] Regra de aviso e correção quando um custo estiver errado, antes de cobrar.
-- [ ] Recorte estreito para dominar primeiro (uma cidade ou o primeiro imóvel da Caixa) e um canal com meta numérica antes das 3 semanas de MVP.
-- [ ] Produto em uma frase; sugestão do Product: calculadora com alerta primeiro, sem checklist de edital.
+## Condições (para o /market e o /monetize tentarem fechar)
+- [ ] Falar com pelo menos cinco assessores reais e sair com dois dispostos a usar o mês grátis com um cliente verdadeiro e a dizer o preço que pagariam.
+- [ ] Mostrar, num conjunto de editais passados, que a conta do lance bate com a feita à mão por um assessor.
+- [ ] Definir uma garantia honesta (devolução do mês, aviso do que a conta não cobre).
+- [ ] Aceitar por escrito o risco da lista da Caixa e ter um plano para o caso de bloqueio.
+- [ ] Reduzir o MVP a uma coisa só (o relatório com a marca) e descrever os primeiros cinco minutos do assessor.
+- [ ] Mostrar o aviso de dado desatualizado ou resumo incerto como aviso, nunca como número errado.
+- [ ] Definir o que se acumula com o uso (dados por imóvel, histórico de lances) e que o Arrematou não copia em semanas.
 
-## A versão mais forte que o conselho enxerga
-Um passe por período, ligado a um imóvel que o comprador já escolheu, com a conta provada em casos reais e uma garantia sobre o erro de custo. É diferente do que o pedido propõe: a assinatura mensal contra um concorrente que dá o núcleo de graça é a parte mais fraca.
+## Divergência
+O Offers e o Product veem valor em tirar o produto da disputa com o Arrematou grátis e aceitam testar com assessores reais. O Monopoly vota contra porque nada na ideia é difícil de copiar nem tem caminho de distribuição provado, e só mudaria de posição com assessores comprometidos e algo que acumule com o uso.
 
-Os memos completos estão em `board/`.
+## A versão mais forte que o conselho vê
+O relatório com a marca do assessor, sozinho, com a conta conferida por alguém que entenda de leilão numa amostra de editais reais, vendido a poucos assessores já comprometidos antes de construir. Isso é mais estreito que o pedido (sem a importação da lista e sem o alerta).

@@ -2,12 +2,12 @@
   "id": "P014",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Já uso um radar de leilão e o plano grátis do concorrente me atende por enquanto. Pagar R$ 39,90 por mês por uma conta que eu não sei se está certa não compensa agora.",
-  "objection": "Se o serviço errar o ITBI da minha cidade ou algum custo do edital, eu faço a conta errada e perco dinheiro da minha entrada. Pago caro por um número que eu teria que conferir de novo.",
-  "would_change_my_mind": "Ver a conta funcionando de graça com o ITBI e as taxas certas da minha cidade, com a fonte de cada valor, e talvez um mês de teste do plano pago.",
-  "price_too_cheap": 10,
-  "price_cheap": 19,
-  "price_expensive": 35,
-  "price_too_expensive": 60
+  "reason_code": "habit",
+  "reason": "Minha planilha já faz a conta do lance e o PDF, e não custa nada. Atendo poucos compradores por ano, então R$ 99 por mês o ano inteiro pesa na taxa fechada que eu cobro.",
+  "objection": "Se o ITBI, o registro ou uma dívida do edital sair errado no relatório com o meu nome, quem responde sou eu. Não confio em conta pronta que eu não conferi, e vou acabar refazendo na planilha.",
+  "would_change_my_mind": "Cobrança só nos meses em que tenho cliente ativo, e ver a conta aberta, linha por linha, com a fonte de cada alíquota, para eu conferir e editar.",
+  "price_too_cheap": 25,
+  "price_cheap": 49,
+  "price_expensive": 119,
+  "price_too_expensive": 199
 }

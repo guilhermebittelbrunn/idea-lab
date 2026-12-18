@@ -1,31 +1,32 @@
 # Offers lens
+
 Score: 4 | Vote: FUND IF
 
 ## What is strong
-- Dor e dinheiro existem: quem arremata imóvel mexe com valor alto, e os custos escondidos (comissão de 5% a 10%, ITBI de 2% a 3%, dívidas, desocupação) geram medo real de errar o lance.
-- O resultado prometido é concreto: um lance máximo por imóvel, com os custos que o edital joga no comprador. Dá para mostrar o número antes de o comprador pagar.
-- Esforço baixo para o comprador: alerta por e-mail com filtro e edital resumido tiram horas de leitura.
-- Canal de entrada barato: páginas por cidade geradas da lista pública e calculadora grátis que leva ao alerta pago.
-- Preço baixo frente ao valor do imóvel; quem procura fica pagante de 6 a 12 meses, segundo o rascunho.
+
+O cliente certo é bem escolhido: quem paga é o assessor, que já ganha dinheiro com o comprador e hoje perde tempo em planilha e leitura de edital. Troca de público depois do primeiro reprovado, saindo da disputa com o Arrematou grátis. O preço de R$ 99 por mês é pequeno perto do que uma assessoria cobra de um comprador, então o custo de dizer sim é baixo.
+
+O resultado visível é concreto: um relatório com o nome e o logo do assessor, que o comprador final abre por link. Isso aumenta o resultado que o assessor percebe (parecer mais profissional) e reduz o esforço (a conta e o resumo vêm prontos). O rodapé do relatório é um canal de aquisição que nasce do uso. O mês grátis com um cliente real reduz o risco de quem compra.
 
 ## What would kill it (the top 3, most dangerous first)
-1. Oferta commodity: o Arrematou já dá de graça alerta, calculadora com teto de lance e cobertura da Caixa; o Aqui Leilão cobra R$ 29,90 e o Leilão Index R$ 39. Cobrar R$ 39,90 por algo que o concorrente grátis entrega deixa só o texto simples como diferença, e isso é fraco.
-2. Probabilidade percebida baixa: não há prova de que o lance calculado acerta, nem depoimento, nem comunidade de compradores. Sem prova e sem garantia, ninguém confia o lance de um imóvel a um app novo.
-3. Mercado de compra rara: o comprador de primeiro imóvel arremata poucas vezes. A janela de pagamento pode ser curta, e a cobrança mensal pesa contra quem não arremata. Além disso, não há acesso a compradores nem loop de produto, então a aquisição depende só de SEO e afiliado, ainda não testados.
+
+1. Mercado não provado e sem acesso. O brief diz que não há preço público de assessoria de leilão para pessoa física, que o fundador não tem acesso a uma comunidade de assessores e que nenhum está comprometido. Quem tem de 3 a 20 clientes por ano talvez ganhe pouco para justificar R$ 99 por mês e talvez não seja fácil de achar. Dor grande, dinheiro e alcance estão todos sem evidência.
+2. Probabilidade de resultado fraca. O produto não é parecer jurídico e não diz se vale comprar. O assessor precisa confiar numa conta de lance máximo e num resumo de edital gerados por software, com a própria reputação em jogo diante do cliente. Sem prova de acerto nem garantia, a confiança fica no ponto mais frágil da equação de valor.
+3. Oferta que cai em preço e substituição. A planilha própria é de graça, e os concorrentes para o comprador já cobram de R$ 0 a R$ 47 e cobrem o que o assessor poderia repassar ao cliente. A diferença real é a marca do assessor no relatório, o que é um recurso e não uma oferta. Além disso, a lista da Caixa vem de uma fonte cujos termos de uso não permitem raspagem de forma expressa, e todo o valor depende dela.
 
 ## The questions I would ask the founder
-- Quem exatamente paga R$ 39,90 hoje que não usa o Arrematou grátis? Já falou com algum?
-- Qual é o resultado que o comprador compra: achar o imóvel, não perder dinheiro ou arrematar? Como medir?
-- Que prova mostra que o lance máximo está certo? Há caso real, ou dá para montar com imóveis já arrematados?
-- Qual garantia cabe aqui (reembolso se o alerta não trouxe imóvel que bate com o filtro em X dias)? Qual o custo disso?
-- Que fatia dos compradores arremata dentro de 6 meses? Sem esse dado, a retenção de 6 a 12 meses é suposição.
-- Dobrando o preço, ainda seria a escolha óbvia? Por quê?
-- Qual a pilha de bônus barata de entregar (checklist de visita, modelo de proposta, simulação de financiamento), sem virar parecer jurídico?
-- Quantos visitantes de página por cidade viram alerta pago, e em que prazo se mede isso?
+
+- Quantos assessores existem que atendem de 3 a 20 compradores por ano, e quantos você consegue falar esta semana? Cite três pelo nome ou diga que não tem.
+- Quanto um assessor cobra hoje por cliente atendido? Se for pouco, R$ 99 por mês pesa; se for muito, por que não cobrar mais?
+- Por que o assessor acreditaria numa conta de lance máximo feita por você? O que prova que ela acerta?
+- Qual é a garantia se a conta errar e o cliente do assessor perder dinheiro?
+- Dá para dobrar o preço e continuar sendo a escolha óbvia? O que na oferta hoje justifica isso, além da marca no PDF?
+- Se a Caixa bloquear a importação, o que sobra do produto?
 
 ## If FUND IF: the conditions
-- Provar antes de construir: falar com pelo menos 10 compradores reais e confirmar que pagariam por algo que o Arrematou grátis não entrega.
-- Montar 3 a 5 estudos de caso de imóveis já leiloados, com o lance máximo calculado e o custo real depois, como prova pública da calculadora.
-- Definir uma garantia com prazo e custo conhecidos, e um plano de preço que não puna quem arremata e sai (por exemplo, passe por período).
-- Escolher um recorte estreito para dominar primeiro (uma cidade ou o público de primeiro imóvel da Caixa) em vez de competir em tudo.
-- Fechar um canal de entrada com meta numérica (páginas por cidade ou um parceiro de comunidade) antes de gastar as 3 semanas do MVP.
+
+- Conversar com pelo menos cinco assessores reais antes de construir e sair com ao menos dois dispostos a usar o mês grátis com um cliente verdadeiro e a dizer o preço que pagariam.
+- Mostrar, com um conjunto de imóveis passados, que a conta do lance máximo bate com o cálculo feito à mão por um assessor.
+- Definir uma garantia clara e honesta (por exemplo, devolução do mês e aviso explícito do que a conta não cobre) em vez de depender do texto de que não é parecer jurídico.
+- Resolver ou aceitar por escrito o risco de usar a lista da Caixa, com um plano para o caso de bloqueio.
+- Reformular a oferta em torno de um resultado do assessor (fechar mais clientes, ganhar tempo por cliente) e não só da lista de funções.

@@ -1,31 +1,29 @@
-# Concorrentes: Lance Certo
+# Concorrentes: Lance Certo (versão assessor)
 
-Consulta em 2026-12-17. Preços das páginas de venda de cada serviço; o levantamento do rascunho foi conferido e ampliado na Triagem. A planilha completa está em `competitors.csv`. Concorrentes sem URL vieram de resultado de busca e ficam marcados como "não conferido".
+Consulta em 2026-12-17 e 2026-12-18, nas páginas de venda de cada serviço. A planilha completa está em `competitors.csv`.
 
-## Quem cobra, em ordem de quanto compete
-| Serviço | Preço | O que entrega | Mercado |
+## Quem cobra, em ordem de quanto compete com o assessor
+| Serviço | Preço | O que entrega | Para quem |
 | --- | --- | --- | --- |
-| Arrematou | Grátis; Pro R$ 47/mês | Caixa, alerta por e-mail, calculadora com teto de lance; IA no edital no Pro | Brasil |
-| Aqui Leilão | R$ 29,90/mês | Alerta por e-mail e WhatsApp, calculadora | Brasil |
-| Leilão Index | Grátis (3 alertas); R$ 39/mês | Só Caixa, alerta, nota do imóvel | Brasil |
-| Auctio, Auket, Leilancer, Leilão Ninja | R$ 79 a R$ 150/mês (Leilancer vai a R$ 499) | ROI, TIR, relatórios, IA no edital | Brasil, investidor |
-| Leilão Imóvel | R$ 499,90 por relatório jurídico | Risco jurídico; "Avise-me" grátis | Brasil |
-| Subastas.ai, AutoBastas, lexSubasta, Cazasubastas, Subastados, SubastaAlerta | 5 a 45 €/mês | Alerta e relatório do BOE; Subastados com "precio máximo de puja" | Espanha |
-| Foreclosure.com, PropertyRadar | US$ 39,80 a US$ 119/mês | Execuções hipotecárias com alerta | EUA |
+| Planilha do assessor | R$ 0 | Conta do lance e PDF feitos à mão | O próprio assessor (substituto) |
+| Auket, Auctio, Leilancer, Leilão Ninja | R$ 79 a R$ 180/mês (Leilancer vai a R$ 499) | Alerta, ROI e TIR, IA no edital | Investidor, usado também por assessor |
+| Leilão Imóvel | R$ 499,90 por relatório jurídico | Risco jurídico por imóvel; a assessoria dele é paga pelo CRECI nos lances, segundo um relato no Reclame Aqui | Comprador |
+| Premium Leilões (Hotmart) | sem preço lido | Consultoria completa, com advogado | Investidor profissional |
+| Arrematou, Aqui Leilão, Leilão Index | grátis a R$ 79/mês | Alerta, calculadora e Caixa | Comprador final |
 
-Substitutos grátis: busca da Caixa, Arrematou grátis, Leilão Index grátis, "Avise-me" do leilaoimovel.com.br, alertas do BOE e da Agencia Tributaria, planilha de curso.
+Nenhum dos serviços achados entrega relatório com a marca de quem assessora. Não achei preço público de assessoria de leilão para pessoa física.
 
-## Faixa de preço (assinatura, Brasil)
-Menor: R$ 29,90 (Aqui Leilão), com planos grátis abaixo. Mediana dos pagos do consumidor: R$ 47. Maior: R$ 499 (Leilancer). O preço proposto, R$ 39,90, fica no meio e US$ 1,74 acima do Aqui Leilão.
+## Faixa de preço
+Para o assessor, de R$ 79 a R$ 180 por mês nos quatro serviços para investidor. O preço proposto, R$ 99, fica no meio.
 
-## Mapa de posicionamento
-Eixos: **comprador** (iniciante ... investidor) e **preço** (grátis ... R$ 150+). O grátis e o barato (Arrematou, Aqui Leilão, Leilão Index) ocupam o lado do iniciante; o caro (Auctio, Auket, Leilancer, Ninja) ocupa o investidor. O espaço "iniciante que paga R$ 40" está vazio, mas porque o iniciante tem opção grátis, não porque ninguém o viu.
+## Mercados
+Brasil: ver tabela. Espanha: sete serviços pagos de 5 a 45 € por mês e alerta grátis do BOE ([AEAT](https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2022/diciembre/1/nuevos-servicios-subastas-aeat-buscador-telefonica.html)). Portugal: nenhum agregador pago com alerta achado; o e-leilões cobra de 10 a 40 € de cadastro de quem licita ([e-Justice](https://e-justice.europa.eu/topics/court-procedures/judicial-auctions/pt_pt)). EUA: Foreclosure.com a cerca de US$ 39,80 e PropertyRadar a partir de US$ 119 por mês.
 
 ## O que os clientes reclamam
-Reclame Aqui (consulta em 2026-12-17): Leilões BR com nota 6,0 e 44 reclamações nos últimos seis meses; Leilão Imóvel sem reputação definida por ter menos de 10 reclamações avaliadas. Os relatos que importam aqui são de arrematantes que pagaram dívida de condomínio anterior à compra e de uma empresa que se anunciava como assistente de arrematação nas redes. Há pouca reclamação dos radares em si: o tema é pequeno e disperso (fraco como sinal). Os radares de alerta não têm avaliações públicas lidas nesta etapa.
+Reclame Aqui, 2026-12-18: relato de curso e acompanhamento de leilão "insatisfatório e caro" ([Smart Leilões](https://www.reclameaqui.com.br/smart-leiloes/servico-de-curso-e-acompanhamento-de-leilao-insatisfatorio-e-caro_uTKwVH6BSfzVYYLW/)) e de assessoria remunerada pelo CRECI da plataforma nos lances ([Leilão Imóvel](https://www.reclameaqui.com.br/leilao-imovel/pos-venda-nao-ralizado_sSqdSSczRYumXbaj/)). Poucas reclamações, dispersas: tema fraco como sinal.
 
 ## A brecha
-Não há brecha de produto comprovada: alerta, conta de teto de lance e cobertura da Caixa existem de graça. A brecha possível é de texto (explicação para quem nunca comprou) e de modelo de cobrança (passe por período, que o painel pediu); as duas se copiam em semanas. Portugal não teve serviço pago de alerta achado nesta busca, mas a busca de hoje também não achou fonte numérica de procura.
+Relatório com a marca do assessor: ninguém entrega, até onde as páginas mostram. A brecha existe, mas o que ela vale depende de o assessor pagar por algo que a planilha dele já faz de graça.
 
 ## Quem copia primeiro
-O Arrematou: já tem a base, a Caixa, a calculadora e IA no edital.
+Auket ou Arrematou, que já têm a base e a conta; o relatório com marca é uma tela a mais.

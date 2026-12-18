@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "trust",
-  "reason": "Eu já faço a conta do lance na minha planilha e não pago por ferramenta. Usaria a calculadora e a busca grátis, mas pagar R$ 39,90 por mês por uma conta que posso refazer sozinha não fecha.",
-  "objection": "O serviço pode errar o ITBI da minha cidade, e se errar eu perco dinheiro de verdade num lance. Vou ter que conferir tudo na minha planilha de qualquer jeito.",
-  "would_change_my_mind": "Mostrar a fonte da alíquota de ITBI e do registro de cada cidade e assumir o erro se a conta estiver errada, mais um mês pago só se eu achar um imóvel por ele.",
-  "price_too_cheap": 9,
-  "price_cheap": 15,
-  "price_expensive": 30,
-  "price_too_expensive": 50
+  "reason": "Já pago meu radar e confio nele. Não vou entregar o cliente a uma lista importada da Caixa que pode quebrar, e a minha planilha de lance já funciona.",
+  "objection": "Se a lista da Caixa quebrar ou vier desatualizada, eu passo vergonha com o cliente, com o meu logo no relatório. Não vi de onde vêm os dados nem quem responde pelo erro.",
+  "would_change_my_mind": "Ver de onde vêm os dados, com histórico de acerto e aviso quando a fonte cair, e a conta do lance batendo com as minhas últimas arrematações.",
+  "price_too_cheap": 40,
+  "price_cheap": 70,
+  "price_expensive": 150,
+  "price_too_expensive": 250
 }

@@ -2,12 +2,12 @@
   "id": "P005",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Já abro a lista da Caixa todo dia e tenho uma planilha do curso que faz a conta do lance. Se a calculadora e uma busca salva são grátis e tem outro serviço com alerta grátis, não vejo por que pagar quase R$ 40 por mês.",
-  "objection": "Pagar mensalidade por algo que eu já faço de graça com a lista da Caixa e a minha planilha. Não sei se a conta e o checklist são tão melhores assim.",
-  "would_change_my_mind": "Um teste grátis de 7 a 14 dias com a conta completa de um imóvel real, mostrando que achou um desconto que eu tinha deixado passar, e um preço abaixo de R$ 20 por mês.",
-  "price_too_cheap": 9,
-  "price_cheap": 15,
-  "price_expensive": 29,
-  "price_too_expensive": 40
+  "reason_code": "habit",
+  "reason": "Minha planilha já faz a conta e o PDF e não custa nada. Atendo poucos compradores por ano, então R$ 99 por mês para economizar um pouco de digitação não fecha.",
+  "objection": "Não sei se o ITBI, o registro e as dívidas do edital que o sistema puxa estão certos. Se errar o lance máximo, o erro é meu perante o cliente, e eu teria que conferir tudo de novo na planilha de qualquer jeito.",
+  "would_change_my_mind": "Ver o relatório pronto de um imóvel real, com a conta batendo com a minha, e um plano barato só para quando eu tenho cliente ativo.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 69,
+  "price_too_expensive": 120
 }

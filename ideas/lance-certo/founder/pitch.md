@@ -1,4 +1,4 @@
-Lance Certo, serviço de alerta para quem quer comprar imóvel da Caixa ou de leilão.
-Você salva o filtro (cidade, tipo, faixa de preço, desconto mínimo, financiamento ou FGTS) e recebe um e-mail quando entra um imóvel que bate. Cada imóvel traz a conta do lance máximo (ITBI, registro, comissão, dívidas do edital, desocupação) e um checklist do edital em linguagem simples, sem parecer jurídico.
-Grátis: calculadora e uma busca salva. Pago: alertas ilimitados, conta completa e checklist por R$ 39,90 por mês ou R$ 299 por ano.
-Existem outros serviços: um deles dá alerta e calculadora grátis, outro cobra R$ 29,90 por mês.
+Lance Certo, ferramenta para quem assessora compradores de imóvel de leilão ou da venda direta da Caixa.
+Você cadastra o cliente e o filtro dele (cidade, tipo, faixa de preço, desconto mínimo, financiamento ou FGTS) e recebe um e-mail quando entra um imóvel que bate. Para cada imóvel, o sistema monta a conta do lance máximo (ITBI da cidade, registro, comissão, dívidas do edital, desocupação) e o checklist do edital em linguagem simples, e entrega tudo num relatório com o seu nome e o seu logo, num link que o cliente abre sem login e em PDF. Sem parecer jurídico.
+Preço: R$ 99 por mês, com um mês grátis para testar com um cliente real.
+Existem outros serviços para o comprador final (um deles grátis, com alerta e calculadora) e serviços de R$ 79 a R$ 180 por mês para investidor, sem relatório com a sua marca.

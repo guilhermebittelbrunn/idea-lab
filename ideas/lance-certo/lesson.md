@@ -22,3 +22,20 @@ resumo: Quando o rascunho já lista concorrente grátis com o núcleo da ideia e
 - **Para a próxima ideia:** o rascunho dizia "o substituto não avisa nem faz a conta", e as páginas de venda mostravam o contrário; confira o plano grátis dos três maiores concorrentes antes de escrever a diferença. Nicho com notícia e curso atrai concorrente e vende o próprio radar, então o afiliado é concorrente.
 
 Padrões novos: nenhum.
+
+---
+
+# Lance Certo, depois da lapidação: trocar o comprador pelo assessor não achou quem pague
+
+> **Etapa:** Triagem (`/triage`, depois da lapidação) · **Resultado:** Reprovada · 2026-12-18
+>
+> Mudar de comprador para o profissional que o atende leva o substituto da busca grátis para a planilha própria dele, e a planilha também vence o produto quando o fundador não tem acesso a esse profissional.
+>
+> **Próximo passo:** volta só com assessores reais comprometidos antes de construir, ou com a conta conferida em editais fechados mostrando um erro que a planilha deles não pega.
+
+- **Por que falhou:** nota 22 de 35 depois da lapidação. Aquisição 2 (sem assessor comprometido, sem canal; os consultores vendem curso e radar próprios), Disposição a pagar 3 (há R$ 79 a R$ 180 por mês no mercado, mas 1 de 20 assessores simulados pagaria, e a planilha deles entrega a conta e o PDF). Operação 3 e MVP 3 (13 dias).
+- **Variantes testadas:** `por-cliente-ativo` (21; responde ao pedido do painel, mas rende US$ 61), `relatorio-sem-lista` (23; MVP de 7 dias, mas o conselho reprova porque a planilha faz o mesmo), `portugal-assessor` (20) e a combinada (22).
+- **O que teria mudado o resultado:** dez assessores comprometidos antes de construir, ou a conta batendo com editais fechados e achando um custo que a planilha deles deixou passar.
+- **Para a próxima ideia:** trocar o cliente de "quem usa" para "quem assessora quem usa" só ajuda se o fundador chega a esse profissional; sem isso, o substituto passa a ser a planilha dele, que é grátis e já tem a marca dele. Antes de escrever "o assessor paga", ache três assessores pelo nome.
+
+Padrões novos: nenhum.

@@ -2,12 +2,12 @@
   "id": "P010",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já tenho a planilha do curso e minha entrada separada, então não vejo por que pagar todo mês. Se eu for comprar, vai ser um imóvel só, e a calculadora grátis já me serve.",
-  "objection": "Pagar mensalidade para um alerta que outro serviço dá de graça, e não saber se a conta do lance e o checklist do edital estão certos. Se errarem uma dívida escondida, o prejuízo é meu.",
-  "would_change_my_mind": "Poder pagar uma vez só, por um período curto, e ver o checklist do edital funcionando num imóvel real antes de assinar.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 59
+  "reason_code": "trust",
+  "reason": "Eu atendo poucos clientes por ano e já tenho minha planilha e meu PDF prontos. Se a conta do sistema errar o ITBI ou uma dívida do edital, quem leva a culpa sou eu, com o meu logo na frente.",
+  "objection": "Se a conta errar o ITBI ou uma dívida, o cliente culpa a mim, e o sistema diz que não é parecer jurídico. Com poucos clientes por ano, R$ 99 por mês também não se paga em horas economizadas.",
+  "would_change_my_mind": "Ver a conta rodando em três editais que eu já arrematei, batendo com a minha planilha até o último real, e uma cláusula clara de quem responde se o número errar.",
+  "price_too_cheap": 30,
+  "price_cheap": 59,
+  "price_expensive": 120,
+  "price_too_expensive": 200
 }
