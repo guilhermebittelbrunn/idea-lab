@@ -1,19 +1,34 @@
 ---
 etapa: screens
 veredito: continue
-data: 2026-12-14
-resumo: Aprovada. As 8 telas do Versiona passaram na checagem das Telas, com a lista mestra como painel de partidas no tema Wayfind. O MVP soma 14,5 dias pela conta do core, dentro de 3 semanas, e a nota de Tamanho segue 3.
+data: 2026-12-17
+resumo: Aprovada. As 8 telas do Versiona foram refeitas com visual de produto atual (Onest, raio de 12 px, bordas finas) e passaram na checagem das Telas. O MVP continua em 14,5 dias, dentro de 3 semanas, e a nota de Tamanho segue 3.
 ---
 
 # Gate B: Versiona
 
-> **Etapa:** Telas (`/screens`) · **Resultado:** Aprovada · 2026-12-14
+> **Etapa:** Telas (`/screens`) · **Resultado:** Aprovada · 2026-12-17
 >
-> Aprovada. As 8 telas do Versiona passaram na checagem das Telas, com a lista mestra como painel de partidas no
-> tema Wayfind. O MVP soma 14,5 dias pela conta do core, dentro de 3 semanas, e a nota de Tamanho segue 3.
+> Aprovada. As 8 telas do Versiona foram refeitas com visual de produto atual (Onest, raio de 12 px, bordas finas) e
+> passaram na checagem das Telas. O MVP continua em 14,5 dias, dentro de 3 semanas, e a nota de Tamanho segue 3.
 >
 > **Próximo passo:** a Simulação decide pela política se roda o MiroFish; a Decisão recebe as telas e a conta de
 > tamanho para a nota final.
+
+## Por que as telas foram refeitas
+
+O pedido no card, em 2026-12-17, foi apagar as telas de 2026-12-14 e fazer outras, porque o desenho parecia de uma
+página web antiga. A causa estava no tema: o Wayfind põe a Chivo Mono em todo o texto, bordas de 2 px em tinta e
+nenhum raio, o que dá cara de terminal. As telas antigas saíram do repositório e foram desenhadas de novo com:
+
+- a mesma paleta da Marca (cobalto `#2055E1` na ação principal e no que está vigente, âmbar para o que espera,
+  tinta `#0A0D13` no texto) sobre papel `#F5F7FA` e superfícies quase brancas;
+- Onest em todo o texto e Chivo Mono só nos códigos e nas versões (`PR-07`, `v4`), que é onde o monoespaçado ajuda
+  a ler;
+- raio de 12 px nos painéis e 8 px nos controles, bordas de 1 px, sombra leve, selos de estado em fundo claro.
+
+O domínio, as rotas e o conteúdo das telas não mudaram. O bloco `brand` do `kickoff.json` passou a `font: Onest` e
+`radius: md`, com o motivo na referência, e o `brand.md` registra o ajuste.
 
 ## Domínio e tamanho do MVP
 
@@ -48,45 +63,41 @@ para 1, então não houve versão alternativa a testar nesta etapa.
 
 | Tela | Arquivo | Print | Específico | Evidência | Estados | Conteúdo | Hierarquia | Limites | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Landing (`/es`) | [HTML](screens/es.html) | [PNG](screens/es.png) | Sim: o herói é a lista mestra de uma metalúrgica, com PR-07 em âmbar e "Faltan 12 por leer"; um concorrente não teria a ciência de leitura sem conta nem o preço por empresa | Pulada: sem chave do Uizze nem do ThinkUI; a anatomia vem da `hallmark` (Workbench) e da copy do `seo.md` | Página estática; tem um estado só | Sem depoimento, logo ou número inventado; preço de € 29 e € 290 do `pricing.md` | Vence o título com a lista ao lado | Só 1440 px; 390 px e os outros idiomas não renderizados | Aprovada |
-| Lista maestra (`/documentos`) | [HTML](screens/documentos.html) | [PNG](screens/documentos.png) | Sim: painel de partidas com versão em placa, lidos e pendentes e a revisão vencida em âmbar, que é o que a cláusula 7.5 pede | Pulada (sem chave); padrão de painel de partidas do tema Wayfind | Cheia, carregando, vazia (importar a planilha) e erro | 11 documentos de uma metalúrgica de La Rioja; os números fecham com a ficha e o informe (21 pendentes) | Vence a faixa de tinta com os pendentes do dia, depois a tabela | Excesso (200 documentos) não desenhado; a tabela pagina | Aprovada |
-| Ficha do documento (`/documentos/[id]`) | [HTML](screens/documentos-id.html) | [PNG](screens/documentos-id.png) | Sim: a versão vigente como placa, quem falta ler, quem aprovou e o histórico de versões | Pulada (sem chave) | Vigente com pendentes, carregando, versão em aprovação e erro | PR-07 com 37 de 49 lidos, aprovações datadas, motivo da mudança | Vence a placa v4 e o título; a ação principal é subir versão | Lista de pendentes paginada (5 de 12 na tela) | Aprovada |
-| Nova versão (`/documentos/[id]/nueva-version`) | [HTML](screens/documentos-id-nueva-version.html) | [PNG](screens/documentos-id-nueva-version.png) | Sim: o painel "Lo que pasará" mostra o caminho da versão (2 aprovadores, vigência, 50 leitores, lembrete em 7 dias) | Pulada (sem chave) | Preenchendo, enviando, erro de validação e arquivo grande demais | Áreas e pessoas da mesma empresa; 41 + 4 + 5 = 50 leitores | Vence o painel de tinta com o botão de envio | Seleção de pessoas avulsas, fora das áreas, não desenhada | Aprovada |
-| Aprovar versão (`/aprobar/[token]`) | [HTML](screens/aprobar-token.html) | [PNG](screens/aprobar-token.png) | Sim: aprovação sem conta, com o que mudou e quem mais aprova | Pulada (sem chave) | Pendente, aprovada, recusa sem comentário e link expirado | Andrés Sola aprovando a v5 de PR-07 | Vence a placa v5, depois o botão Aprobar | Só 390 px | Aprovada |
-| Confirmar leitura (`/leer/[token]`) | [HTML](screens/leer-token.html) | [PNG](screens/leer-token.png) | Sim: o funcionário do chão de fábrica abre o PDF e confirma a versão 4 num toque | Pulada (sem chave) | Pendente, confirmada, versão substituída e erro ao abrir o arquivo | Rubén Garrido, Torno CNC 3, um dos 12 pendentes da ficha | Vence a placa v4, depois Confirmar lectura | Só 390 px; leitor de tela não testado | Aprovada |
-| Informe para el auditor (`/informe`) | [HTML](screens/informe.html) | [PNG](screens/informe.png) | Sim: a folha de evidências da cláusula 7.5, com elaborou, aprovou e lidos por documento | Pulada (sem chave) | Pronto, gerando PDF, com pendentes e sem documentos vigentes | 10 vigentes, 244 de 265 lidos, iguais aos da lista mestra | Vencem os totais na faixa de tinta e os pendentes em âmbar | O PDF em si não foi desenhado, só a prévia | Aprovada |
-| Panel de socio (`/socios`) | [HTML](screens/socios.html) | [PNG](screens/socios.png) | Sim: link de indicação com a escolha entre 25% de comissão e 20% de desconto, e a comissão do mês | Pulada (sem chave) | Com indicações, carregando, sem indicações e erro | 87,00 € = 7,25 + 72,50 (anual) + 7,25; regra de 25% do `pricing.md` | Vence a comissão do mês na placa de tinta | Tela de Pagos não desenhada | Aprovada |
+| Landing (`/es`) | [HTML](screens/es.html) | [PNG](screens/es.png) | Sim: o herói é a lista mestra de uma metalúrgica com "Faltan 12" e a revisão vencida; a seção da cláusula 7.5 responde às três perguntas do auditor | Pulada: sem chave do Uizze; anatomia da `hallmark` (Workbench) e copy do `seo.md` | Página estática, um estado | Sem depoimento, logo ou número inventado; 29 € e 290 € do `pricing.md` | Vence o título, com a lista ao lado | Só 1440 px; 390 px e os outros idiomas não renderizados | Aprovada |
+| Lista maestra (`/documentos`) | [HTML](screens/documentos.html) | [PNG](screens/documentos.png) | Sim: uma linha por documento com versão vigente, barra de leitura e próxima revisão, que é o que a cláusula 7.5 pede | Pulada (sem chave) | Cheia, carregando, vazia (importar a planilha) e erro | 11 documentos de uma metalúrgica de La Rioja; 21 pendentes, iguais aos da ficha e do informe | Vence o resumo de pendentes, depois a tabela; a linha vencida em vermelho claro | 200 documentos não desenhados; a tabela pagina | Aprovada |
+| Ficha do documento (`/documentos/[id]`) | [HTML](screens/documentos-id.html) | [PNG](screens/documentos-id.png) | Sim: quem falta ler a v4 ao lado de quem aprovou e do histórico | Pulada (sem chave) | Vigente com pendentes, carregando, versão em aprovação e erro | PR-07 com 37 de 49 lidos, aprovações com data e hora | Vence o título com a versão; a ação principal é subir versão | Pendentes paginados (5 de 12 na tela) | Aprovada |
+| Nova versão (`/documentos/[id]/nueva-version`) | [HTML](screens/documentos-id-nueva-version.html) | [PNG](screens/documentos-id-nueva-version.png) | Sim: o painel "Lo que pasará" mostra 2 aprovadores, a vigência, 50 leitores e o lembrete em 7 dias antes do envio | Pulada (sem chave) | Preenchendo, enviando, erro de validação e arquivo grande demais | 41 + 4 + 5 = 50 leitores, as mesmas pessoas da empresa | Vence o botão "Enviar a aprobación" no resumo fixo | Pessoas avulsas, fora das áreas, não desenhadas | Aprovada |
+| Aprovar versão (`/aprobar/[token]`) | [HTML](screens/aprobar-token.html) | [PNG](screens/aprobar-token.png) | Sim: aprovação sem conta, com o que mudou e quem mais aprova | Pulada (sem chave) | Pendente, aprovada, recusa sem comentário e link expirado | Andrés Sola aprovando a v5 de PR-07 | Vence o título, depois "Aprobar versión 5" | Só 390 px | Aprovada |
+| Confirmar leitura (`/leer/[token]`) | [HTML](screens/leer-token.html) | [PNG](screens/leer-token.png) | Sim: o funcionário abre o PDF e confirma a versão 4 num toque | Pulada (sem chave) | Pendente, confirmada, versão substituída e erro ao abrir o arquivo | Rubén Garrido, Torno CNC 3, um dos 12 pendentes da ficha | Vence o PDF, depois "Confirmar lectura" | Só 390 px; leitor de tela não testado | Aprovada |
+| Informe para el auditor (`/informe`) | [HTML](screens/informe.html) | [PNG](screens/informe.png) | Sim: a folha de evidências da cláusula 7.5 em prévia, com elaborou, aprovou e lidos por documento | Pulada (sem chave) | Pronto, gerando PDF, com pendentes e sem documentos vigentes | 10 vigentes, 244 de 265 lidos, iguais aos da lista mestra | Vencem os três totais, com os pendentes em âmbar escuro | O PDF em si não foi desenhado, só a prévia | Aprovada |
+| Panel de socio (`/socios`) | [HTML](screens/socios.html) | [PNG](screens/socios.png) | Sim: link de indicação com a escolha entre 25% de comissão e 20% de desconto, e a comissão do mês | Pulada (sem chave) | Com indicações, carregando, sem indicações e erro | 87,00 € = 7,25 + 72,50 (anual) + 7,25, pela regra de 25% do `pricing.md` | Vence a comissão do mês no painel escuro | Tela de Pagos não desenhada | Aprovada |
 
 As pessoas e as empresas são fictícias, com nomes espanhóis comuns; nenhum é de pessoa real conhecida.
 
 ## Design
 
-- **hallmark:** tema da Marca (Wayfind, colourway `platform`): papel `#EDF0F4`, tinta `#0A0D13`, cobalto `#2055E1` para
-  o que está vigente e a ação principal, âmbar `#F4B522` só em números sobre tinta ou como fundo de linha atrasada,
-  Chivo Mono em tudo, raio 0, bordas de 2 px. Painel no escopo App screens, com barra superior de quatro destinos;
-  landing no shape Workbench, com a lista mestra construída no herói como assinatura. O `scaffold` gravou
-  `tokens.css` e `base.css` em `screens/`.
-- **anti-ui-slop:** contrato por tela antes do HTML: o objeto que a tela é (painel de partidas, placa de versão,
-  folha do auditor), a tarefa principal e os quatro estados de cada região que carrega dados. Playbook `operate`:
-  tabela antes de cartão, controles padrão, nada de modal. Sem MCP do Uizze nesta execução, então nenhuma
-  referência visual externa foi aberta.
-- **frontend-design e ui-ux-pro-max:** densidade de tabela no painel (controles de 40 px, linhas de 44 px ou
-  mais), uma coluna nos formulários, resumo fixo à direita na nova versão.
-- **design-taste-frontend:** copy da landing na voz de registro do `brand.md` ("Faltan 12 personas por leer la
-  versión 4."), sem promessa de tranquilidade e sem afirmar que o auditor aceita o relatório.
-- **sloplint:** 0 `FAIL` nas 8 telas. Corrigidos na primeira rodada: espaçamentos fora dos tokens, travessão no
-  título, falta de `meta description`, rótulos de botão sem `nowrap`, duas larguras de container e três vãos de
-  coluna diferentes na landing, e 466 palavras na landing (cortadas para menos de 450). Fica um aviso, o 23 (número
-  grande na cor de destaque), em cinco telas: dispensado, porque o tema Wayfind manda números em âmbar sobre tinta e
-  essa é a placa que a Marca escolheu. Nenhum `REFLEX` em aberto; o 64 (mono em rótulos) foi dispensado no carimbo,
-  porque o mono é o material do tema.
-- **Checagem final (anti-ui-slop e web-design-guidelines):** foco visível em todo controle, inclusive nas células
-  de área e de modalidade, que escondem o input (foco no rótulo com `:focus-within`); rótulos em todos os campos;
-  erro com `aria-invalid` e mensagem ligada; regiões carregando com `aria-busy`; contraste da paleta conferido no
-  `brand.md` (cobalto sobre papel 5,3:1, âmbar sobre tinta 10,6:1). Os prints mostraram o título da landing
-  quebrando "procedimiento" no meio, a tabela do herói vazando do quadro, o rodapé esticando a marca, as células
-  de área escolhidas sem divisão e três telas cortadas embaixo; tudo corrigido e fotografado de novo. Também foi
-  trocada uma empresa do painel do consultor, que aparecia ativa lá e em teste no painel da própria empresa.
+- **hallmark:** paleta da Marca mantida e superfícies, fontes e raio ajustados a pedido (seção acima). Painel no
+  escopo App screens, com barra superior de quatro destinos (três no painel do consultor); landing no shape
+  Workbench, com a lista mestra construída no herói como assinatura. O `scaffold` gravou `tokens.css` e `base.css`
+  em `screens/`, e todo `--color-*` e `--font-*` foi preenchido com a paleta e as fontes acima.
+- **anti-ui-slop:** contrato por tela antes do HTML: o objeto que a tela é (a lista mestra, a lista de quem falta
+  ler, a folha do auditor), a tarefa principal e os quatro estados de cada região que carrega dados. Tabela antes
+  de cartão, controles padrão, nada de modal. Sem MCP do Uizze nesta execução, então nenhuma referência visual
+  externa foi aberta.
+- **frontend-design e ui-ux-pro-max:** controles de 40 px, filtro segmentado na lista, resumo fixo à direita na
+  nova versão, escolha de aprovadores e áreas em cartões marcáveis, avatares com iniciais nas listas de pessoas.
+- **design-taste-frontend:** copy da landing na voz de registro do `brand.md` ("Faltan 12 por leer la versión 4. Y
+  sabes quiénes son."), sem prometer tranquilidade e sem dizer que o auditor aceita o relatório.
+- **sloplint:** 0 `FAIL` e 0 `REFLEX` em aberto nas 8 telas. Corrigidos: espaçamentos fora dos tokens, branco puro
+  (trocado por um branco puxado ao azul, `#FCFDFF`), uma versão dentro de um título e a frase do herói com 14
+  palavras (agora 10). Avisos que ficam: o 23 (cor de destaque na barra de leitura, que é pequena e é o dado), o 3
+  (três colunas iguais na faixa de estados, que não tem ícone), o F7 (pílula na barra de leitura e no selo de
+  teste) e o F15 da landing (vãos de coluna diferentes entre herói, cláusula e preço).
+- **Checagem final (anti-ui-slop e web-design-guidelines):** foco visível em todo controle, rótulo em todo campo,
+  erro com `aria-invalid` e mensagem ligada, regiões carregando com `aria-busy`, barras de leitura com `aria-label`
+  ("37 de 49 leídos"). Os primeiros prints mostraram os números da Onest em largura tabular separando os "1"
+  (`1 1`); a largura tabular ficou só nos números grandes. A lista mestra e duas outras telas saíam cortadas
+  embaixo e a landing tinha sobra; as alturas foram ajustadas e os prints tirados de novo.
 
 ## Fora do MVP
 

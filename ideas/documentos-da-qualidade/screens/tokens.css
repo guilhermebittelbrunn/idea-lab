@@ -7,11 +7,19 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: #EDF0F4; --color-paper-2: #DFE3E9; --color-paper-3: #FBFCFE;
-  --color-ink: #0A0D13; --color-ink-2: #262A31; --color-muted: #565B64;
-  --color-rule: #BDC3CB; --color-ink-rule: #353A42;
-  --color-accent: #2055E1; --color-accent-2: #F4B522; --color-accent-ink: #FBFCFE; --color-focus: #2055E1;
-  --font-display: "Chivo Mono", ui-monospace, monospace; --font-body: "Chivo Mono", ui-monospace, monospace; --font-outlier: var(--font-body);
-  --radius-card: 0; --rule-bar: 2px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: 0 24px 40px -24px rgb(6 9 14 / 0.6);
-  --tracking-display: -0.03em; --display-weight: 800;
+  --color-paper: #F5F7FA; --color-paper-2: #EBEFF4; --color-paper-3: #FCFDFF;
+  --color-ink: #0A0D13; --color-ink-2: #2B313C; --color-muted: #565B64;
+  --color-rule: #DFE4EB; --color-rule-strong: #C9D0DA;
+  --color-accent: #2055E1; --color-accent-hover: #1A46BC; --color-accent-ink: #FBFCFF; --color-focus: #2055E1;
+  --color-accent-soft: #E9EFFD; --color-accent-text: #1A46BC;
+  --color-amber: #F4B522; --color-amber-soft: #FDF3D8; --color-amber-ink: #6E4A00;
+  --color-success-soft: #E4F3EA; --color-success-ink: #1D6B41;
+  --color-error-soft: #FCEAE8; --color-error-ink: #A3271B;
+  --color-night: #0A0D13; --color-night-2: #1A1F29; --color-night-muted: #A9B0BC;
+  --color-shadow: rgba(10, 13, 19, 0.06); --color-shadow-strong: rgba(10, 13, 19, 0.10);
+  --font-display: "Onest", ui-sans-serif, system-ui, sans-serif; --font-body: "Onest", ui-sans-serif, system-ui, sans-serif; --font-outlier: "Chivo Mono", ui-monospace, monospace;
+  --radius-card: 12px; --radius-control: 8px; --radius-chip: 6px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 1px 2px var(--color-shadow), 0 1px 1px var(--color-shadow); --shadow-float: 0 12px 32px -8px var(--color-shadow-strong), 0 2px 6px var(--color-shadow);
+  --display-weight: 650;
+  --tracking-display: -0.02em;
 }

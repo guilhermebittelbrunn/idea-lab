@@ -3,201 +3,216 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="capture" content="1440x1500">
+<meta name="capture" content="1440x1420">
 <title>PR-07 Control de producción y trazabilidad, Versiona</title>
 <meta name="description" content="PR-07 Control de producción y trazabilidad, Versiona">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@500;600&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="base.css">
 <style>
-/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (wayfind: platform)
- * paper: #EDF0F4 · accent: #2055E1 · display: Chivo Mono · body: Chivo Mono
- * nav: top bar, four destinations · signature: the current version as a platform sign, v4 in amber on ink, with who is still to read · states: full with pending readers, loading, version in approval, error
- * axes: light/mono/cool · posture: committed · contrast: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, every figure is the screen's own data and adds up across screens */
-/* waive 64: mono is the material of the Wayfind theme the brand chose; every glyph is Chivo Mono */
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (versiona, from wayfind: platform)
+ * paper: #F5F7FA · accent: #2055E1 · display: Onest · body: Onest
+ * nav: top bar, four destinations, breadcrumb · signature: the live version and who still has to read it, side by side · states: live with pending reads, loading, version in approval, error
+ * axes: light/sans/cool · posture: quiet · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, the pending list leads and the approval and history sit in the side column */
+/* answered: brand theme adjusted at the owner's request (Chivo Mono kept for codes and versions only, Onest for UI text, 12px radius, hairline rules) */
 
-body { font-variant-numeric: tabular-nums; }
-.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 800 var(--text-sm)/1 var(--font-body); text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) steps(1), color var(--dur-micro) steps(1); }
-.btn:hover { background: var(--color-paper-2); }
+.summary b, .totals b, .big, .steps b { font-variant-numeric: tabular-nums; }
+.code, .ver { font-family: var(--font-outlier); font-weight: 500; letter-spacing: -0.01em; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+.xs { font-size: var(--text-xs); }
+.strong { font-weight: 600; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-control); border: var(--rule-hair) solid var(--color-rule-strong); background: var(--color-paper-3); color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); text-decoration: none; white-space: nowrap; cursor: pointer; box-shadow: var(--shadow-card); transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper); border-color: var(--color-muted); }
 .btn:active { transform: translateY(1px); }
 .btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-.btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.btn[disabled], .btn[aria-disabled=true] { opacity: 0.6; cursor: not-allowed; }
 .btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
-.pill { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); border: var(--rule-bar) solid var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
-.pill--live { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.pill--wait { background: var(--color-accent-2); border-color: var(--color-accent-2); color: var(--color-ink); }
-.pill--draft { border-color: var(--color-muted); color: var(--color-ink-2); }
-.pill--old { border-color: var(--color-rule); color: var(--color-muted); }
-.pill--bad { background: var(--color-error); border-color: var(--color-error); color: var(--color-accent-ink); }
-.vplate { display: inline-flex; align-items: baseline; gap: var(--space-2xs); min-width: 52px; padding: var(--space-3xs) var(--space-xs); background: var(--color-ink); color: var(--color-paper); font-size: var(--text-xs); font-weight: 500; }
-.vplate b { color: var(--color-accent-2); font-weight: 800; font-size: var(--text-md); }
-.muted { color: var(--color-muted); }
-.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-sm); }
-.skel { display: block; height: 14px; background: var(--color-paper-2); }
-input[type=text], input[type=search], input[type=date], select, textarea { min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); border-radius: 0; background: var(--color-paper-3); color: var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-body); }
-textarea { padding: var(--space-sm); min-height: 96px; resize: vertical; width: 100%; }
-input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-label { font-size: var(--text-sm); font-weight: 500; }
+.btn--primary:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); }
+.btn--ghost { background: transparent; border-color: transparent; box-shadow: none; color: var(--color-accent-text); }
+.btn--ghost:hover { background: var(--color-accent-soft); border-color: transparent; }
+.btn--lg { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.btn--block { width: 100%; }
+.btn svg { width: 16px; height: 16px; }
+
+.pill { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; white-space: nowrap; }
+.pill--live { background: var(--color-accent-soft); color: var(--color-accent-text); }
+.pill--wait { background: var(--color-amber-soft); color: var(--color-amber-ink); }
+.pill--draft { background: var(--color-paper-2); color: var(--color-ink-2); }
+.pill--bad { background: var(--color-error-soft); color: var(--color-error-ink); }
+.pill--ok { background: var(--color-success-soft); color: var(--color-success-ink); }
+
+.ver { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 24px; padding: 0 var(--space-xs); border-radius: var(--radius-chip); background: var(--color-paper-2); color: var(--color-ink); font-size: var(--text-xs); }
+.ver--live { background: var(--color-ink); color: var(--color-paper-3); }
+.ver--draft { background: transparent; border: var(--rule-hair) dashed var(--color-rule-strong); color: var(--color-muted); }
+
+.bar { position: relative; display: block; width: 96px; height: 6px; border-radius: var(--radius-pill); background: var(--color-paper-2); overflow: hidden; }
+.bar > i { position: absolute; inset: 0 auto 0 0; border-radius: var(--radius-pill); background: var(--color-accent); }
+.bar--full > i { background: var(--color-success); }
+
+.card { background: var(--color-paper-3); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+
+input[type=text], input[type=search], input[type=date], input[type=email], select, textarea { min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: var(--radius-control); background: var(--color-paper-3); color: var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-body); transition: border-color var(--dur-micro) var(--ease-out); }
+input::placeholder, textarea::placeholder { color: var(--color-muted); }
+input:hover, select:hover, textarea:hover { border-color: var(--color-muted); }
+textarea { padding: var(--space-sm); min-height: 96px; width: 100%; resize: vertical; line-height: 1.5; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-accent); }
+.field-error { border-color: var(--color-error) !important; }
+label, .label { font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); }
+.help { font-size: var(--text-xs); color: var(--color-muted); }
+.err { font-size: var(--text-xs); color: var(--color-error-ink); font-weight: 500; }
+
+.skel { display: block; height: 12px; border-radius: var(--radius-pill); background: var(--color-paper-2); }
+
+.states { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.states > h2 { font-size: var(--text-lg); margin-bottom: var(--space-lg); }
+.states-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state { padding: var(--space-lg); display: grid; gap: var(--space-sm); align-content: start; }
+.state-name { font-size: var(--text-xs); font-weight: 600; color: var(--color-muted); }
+.state h3 { font-size: var(--text-md); }
+.state--err h3 { color: var(--color-error-ink); }
 
 
-.top { border-bottom: var(--rule-bar) solid var(--color-ink); background: var(--color-paper); }
-.top .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; padding-inline: var(--space-xl); }
-.mark { display: inline-flex; align-items: stretch; border: var(--rule-bar) solid var(--color-ink); text-decoration: none; font-weight: 800; font-size: var(--text-md); }
-.mark i { width: 28px; background: var(--color-accent); font-style: normal; }
-.mark span { padding: var(--space-2xs) var(--space-xs); }
-.nav { display: flex; gap: var(--space-lg); font-size: var(--text-sm); font-weight: 500; }
-.nav a { text-decoration: none; padding: var(--space-xs) 0; border-bottom: var(--rule-bar) solid transparent; }
-.nav a:hover { border-bottom-color: var(--color-muted); }
-.nav a[aria-current=page] { border-bottom-color: var(--color-accent); }
-.org { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); }
-.org .plan { color: var(--color-muted); }
-.bell { position: relative; min-width: 40px; min-height: 40px; padding: 0 var(--space-sm); display: inline-flex; align-items: center; justify-content: center; border: var(--rule-bar) solid var(--color-ink); background: transparent; font: 800 var(--text-sm)/1 var(--font-body); color: var(--color-ink); }
-.bell b { position: absolute; top: -8px; right: -8px; min-width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; background: var(--color-accent-2); color: var(--color-ink); font-size: var(--text-xs); }
-main.container { padding: var(--space-xl); }
-.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-lg); }
-.states > h2 { margin-bottom: var(--space-md); }
-.state-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
-.state { border: var(--rule-bar) solid var(--color-ink); padding: var(--space-lg); background: var(--color-paper-3); min-width: 0; }
+.top { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper-3); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.top .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 60px; }
+.mark { display: inline-flex; align-items: center; gap: var(--space-sm); text-decoration: none; font-weight: 700; font-size: var(--text-md); letter-spacing: -0.02em; }
+.mark i { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 7px; background: var(--color-accent); color: var(--color-accent-ink); font: 600 13px/1 var(--font-outlier); font-style: normal; }
+.nav { display: flex; align-self: stretch; gap: var(--space-xs); }
+.nav a { display: inline-flex; align-items: center; padding: 0 var(--space-sm); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color var(--dur-micro) var(--ease-out); }
+.nav a:hover { color: var(--color-ink); }
+.nav a[aria-current=page] { color: var(--color-ink); border-bottom-color: var(--color-accent); font-weight: 600; }
+.nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; }
+.top-right { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); }
+.trial { display: inline-flex; align-items: center; min-height: 28px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); background: var(--color-amber-soft); color: var(--color-amber-ink); font-size: var(--text-xs); font-weight: 600; text-decoration: none; }
+.iconbtn { position: relative; display: grid; place-items: center; width: 36px; height: 36px; border-radius: var(--radius-control); border: 0; background: transparent; color: var(--color-ink-2); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out); }
+.iconbtn:hover { background: var(--color-paper-2); }
+.iconbtn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.iconbtn svg { width: 18px; height: 18px; }
+.iconbtn b { position: absolute; top: 3px; right: 2px; min-width: 16px; height: 16px; padding: 0 var(--space-2xs); border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font-size: 10px; line-height: 16px; font-weight: 700; }
+.org { display: inline-flex; align-items: center; gap: var(--space-xs); padding: var(--space-2xs) var(--space-sm) var(--space-2xs) var(--space-2xs); border-radius: var(--radius-pill); border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-3); color: var(--color-ink); font-weight: 500; text-decoration: none; }
+.org:hover { background: var(--color-paper); }
+.org:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.org i { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--color-paper-2); font-style: normal; font-size: 11px; font-weight: 700; }
+main { padding-block: var(--space-xl) var(--space-3xl); }
+.crumbs { display: flex; gap: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-md); }
+.crumbs a { color: var(--color-muted); text-decoration: none; }
+.crumbs a:hover { color: var(--color-ink); text-decoration: underline; }
+.crumbs span[aria-hidden] { color: var(--color-rule-strong); }
+.page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.page-head h1 { font-size: var(--text-2xl); max-width: none; }
+.page-head p { margin-top: var(--space-xs); color: var(--color-muted); font-size: var(--text-sm); }
+.actions { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
 
-.crumb { font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-sm); }
-.crumb a { color: var(--color-ink); }
-.dochead { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-xl); align-items: stretch; margin-bottom: var(--space-xl); }
-.sign { background: var(--color-ink); color: var(--color-paper); border: var(--rule-bar) solid var(--color-ink); padding: var(--space-md) var(--space-lg); min-width: 200px; }
-.sign .code { font-size: var(--text-sm); font-weight: 500; }
-.sign .big { display: flex; align-items: baseline; gap: var(--space-xs); margin: var(--space-xs) 0; }
-.sign .big span { font-size: var(--text-lg); }
-.sign .big b { font-size: 4rem; line-height: 1; font-weight: 800; color: var(--color-accent-2); }
-.sign .since { font-size: var(--text-sm); }
-.meta h1 { font-size: var(--text-3xl); max-width: 24ch; margin-bottom: var(--space-md); }
-.meta dl { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: var(--space-xs) var(--space-xl); margin: 0; font-size: var(--text-sm); }
-.meta dt { color: var(--color-muted); font-weight: 500; }
-.meta dd { margin: 0; }
-.acts { display: flex; flex-direction: column; gap: var(--space-sm); align-items: stretch; }
-.cols { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: var(--space-xl); }
-.panel h2 { margin-bottom: var(--space-sm); }
-.panel + .panel { margin-top: var(--space-xl); }
-.progress { display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md); font-size: var(--text-sm); }
-.progress .bar { flex: 1; height: 12px; background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); }
-.progress .bar span { display: block; height: 100%; width: 75.5%; background: var(--color-accent); }
-.progress b { font-weight: 800; }
-.tabs { display: flex; border-bottom: var(--rule-bar) solid var(--color-ink); margin-bottom: 0; }
-.tabs a { padding: var(--space-sm) var(--space-md); text-decoration: none; font-size: var(--text-sm); font-weight: 500; border: var(--rule-bar) solid transparent; border-bottom: 0; margin-bottom: calc(var(--space-3xs) * -1); }
-.tabs a[aria-current=true] { border-color: var(--color-ink); background: var(--color-paper-3); }
-table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); background: var(--color-paper-3); border: var(--rule-bar) solid var(--color-ink); border-top: 0; }
-th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-bar) solid var(--color-ink); }
-td { padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
-tr:last-child td { border-bottom: 0; }
-.more { font-size: var(--text-sm); margin-top: var(--space-sm); }
-.change { border-left: var(--rule-bar) solid var(--color-accent); padding-left: var(--space-md); font-size: var(--text-sm); }
-.approvals { list-style: none; margin: 0; padding: 0; border-top: var(--rule-bar) solid var(--color-ink); }
-.approvals li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-xs); padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
-.approvals small { display: block; color: var(--color-muted); }
-.hist { list-style: none; margin: 0; padding: 0; border-top: var(--rule-bar) solid var(--color-ink); font-size: var(--text-sm); }
-.hist li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: var(--space-md); align-items: center; padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
-.hist .vplate--old { background: var(--color-paper-2); color: var(--color-ink-2); }
-.hist .vplate--old b { color: var(--color-ink); }
-.state h3 { margin-bottom: var(--space-xs); }
-.state p { font-size: var(--text-sm); margin-bottom: var(--space-md); }
-.state--error { border-color: var(--color-error); }
-.state--error h3 { color: var(--color-error); }
-.skel + .skel { margin-top: var(--space-sm); }
-.mini { display: flex; gap: var(--space-md); align-items: center; margin-bottom: var(--space-md); }
-.mini .vplate b { font-size: var(--text-xl); }
+.doc-head { display: flex; justify-content: space-between; gap: var(--space-xl); align-items: flex-start; margin-bottom: var(--space-lg); }
+.doc-id { display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs); }
+.doc-id .code { font-size: var(--text-sm); color: var(--color-muted); }
+.doc-head h1 { font-size: var(--text-2xl); max-width: 28ch; }
+.meta { display: flex; gap: var(--space-xl); margin-top: var(--space-md); }
+.meta dt { font-size: var(--text-xs); color: var(--color-muted); }
+.meta dd { margin: var(--space-3xs) 0 0; font-size: var(--text-sm); font-weight: 500; }
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: var(--space-lg); align-items: start; }
+.panel-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.panel-head h2 { font-size: var(--text-md); }
+.progress { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.progress .bar { width: 100%; height: 8px; flex: 1; }
+.progress b { font-size: var(--text-xl); font-weight: 650; letter-spacing: -0.02em; }
+.tabs { display: flex; gap: var(--space-lg); padding: 0 var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.tabs a { padding: var(--space-sm) 0; font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tabs a[aria-current=true] { color: var(--color-ink); border-bottom-color: var(--color-accent); font-weight: 600; }
+.tabs a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: var(--text-xs); font-weight: 600; color: var(--color-muted); padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
+tbody tr:last-child td { border-bottom: 0; }
+.person { display: flex; align-items: center; gap: var(--space-sm); font-weight: 500; }
+.avatar { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--color-paper-2); font-size: 11px; font-weight: 700; color: var(--color-ink-2); }
+.more { padding: var(--space-sm) var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.side { display: grid; gap: var(--space-lg); }
+.block { padding: var(--space-lg); display: grid; gap: var(--space-sm); }
+.block h2 { font-size: var(--text-md); }
+.approver { display: flex; align-items: center; gap: var(--space-sm); padding: var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); }
+.approver:first-of-type { border-top: 0; }
+.approver .okmark { margin-left: auto; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--color-success-soft); color: var(--color-success-ink); }
+.approver .okmark svg { width: 13px; height: 13px; }
+.hist { list-style: none; margin: 0; padding: 0; }
+.hist li { display: grid; grid-template-columns: 40px 1fr auto; align-items: center; gap: var(--space-sm); padding: var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
+.hist li:first-child { border-top: 0; }
+.hist a { color: var(--color-accent-text); font-weight: 500; text-decoration: none; }
+.hist a:hover { text-decoration: underline; }
 
 </style>
 </head>
 <body>
-<header class="top"><div class="container">
-<a class="mark" href="/documentos" aria-label="Versiona, inicio"><i></i><span>Versiona</span></a>
-<nav class="nav" aria-label="Principal"><a href="/documentos" aria-current="page">Lista maestra</a><a href="/informe">Informe</a><a href="/personas">Personas</a><a href="/ajustes">Ajustes</a></nav>
-<div class="org"><span class="plan">Prueba: quedan 19 días</span><span>Talleres Arnedo S.L.</span><button class="bell" type="button" aria-label="Avisos, 3 sin leer">Avisos<b>3</b></button></div>
-</div></header>
+<header class="top"><div class="container"><a class="mark" href="#"><i>V</i>Versiona</a><nav class="nav" aria-label="Principal"><a href="documentos.html" aria-current="page">Lista maestra</a><a href="informe.html">Informe</a><a href="#">Personas</a><a href="#">Ajustes</a></nav><div class="top-right"><a class="trial" href="#">Prueba: quedan 19 días</a><button class="iconbtn" type="button" aria-label="Avisos, 3 nuevos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg><b>3</b></button><a class="org" href="#"><i>TA</i>Talleres Arnedo S.L.</a></div></div></header>
 <main class="container">
-<p class="crumb"><a href="/documentos">Lista maestra</a> / PR-07</p>
-<div class="dochead">
-<div class="sign" aria-label="Versión vigente 4">
-<div class="code">PR-07 vigente</div>
-<div class="big"><span>v</span><b>4</b></div>
-<div class="since">desde 02/12/2026</div>
-</div>
-<div class="meta">
-<h1>Control de producción y trazabilidad</h1>
-<dl>
-<dt>Proceso</dt><dt>Responsable</dt><dt>Elaboró la v4</dt><dt>Próxima revisión</dt>
-<dd>Producción</dd><dd>Javier Ortega</dd><dd>Marta Ibáñez</dd><dd>02/12/2027 (cada 12 meses)</dd>
-</dl>
-</div>
-<div class="acts">
-<a class="btn btn--primary" href="/documentos/pr-07/nueva-version">Subir nueva versión</a>
-<button class="btn" type="button">Recordar a los 12 pendientes</button>
-<a class="btn" href="/documentos/pr-07/v4.pdf">Ver PDF de la v4</a>
-</div>
-</div>
+  <nav class="crumbs" aria-label="Ruta"><a href="documentos.html">Lista maestra</a><span aria-hidden="true">/</span><span>PR-07</span></nav>
+  <div class="doc-head">
+    <div>
+      <div class="doc-id"><span class="code">PR-07</span><span class="ver ver--live">v4</span><span class="pill pill--live">Vigente desde 02/12/2026</span></div>
+      <h1>Control de producción y trazabilidad</h1>
+      <dl class="meta">
+        <div><dt>Proceso</dt><dd>Producción</dd></div>
+        <div><dt>Responsable</dt><dd>Javier Ortega</dd></div>
+        <div><dt>Elaboró la v4</dt><dd>Marta Ibáñez</dd></div>
+        <div><dt>Próxima revisión</dt><dd>02/12/2027, cada 12 meses</dd></div>
+      </dl>
+    </div>
+    <div class="actions"><a class="btn" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Ver PDF</a><a class="btn btn--primary" href="documentos-id-nueva-version.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>Subir nueva versión</a></div>
+  </div>
 
-<div class="cols">
-<div>
-<section class="panel" aria-labelledby="lec">
-<h2 id="lec">Lectura de la versión 4</h2>
-<div class="progress"><b>37 de 49</b><span class="bar" aria-hidden="true"><span></span></span><span>faltan 12</span></div>
-<nav class="tabs" aria-label="Lectura"><a href="?lectura=pendientes" aria-current="true">Pendientes 12</a><a href="?lectura=leidos">Leído 37</a></nav>
-<table>
-<thead><tr><th scope="col">Persona</th><th scope="col">Área</th><th scope="col">Puesto</th><th scope="col">Enlace enviado</th><th scope="col">Aviso</th></tr></thead>
-<tbody><tr><td>Rubén Garrido</td><td>Producción</td><td>Torno CNC 3</td><td>02/12/2026</td><td class='muted'>1 recordatorio</td></tr><tr><td>Sergio Lafuente</td><td>Producción</td><td>Soldadura</td><td>02/12/2026</td><td class='muted'>1 recordatorio</td></tr><tr><td>Iratxe Bermejo</td><td>Producción</td><td>Montaje</td><td>02/12/2026</td><td class='muted'>sin recordatorio</td></tr><tr><td>Daniel Pardo</td><td>Almacén</td><td>Expediciones</td><td>02/12/2026</td><td class='muted'>sin correo: enlace copiado</td></tr><tr><td>Nerea Calvo</td><td>Producción</td><td>Torno CNC 1</td><td>09/12/2026</td><td class='muted'>alta nueva</td></tr></tbody>
-</table>
-<p class="more"><a href="?lectura=pendientes&amp;pagina=2">Ver los otros 7 pendientes</a></p>
-</section>
-<section class="panel" aria-labelledby="ult">
-<h2 id="ult">Primeras lecturas confirmadas</h2>
-<table style="border-top: var(--rule-bar) solid var(--color-ink)">
-<thead><tr><th scope="col">Persona</th><th scope="col">Área</th><th scope="col">Leído y entendido</th></tr></thead>
-<tbody><tr><td>Marta Ibáñez</td><td>Calidad</td><td>02/12/2026 11:04</td></tr><tr><td>Javier Ortega</td><td>Producción</td><td>02/12/2026 11:20</td></tr><tr><td>Carmen Royo</td><td>Producción</td><td>02/12/2026 13:47</td></tr><tr><td>Óscar Medrano</td><td>Almacén</td><td>03/12/2026 07:12</td></tr></tbody>
-</table>
-</section>
-</div>
-<aside>
-<section class="panel" aria-labelledby="cambio">
-<h2 id="cambio">Qué cambió en la v4</h2>
-<p class="change">Se añade el número de colada del proveedor en la hoja de ruta y se elimina el parte de trazabilidad en papel.</p>
-</section>
-<section class="panel" aria-labelledby="apr">
-<h2 id="apr">Aprobación de la v4</h2>
-<ul class="approvals">
-<li><span>Andrés Sola<small>Jefe de producción</small></span><span>01/12/2026 17:58</span></li>
-<li><span>Lucía Ferrer<small>Gerente</small></span><span>02/12/2026 08:15</span></li>
-</ul>
-</section>
-<section class="panel" aria-labelledby="his">
-<h2 id="his">Historial</h2>
-<ul class="hist">
-<li><span class="vplate">v<b>4</b></span><span>Vigente desde 02/12/2026</span><a href="#">PDF</a></li>
-<li><span class="vplate vplate--old">v<b>3</b></span><span>Sustituida el 02/12/2026</span><a href="#">PDF</a></li>
-<li><span class="vplate vplate--old">v<b>2</b></span><span>Sustituida el 14/03/2025</span><a href="#">PDF</a></li>
-<li><span class="vplate vplate--old">v<b>1</b></span><span>Sustituida el 20/02/2024</span><a href="#">PDF</a></li>
-</ul>
-</section>
-</aside>
-</div>
+  <div class="grid">
+    <section class="card" aria-labelledby="lect">
+      <div class="panel-head"><h2 id="lect">Lectura de la versión 4</h2><button class="btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7z"/></svg>Recordar a los 12 pendientes</button></div>
+      <div class="progress"><b>37<span class="muted small"> de 49</span></b><span class="bar" role="img" aria-label="37 de 49 leídos"><i style="width:75%"></i></span><span class="pill pill--wait">Faltan 12</span></div>
+      <nav class="tabs" aria-label="Lectura"><a href="?vista=pendientes" aria-current="true">Pendientes (12)</a><a href="?vista=leido">Leído (37)</a></nav>
+      <table>
+        <thead><tr><th>Persona</th><th>Área</th><th>Puesto</th><th>Enlace enviado</th><th>Aviso</th></tr></thead>
+        <tbody>
+<tr><td><span class="person"><span class="avatar" aria-hidden="true">RG</span>Rubén Garrido</span></td><td>Producción</td><td class="muted">Torno CNC 3</td><td>02/12/2026</td><td class="muted">1 recordatorio</td></tr>
+<tr><td><span class="person"><span class="avatar" aria-hidden="true">SL</span>Sergio Lafuente</span></td><td>Producción</td><td class="muted">Soldadura</td><td>02/12/2026</td><td class="muted">1 recordatorio</td></tr>
+<tr><td><span class="person"><span class="avatar" aria-hidden="true">IB</span>Iratxe Bermejo</span></td><td>Producción</td><td class="muted">Montaje</td><td>02/12/2026</td><td class="muted">Sin recordatorio</td></tr>
+<tr><td><span class="person"><span class="avatar" aria-hidden="true">DP</span>Daniel Pardo</span></td><td>Almacén</td><td class="muted">Expediciones</td><td>02/12/2026</td><td class="muted">Sin correo: enlace copiado</td></tr>
+<tr><td><span class="person"><span class="avatar" aria-hidden="true">NC</span>Nerea Calvo</span></td><td>Producción</td><td class="muted">Torno CNC 1</td><td>09/12/2026</td><td class="muted">Alta nueva</td></tr>
+        </tbody>
+      </table>
+      <div class="more"><a class="btn btn--ghost" href="#">Ver los otros 7 pendientes</a></div>
+    </section>
 
-<section class="states" aria-labelledby="otros">
-<h2 id="otros">Otros estados de esta pantalla</h2>
-<div class="state-grid">
-<div class="state" aria-busy="true"><p class="state-name">Cargando</p>
-<span class="skel" style="width:40%;height:48px"></span><span class="skel" style="width:90%"></span><span class="skel" style="width:75%"></span><span class="skel" style="width:82%"></span>
-</div>
-<div class="state"><p class="state-name">Nueva versión en aprobación</p>
-<div class="mini"><span class="vplate">v<b>5</b></span><span class="pill pill--wait">1 de 2 aprobaciones</span></div>
-<p>Lucía Ferrer aprobó el 14/12/2026 a las 09:02. Falta Andrés Sola. La v4 sigue vigente hasta que apruebe.</p>
-<button class="btn" type="button">Reenviar a Andrés Sola</button>
-</div>
-<div class="state state--error" role="alert"><p class="state-name">Error</p>
-<h3>No encontramos este documento</h3>
-<p>Puede que el código haya cambiado o que no tengas acceso a esta empresa.</p>
-<a class="btn" href="/documentos">Volver a la lista maestra</a>
-</div>
-</div>
-</section>
+    <aside class="side">
+      <section class="card block" aria-labelledby="cambio"><h2 id="cambio">Qué cambió en la v4</h2><p class="small">Se añade el número de colada del proveedor en la hoja de ruta y se elimina el parte de trazabilidad en papel.</p></section>
+      <section class="card block" aria-labelledby="aprob"><h2 id="aprob">Aprobación de la v4</h2>
+        <div class="approver"><span class="avatar" aria-hidden="true">AS</span><div><div class="small strong">Andrés Sola</div><div class="xs muted">Jefe de producción, 01/12/2026 17:58</div></div><span class="okmark" aria-label="Aprobó"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></div>
+        <div class="approver"><span class="avatar" aria-hidden="true">LF</span><div><div class="small strong">Lucía Ferrer</div><div class="xs muted">Gerente, 02/12/2026 08:15</div></div><span class="okmark" aria-label="Aprobó"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></div>
+      </section>
+      <section class="card block" aria-labelledby="hist"><h2 id="hist">Historial</h2>
+        <ul class="hist">
+          <li><span class="ver ver--live">v4</span><span>Vigente desde 02/12/2026</span><a href="#">PDF</a></li>
+          <li><span class="ver">v3</span><span class="muted">Sustituida el 02/12/2026</span><a href="#">PDF</a></li>
+          <li><span class="ver">v2</span><span class="muted">Sustituida el 14/03/2025</span><a href="#">PDF</a></li>
+          <li><span class="ver">v1</span><span class="muted">Sustituida el 20/02/2024</span><a href="#">PDF</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <section class="states" aria-label="Otros estados de esta pantalla">
+    <h2>Otros estados de esta pantalla</h2>
+    <div class="states-grid">
+      <div class="card state" aria-busy="true"><span class="state-name">Cargando</span><span class="skel" style="width:30%"></span><span class="skel" style="width:70%;height:20px"></span><span class="skel" style="width:90%"></span><span class="skel" style="width:80%"></span><span class="skel" style="width:60%"></span></div>
+      <div class="card state"><span class="state-name">Nueva versión en aprobación</span>
+        <h3>Versión 5: 1 de 2 aprobaciones</h3>
+        <p class="small muted">Lucía Ferrer aprobó el 14/12/2026 a las 09:02. Falta Andrés Sola. La v4 sigue vigente hasta que apruebe.</p>
+        <div><button class="btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7z"/></svg>Reenviar a Andrés Sola</button></div>
+      </div>
+      <div class="card state state--err" role="alert"><span class="state-name">Error</span>
+        <h3>No encontramos este documento</h3>
+        <p class="small muted">Puede que el código haya cambiado o que no tengas acceso a esta empresa.</p>
+        <div><a class="btn" href="documentos.html">Volver a la lista maestra</a></div>
+      </div>
+    </div>
+  </section>
 </main>
 </body>
 </html>

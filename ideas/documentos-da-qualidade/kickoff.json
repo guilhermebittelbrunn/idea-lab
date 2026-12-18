@@ -491,11 +491,11 @@
     "brand": {
         "primaryColor": "#2055E1",
         "accentColor": "#F4B522",
-        "radius": "none",
-        "font": "Chivo Mono",
+        "radius": "md",
+        "font": "Onest",
         "style": "minimal",
         "tone": "Exata, sóbria e prática, como um registro: diz qual versão vale, quem aprovou e quem falta ler, sem prometer tranquilidade.",
-        "references": "Tema Wayfind da hallmark (colourway platform): papel cinza frio #EDF0F4, tinta #0A0D13, bordas de 2 px, placas de tinta com números em âmbar, painel de partidas como padrão da lista mestra.",
+        "references": "Paleta da Marca (cobalto #2055E1, âmbar #F4B522, tinta #0A0D13) sobre papel cinza frio #F5F7FA com superfícies quase brancas. Onest em todo o texto da interface e Chivo Mono só nos códigos (PR-07) e nas versões (v4). Raio de 12 px nos painéis e 8 px nos controles, bordas de 1 px e sombra leve. A lista mestra é a tela principal: uma linha por documento com versão vigente, barra de leitura e próxima revisão. Ajustado nas Telas em 2026-12-17, a pedido, porque o tema Wayfind (monoespaçada em tudo, bordas de 2 px, sem raio) parecia página web antiga.",
         "logoUrl": ""
     }
 }

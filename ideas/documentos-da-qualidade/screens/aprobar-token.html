@@ -4,107 +4,138 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="capture" content="390x1650">
-<title>Aprobar PR-07 v5, Versiona</title>
-<meta name="description" content="Aprobar PR-07 v5, Versiona">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap" rel="stylesheet">
+<title>Aprobar la versión 5 de PR-07, Versiona</title>
+<meta name="description" content="Aprobar la versión 5 de PR-07, Versiona">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@500;600&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="base.css">
 <style>
-/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (wayfind: platform)
- * paper: #EDF0F4 · accent: #2055E1 · display: Chivo Mono · body: Chivo Mono
- * nav: top bar, four destinations · signature: the version to approve as a platform sign, v5 in amber on ink · states: pending, approved, rejection without comment, expired link
- * axes: light/mono/cool · posture: committed · contrast: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, every figure is the screen's own data and adds up across screens */
-/* waive 64: mono is the material of the Wayfind theme the brand chose; every glyph is Chivo Mono */
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (versiona, from wayfind: platform)
+ * paper: #F5F7FA · accent: #2055E1 · display: Onest · body: Onest
+ * nav: none, a public link page with the company name · signature: the approval card: what changed, who else approves and one approve button · states: pending, approved, rejection without comment, expired link
+ * axes: light/sans/cool · posture: quiet · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: R, one approve button and one reject button, nothing else to choose */
+/* answered: brand theme adjusted at the owner's request (Chivo Mono kept for codes and versions only, Onest for UI text, 12px radius, hairline rules) */
 
-body { font-variant-numeric: tabular-nums; }
-.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 800 var(--text-sm)/1 var(--font-body); text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) steps(1), color var(--dur-micro) steps(1); }
-.btn:hover { background: var(--color-paper-2); }
+.summary b, .totals b, .big, .steps b { font-variant-numeric: tabular-nums; }
+.code, .ver { font-family: var(--font-outlier); font-weight: 500; letter-spacing: -0.01em; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+.xs { font-size: var(--text-xs); }
+.strong { font-weight: 600; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-control); border: var(--rule-hair) solid var(--color-rule-strong); background: var(--color-paper-3); color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); text-decoration: none; white-space: nowrap; cursor: pointer; box-shadow: var(--shadow-card); transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper); border-color: var(--color-muted); }
 .btn:active { transform: translateY(1px); }
 .btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-.btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.btn[disabled], .btn[aria-disabled=true] { opacity: 0.6; cursor: not-allowed; }
 .btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
-.pill { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); border: var(--rule-bar) solid var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
-.pill--live { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.pill--wait { background: var(--color-accent-2); border-color: var(--color-accent-2); color: var(--color-ink); }
-.pill--draft { border-color: var(--color-muted); color: var(--color-ink-2); }
-.pill--old { border-color: var(--color-rule); color: var(--color-muted); }
-.pill--bad { background: var(--color-error); border-color: var(--color-error); color: var(--color-accent-ink); }
-.vplate { display: inline-flex; align-items: baseline; gap: var(--space-2xs); min-width: 52px; padding: var(--space-3xs) var(--space-xs); background: var(--color-ink); color: var(--color-paper); font-size: var(--text-xs); font-weight: 500; }
-.vplate b { color: var(--color-accent-2); font-weight: 800; font-size: var(--text-md); }
-.muted { color: var(--color-muted); }
-.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-sm); }
-.skel { display: block; height: 14px; background: var(--color-paper-2); }
-input[type=text], input[type=search], input[type=date], select, textarea { min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); border-radius: 0; background: var(--color-paper-3); color: var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-body); }
-textarea { padding: var(--space-sm); min-height: 96px; resize: vertical; width: 100%; }
-input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-label { font-size: var(--text-sm); font-weight: 500; }
+.btn--primary:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); }
+.btn--ghost { background: transparent; border-color: transparent; box-shadow: none; color: var(--color-accent-text); }
+.btn--ghost:hover { background: var(--color-accent-soft); border-color: transparent; }
+.btn--lg { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.btn--block { width: 100%; }
+.btn svg { width: 16px; height: 16px; }
+
+.pill { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; white-space: nowrap; }
+.pill--live { background: var(--color-accent-soft); color: var(--color-accent-text); }
+.pill--wait { background: var(--color-amber-soft); color: var(--color-amber-ink); }
+.pill--draft { background: var(--color-paper-2); color: var(--color-ink-2); }
+.pill--bad { background: var(--color-error-soft); color: var(--color-error-ink); }
+.pill--ok { background: var(--color-success-soft); color: var(--color-success-ink); }
+
+.ver { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 24px; padding: 0 var(--space-xs); border-radius: var(--radius-chip); background: var(--color-paper-2); color: var(--color-ink); font-size: var(--text-xs); }
+.ver--live { background: var(--color-ink); color: var(--color-paper-3); }
+.ver--draft { background: transparent; border: var(--rule-hair) dashed var(--color-rule-strong); color: var(--color-muted); }
+
+.bar { position: relative; display: block; width: 96px; height: 6px; border-radius: var(--radius-pill); background: var(--color-paper-2); overflow: hidden; }
+.bar > i { position: absolute; inset: 0 auto 0 0; border-radius: var(--radius-pill); background: var(--color-accent); }
+.bar--full > i { background: var(--color-success); }
+
+.card { background: var(--color-paper-3); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+
+input[type=text], input[type=search], input[type=date], input[type=email], select, textarea { min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: var(--radius-control); background: var(--color-paper-3); color: var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-body); transition: border-color var(--dur-micro) var(--ease-out); }
+input::placeholder, textarea::placeholder { color: var(--color-muted); }
+input:hover, select:hover, textarea:hover { border-color: var(--color-muted); }
+textarea { padding: var(--space-sm); min-height: 96px; width: 100%; resize: vertical; line-height: 1.5; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-accent); }
+.field-error { border-color: var(--color-error) !important; }
+label, .label { font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); }
+.help { font-size: var(--text-xs); color: var(--color-muted); }
+.err { font-size: var(--text-xs); color: var(--color-error-ink); font-weight: 500; }
+
+.skel { display: block; height: 12px; border-radius: var(--radius-pill); background: var(--color-paper-2); }
+
+.states { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.states > h2 { font-size: var(--text-lg); margin-bottom: var(--space-lg); }
+.states-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state { padding: var(--space-lg); display: grid; gap: var(--space-sm); align-content: start; }
+.state-name { font-size: var(--text-xs); font-weight: 600; color: var(--color-muted); }
+.state h3 { font-size: var(--text-md); }
+.state--err h3 { color: var(--color-error-ink); }
 
 
-.wrap { max-width: 390px; margin: 0 auto; padding: var(--space-md); }
-.bar { display: flex; justify-content: space-between; align-items: center; padding-bottom: var(--space-md); border-bottom: var(--rule-bar) solid var(--color-ink); margin-bottom: var(--space-lg); font-size: var(--text-sm); }
-.mark { display: inline-flex; align-items: stretch; border: var(--rule-bar) solid var(--color-ink); font-weight: 800; font-size: var(--text-sm); }
-.mark i { width: 20px; background: var(--color-accent); }
-.mark span { padding: var(--space-3xs) var(--space-2xs); }
-.hello { font-size: var(--text-sm); margin-bottom: var(--space-sm); }
-.sign { background: var(--color-ink); color: var(--color-paper); border: var(--rule-bar) solid var(--color-ink); padding: var(--space-md); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-md); align-items: center; margin-bottom: var(--space-md); }
-.sign .v { display: flex; align-items: baseline; gap: var(--space-3xs); }
-.sign .v span { font-size: var(--text-md); }
-.sign .v b { font-size: 3.25rem; line-height: 1; font-weight: 800; color: var(--color-accent-2); }
-.sign .code { font-weight: 800; }
-.sign small { display: block; font-size: var(--text-xs); color: var(--color-paper-2); }
-h1 { font-size: var(--text-2xl); margin-bottom: var(--space-md); }
-.change { border-left: var(--rule-bar) solid var(--color-accent); padding-left: var(--space-sm); font-size: var(--text-sm); margin-bottom: var(--space-md); }
-.change b { display: block; font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-3xs); }
-dl.facts { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-2xs) var(--space-md); margin: 0 0 var(--space-lg); font-size: var(--text-sm); }
-dl.facts dt { color: var(--color-muted); }
-dl.facts dd { margin: 0; }
-.open { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-sm); align-items: center; width: 100%; min-height: 56px; padding: var(--space-sm) var(--space-md); border: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-3); text-decoration: none; font-weight: 800; font-size: var(--text-sm); margin-bottom: var(--space-lg); }
-.open .ext { background: var(--color-ink); color: var(--color-accent-2); padding: var(--space-3xs) var(--space-2xs); font-size: var(--text-xs); }
-.open small { display: block; font-weight: 400; color: var(--color-muted); }
-.btn { min-height: 52px; width: 100%; }
-.stack { display: grid; gap: var(--space-sm); }
-.legal { font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-md); }
-.states { margin-top: var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-md); }
-.states > h2 { font-size: var(--text-md); margin-bottom: var(--space-md); }
-.state { border: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-3); padding: var(--space-md); margin-bottom: var(--space-md); }
-.state h3 { margin-bottom: var(--space-xs); }
-.state p { font-size: var(--text-sm); margin-bottom: var(--space-sm); }
-.state--ok { background: var(--color-ink); color: var(--color-paper); }
-.state--ok .state-name { color: var(--color-paper-2); }
-.state--ok b.fig { display: block; font-size: var(--text-2xl); color: var(--color-accent-2); font-weight: 800; margin-bottom: var(--space-xs); }
-.state--error { border-color: var(--color-error); }
-.state--error h3 { color: var(--color-error); }
-.err { color: var(--color-error); font-size: var(--text-xs); font-weight: 500; margin-top: var(--space-xs); }
-textarea.bad { border-color: var(--color-error); min-height: 72px; }
-.check { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: var(--space-sm); align-items: start; padding: var(--space-md); border: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-3); margin-bottom: var(--space-md); font-weight: 400; font-size: var(--text-sm); min-height: 44px; }
-.check input { width: 22px; height: 22px; margin: 0; accent-color: var(--color-accent); }
+body { background: var(--color-paper); }
+.m-top { display: flex; align-items: center; justify-content: space-between; padding: var(--space-md) var(--space-md); background: var(--color-paper-3); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.mark { display: inline-flex; align-items: center; gap: var(--space-xs); font-weight: 700; letter-spacing: -0.02em; text-decoration: none; }
+.mark i { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 6px; background: var(--color-accent); color: var(--color-accent-ink); font: 600 12px/1 var(--font-outlier); font-style: normal; }
+.m-main { padding: var(--space-lg) var(--space-md) var(--space-xl); display: grid; gap: var(--space-md); }
+.hello { font-size: var(--text-md); color: var(--color-ink-2); }
+.doc { padding: var(--space-lg) var(--space-md); display: grid; gap: var(--space-md); }
+.doc-id { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs); }
+.doc-id .code { font-size: var(--text-sm); color: var(--color-muted); }
+.doc h1 { font-size: var(--text-xl); line-height: 1.15; }
+.change { padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); display: grid; gap: var(--space-2xs); }
+.facts { display: grid; gap: var(--space-xs); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
+.facts div { display: flex; justify-content: space-between; gap: var(--space-md); font-size: var(--text-sm); }
+.facts dt { color: var(--color-muted); }
+.facts dd { margin: 0; font-weight: 500; text-align: right; }
+.pdf { display: flex; align-items: center; gap: var(--space-sm); padding: var(--space-sm) var(--space-md); border-radius: var(--radius-control); border: var(--rule-hair) solid var(--color-rule-strong); background: var(--color-paper-3); text-decoration: none; transition: border-color var(--dur-micro) var(--ease-out); }
+.pdf:hover { border-color: var(--color-accent); }
+.pdf:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.pdf .ficon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius-control); background: var(--color-error-soft); color: var(--color-error-ink); font: 600 11px/1 var(--font-outlier); }
+.pdf div { flex: 1; display: grid; }
+.pdf b { font-size: var(--text-sm); }
+.pdf span.xs { color: var(--color-muted); }
+.decide { display: grid; gap: var(--space-sm); }
+.note { font-size: var(--text-xs); color: var(--color-muted); text-align: center; }
+.states { margin-top: var(--space-lg); padding: var(--space-lg) var(--space-md) var(--space-xl); }
+.states-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
+.state { padding: var(--space-md); }
+.okbig { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--color-success-soft); color: var(--color-success-ink); }
+.okbig svg { width: 20px; height: 20px; }
 
 </style>
 </head>
 <body>
-<div class="wrap">
-<div class="bar"><span class="mark"><i></i><span>Versiona</span></span><span>Talleres Arnedo S.L.</span></div>
-<p class="hello">Andrés, Marta Ibáñez te pide que apruebes esta versión.</p>
-<div class="sign" aria-label="PR-07, versión 5, pendiente de tu aprobación"><div class="v"><span>v</span><b>5</b></div><div><span class="code">PR-07</span><small>Pendiente de tu aprobación</small><small>Vigente ahora: v4</small></div></div>
-<h1>Control de producción y trazabilidad</h1>
-<p class="change"><b>Qué cambió</b>Se añade el control de primera pieza en cada cambio de lote de colada y se fija quién firma la hoja de ruta en el turno de noche.</p>
-<dl class="facts"><dt>Elaboró</dt><dd>Marta Ibáñez</dd><dt>Aprueban</dt><dd>Tú y Lucía Ferrer</dd><dt>Leerán</dt><dd>50 personas de Producción, Calidad y Almacén</dd></dl>
-<a class="open" href="#"><span class="ext">PDF</span><span>Abrir la versión 5<small>1,2 MB, 9 páginas</small></span></a>
-<div class="stack"><button class="btn btn--primary" type="button">Aprobar versión 5</button><button class="btn" type="button">Rechazar con comentario</button></div>
-<p class="legal">Tu decisión queda registrada con tu nombre, la fecha y la hora. Este enlace es solo tuyo y caduca el 13/01/2027.</p>
-
-<section class="states" aria-labelledby="otros">
-<h2 id="otros">Otros estados de esta pantalla</h2>
-<div class="state state--ok" role="status"><p class="state-name">Aprobada</p><b class="fig">Aprobaste la v5</b><p>14/12/2026 a las 11:26. Falta Lucía Ferrer; cuando apruebe, la v5 entra en vigor y avisamos a las 50 personas.</p></div>
-<div class="state state--error"><p class="state-name">Rechazo sin comentario</p>
-<label for="r">Por qué la rechazas</label>
-<textarea id="r" class="bad" aria-invalid="true" aria-describedby="re"></textarea>
-<p class="err" id="re">Escribe el motivo. Marta lo recibe para corregir la versión.</p>
-</div>
-<div class="state"><p class="state-name">Enlace caducado</p><h3>Este enlace ya no sirve</h3><p>La v5 fue sustituida o pasaron 30 días. Si aún te toca aprobar, Marta Ibáñez puede reenviarte uno nuevo.</p></div>
+<header class="m-top"><a class="mark" href="#"><i>V</i>Versiona</a><span class="small muted">Talleres Arnedo S.L.</span></header>
+<main class="m-main">
+  <p class="hello">Andrés, Marta Ibáñez te pide que apruebes esta versión.</p>
+  <article class="card doc">
+    <div class="doc-id"><span class="code">PR-07</span><span class="ver ver--live">v5</span><span class="pill pill--wait">Pendiente de tu aprobación</span></div>
+    <h1>Control de producción y trazabilidad</h1>
+    <div class="change"><span class="label">Qué cambió</span><p class="small">Se añade el control de primera pieza en cada cambio de lote de colada y se fija quién firma la hoja de ruta en el turno de noche.</p></div>
+    <dl class="facts">
+      <div><dt>Vigente ahora</dt><dd>v4</dd></div>
+      <div><dt>Elaboró</dt><dd>Marta Ibáñez</dd></div>
+      <div><dt>Aprueban</dt><dd>Tú y Lucía Ferrer</dd></div>
+      <div><dt>Leerán</dt><dd>50 personas</dd></div>
+    </dl>
+    <a class="pdf" href="#"><span class="ficon" aria-hidden="true">PDF</span><div><b>Abrir la versión 5</b><span class="xs">1,2 MB, 9 páginas</span></div></a>
+  </article>
+  <div class="decide">
+    <button class="btn btn--primary btn--lg btn--block" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Aprobar versión 5</button>
+    <button class="btn btn--lg btn--block" type="button">Rechazar con comentario</button>
+    <p class="note">Tu decisión queda registrada con tu nombre, la fecha y la hora. Este enlace es solo tuyo y caduca el 13/01/2027.</p>
+  </div>
+</main>
+<section class="states" aria-label="Otros estados de esta pantalla">
+  <h2>Otros estados</h2>
+  <div class="states-grid">
+    <div class="card state"><span class="state-name">Aprobada</span><span class="okbig" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><h3>Aprobaste la v5</h3><p class="small muted">14/12/2026 a las 11:26. Falta Lucía Ferrer; cuando apruebe, la v5 entra en vigor y avisamos a las 50 personas.</p></div>
+    <div class="card state"><span class="state-name">Rechazo sin comentario</span><label for="why">Por qué la rechazas</label><textarea id="why" class="field-error" aria-invalid="true" aria-describedby="whye"></textarea><p class="err" id="whye">Escribe el motivo. Marta lo recibe para corregir la versión.</p></div>
+    <div class="card state state--err" role="alert"><span class="state-name">Enlace caducado</span><h3>Este enlace ya no sirve</h3><p class="small muted">La v5 fue sustituida o pasaron 30 días. Si aún te toca aprobar, Marta Ibáñez puede reenviarte uno nuevo.</p></div>
+  </div>
 </section>
-</div>
 </body>
 </html>

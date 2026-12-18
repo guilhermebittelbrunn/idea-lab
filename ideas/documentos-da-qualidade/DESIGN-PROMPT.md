@@ -15,9 +15,9 @@ Você vai desenhar as telas do MVP de "Versiona".
 ## Direção visual
 - Estilo: minimalista, muito espaço em branco, poucas cores, tipografia em destaque
 - Cor principal: #2055E1; cor de apoio: #F4B522
-- Raio dos cantos: 0rem
-- Fonte: Chivo Mono (sans) e Geist Mono para números e código
-- Referências: Tema Wayfind da hallmark (colourway platform): papel cinza frio #EDF0F4, tinta #0A0D13, bordas de 2 px, placas de tinta com números em âmbar, painel de partidas como padrão da lista mestra.
+- Raio dos cantos: 0.625rem
+- Fonte: Onest (sans) e Geist Mono para números e código
+- Referências: Paleta da Marca (cobalto #2055E1, âmbar #F4B522, tinta #0A0D13) sobre papel cinza frio #F5F7FA com superfícies quase brancas. Onest em todo o texto da interface e Chivo Mono só nos códigos (PR-07) e nas versões (v4). Raio de 12 px nos painéis e 8 px nos controles, bordas de 1 px e sombra leve. A lista mestra é a tela principal: uma linha por documento com versão vigente, barra de leitura e próxima revisão. Ajustado nas Telas em 2026-12-17, a pedido, porque o tema Wayfind (monoespaçada em tudo, bordas de 2 px, sem raio) parecia página web antiga.
 
 ## Restrições técnicas (obrigatórias)
 - A implementação usa shadcn/ui sobre Tailwind v4, com tokens em variáveis CSS. Use só estes

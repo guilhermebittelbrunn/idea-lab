@@ -123,6 +123,10 @@ duas opções:
 
 ## Aparência
 
+> **Ajuste nas Telas (2026-12-17):** a pedido, porque as telas pareciam página web antiga, a paleta abaixo ficou e
+> o resto mudou: Onest em todo o texto, Chivo Mono só nos códigos e nas versões, raio de 12 px nos painéis e 8 px
+> nos controles, bordas de 1 px e sombra leve. Detalhes em [`screens-review.md`](screens-review.md).
+
 **Tema da hallmark: Wayfind (`wayfind`), colourway `platform`**, sorteado em 2026-12-14 (deal
 `controle-documentos-iso-9001-9cea·6d295bcb·2026-12-14·r0`, gênero `modern-minimal`, opção 1 de 3). Os outros dois
 eram Dusk (escuro, com foto de paisagem) e Cobalt (campo ASCII e teclas, cara de ferramenta de desenvolvedor).

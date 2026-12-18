@@ -3,207 +3,228 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="capture" content="1440x3500">
-<title>Versiona: control de documentos ISO 9001 para pymes</title>
-<meta name="description" content="La versión vigente de cada procedimiento, quién la aprobó y quién la leyó. Lectores ilimitados por 29 € al mes.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap" rel="stylesheet">
+<meta name="capture" content="1440x2620">
+<title>Versiona: control de documentos ISO 9001 con lectores ilimitados</title>
+<meta name="description" content="Versiona: control de documentos ISO 9001 con lectores ilimitados">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@500;600&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="base.css">
 <style>
-/* Hallmark · genre: modern-minimal · theme: wayfind (wayfind: platform, by brand) · shape: Workbench
- * paper: #EDF0F4 · accent: #2055E1 · display: Chivo Mono 800 · body: Chivo Mono 400
- * hero: Stage, head on the left, the master list built on the right · nav: edge-aligned, wordmark and one action · footer: mast
- * signature: the master list as a departure board, PR-07 with 12 still to read · imagery: the product built, no photographs
- * axes: light/mono/cool · posture: committed · contrast: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the board is the only picture, so the route and the price carry the rest as plates */
-/* waive 64: mono is the material of the Wayfind theme the brand chose; every glyph is Chivo Mono */
+/* Hallmark · shape: Workbench · genre: modern-minimal · theme: brand (versiona, from wayfind: platform)
+ * paper: #F5F7FA · accent: #2055E1 · display: Onest · body: Onest
+ * nav: edge-aligned wordmark, four links, sign in and one action · signature: the master list of a real-looking metal shop beside the headline, with who still has to read each version · states: default
+ * axes: light/sans/cool · posture: settled · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: V, the product picture is the master list built at full fidelity, no stand-in photos */
+/* answered: brand theme adjusted at the owner's request (Chivo Mono kept for codes and versions only, Onest for UI text, 12px radius, hairline rules) */
 
-body { font-variant-numeric: tabular-nums; }
-.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: var(--rule-bar) solid var(--color-ink); background: transparent; color: var(--color-ink); font: 800 var(--text-sm)/1 var(--font-body); text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) steps(1), color var(--dur-micro) steps(1); }
-.btn:hover { background: var(--color-paper-2); }
+.summary b, .totals b, .big, .steps b { font-variant-numeric: tabular-nums; }
+.code, .ver { font-family: var(--font-outlier); font-weight: 500; letter-spacing: -0.01em; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+.xs { font-size: var(--text-xs); }
+.strong { font-weight: 600; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-control); border: var(--rule-hair) solid var(--color-rule-strong); background: var(--color-paper-3); color: var(--color-ink); font: 600 var(--text-sm)/1 var(--font-body); text-decoration: none; white-space: nowrap; cursor: pointer; box-shadow: var(--shadow-card); transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper); border-color: var(--color-muted); }
 .btn:active { transform: translateY(1px); }
 .btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-.btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.btn[disabled], .btn[aria-disabled=true] { opacity: 0.6; cursor: not-allowed; }
 .btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
-.pill { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); border: var(--rule-bar) solid var(--color-ink); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
-.pill--live { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.pill--wait { background: var(--color-accent-2); border-color: var(--color-accent-2); color: var(--color-ink); }
-.pill--draft { border-color: var(--color-muted); color: var(--color-ink-2); }
-.pill--old { border-color: var(--color-rule); color: var(--color-muted); }
-.pill--bad { background: var(--color-error); border-color: var(--color-error); color: var(--color-accent-ink); }
-.vplate { display: inline-flex; align-items: baseline; gap: var(--space-2xs); min-width: 52px; padding: var(--space-3xs) var(--space-xs); background: var(--color-ink); color: var(--color-paper); font-size: var(--text-xs); font-weight: 500; }
-.vplate b { color: var(--color-accent-2); font-weight: 800; font-size: var(--text-md); }
-.muted { color: var(--color-muted); }
-.state-name { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-sm); }
-.skel { display: block; height: 14px; background: var(--color-paper-2); }
-input[type=text], input[type=search], input[type=date], select, textarea { min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-bar) solid var(--color-ink); border-radius: 0; background: var(--color-paper-3); color: var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-body); }
-textarea { padding: var(--space-sm); min-height: 96px; resize: vertical; width: 100%; }
-input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-label { font-size: var(--text-sm); font-weight: 500; }
+.btn--primary:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); }
+.btn--ghost { background: transparent; border-color: transparent; box-shadow: none; color: var(--color-accent-text); }
+.btn--ghost:hover { background: var(--color-accent-soft); border-color: transparent; }
+.btn--lg { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.btn--block { width: 100%; }
+.btn svg { width: 16px; height: 16px; }
+
+.pill { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; white-space: nowrap; }
+.pill--live { background: var(--color-accent-soft); color: var(--color-accent-text); }
+.pill--wait { background: var(--color-amber-soft); color: var(--color-amber-ink); }
+.pill--draft { background: var(--color-paper-2); color: var(--color-ink-2); }
+.pill--bad { background: var(--color-error-soft); color: var(--color-error-ink); }
+.pill--ok { background: var(--color-success-soft); color: var(--color-success-ink); }
+
+.ver { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 24px; padding: 0 var(--space-xs); border-radius: var(--radius-chip); background: var(--color-paper-2); color: var(--color-ink); font-size: var(--text-xs); }
+.ver--live { background: var(--color-ink); color: var(--color-paper-3); }
+.ver--draft { background: transparent; border: var(--rule-hair) dashed var(--color-rule-strong); color: var(--color-muted); }
+
+.bar { position: relative; display: block; width: 96px; height: 6px; border-radius: var(--radius-pill); background: var(--color-paper-2); overflow: hidden; }
+.bar > i { position: absolute; inset: 0 auto 0 0; border-radius: var(--radius-pill); background: var(--color-accent); }
+.bar--full > i { background: var(--color-success); }
+
+.card { background: var(--color-paper-3); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+
+input[type=text], input[type=search], input[type=date], input[type=email], select, textarea { min-height: 40px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: var(--radius-control); background: var(--color-paper-3); color: var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-body); transition: border-color var(--dur-micro) var(--ease-out); }
+input::placeholder, textarea::placeholder { color: var(--color-muted); }
+input:hover, select:hover, textarea:hover { border-color: var(--color-muted); }
+textarea { padding: var(--space-sm); min-height: 96px; width: 100%; resize: vertical; line-height: 1.5; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-accent); }
+.field-error { border-color: var(--color-error) !important; }
+label, .label { font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); }
+.help { font-size: var(--text-xs); color: var(--color-muted); }
+.err { font-size: var(--text-xs); color: var(--color-error-ink); font-weight: 500; }
+
+.skel { display: block; height: 12px; border-radius: var(--radius-pill); background: var(--color-paper-2); }
+
+.states { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.states > h2 { font-size: var(--text-lg); margin-bottom: var(--space-lg); }
+.states-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.state { padding: var(--space-lg); display: grid; gap: var(--space-sm); align-content: start; }
+.state-name { font-size: var(--text-xs); font-weight: 600; color: var(--color-muted); }
+.state h3 { font-size: var(--text-md); }
+.state--err h3 { color: var(--color-error-ink); }
 
 
-:root { --container: 1280px; }
-body { font-variant-numeric: tabular-nums; }
-.btn { min-height: 52px; padding: 0 var(--space-lg); }
-header.nav { border-bottom: var(--rule-bar) solid var(--color-ink); }
-header.nav .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 72px; }
-.mark { display: inline-flex; align-items: stretch; border: var(--rule-bar) solid var(--color-ink); font-weight: 800; text-decoration: none; }
-.mark i { width: 30px; background: var(--color-accent); }
-.mark span { padding: var(--space-2xs) var(--space-sm); }
-header.nav nav { display: flex; gap: var(--space-lg); font-size: var(--text-sm); font-weight: 500; }
-header.nav nav a { text-decoration: none; }
-header.nav nav a:hover { text-decoration: underline; }
-header.nav .right { margin-left: auto; display: flex; gap: var(--space-md); align-items: center; font-size: var(--text-sm); }
-header.nav .btn { min-height: 44px; }
-.hero { padding: var(--space-2xl) 0 var(--space-3xl); }
-.hero .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; }
-.hero h1 { font-size: 3.1rem; line-height: 0.98; max-width: 15ch; margin-bottom: var(--space-lg); }
-.hero .lead { font-size: var(--text-lg); margin-bottom: var(--space-xl); }
-.hero .ctas { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
-.hero .desc { margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); }
-.board { background: var(--color-ink); color: var(--color-paper); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
-.board .bh { display: flex; justify-content: space-between; padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-bar) solid var(--color-paper); font-size: var(--text-sm); }
-.board table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
-.board th { text-align: left; font-weight: 500; color: var(--color-paper-2); padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-ink-rule); }
-.board td { padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-ink-rule); }
-.board td.c { font-weight: 800; }
-.board td.v { color: var(--color-accent-2); font-weight: 800; font-size: var(--text-lg); }
-.board td.st { text-align: right; }
-.board { min-width: 0; margin: 0; }
-.board table { table-layout: fixed; }
-.board th:nth-child(1), .board td:nth-child(1) { width: 96px; }
-.board th:nth-child(3), .board td:nth-child(3) { width: 72px; }
-.board tr.hot td { background: var(--color-accent-2); color: var(--color-ink); }
-.board tr.hot td.v { color: var(--color-ink); }
-.board .live { display: inline-block; width: 10px; height: 10px; background: var(--color-accent); margin-right: var(--space-xs); }
-section.band { padding: var(--space-3xl) 0; border-top: var(--rule-bar) solid var(--color-ink); }
-section.band h2 { font-size: 2.2rem; max-width: 22ch; margin-bottom: var(--space-xl); }
-.route { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: relative; }
-.route li { list-style: none; border: var(--rule-bar) solid var(--color-ink); margin-left: calc(var(--space-3xs) * -1); padding: var(--space-lg); background: var(--color-paper-3); min-height: 200px; display: flex; flex-direction: column; gap: var(--space-md); }
-.route li:first-child { margin-left: 0; }
-.route { padding: 0; margin: 0; }
-.route b { display: inline-flex; width: 56px; height: 56px; align-items: center; justify-content: center; background: var(--color-ink); color: var(--color-accent-2); font-size: var(--text-2xl); font-weight: 800; }
-.route h3 { font-size: var(--text-lg); }
-.route p { font-size: var(--text-sm); color: var(--color-ink-2); }
-.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-2xl); align-items: center; }
-.phone { width: 300px; aspect-ratio: 9 / 19.5; border: var(--rule-bar) solid var(--color-ink); background: var(--color-paper); padding: var(--space-md); margin-inline: auto; display: flex; flex-direction: column; gap: var(--space-sm); font-size: var(--text-xs); }
-.phone .sg { background: var(--color-ink); color: var(--color-paper); padding: var(--space-sm); display: flex; gap: var(--space-sm); align-items: baseline; }
-.phone .sg b { font-size: 2.2rem; color: var(--color-accent-2); line-height: 1; }
-.phone strong { font-size: var(--text-md); line-height: 1.15; }
-.phone .chg { border-left: var(--rule-bar) solid var(--color-accent); padding-left: var(--space-xs); }
-.phone .pdf { border: var(--rule-bar) solid var(--color-ink); padding: var(--space-xs); font-weight: 800; background: var(--color-paper-3); }
-.phone .ok { margin-top: auto; background: var(--color-accent); color: var(--color-accent-ink); text-align: center; padding: var(--space-sm); font-weight: 800; }
-.split .facts { list-style: none; padding: 0; margin: var(--space-lg) 0 0; border-top: var(--rule-bar) solid var(--color-ink); }
-.split .facts li { padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-md); }
-.split h2 { margin-bottom: var(--space-md) !important; }
-.price { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: stretch; }
-.price .plate { background: var(--color-ink); color: var(--color-paper); border: var(--rule-bar) solid var(--color-ink); padding: var(--space-xl); display: flex; flex-direction: column; gap: var(--space-md); }
-.price .plate .fig { font-size: 6rem; font-weight: 800; color: var(--color-accent-2); line-height: 0.9; }
-.price .plate .unit { font-size: var(--text-lg); }
-.price .plate .btn { margin-top: auto; }
-.price .plate .btn--primary:hover { background: var(--color-paper); color: var(--color-ink); border-color: var(--color-paper); }
-.price ul { list-style: none; padding: 0; margin: 0; border-top: var(--rule-bar) solid var(--color-ink); }
-.price li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-md); padding: var(--space-md) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
-.price li span:last-child { font-weight: 800; }
-.consult { background: var(--color-paper-2); }
-.consult .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; }
-.consult h2 { margin-bottom: var(--space-md) !important; }
-.consult p { font-size: var(--text-md); max-width: 52ch; }
-.consult .opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.consult .opts div { border: var(--rule-bar) solid var(--color-ink); margin-left: calc(var(--space-3xs) * -1); padding: var(--space-lg); background: var(--color-paper-3); }
-.consult .opts div:first-child { margin-left: 0; }
-.consult .opts b { display: block; font-size: 3rem; font-weight: 800; line-height: 1; margin-bottom: var(--space-xs); }
-.consult .opts span { font-size: var(--text-sm); }
-footer.mast { border-top: var(--rule-bar) solid var(--color-ink); padding: var(--space-2xl) 0 var(--space-xl); }
-footer.mast .container { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2xl); align-items: end; }
-footer.mast .mark { font-size: 2.4rem; justify-self: start; }
-footer.mast .mark i { width: 56px; }
-footer.mast nav { display: flex; gap: var(--space-lg); font-size: var(--text-sm); }
-footer.mast p { grid-column: 1 / -1; font-size: var(--text-sm); color: var(--color-muted); border-top: var(--rule-hair) solid var(--color-rule); padding-top: var(--space-md); }
+.l-top { border-bottom: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-3); }
+.l-top .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 68px; }
+.mark { display: inline-flex; align-items: center; gap: var(--space-sm); text-decoration: none; font-weight: 700; font-size: var(--text-lg); letter-spacing: -0.02em; }
+.mark i { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 7px; background: var(--color-accent); color: var(--color-accent-ink); font: 600 14px/1 var(--font-outlier); font-style: normal; }
+.l-nav { display: flex; gap: var(--space-lg); font-size: var(--text-sm); font-weight: 500; }
+.l-nav a { color: var(--color-ink-2); text-decoration: none; }
+.l-nav a:hover { color: var(--color-ink); text-decoration: underline; }
+.l-nav a:focus-visible, .mark:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.l-right { margin-left: auto; display: flex; gap: var(--space-sm); align-items: center; }
+.hero { background: var(--color-paper-3); border-bottom: var(--rule-hair) solid var(--color-rule); padding: var(--space-3xl) 0 var(--space-3xl); }
+.hero .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--space-2xl); align-items: center; }
+.hero h1 { font-size: 3.2rem; line-height: 1.04; letter-spacing: -0.035em; max-width: 15ch; font-weight: 700; }
+.hero .lead { margin-top: var(--space-lg); font-size: var(--text-lg); color: var(--color-ink-2); max-width: 34ch; }
+.hero .cta { display: flex; gap: var(--space-sm); margin-top: var(--space-xl); flex-wrap: wrap; }
+.hero .fine { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.shot { border-radius: 14px; background: var(--color-paper-3); box-shadow: var(--shadow-float); overflow: hidden; }
+.shot-head { display: flex; justify-content: space-between; align-items: center; padding: var(--space-md) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.shot-head b { font-size: var(--text-md); }
+.shot table { width: 100%; border-collapse: collapse; }
+.shot th { text-align: left; font-size: var(--text-xs); font-weight: 600; color: var(--color-muted); padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); background: var(--color-paper); }
+.shot td { padding: var(--space-sm) var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
+.shot tr:last-child td { border-bottom: 0; }
+.shot .code { font-size: var(--text-sm); }
+.read { display: flex; align-items: center; gap: var(--space-sm); }
+.read .bar { width: 72px; }
+section.band { padding: var(--space-3xl) 0; }
+.band h2 { font-size: var(--text-3xl); letter-spacing: -0.03em; max-width: 22ch; }
+.band .intro { margin-top: var(--space-sm); color: var(--color-muted); max-width: 52ch; }
+.clause { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-xl); }
+.clause article { padding: var(--space-lg); display: grid; gap: var(--space-sm); align-content: start; }
+.clause .ask { font-size: var(--text-sm); color: var(--color-muted); }
+.clause h3 { font-size: var(--text-lg); }
+.clause .ans { padding-top: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); color: var(--color-ink-2); }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: var(--space-3xl); align-items: center; }
+.split p.lead { margin-top: var(--space-md); color: var(--color-ink-2); max-width: 44ch; }
+.split ul { margin: var(--space-lg) 0 0; padding: 0; list-style: none; display: grid; gap: var(--space-sm); }
+.split li { display: flex; gap: var(--space-sm); font-size: var(--text-md); }
+.split li svg { width: 20px; height: 20px; color: var(--color-accent); flex: none; margin-top: var(--space-3xs); }
+.phone { padding: var(--space-lg); display: grid; gap: var(--space-md); border-radius: 20px; box-shadow: var(--shadow-float); }
+.phone .doc-id { display: flex; gap: var(--space-xs); align-items: center; }
+.phone .code { font-size: var(--text-sm); color: var(--color-muted); }
+.phone h3 { font-size: var(--text-lg); }
+.phone .confirm { display: flex; gap: var(--space-sm); padding: var(--space-md); border-radius: var(--radius-control); background: var(--color-accent-soft); font-size: var(--text-sm); font-weight: 600; }
+.phone .confirm i { flex: none; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 5px; background: var(--color-accent); color: var(--color-accent-ink); }
+.phone .confirm i svg { width: 13px; height: 13px; }
+.alt { background: var(--color-paper-3); border-block: var(--rule-hair) solid var(--color-rule); }
+.price { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-3xl); align-items: start; }
+.plan { padding: var(--space-xl); display: grid; gap: var(--space-md); }
+.plan .amount { font-size: 3.2rem; font-weight: 700; letter-spacing: -0.04em; line-height: 1; }
+.plan .amount span { font-size: var(--text-lg); font-weight: 500; color: var(--color-muted); letter-spacing: 0; }
+.plan ul { margin: 0; padding: var(--space-md) 0 0; border-top: var(--rule-hair) solid var(--color-rule); list-style: none; display: grid; gap: var(--space-sm); font-size: var(--text-sm); }
+.plan li { display: flex; justify-content: space-between; gap: var(--space-md); }
+.plan li span:last-child { font-weight: 600; }
+.partner { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-xl); align-items: center; padding: var(--space-xl); border-radius: var(--radius-card); background: var(--color-night); color: var(--color-paper-3); }
+.partner h2 { font-size: var(--text-2xl); color: var(--color-paper-3); max-width: 28ch; }
+.partner p { margin-top: var(--space-sm); color: var(--color-night-muted); max-width: 56ch; }
+.partner .btn { background: var(--color-paper-3); border-color: var(--color-paper-3); color: var(--color-ink); }
+.partner .btn:hover { background: var(--color-paper-2); }
+footer { padding: var(--space-2xl) 0; border-top: var(--rule-hair) solid var(--color-rule); }
+footer .container { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); }
+footer nav { display: flex; gap: var(--space-lg); }
+footer a { color: var(--color-ink-2); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
 
 </style>
 </head>
 <body>
-<header class="nav"><div class="container">
-<a class="mark" href="/es" aria-label="Versiona, inicio"><i></i><span>Versiona</span></a>
-<nav aria-label="Principal"><a href="/es/precios">Precios</a><a href="/es/plantilla-lista-maestra">Plantilla gratis</a><a href="/es/control-de-documentos-iso-9001">Control de documentos</a><a href="/es/consultores">Consultores</a></nav>
-<div class="right"><a href="/entrar">Entrar</a><a class="btn btn--primary" href="/registro">Prueba gratis</a></div>
-</div></header>
+<header class="l-top"><div class="container"><a class="mark" href="#"><i>V</i>Versiona</a><nav class="l-nav" aria-label="Principal"><a href="#precio">Precio</a><a href="#">Plantilla gratis</a><a href="#">Control de documentos</a><a href="#socios">Consultores</a></nav><div class="l-right"><a class="btn btn--ghost" href="#">Entrar</a><a class="btn btn--primary" href="#">Prueba gratis</a></div></div></header>
 <main>
-<section class="hero"><div class="container">
-<div>
-<h1>Cada procedimiento vigente, aprobado y leído.</h1>
-<p class="lead">Control de documentos ISO 9001 con lectores ilimitados, por 29 € al mes.</p>
-<div class="ctas"><a class="btn btn--primary" href="/registro">Prueba 30 días con tu lista maestra</a><a class="btn" href="/es/plantilla-lista-maestra">Descarga la plantilla</a></div>
-<p class="desc">Sin pagar por usuario y sin módulos que no usas.</p>
-</div>
-<figure class="board" aria-label="La lista maestra en Versiona">
-<div class="bh"><span>Lista maestra</span><span>Talleres Arnedo S.L.</span></div>
-<table><thead><tr><th scope="col">Código</th><th scope="col">Documento</th><th scope="col">Versión</th><th scope="col" style="text-align:right">Estado</th></tr></thead><tbody><tr><td class="c">PR-01</td><td>Control de la información documentada</td><td class="v">v4</td><td class="st">Vigente, leído por todos</td></tr><tr><td class="c">PR-04</td><td>Compras y evaluación de proveedores</td><td class="v">v3</td><td class="st">Faltan 2 por leer</td></tr><tr class="hot"><td class="c">PR-07</td><td>Control de producción y trazabilidad</td><td class="v">v4</td><td class="st">Faltan 12 por leer</td></tr><tr><td class="c">PR-09</td><td>Mantenimiento de equipos</td><td class="v">v2</td><td class="st">Revisión vencida</td></tr><tr><td class="c">IT-07.2</td><td>Torneado CNC: primera pieza</td><td class="v">v5</td><td class="st">v6: 1 de 2 aprobaciones</td></tr><tr><td class="c">PR-12</td><td>Gestión de no conformidades</td><td class="v">v3</td><td class="st">Faltan 4 por leer</td></tr></tbody></table>
-</figure>
-</div></section>
+  <section class="hero">
+    <div class="container">
+      <div>
+        <h1>Cada procedimiento vigente, aprobado y leído.</h1>
+        <p class="lead">Control de documentos ISO 9001, lectores ilimitados, 29 € al mes.</p>
+        <div class="cta"><a class="btn btn--primary btn--lg" href="#">Prueba 30 días con tu lista maestra</a><a class="btn btn--lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Plantilla de lista maestra</a></div>
+        <p class="fine">Sin pagar por usuario y sin módulos que no usas.</p>
+      </div>
+      <div class="shot" aria-label="Lista maestra de ejemplo en Versiona">
+        <div class="shot-head"><b>Lista maestra</b><span class="small muted">Talleres Arnedo S.L.</span></div>
+        <table>
+          <thead><tr><th>Código</th><th>Documento</th><th>Vigente</th><th>Lectura</th></tr></thead>
+          <tbody>
+<tr><td><span class="code">PR-01</span></td><td>Control de la información documentada</td><td><span class="ver ver--live">v4</span></td><td><div class="read"><span class="bar bar--full" role="img" aria-label="4 de 4 leídos"><i style="width:100%"></i></span><span class="muted">Todos</span></div></td></tr>
+<tr><td><span class="code">PR-04</span></td><td>Compras y evaluación de proveedores</td><td><span class="ver ver--live">v3</span></td><td><div class="read"><span class="bar" role="img" aria-label="9 de 11 leídos"><i style="width:82%"></i></span><span class="strong">Faltan 2</span></div></td></tr>
+<tr><td><span class="code">PR-07</span></td><td>Control de producción y trazabilidad</td><td><span class="ver ver--live">v4</span></td><td><div class="read"><span class="bar" role="img" aria-label="37 de 49 leídos"><i style="width:76%"></i></span><span class="strong">Faltan 12</span></div></td></tr>
+<tr><td><span class="code">PR-09</span></td><td>Mantenimiento de equipos</td><td><span class="ver ver--live">v2</span></td><td><span class="pill pill--bad">Revisión vencida</span></td></tr>
+<tr><td><span class="code">IT-07.2</span></td><td>Torneado CNC: primera pieza</td><td><span class="ver ver--live">v5</span></td><td><span class="pill pill--wait">v6: 1 de 2 aprobaciones</span></td></tr>
+<tr><td><span class="code">PR-12</span></td><td>Gestión de no conformidades</td><td><span class="ver ver--live">v3</span></td><td><div class="read"><span class="bar" role="img" aria-label="58 de 62 leídos"><i style="width:94%"></i></span><span class="strong">Faltan 4</span></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
 
-<section class="band"><div class="container">
-<h2>Lo que el auditor pide, registrado sin pensar en ello.</h2>
-<ol class="route">
-<li><b>1</b><h3>Sube el PDF que ya tienes</h3><p>Sigues en Word. Versiona guarda la versión, quién la elaboró y qué cambió.</p></li>
-<li><b>2</b><h3>Aprueban con un clic</h3><p>Cada aprobador recibe un enlace. Sin cuenta. La versión entra en vigor con la última aprobación.</p></li>
-<li><b>3</b><h3>Leen en el móvil</h3><p>Cada persona confirma que leyó esa versión. Ves quién falta y le recordamos a los 7 días.</p></li>
-<li><b>4</b><h3>El informe, en un clic</h3><p>Versión vigente, aprobación y lectura de cada documento, en PDF para el auditor.</p></li>
-</ol>
-</div></section>
+  <section class="band">
+    <div class="container">
+      <h2>Lo que el auditor pide, registrado sin pensar en ello.</h2>
+      <p class="intro">La cláusula 7.5 pide tres pruebas por documento. La carpeta compartida no guarda ninguna.</p>
+      <div class="clause">
+        <article class="card"><span class="ask">¿Qué versión vale?</span><h3>Versión vigente</h3><p class="ans">Subes el PDF que ya tienes. Versiona guarda la versión, quién la elaboró y qué cambió.</p></article>
+        <article class="card"><span class="ask">¿Quién la aprobó?</span><h3>Aprobación con un clic</h3><p class="ans">Cada aprobador recibe un enlace, sin cuenta. La versión entra en vigor con la última aprobación.</p></article>
+        <article class="card"><span class="ask">¿Quién la leyó?</span><h3>Lectura en el móvil</h3><p class="ans">Cada persona confirma esa versión. Ves quién falta y le recordamos a los 7 días.</p></article>
+      </div>
+    </div>
+  </section>
 
-<section class="band"><div class="container split">
-<div class="phone" aria-label="Pantalla de lectura en el móvil">
-<span>Talleres Arnedo S.L.</span>
-<div class="sg"><span>v</span><b>4</b><span>PR-07</span></div>
-<strong>Control de producción y trazabilidad</strong>
-<span class="chg">Se añade el número de colada del proveedor en la hoja de ruta.</span>
-<span class="pdf">Abrir el procedimiento (PDF)</span>
-<span>Vigente desde 02/12/2026. Sustituye a la v3.</span>
-<span>Hola, Rubén: ábrelo, léelo y confirma.</span>
-<span>He leído y entendido la versión 4.</span>
-<span class="muted">Queda registrado tu nombre, la versión, la fecha y la hora.</span>
-<span class="ok">Confirmar lectura</span>
-</div>
-<div>
-<h2>Faltan 12 personas por leer la versión 4.</h2>
-<p>Y sabes quiénes son. El operario abre el enlace, lee y confirma. Sin contraseña, sin licencia por persona.</p>
-<ul class="facts"><li>Queda registrada la persona, la versión, la fecha y la hora.</li><li>Lectores y aprobadores ilimitados en todos los planes.</li></ul>
-</div>
-</div></section>
+  <section class="band alt">
+    <div class="container split">
+      <div>
+        <h2>Faltan 12 por leer la versión 4. Y sabes quiénes son.</h2>
+        <p class="lead">El operario abre el enlace, lee y confirma. Sin contraseña y sin licencia por persona.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Queda registrada la persona, la versión, la fecha y la hora.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Lectores y aprobadores ilimitados.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>El informe para el auditor, en PDF, en un clic.</span></li>
+        </ul>
+      </div>
+      <div class="card phone" aria-label="Confirmación de lectura en el móvil">
+        <div class="doc-id"><span class="code">PR-07</span><span class="ver ver--live">v4</span><span class="pill pill--live">Vigente</span></div>
+        <h3>Control de producción y trazabilidad</h3>
+        <p class="small muted">Se añade el número de colada del proveedor en la hoja de ruta.</p>
+        <div class="confirm"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></i><span>He leído y entendido la versión 4.</span></div>
+        <span class="btn btn--primary btn--block">Confirmar lectura</span>
+      </div>
+    </div>
+  </section>
 
-<section class="band"><div class="container price">
-<div class="plate">
-<span>Plan Empresa</span>
-<div><span class="fig">29 €</span> <span class="unit">al mes</span></div>
-<span>o 290 € al año: dos meses gratis.</span>
-<a class="btn btn--primary" href="/registro">Empieza la prueba de 30 días</a>
-</div>
-<div>
-<h2>Un precio por empresa.</h2>
-<ul>
-<li><span>Documentos y versiones</span><span>sin límite</span></li>
-<li><span>Lectores y aprobadores</span><span>sin límite</span></li>
-<li><span>Editores</span><span>3</span></li>
-<li><span>Revisión periódica con aviso</span><span>incluida</span></li>
-<li><span>Informe para el auditor y exportación</span><span>incluidos</span></li>
-<li><span>Si cancelas: archivo de solo lectura</span><span>12 meses</span></li>
-</ul>
-</div>
-</div></section>
+  <section class="band" id="precio">
+    <div class="container price">
+      <div><h2>Un precio por empresa.</h2><p class="intro">Ni por usuario ni por módulo. Si cancelas, tus documentos quedan en un archivo de solo lectura 12 meses.</p></div>
+      <div class="card plan">
+        <span class="strong">Plan Empresa</span>
+        <span class="amount">29 € <span>al mes</span></span>
+        <span class="small muted">o 290 € al año: dos meses gratis.</span>
+        <a class="btn btn--primary btn--lg" href="#">Empieza la prueba de 30 días</a>
+        <ul>
+          <li><span>Documentos y versiones</span><span>Sin límite</span></li>
+          <li><span>Lectores y aprobadores</span><span>Sin límite</span></li>
+          <li><span>Editores</span><span>3</span></li>
+          <li><span>Revisión periódica con aviso</span><span>Incluida</span></li>
+          <li><span>Informe para el auditor y exportación</span><span>Incluidos</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-<section class="band consult"><div class="container">
-<div><h2>¿Acompañas empresas en su ISO 9001?</h2><p>Con tu enlace de socio, cada empresa que entra te deja una comisión mientras siga, o un descuento para ella. Lo eliges tú, y la empresa lo ve en su factura.</p>
-<p style="margin-top:var(--space-lg)"><a class="btn" href="/es/consultores">Hazte socio</a></p></div>
-<div class="opts"><div><b>25%</b><span>de cada factura, para ti</span></div><div><b>20%</b><span>de descuento, para tu cliente</span></div></div>
-</div></section>
+  <section class="band" id="socios" style="padding-top:0">
+    <div class="container"><div class="partner"><div><h2>¿Acompañas empresas en su ISO 9001?</h2><p>Con tu enlace de socio, cada empresa que entra te deja un 25% de cada factura mientras siga, o un 20% de descuento para ella. Lo eliges tú.</p></div><a class="btn btn--lg" href="#">Hazte socio</a></div></div>
+  </section>
 </main>
-<footer class="mast"><div class="container">
-<a class="mark" href="/es" aria-label="Versiona"><i></i><span>Versiona</span></a>
-<nav aria-label="Pie"><a href="/es/precios">Precios</a><a href="/es/plantilla-lista-maestra">Plantilla</a><a href="/es/tus-datos">Tus datos</a><a href="/es/consultores">Consultores</a><a href="/contacto">Contacto</a></nav>
-<p>Exporta todo cuando quieras. Tus datos, en la Unión Europea.</p>
-</div></footer>
+<footer><div class="container"><a class="mark" href="#"><i>V</i>Versiona</a><nav aria-label="Pie"><a href="#precio">Precio</a><a href="#">Plantilla</a><a href="#">Tus datos</a><a href="#socios">Consultores</a><a href="#">Contacto</a></nav><span>Exporta todo cuando quieras. Tus datos, en la Unión Europea.</span></div></footer>
 </body>
 </html>
