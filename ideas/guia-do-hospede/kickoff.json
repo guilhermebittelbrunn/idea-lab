@@ -1,50 +1,414 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Anfilista",
-    "tagline": "A lista da portaria pronta antes do hóspede chegar.",
-    "problem": "O anfitrião de temporada em prédio com portaria repete a cada reserva o Wi-Fi, o código da porta e as regras, e monta à mão a lista de nomes, documentos e placa que o porteiro exige; um nome errado barra o hóspede na entrada.",
-    "audience": "Nicho: anfitrião de 2 a 20 imóveis de temporada em apartamento com portaria, no Airbnb ou no Booking, sem PMS. Persona: dono de 2 ou 3 apartamentos em capital ou cidade de praia, que já foi chamado pela portaria por nome faltando na lista; ele paga e decide sozinho, e o porteiro ou o síndico aprova o formato da lista.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Brasil (BRL, cartão pela Stripe), assinatura mensal por faixa de imóveis, com teste grátis de 30 dias e anual com dois meses de desconto:\n- Grátis: 1 imóvel, só o guia da casa, com rodapé da marca\n- Essencial: R$ 19/mês (R$ 190/ano), 1 imóvel, pré-check-in, lista da portaria, código liberado no dia, sem rodapé\n- Anfitrião: R$ 39/mês (R$ 390/ano), até 3 imóveis\n- Gestor: R$ 99/mês (R$ 990/ano) até 10 imóveis; R$ 179/mês de 11 a 20\nModelo escolhido no /monetize em 2026-12-18.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "HotelGestão (R$ 99/mês até 3 imóveis, pré-check-in)\nHospeda (pré-check-in e guia; preço a confirmar)\nHospedei (R$ 39/mês, guia digital)\nHostfully Guidebooks (guia grátis)\nTouch Stay (US$ 99/ano por imóvel)\nSmoobu (guia dentro do PMS)\nStays com Igoove (portaria integrada, contratada pelo condomínio)\nGoogle Forms ou Jotform com WhatsApp (grátis)",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Anfilista",
+        "tagline": "A lista da portaria pronta antes do hóspede chegar.",
+        "problem": "O anfitrião de temporada em prédio com portaria repete a cada reserva o Wi-Fi, o código da porta e as regras, e monta à mão a lista de nomes, documentos e placa que o porteiro exige; um nome errado barra o hóspede na entrada.",
+        "audience": "Nicho: anfitrião de 2 a 20 imóveis de temporada em apartamento com portaria, no Airbnb ou no Booking, sem PMS. Persona: dono de 2 ou 3 apartamentos em capital ou cidade de praia, que já foi chamado pela portaria por nome faltando na lista; ele paga e decide sozinho, e o porteiro ou o síndico aprova o formato da lista.",
+        "valueProposition": "O hóspede preenche nomes, documento e placa num link; a lista sai no formato do prédio e vai ao porteiro pelo WhatsApp, e o mesmo link vira o guia da casa, com o código da porta liberado só no dia.",
+        "mode": "subscription",
+        "pricing": "Brasil (BRL, cartão pela Stripe), assinatura mensal por faixa de imóveis, com teste grátis de 30 dias e anual com dois meses de desconto:\n- Grátis: 1 imóvel, só o guia da casa, com rodapé da marca\n- Essencial: R$ 19/mês (R$ 190/ano), 1 imóvel, pré-check-in, lista da portaria, código liberado no dia, sem rodapé\n- Anfitrião: R$ 39/mês (R$ 390/ano), até 3 imóveis\n- Gestor: R$ 99/mês (R$ 990/ano) até 10 imóveis; R$ 179/mês de 11 a 20\nModelo escolhido no /monetize em 2026-12-18.",
+        "successMetric": "Reservas com lista enviada à portaria por anfitrião pagante por mês; primeira meta: 10 anfitriões pagantes com pelo menos 2 listas enviadas cada no primeiro mês.",
+        "outOfScope": "Integração com Airbnb, Booking ou PMS (a reserva é criada à mão)\nFoto do documento do hóspede (upload)\nTradução do guia por IA\nPDF da lista\nApagamento agendado por Vercel Cron\nEnvio ao SES.Hospedajes, ao SIBA ou à FNRH\nFechadura inteligente, upsell, mensagens automáticas e app nativo\nWhatsApp por API: o envio é pelo link wa.me",
+        "competitors": "HotelGestão (R$ 99/mês até 3 imóveis, pré-check-in)\nHospeda (pré-check-in e guia; preço a confirmar)\nHospedei (R$ 39/mês, guia digital)\nHostfully Guidebooks (guia grátis)\nTouch Stay (US$ 99/ano por imóvel)\nSmoobu (guia dentro do PMS)\nStays com Igoove (portaria integrada, contratada pelo condomínio)\nGoogle Forms ou Jotform com WhatsApp (grátis)",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": true,
+        "uploads": false,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Anfitrião",
+            "description": "Assina o plano, cadastra imóveis e prédios, cria reservas e manda a lista à portaria."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia usuários e acompanha planos e contratações no admin do core."
+        },
+        {
+            "name": "Hóspede (sem conta)",
+            "description": "Abre o link da reserva, preenche o pré-check-in e lê o guia da casa. Não tem login."
+        }
+    ],
+    "rules": "O link da reserva não pede conta; o token é aleatório e o link deixa de abrir o pré-check-in depois do check-out\nWi-Fi e código da porta aparecem só a partir do horário de liberação do dia do check-in (fuso de São Paulo) e somem às 12h do dia do check-out\nA lista da portaria leva só os campos do modelo do prédio, na ordem dele, e sai pelo link wa.me para o WhatsApp da portaria; o anfitrião confere antes de enviar\nNúmero de hóspedes entre 1 e a capacidade do imóvel; CPF validado pelos dígitos\nO produto não pede foto nem cópia de documento\nDados dos hóspedes são apagados ao tocar em Encerrar estadia ou no primeiro acesso ao painel depois do check-out mais o prazo do imóvel (padrão 7 dias, máximo 30)\nPlanos limitam imóveis: Grátis 1 imóvel só com o guia e o rodapé da marca; Essencial 1 imóvel; Anfitrião até 3; Gestor até 10 (R$ 99) ou de 11 a 20 (R$ 179)\nTeste grátis de 30 dias com todos os recursos do plano Anfitrião; sem cartão no teste, a conta volta ao plano Grátis\nO hóspede recebe um aviso no sino do anfitrião quando termina o pré-check-in",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "Nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Ex.: Edifício Maré Alta"
+                },
+                {
+                    "name": "Endereço",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "Rua, número e bairro"
+                },
+                {
+                    "name": "WhatsApp da portaria",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Com DDD; vira o destino do link wa.me"
+                },
+                {
+                    "name": "Campos da lista",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "Nome completo, tipo e número do documento, placa, modelo e cor do carro, horário de chegada, apartamento; ordem definida pelo anfitrião"
+                },
+                {
+                    "name": "Saudação",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "Abertura da mensagem ao porteiro; padrão: \"Bom dia! Segue a lista de hóspedes do apto {apto}.\""
+                }
+            ],
+            "relations": [
+                {
+                    "target": "property",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "O condomínio e o modelo da lista que a portaria dele aceita: quais campos, em que ordem e para qual WhatsApp vai.",
+            "id": "building",
+            "name": "Prédio"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Apelido",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Ex.: Apto 704, Maré Alta"
+                },
+                {
+                    "name": "Apartamento",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Número que vai na lista da portaria"
+                },
+                {
+                    "name": "Capacidade",
+                    "type": "número",
+                    "required": true,
+                    "notes": "Limite de hóspedes por reserva"
+                },
+                {
+                    "name": "Rede e senha do Wi-Fi",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "Oculto até o dia do check-in"
+                },
+                {
+                    "name": "Código da porta",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "Oculto até o dia do check-in"
+                },
+                {
+                    "name": "Horário de liberação",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Hora do dia do check-in em que Wi-Fi e código aparecem; padrão 14h"
+                },
+                {
+                    "name": "Estacionamento",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "Vaga, andar da garagem"
+                },
+                {
+                    "name": "Regras do prédio",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "Silêncio, piscina, lixo"
+                },
+                {
+                    "name": "Check-out",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "Horário e o que fazer com chave e lixo"
+                },
+                {
+                    "name": "Prazo para apagar dados",
+                    "type": "número",
+                    "required": true,
+                    "notes": "Dias depois do check-out; padrão 7, máximo 30"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "building",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "booking",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "O apartamento e o guia da casa que o hóspede lê pelo link.",
+            "id": "property",
+            "name": "Imóvel"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Responsável",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Nome de quem reservou, como aparece no Airbnb ou no Booking"
+                },
+                {
+                    "name": "Check-in",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Check-out",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Chegada prevista",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "Hora informada pelo hóspede"
+                },
+                {
+                    "name": "Placa",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "Formato Mercosul ou antigo"
+                },
+                {
+                    "name": "Modelo e cor do carro",
+                    "type": "texto",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Token do link",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Aleatório, gerado na criação; o link é /r/{token}"
+                },
+                {
+                    "name": "Status",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "Aguardando hóspede, Preenchida, Enviada à portaria, Encerrada"
+                },
+                {
+                    "name": "Enviada à portaria em",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Marcada quando o anfitrião toca em Enviar pelo WhatsApp"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "property",
+                    "kind": "n-1"
+                },
+                {
+                    "target": "guest",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Uma estadia, com o link único de pré-check-in e guia que o anfitrião manda ao hóspede.",
+            "id": "booking",
+            "name": "Reserva"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Nome completo",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Tipo de documento",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "CPF, RG, passaporte ou CRNM"
+                },
+                {
+                    "name": "Número do documento",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "CPF validado pelos dígitos"
+                },
+                {
+                    "name": "Menor de idade",
+                    "type": "sim/não",
+                    "required": false,
+                    "notes": "Menor sem documento entra com o nome e a idade"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "booking",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Cada pessoa da reserva, com os dados que a portaria pede. Apagado ao encerrar a estadia ou no prazo do imóvel.",
+            "id": "guest",
+            "name": "Hóspede"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeira lista enviada (gera a primeira venda)",
+            "steps": "Anfitrião cria a conta e começa o teste de 30 dias\nCadastra o prédio com o WhatsApp da portaria e escolhe os campos da lista\nCadastra o imóvel e preenche o guia da casa\nCria a reserva com o nome do responsável e as datas\nCopia o link e manda ao hóspede pelo chat do Airbnb\nHóspede abre o link, preenche nomes, documentos, placa e chegada\nAnfitrião recebe o aviso no sino, confere a lista e toca em Enviar pelo WhatsApp\nNo fim do teste, assina o plano Essencial ou Anfitrião"
+        },
+        {
+            "name": "Chegada do hóspede",
+            "steps": "Hóspede abre o mesmo link no dia\nA partir do horário de liberação, vê a rede e a senha do Wi-Fi e o código da porta\nLê estacionamento, regras e check-out\nNo rodapé do plano Grátis, vê \"feito com Anfilista\""
+        },
+        {
+            "name": "Fim da estadia",
+            "steps": "Anfitrião toca em Encerrar estadia, ou o prazo do imóvel passa\nNo próximo acesso ao painel, os hóspedes de reservas vencidas são apagados\nA reserva fica como Encerrada, só com datas e número de hóspedes"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Home",
+            "route": "/",
+            "purpose": "Levar o anfitrião de prédio com portaria ao teste de 30 dias, mostrando a lista pronta saindo do link do hóspede para o WhatsApp do porteiro.",
+            "notes": "Copy do seo.md com o nome Anfilista. Sem número, depoimento ou logo inventado.",
+            "design": "home.png"
+        },
+        {
+            "states": [
+                "vazio",
+                "preenchido",
+                "erro de validação",
+                "copiado"
+            ],
+            "panel": "web",
+            "name": "Gerador grátis da lista",
+            "route": "/lista-de-hospedes-para-portaria",
+            "entityId": "guest",
+            "purpose": "Página de busca: monta uma lista de hóspedes sem conta, para copiar no WhatsApp, e chama para o link que o hóspede preenche sozinho.",
+            "notes": "Termo principal: modelo de lista de hóspedes para condomínio.",
+            "design": "lista-de-hospedes-para-portaria.png"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "erro",
+                "excesso"
+            ],
+            "panel": "app",
+            "name": "Reservas",
+            "route": "/reservas",
+            "entityId": "booking",
+            "purpose": "Mostrar o que falta em cada reserva da semana: quem não preencheu, quem está pronta para a portaria, quem já foi enviada.",
+            "notes": "Tela inicial do painel. Filtro por imóvel e status na URL.",
+            "design": "reservas.png"
+        },
+        {
+            "states": [
+                "aguardando hóspede",
+                "preenchida",
+                "enviada",
+                "encerrada"
+            ],
+            "panel": "app",
+            "name": "Reserva e lista da portaria",
+            "route": "/reservas/[id]",
+            "entityId": "booking",
+            "purpose": "Conferir a lista montada no modelo do prédio e mandar ao porteiro pelo WhatsApp; encerrar a estadia apaga os dados.",
+            "notes": "Usada no celular, entre uma tarefa e outra.",
+            "design": "reservas-id.png"
+        },
+        {
+            "states": [
+                "carregando",
+                "erro ao salvar",
+                "salvo"
+            ],
+            "panel": "app",
+            "name": "Imóvel e guia da casa",
+            "route": "/imoveis/[id]",
+            "entityId": "property",
+            "purpose": "Escrever o guia da casa em seções fixas e definir o horário em que Wi-Fi e código aparecem.",
+            "notes": "Prévia de como o hóspede vê, ao lado.",
+            "design": "imoveis-id.png"
+        },
+        {
+            "states": [
+                "carregando",
+                "sem WhatsApp",
+                "salvo"
+            ],
+            "panel": "app",
+            "name": "Prédio e modelo da lista",
+            "route": "/predios/[id]",
+            "entityId": "building",
+            "purpose": "Montar o formato que a portaria aceita: campos, ordem, saudação e WhatsApp do porteiro, com a mensagem de exemplo ao lado.",
+            "notes": "Assinatura do produto: o modelo por prédio.",
+            "design": "predios-id.png"
+        },
+        {
+            "states": [
+                "preenchendo",
+                "erro de validação",
+                "enviado",
+                "link expirado"
+            ],
+            "panel": "web",
+            "name": "Pré-check-in do hóspede",
+            "route": "/r/[token]",
+            "entityId": "guest",
+            "purpose": "O hóspede preenche nome e documento de cada pessoa, placa e horário de chegada, sem criar conta.",
+            "notes": "Rótulos em pt-br, en e es; o print mostra pt-br.",
+            "design": "r-token.png"
+        },
+        {
+            "states": [
+                "antes do dia",
+                "liberado",
+                "depois do check-out"
+            ],
+            "panel": "web",
+            "name": "Guia da casa",
+            "route": "/g/[token]",
+            "entityId": "property",
+            "purpose": "O hóspede lê o guia; Wi-Fi e código da porta aparecem só a partir do horário de liberação do dia do check-in.",
+            "notes": "Plano Grátis leva o rodapé feito com Anfilista.",
+            "design": "g-token.png"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#fc6b33",
+        "accentColor": "#246e3a",
+        "radius": "md",
+        "font": "Red Hat Text",
+        "style": "friendly",
+        "tone": "Prático, preciso e cordial: fala de nome, documento, placa e horário, com número sempre com unidade, e escreve ao porteiro como um anfitrião num dia bom.",
+        "references": "Tema Furrow da hallmark (furrow): papel manilha #f5f1ea, tinta #14110f, tangerina só como preenchimento com texto tinta, verde para o que está liberado. Títulos em Red Hat Display 600, figuras (documento, placa, data, código) em Red Hat Mono. Livro de visitantes da portaria, ficha de hóspede em papel, crachá de visitante.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#fc6b33",
-    "accentColor": "#246e3a",
-    "radius": "md",
-    "font": "Red Hat Text",
-    "style": "friendly",
-    "tone": "Prático, preciso e cordial: fala de nome, documento, placa e horário, com número sempre com unidade, e escreve ao porteiro como um anfitrião num dia bom.",
-    "references": "Tema Furrow da hallmark (furrow): papel manilha #f5f1ea, tinta #14110f, tangerina só como preenchimento com texto tinta, verde para o que está liberado. Títulos em Red Hat Display 600, figuras (documento, placa, data, código) em Red Hat Mono. Livro de visitantes da portaria, ficha de hóspede em papel, crachá de visitante.",
-    "logoUrl": ""
-  }
 }
