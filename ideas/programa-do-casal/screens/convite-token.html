@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x1560">
+<meta name="description" content="Convite · Prometemos: programa de seis semanas para noivos conversarem sobre dinheiro, casa, família e filhos antes do casamento.">
+<title>Convite · Prometemos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: Specimen (by request)
+ * nav: top bar, wordmark and three destinations · signature: the inviter's name set as the opening line of a wedding invitation · states: valid, expired, already accepted
+ * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: E, convite drawn at 390 only; dark theme and 1440 left to the fork's /test */
+
+body { font-size: var(--text-md); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-xs) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1; color: var(--color-ink); text-decoration: none; letter-spacing: -0.01em; padding-block: var(--space-sm); }
+.top nav { display: flex; gap: var(--space-md); font-size: var(--text-sm); }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-muted); text-decoration: none; }
+.top nav a:hover { color: var(--color-ink); }
+.top nav a[aria-current="page"] { color: var(--color-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.5em; }
+main { padding: var(--space-lg) var(--space-md) var(--space-xl); }
+.meta { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-md); }
+.mono { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+h1 { font-size: 2.125rem; line-height: 1.08; max-width: none; font-variation-settings: "opsz" 96; }
+h2 { font-size: var(--text-2xl); line-height: 1.1; max-width: none; font-variation-settings: "opsz" 96; }
+.sub { color: var(--color-muted); margin-top: var(--space-sm); }
+.label { display: block; font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-2xs); }
+.field { margin-top: var(--space-lg); }
+input[type="text"], input[type="email"], input[type="date"], textarea { width: 100%; min-height: 44px; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule-2); border-radius: var(--radius-card); background: var(--color-paper); color: var(--color-ink); }
+textarea { min-height: 148px; resize: vertical; line-height: 1.5; }
+input:hover, textarea:hover { border-color: var(--color-ink-2); }
+input:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 0; border-color: var(--color-focus); }
+input[aria-invalid="true"] { border-color: var(--color-error); }
+.hint { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-2xs); }
+.error-text { font-size: var(--text-sm); color: var(--color-error); margin-top: var(--space-2xs); }
+.check { display: flex; gap: var(--space-xs); align-items: center; min-height: 44px; font-size: var(--text-sm); }
+.check input { width: 18px; height: 18px; accent-color: var(--color-ink); margin: 0; }
+.check input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.actions { display: flex; flex-direction: column; gap: var(--space-sm); margin-top: var(--space-lg); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-card); font-weight: 500; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn--primary { background: var(--color-ink); color: var(--color-paper); }
+.btn--primary:hover { background: var(--color-ink-2); }
+.btn--secondary { background: transparent; color: var(--color-ink); }
+.btn--secondary:hover { background: var(--color-paper-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+a.link { color: var(--color-ink); text-decoration-color: var(--color-accent); text-underline-offset: 0.18em; }
+a.link:hover { text-decoration-thickness: 2px; }
+.note { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-md); max-width: 46ch; }
+.rule { border: 0; border-top: var(--rule-hair) solid var(--color-rule); margin: var(--space-lg) 0; }
+.well { background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); padding: var(--space-md); }
+.who { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.who--partner { color: var(--color-accent); }
+.answer { font-size: var(--text-lg); line-height: 1.45; margin-top: var(--space-2xs); }
+.amp { font-family: var(--font-display); font-size: 4.5rem; line-height: 0.9; font-variation-settings: "opsz" 96; color: var(--color-ink); margin: var(--space-sm) 0 var(--space-2xs); }
+.week { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: var(--rule-hair) solid var(--color-ink); border-left: var(--rule-hair) solid var(--color-rule); }
+.week li { border-right: var(--rule-hair) solid var(--color-rule); border-bottom: var(--rule-hair) solid var(--color-rule); padding: var(--space-xs) var(--space-2xs); min-height: 64px; display: flex; flex-direction: column; justify-content: space-between; font-size: var(--text-xs); color: var(--color-muted); }
+.week .n { font-family: var(--font-outlier); font-size: var(--text-md); color: var(--color-ink); }
+.week .done { background: var(--color-ink); color: var(--color-paper-3); }
+.week .done .n { color: var(--color-paper); }
+.week .now { box-shadow: inset 0 0 0 2px var(--color-accent); color: var(--color-ink); }
+.states { margin-top: var(--space-xl); border-top: 3px double var(--color-rule-2); padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+.states > h2 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; font-variation-settings: normal; }
+.states > p { font-size: var(--text-sm); color: var(--color-muted); }
+.state { padding-top: var(--space-lg); margin-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.state-name { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); letter-spacing: 0; margin-bottom: var(--space-sm); }
+.state h3.t { font-size: var(--text-xl); margin-bottom: var(--space-xs); font-variation-settings: normal; font-optical-sizing: auto; }
+.small-head { font-variation-settings: normal; font-optical-sizing: auto; }
+.skel { display: block; background: var(--color-paper-3); height: 14px; margin-top: var(--space-xs); }
+.skel--title { height: 28px; width: 85%; }
+.skel--box { height: 120px; }
+.invite { text-align: left; padding: var(--space-lg) 0; border-top: 3px double var(--color-rule-2); border-bottom: var(--rule-hair) solid var(--color-rule); margin: var(--space-md) 0 var(--space-lg); }
+.invite .from { font-size: var(--text-sm); color: var(--color-muted); }
+.invite .names { font-family: var(--font-display); font-size: 2.75rem; line-height: 1.02; font-variation-settings: "opsz" 96; margin-top: var(--space-xs); }
+.invite .date { font-family: var(--font-outlier); font-size: var(--text-sm); margin-top: var(--space-xs); }
+.how { list-style: none; padding: 0; margin: var(--space-md) 0 0; }
+.how li { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: var(--space-xs); padding: var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); }
+.how .mono { color: var(--color-muted); }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="wordmark" href="/">Prometemos</a>
+  <nav aria-label="Principal"><a href="/entrar">Entrar</a></nav>
+</header>
+<main>
+  <div class="invite">
+    <p class="from">A Marina convidou você para fazer o Prometemos com ela</p>
+    <p class="names">Marina &amp; Rafael</p>
+    <p class="date">casamento em 15/05/2027</p>
+  </div>
+  <h1>Seis semanas para combinar antes do sim</h1>
+  <ol class="how">
+    <li><span class="mono">01</span><span>Uma pergunta por dia, cinco minutos. Dinheiro, casa, família, filhos.</span></li>
+    <li><span class="mono">02</span><span>A Marina não vê a sua resposta até você responder. Você também não vê a dela.</span></li>
+    <li><span class="mono">03</span><span>No sétimo dia, 20 minutos de conversa, e o que vocês combinarem fica escrito.</span></li>
+  </ol>
+  <p class="note">Você não paga nada. A semana 1 é grátis para os dois; se quiserem seguir, a Marina paga uma vez.</p>
+  <div class="actions">
+    <a class="btn btn--primary" href="/convite/aceitar">Aceitar e criar minha conta</a>
+    <a class="btn btn--secondary" href="/convite/google">Aceitar com o Google</a>
+  </div>
+  <p class="note">O Prometemos é para conversar antes do casamento. Não é terapia. Se há violência ou medo na relação, procure ajuda: Ligue 180 (mulheres) ou CVV 188.</p>
+</main>
+<section class="states" aria-labelledby="estados">
+  <h2 id="estados">Outros estados da tela</h2>
+  <article class="state">
+    <h3 class="state-name">Convite expirado</h3>
+    <h3 class="t">Este convite venceu em 1 de janeiro de 2027</h3>
+    <p>Convites valem 14 dias. Peça à Marina para mandar outro; ela reenvia na tela do espaço de vocês.</p>
+  </article>
+  <article class="state">
+    <h3 class="state-name">Já aceito</h3>
+    <h3 class="t">Você já está no espaço Marina &amp; Rafael</h3>
+    <p>Entre com o e-mail rafael@exemplo.com.br para ver a pergunta de hoje.</p>
+    <div class="actions"><a class="btn btn--primary" href="/entrar">Entrar</a></div>
+  </article>
+</section>
+</body>
+</html>

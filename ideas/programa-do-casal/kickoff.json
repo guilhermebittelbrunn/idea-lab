@@ -1,50 +1,433 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Prometemos",
-    "tagline": "Combinem antes do sim.",
-    "problem": "Quem vai se casar planeja a festa e quase não conversa sobre dinheiro, divisão da casa, família de cada um e filhos; essas conversas aparecem na primeira briga.",
-    "audience": "Nicho: a pessoa que puxa os assuntos num casal noivo, com casamento marcado nos próximos 2 a 12 meses, de 25 a 40 anos, no Brasil e em Portugal. Persona: noiva de 31 anos que organiza a festa, quer conversar sobre dinheiro e casa antes do casamento, tem o parceiro focado em fornecedores e decide a compra sozinha, com o parceiro entrando pelo convite.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Brasil: Programa dos Noivos, compra única de R$ 199 por casal (cartão pela Stripe; Pix se a conta for liberada), depois de uma semana de teste grátis feita pelos dois. Portugal: € 39 por casal, cartão pela Stripe. O parceiro entra pelo convite sem pagar. Presente por link fica fora do MVP.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Cursos de noivos da Igreja e da Hotmart (Casais Restaurados, Casamento: Aí vou eu!, Estamos Noivos, e Agora?)\nCoupleZing, Namoridos, Nurtr e Paired (apps de casal)\nListas de perguntas grátis e ChatGPT\nMrs & Mrs, Prepare/Enrich e Ascension Press (inglês)",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Prometemos",
+        "tagline": "Combinem antes do sim.",
+        "problem": "Quem vai se casar planeja a festa e quase não conversa sobre dinheiro, divisão da casa, família de cada um e filhos; essas conversas aparecem na primeira briga.",
+        "audience": "Nicho: a pessoa que puxa os assuntos num casal noivo, com casamento marcado nos próximos 2 a 12 meses, de 25 a 40 anos, no Brasil e em Portugal. Persona: noiva de 31 anos que organiza a festa, quer conversar sobre dinheiro e casa antes do casamento, tem o parceiro focado em fornecedores e decide a compra sozinha, com o parceiro entrando pelo convite.",
+        "valueProposition": "Seis semanas, cinco minutos por dia: cada um responde em separado, as respostas aparecem quando os dois respondem, e no fim de cada semana o casal anota o que combinou sobre dinheiro, casa, família e filhos.",
+        "mode": "subscription",
+        "pricing": "Brasil: Programa dos Noivos, compra única de R$ 199 por casal (cartão pela Stripe; Pix se a conta for liberada), depois de uma semana de teste grátis feita pelos dois. Portugal: € 39 por casal, cartão pela Stripe. O parceiro entra pelo convite sem pagar. Presente por link fica fora do MVP.",
+        "successMetric": "Casais que pagam depois da semana grátis: meta de 2 vendas por mês para o equilíbrio e de 20% dos casais que terminam a semana 1.",
+        "outOfScope": "Presente por link e cotas de convidados\nLista de tarefas da casa e metas de dinheiro\nApp nativo e push\nChat entre o casal\nIA que comenta as respostas\nTerapeuta ou qualquer promessa de terapia\nCertificado para a paróquia\nEditor de conteúdo no admin (as 42 perguntas e os 6 roteiros entram por seed)",
+        "competitors": "Cursos de noivos da Igreja e da Hotmart (Casais Restaurados, Casamento: Aí vou eu!, Estamos Noivos, e Agora?)\nCoupleZing, Namoridos, Nurtr e Paired (apps de casal)\nListas de perguntas grátis e ChatGPT\nMrs & Mrs, Prepare/Enrich e Ascension Press (inglês)",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": true,
+        "notifications": false,
+        "uploads": false,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Noivo ou noiva",
+            "description": "Cria o espaço do casal ou entra pelo convite; responde, lê as revelações e registra combinados. Quem criou o espaço é o dono e paga."
+        },
+        {
+            "name": "Admin",
+            "description": "Acompanha casais, compras e reembolsos; o conteúdo do programa entra por seed."
+        }
+    ],
+    "rules": "A resposta de um nunca aparece para o outro antes de os dois responderem a mesma pergunta; nem o admin lê respostas.\nA semana 1 é grátis; as semanas 2 a 6 só abrem com a compra paga (compra avulsa da Stripe: R$ 199 no Brasil, € 39 em Portugal).\nO parceiro entra pelo convite sem pagar; o espaço do casal tem exatamente dois membros.\nUma pergunta nova por dia, a partir do aceite do convite; o dia seguinte só abre quando os dois responderam o anterior.\nPix pendente deixa o acesso em \"pagamento pendente\"; o acesso libera só no webhook de pagamento confirmado.\nA semana 5 só abre com o consentimento dos dois; um \"prefiro pular\" pula a semana sem dizer quem pulou.\nCombinado só entra na página Combinados depois que o outro confirma.\nQualquer um dos dois pode apagar o espaço do casal; o apagamento remove respostas, combinados e consentimentos.\nO convite expira em 14 dias; o dono pode reenviar.\nReembolso integral em até 7 dias depois da compra (direito de arrependimento, CDC art. 49).\nA entrada e o rodapé dizem que o programa não é terapia e indicam procurar um profissional em caso de violência ou crise.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "nomes",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Como o casal quer ser chamado, ex.: Marina & Rafael"
+                },
+                {
+                    "name": "dataCasamento",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Data de chegada do programa; o casal pode não ter data fechada"
+                },
+                {
+                    "name": "inicioPrograma",
+                    "type": "data",
+                    "required": true,
+                    "notes": "Dia em que o parceiro aceitou o convite; a semana 1 começa aqui"
+                },
+                {
+                    "name": "acesso",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "semana grátis, pagamento pendente, liberado"
+                },
+                {
+                    "name": "semanaIntimidade",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "a decidir, ligada pelos dois, pulada"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "resposta",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "combinado",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "consentimento",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "organization",
+            "role": "Espaço do casal, sobre a organização do core com dois membros: o dono, que paga, e o parceiro, que entra pelo convite.",
+            "id": "casal",
+            "name": "Casal"
+        },
+        {
+            "fields": [
+                {
+                    "name": "numero",
+                    "type": "número",
+                    "required": true,
+                    "notes": "1 a 6"
+                },
+                {
+                    "name": "tema",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "Dinheiro; Divisão da casa; Família de cada um e festas; Filhos e planos; Intimidade; Conflitos e acordos"
+                },
+                {
+                    "name": "roteiro",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "Três blocos de cerca de 7 minutos que citam as respostas dos dois"
+                },
+                {
+                    "name": "opcional",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "Só a semana 5 (intimidade)"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "pergunta",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "admin",
+            "role": "Conteúdo fixo do programa: tema, roteiro da conversa de 20 minutos e se a semana é opcional.",
+            "id": "semana",
+            "name": "Semana"
+        },
+        {
+            "fields": [
+                {
+                    "name": "semana",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "dia",
+                    "type": "número",
+                    "required": true,
+                    "notes": "1 a 6"
+                },
+                {
+                    "name": "texto",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "formato",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "resposta aberta, escala de 1 a 5, escolha entre opções"
+                },
+                {
+                    "name": "opcoes",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "Uma por linha, só no formato escolha"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "resposta",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "admin",
+            "role": "Uma pergunta ou exercício curto por dia, seis por semana; o sétimo dia é a conversa.",
+            "id": "pergunta",
+            "name": "Pergunta do dia"
+        },
+        {
+            "fields": [
+                {
+                    "name": "casal",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "pergunta",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "autor",
+                    "type": "referência",
+                    "required": true,
+                    "notes": "Membro do casal"
+                },
+                {
+                    "name": "conteudo",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "Até 600 caracteres"
+                },
+                {
+                    "name": "respondidaEm",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                }
+            ],
+            "relations": [],
+            "access": "organization",
+            "role": "O que cada um respondeu a uma pergunta. Fica escondida do outro até os dois responderem.",
+            "id": "resposta",
+            "name": "Resposta"
+        },
+        {
+            "fields": [
+                {
+                    "name": "casal",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "semana",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "texto",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "Até 400 caracteres por combinado; até 5 por semana"
+                },
+                {
+                    "name": "escritoPor",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "confirmadoPor",
+                    "type": "referência",
+                    "required": false,
+                    "notes": "Vazio até o outro confirmar"
+                },
+                {
+                    "name": "revisitarEm",
+                    "type": "data",
+                    "required": false,
+                    "notes": "Opcional: quando conversar de novo sobre isso"
+                }
+            ],
+            "relations": [],
+            "access": "organization",
+            "role": "O que o casal decidiu na conversa da semana, escrito por um e confirmado pelo outro.",
+            "id": "combinado",
+            "name": "Combinado"
+        },
+        {
+            "fields": [
+                {
+                    "name": "casal",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "pessoa",
+                    "type": "referência",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "decisao",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "aceito, prefiro pular"
+                },
+                {
+                    "name": "decididoEm",
+                    "type": "data",
+                    "required": true,
+                    "notes": "Guarda a data para a prova de consentimento"
+                }
+            ],
+            "relations": [],
+            "access": "owner",
+            "role": "Registro, por pessoa, de que aceita responder a semana 5. Dado sensível (LGPD art. 5º, II; GDPR art. 9º).",
+            "id": "consentimento",
+            "name": "Consentimento da semana de intimidade"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Da semana grátis à compra (primeira venda)",
+            "steps": "Quem puxa os assuntos chega pela landing ou por uma página de problema\nCria a conta (e-mail e senha ou Google)\nCria o espaço do casal: nomes, data do casamento e e-mail do parceiro\nO parceiro recebe o convite por e-mail, lê o aviso de público e entra sem pagar\nA semana 1 (dinheiro) começa no dia do aceite, uma pergunta por dia\nNo fim da semana 1, os dois fazem a conversa de 20 minutos e anotam os combinados\nNo dia 8, a tela Hoje mostra a liberação: R$ 199 uma vez, por cartão ou Pix pela Stripe (€ 39 em Portugal)\nCom o pagamento confirmado, as semanas 2 a 6 abrem"
+        },
+        {
+            "name": "Pergunta do dia e revelação",
+            "steps": "Às 8h, cada um recebe por e-mail a pergunta do dia\nCada um responde em Hoje sem ver a resposta do outro\nQuem respondeu primeiro vê \"aguardando\" e recebe um e-mail quando o outro responder\nCom as duas respostas, a revelação mostra as duas lado a lado\nPergunta sem resposta fica pendente; o dia seguinte não anda sem ela, mas a semana pode atrasar"
+        },
+        {
+            "name": "Conversa da semana e combinados",
+            "steps": "No sétimo dia, a conversa da semana monta o roteiro com as respostas dos dois\nO casal conversa 20 minutos, fora do app\nUm dos dois escreve até 5 combinados\nO outro confirma cada combinado ou pede para reescrever\nOs combinados confirmados vão para a página Combinados, com a data"
+        },
+        {
+            "name": "Semana de intimidade",
+            "steps": "No início da semana 5, cada um decide em separado se aceita responder\nCom os dois aceitando, a semana segue como as outras\nCom um \"prefiro pular\", a semana é pulada para os dois sem dizer quem pulou"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Home",
+            "route": "/",
+            "purpose": "Mostrar um dia real do programa na primeira dobra e levar à semana grátis",
+            "notes": "Preço R$ 199 uma vez, depois da semana 1 grátis. Aviso de que não é terapia no rodapé. Capture 1440x1600.",
+            "design": "index.html"
+        },
+        {
+            "states": [
+                "vazio",
+                "enviando",
+                "erro",
+                "convite enviado"
+            ],
+            "panel": "app",
+            "name": "Começar o programa",
+            "route": "/comecar",
+            "entityId": "casal",
+            "purpose": "Criar o espaço do casal e convidar o parceiro",
+            "notes": "Público no celular: capture 390x1400.",
+            "design": "comecar.html"
+        },
+        {
+            "states": [
+                "convite válido",
+                "expirado",
+                "já aceito"
+            ],
+            "panel": "app",
+            "name": "Convite do parceiro",
+            "route": "/convite/[token]",
+            "entityId": "casal",
+            "purpose": "O parceiro vê quem convidou, o que é o programa e entra sem pagar",
+            "notes": "Aviso de público: não é terapia; violência ou crise pede um profissional. Público no celular: capture 390x1400.",
+            "design": "convite-token.html"
+        },
+        {
+            "states": [
+                "a responder",
+                "aguardando o parceiro",
+                "carregando",
+                "erro ao salvar",
+                "consentimento da semana 5"
+            ],
+            "panel": "app",
+            "name": "Hoje",
+            "route": "/hoje",
+            "entityId": "resposta",
+            "purpose": "Responder a pergunta do dia sem ver a resposta do outro",
+            "notes": "Público no celular: capture 390x1400.",
+            "design": "hoje.html"
+        },
+        {
+            "states": [
+                "revelada",
+                "carregando",
+                "só a sua"
+            ],
+            "panel": "app",
+            "name": "Revelação",
+            "route": "/semana/[n]/dia/[d]",
+            "entityId": "resposta",
+            "purpose": "Ler as duas respostas lado a lado",
+            "notes": "Público no celular: capture 390x1400.",
+            "design": "semana-n-dia-d.html"
+        },
+        {
+            "states": [
+                "roteiro e combinados",
+                "combinado aguardando confirmação",
+                "respostas faltando",
+                "erro ao salvar"
+            ],
+            "panel": "app",
+            "name": "Conversa da semana",
+            "route": "/semana/[n]/conversa",
+            "entityId": "combinado",
+            "purpose": "Roteiro de 20 minutos com as respostas dos dois e registro dos combinados",
+            "notes": "Público no celular: capture 390x1400.",
+            "design": "semana-n-conversa.html"
+        },
+        {
+            "states": [
+                "com combinados",
+                "vazio",
+                "carregando"
+            ],
+            "panel": "app",
+            "name": "Combinados",
+            "route": "/combinados",
+            "entityId": "combinado",
+            "purpose": "Ler tudo o que o casal combinou, semana por semana",
+            "notes": "Público no celular: capture 390x1400.",
+            "design": "combinados.html"
+        },
+        {
+            "states": [
+                "semana 1 concluída",
+                "Pix pendente",
+                "erro no pagamento",
+                "liberado"
+            ],
+            "panel": "app",
+            "name": "Liberar o programa",
+            "route": "/liberar",
+            "purpose": "Pagar uma vez para abrir as semanas 2 a 6",
+            "notes": "Público no celular: capture 390x1400.",
+            "design": "liberar.html"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#130e0a",
+        "accentColor": "#144bb7",
+        "radius": "none",
+        "font": "Bodoni Moda (títulos) e Geist (texto)",
+        "style": "minimal",
+        "tone": "Direta, calorosa sem melar e discreta: fala com os dois, nunca promete terapia nem casamento feliz, e chama dinheiro, casa e família pelo nome.",
+        "references": "Tema Specimen da hallmark (papel aveia #f9f3e8, tinta #130e0a, azul-tinta #144bb7, filetes de 1px, sem sombra); convites de casamento tipográficos e cadernos de votos; o & da Bodoni Moda como ícone.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#130e0a",
-    "accentColor": "#144bb7",
-    "radius": "none",
-    "font": "Bodoni Moda (títulos) e Geist (texto)",
-    "style": "minimal",
-    "tone": "Direta, calorosa sem melar e discreta: fala com os dois, nunca promete terapia nem casamento feliz, e chama dinheiro, casa e família pelo nome.",
-    "references": "Tema Specimen da hallmark (papel aveia #f9f3e8, tinta #130e0a, azul-tinta #144bb7, filetes de 1px, sem sombra); convites de casamento tipográficos e cadernos de votos; o & da Bodoni Moda como ícone.",
-    "logoUrl": ""
-  }
 }

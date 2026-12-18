@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x2480">
+<meta name="description" content="Prometemos: programa para noivos: programa de seis semanas para noivos conversarem sobre dinheiro, casa, família e filhos antes do casamento.">
+<title>Prometemos: programa para noivos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: Split Studio (swapped from Stat-Led: no figure was given) · genre: editorial · theme: Specimen (by request) · job: try · draw: 2061e5
+ * hero: Stage · nav: floating bar (square; the theme has no pill) · footer: index columns · imagery: the product · signature: a real day of the program, both answers revealed and the agreement written
+ * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: R, the six-week table and the price share one double rule; the price moved to the ink band */
+:root { --container: 1200px; }
+body { font-size: 1.0625rem; }
+.wrap { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.navbar { position: sticky; top: var(--space-md); z-index: var(--z-sticky-nav); margin: var(--space-md) auto 0; max-width: var(--container); padding-inline: var(--gutter); }
+.navbar .in { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-lg); background: var(--color-paper); border: var(--rule-hair) solid var(--color-rule-2); }
+.wordmark { font-family: var(--font-display); font-size: 1.625rem; line-height: 1; color: var(--color-ink); text-decoration: none; }
+.desc { font-size: var(--text-sm); color: var(--color-muted); margin-left: var(--space-sm); }
+.navbar nav { display: flex; align-items: center; gap: var(--space-lg); font-size: var(--text-sm); }
+.navbar nav a:not(.btn) { color: var(--color-ink); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.navbar nav a:not(.btn):hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-card); font-weight: 500; white-space: nowrap; text-decoration: none; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn--primary { background: var(--color-ink); color: var(--color-paper); }
+.btn--primary:hover { background: var(--color-ink-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a.link { color: var(--color-ink); text-decoration-color: var(--color-accent); text-underline-offset: 0.18em; }
+a.link:hover { text-decoration-thickness: 2px; }
+.hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: start; padding-top: var(--space-2xl); padding-bottom: var(--space-2xl); }
+.hero h1 { font-size: 5.25rem; line-height: 0.98; max-width: 9ch; font-variation-settings: "opsz" 96; }
+.hero .lead { font-size: 1.25rem; margin-top: var(--space-lg); max-width: 34ch; }
+.hero .acts { display: flex; align-items: center; gap: var(--space-lg); margin-top: var(--space-xl); }
+.hero .after { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-md); }
+.day { border-top: 3px double var(--color-rule-2); padding-top: var(--space-md); }
+.day .meta { display: flex; justify-content: space-between; font-size: var(--text-sm); color: var(--color-muted); }
+.mono { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.day .q { font-family: var(--font-display); font-size: 2rem; line-height: 1.1; font-variation-settings: "opsz" 96; margin: var(--space-md) 0; }
+.who { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.who--partner { color: var(--color-accent); }
+.ans { font-size: 1.125rem; line-height: 1.45; }
+.amp { font-family: var(--font-display); font-size: 4rem; line-height: 0.9; font-variation-settings: "opsz" 96; margin: var(--space-xs) 0; }
+.partner { border-top: var(--rule-hair) solid var(--color-accent); padding-top: var(--space-xs); }
+.deal { margin-top: var(--space-lg); padding: var(--space-md); background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); }
+.deal .who { color: var(--color-ink); }
+section.row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); padding-block: var(--space-3xl); border-top: var(--rule-hair) solid var(--color-rule); }
+section.row h2 { font-size: 3rem; line-height: 1.04; font-variation-settings: "opsz" 96; }
+section.row .side p { margin-top: var(--space-md); color: var(--color-ink-2); max-width: 36ch; }
+table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+thead th { text-align: left; font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); padding: 0 var(--space-sm) var(--space-xs) 0; border-bottom: 3px double var(--color-rule-2); }
+tbody td { padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: top; }
+tbody td:first-child { font-family: var(--font-outlier); color: var(--color-muted); width: 4rem; }
+tbody td:nth-child(2) { font-weight: 500; width: 13rem; }
+.pair2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-top: var(--rule-hair) solid var(--color-ink); }
+.pair2 > div { padding: var(--space-md) var(--space-lg) var(--space-md) 0; }
+.pair2 > div + div { padding-left: var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); }
+.pair2 h3 { font-size: 1.5rem; margin-bottom: var(--space-xs); }
+.pair2 p { color: var(--color-ink-2); }
+.band { background: var(--color-ink); color: var(--color-paper); }
+.band .in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); padding-block: var(--space-3xl); align-items: end; }
+.band .price { font-family: var(--font-display); font-size: 7rem; line-height: 0.9; font-variation-settings: "opsz" 96; font-variant-numeric: tabular-nums; }
+.band .price-sub { color: var(--color-paper-3); margin-top: var(--space-sm); }
+.band ul { list-style: none; padding: 0; margin: 0; border-top: var(--rule-hair) solid var(--color-muted); }
+.band li { padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-muted); }
+.band .btn--invert { background: var(--color-paper); color: var(--color-ink); border-color: var(--color-paper); margin-top: var(--space-lg); }
+.band .btn--invert:hover { background: var(--color-paper-2); }
+.band .btn--invert:focus-visible { outline-color: var(--color-paper); }
+footer { padding-block: var(--space-2xl) var(--space-xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); gap: var(--space-xl); border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-lg); }
+footer h2 { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); letter-spacing: 0; }
+footer ul { list-style: none; padding: 0; margin: var(--space-xs) 0 0; }
+footer li a { display: inline-flex; min-height: 32px; align-items: center; color: var(--color-ink); text-decoration: none; font-size: var(--text-sm); }
+footer li a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+footer .care { font-size: var(--text-sm); color: var(--color-ink-2); max-width: 44ch; margin-top: var(--space-xs); }
+
+</style>
+</head>
+<body>
+<header class="navbar">
+  <div class="in">
+    <p><a class="wordmark" href="/">Prometemos</a><span class="desc">programa para noivos</span></p>
+    <nav aria-label="Principal">
+      <a href="#semanas">As seis semanas</a>
+      <a href="#preco">Preço</a>
+      <a href="/entrar">Entrar</a>
+      <a class="btn btn--primary" href="/cadastro">Começar a semana grátis</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Combinem antes do sim.</h1>
+      <p class="lead">Dinheiro, casa, família e filhos: cinco minutos por dia, por seis semanas.</p>
+      <div class="acts">
+        <a class="btn btn--primary" href="/cadastro">Começar a semana grátis</a>
+        <a class="link" href="#semanas">Ver as seis semanas</a>
+      </div>
+      <p class="after">A semana 1 é grátis para os dois. Depois, R$ 199 uma vez.</p>
+    </div>
+    <figure class="day" aria-label="Um dia do programa">
+      <div class="meta"><span>Semana 1, dinheiro</span><span class="mono">dia 3 de 6</span></div>
+      <p class="q">Quanto cada um pode gastar sozinho, sem avisar o outro?</p>
+      <p class="who">Marina</p>
+      <p class="ans">Até R$ 300. Acima disso eu quero saber antes, não depois.</p>
+      <p class="amp" aria-hidden="true">&amp;</p>
+      <div class="partner">
+        <p class="who who--partner">Rafael</p>
+        <p class="ans">Uns R$ 500. Não quero pedir permissão para comprar um tênis.</p>
+      </div>
+      <div class="deal">
+        <p class="who">Combinado na segunda</p>
+        <p class="ans">Cada um gasta até R$ 400 sem avisar. Acima disso, conversamos antes.</p>
+      </div>
+    </figure>
+  </section>
+
+  <section class="wrap row" aria-labelledby="antes">
+    <div class="side">
+      <h2 id="antes">Cada um responde sozinho</h2>
+      <p>A resposta do outro só aparece quando os dois responderam. Ninguém escreve para agradar.</p>
+    </div>
+    <div class="pair2">
+      <div><h3>Lista de perguntas</h3><p>Um lê, o outro responde na hora, a conversa acaba na terceira pergunta e ninguém lembra o que decidiu.</p></div>
+      <div><h3>Prometemos</h3><p>Uma pergunta por dia, as duas respostas lado a lado e, na segunda, 20 minutos de conversa que terminam num combinado.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap row" id="semanas" aria-labelledby="seis">
+    <div class="side">
+      <h2 id="seis">As seis semanas</h2>
+      <p>A semana de intimidade só abre se os dois aceitarem.</p>
+    </div>
+    <table>
+      <thead><tr><th scope="col">Semana</th><th scope="col">Tema</th><th scope="col">Uma das perguntas</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Dinheiro</td><td>Quanto cada um pode gastar sozinho, sem avisar o outro?</td></tr>
+        <tr><td>2</td><td>Divisão da casa</td><td>Quem percebe que o papel higiênico acabou?</td></tr>
+        <tr><td>3</td><td>Família e festas</td><td>Onde vocês passam o Natal de 2027?</td></tr>
+        <tr><td>4</td><td>Filhos e planos</td><td>Se vierem filhos, quem reduz o trabalho no primeiro ano?</td></tr>
+        <tr><td>5</td><td>Intimidade</td><td>O que você gostaria que o outro perguntasse mais?</td></tr>
+        <tr><td>6</td><td>Conflitos e acordos</td><td>Como você sabe que uma briga acabou de verdade?</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="band" id="preco" aria-labelledby="preco-h">
+    <div class="wrap in">
+      <div>
+        <h2 id="preco-h" class="visually-hidden">Preço</h2>
+        <p class="price">R$ 199</p>
+        <p class="price-sub">uma vez, para os dois, depois da semana grátis</p>
+        <a class="btn btn--invert" href="/cadastro">Começar a semana grátis</a>
+      </div>
+      <ul>
+        <li>Quem convida paga; o outro entra pelo convite</li>
+        <li>No navegador do celular, sem instalar nada</li>
+        <li>Só vocês dois leem as respostas; apaguem quando quiserem</li>
+        <li>Desistiu em até 7 dias, devolvemos tudo</li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <div class="cols">
+    <div>
+      <a class="wordmark" href="/">Prometemos</a>
+      <p class="care">Não é terapia e não substitui o curso de noivos da paróquia. Se há violência ou medo na relação, procure ajuda: Ligue 180 ou CVV 188.</p>
+    </div>
+    <div><h2>Programa</h2><ul><li><a href="#semanas">As seis semanas</a></li><li><a href="#preco">Preço</a></li><li><a href="/perguntas-antes-de-casar">Perguntas para fazer antes de casar</a></li></ul></div>
+    <div><h2>Conta</h2><ul><li><a href="/entrar">Entrar</a></li><li><a href="/privacidade">Privacidade</a></li><li><a href="/contato">Contato</a></li></ul></div>
+  </div>
+</footer>
+</body>
+</html>

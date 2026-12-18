@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x2060">
+<meta name="description" content="Hoje · Prometemos: programa de seis semanas para noivos conversarem sobre dinheiro, casa, família e filhos antes do casamento.">
+<title>Hoje · Prometemos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: Specimen (by request)
+ * nav: top bar, wordmark and three destinations · signature: the week strip, a cell filling in ink only when both have answered · states: to answer, waiting for partner, loading, save error, week 5 consent
+ * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: E, hoje drawn at 390 only; dark theme and 1440 left to the fork's /test */
+
+body { font-size: var(--text-md); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-xs) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1; color: var(--color-ink); text-decoration: none; letter-spacing: -0.01em; padding-block: var(--space-sm); }
+.top nav { display: flex; gap: var(--space-md); font-size: var(--text-sm); }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-muted); text-decoration: none; }
+.top nav a:hover { color: var(--color-ink); }
+.top nav a[aria-current="page"] { color: var(--color-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.5em; }
+main { padding: var(--space-lg) var(--space-md) var(--space-xl); }
+.meta { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-md); }
+.mono { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+h1 { font-size: 2.125rem; line-height: 1.08; max-width: none; font-variation-settings: "opsz" 96; }
+h2 { font-size: var(--text-2xl); line-height: 1.1; max-width: none; font-variation-settings: "opsz" 96; }
+.sub { color: var(--color-muted); margin-top: var(--space-sm); }
+.label { display: block; font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-2xs); }
+.field { margin-top: var(--space-lg); }
+input[type="text"], input[type="email"], input[type="date"], textarea { width: 100%; min-height: 44px; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule-2); border-radius: var(--radius-card); background: var(--color-paper); color: var(--color-ink); }
+textarea { min-height: 148px; resize: vertical; line-height: 1.5; }
+input:hover, textarea:hover { border-color: var(--color-ink-2); }
+input:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 0; border-color: var(--color-focus); }
+input[aria-invalid="true"] { border-color: var(--color-error); }
+.hint { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-2xs); }
+.error-text { font-size: var(--text-sm); color: var(--color-error); margin-top: var(--space-2xs); }
+.check { display: flex; gap: var(--space-xs); align-items: center; min-height: 44px; font-size: var(--text-sm); }
+.check input { width: 18px; height: 18px; accent-color: var(--color-ink); margin: 0; }
+.check input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.actions { display: flex; flex-direction: column; gap: var(--space-sm); margin-top: var(--space-lg); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-card); font-weight: 500; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn--primary { background: var(--color-ink); color: var(--color-paper); }
+.btn--primary:hover { background: var(--color-ink-2); }
+.btn--secondary { background: transparent; color: var(--color-ink); }
+.btn--secondary:hover { background: var(--color-paper-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+a.link { color: var(--color-ink); text-decoration-color: var(--color-accent); text-underline-offset: 0.18em; }
+a.link:hover { text-decoration-thickness: 2px; }
+.note { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-md); max-width: 46ch; }
+.rule { border: 0; border-top: var(--rule-hair) solid var(--color-rule); margin: var(--space-lg) 0; }
+.well { background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); padding: var(--space-md); }
+.who { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.who--partner { color: var(--color-accent); }
+.answer { font-size: var(--text-lg); line-height: 1.45; margin-top: var(--space-2xs); }
+.amp { font-family: var(--font-display); font-size: 4.5rem; line-height: 0.9; font-variation-settings: "opsz" 96; color: var(--color-ink); margin: var(--space-sm) 0 var(--space-2xs); }
+.week { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: var(--rule-hair) solid var(--color-ink); border-left: var(--rule-hair) solid var(--color-rule); }
+.week li { border-right: var(--rule-hair) solid var(--color-rule); border-bottom: var(--rule-hair) solid var(--color-rule); padding: var(--space-xs) var(--space-2xs); min-height: 64px; display: flex; flex-direction: column; justify-content: space-between; font-size: var(--text-xs); color: var(--color-muted); }
+.week .n { font-family: var(--font-outlier); font-size: var(--text-md); color: var(--color-ink); }
+.week .done { background: var(--color-ink); color: var(--color-paper-3); }
+.week .done .n { color: var(--color-paper); }
+.week .now { box-shadow: inset 0 0 0 2px var(--color-accent); color: var(--color-ink); }
+.states { margin-top: var(--space-xl); border-top: 3px double var(--color-rule-2); padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+.states > h2 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; font-variation-settings: normal; }
+.states > p { font-size: var(--text-sm); color: var(--color-muted); }
+.state { padding-top: var(--space-lg); margin-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.state-name { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); letter-spacing: 0; margin-bottom: var(--space-sm); }
+.state h3.t { font-size: var(--text-xl); margin-bottom: var(--space-xs); font-variation-settings: normal; font-optical-sizing: auto; }
+.small-head { font-variation-settings: normal; font-optical-sizing: auto; }
+.skel { display: block; background: var(--color-paper-3); height: 14px; margin-top: var(--space-xs); }
+.skel--title { height: 28px; width: 85%; }
+.skel--box { height: 120px; }
+.q { font-size: 1.875rem; line-height: 1.12; margin: var(--space-md) 0 var(--space-lg); }
+.counter { display: flex; justify-content: space-between; font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-2xs); }
+.strip-head { display: flex; justify-content: space-between; font-size: var(--text-sm); color: var(--color-muted); margin: var(--space-xl) 0 var(--space-xs); }
+.consent { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-xs); margin-top: var(--space-md); }
+.consent .btn { padding: 0 var(--space-sm); }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="wordmark" href="/hoje">Prometemos</a>
+  <nav aria-label="Principal">
+    <a href="/hoje" aria-current="page">Hoje</a>
+    <a href="/combinados">Combinados</a>
+    <a href="/conta">Conta</a>
+  </nav>
+</header>
+<main>
+  <div class="meta"><span>Semana 1, dinheiro</span><span class="mono">dia 4 de 6</span></div>
+  <h1 class="q">Se um de vocês ganhar R$ 2.000 a mais num mês, para onde vai esse dinheiro?</h1>
+  <form action="/hoje" method="post">
+    <label class="label" for="resposta">Sua resposta</label>
+    <textarea id="resposta" name="resposta" aria-describedby="privado">Metade para a reserva da casa nova e metade cada um decide. Eu usaria a minha parte para adiantar a parcela do buffet, mas não quero que isso vire regra.</textarea>
+    <div class="counter"><span id="privado">O Rafael só vê quando responder também.</span><span class="mono">174/600</span></div>
+    <div class="actions"><button class="btn btn--primary" type="submit">Guardar resposta</button></div>
+  </form>
+  <div class="strip-head"><span>Esta semana</span><span>casamento em <span class="mono">148</span> dias</span></div>
+  <ol class="week" aria-label="Semana 1, dias do programa">
+    <li class="done" aria-label="dia 1, ter 15/12, os dois responderam"><span class="n">1</span><span>ter</span></li>
+    <li class="done" aria-label="dia 2, qua 16/12, os dois responderam"><span class="n">2</span><span>qua</span></li>
+    <li class="done" aria-label="dia 3, qui 17/12, os dois responderam"><span class="n">3</span><span>qui</span></li>
+    <li class="now" aria-label="dia 4, sex 18/12, hoje"><span class="n">4</span><span>sex</span></li>
+    <li class="" aria-label="dia 5, sáb 19/12"><span class="n">5</span><span>sáb</span></li>
+    <li class="" aria-label="dia 6, dom 20/12"><span class="n">6</span><span>dom</span></li>
+    <li class="" aria-label="conversa, seg 21/12"><span class="n">C</span><span>seg</span></li>
+  </ol>
+  <p class="note">Dias em tinta: os dois responderam. A conversa da semana é na segunda, 21/12.</p>
+</main>
+<section class="states" aria-labelledby="estados">
+  <h2 id="estados">Outros estados da tela</h2>
+  <article class="state">
+    <h3 class="state-name">Aguardando o parceiro</h3>
+    <p class="who">Você respondeu às 7h42</p>
+    <p class="answer">Metade para a reserva da casa nova e metade cada um decide.</p>
+    <p class="note">O Rafael ainda não respondeu. Mandamos um e-mail quando ele responder, e as duas respostas aparecem juntas.</p>
+    <div class="actions"><a class="btn btn--secondary" href="/hoje/editar">Editar minha resposta</a></div>
+  </article>
+  <article class="state" aria-busy="true">
+    <h3 class="state-name">Carregando</h3>
+    <span class="skel" style="width: 40%"></span>
+    <span class="skel skel--title"></span>
+    <span class="skel skel--title" style="width: 60%"></span>
+    <span class="skel skel--box"></span>
+  </article>
+  <article class="state">
+    <h3 class="state-name">Erro ao salvar</h3>
+    <p class="error-text" role="alert">Não deu para guardar sua resposta. O texto continua no campo; nada se perdeu.</p>
+    <div class="actions"><button class="btn btn--primary" type="button">Tentar de novo</button></div>
+  </article>
+  <article class="state">
+    <h3 class="state-name">Consentimento da semana 5</h3>
+    <h3 class="t">A semana 5 é sobre intimidade</h3>
+    <p>Ela só abre se os dois aceitarem. Se um preferir pular, a semana é pulada para os dois, e ninguém fica sabendo quem pulou.</p>
+    <div class="consent">
+      <button class="btn btn--primary" type="button">Aceito responder</button>
+      <button class="btn btn--secondary" type="button">Prefiro pular</button>
+    </div>
+    <p class="note">Só vocês dois leem as respostas. Qualquer um apaga tudo em Conta.</p>
+  </article>
+</section>
+</body>
+</html>

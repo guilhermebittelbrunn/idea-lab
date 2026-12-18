@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x1580">
+<meta name="description" content="Combinados · Prometemos: programa de seis semanas para noivos conversarem sobre dinheiro, casa, família e filhos antes do casamento.">
+<title>Combinados · Prometemos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: Specimen (by request)
+ * nav: top bar, wordmark and three destinations · signature: the agreements set as a signed document, under a double rule, dated · states: with agreements, empty, loading
+ * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: E, combinados drawn at 390 only; dark theme and 1440 left to the fork's /test */
+
+body { font-size: var(--text-md); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-xs) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1; color: var(--color-ink); text-decoration: none; letter-spacing: -0.01em; padding-block: var(--space-sm); }
+.top nav { display: flex; gap: var(--space-md); font-size: var(--text-sm); }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-muted); text-decoration: none; }
+.top nav a:hover { color: var(--color-ink); }
+.top nav a[aria-current="page"] { color: var(--color-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.5em; }
+main { padding: var(--space-lg) var(--space-md) var(--space-xl); }
+.meta { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-md); }
+.mono { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+h1 { font-size: 2.125rem; line-height: 1.08; max-width: none; font-variation-settings: "opsz" 96; }
+h2 { font-size: var(--text-2xl); line-height: 1.1; max-width: none; font-variation-settings: "opsz" 96; }
+.sub { color: var(--color-muted); margin-top: var(--space-sm); }
+.label { display: block; font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-2xs); }
+.field { margin-top: var(--space-lg); }
+input[type="text"], input[type="email"], input[type="date"], textarea { width: 100%; min-height: 44px; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule-2); border-radius: var(--radius-card); background: var(--color-paper); color: var(--color-ink); }
+textarea { min-height: 148px; resize: vertical; line-height: 1.5; }
+input:hover, textarea:hover { border-color: var(--color-ink-2); }
+input:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 0; border-color: var(--color-focus); }
+input[aria-invalid="true"] { border-color: var(--color-error); }
+.hint { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-2xs); }
+.error-text { font-size: var(--text-sm); color: var(--color-error); margin-top: var(--space-2xs); }
+.check { display: flex; gap: var(--space-xs); align-items: center; min-height: 44px; font-size: var(--text-sm); }
+.check input { width: 18px; height: 18px; accent-color: var(--color-ink); margin: 0; }
+.check input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.actions { display: flex; flex-direction: column; gap: var(--space-sm); margin-top: var(--space-lg); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-card); font-weight: 500; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn--primary { background: var(--color-ink); color: var(--color-paper); }
+.btn--primary:hover { background: var(--color-ink-2); }
+.btn--secondary { background: transparent; color: var(--color-ink); }
+.btn--secondary:hover { background: var(--color-paper-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+a.link { color: var(--color-ink); text-decoration-color: var(--color-accent); text-underline-offset: 0.18em; }
+a.link:hover { text-decoration-thickness: 2px; }
+.note { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-md); max-width: 46ch; }
+.rule { border: 0; border-top: var(--rule-hair) solid var(--color-rule); margin: var(--space-lg) 0; }
+.well { background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); padding: var(--space-md); }
+.who { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.who--partner { color: var(--color-accent); }
+.answer { font-size: var(--text-lg); line-height: 1.45; margin-top: var(--space-2xs); }
+.amp { font-family: var(--font-display); font-size: 4.5rem; line-height: 0.9; font-variation-settings: "opsz" 96; color: var(--color-ink); margin: var(--space-sm) 0 var(--space-2xs); }
+.week { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: var(--rule-hair) solid var(--color-ink); border-left: var(--rule-hair) solid var(--color-rule); }
+.week li { border-right: var(--rule-hair) solid var(--color-rule); border-bottom: var(--rule-hair) solid var(--color-rule); padding: var(--space-xs) var(--space-2xs); min-height: 64px; display: flex; flex-direction: column; justify-content: space-between; font-size: var(--text-xs); color: var(--color-muted); }
+.week .n { font-family: var(--font-outlier); font-size: var(--text-md); color: var(--color-ink); }
+.week .done { background: var(--color-ink); color: var(--color-paper-3); }
+.week .done .n { color: var(--color-paper); }
+.week .now { box-shadow: inset 0 0 0 2px var(--color-accent); color: var(--color-ink); }
+.states { margin-top: var(--space-xl); border-top: 3px double var(--color-rule-2); padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+.states > h2 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; font-variation-settings: normal; }
+.states > p { font-size: var(--text-sm); color: var(--color-muted); }
+.state { padding-top: var(--space-lg); margin-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.state-name { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); letter-spacing: 0; margin-bottom: var(--space-sm); }
+.state h3.t { font-size: var(--text-xl); margin-bottom: var(--space-xs); font-variation-settings: normal; font-optical-sizing: auto; }
+.small-head { font-variation-settings: normal; font-optical-sizing: auto; }
+.skel { display: block; background: var(--color-paper-3); height: 14px; margin-top: var(--space-xs); }
+.skel--title { height: 28px; width: 85%; }
+.skel--box { height: 120px; }
+.doc-head { border-bottom: 3px double var(--color-rule-2); padding-bottom: var(--space-md); }
+.doc-head .names { font-family: var(--font-display); font-size: 2.5rem; line-height: 1.02; font-variation-settings: "opsz" 96; }
+.wk { padding: var(--space-lg) 0 var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.wk h2 { font-size: var(--text-xl); font-variation-settings: normal; font-optical-sizing: auto; }
+.wk .mono { font-size: var(--text-sm); color: var(--color-muted); }
+.wk ol { margin: var(--space-sm) 0 0; padding-left: 1.25rem; }
+.wk li { padding: var(--space-xs) 0; }
+.wk li::marker { font-family: var(--font-outlier); color: var(--color-muted); font-size: var(--text-sm); }
+.wk .st { font-size: var(--text-sm); color: var(--color-muted); }
+.wk--later h2 { color: var(--color-muted); }
+.sign { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-md); margin-top: var(--space-xl); }
+.sign p { border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-2xs); font-size: var(--text-sm); color: var(--color-muted); }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="wordmark" href="/hoje">Prometemos</a>
+  <nav aria-label="Principal">
+    <a href="/hoje">Hoje</a>
+    <a href="/combinados" aria-current="page">Combinados</a>
+    <a href="/conta">Conta</a>
+  </nav>
+</header>
+<main>
+  <div class="doc-head">
+    <p class="meta"><span>Combinados de</span><span class="mono">atualizado em 04/01/2027</span></p>
+    <h1 class="names">Marina &amp; Rafael</h1>
+    <p class="sub">Casamento em 15 de maio de 2027. Só vocês dois leem esta página.</p>
+  </div>
+  <section class="wk">
+    <h2>Semana 1: dinheiro</h2>
+    <ol>
+      <li>Cada um gasta até R$ 400 sem avisar. Acima disso, conversamos antes.</li>
+      <li>Conta junta só para aluguel, mercado e contas. Cada um deposita metade no dia 5.</li>
+      <li>A dívida do cartão do Rafael fica com ele até março; depois, a gente revê.</li>
+    </ol>
+    <p class="st">Confirmados pelos dois em 21/12/2026. Rever em 15/06/2027.</p>
+  </section>
+  <section class="wk">
+    <h2>Semana 2: divisão da casa</h2>
+    <ol>
+      <li>Quem cozinha não lava a louça.</li>
+      <li>Faxina pesada a cada 15 dias, no sábado de manhã, os dois juntos.</li>
+    </ol>
+    <p class="st">Confirmados pelos dois em 03/01/2027.</p>
+  </section>
+  <section class="wk wk--later">
+    <h2>Semanas 3 a 6: família, filhos, intimidade e conflitos</h2>
+    <p class="st">Aparecem aqui depois de cada conversa da semana.</p>
+  </section>
+  <div class="sign" aria-hidden="true"><p>Marina</p><p>Rafael</p></div>
+</main>
+<section class="states" aria-labelledby="estados">
+  <h2 id="estados">Outros estados da tela</h2>
+  <article class="state">
+    <h3 class="state-name">Vazio</h3>
+    <h3 class="t">Nada combinado ainda</h3>
+    <p>Os combinados entram aqui depois da conversa da semana. A primeira é na segunda, 21/12.</p>
+    <div class="actions"><a class="btn btn--secondary" href="/hoje">Responder a pergunta de hoje</a></div>
+  </article>
+  <article class="state" aria-busy="true">
+    <h3 class="state-name">Carregando</h3>
+    <span class="skel skel--title" style="width: 70%"></span>
+    <span class="skel" style="width: 25%; margin-top: var(--space-lg)"></span>
+    <span class="skel"></span><span class="skel" style="width: 80%"></span><span class="skel" style="width: 60%"></span>
+  </article>
+</section>
+</body>
+</html>
