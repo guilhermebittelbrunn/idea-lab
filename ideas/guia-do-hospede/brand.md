@@ -2,19 +2,19 @@
 etapa: brand
 veredito: continue
 data: 2026-12-18
-nome: pendente
-resumo: "Nome em aberto: três nomes passaram na checagem, e o recomendado é Entralista, que se lê igual em português e espanhol e tem .com, .com.br e .pt livres. Voz, cores (tema Furrow da hallmark), fonte e raio já estão definidos."
+nome: Anfilista
+resumo: "Aprovada: o produto se chama Anfilista, escolhido no card entre três nomes que passaram na checagem, com .com, .com.br e .pt livres e nada no USPTO. Voz, cores (tema Furrow da hallmark), fonte e raio estão definidos."
 ---
 
-# Marca: nome em escolha (recomendado: Entralista)
+# Marca: Anfilista
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-18
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-18
 >
-> Nome em aberto: três nomes passaram na checagem, e o recomendado é Entralista, que se lê igual em português e
-> espanhol e tem .com, .com.br e .pt livres. Voz, cores (tema Furrow da hallmark), fonte e raio já estão definidos.
+> Aprovada: o produto se chama Anfilista, escolhido no card entre três nomes que passaram na checagem, com .com,
+> .com.br e .pt livres e nada no USPTO. Voz, cores (tema Furrow da hallmark), fonte e raio estão definidos.
 >
-> **Próximo passo:** a pessoa escolhe o nome no card. Com a resposta, a Marca grava o nome no `kickoff.json` e as
-> Telas desenham com ele.
+> **Próximo passo:** as Telas desenham o MVP com o nome Anfilista e o tema Furrow. Antes de registrar a marca, falta
+> consultar o INPI, o EUIPO e o .es.
 
 "Guia do Hóspede" sai porque a Smoobu usa o mesmo nome no módulo de guia dela em português
 ([Smoobu](https://www.smoobu.com/pt/guia-hospede)). Idiomas que o nome precisa atender, pelo `market.md`: português
@@ -39,33 +39,39 @@ Checagem de 2026-12-18. Como consultei cada coluna:
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Entralista** | "entra" + "lista": a lista que faz o hóspede entrar | se pronuncia como se escreve, sem sentido próprio | "entra" + "lista", com o duplo sentido de "lista" (pronta) | USPTO e web limpos | .com, .com.br e .pt livres | LinkedIn e X livres; Instagram não conferido | EntraHOME e ENTER App são apps de acesso a condomínio fora do Brasil, com nome diferente | **Passou (recomendado)** |
-| **Anfilista** | "anfitrião" + "lista" | opaco, lembra "amphi-" | "anfitrión" + "lista" | USPTO e web limpos | .com, .com.br e .pt livres | LinkedIn e X livres; Instagram não conferido | nenhuma | Passou |
-| **Listaporta** | "lista" + "porta", direto | opaco | "lista" se entende; "porta" é português (em espanhol é "puerta") | USPTO e web limpos | .com, .com.br e .pt livres | LinkedIn e X livres; Instagram não conferido | nenhuma | Passou, mais fraco em espanhol |
+| Entralista | "entra" + "lista": a lista que faz o hóspede entrar | se pronuncia como se escreve, sem sentido próprio | "entra" + "lista", com o duplo sentido de "lista" (pronta) | USPTO e web limpos | .com, .com.br e .pt livres | LinkedIn e X livres; Instagram não conferido | EntraHOME e ENTER App são apps de acesso a condomínio fora do Brasil, com nome diferente | Passou (era o recomendado) |
+| **Anfilista** | "anfitrião" + "lista" | opaco, lembra "amphi-" | "anfitrión" + "lista" | USPTO e web limpos | .com, .com.br e .pt livres | LinkedIn e X livres; Instagram não conferido | nenhuma | **Passou (escolhido)** |
+| Listaporta | "lista" + "porta", direto | opaco | "lista" se entende; "porta" é português (em espanhol é "puerta") | USPTO e web limpos | .com, .com.br e .pt livres | LinkedIn e X livres; Instagram não conferido | nenhuma | Passou, mais fraco em espanhol |
 | Portalista | "porta" + "lista" | opaco | "portal" é a entrada do prédio na Espanha | USPTO limpo | .com ocupado; .com.br e .pt livres | não conferido | portalista.com é um produto de Wi-Fi para hotelaria | Reprovado (confusão) |
 | Casalista | "casa" + "lista" | opaco | "casa lista" = casa pronta | não conferido | .com e .com.br ocupados | não conferido | não conferido | Reprovado (domínio) |
 | Chegalista | "chega" + "lista" | opaco | "chega" não é espanhol | USPTO limpo | .com, .com.br e .pt livres | não conferido | nenhuma | Reprovado (só português) |
 | Liberado, Nalista, Listapronta, Pórtico | palavras comuns | | | | .com e .com.br ocupados | | | Reprovados (domínio) |
 | Hospelist | | | | | livres | | perto de Hospeda e Hospedei | Reprovado (confusão) |
 
-**Recomendado: Entralista.** Diz o que o produto entrega, a entrada do hóspede pela lista, nas duas línguas de
+**Escolhido: Anfilista** (resposta no card em 2026-12-18; a recomendação era Entralista). Junta "anfitrião" e
+"lista" em português e "anfitrión" e "lista" em espanhol, então fala com quem paga, o anfitrião, nas duas línguas de
+mercado sem trocar uma letra. Não tem nenhum nome parecido entre os concorrentes, enquanto Entralista fica perto de
+EntraHOME e ENTER App. Em inglês é opaco e lembra "amphi-", mas o inglês só aparece nos rótulos do link do
+hóspede, e lá o nome fica no rodapé.
+
+A recomendação original, para registro: Entralista. Diz o que o produto entrega, a entrada do hóspede pela lista, nas duas línguas de
 mercado sem trocar uma letra. Em espanhol ganha um segundo sentido, porque "lista" também é "pronta". Pronuncia-se do
 mesmo jeito no Brasil, em Portugal e na Espanha, e o hóspede estrangeiro que lê o rodapé consegue repetir o nome. Tem
 os três domínios que importam livres. O risco é ser lido como "entra a lista" (a lista entra), o que não atrapalha.
 
-Anfilista fala com o anfitrião em vez do hóspede e funciona nos dois idiomas, mas o começo "anfi" soa técnico.
-Listaporta é o mais claro em português e o mais fraco em espanhol.
+Anfilista fala com o anfitrião em vez do hóspede e funciona nos dois idiomas; o risco é o começo "anfi" soar técnico,
+o que a tagline compensa ao dizer o que o produto faz. Listaporta é o mais claro em português e o mais fraco em espanhol.
 
 ## Por idioma
 
-Com Entralista, o nome é global e o descritor muda por idioma.
+Com Anfilista, o nome é global e o descritor muda por idioma.
 
 | Idioma | Como se diz | Tagline | Descritor |
 | --- | --- | --- | --- |
-| pt-br | en-tra-LIS-ta | A lista da portaria pronta antes do hóspede chegar. | lista da portaria e guia da casa |
-| pt-pt | en-tra-LIS-ta | A lista de hóspedes pronta antes de chegarem. | registo de hóspedes e guia da casa |
-| es | en-tra-LIS-ta | La lista para la portería, lista antes de que lleguen. | lista de huéspedes y guía de la casa |
-| en | en-truh-LIS-tuh | The front-desk guest list, ready before they arrive. | guest list and house guide |
+| pt-br | an-fi-LIS-ta | A lista da portaria pronta antes do hóspede chegar. | lista da portaria e guia da casa |
+| pt-pt | an-fi-LIS-ta | A lista de hóspedes pronta antes de chegarem. | registo de hóspedes e guia da casa |
+| es | an-fi-LIS-ta | La lista para la portería, lista antes de que lleguen. | lista de huéspedes y guía de la casa |
+| en | an-fih-LIS-tuh | The front-desk guest list, ready before they arrive. | guest list and house guide |
 
 ## Voz
 
@@ -126,11 +132,10 @@ cadastrado).
   satélite, mapa de ruas ou ícone de alfinete; textura de papel só na planta.
 - **Referências:** o livro de visitantes de portaria de prédio, a ficha de hóspede em papel, a etiqueta de crachá de
   visitante.
-- **Logo (briefing):** a palavra Entralista em Red Hat Display 600, com o pingo do "i" num quadrado tangerina, como um
+- **Logo (briefing):** a palavra Anfilista em Red Hat Display 600, com o pingo do "i" num quadrado tangerina, como um
   crachá. Precisa funcionar em 32px no ícone do app e no rodapé do guia; nada de casa, chave ou porta desenhada, que
   todo concorrente usa.
 
 ## Perguntas em aberto
 
-- **Nome:** Entralista (recomendado), Anfilista ou Listaporta. Perguntado no card.
 - Antes de registrar: consultar o INPI (classes 9 e 42), o EUIPO e o .es, que não deu para conferir daqui.

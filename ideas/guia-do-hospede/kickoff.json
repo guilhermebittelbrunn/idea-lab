@@ -1,7 +1,7 @@
 {
   "version": 1,
   "product": {
-    "name": "",
+    "name": "Anfilista",
     "tagline": "A lista da portaria pronta antes do hóspede chegar.",
     "problem": "O anfitrião de temporada em prédio com portaria repete a cada reserva o Wi-Fi, o código da porta e as regras, e monta à mão a lista de nomes, documentos e placa que o porteiro exige; um nome errado barra o hóspede na entrada.",
     "audience": "Nicho: anfitrião de 2 a 20 imóveis de temporada em apartamento com portaria, no Airbnb ou no Booking, sem PMS. Persona: dono de 2 ou 3 apartamentos em capital ou cidade de praia, que já foi chamado pela portaria por nome faltando na lista; ele paga e decide sozinho, e o porteiro ou o síndico aprova o formato da lista.",
