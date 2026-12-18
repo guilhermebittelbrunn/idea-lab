@@ -1,0 +1,59 @@
+{
+  "business": "Programa do Casal (versão para noivos), Portugal, compra única por casal a € 39 (€ 1 = R$ 6,15 e US$ 1 = R$ 5,77 em 2026-12-16); custo fixo já contado no Brasil",
+  "unit": "casal",
+  "price": 41.57,
+  "variable": [
+    {
+      "label": "Stripe Brasil, cartão internacional: 3,99% + 2% + R$ 0,39",
+      "cost": 2.56
+    },
+    {
+      "label": "Conversão de euro para real na Stripe (estimativa de 2%)",
+      "cost": 0.83
+    },
+    {
+      "label": "Simples Nacional, faixa inicial (estimativa de 6% da receita)",
+      "cost": 2.49
+    },
+    {
+      "label": "E-mails do programa: cerca de 170 por casal no Resend Pro",
+      "cost": 0.07
+    },
+    {
+      "label": "Firebase Blaze por casal (estimativa)",
+      "cost": 0.02
+    },
+    {
+      "label": "Reembolso pelo direito de livre resolução de 14 dias (estimativa: 5% das vendas)",
+      "cost": 2.08
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Infra já paga pelo Brasil",
+      "cost": 0
+    }
+  ],
+  "startup": [
+    {
+      "label": "Adaptar o texto para o português de Portugal (estimativa, revisão própria)",
+      "cost": 0
+    }
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 0.2,
+  "ramp_per_day": [
+    0.02,
+    0.03,
+    0.05,
+    0.06,
+    0.08,
+    0.1,
+    0.12,
+    0.14,
+    0.16,
+    0.18,
+    0.2,
+    0.2
+  ]
+}

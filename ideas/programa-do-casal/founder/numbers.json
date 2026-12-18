@@ -1,0 +1,67 @@
+{
+  "business": "Programa do Casal (versão para noivos), Brasil, compra única por casal a R$ 199 (US$ 1 = R$ 5,77 em 2026-12-16)",
+  "unit": "casal",
+  "price": 34.49,
+  "variable": [
+    {
+      "label": "Stripe, cartão nacional: 3,99% + R$ 0,39 (R$ 8,33)",
+      "cost": 1.44
+    },
+    {
+      "label": "Simples Nacional, faixa inicial (estimativa de 6% da receita)",
+      "cost": 2.07
+    },
+    {
+      "label": "E-mails do programa: cerca de 170 por casal no Resend Pro (US$ 20 por 50 mil)",
+      "cost": 0.07
+    },
+    {
+      "label": "Firebase Blaze: leituras, gravações e funções agendadas de um casal (estimativa)",
+      "cost": 0.02
+    },
+    {
+      "label": "Reembolso pelo direito de arrependimento de 7 dias (CDC, art. 49; estimativa: 5% das vendas)",
+      "cost": 1.72
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Vercel Pro (uso comercial)",
+      "cost": 20
+    },
+    {
+      "label": "Resend Pro (o grátis para em 100 e-mails por dia, cerca de 25 casais ativos)",
+      "cost": 20
+    },
+    {
+      "label": "Domínio .com (cerca de US$ 15 por ano, estimativa)",
+      "cost": 1.25
+    }
+  ],
+  "startup": [
+    {
+      "label": "Revisão dos 42 exercícios e 6 roteiros por terapeuta de casal (estimativa, R$ 1.500)",
+      "cost": 260
+    },
+    {
+      "label": "Domínio, primeiro ano (estimativa)",
+      "cost": 15
+    }
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 1.0,
+  "ramp_per_day": [
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.0
+  ]
+}

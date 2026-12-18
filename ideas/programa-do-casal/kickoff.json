@@ -7,7 +7,7 @@
     "audience": "Nicho: a pessoa que puxa os assuntos num casal noivo, com casamento marcado nos próximos 2 a 12 meses, de 25 a 40 anos, no Brasil e em Portugal. Persona: noiva de 31 anos que organiza a festa, quer conversar sobre dinheiro e casa antes do casamento, tem o parceiro focado em fornecedores e decide a compra sozinha, com o parceiro entrando pelo convite.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "",
+    "pricing": "Brasil: Programa dos Noivos, compra única de R$ 199 por casal (cartão pela Stripe; Pix se a conta for liberada), depois de uma semana de teste grátis feita pelos dois. Portugal: € 39 por casal, cartão pela Stripe. O parceiro entra pelo convite sem pagar. Presente por link fica fora do MVP.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "Cursos de noivos da Igreja e da Hotmart (Casais Restaurados, Casamento: Aí vou eu!, Estamos Noivos, e Agora?)\nCoupleZing, Namoridos, Nurtr e Paired (apps de casal)\nListas de perguntas grátis e ChatGPT\nMrs & Mrs, Prepare/Enrich e Ascension Press (inglês)",
@@ -15,7 +15,7 @@
   },
   "features": {
     "onboarding": true,
-    "payments": false,
+    "payments": true,
     "organizations": false,
     "notifications": true,
     "uploads": false,
