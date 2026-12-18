@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya probé una app gratis y el Google Calendar compartido, y mi ex casi nunca responde. Pagar 65 dólares por algo que solo sirve si él lo acepta no me convence.",
+  "objection": "El otro padre no va a aceptar la invitación, y entonces pagué por una app que uso sola. Además no garantiza que el juez acepte el informe.",
+  "would_change_my_mind": "Una versión gratis para probar con el otro padre, y pagar solo si los dos la usan.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 75
+}

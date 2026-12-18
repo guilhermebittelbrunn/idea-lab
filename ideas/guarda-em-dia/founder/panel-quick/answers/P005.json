@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Estoy en un proceso de mediación y no le voy a dar datos de mis hijos, fotos de recibos y mis mensajes a una marca nueva que no conozco. Además, 65 dólares al año es mucho para algo que no sé si el juez o el mediador van a tomar en cuenta.",
+  "objection": "No confío en dar datos de mis hijos a una marca nueva, y no hay garantía de que el informe sirva ante el juez.",
+  "would_change_my_mind": "Que mi abogado o el mediador me lo recomiende, y que la política de privacidad diga claro dónde se guardan los datos, que no se venden y que puedo borrarlos.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 85
+}

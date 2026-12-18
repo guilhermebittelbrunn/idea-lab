@@ -1,0 +1,34 @@
+{
+  "business": "Guarda em Dia (nome de trabalho): app de coparentalidade com calendário, despesas e recados que ninguém apaga",
+  "target": "Pai ou mãe separado com guarda compartilhada e filhos menores, que discute dinheiro e troca de dias com o outro pai ou mãe, em Espanha, México, Colômbia, Argentina ou Chile",
+  "where": "Países de língua espanhola, pelo celular",
+  "age": [28, 50],
+  "segments": [
+    {"name": "Renda apertada, conflito por dinheiro", "share": 0.40, "income": [9000, 22000]},
+    {"name": "Renda média, processo ou mediação em andamento", "share": 0.40, "income": [22000, 45000]},
+    {"name": "Renda alta, advogado já contratado", "share": 0.20, "income": [45000, 90000]}
+  ],
+  "behaviours": [
+    {"name": "Resolve tudo por WhatsApp", "share": 0.25, "how": "Combina trocas e gastos por mensagem e guarda prints quando precisa."},
+    {"name": "Documenta tudo", "share": 0.15, "how": "Guarda recibos e prints numa pasta por medo de uma audiência."},
+    {"name": "Usa app grátis", "share": 0.15, "how": "Já testou um app grátis ou o Google Agenda compartilhado."},
+    {"name": "Indicado pelo advogado", "share": 0.15, "how": "Faz o que o advogado ou o mediador recomenda."},
+    {"name": "Evita conflito", "share": 0.10, "how": "Prefere não registrar nada para não piorar a relação."},
+    {"name": "Desconfia de apps com dados dos filhos", "share": 0.10, "how": "Lê a política de privacidade antes de cadastrar os filhos."},
+    {"name": "Contra o app, o outro pai recusa", "share": 0.10, "how": "O ex-parceiro costuma recusar tudo o que ele propõe."}
+  ],
+  "objections": [
+    "O outro pai ou mãe não vai aceitar o convite",
+    "Já uso WhatsApp e Google Agenda, que são grátis",
+    "Existe app grátis da associação das famílias ou gratuito nas lojas",
+    "Pago uma assinatura e ainda preciso que o outro pague a dele",
+    "Não confio em dar dados dos meus filhos a uma marca nova",
+    "Não sei se o juiz aceita esse relatório"
+  ],
+  "habits": [
+    "você combina a troca do fim de semana por WhatsApp",
+    "você adianta a mensalidade da escola e depois cobra a metade",
+    "você guarda fotos de recibos no celular e já perdeu algumas",
+    "você já viu um colega usar um app de coparentalidade"
+  ]
+}
