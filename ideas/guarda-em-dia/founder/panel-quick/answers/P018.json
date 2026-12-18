@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Gano unos 20 mil al año y ya discuto por dinero con mi ex; pagar 65 dólares al año por algo que no sé si el juez acepta no me cuadra. Con Google Calendar compartido o una app gratis me arreglo.",
+  "objection": "No sé si el juez acepta ese informe, y 65 dólares es mucho para mi bolsillo cuando hay opciones gratis.",
+  "would_change_my_mind": "Que un abogado o mediador de mi país me confirme que el informe sirve de verdad ante el juez, y un plan gratis o muy barato.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

@@ -1,0 +1,154 @@
+{
+ "business": "Guarda em Dia (nome de trabalho): app de coparentalidade com calendário, despesas e recados que ninguém apaga",
+ "seed": 811820,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Renda média, processo ou mediação em andamento",
+   8,
+   0.0
+  ],
+  [
+   "Renda alta, advogado já contratado",
+   4,
+   0.0
+  ],
+  [
+   "Renda apertada, conflito por dinheiro",
+   8,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Usa app grátis",
+   3,
+   0.0
+  ],
+  [
+   "Evita conflito",
+   2,
+   0.0
+  ],
+  [
+   "Indicado pelo advogado",
+   3,
+   0.0
+  ],
+  [
+   "Desconfia de apps com dados dos filhos",
+   2,
+   0.0
+  ],
+  [
+   "Contra o app, o outro pai recusa",
+   2,
+   0.0
+  ],
+  [
+   "Resolve tudo por WhatsApp",
+   5,
+   0.0
+  ],
+  [
+   "Documenta tudo",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$21,000 to $39,000",
+   7,
+   0.0
+  ],
+  [
+   "$39,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "under $21,000",
+   6,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   11,
+   [
+    "Ya probé una app gratis y el Google Calendar compartido, y mi ex casi nunca responde. Pagar 65 dólares por algo que solo sirve si él lo acepta no me convence.",
+    "Ya tengo abogado y prefiero no dejar todo registrado, eso solo empeora la relación con mi ex. Y si no sé si el juez acepta el informe, pago 65 dólares por algo que quizá no sirva."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "habit",
+   4,
+   [
+    "Ya guardo todo en una carpeta con recibos y capturas de WhatsApp, y mi abogado ya está contratado. Pagar 65 dólares al año por algo que no sé si un juez aceptará no me convence.",
+    "Ya combino todo por WhatsApp y uso Google Agenda, que son gratis. Con mi sueldo, 65 dólares al año solo por orden no lo justifico si nadie me lo pide."
+   ],
+   [
+    "P008",
+    "P010"
+   ]
+  ],
+  [
+   "price",
+   4,
+   [
+    "Con lo que gano, 65 dólares al año es plata que no sobra, y mi ex y yo ya nos arreglamos por WhatsApp con capturas. Seguro hay algo gratis de alguna asociación de familias o en las tiendas de apps.",
+    "Con 12.000 al año, 65 dólares es mucho para algo que depende de que mi ex también lo use, y él rechaza todo lo que propongo. Pago yo y el otro ni lo abre."
+   ],
+   [
+    "P014",
+    "P015"
+   ]
+  ],
+  [
+   "values",
+   1,
+   [
+    "No quiero dejar todo registrado, siento que eso empeora la relación con el otro padre. Y si hay algo gratis, prefiero eso antes de pagar una suscripción."
+   ],
+   [
+    "P004"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Una versión gratis para probar con el otro padre, y pagar solo si los dos la usan.",
+  "Que mi abogado me dijera que lo usa y que un juez de mi país ya aceptó informes así.",
+  "Que mi abogado o el mediador me lo recomiende y diga que el informe sirve en mi proceso, o una prueba gratis que el otro padre pueda usar sin pagar.",
+  "Que mi mediador o abogado me lo pidiera y que el otro padre aceptara usarlo sin pelea, con una versión gratuita para probar.",
+  "Que mi abogado o el mediador me lo recomiende, y que la política de privacidad diga claro dónde se guardan los datos, que no se venden y que puedo borrarlos.",
+  "Que mi abogado o mediador me lo pida o me lo recomiende, y que haya una versión gratis para guardar mis propios recibos sin que el otro tenga que aceptar.",
+  "Que mi abogado o mediador me dijera que sí lo aceptan en mi país, y que el otro padre pudiera usarlo gratis.",
+  "Que mi abogado me dijera que ya lo ha visto aceptado en juzgados de mi país y que el otro padre se registre sin costo.",
+  "Que mi abogado me dijera que un informe así le sirve en mi país, y una política de privacidad clara y corta, con los datos de los niños protegidos. Con una versión gratis para probar.",
+  "Que mi abogado o el mediador me lo recomiende y diga que sí lo usan en el proceso, o que haya una versión gratis o muy barata.",
+  "Una prueba gratis de unos meses y que mi ex lo use también sin pagar, además de saber claramente quién guarda los datos y que los puedo borrar.",
+  "Que mi abogado o mediador me lo recomiende por nombre, y una política clara de dónde se guardan los datos y quién los puede ver.",
+  "Que bastara con que pagara solo yo y el otro pudiera usarlo gratis, o que mi abogado o mediador me lo recomendara y lo aceptara.",
+  "Que fuera gratis o muy barato para mí y que mi ex no tuviera que pagar nada para usarlo.",
+  "Que yo pudiera usarlo solo, con mis propios registros y recibos, sin que el otro tenga que aceptar nada, y a un precio de unos 20 dólares al año.",
+  "Que mi abogado o el mediador me lo recomendara y me dijera que lo aceptan en mi juzgado, o que hubiera una versión gratis para empezar.",
+  "Que mi abogado me dijera que ese tipo de informe con fecha y hora se acepta en mi juzgado, o una prueba gratis de un mes con el otro padre ya dentro.",
+  "Que un abogado o mediador de mi país me confirme que el informe sirve de verdad ante el juez, y un plan gratis o muy barato.",
+  "Que el otro padre no tenga que pagar nada para usarla y que costara bastante menos, o que un abogado o mediador me dijera que sí sirve de verdad.",
+  "Que fuera gratis para probar varios meses, que el otro padre ya la usara, y que mi abogado me dijera que sirve de verdad."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

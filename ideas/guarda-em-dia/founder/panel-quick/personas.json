@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Emma",
+  "age": 37,
+  "segment": "Renda média, processo ou mediação em andamento",
+  "income": 30000,
+  "behaviour": "Usa app grátis",
+  "behaviour_how": "Já testou um app grátis ou o Google Agenda compartilhado.",
+  "objection": "O outro pai ou mãe não vai aceitar o convite",
+  "habit": "você guarda fotos de recibos no celular e já perdeu algumas"
+ },
+ {
+  "id": "P002",
+  "name": "Cole",
+  "age": 35,
+  "segment": "Renda alta, advogado já contratado",
+  "income": 81000,
+  "behaviour": "Evita conflito",
+  "behaviour_how": "Prefere não registrar nada para não piorar a relação.",
+  "objection": "Não sei se o juiz aceita esse relatório",
+  "habit": "você já viu um colega usar um app de coparentalidade"
+ },
+ {
+  "id": "P003",
+  "name": "Amara",
+  "age": 44,
+  "segment": "Renda média, processo ou mediação em andamento",
+  "income": 39000,
+  "behaviour": "Indicado pelo advogado",
+  "behaviour_how": "Faz o que o advogado ou o mediador recomenda.",
+  "objection": "O outro pai ou mãe não vai aceitar o convite",
+  "habit": "você combina a troca do fim de semana por WhatsApp"
+ },
+ {
+  "id": "P004",
+  "name": "Yara",
+  "age": 40,
+  "segment": "Renda média, processo ou mediação em andamento",
+  "income": 38000,
+  "behaviour": "Evita conflito",
+  "behaviour_how": "Prefere não registrar nada para não piorar a relação.",
+  "objection": "Existe app grátis da associação das famílias ou gratuito nas lojas",
+  "habit": "você guarda fotos de recibos no celular e já perdeu algumas"
+ },
+ {
+  "id": "P005",
+  "name": "Oscar",
+  "age": 49,
+  "segment": "Renda média, processo ou mediação em andamento",
+  "income": 33000,
+  "behaviour": "Desconfia de apps com dados dos filhos",
+  "behaviour_how": "Lê a política de privacidade antes de cadastrar os filhos.",
+  "objection": "Não confio em dar dados dos meus filhos a uma marca nova",
+  "habit": "você já viu um colega usar um app de coparentalidade"
+ },
+ {
+  "id": "P006",
+  "name": "Alma",
+  "age": 46,
+  "segment": "Renda média, processo ou mediação em andamento",
+  "income": 33000,
+  "behaviour": "Contra o app, o outro pai recusa",
+  "behaviour_how": "O ex-parceiro costuma recusar tudo o que ele propõe.",
+  "objection": "Não confio em dar dados dos meus filhos a uma marca nova",
+  "habit": "você guarda fotos de recibos no celular e já perdeu algumas"
+ },
+ {
+  "id": "P007",
+  "name": "Dana",
+  "age": 39,
+  "segment": "Renda média, processo ou mediação em andamento",
+  "income": 34000,
+  "behaviour": "Resolve tudo por WhatsApp",
+  "behaviour_how": "Combina trocas e gastos por mensagem e guarda prints quando precisa.",
+  "objection": "Não sei se o juiz aceita esse relatório",
+  "habit": "você combina a troca do fim de semana por WhatsApp"
+ },
+ {
+  "id": "P008",
+  "name": "Sana",
+  "age": 44,
+  "segment": "Renda alta, advogado já contratado",
+  "income": 46000,
+  "behaviour": "Documenta tudo",
+  "behaviour_how": "Guarda recibos e prints numa pasta por medo de uma audiência.",
+  "objection": "Já uso WhatsApp e Google Agenda, que são grátis",
+  "habit": "você adianta a mensalidade da escola e depois cobra a metade"
+ },
+ {
+  "id": "P009",
+  "name": "Rhys",
+  "age": 33,
+  "segment": "Renda apertada, conflito por dinheiro",
+  "income": 21000,
+  "behaviour": "Desconfia de apps com dados dos filhos",
+  "behaviour_how": "Lê a política de privacidade antes de cadastrar os filhos.",
+  "objection": "Não sei se o juiz aceita esse relatório",
+  "habit": "você combina a troca do fim de semana por WhatsApp"
+ },
+ {
+  "id": "P010",
+  "name": "Ava",
+  "age": 45,
+  "segment": "Renda apertada, conflito por dinheiro",
+  "income": 20000,
+  "behaviour": "Indicado pelo advogado",
+  "behaviour_how": "Faz o que o advogado ou o mediador recomenda.",
+  "objection": "Já uso WhatsApp e Google Agenda, que são grátis",
+  "habit": "você combina a troca do fim de semana por WhatsApp"
+ },
+ {
+  "id": "P011",
+  "name": "Kenji",
+  "age": 45,
+  "segment": "Renda apertada, conflito por dinheiro",
+  "income": 19000,
+  "behaviour": "Resolve tudo por WhatsApp",
+  "behaviour_how": "Combina trocas e gastos por mensagem e guarda prints quando precisa.",
+  "objection": "Não confio em dar dados dos meus filhos a uma marca nova",
+  "habit": "você já viu um colega usar um app de coparentalidade"
+ },
+ {
+  "id": "P012",
+  "name": "Mason",
+  "age": 34,
+  "segment": "Renda alta, advogado já contratado",
+  "income": 53000,
+  "behaviour": "Documenta tudo",
+  "behaviour_how": "Guarda recibos e prints numa pasta por medo de uma audiência.",
+  "objection": "Não confio em dar dados dos meus filhos a uma marca nova",
+  "habit": "você já viu um colega usar um app de coparentalidade"
+ },
+ {
+  "id": "P013",
+  "name": "Nico",
+  "age": 29,
+  "segment": "Renda média, processo ou mediação em andamento",
+  "income": 43000,
+  "behaviour": "Resolve tudo por WhatsApp",
+  "behaviour_how": "Combina trocas e gastos por mensagem e guarda prints quando precisa.",
+  "objection": "Pago uma assinatura e ainda preciso que o outro pague a dele",
+  "habit": "você já viu um colega usar um app de coparentalidade"
+ },
+ {
+  "id": "P014",
+  "name": "Rohan",
+  "age": 47,
+  "segment": "Renda apertada, conflito por dinheiro",
+  "income": 14000,
+  "behaviour": "Resolve tudo por WhatsApp",
+  "behaviour_how": "Combina trocas e gastos por mensagem e guarda prints quando precisa.",
+  "objection": "Existe app grátis da associação das famílias ou gratuito nas lojas",
+  "habit": "você combina a troca do fim de semana por WhatsApp"
+ },
+ {
+  "id": "P015",
+  "name": "Felix",
+  "age": 49,
+  "segment": "Renda apertada, conflito por dinheiro",
+  "income": 12000,
+  "behaviour": "Contra o app, o outro pai recusa",
+  "behaviour_how": "O ex-parceiro costuma recusar tudo o que ele propõe.",
+  "objection": "Pago uma assinatura e ainda preciso que o outro pague a dele",
+  "habit": "você adianta a mensalidade da escola e depois cobra a metade"
+ },
+ {
+  "id": "P016",
+  "name": "June",
+  "age": 37,
+  "segment": "Renda apertada, conflito por dinheiro",
+  "income": 11000,
+  "behaviour": "Indicado pelo advogado",
+  "behaviour_how": "Faz o que o advogado ou o mediador recomenda.",
+  "objection": "Já uso WhatsApp e Google Agenda, que são grátis",
+  "habit": "você combina a troca do fim de semana por WhatsApp"
+ },
+ {
+  "id": "P017",
+  "name": "Ruby",
+  "age": 38,
+  "segment": "Renda alta, advogado já contratado",
+  "income": 65000,
+  "behaviour": "Documenta tudo",
+  "behaviour_how": "Guarda recibos e prints numa pasta por medo de uma audiência.",
+  "objection": "Existe app grátis da associação das famílias ou gratuito nas lojas",
+  "habit": "você guarda fotos de recibos no celular e já perdeu algumas"
+ },
+ {
+  "id": "P018",
+  "name": "Omar",
+  "age": 45,
+  "segment": "Renda apertada, conflito por dinheiro",
+  "income": 20000,
+  "behaviour": "Usa app grátis",
+  "behaviour_how": "Já testou um app grátis ou o Google Agenda compartilhado.",
+  "objection": "Não sei se o juiz aceita esse relatório",
+  "habit": "você já viu um colega usar um app de coparentalidade"
+ },
+ {
+  "id": "P019",
+  "name": "Tomas",
+  "age": 43,
+  "segment": "Renda apertada, conflito por dinheiro",
+  "income": 21000,
+  "behaviour": "Resolve tudo por WhatsApp",
+  "behaviour_how": "Combina trocas e gastos por mensagem e guarda prints quando precisa.",
+  "objection": "Pago uma assinatura e ainda preciso que o outro pague a dele",
+  "habit": "você adianta a mensalidade da escola e depois cobra a metade"
+ },
+ {
+  "id": "P020",
+  "name": "Mei",
+  "age": 30,
+  "segment": "Renda média, processo ou mediação em andamento",
+  "income": 43000,
+  "behaviour": "Usa app grátis",
+  "behaviour_how": "Já testou um app grátis ou o Google Agenda compartilhado.",
+  "objection": "Não confio em dar dados dos meus filhos a uma marca nova",
+  "habit": "você adianta a mensalidade da escola e depois cobra a metade"
+ }
+]

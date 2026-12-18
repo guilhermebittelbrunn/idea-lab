@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya resuelvo todo por WhatsApp y guardo capturas, que no me cuesta nada. No voy a darle los datos de mis hijos y fotos de recibos a una marca nueva, y 65 dólares al año me pesan con mi sueldo.",
+  "objection": "No confío en dar datos de mis hijos a una marca que no conozco, y encima pagar por algo que no asegura que el juez lo acepte.",
+  "would_change_my_mind": "Una prueba gratis de unos meses y que mi ex lo use también sin pagar, además de saber claramente quién guarda los datos y que los puedo borrar.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 65
+}

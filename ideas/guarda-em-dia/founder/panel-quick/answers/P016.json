@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya combino todo por WhatsApp y uso el calendario del celular, que son gratis. Con lo poco que gano, pagar 65 dólares al año por algo que además tendría que convencer al otro padre de usar no me cierra.",
+  "objection": "El otro padre tiene que aceptar entrar al app, y si no entra no sirve de nada. Y no me garantizan que el juez lo acepte, así que pago por algo que quizá no valga en el juicio.",
+  "would_change_my_mind": "Que mi abogado o el mediador me lo recomendara y me dijera que lo aceptan en mi juzgado, o que hubiera una versión gratis para empezar.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 45,
+  "price_too_expensive": 75
+}

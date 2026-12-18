@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya guardo recibos y capturas en mi carpeta y mi abogado ya está contratado; no pagaría por algo que no sé si un juez tomaría en serio. Además hay apps gratis de asociaciones de familias.",
+  "objection": "Depende de que el otro padre lo use, y no garantiza que el juez acepte el informe. Si no sirve como prueba, es una carpeta con otro nombre.",
+  "would_change_my_mind": "Que mi abogado me dijera que ese tipo de informe con fecha y hora se acepta en mi juzgado, o una prueba gratis de un mes con el otro padre ya dentro.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 110
+}
