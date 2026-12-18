@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu problema é o sábado, e eu sei disso sem app nenhum. Já fiz o janeiro seco e voltei em fevereiro, então não acredito que registrar dose em dois toques me segure com a sexta e o churrasco na minha frente.",
+  "objection": "Registrar cada dose é justamente o que eu não vou fazer no sábado, quando já estou na sexta cerveja. Vou cancelar depois dos 30 dias de lições.",
+  "would_change_my_mind": "Algo que agisse na hora do sábado, tipo um aviso antes de chegar no limite, sem eu ter que lembrar de abrir o app.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

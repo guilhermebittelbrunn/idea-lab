@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já anoto gasto no celular e posso anotar dose numa nota ou planilha sem dar dado de saúde para marca que não conheço. Mesmo com apelido, não confio em guardar quanto eu bebo num site novo.",
+  "objection": "Dado de consumo de álcool num serviço desconhecido, sem saber quem está por trás nem o que fazem com isso.",
+  "would_change_my_mind": "Política de privacidade clara e verificável, exportação e exclusão dos dados com um clique, e uma marca ou profissional de saúde conhecido por trás.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não gosto de registrar quanto eu bebo num site que não conheço, mesmo com apelido. E eu já sei que vou usar três dias e largar, aí pago o mês por nada.",
+  "objection": "Entregar dado de consumo de álcool, sono e humor para uma marca desconhecida. Também acho que vou parar de registrar a dose na segunda semana.",
+  "would_change_my_mind": "Uma marca ou profissional de saúde que eu já conheça por trás, política de dados clara e cancelamento em um clique dentro do app.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

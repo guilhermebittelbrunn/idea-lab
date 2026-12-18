@@ -1,0 +1,87 @@
+{
+ "n": 20,
+ "seed": 859698,
+ "customer": {
+  "business": "Beber com Medida (site de moderação de álcool, assinatura mensal ou anual)",
+  "target": "Brasileiros de 25 a 55 anos que bebem socialmente acima do que gostariam e querem reduzir sem parar de vez",
+  "where": "Brasil, principalmente capitais e regiões metropolitanas",
+  "age": [
+   25,
+   55
+  ],
+  "segments": [
+   {
+    "name": "Profissional em início de carreira",
+    "share": 0.35,
+    "income": [
+     30000,
+     70000
+    ]
+   },
+   {
+    "name": "Profissional estabelecido",
+    "share": 0.45,
+    "income": [
+     70000,
+     150000
+    ]
+   },
+   {
+    "name": "Renda alta",
+    "share": 0.2,
+    "income": [
+     150000,
+     300000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Bebe todo dia um pouco",
+    "share": 0.2,
+    "how": "Uma ou duas taças de vinho ou latas de cerveja toda noite, e nunca contou."
+   },
+   {
+    "name": "Exagera no fim de semana",
+    "share": 0.25,
+    "how": "Durante a semana quase não bebe, mas no sábado a cerveja vira seis."
+   },
+   {
+    "name": "Bebe por evento social",
+    "share": 0.15,
+    "how": "Happy hour, churrasco, aniversário: bebe porque todo mundo bebe."
+   },
+   {
+    "name": "Já tentou parar e voltou",
+    "share": 0.15,
+    "how": "Fez um desafio de janeiro ou um mês sem beber e voltou ao padrão."
+   },
+   {
+    "name": "Usa app grátis ou planilha",
+    "share": 0.1,
+    "how": "Anota doses no bloco de notas ou usa um app grátis e só paga se houver algo a mais."
+   },
+   {
+    "name": "Desconfia de app de saúde",
+    "share": 0.15,
+    "how": "Não gosta de entregar dado de saúde a uma marca que não conhece."
+   }
+  ],
+  "objections": [
+   "Dá para anotar as doses no bloco de notas ou no ModeraSP, de graça",
+   "R$ 24,90 por mês para anotar o que eu bebo é caro",
+   "Não confio em guardar quanto eu bebo num site novo",
+   "Eu me viro sozinho, não preciso de programa",
+   "Vou cancelar depois dos 30 dias de lições",
+   "Prefiro app na loja do celular a um site"
+  ],
+  "habits": [
+   "você abre um vinho quase toda noite para relaxar depois do trabalho",
+   "você sai com colegas na sexta e a conta sempre passa do que planejou",
+   "você sente a ressaca e o sono ruim comendo seu domingo",
+   "você já fez o desafio de janeiro sem beber e voltou em fevereiro",
+   "você usa o celular para tudo, inclusive anotar gastos"
+  ]
+ },
+ "pitch": "Beber com Medida: um site para quem quer beber menos sem parar de vez.\nVocê define uma meta semanal de doses, registra cada dose em dois toques no celular e, antes de uma festa ou churrasco, monta um plano (\"sábado: limite de 3, água entre as doses\").\nTodo domingo chega por e-mail a revisão da semana: doses contra a meta, sono, humor e quanto dinheiro você poupou. Mais um programa de 30 lições curtas sobre hábito, gatilhos e como recusar uma dose.\nNão é tratamento nem para quem tem dependência. 7 dias grátis, depois R$ 24,90 por mês ou R$ 199 por ano. Guardamos só doses e metas, com um apelido, sem nome nem documento."
+}
