@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já faço a conta do lance na minha planilha e não pago por ferramenta. Usaria a calculadora e a busca grátis, mas pagar R$ 39,90 por mês por uma conta que posso refazer sozinha não fecha.",
+  "objection": "O serviço pode errar o ITBI da minha cidade, e se errar eu perco dinheiro de verdade num lance. Vou ter que conferir tudo na minha planilha de qualquer jeito.",
+  "would_change_my_mind": "Mostrar a fonte da alíquota de ITBI e do registro de cada cidade e assumir o erro se a conta estiver errada, mais um mês pago só se eu achar um imóvel por ele.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

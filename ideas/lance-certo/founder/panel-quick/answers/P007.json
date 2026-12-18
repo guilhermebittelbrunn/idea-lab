@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Nunca dei um lance, ainda estou só assistindo vídeo. A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta, então pagar R$ 39,90 por mês agora não faz sentido.",
+  "objection": "Já existe alerta e calculadora grátis, e eu nem comecei a dar lance. Por que eu pagaria antes de saber se vou mesmo comprar?",
+  "would_change_my_mind": "Ter um imóvel real que eu quero disputar e ver que o checklist do edital me poupa de um erro caro, com teste grátis de um mês.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

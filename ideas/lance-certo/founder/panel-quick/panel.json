@@ -1,0 +1,91 @@
+{
+ "n": 20,
+ "seed": 946464,
+ "customer": {
+  "business": "Lance Certo (nome de trabalho): alerta de imóveis da Caixa e de leilão, com conta do lance máximo e checklist do edital",
+  "target": "Pessoa física, 28 a 55 anos, que quer comprar o primeiro ou o segundo imóvel de leilão ou da venda direta da Caixa, para morar ou investir, sem ser investidor profissional",
+  "where": "Brasil, online",
+  "age": [
+   28,
+   55
+  ],
+  "segments": [
+   {
+    "name": "Quer morar, primeira compra",
+    "share": 0.45,
+    "income": [
+     48000,
+     120000
+    ]
+   },
+   {
+    "name": "Pequeno investidor, 1º ou 2º imóvel",
+    "share": 0.4,
+    "income": [
+     90000,
+     220000
+    ]
+   },
+   {
+    "name": "Renda alta, diversifica patrimônio",
+    "share": 0.15,
+    "income": [
+     220000,
+     500000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Pesquisador de vídeo",
+    "share": 0.2,
+    "how": "Assiste vídeos e cursos de leilão no YouTube e ainda não deu nenhum lance."
+   },
+   {
+    "name": "Caçador de desconto",
+    "share": 0.18,
+    "how": "Abre a lista da Caixa todo dia atrás do maior desconto."
+   },
+   {
+    "name": "Cauteloso com edital",
+    "share": 0.17,
+    "how": "Tem medo de dívida escondida e de imóvel ocupado, e lê tudo duas vezes."
+   },
+   {
+    "name": "Usa planilha própria",
+    "share": 0.15,
+    "how": "Faz a conta do lance numa planilha e prefere não pagar por ferramenta."
+   },
+   {
+    "name": "Já usa um radar de leilão",
+    "share": 0.12,
+    "how": "Assina ou testa o plano grátis de um concorrente."
+   },
+   {
+    "name": "Depende de financiamento",
+    "share": 0.1,
+    "how": "Só compra se a Caixa aceitar financiamento ou FGTS."
+   },
+   {
+    "name": "Segue um influenciador de leilão",
+    "share": 0.08,
+    "how": "Compra o que o influenciador que acompanha recomenda."
+   }
+  ],
+  "objections": [
+   "A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta",
+   "R$ 39,90 por mês é caro para quem ainda não comprou nada",
+   "Não confio em resumo de edital sem advogado",
+   "Posso nunca comprar e pagar meses à toa",
+   "Prefiro a planilha que o curso me deu",
+   "O serviço pode errar o ITBI da minha cidade"
+  ],
+  "habits": [
+   "você abre a lista de imóveis da Caixa no celular quando está no ônibus",
+   "você assiste vídeos sobre leilão de imóveis à noite",
+   "você já separou uma entrada e está esperando a oportunidade certa",
+   "você participa de um grupo de WhatsApp sobre imóveis de leilão"
+  ]
+ },
+ "pitch": "Lance Certo, serviço de alerta para quem quer comprar imóvel da Caixa ou de leilão.\nVocê salva o filtro (cidade, tipo, faixa de preço, desconto mínimo, financiamento ou FGTS) e recebe um e-mail quando entra um imóvel que bate. Cada imóvel traz a conta do lance máximo (ITBI, registro, comissão, dívidas do edital, desocupação) e um checklist do edital em linguagem simples, sem parecer jurídico.\nGrátis: calculadora e uma busca salva. Pago: alertas ilimitados, conta completa e checklist por R$ 39,90 por mês ou R$ 299 por ano.\nExistem outros serviços: um deles dá alerta e calculadora grátis, outro cobra R$ 29,90 por mês."
+}

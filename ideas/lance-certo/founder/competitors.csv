@@ -1,0 +1,15 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+Arrematou,Direct,https://arrematou.com/,Brasil; web,Gratis; Pro R$ 47/mes,Busca da Caixa e leiloes; calculadora com teto de lance; alerta por e-mail gratis; IA no edital e matricula no Pro,,,,2026-12-17
+Aqui Leilao,Direct,https://aquileilao.com.br/assine,Brasil; web,R$ 29.90/mes ou R$ 197/ano,Alerta por e-mail e WhatsApp; calculadora com comissao e impostos,,,,2026-12-17
+Leilao Index,Direct,https://www.leilaoindex.com.br/,Brasil; so Caixa,Gratis (3 alertas); R$ 39/mes,Alerta por e-mail; nota do imovel,,,,2026-12-17
+Auctio,Indirect,https://auctio.com.br/en-US,Brasil; investidor,R$ 89.90/mes,Alertas; ROI; IA em edital e matricula,,,,2026-12-17
+Auket,Indirect,https://auket.com.br/,Brasil; investidor,R$ 89.90/mes,Alerta; ROI; TIR; analise juridica,,,,2026-12-17
+Leilancer,Indirect,https://crisleao.com/leilancer-planos-3/,Brasil; investidor,R$ 79/mes,Alerta no app; calculadora; relatorio de onus,,,,2026-12-17
+Leilao Ninja,Indirect,https://leilaoninja.com/,Brasil; investidor,R$ 97/mes,Custos com ITBI e desocupacao; IA no edital,,,,2026-12-17
+Monitor Leilao,Indirect,,Brasil,R$ 64.50/mes (segundo a busca),Robo de alertas e calculadora,,,,2026-12-17
+Leilao Imovel,Substitute,https://www.leilaoimovel.com.br/hotsite/venda-relatorio-juridico/imovel/2911586,Brasil; web,R$ 499.90 por relatorio juridico; Avise-me gratis,Relatorio de risco juridico; agregador com alerta,,,,2026-12-17
+Busca da Caixa,Substitute,https://www.caixa.gov.br/imoveiscaixa,Brasil; web,Gratis,Lista oficial com filtros; sem alerta,,,,2026-12-17
+Planilha do curso,Substitute,,Brasil,Gratis (inclusa em cursos),Conta do lance feita a mao,,,,2026-12-17
+Subastas.ai e outros 6 servicos,Direct,https://subastas.ai/,Espanha; web,9 a 45 EUR/mes,Alerta e relatorio de subastas do BOE (preco maximo de puja no Subastados),,,,2026-12-17
+Alertas BOE e AEAT,Substitute,https://sede.agenciatributaria.gob.es/,Espanha,Gratis,Alerta por e-mail ou SMS de buscas salvas,,,,2026-12-17
+Foreclosure.com e PropertyRadar,Direct,https://www.propertyradar.com/pricing,EUA,US$ 39.80 a US$ 119/mes,Imoveis em execucao com alerta,,,,2026-12-17

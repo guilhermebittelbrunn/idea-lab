@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho minha planilha do curso e a entrada separada. Alerta de e-mail com conta de lance eu faço na mão quando a oportunidade aparece, e pagar mensalidade por isso não me convence.",
+  "objection": "Se a conta do lance errar ITBI ou dívida do edital, eu perco dinheiro de verdade. E existe alerta grátis por aí; não vejo por que pagar.",
+  "would_change_my_mind": "Mostrar que a conta cobre financiamento da Caixa e FGTS com exemplos reais e comprovados, e que o alerta chega antes do grátis.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

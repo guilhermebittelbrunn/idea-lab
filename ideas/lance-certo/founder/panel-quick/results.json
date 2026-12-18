@@ -1,0 +1,156 @@
+{
+ "business": "Lance Certo (nome de trabalho): alerta de imóveis da Caixa e de leilão, com conta do lance máximo e checklist do edital",
+ "seed": 946464,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Renda alta, diversifica patrimônio",
+   3,
+   0.0
+  ],
+  [
+   "Quer morar, primeira compra",
+   9,
+   0.0
+  ],
+  [
+   "Pequeno investidor, 1º ou 2º imóvel",
+   8,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Depende de financiamento",
+   2,
+   0.0
+  ],
+  [
+   "Caçador de desconto",
+   4,
+   0.0
+  ],
+  [
+   "Usa planilha própria",
+   3,
+   0.0
+  ],
+  [
+   "Segue um influenciador de leilão",
+   2,
+   0.0
+  ],
+  [
+   "Cauteloso com edital",
+   3,
+   0.0
+  ],
+  [
+   "Pesquisador de vídeo",
+   4,
+   0.0
+  ],
+  [
+   "Já usa um radar de leilão",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$156,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "under $93,000",
+   6,
+   0.0
+  ],
+  [
+   "$93,000 to $156,000",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "price",
+   8,
+   [
+    "Já tenho uma planilha que o curso me deu e abro a lista da Caixa todo dia. Pagar R$ 39,90 por mês por algo que existe grátis ou por R$ 29,90 não me convence agora.",
+    "Eu ainda não comprei nada e já faço a conta do lance na minha planilha. Pagar R$ 39,90 por mês por algo que eu mesma consigo montar, e que tem versão grátis em outro lugar, não faz sentido agora."
+   ],
+   [
+    "P002",
+    "P003"
+   ]
+  ],
+  [
+   "habit",
+   5,
+   [
+    "Já tenho minha planilha do curso e a entrada separada. Alerta de e-mail com conta de lance eu faço na mão quando a oportunidade aparece, e pagar mensalidade por isso não me convence.",
+    "Eu ainda nem dei um lance, só assisto vídeo. Já tenho a planilha do curso para a conta e, se quiser alerta, uso o grátis que já existe."
+   ],
+   [
+    "P001",
+    "P008"
+   ]
+  ],
+  [
+   "trust",
+   5,
+   [
+    "Eu usaria a versão grátis para testar, mas pagar R$ 39,90 por mês por uma conta que pode errar o ITBI da minha cidade eu não pago. Existe outro serviço que já dá alerta e calculadora grátis, então não tenho pressa em pagar.",
+    "Ainda nem dei um lance, só assisto vídeo e leio o grupo. Pagar R$ 39,90 por mês por alerta antes de ter coragem de comprar não faz sentido, e a versão grátis já me serve para olhar."
+   ],
+   [
+    "P006",
+    "P012"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Nunca dei um lance, ainda estou só assistindo vídeo. A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta, então pagar R$ 39,90 por mês agora não faz sentido.",
+    "Eu já abro a lista da Caixa todo dia, então o alerta não me poupa muito. Ficaria na versão grátis com uma busca salva e a calculadora, e se eu não comprar nenhum imóvel vou ter pago meses à toa."
+   ],
+   [
+    "P007",
+    "P017"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Mostrar que a conta cobre financiamento da Caixa e FGTS com exemplos reais e comprovados, e que o alerta chega antes do grátis.",
+  "Um teste grátis com a conta completa de um imóvel real que eu estou olhando, mostrando um custo escondido que minha planilha não pegou.",
+  "Ficar de graça a conta completa por um tempo, ou cobrar só no mês em que eu estiver de fato disputando um imóvel.",
+  "O influenciador que eu sigo recomendar, ou um plano só do mês em que eu estiver de fato disputando um imóvel, por uns R$ 15.",
+  "Um teste grátis de 7 a 14 dias com a conta completa de um imóvel real, mostrando que achou um desconto que eu tinha deixado passar, e um preço abaixo de R$ 20 por mês.",
+  "Ver a fonte de cada valor da conta (alíquota de ITBI da minha cidade, taxas de registro), exemplos de editais já conferidos e uma garantia de devolução se a conta estiver errada.",
+  "Ter um imóvel real que eu quero disputar e ver que o checklist do edital me poupa de um erro caro, com teste grátis de um mês.",
+  "Ver o plano pago mais barato ou um teste grátis de 30 dias, e a conta do lance máximo me mostrando um erro que a minha planilha não pegaria.",
+  "Ver a conta de lance máximo e o checklist funcionando num imóvel real no plano grátis, e um preço perto de R$ 19 por mês ou um teste pago só quando eu for dar um lance.",
+  "Poder pagar uma vez só, por um período curto, e ver o checklist do edital funcionando num imóvel real antes de assinar.",
+  "Meu influenciador de leilão recomendar o serviço, ou um teste grátis de 30 dias com a conta do lance máximo completa.",
+  "Ver a conta conferida com a de um caso real da minha cidade, e um mês de teste do plano pago sem cartão.",
+  "Provar que a conta do lance máximo com dívidas do edital e desocupação acerta mais que a planilha que eu uso, ou me avisar antes dos outros.",
+  "Ver a conta funcionando de graça com o ITBI e as taxas certas da minha cidade, com a fonte de cada valor, e talvez um mês de teste do plano pago.",
+  "Mostrar a fonte da alíquota de ITBI e do registro de cada cidade e assumir o erro se a conta estiver errada, mais um mês pago só se eu achar um imóvel por ele.",
+  "Ver o filtro de financiamento/FGTS funcionando de verdade, com teste grátis de um mês, e a conta de dívidas e desocupação que a minha planilha não faz.",
+  "Provar que o alerta chega antes da lista pública da Caixa e que a conta do lance máximo acerta as dívidas e a desocupação em imóveis reais.",
+  "Ver, num edital real que eu conheço, o checklist achando uma dívida ou ocupação que a busca grátis não mostrou, e um plano mais barato ou de pagamento único por imóvel.",
+  "Ver a conta funcionando com o ITBI e as taxas da minha cidade, com a fonte de cada número, e poder testar o pago uns dias de graça.",
+  "Se o checklist do edital me pegasse risco que eu não vejo sozinho, e desse para testar de graça num imóvel real antes de pagar."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

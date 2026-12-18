@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ainda nem dei um lance, só assisto vídeo e leio o grupo. Pagar R$ 39,90 por mês por alerta antes de ter coragem de comprar não faz sentido, e a versão grátis já me serve para olhar.",
+  "objection": "Se a conta do ITBI da minha cidade vier errada, eu calculo o lance em cima de um número falso e perco dinheiro. Não confio num serviço novo para isso.",
+  "would_change_my_mind": "Ver a conta conferida com a de um caso real da minha cidade, e um mês de teste do plano pago sem cartão.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 59
+}

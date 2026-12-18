@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Mason",
+  "age": 54,
+  "segment": "Renda alta, diversifica patrimônio",
+  "income": 251000,
+  "behaviour": "Depende de financiamento",
+  "behaviour_how": "Só compra se a Caixa aceitar financiamento ou FGTS.",
+  "objection": "Prefiro a planilha que o curso me deu",
+  "habit": "você já separou uma entrada e está esperando a oportunidade certa"
+ },
+ {
+  "id": "P002",
+  "name": "Adrian",
+  "age": 41,
+  "segment": "Quer morar, primeira compra",
+  "income": 91000,
+  "behaviour": "Caçador de desconto",
+  "behaviour_how": "Abre a lista da Caixa todo dia atrás do maior desconto.",
+  "objection": "Prefiro a planilha que o curso me deu",
+  "habit": "você já separou uma entrada e está esperando a oportunidade certa"
+ },
+ {
+  "id": "P003",
+  "name": "Nadia",
+  "age": 31,
+  "segment": "Quer morar, primeira compra",
+  "income": 105000,
+  "behaviour": "Usa planilha própria",
+  "behaviour_how": "Faz a conta do lance numa planilha e prefere não pagar por ferramenta.",
+  "objection": "R$ 39,90 por mês é caro para quem ainda não comprou nada",
+  "habit": "você participa de um grupo de WhatsApp sobre imóveis de leilão"
+ },
+ {
+  "id": "P004",
+  "name": "Hamza",
+  "age": 44,
+  "segment": "Quer morar, primeira compra",
+  "income": 64000,
+  "behaviour": "Segue um influenciador de leilão",
+  "behaviour_how": "Compra o que o influenciador que acompanha recomenda.",
+  "objection": "R$ 39,90 por mês é caro para quem ainda não comprou nada",
+  "habit": "você abre a lista de imóveis da Caixa no celular quando está no ônibus"
+ },
+ {
+  "id": "P005",
+  "name": "Talia",
+  "age": 48,
+  "segment": "Quer morar, primeira compra",
+  "income": 102000,
+  "behaviour": "Caçador de desconto",
+  "behaviour_how": "Abre a lista da Caixa todo dia atrás do maior desconto.",
+  "objection": "Prefiro a planilha que o curso me deu",
+  "habit": "você assiste vídeos sobre leilão de imóveis à noite"
+ },
+ {
+  "id": "P006",
+  "name": "Mei",
+  "age": 37,
+  "segment": "Pequeno investidor, 1º ou 2º imóvel",
+  "income": 163000,
+  "behaviour": "Cauteloso com edital",
+  "behaviour_how": "Tem medo de dívida escondida e de imóvel ocupado, e lê tudo duas vezes.",
+  "objection": "O serviço pode errar o ITBI da minha cidade",
+  "habit": "você já separou uma entrada e está esperando a oportunidade certa"
+ },
+ {
+  "id": "P007",
+  "name": "Emma",
+  "age": 52,
+  "segment": "Quer morar, primeira compra",
+  "income": 57000,
+  "behaviour": "Pesquisador de vídeo",
+  "behaviour_how": "Assiste vídeos e cursos de leilão no YouTube e ainda não deu nenhum lance.",
+  "objection": "A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta",
+  "habit": "você assiste vídeos sobre leilão de imóveis à noite"
+ },
+ {
+  "id": "P008",
+  "name": "Malik",
+  "age": 47,
+  "segment": "Pequeno investidor, 1º ou 2º imóvel",
+  "income": 94000,
+  "behaviour": "Pesquisador de vídeo",
+  "behaviour_how": "Assiste vídeos e cursos de leilão no YouTube e ainda não deu nenhum lance.",
+  "objection": "Prefiro a planilha que o curso me deu",
+  "habit": "você assiste vídeos sobre leilão de imóveis à noite"
+ },
+ {
+  "id": "P009",
+  "name": "Rosa",
+  "age": 48,
+  "segment": "Pequeno investidor, 1º ou 2º imóvel",
+  "income": 168000,
+  "behaviour": "Já usa um radar de leilão",
+  "behaviour_how": "Assina ou testa o plano grátis de um concorrente.",
+  "objection": "R$ 39,90 por mês é caro para quem ainda não comprou nada",
+  "habit": "você participa de um grupo de WhatsApp sobre imóveis de leilão"
+ },
+ {
+  "id": "P010",
+  "name": "Isla",
+  "age": 40,
+  "segment": "Quer morar, primeira compra",
+  "income": 119000,
+  "behaviour": "Cauteloso com edital",
+  "behaviour_how": "Tem medo de dívida escondida e de imóvel ocupado, e lê tudo duas vezes.",
+  "objection": "Prefiro a planilha que o curso me deu",
+  "habit": "você já separou uma entrada e está esperando a oportunidade certa"
+ },
+ {
+  "id": "P011",
+  "name": "Luis",
+  "age": 44,
+  "segment": "Quer morar, primeira compra",
+  "income": 86000,
+  "behaviour": "Segue um influenciador de leilão",
+  "behaviour_how": "Compra o que o influenciador que acompanha recomenda.",
+  "objection": "R$ 39,90 por mês é caro para quem ainda não comprou nada",
+  "habit": "você abre a lista de imóveis da Caixa no celular quando está no ônibus"
+ },
+ {
+  "id": "P012",
+  "name": "Fatima",
+  "age": 32,
+  "segment": "Pequeno investidor, 1º ou 2º imóvel",
+  "income": 107000,
+  "behaviour": "Pesquisador de vídeo",
+  "behaviour_how": "Assiste vídeos e cursos de leilão no YouTube e ainda não deu nenhum lance.",
+  "objection": "O serviço pode errar o ITBI da minha cidade",
+  "habit": "você participa de um grupo de WhatsApp sobre imóveis de leilão"
+ },
+ {
+  "id": "P013",
+  "name": "Liam",
+  "age": 28,
+  "segment": "Renda alta, diversifica patrimônio",
+  "income": 359000,
+  "behaviour": "Caçador de desconto",
+  "behaviour_how": "Abre a lista da Caixa todo dia atrás do maior desconto.",
+  "objection": "A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta",
+  "habit": "você já separou uma entrada e está esperando a oportunidade certa"
+ },
+ {
+  "id": "P014",
+  "name": "June",
+  "age": 29,
+  "segment": "Quer morar, primeira compra",
+  "income": 76000,
+  "behaviour": "Já usa um radar de leilão",
+  "behaviour_how": "Assina ou testa o plano grátis de um concorrente.",
+  "objection": "O serviço pode errar o ITBI da minha cidade",
+  "habit": "você já separou uma entrada e está esperando a oportunidade certa"
+ },
+ {
+  "id": "P015",
+  "name": "Ana",
+  "age": 51,
+  "segment": "Pequeno investidor, 1º ou 2º imóvel",
+  "income": 99000,
+  "behaviour": "Usa planilha própria",
+  "behaviour_how": "Faz a conta do lance numa planilha e prefere não pagar por ferramenta.",
+  "objection": "O serviço pode errar o ITBI da minha cidade",
+  "habit": "você participa de um grupo de WhatsApp sobre imóveis de leilão"
+ },
+ {
+  "id": "P016",
+  "name": "Aisha",
+  "age": 53,
+  "segment": "Quer morar, primeira compra",
+  "income": 54000,
+  "behaviour": "Depende de financiamento",
+  "behaviour_how": "Só compra se a Caixa aceitar financiamento ou FGTS.",
+  "objection": "Prefiro a planilha que o curso me deu",
+  "habit": "você participa de um grupo de WhatsApp sobre imóveis de leilão"
+ },
+ {
+  "id": "P017",
+  "name": "Tariq",
+  "age": 55,
+  "segment": "Renda alta, diversifica patrimônio",
+  "income": 376000,
+  "behaviour": "Caçador de desconto",
+  "behaviour_how": "Abre a lista da Caixa todo dia atrás do maior desconto.",
+  "objection": "Posso nunca comprar e pagar meses à toa",
+  "habit": "você assiste vídeos sobre leilão de imóveis à noite"
+ },
+ {
+  "id": "P018",
+  "name": "Grace",
+  "age": 46,
+  "segment": "Pequeno investidor, 1º ou 2º imóvel",
+  "income": 156000,
+  "behaviour": "Cauteloso com edital",
+  "behaviour_how": "Tem medo de dívida escondida e de imóvel ocupado, e lê tudo duas vezes.",
+  "objection": "A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta",
+  "habit": "você já separou uma entrada e está esperando a oportunidade certa"
+ },
+ {
+  "id": "P019",
+  "name": "Eli",
+  "age": 54,
+  "segment": "Pequeno investidor, 1º ou 2º imóvel",
+  "income": 93000,
+  "behaviour": "Pesquisador de vídeo",
+  "behaviour_how": "Assiste vídeos e cursos de leilão no YouTube e ainda não deu nenhum lance.",
+  "objection": "O serviço pode errar o ITBI da minha cidade",
+  "habit": "você assiste vídeos sobre leilão de imóveis à noite"
+ },
+ {
+  "id": "P020",
+  "name": "Sana",
+  "age": 50,
+  "segment": "Pequeno investidor, 1º ou 2º imóvel",
+  "income": 205000,
+  "behaviour": "Usa planilha própria",
+  "behaviour_how": "Faz a conta do lance numa planilha e prefere não pagar por ferramenta.",
+  "objection": "A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta",
+  "habit": "você participa de um grupo de WhatsApp sobre imóveis de leilão"
+ }
+]

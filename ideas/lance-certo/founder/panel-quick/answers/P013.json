@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já abro a lista da Caixa todo dia e tem serviço que dá alerta e calculadora de graça. Pagar R$ 39,90 por mês por algo que eu quase faço sozinho não fecha.",
+  "objection": "A busca da Caixa e o Arrematou grátis já me avisam e fazem a conta. Não vejo o que o pago entrega a mais que eu não consiga de graça.",
+  "would_change_my_mind": "Provar que a conta do lance máximo com dívidas do edital e desocupação acerta mais que a planilha que eu uso, ou me avisar antes dos outros.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

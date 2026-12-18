@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já abro a lista da Caixa todo dia, então o alerta não me poupa muito. Ficaria na versão grátis com uma busca salva e a calculadora, e se eu não comprar nenhum imóvel vou ter pago meses à toa.",
+  "objection": "Posso nunca comprar e pagar meses à toa. Além disso já existe alerta e calculadora grátis, e eu mesmo olho a lista todo dia.",
+  "would_change_my_mind": "Provar que o alerta chega antes da lista pública da Caixa e que a conta do lance máximo acerta as dívidas e a desocupação em imóveis reais.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}
