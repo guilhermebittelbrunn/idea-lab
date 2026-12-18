@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu pessoal não usa celular no trabalho e a rotatividade é alta, então eu teria que treinar gente nova o tempo todo. Já pago o consultor por trimestre e o papel resolve.",
+  "objection": "A equipe não vai usar o celular na cozinha, e se não registrarem eu pago 25 euros por mês por um app vazio. Também não sei por que pagar isso se há concorrente de 20.",
+  "would_change_my_mind": "Um tablet fixo na cozinha com login simples por PIN, ou um preço claramente abaixo do concorrente de 20 euros.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}
