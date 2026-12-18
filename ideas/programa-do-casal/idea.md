@@ -81,8 +81,9 @@ substitui o curso de noivos da Igreja e não dá certificado para a paróquia.
 
 Conta do tamanho pela [`core-stack.md`](../../.claude/core-stack.md): casal pareado pelas organizações do core (0) +
 programa, semanas e dia a dia como recurso de domínio com conteúdo agendado (2) + resposta em separado e revelação como
-regra com estado (2) + conversa da semana e combinados (1,5) + lembrete agendado (2,5) + página pública de presente com
-compra avulsa da Stripe (1,5) = 9,5 dias, nota 4 em Tamanho do MVP. Escrever 42 exercícios e 6 roteiros não é código e
+regra com estado (2) + conversa da semana e combinados (1,5) + lembrete agendado (2,5) + página pública de presente, com
+compra avulsa da Stripe e a entrega do programa ao casal (2) = 10 dias, nota 4 em Tamanho do MVP, no limite: um dia a
+mais leva a nota para 3. Escrever 42 exercícios e 6 roteiros não é código e
 fica fora da conta, mas pesa no prazo.
 
 ## Por que agora

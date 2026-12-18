@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Sou eu que puxo esses assuntos, mas com filhos pequenos a gente mal tem 20 minutos livres numa noite. Tenho medo de pagar e virar mais uma tarefa que só eu cobro.",
-  "objection": "Minha parceira costuma fugir do assunto. Se ela não responder a pergunta do dia, eu pago R$ 199 para ficar esperando sozinho.",
-  "would_change_my_mind": "Ver que a semana grátis fez minha parceira responder sozinha, sem eu cobrar, e que a conversa de 20 minutos cabe depois de os filhos dormirem.",
-  "price_too_cheap": 40,
-  "price_cheap": 90,
-  "price_expensive": 180,
-  "price_too_expensive": 300
+  "reason": "Eu peço roteiro de conversa pro ChatGPT de graça, não pagaria R$ 299 por perguntas. E presente de casamento pra mim é dinheiro ou algo pra casa, não um programa.",
+  "objection": "Parece conteúdo que eu mesmo consigo com o chatbot, e dar isso de presente pode soar estranho, como se eu dissesse que o casal precisa conversar mais.",
+  "would_change_my_mind": "Se o casal pedisse isso na lista de presentes, ou se fosse bem mais barato e eu pudesse testar antes.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 250
 }

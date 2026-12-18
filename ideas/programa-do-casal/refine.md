@@ -33,7 +33,7 @@ por causa da página de presente com cotas, e Receita, que fica em 3 em todos os
 ## Rodadas
 | Rodada | Versão | O que muda | Nota estimada | O que subiu e a fonte |
 | --- | --- | --- | --- | --- |
-| 1 | `noivos-presente-enxuto` | Noivos, 6 semanas, R$ 299 de uma vez, pago pelo casal ou de presente por link (uma pessoa ou várias, sem cotas parciais); sem lista de tarefas e metas | 25 de 35 | Tamanho do MVP de 3 para 4: 0 (casal) + 2 (programa) + 2 (resposta e revelação) + 1,5 (conversa e combinado) + 2,5 (lembrete) + 1,5 (página pública de presente) = 9,5 dias, e a regra de cota parcial, que levava a 11, sai. Demanda 4, Aquisição 4 e as demais seguem a versão `noivos-presente` |
+| 1 | `noivos-presente-enxuto` | Noivos, 6 semanas, R$ 299 de uma vez, pago pelo casal ou de presente por link (uma pessoa ou várias, sem cotas parciais); sem lista de tarefas e metas | 25 de 35 | Tamanho do MVP de 3 para 4: 0 (casal) + 2 (programa) + 2 (resposta e revelação) + 1,5 (conversa e combinado) + 2,5 (lembrete) + 2 (página pública de presente, com a compra e a entrega ao casal) = 10 dias, e a regra de cota parcial, que levava a 11, sai. Demanda 4, Aquisição 4 e as demais seguem a versão `noivos-presente` |
 | 1 | `noivos-presente-premium` | A versão acima a R$ 499 (US$ 86,5) | 25 de 35 | Receita de 3 para 4 pela conta (US$ 86 fica acima de US$ 80). Aquisição cai de 4 para 3: um presente de R$ 499 passa da média de R$ 346 por presente de casamento ([Isto É Dinheiro](https://istoedinheiro.com.br/pratos-aspirador-kit-fondue-ranking-mostra-presentes-de-casamento-mais-comuns-e-valor-medio)). Sem preço de curso de noivos em português achado, o preço fica sem fonte local |
 | 1 | `noivos-es` | Mesma versão, lançada em espanhol (Espanha e México), € 59 | 23 de 35 | Sem sinal novo de demanda em espanhol: a Universidad de Navarra cobra € 50 por casal pelo curso presencial ([UNAV](https://en.unav.edu/web/chaplaincy/actividades-y-eventos/cursos-de-preparacion/matrimonio/formulario-de-inscripcion), 2026-12-18) e o curso de matrimonio da Ascension Press custa US$ 52,95 ([Ascension Press](https://ascensionpress.com/es/products/joy-filled-marriage-couples-set-online-course), 2026-12-18), mas isso não mede busca nem canal em espanhol |
 
@@ -51,6 +51,6 @@ Evidência nova desta rodada, para a nota de Disposição a pagar e para o preç
 - **Quem paga:** noivos, e quem os presenteia, no lugar de qualquer casal que assina.
 - **Onde vende:** casamentos no Brasil primeiro, com a página de presente como canal que chega a gente nova.
 - **Como cobra:** compra única por casal, no lugar da assinatura de R$ 199 por ano.
-- **O que soma:** a página pública de presente. Saem do MVP a lista de tarefas, as metas de dinheiro e as cotas parciais, para ficar em 9,5 dias.
+- **O que soma:** a página pública de presente. Saem do MVP a lista de tarefas, as metas de dinheiro e as cotas parciais, para ficar em 10 dias, no limite da nota 4.
 
 Foi escolhida e não a versão premium por ter o preço mais perto da média de R$ 346 por presente. A nota 25 é o piso do corte, e quem sobe a nota nesta rodada é um corte de escopo, não evidência de mercado: a triagem que roda a seguir decide.

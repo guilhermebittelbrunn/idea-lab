@@ -2,12 +2,12 @@
   "id": "P011",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Eu jogo isso no ChatGPT e peço umas perguntas pra gente conversar, de graça. Pagar R$ 199 por um app novo com respostas íntimas nossas não me convence.",
-  "objection": "Não confio num app novo com respostas íntimas, e o ChatGPT já me dá perguntas e roteiro de conversa sem pagar.",
-  "would_change_my_mind": "Ver que os dados são privados de verdade e que é bem melhor que pedir pro ChatGPT, com a semana grátis me mostrando isso.",
-  "price_too_cheap": 30,
-  "price_cheap": 60,
-  "price_expensive": 120,
-  "price_too_expensive": 200
+  "reason_code": "price",
+  "reason": "R$ 299 é muito pra algo que o curso de noivos da igreja já cobre e que eu consigo em lista de perguntas grátis ou no ChatGPT. Com a festa e os fornecedores, esse dinheiro já tem destino.",
+  "objection": "Não vejo o que isso faz que uma lista de perguntas e o ChatGPT não façam de graça. A pergunta eu acho, o que eu pagaria é por algo que eles não fazem.",
+  "would_change_my_mind": "Ver um exemplo real do roteiro montado com as respostas do casal e provar que é bem melhor que lista grátis, ou ganhar de presente dos padrinhos.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 249
 }

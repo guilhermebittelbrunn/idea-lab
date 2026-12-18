@@ -1,13 +1,13 @@
 {
   "id": "P010",
-  "buys": true,
-  "purchases_first_month": 1,
-  "reason_code": "need",
-  "reason": "Sou eu que puxo o assunto da divisão das contas e ele foge. Responder sozinho, sem ver a resposta do outro, pode ser mais fácil pra ele do que sentar e conversar, e o combinado escrito é o que falta pra gente parar de rediscutir a mesma coisa. Testaria na semana grátis e assinaria o anual se ele respondesse.",
-  "objection": "Já tem jogo de pergunta grátis. Pago R$ 199 e ele para de responder na terceira semana, aí fui eu que gastei dinheiro pra conversar sozinha.",
-  "would_change_my_mind": "Ver que a pergunta de cada dia é de verdade melhor que as grátis, e poder cancelar fácil se ele não entrar.",
-  "price_too_cheap": 49,
-  "price_cheap": 120,
-  "price_expensive": 250,
-  "price_too_expensive": 400
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Com a festa para organizar eu não tenho cabeça nem tempo para 6 semanas de pergunta todo dia. O preço não me pesa, o que pesa é mais uma tarefa na lista antes do casamento.",
+  "objection": "Fornecedor, convidado e orçamento já tomam a semana inteira. Seis semanas de rotina diária vira cobrança em cima de nós dois, e a gente já faz o curso de noivos na igreja.",
+  "would_change_my_mind": "Uma versão curta, de 2 ou 3 semanas, ou que eu pudesse fazer depois da festa; ou ganhar de presente de um padrinho, sem ter de decidir.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 130
 }

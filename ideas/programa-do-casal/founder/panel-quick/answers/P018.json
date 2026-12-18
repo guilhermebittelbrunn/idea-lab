@@ -2,12 +2,12 @@
   "id": "P018",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "need",
-  "reason": "Me gusta que tenga principio y fin, como un curso, pero para hablar de dinero y de la familia prefiero preguntarle al ChatGPT o, si fuera serio, ir a un terapeuta. Mi pareja tendría que responder cada día y eso ya me parece difícil de lograr.",
-  "objection": "No sé si mi pareja lo haría todos los días, y no veo qué me da esto que no me dé una conversación bien preparada con ayuda del ChatGPT.",
-  "would_change_my_mind": "Ver que lo hizo una pareja parecida a nosotros y que de verdad dejó de discutir por la división de gastos, o poder probar el método completo con mi pareja antes de pagar.",
-  "price_too_cheap": 60,
-  "price_cheap": 120,
-  "price_expensive": 250,
-  "price_too_expensive": 400
+  "reason_code": "values",
+  "reason": "Presente de casamento pra mim é dinheiro ou cota de lua de mel, estranho dar um programa. E pra nós mesmos, a gente conversa sobre isso de graça, não pagaria R$ 299 por perguntas.",
+  "objection": "R$ 299 por perguntas que a gente consegue fazer sozinho ou achar de graça na internet, e ainda é um presente que não ajuda a pagar a festa.",
+  "would_change_my_mind": "Ver um casal conhecido que fez e contou que evitou uma briga de verdade, e um preço bem menor, tipo R$ 79.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 150,
+  "price_too_expensive": 250
 }

@@ -2,12 +2,12 @@
   "id": "P015",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "need",
-  "reason": "Eu sou o que puxa o assunto, mas minha mulher foge dele, e um app com pergunta diária não muda isso. Com dois filhos pequenos a gente mal tem 20 minutos livres numa semana, e prefiro o ChatGPT de graça ou um terapeuta de verdade.",
-  "objection": "Se o meu parceiro não responder as perguntas todo dia, eu pago e fico sozinho num app. Ele já foge de conversa séria, não vai ficar respondendo questionário.",
-  "would_change_my_mind": "Ver que casais que são como o meu (um quer, o outro foge) realmente chegam na conversa de fim de semana, ou um teste gratuito em que meu parceiro entra sem eu ter que insistir.",
-  "price_too_cheap": 49,
-  "price_cheap": 99,
-  "price_expensive": 199,
-  "price_too_expensive": 349
+  "reason_code": "price",
+  "reason": "R$ 299 por um app de perguntas é muito, e o curso de noivos da igreja já cobre isso por quase nada. Como presente também não, prefiro dar dinheiro ou algo da lista de casamento.",
+  "objection": "O curso de noivos da igreja já faz isso, de graça ou barato, e o parceiro está focado na festa, não ia usar 6 semanas de perguntas todo dia.",
+  "would_change_my_mind": "Preço bem menor, perto de R$ 79, ou um teste grátis de uma semana para ver se os dois realmente usam.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 250
 }

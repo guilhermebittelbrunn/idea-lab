@@ -2,12 +2,12 @@
   "id": "P012",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Ya bajé un juego de preguntas gratis y casi no lo usamos. Nosotros solo hablamos en serio después de una pelea, no creo que una pregunta diaria cambie eso.",
-  "objection": "Duvido que um combinado no app mude o que a gente faz. Es pagar por algo que el juego gratis ya hace casi igual.",
-  "would_change_my_mind": "Ver que las respuestas escondidas y el guion de 20 minutos arman algo que el juego gratis no hace, y poder probar varias semanas sin pagar.",
-  "price_too_cheap": 40,
-  "price_cheap": 80,
-  "price_expensive": 150,
-  "price_too_expensive": 250
+  "reason_code": "trust",
+  "reason": "Pra mim preparação pra casar é o curso de noivos da paróquia, e se precisar de mais, um terapeuta. App de pergunta diária eu não conheço e não confio como substituto, e já estamos cheios de coisa de casamento pra resolver.",
+  "objection": "O parceiro não vai querer responder todo dia, e eu pagaria R$ 299 por algo que a igreja já cobre de graça ou quase.",
+  "would_change_my_mind": "Padre ou o pessoal do curso de noivos da nossa paróquia indicando, ou um terapeuta de casal que eu conheça recomendando.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 199,
+  "price_too_expensive": 299
 }

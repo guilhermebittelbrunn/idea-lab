@@ -2,12 +2,12 @@
   "id": "P008",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Com dois filhos pequenos, à noite a gente mal conversa e cai no sofá cansado. Eu até testaria a semana grátis, mas já baixei jogo de perguntas grátis e não vejo por que pagar R$ 199 se a minha mulher vai largar no terceiro dia.",
-  "objection": "O parceiro não vai querer responder todo dia. Se ela não responder, eu pago por um app que fica me cobrando e as respostas nunca aparecem.",
-  "would_change_my_mind": "Ver que o roteiro da conversa de 20 minutos, montado com as respostas, é bem melhor que um jogo grátis, e que a minha mulher topou e aguentou as duas primeiras semanas sem eu ficar insistindo.",
-  "price_too_cheap": 40,
-  "price_cheap": 90,
-  "price_expensive": 200,
-  "price_too_expensive": 350
+  "reason_code": "trust",
+  "reason": "Eu quero mesmo conversar com meu noivo antes do casamento, mas já gastamos tudo com fornecedor e não vou colocar resposta íntima nossa num app que não conheço. Conversar de graça, com um roteiro que eu mesma pesquiso, resolve boa parte.",
+  "objection": "Não confio num app novo com respostas íntimas: quem vê, onde fica guardado, e se meu noivo vai sequer responder todo dia com a festa na cabeça.",
+  "would_change_my_mind": "Ver uma amostra grátis de uma semana, saber claramente que os dados são privados e poder apagar tudo, e ter indicação de alguém que eu conheço que usou.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 199,
+  "price_too_expensive": 349
 }

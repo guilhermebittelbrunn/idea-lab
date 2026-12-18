@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "trust",
-  "reason": "Não vou guardar respostas íntimas sobre dinheiro e família num app novo que não conheço. E R$ 199 por ano por algo que vira mais uma tarefa à noite no sofá me parece caro.",
-  "objection": "Onde ficam as respostas do casal, quem lê e o que acontece se vazar? Além disso, depois de duas semanas a gente para de responder e o ano já está pago.",
-  "would_change_my_mind": "Garantia clara de privacidade (respostas criptografadas, apagáveis, sem uso para publicidade) e um valor bem menor, ou reembolso fácil se pararmos de usar.",
-  "price_too_cheap": 15,
-  "price_cheap": 30,
-  "price_expensive": 50,
-  "price_too_expensive": 80
+  "reason": "Não quero guardar respostas íntimas sobre dinheiro e família num app que não conheço. E uma lista de perguntas grátis ou o ChatGPT já resolve boa parte.",
+  "objection": "Quem guarda as nossas respostas e o combinado escrito? Não sei se posso confiar um dado tão íntimo a um app novo, e R$ 299 é muito por algo que consigo montar sozinha.",
+  "would_change_my_mind": "Garantia clara de privacidade (dados apagáveis, sem uso comercial), um teste grátis de uma semana e ver que é melhor que uma lista grátis.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 249
 }

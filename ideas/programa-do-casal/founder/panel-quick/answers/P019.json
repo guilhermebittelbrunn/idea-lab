@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu pagaria por app de bem-estar, mas esse só funciona se o meu parceiro responder todo dia, e ele não é de ficar em app. Eu testaria a semana grátis, mas pagar antes de saber se ele topa eu não pago.",
-  "objection": "O parceiro não vai querer responder todo dia. Na segunda semana eu estaria respondendo sozinha e pagando por isso.",
-  "would_change_my_mind": "Ver que casais reais passam da segunda semana com os dois respondendo, ou poder pagar mensal e cancelar fácil se ele largar.",
-  "price_too_cheap": 60,
-  "price_cheap": 120,
-  "price_expensive": 250,
-  "price_too_expensive": 400
+  "reason": "Eu dou dinheiro ou cota de lua de mel de presente, e presente que é um programa me parece estranho. Mandar um link de R$ 299 para os padrinhos pagarem não faz o meu estilo.",
+  "objection": "O parceiro não vai querer responder todo dia, e eu não sei se vale R$ 299 para um casal que ainda nem decidiu quem paga o quê.",
+  "would_change_my_mind": "Ver um casal que conheço ter usado e gostado, ou poder dar uma parte do valor como cota junto com o dinheiro.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 199,
+  "price_too_expensive": 349
 }

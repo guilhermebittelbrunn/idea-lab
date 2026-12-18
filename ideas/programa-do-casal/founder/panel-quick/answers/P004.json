@@ -2,12 +2,12 @@
   "id": "P004",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Eu faria essas perguntas pro ChatGPT de graça e não pagaria por isso. Duvido que um combinado no app mude como a gente divide as contas.",
-  "objection": "Não vejo por que pagar R$ 199 por perguntas que o chatbot me dá de graça, e um combinado escrito não muda o que a gente faz na prática.",
-  "would_change_my_mind": "Ver um casal de verdade dizendo que parou de brigar por dinheiro depois do programa, ou o programa inteiro grátis por mais tempo.",
-  "price_too_cheap": 20,
-  "price_cheap": 50,
-  "price_expensive": 100,
-  "price_too_expensive": 160
+  "reason_code": "habit",
+  "reason": "Eu até queria conversar essas coisas antes de casar, mas sou eu que puxo o assunto e meu parceiro está só na festa. Pagar R$ 299 para depois ele não responder a pergunta do dia é dinheiro parado.",
+  "objection": "Se só eu responder, o programa não anda: as respostas só aparecem quando os dois respondem, e ele não vai querer entrar todo dia.",
+  "would_change_my_mind": "Ver meu parceiro topar antes de pagar, ou um teste grátis de uma semana em que ele responda pelo menos três perguntas.",
+  "price_too_cheap": 49,
+  "price_cheap": 129,
+  "price_expensive": 299,
+  "price_too_expensive": 499
 }

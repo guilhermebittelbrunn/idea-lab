@@ -2,12 +2,12 @@
   "id": "P013",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "values",
-  "reason": "Problema de casal eu levo para terapeuta, nao para app. R$ 199 por ano para algo que vira mais uma tarefa no celular a noite nao me convence.",
-  "objection": "Vira mais uma obrigacao diaria e nao substitui um profissional. Se o outro para de responder, eu pago por nada.",
-  "would_change_my_mind": "Um psicologo de casal de verdade assinando o conteudo, ou algo bem mais barato, tipo R$ 60 por ano.",
-  "price_too_cheap": 30,
-  "price_cheap": 60,
-  "price_expensive": 120,
-  "price_too_expensive": 199
+  "reason_code": "habit",
+  "reason": "Eu já peço pro ChatGPT roteiro de conversa e pergunta de casal, e é de graça. R$ 299 no meio do orçamento da festa, que já está estourando, pra mim não fecha.",
+  "objection": "Por que pagar R$ 299 se o ChatGPT me dá as mesmas perguntas e um roteiro na hora? Não vejo o que eu levo daqui que não consigo montar sozinha.",
+  "would_change_my_mind": "Ver um exemplo real de roteiro e de combinado feito com as respostas de um casal, e um preço bem menor ou um teste grátis de uma semana.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 249
 }

@@ -1,6 +1,6 @@
-# Buyer panel: Programa do Casal: programa web de 8 semanas para casais, em português e espanhol
+# Buyer panel: Programa dos Noivos: programa web de 6 semanas de conversas para quem vai casar, em português, R$ 299 por casal, pago pelo casal ou de presente por link
 
-**1 buy · 19 pass** (5% buy) out of 20 simulated buyers. Seed 125353, so the same cards can be dealt again.
+**0 buy · 20 pass** (0% buy) out of 20 simulated buyers. Seed 406632, so the same cards can be dealt again.
 
 These are simulated buyers, not customers. Use this to find objections and weak spots, then confirm the big ones with real people before you spend.
 
@@ -8,62 +8,59 @@ These are simulated buyers, not customers. Use this to find objections and weak 
 
 | group | buyers | buy rate |
 | --- | ---: | ---: |
-| Casal jovem morando junto (Brasil) | 7 | 14%  (thin) |
-| Casal estabelecido com filhos pequenos (Brasil e Portugal) | 5 | 0%  (thin) |
-| Casal urbano na Espanha | 4 | 0%  (thin) |
-| Casal urbano no México | 4 | 0%  (thin) |
+| Noivo ou noiva, casamento civil e festa (Brasil) | 8 | 0% |
+| Padrinho, madrinha, pais ou convidado que vai dar presente (Brasil) | 5 | 0%  (thin) |
+| Noivo ou noiva, casamento religioso com curso de noivos (Brasil) | 5 | 0%  (thin) |
+| Noivo ou noiva em Portugal | 2 | 0%  (thin) |
 
 ## By buying behaviour
 
 | group | buyers | buy rate |
 | --- | ---: | ---: |
-| Quem puxa os assuntos | 4 | 25%  (thin) |
-| Usa o ChatGPT para tudo | 3 | 0%  (thin) |
-| Assina apps de bem-estar | 3 | 0%  (thin) |
-| Aprende com curso | 2 | 0%  (thin) |
 | Cético com privacidade | 2 | 0%  (thin) |
+| Usa o ChatGPT para tudo | 2 | 0%  (thin) |
 | Compara com o grátis | 4 | 0%  (thin) |
-| Só paga por terapeuta | 2 | 0%  (thin) |
+| Quem puxa os assuntos | 3 | 0%  (thin) |
+| Gasta com o casamento sem medir | 3 | 0%  (thin) |
+| Só confia em igreja ou terapeuta | 3 | 0%  (thin) |
+| Presenteia em dinheiro | 3 | 0%  (thin) |
 
 ## By income
 
 | group | buyers | buy rate |
 | --- | ---: | ---: |
-| $52,000 to $90,000 | 7 | 14%  (thin) |
-| $90,000 and up | 7 | 0%  (thin) |
-| under $52,000 | 6 | 0%  (thin) |
+| $70,000 and up | 7 | 0%  (thin) |
+| under $47,000 | 6 | 0%  (thin) |
+| $47,000 to $70,000 | 7 | 0%  (thin) |
 
 ## Why they pass
 
 | reason | buyers | in their words |
 | --- | ---: | --- |
-| habit | 8 | "Se eu quiser um roteiro de conversa sobre dinheiro ou tarefas, peço pro ChatGPT de graça. Pagar R$ 199 por perguntas no app me parece algo que a gente abre três dias e esquece." (P001) · "Sou eu que puxo esses assuntos, mas com filhos pequenos a gente mal tem 20 minutos livres numa noite. Tenho medo de pagar e virar mais uma tarefa que só eu cobro." (P002) |
-| trust | 7 | "Ya pago apps de bienestar, pero para hablar de dinero y de tareas prefiero abrir ChatGPT con mi pareja o, si es serio, ir a un terapeuta. No veo por qué un programa de 8 semanas sería mejor que eso." (P003) · "Eu faria essas perguntas pro ChatGPT de graça e não pagaria por isso. Duvido que um combinado no app mude como a gente divide as contas." (P004) |
-| need | 2 | "Eu sou o que puxa o assunto, mas minha mulher foge dele, e um app com pergunta diária não muda isso. Com dois filhos pequenos a gente mal tem 20 minutos livres numa semana, e prefiro o ChatGPT de graça ou um terapeuta de verdade." (P015) · "Me gusta que tenga principio y fin, como un curso, pero para hablar de dinero y de la familia prefiero preguntarle al ChatGPT o, si fuera serio, ir a un terapeuta. Mi pareja tendría que responder cada día y eso ya me parece difícil de lograr." (P018) |
-| values | 1 | "Problema de casal eu levo para terapeuta, nao para app. R$ 199 por ano para algo que vira mais uma tarefa no celular a noite nao me convence." (P013) |
-| price | 1 | "Ya tengo un juego de preguntas gratis y me sirve. Pagar casi 200 reales al año por lo mismo, aunque tenga semanas y guion, no me convence todavía." (P020) |
+| trust | 8 | "Não quero guardar respostas sobre dinheiro e família num app que eu nunca ouvi falar. Essas conversas a gente já tem jantando, de graça." (P001) · "Lista de perguntas e ChatGPT eu acho de graça, e já tem o curso de noivos da igreja. Não vou pôr resposta íntima sobre dinheiro e família num app que eu nunca ouvi falar." (P003) |
+| price | 5 | "R$ 299 é muito para algo que eu consigo fazer com uma lista de perguntas grátis e o ChatGPT. Já tenho gasto demais com a festa e isso não parece prioridade." (P005) · "R$ 299 é muito pra algo que o curso de noivos da igreja já cobre e que eu consigo em lista de perguntas grátis ou no ChatGPT. Com a festa e os fornecedores, esse dinheiro já tem destino." (P011) |
+| habit | 4 | "Eu peço roteiro de conversa pro ChatGPT de graça, não pagaria R$ 299 por perguntas. E presente de casamento pra mim é dinheiro ou algo pra casa, não um programa." (P002) · "Eu até queria conversar essas coisas antes de casar, mas sou eu que puxo o assunto e meu parceiro está só na festa. Pagar R$ 299 para depois ele não responder a pergunta do dia é dinheiro parado." (P004) |
+| timing | 2 | "Com a festa para organizar eu não tenho cabeça nem tempo para 6 semanas de pergunta todo dia. O preço não me pesa, o que pesa é mais uma tarefa na lista antes do casamento." (P010) · "Com a festa para organizar não tenho cabeça nem tempo para 6 semanas de perguntas todos os dias. Gasto com o casamento sem medir, mas isto é mais uma tarefa na lista, e a conversa sobre quem paga o quê a gente acaba resolvendo à mesa." (P014) |
+| values | 1 | "Presente de casamento pra mim é dinheiro ou cota de lua de mel, estranho dar um programa. E pra nós mesmos, a gente conversa sobre isso de graça, não pagaria R$ 299 por perguntas." (P018) |
 
 ## Why they buy
 
 | reason | buyers | in their words |
 | --- | ---: | --- |
-| need | 1 | "Sou eu que puxo o assunto da divisão das contas e ele foge. Responder sozinho, sem ver a resposta do outro, pode ser mais fácil pra ele do que sentar e conversar, e o combinado escrito é o que falta pra gente parar de rediscutir a mesma coisa. Testaria na semana grátis e assinaria o anual se ele respondesse." (P010) |
 
 ## What would flip a no
 
-- Ver gente parecida com a gente contando que a conversa semanal funcionou, ou um mês inteiro grátis para testar com meu parceiro sem cartão.
-- Ver que a semana grátis fez minha parceira responder sozinha, sem eu cobrar, e que a conversa de 20 minutos cabe depois de os filhos dormirem.
-- Ver contenido de muestra muy concreto sobre dividir gastos, o que lo recomiende un psicólogo de verdad, y que mi pareja quiera probar la semana gratis.
-- Ver um casal de verdade dizendo que parou de brigar por dinheiro depois do programa, ou o programa inteiro grátis por mais tempo.
-- Ver que casais reais chegaram até a semana 8 e que o preço fica bem menor, ou que dá para testar mais de uma semana grátis.
-- Garantia clara de privacidade (respostas criptografadas, apagáveis, sem uso para publicidade) e um valor bem menor, ou reembolso fácil se pararmos de usar.
-- Ver que o parceiro entra e responde com facilidade (perguntas leves, 1 minuto) e poder testar com ele a semana grátis sem eu ter que insistir.
-- Ver que o roteiro da conversa de 20 minutos, montado com as respostas, é bem melhor que um jogo grátis, e que a minha mulher topou e aguentou as duas primeiras semanas sem eu ficar insistindo.
-- Garantia clara de privacidade (dados apagáveis, nada usado para anúncio) e reembolso se a gente não completar as duas primeiras semanas.
-- Ver que os dados são privados de verdade e que é bem melhor que pedir pro ChatGPT, com a semana grátis me mostrando isso.
-- Ver que las respuestas escondidas y el guion de 20 minutos arman algo que el juego gratis no hace, y poder probar varias semanas sin pagar.
-- Um psicologo de casal de verdade assinando o conteudo, ou algo bem mais barato, tipo R$ 60 por ano.
-
-Buyers say they would buy **1.0 times** in the first month on average.
+- Ver uma política de privacidade clara, saber que posso apagar tudo e testar uma semana grátis com meu noivo antes de pagar.
+- Se o casal pedisse isso na lista de presentes, ou se fosse bem mais barato e eu pudesse testar antes.
+- Ver um exemplo real do roteiro e do combinado escrito, uma garantia clara de privacidade (dá para apagar tudo) e um teste grátis de uma ou duas semanas antes de pagar.
+- Ver meu parceiro topar antes de pagar, ou um teste grátis de uma semana em que ele responda pelo menos três perguntas.
+- Ver um exemplo real do roteiro e do combinado montados com respostas de um casal, e um preço bem menor, perto de R$ 79, ou um teste grátis de uma semana.
+- Garantia clara de privacidade (dados apagáveis, sem uso comercial), um teste grátis de uma semana e ver que é melhor que uma lista grátis.
+- Ver um exemplo real das perguntas e do combinado escrito, ou ouvir de um casal conhecido que o programa fez diferença.
+- Ver uma amostra grátis de uma semana, saber claramente que os dados são privados e poder apagar tudo, e ter indicação de alguém que eu conheço que usou.
+- Ser indicado pelo padre ou por um terapeuta de confiança.
+- Uma versão curta, de 2 ou 3 semanas, ou que eu pudesse fazer depois da festa; ou ganhar de presente de um padrinho, sem ter de decidir.
+- Ver um exemplo real do roteiro montado com as respostas do casal e provar que é bem melhor que lista grátis, ou ganhar de presente dos padrinhos.
+- Padre ou o pessoal do curso de noivos da nossa paróquia indicando, ou um terapeuta de casal que eu conheça recomendando.
 
 20 buyers gave all four price answers. Run founder-pricing's van_westendorp.py on the answers folder.
