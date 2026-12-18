@@ -2,18 +2,18 @@
 etapa: brand
 veredito: continue
 data: 2026-12-18
-resumo: "Escolha do nome em aberto. Recomendado: Prometemos, que se diz e se escreve igual em português e espanhol e tem .com, .com.br, .pt e .es livres. Voz e aparência prontas: tema Specimen, papel aveia, tinta quase preta, Bodoni Moda e Geist."
+resumo: "Aprovada. O nome é Prometemos, igual em português e espanhol, com .com, .com.br, .pt e .es livres; tagline \"Combinem antes do sim.\" Tema Specimen: papel aveia, tinta quase preta, Bodoni Moda e Geist."
 ---
 
-# Marca: Programa dos Noivos (nome em escolha)
+# Marca: Prometemos
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-18
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-18
 >
-> Escolha do nome em aberto. Recomendado: Prometemos, que se diz e se escreve igual em português e espanhol e tem .com,
-> .com.br, .pt e .es livres. Voz e aparência prontas: tema Specimen, papel aveia, tinta quase preta, Bodoni Moda e Geist.
+> Aprovada. O nome é Prometemos, igual em português e espanhol, com .com, .com.br, .pt e .es livres; tagline "Combinem
+> antes do sim." Tema Specimen: papel aveia, tinta quase preta, Bodoni Moda e Geist.
 >
-> **Próximo passo:** quem acompanha o board escolhe o nome. Com a resposta, esta etapa grava o nome e a tagline no
-> `kickoff.json` e as Telas desenham com a marca abaixo.
+> **Próximo passo:** as Telas desenham o MVP com o nome Prometemos, o descritor "programa para noivos" e a aparência
+> abaixo. A busca nos registros de marca fica para antes da Graduação.
 
 Idiomas-alvo, pelo `market.md`: português do Brasil e de Portugal no lançamento, espanhol da Espanha na expansão. Inglês
 e México estão fora, então nenhum nome foi testado em inglês.
@@ -33,13 +33,13 @@ Ficaram três:
 | **Conversamos** | nós conversamos; diz o que o produto faz | fora do alvo | igual | nenhum app achado com o nome | `.app` e `.pt` livres; `.com`, `.com.br` e `.es` ocupados | sem conta achada na busca | longe dos concorrentes | Passou, com `conversamos.app` como domínio principal |
 | **Sim a Dois / Sí a Dos** | "sim a dois": o sim dito pelos dois | fora do alvo | "sí a dos", tradução direta | nenhum uso achado | `simadois.com`, `simadois.app`, `simadois.pt`, `siados.com` e `siados.es` livres; `simadois.com.br` ocupado | sem conta achada na busca | longe dos concorrentes | Passou, mas é um nome por idioma |
 
-**Recomendado: Prometemos.** É a mesma palavra em português e em espanhol, com o mesmo som e o mesmo sentido, e é o único
+**Escolhido: Prometemos**, a recomendação, escolhida no board em 2026-12-18. É a mesma palavra em português e em espanhol, com o mesmo som e o mesmo sentido, e é o único
 dos três com o domínio livre em todos os países de lançamento e de expansão. "Nós prometemos" é o que os noivos dizem no
 altar e no civil, e é também o que o programa produz: um combinado escrito pelos dois. O sujeito do nome é o casal, não o
 produto. Isso importa porque o app não pode prometer salvar a relação (lição `area-regulada`), e a copy nunca deve usar o
 nome como se fosse uma garantia do serviço.
 
-Risco do recomendado: "prometemos" também é palavra de slogan político na Espanha e em Portugal. Sozinho num anúncio, pode
+Risco do escolhido: "prometemos" também é palavra de slogan político na Espanha e em Portugal. Sozinho num anúncio, pode
 soar a campanha; com o descritor ("programa para noivos") e o papel aveia com a Bodoni, lê como papelaria de casamento.
 
 **O que deu e o que não deu para consultar.** Domínios: consulta DNS e `whois` de 2026-12-18 (`registro.br` para `.com.br`
@@ -128,6 +128,6 @@ ou coração.
 
 ## Perguntas em aberto
 
-- **Nome:** Prometemos, Conversamos ou Sim a Dois / Sí a Dos. Pergunta enviada ao board.
+- **Nome:** decidido, Prometemos. Conversamos (`conversamos.app`) fica como reserva se a busca de marca barrar o nome.
 - Busca nos registros de marca (INPI, EUIPO, OEPM e WIPO) e conferência dos perfis nas redes ficam para antes do
   `/graduate`, por quem for registrar.
