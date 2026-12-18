@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Pagar R$ 24,90 por mês para anotar o que eu bebo não fecha pra mim. Eu bebo toda noite sem contar, e duvido que vou abrir o app duas vezes por dia depois da primeira semana.",
+  "objection": "Anotar dose toda noite é trabalho, e eu sei que paro na segunda semana. Aí fico pagando por algo que não uso, e o relatório de domingo só vai me mostrar o que eu já sei.",
+  "would_change_my_mind": "Um preço bem menor, tipo R$ 9 a R$ 10 por mês, ou um plano grátis que funcione de verdade, além de o registro ser quase automático (lembrete à noite, um toque só).",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

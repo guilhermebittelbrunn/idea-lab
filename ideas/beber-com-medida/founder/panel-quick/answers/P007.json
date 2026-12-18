@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não confio em guardar quanto eu bebo num site que não conheço, mesmo com apelido. Se eu quiser reduzir, uso uma anotação no celular, que não me custa nada e ninguém vê.",
+  "objection": "Dado de saúde e de bebida numa marca nova, sem eu saber quem está por trás nem para onde vão esses registros.",
+  "would_change_my_mind": "Ver quem está por trás (médico ou instituição conhecida), política clara de dados e poder exportar e apagar tudo, além de uma recomendação de alguém em quem eu confio.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 40,
+  "price_too_expensive": 80
+}

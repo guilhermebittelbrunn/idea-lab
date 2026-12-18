@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Callum",
+  "age": 27,
+  "segment": "Profissional estabelecido",
+  "income": 108000,
+  "behaviour": "Já tentou parar e voltou",
+  "behaviour_how": "Fez um desafio de janeiro ou um mês sem beber e voltou ao padrão.",
+  "objection": "Vou cancelar depois dos 30 dias de lições",
+  "habit": "você abre um vinho quase toda noite para relaxar depois do trabalho"
+ },
+ {
+  "id": "P002",
+  "name": "Chloe",
+  "age": 49,
+  "segment": "Renda alta",
+  "income": 198000,
+  "behaviour": "Exagera no fim de semana",
+  "behaviour_how": "Durante a semana quase não bebe, mas no sábado a cerveja vira seis.",
+  "objection": "Eu me viro sozinho, não preciso de programa",
+  "habit": "você já fez o desafio de janeiro sem beber e voltou em fevereiro"
+ },
+ {
+  "id": "P003",
+  "name": "Theo",
+  "age": 51,
+  "segment": "Renda alta",
+  "income": 278000,
+  "behaviour": "Exagera no fim de semana",
+  "behaviour_how": "Durante a semana quase não bebe, mas no sábado a cerveja vira seis.",
+  "objection": "Vou cancelar depois dos 30 dias de lições",
+  "habit": "você já fez o desafio de janeiro sem beber e voltou em fevereiro"
+ },
+ {
+  "id": "P004",
+  "name": "Raj",
+  "age": 42,
+  "segment": "Profissional estabelecido",
+  "income": 71000,
+  "behaviour": "Bebe todo dia um pouco",
+  "behaviour_how": "Uma ou duas taças de vinho ou latas de cerveja toda noite, e nunca contou.",
+  "objection": "Dá para anotar as doses no bloco de notas ou no ModeraSP, de graça",
+  "habit": "você já fez o desafio de janeiro sem beber e voltou em fevereiro"
+ },
+ {
+  "id": "P005",
+  "name": "Amara",
+  "age": 26,
+  "segment": "Profissional estabelecido",
+  "income": 123000,
+  "behaviour": "Bebe por evento social",
+  "behaviour_how": "Happy hour, churrasco, aniversário: bebe porque todo mundo bebe.",
+  "objection": "Vou cancelar depois dos 30 dias de lições",
+  "habit": "você sente a ressaca e o sono ruim comendo seu domingo"
+ },
+ {
+  "id": "P006",
+  "name": "Mira",
+  "age": 35,
+  "segment": "Profissional estabelecido",
+  "income": 127000,
+  "behaviour": "Já tentou parar e voltou",
+  "behaviour_how": "Fez um desafio de janeiro ou um mês sem beber e voltou ao padrão.",
+  "objection": "Não confio em guardar quanto eu bebo num site novo",
+  "habit": "você usa o celular para tudo, inclusive anotar gastos"
+ },
+ {
+  "id": "P007",
+  "name": "Lina",
+  "age": 53,
+  "segment": "Renda alta",
+  "income": 222000,
+  "behaviour": "Desconfia de app de saúde",
+  "behaviour_how": "Não gosta de entregar dado de saúde a uma marca que não conhece.",
+  "objection": "Não confio em guardar quanto eu bebo num site novo",
+  "habit": "você sente a ressaca e o sono ruim comendo seu domingo"
+ },
+ {
+  "id": "P008",
+  "name": "Adrian",
+  "age": 30,
+  "segment": "Profissional em início de carreira",
+  "income": 30000,
+  "behaviour": "Bebe por evento social",
+  "behaviour_how": "Happy hour, churrasco, aniversário: bebe porque todo mundo bebe.",
+  "objection": "R$ 24,90 por mês para anotar o que eu bebo é caro",
+  "habit": "você usa o celular para tudo, inclusive anotar gastos"
+ },
+ {
+  "id": "P009",
+  "name": "Yara",
+  "age": 48,
+  "segment": "Profissional estabelecido",
+  "income": 126000,
+  "behaviour": "Bebe todo dia um pouco",
+  "behaviour_how": "Uma ou duas taças de vinho ou latas de cerveja toda noite, e nunca contou.",
+  "objection": "Vou cancelar depois dos 30 dias de lições",
+  "habit": "você sente a ressaca e o sono ruim comendo seu domingo"
+ },
+ {
+  "id": "P010",
+  "name": "Luis",
+  "age": 49,
+  "segment": "Profissional estabelecido",
+  "income": 110000,
+  "behaviour": "Bebe todo dia um pouco",
+  "behaviour_how": "Uma ou duas taças de vinho ou latas de cerveja toda noite, e nunca contou.",
+  "objection": "Vou cancelar depois dos 30 dias de lições",
+  "habit": "você sai com colegas na sexta e a conta sempre passa do que planejou"
+ },
+ {
+  "id": "P011",
+  "name": "Esme",
+  "age": 31,
+  "segment": "Renda alta",
+  "income": 169000,
+  "behaviour": "Desconfia de app de saúde",
+  "behaviour_how": "Não gosta de entregar dado de saúde a uma marca que não conhece.",
+  "objection": "Não confio em guardar quanto eu bebo num site novo",
+  "habit": "você usa o celular para tudo, inclusive anotar gastos"
+ },
+ {
+  "id": "P012",
+  "name": "Lena",
+  "age": 44,
+  "segment": "Profissional em início de carreira",
+  "income": 42000,
+  "behaviour": "Bebe por evento social",
+  "behaviour_how": "Happy hour, churrasco, aniversário: bebe porque todo mundo bebe.",
+  "objection": "Eu me viro sozinho, não preciso de programa",
+  "habit": "você sente a ressaca e o sono ruim comendo seu domingo"
+ },
+ {
+  "id": "P013",
+  "name": "Ines",
+  "age": 33,
+  "segment": "Profissional estabelecido",
+  "income": 103000,
+  "behaviour": "Usa app grátis ou planilha",
+  "behaviour_how": "Anota doses no bloco de notas ou usa um app grátis e só paga se houver algo a mais.",
+  "objection": "Eu me viro sozinho, não preciso de programa",
+  "habit": "você já fez o desafio de janeiro sem beber e voltou em fevereiro"
+ },
+ {
+  "id": "P014",
+  "name": "Harper",
+  "age": 35,
+  "segment": "Profissional em início de carreira",
+  "income": 48000,
+  "behaviour": "Exagera no fim de semana",
+  "behaviour_how": "Durante a semana quase não bebe, mas no sábado a cerveja vira seis.",
+  "objection": "R$ 24,90 por mês para anotar o que eu bebo é caro",
+  "habit": "você sai com colegas na sexta e a conta sempre passa do que planejou"
+ },
+ {
+  "id": "P015",
+  "name": "Andre",
+  "age": 52,
+  "segment": "Profissional em início de carreira",
+  "income": 66000,
+  "behaviour": "Já tentou parar e voltou",
+  "behaviour_how": "Fez um desafio de janeiro ou um mês sem beber e voltou ao padrão.",
+  "objection": "Dá para anotar as doses no bloco de notas ou no ModeraSP, de graça",
+  "habit": "você já fez o desafio de janeiro sem beber e voltou em fevereiro"
+ },
+ {
+  "id": "P016",
+  "name": "Nia",
+  "age": 30,
+  "segment": "Profissional em início de carreira",
+  "income": 30000,
+  "behaviour": "Usa app grátis ou planilha",
+  "behaviour_how": "Anota doses no bloco de notas ou usa um app grátis e só paga se houver algo a mais.",
+  "objection": "Dá para anotar as doses no bloco de notas ou no ModeraSP, de graça",
+  "habit": "você abre um vinho quase toda noite para relaxar depois do trabalho"
+ },
+ {
+  "id": "P017",
+  "name": "Lucia",
+  "age": 29,
+  "segment": "Profissional estabelecido",
+  "income": 147000,
+  "behaviour": "Desconfia de app de saúde",
+  "behaviour_how": "Não gosta de entregar dado de saúde a uma marca que não conhece.",
+  "objection": "Vou cancelar depois dos 30 dias de lições",
+  "habit": "você abre um vinho quase toda noite para relaxar depois do trabalho"
+ },
+ {
+  "id": "P018",
+  "name": "Olivia",
+  "age": 25,
+  "segment": "Profissional em início de carreira",
+  "income": 39000,
+  "behaviour": "Exagera no fim de semana",
+  "behaviour_how": "Durante a semana quase não bebe, mas no sábado a cerveja vira seis.",
+  "objection": "Eu me viro sozinho, não preciso de programa",
+  "habit": "você abre um vinho quase toda noite para relaxar depois do trabalho"
+ },
+ {
+  "id": "P019",
+  "name": "Dana",
+  "age": 32,
+  "segment": "Profissional estabelecido",
+  "income": 117000,
+  "behaviour": "Exagera no fim de semana",
+  "behaviour_how": "Durante a semana quase não bebe, mas no sábado a cerveja vira seis.",
+  "objection": "Prefiro app na loja do celular a um site",
+  "habit": "você sai com colegas na sexta e a conta sempre passa do que planejou"
+ },
+ {
+  "id": "P020",
+  "name": "Tariq",
+  "age": 26,
+  "segment": "Profissional em início de carreira",
+  "income": 57000,
+  "behaviour": "Bebe todo dia um pouco",
+  "behaviour_how": "Uma ou duas taças de vinho ou latas de cerveja toda noite, e nunca contou.",
+  "objection": "R$ 24,90 por mês para anotar o que eu bebo é caro",
+  "habit": "você sente a ressaca e o sono ruim comendo seu domingo"
+ }
+]
