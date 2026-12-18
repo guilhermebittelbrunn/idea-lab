@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No sé si el juez acepta ese informe y encima me piden meter los datos y fotos de mis hijos en una app. Con mi sueldo, 65 dólares al año por algo que ni siquiera promete valer como prueba no me convence; lo de las cambios de fin de semana lo arreglo por WhatsApp.",
+  "objection": "No garantiza que el juez acepte el informe, y no sé qué hacen con los datos de mis hijos. Además el otro padre tendría que aceptar usarlo también.",
+  "would_change_my_mind": "Que mi abogado me dijera que un informe así le sirve en mi país, y una política de privacidad clara y corta, con los datos de los niños protegidos. Con una versión gratis para probar.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 65
+}

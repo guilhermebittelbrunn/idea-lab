@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Con 12.000 al año, 65 dólares es mucho para algo que depende de que mi ex también lo use, y él rechaza todo lo que propongo. Pago yo y el otro ni lo abre.",
+  "objection": "Pago una suscripción y encima necesito que el otro padre acepte la invitación y pague la suya. Si no entra, no sirve para nada.",
+  "would_change_my_mind": "Que yo pudiera usarlo solo, con mis propios registros y recibos, sin que el otro tenga que aceptar nada, y a un precio de unos 20 dólares al año.",
+  "price_too_cheap": 8,
+  "price_cheap": 18,
+  "price_expensive": 35,
+  "price_too_expensive": 55
+}
