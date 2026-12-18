@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já fui chamada pela portaria por falta de nome na lista e isso me tira o sono por causa da avaliação. Testaria no grátis e pagaria R$ 29 num imóvel se a lista saísse no formato exato da portaria do meu prédio.",
+  "objection": "R$ 29 por imóvel por mês é caro para quem aluga poucas vezes, e não sei se meu prédio aceita o formato que eles gerariam.",
+  "would_change_my_mind": "Ver a lista pronta no modelo da minha portaria funcionando num teste, e uma opção de pagar só nos meses com reserva.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

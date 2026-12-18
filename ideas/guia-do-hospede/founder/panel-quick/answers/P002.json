@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Tenho 1 imóvel só, então o grátis me serviria no guia, mas a lista da portaria é o que eu pagaria e não sei se o porteiro aceita o formato. R$ 29 por mês por um imóvel que me dá poucas reservas não fecha a conta sem eu ver funcionando.",
+  "objection": "O porteiro do meu prédio não aceita nada fora do formato dele. Se o formato sair errado, eu pago e continuo mandando a lista na mão.",
+  "would_change_my_mind": "Testar grátis a lista da portaria com o formato do meu prédio e o porteiro aceitando uma vez, antes de pagar.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

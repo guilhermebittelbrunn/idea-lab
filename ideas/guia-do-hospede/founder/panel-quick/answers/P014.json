@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já montei meu formulário no Google e funciona, então não vejo por que pagar para trocar. E o porteiro do meu prédio só aceita do jeito dele, não ia ser um formato novo que ia resolver.",
+  "objection": "Como sei que a lista sai no formato que a minha portaria exige? Cada prédio tem o seu modelo, e se o porteiro recusar eu paguei à toa e ainda refaço na mão.",
+  "would_change_my_mind": "Ver a lista pronta aceita pela portaria do meu prédio, de graça, antes de pagar qualquer coisa.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

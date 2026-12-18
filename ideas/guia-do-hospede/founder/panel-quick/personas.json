@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Ana",
+  "age": 45,
+  "segment": "Pequeno gestor de 4 a 5 imóveis",
+  "income": 186000,
+  "behaviour": "Desconfia de pedir documento",
+  "behaviour_how": "Teme LGPD e que o hóspede reclame de mandar documento por link.",
+  "objection": "O porteiro do meu prédio não aceita nada fora do formato dele",
+  "habit": "você responde hóspede no chat do Airbnb entre uma tarefa e outra"
+ },
+ {
+  "id": "P002",
+  "name": "Dev",
+  "age": 35,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 50000,
+  "behaviour": "Sensível a preço",
+  "behaviour_how": "Só paga se a economia de tempo ficar clara e não troca grátis por pago sem ver.",
+  "objection": "O porteiro do meu prédio não aceita nada fora do formato dele",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P003",
+  "name": "Malik",
+  "age": 25,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 57000,
+  "behaviour": "Desconfia de pedir documento",
+  "behaviour_how": "Teme LGPD e que o hóspede reclame de mandar documento por link.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P004",
+  "name": "Ivy",
+  "age": 49,
+  "segment": "Pequeno gestor de 4 a 5 imóveis",
+  "income": 188000,
+  "behaviour": "Perfeccionista com avaliação",
+  "behaviour_how": "Cuida de cada detalhe porque nota ruim derruba o anúncio.",
+  "objection": "R$ 29 por imóvel por mês é caro para quem aluga poucas vezes",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P005",
+  "name": "Sam",
+  "age": 27,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 112000,
+  "behaviour": "Resolve tudo no WhatsApp",
+  "behaviour_how": "Pede os dados pelo chat e copia para o porteiro, sem querer instalar nada.",
+  "objection": "R$ 29 por imóvel por mês é caro para quem aluga poucas vezes",
+  "habit": "você responde hóspede no chat do Airbnb entre uma tarefa e outra"
+ },
+ {
+  "id": "P006",
+  "name": "Priya",
+  "age": 37,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 81000,
+  "behaviour": "Perfeccionista com avaliação",
+  "behaviour_how": "Cuida de cada detalhe porque nota ruim derruba o anúncio.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece",
+  "habit": "você participa de um grupo de anfitriões no WhatsApp"
+ },
+ {
+  "id": "P007",
+  "name": "Dana",
+  "age": 42,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 86000,
+  "behaviour": "Resolve tudo no WhatsApp",
+  "behaviour_how": "Pede os dados pelo chat e copia para o porteiro, sem querer instalar nada.",
+  "objection": "O porteiro do meu prédio não aceita nada fora do formato dele",
+  "habit": "você manda a senha do Wi-Fi e o código da porta por mensagem a cada reserva"
+ },
+ {
+  "id": "P008",
+  "name": "Ezra",
+  "age": 52,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 80000,
+  "behaviour": "Sensível a preço",
+  "behaviour_how": "Só paga se a economia de tempo ficar clara e não troca grátis por pago sem ver.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece",
+  "habit": "você manda a senha do Wi-Fi e o código da porta por mensagem a cada reserva"
+ },
+ {
+  "id": "P009",
+  "name": "June",
+  "age": 65,
+  "segment": "Dono de 2 ou 3 imóveis",
+  "income": 108000,
+  "behaviour": "Resolve tudo no WhatsApp",
+  "behaviour_how": "Pede os dados pelo chat e copia para o porteiro, sem querer instalar nada.",
+  "objection": "R$ 29 por imóvel por mês é caro para quem aluga poucas vezes",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P010",
+  "name": "Daniel",
+  "age": 60,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 92000,
+  "behaviour": "Sensível a preço",
+  "behaviour_how": "Só paga se a economia de tempo ficar clara e não troca grátis por pago sem ver.",
+  "objection": "R$ 29 por imóvel por mês é caro para quem aluga poucas vezes",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P011",
+  "name": "Caleb",
+  "age": 40,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 54000,
+  "behaviour": "Já usa Google Forms ou planilha",
+  "behaviour_how": "Montou um formulário próprio e acha que está bom.",
+  "objection": "Já resolvo com WhatsApp e Google Forms de graça",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P012",
+  "name": "Hugo",
+  "age": 26,
+  "segment": "Dono de 2 ou 3 imóveis",
+  "income": 142000,
+  "behaviour": "Aluga poucas vezes por mês",
+  "behaviour_how": "Tem datas esparsas e pouco volume de reservas.",
+  "objection": "R$ 29 por imóvel por mês é caro para quem aluga poucas vezes",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P013",
+  "name": "Julian",
+  "age": 42,
+  "segment": "Pequeno gestor de 4 a 5 imóveis",
+  "income": 173000,
+  "behaviour": "Resolve tudo no WhatsApp",
+  "behaviour_how": "Pede os dados pelo chat e copia para o porteiro, sem querer instalar nada.",
+  "objection": "O porteiro do meu prédio não aceita nada fora do formato dele",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P014",
+  "name": "Felix",
+  "age": 43,
+  "segment": "Dono de 2 ou 3 imóveis",
+  "income": 170000,
+  "behaviour": "Já usa Google Forms ou planilha",
+  "behaviour_how": "Montou um formulário próprio e acha que está bom.",
+  "objection": "O porteiro do meu prédio não aceita nada fora do formato dele",
+  "habit": "você responde hóspede no chat do Airbnb entre uma tarefa e outra"
+ },
+ {
+  "id": "P015",
+  "name": "Arjun",
+  "age": 40,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 61000,
+  "behaviour": "Resolve tudo no WhatsApp",
+  "behaviour_how": "Pede os dados pelo chat e copia para o porteiro, sem querer instalar nada.",
+  "objection": "Não quero mais uma ferramenta para aprender",
+  "habit": "você responde hóspede no chat do Airbnb entre uma tarefa e outra"
+ },
+ {
+  "id": "P016",
+  "name": "Lucia",
+  "age": 57,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 107000,
+  "behaviour": "Aluga poucas vezes por mês",
+  "behaviour_how": "Tem datas esparsas e pouco volume de reservas.",
+  "objection": "Já resolvo com WhatsApp e Google Forms de graça",
+  "habit": "você responde hóspede no chat do Airbnb entre uma tarefa e outra"
+ },
+ {
+  "id": "P017",
+  "name": "Clara",
+  "age": 62,
+  "segment": "Dono de 2 ou 3 imóveis",
+  "income": 202000,
+  "behaviour": "Perfeccionista com avaliação",
+  "behaviour_how": "Cuida de cada detalhe porque nota ruim derruba o anúncio.",
+  "objection": "Já resolvo com WhatsApp e Google Forms de graça",
+  "habit": "você responde hóspede no chat do Airbnb entre uma tarefa e outra"
+ },
+ {
+  "id": "P018",
+  "name": "Amara",
+  "age": 29,
+  "segment": "Dono de 1 imóvel (renda extra)",
+  "income": 57000,
+  "behaviour": "Sensível a preço",
+  "behaviour_how": "Só paga se a economia de tempo ficar clara e não troca grátis por pago sem ver.",
+  "objection": "O Airbnb ou meu PMS vão fazer isso de graça",
+  "habit": "você já foi chamado pela portaria porque faltava um nome na lista"
+ },
+ {
+  "id": "P019",
+  "name": "Rohan",
+  "age": 60,
+  "segment": "Dono de 2 ou 3 imóveis",
+  "income": 208000,
+  "behaviour": "Já usa Google Forms ou planilha",
+  "behaviour_how": "Montou um formulário próprio e acha que está bom.",
+  "objection": "O porteiro do meu prédio não aceita nada fora do formato dele",
+  "habit": "você responde hóspede no chat do Airbnb entre uma tarefa e outra"
+ },
+ {
+  "id": "P020",
+  "name": "Wes",
+  "age": 49,
+  "segment": "Dono de 2 ou 3 imóveis",
+  "income": 148000,
+  "behaviour": "Aluga poucas vezes por mês",
+  "behaviour_how": "Tem datas esparsas e pouco volume de reservas.",
+  "objection": "O Airbnb ou meu PMS vão fazer isso de graça",
+  "habit": "você participa de um grupo de anfitriões no WhatsApp"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu alugo poucas vezes por mês e já resolvo com WhatsApp e um formulário grátis. Pagar R$ 29 por mês por um imóvel que fica parado boa parte do tempo não faz sentido pra mim.",
+  "objection": "Com pouca reserva, o trabalho que isso economiza é quase nenhum, e R$ 29 todo mês pesa mais que o formulário que eu já uso de graça.",
+  "would_change_my_mind": "Se a lista da portaria e o código liberado no dia também fossem de graça para 1 imóvel, ou se a cobrança fosse só no mês em que eu tivesse reserva.",
+  "price_too_cheap": 5,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 29
+}

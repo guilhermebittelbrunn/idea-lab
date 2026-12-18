@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Alugo poucas vezes por mês, então R$ 29 por imóvel é caro pro volume que eu tenho. Pra 2 ou 3 imóveis com poucas reservas, mando o nome pela portaria no WhatsApp mesmo.",
+  "objection": "R$ 29 por imóvel por mês é caro pra quem aluga pouco; vou pagar mensalidade em mês que talvez nem tenha hóspede.",
+  "would_change_my_mind": "Cobrança só por reserva ou por estadia, ou um plano bem mais barato que só cobre os meses em que usei.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 29
+}

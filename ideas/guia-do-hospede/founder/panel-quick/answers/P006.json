@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Tenho um imóvel só e a portaria me pede a lista por WhatsApp, que eu já mando na mão em dois minutos. Pagar R$ 29 por mês para isso não compensa, e se o hóspede estranhar o link eu pego nota ruim.",
+  "objection": "O hóspede não vai querer subir documento num site que não conhece, e se isso irrita ele antes de chegar, a avaliação cai por causa de uma ferramenta minha.",
+  "would_change_my_mind": "Ver outros anfitriões do meu grupo usando há meses sem reclamação de hóspede, e um teste grátis da lista da portaria no formato do meu prédio.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

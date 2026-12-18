@@ -1,0 +1,81 @@
+{
+  "business": "Guia do Hóspede (guia da casa por link e lista da portaria)",
+  "target": "Anfitrião de temporada com 1 a 5 imóveis, sem PMS, que aluga apartamento em prédio com portaria",
+  "where": "Brasil: capitais e cidades de praia, anúncios no Airbnb e Booking",
+  "age": [
+    25,
+    65
+  ],
+  "segments": [
+    {
+      "name": "Dono de 1 imóvel (renda extra)",
+      "share": 0.55,
+      "income": [
+        48000,
+        120000
+      ]
+    },
+    {
+      "name": "Dono de 2 ou 3 imóveis",
+      "share": 0.3,
+      "income": [
+        90000,
+        220000
+      ]
+    },
+    {
+      "name": "Pequeno gestor de 4 a 5 imóveis",
+      "share": 0.15,
+      "income": [
+        120000,
+        300000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Resolve tudo no WhatsApp",
+      "share": 0.25,
+      "how": "Pede os dados pelo chat e copia para o porteiro, sem querer instalar nada."
+    },
+    {
+      "name": "Já usa Google Forms ou planilha",
+      "share": 0.15,
+      "how": "Montou um formulário próprio e acha que está bom."
+    },
+    {
+      "name": "Sensível a preço",
+      "share": 0.2,
+      "how": "Só paga se a economia de tempo ficar clara e não troca grátis por pago sem ver."
+    },
+    {
+      "name": "Perfeccionista com avaliação",
+      "share": 0.15,
+      "how": "Cuida de cada detalhe porque nota ruim derruba o anúncio."
+    },
+    {
+      "name": "Aluga poucas vezes por mês",
+      "share": 0.15,
+      "how": "Tem datas esparsas e pouco volume de reservas."
+    },
+    {
+      "name": "Desconfia de pedir documento",
+      "share": 0.1,
+      "how": "Teme LGPD e que o hóspede reclame de mandar documento por link."
+    }
+  ],
+  "objections": [
+    "Já resolvo com WhatsApp e Google Forms de graça",
+    "O porteiro do meu prédio não aceita nada fora do formato dele",
+    "R$ 29 por imóvel por mês é caro para quem aluga poucas vezes",
+    "O hóspede não vai querer subir documento num site que não conhece",
+    "O Airbnb ou meu PMS vão fazer isso de graça",
+    "Não quero mais uma ferramenta para aprender"
+  ],
+  "habits": [
+    "você responde hóspede no chat do Airbnb entre uma tarefa e outra",
+    "você já foi chamado pela portaria porque faltava um nome na lista",
+    "você manda a senha do Wi-Fi e o código da porta por mensagem a cada reserva",
+    "você participa de um grupo de anfitriões no WhatsApp"
+  ]
+}

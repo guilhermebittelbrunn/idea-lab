@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho meu formulário e uma planilha e acho que está bom. A lista da portaria eu mando pelo WhatsApp em dois minutos, então pagar mensalidade por isso não faz sentido pra mim.",
+  "objection": "Tenho só 1 imóvel e já resolvo de graça com Google Forms e WhatsApp. Pagar R$ 29 por mês pra economizar dois minutos não compensa, e ainda teria que confiar em documento de hóspede num sistema novo.",
+  "would_change_my_mind": "Se a portaria do meu prédio aceitasse a lista só nesse formato e eu parasse de levar bronca por falta de nome, eu pagaria. Teria que ser claramente melhor que meu formulário, sem eu ter que refazer nada.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

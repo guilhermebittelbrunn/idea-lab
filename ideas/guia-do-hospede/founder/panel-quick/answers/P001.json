@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já tenho meu jeito: peço o nome e o documento no chat do Airbnb e passo pro porteiro. Mandar o hóspede preencher documento num link de uma empresa que eu não conheço me dá medo de LGPD e de ele reclamar.",
+  "objection": "O porteiro não aceita nada fora do formato dele, e eu teria que provar que o formato sai certo. Além disso, ter dado de documento de hóspede num sistema de terceiro é problema meu se vazar.",
+  "would_change_my_mind": "Ver funcionando com a portaria do meu prédio, com o formato dela, e uma explicação simples de LGPD que eu possa mostrar ao hóspede.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}
