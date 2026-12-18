@@ -2,7 +2,7 @@
 etapa: monetize
 veredito: continue
 data: 2026-12-18
-resumo: "Aprovada: compra única de R$ 199 no Brasil (US$ 34) e € 39 em Portugal (US$ 42), paga depois de uma semana grátis. Cada casal deixa US$ 29 (85%); o equilíbrio vem com 2 vendas por mês. Falta escolher o modelo de cobrança."
+resumo: "Aprovada: compra única de R$ 199 no Brasil (US$ 34) e € 39 em Portugal (US$ 42), paga depois de uma semana grátis. Cada casal deixa US$ 29 (85%); o equilíbrio vem com 2 vendas por mês. Modelo escolhido no board."
 ---
 
 # Monetização: Programa do Casal (versão para noivos)
@@ -10,10 +10,10 @@ resumo: "Aprovada: compra única de R$ 199 no Brasil (US$ 34) e € 39 em Portug
 > **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-18
 >
 > Aprovada: compra única de R$ 199 no Brasil (US$ 34) e € 39 em Portugal (US$ 42), paga depois de uma semana grátis.
-> Cada casal deixa US$ 29 (85%); o equilíbrio vem com 2 vendas por mês. Falta escolher o modelo de cobrança.
+> Cada casal deixa US$ 29 (85%); o equilíbrio vem com 2 vendas por mês. Modelo escolhido no board.
 >
-> **Próximo passo:** quem acompanha o board escolhe o modelo de cobrança. Com a resposta, a Monetização fecha os planos
-> e o SEO calcula o custo máximo de aquisição sobre a margem de US$ 29 por casal.
+> **Próximo passo:** o SEO calcula o custo máximo de aquisição sobre a margem de US$ 29 por casal, e as Telas desenham
+> a semana grátis, o pagamento único e o convite do parceiro, sem página de presente.
 
 Câmbio de 2026-12-16: US$ 1 = R$ 5,77 e € 1 = R$ 6,15
 ([Brasil 61](https://brasil61.com/n/preco-do-dolar-fecha-em-r-5-77-e-euro-encerra-a-r-6-15-bras2617642)). As
@@ -21,7 +21,7 @@ consultas na web são de 2026-12-18.
 
 ## Modelo de cobrança
 
-**Recomendado: compra única pelo casal, com a semana 1 grátis antes do pagamento.** Os dois fazem a primeira semana
+**Escolhido: compra única pelo casal, com a semana 1 grátis antes do pagamento.** Os dois fazem a primeira semana
 juntos; para seguir, quem puxa os assuntos paga uma vez e o programa libera as outras cinco. O presente por link sai do
 MVP.
 
@@ -35,13 +35,14 @@ Por que este modelo:
   casamento é dinheiro ou cota. Tirá-lo corta do MVP a página pública de presente, parte dos 2 dias que a Triagem
   contou para ela e para a compra avulsa, e afasta a conta de 10 dias do limite da nota 4 em Tamanho.
 
-A escolha está em aberto: é a pergunta desta etapa.
+Foi a opção recomendada, e quem acompanha o board a escolheu em 2026-12-18 (compra única com semana 1 grátis, sem
+presente no MVP).
 
 ## Modelos comparados
 
 | Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 | --- | --- | --- | --- |
-| **Compra única, semana 1 grátis** (recomendado) | um dos noivos | Brasil: R$ 199 (US$ 34,49). Portugal: € 39, R$ 239,85 (US$ 41,57) | Mrs & Mrs, US$ 99 por casal, compra única ([Payhip](https://payhip.com/MrsAndMrs)); Ascension Press, US$ 52,95 ([Ascension Press](https://ascensionpress.com/es/products/joy-filled-marriage-couples-set-online-course)) |
+| **Compra única, semana 1 grátis** (escolhido) | um dos noivos | Brasil: R$ 199 (US$ 34,49). Portugal: € 39, R$ 239,85 (US$ 41,57) | Mrs & Mrs, US$ 99 por casal, compra única ([Payhip](https://payhip.com/MrsAndMrs)); Ascension Press, US$ 52,95 ([Ascension Press](https://ascensionpress.com/es/products/joy-filled-marriage-couples-set-online-course)) |
 | Compra única com presente por link | um dos noivos ou um convidado | igual à de cima por casal; nenhum dos 31 convidados do painel comprou | Joy vende aconselhamento pré-marital como presente, em inglês ([Joy](https://withjoy.com/blog/ours-couples-therapy/)) |
 | Assinatura mensal enquanto usa | um dos noivos | Brasil: R$ 49,90 por 2 meses, R$ 99,80 (US$ 17,30). Portugal: € 9,90 por 2 meses, € 19,80 (US$ 21,10) | CoupleZing, R$ 14,90 por mês; Nurtr, R$ 62,90 por ano (`founder/competitors.md`) |
 | Pacote para quem revende | cerimonialista ou terapeuta, que dá ao casal | pacote de 10 casais por R$ 990 (R$ 99 por casal, US$ 17,16). Por cerimonialista, com 1 a 2 pacotes no ano: R$ 990 a R$ 1.980 (US$ 172 a 343) | nenhum concorrente com pacote achado; nenhum cerimonialista foi consultado (sem aceite verificado desde o rascunho) |
@@ -53,7 +54,7 @@ exige venda um a um, que derruba Operação enxuta, e não tem nenhuma evidênci
 
 ## Planos
 
-Com o modelo recomendado:
+Com o modelo escolhido:
 
 | Plano | O que inclui | Para quem |
 | --- | --- | --- |
@@ -149,6 +150,4 @@ Fora do MVP.
 
 ## Perguntas em aberto
 
-- **Modelo de cobrança** (pergunta no board): compra única com semana grátis (recomendado), compra única com presente por
-  link no MVP, assinatura mensal ou pacote para quem revende.
 - Para a Decisão: se a conta da Stripe no Brasil terá Pix, e a faixa real do Simples Nacional com um contador.
