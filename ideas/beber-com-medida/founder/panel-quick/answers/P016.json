@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já anoto as doses no bloco de notas ou num app grátis, e R$ 24,90 por mês por isso é caro para o que eu ganho. Gosto da ideia do plano pra festa, mas não pagaria todo mês.",
+  "objection": "Eu consigo fazer quase tudo isso de graça com planilha ou app grátis, então pagar mensalidade não faz sentido.",
+  "would_change_my_mind": "Uma versão grátis que já me deixe registrar doses e ver a meta, com o pago só para a revisão semanal e as lições, por uns R$ 9 a R$ 10 por mês.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

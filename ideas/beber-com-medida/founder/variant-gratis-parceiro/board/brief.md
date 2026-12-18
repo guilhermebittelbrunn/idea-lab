@@ -1,0 +1,10 @@
+# Beber com Medida, versão grátis com parceiro
+
+- What it is: um site para quem bebe acima do que gostaria e quer reduzir sem parar de vez. O registro de doses e a meta semanal são grátis para sempre. O plano pago traz o plano para cada evento (festa, churrasco), a revisão de domingo com sono, humor, dinheiro e calorias poupados, o PDF para levar à consulta e as 30 lições. Cada pessoa pode convidar um parceiro de meta (cônjuge, amigo), que recebe a revisão da semana por link, sem conta.
+- Who it is for: adultos de 25 a 55 anos no Brasil, com Portugal em seguida. Quem tem dependência fica fora: o cadastro aplica o AUDIT-C e encaminha para ajuda médica.
+- What it sells, at what price: registro e meta grátis. Plano pago de R$ 199 por ano ou R$ 24,90 por mês (cerca de US$ 35 por ano ao câmbio de R$ 5,74), € 49 por ano em Portugal, com 7 dias grátis do plano pago.
+- Where and how: online, web responsivo. A versão grátis atrai a busca de cauda longa ("como beber menos", "quantas doses por semana é normal") e o parceiro convidado vê o produto pela revisão compartilhada. Guarda só doses, metas e um apelido, com consentimento explícito.
+- Budget and constraints: MVP em até 3 semanas sobre o core. Sem app nativo, sem coach, sem chat com IA, sem comunidade, sem promessa de tratar dependência. Nenhuma vantagem de nicho ou canal informada.
+- Known free substitutes: Modera Brasil (Ministério da Saúde, nacional, grátis) e ModeraSP (AUDIT, metas, diário, assistente virtual), Drink Less (NHS), Try Dry. O pago só cobre o que eles não trazem: plano por evento, revisão com sono e dinheiro, PDF para a consulta.
+
+Contexto: a versão original (tudo pago, R$ 24,90 por mês) teve 1 de 20 compradores simulados disposto a comprar; as objeções: dá para anotar de graça, preço alto só para registrar doses, desconfiança de dado de saúde numa marca nova, esquecer de registrar na festa. Cinco compradores pediram registro grátis e cobrança só pelo que não fazem sozinhos. Conselho da original: 4/10, 3/10, 6/10. Concorrentes pagos: Reframe US$ 59,99 a 119,99/ano, Sunnyside US$ 99,99/ano, Burn Bar R$ 99/ano.

@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu bebo pouco na semana e exagero no sábado. Pagar R$ 24,90 por mês para anotar dose por dose me parece caro, e eu provavelmente esqueceria de registrar justo na sexta, quando mais importa. Um app de caderno de notas de graça já resolve.",
+  "objection": "Pagar mensalidade para anotar o que eu bebo é caro, e eu não ia lembrar de registrar quando estou no bar com o pessoal.",
+  "would_change_my_mind": "Um plano gratuito com o registro e a meta semanal, cobrando só pelo programa de lições, ou algo perto de R$ 9 por mês.",
+  "price_too_cheap": 4,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 30
+}
