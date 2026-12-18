@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1680">
+<meta name="description" content="Tela do Anfilista: lista da portaria e guia da casa por link.">
+<title>Edifício Maré Alta · Anfilista</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&family=Red+Hat+Text:wght@400;500&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Furrow (by request)
+ * nav: top bar, four destinations · signature: the building template: ordered fields beside the message the porter receives · states: loading, missing porter number, saved
+ * axes: light/grotesk-sans/warm · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: move buttons are text, kept small and quiet so the order list reads first */
+
+.wordmark { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; letter-spacing: var(--tracking-display); text-decoration: none; color: var(--color-ink); display: inline-flex; align-items: baseline; }
+.wordmark .i { position: relative; display: inline-block; }
+.wordmark .i::before { content: ""; position: absolute; left: 50%; top: 0.02em; width: 0.26em; height: 0.26em; transform: translateX(-50%); background: var(--color-accent); border-radius: 1px; }
+.topbar { border-bottom: var(--rule-hair) solid var(--color-rule); background: var(--color-paper); }
+.topbar__in { display: flex; align-items: center; gap: var(--space-xl); min-height: 60px; }
+.topbar nav { display: flex; gap: var(--space-2xs); }
+.topbar nav a { text-decoration: none; padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-pill); font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); min-height: 40px; display: inline-flex; align-items: center; }
+.topbar nav a[aria-current="page"] { background: var(--color-paper-3); color: var(--color-ink); }
+.topbar nav a:hover { color: var(--color-ink); }
+.topbar__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.btn { min-height: 44px; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-pill); padding: 0 var(--space-md); font-weight: 500; font-size: var(--text-sm); background: var(--color-paper-2); color: var(--color-ink); text-decoration: none; cursor: pointer; box-shadow: inset 0 1px 0 var(--color-sheet), 0 1px 1px var(--color-rule); transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-sheet); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { color: var(--color-muted); cursor: not-allowed; box-shadow: none; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border-color: color-mix(in oklab, var(--color-accent) 78%, var(--color-ink)); box-shadow: inset 0 1px 0 color-mix(in oklab, var(--color-sheet) 32%, transparent), inset 0 -1px 0 color-mix(in oklab, var(--color-ink) 10%, transparent); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 92%, var(--color-ink)); }
+.btn--quiet { background: transparent; border-color: transparent; box-shadow: none; color: var(--color-ink-2); }
+.btn--danger { color: var(--color-error); border-color: color-mix(in oklab, var(--color-error) 40%, var(--color-rule)); }
+.num { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-muted); }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 0 var(--space-xs); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 500; background: var(--color-paper-3); color: var(--color-ink-2); white-space: nowrap; }
+.chip--ready { background: var(--color-accent-soft); color: var(--color-ink); }
+.chip--ok { background: var(--color-green-soft); color: var(--color-green); }
+.chip--done { background: transparent; border: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); }
+.field { position: relative; display: block; }
+.field__label { position: absolute; left: var(--space-sm); top: var(--space-xs); font-size: var(--text-xs); font-weight: 500; color: var(--color-muted); pointer-events: none; }
+.field input, .field select, .field textarea { width: 100%; min-height: 52px; padding: var(--space-lg) var(--space-sm) var(--space-xs); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); }
+.field textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
+.field input.num { font-family: var(--font-outlier); }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.field--error input { border-color: var(--color-error); }
+.field__hint { display: block; margin-top: var(--space-2xs); font-size: var(--text-xs); color: var(--color-muted); }
+.field--error .field__hint { color: var(--color-error); }
+.entry { border-radius: var(--radius-entry); background: var(--color-paper-2); box-shadow: 0 0 0 1px var(--color-ink), var(--shadow-lift); overflow: hidden; }
+.entry__head { background: var(--color-ink); color: var(--color-paper); padding: var(--space-sm) var(--space-md); display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); }
+.entry__head h2, .entry__head h3 { color: var(--color-paper); font-size: var(--text-md); letter-spacing: 0; }
+.entry__head .num { color: var(--color-paper-3); font-size: var(--text-sm); white-space: nowrap; }
+.notebook { background: linear-gradient(var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, linear-gradient(90deg, var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, var(--color-paper-2); }
+.sheet { background: var(--color-sheet); border-radius: 3px; box-shadow: var(--shadow-card); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: 2px solid var(--color-ink); }
+.states > h2 { font-size: var(--text-lg); margin-bottom: var(--space-md); }
+.states__grid { display: grid; gap: var(--space-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.state { border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper-2); padding: var(--space-md); display: grid; gap: var(--space-sm); align-content: start; }
+.state > .chip, .state > .btn { justify-self: start; }
+.state > h3 { font-family: var(--font-body); font-weight: 500; font-size: var(--text-xs); color: var(--color-muted); letter-spacing: 0; }
+.skel { display: block; height: 12px; border-radius: 3px; background: var(--color-paper-3); }
+.alert { display: grid; gap: var(--space-xs); padding: var(--space-sm) var(--space-md); border: var(--rule-hair) solid color-mix(in oklab, var(--color-error) 45%, var(--color-rule)); background: color-mix(in oklab, var(--color-error) 6%, var(--color-paper-2)); border-radius: var(--radius-pill); }
+.alert--ok { border-color: color-mix(in oklab, var(--color-green) 45%, var(--color-rule)); background: var(--color-green-soft); }
+.alert--warn { border-color: var(--color-accent); background: var(--color-accent-soft); }
+.alert p { font-size: var(--text-sm); }
+
+main { padding-block: var(--space-xl) var(--space-2xl); }
+.crumb { font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-xs); }
+.head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+.head p { color: var(--color-muted); margin-top: var(--space-xs); max-width: 60ch; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-xl); align-items: start; }
+.col { display: grid; gap: var(--space-lg); }
+.blk { display: grid; gap: var(--space-sm); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-ink); }
+.blk h2 { font-size: var(--text-lg); }
+.blk > p { font-size: var(--text-sm); color: var(--color-muted); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-sm); }
+ol.order { list-style: none; margin: 0; padding: 0; border-top: var(--rule-hair) solid var(--color-rule); }
+ol.order li { display: grid; grid-template-columns: 32px 1fr auto; align-items: center; gap: var(--space-sm); min-height: 60px; border-bottom: var(--rule-hair) solid var(--color-rule); }
+ol.order li.off { color: var(--color-muted); }
+ol.order li.off .pos { visibility: hidden; }
+.pos { font-size: var(--text-sm); color: var(--color-muted); text-align: center; }
+.tog { display: flex; gap: var(--space-sm); align-items: center; cursor: pointer; min-height: 44px; }
+.tog input { width: 20px; height: 20px; accent-color: var(--color-green); }
+.tog strong { font-weight: 500; display: block; }
+.tog small { font-size: var(--text-xs); color: var(--color-muted); }
+.mv { display: flex; gap: var(--space-2xs); }
+.mv .btn { min-height: 36px; font-size: var(--text-xs); padding: 0 var(--space-xs); }
+.out { position: sticky; top: var(--space-lg); display: grid; gap: var(--space-sm); }
+.out > p { font-size: var(--text-sm); color: var(--color-muted); }
+.sheet { padding: var(--space-lg); display: grid; gap: var(--space-sm); font-size: var(--text-sm); line-height: 1.55; }
+.sheet .to { display: flex; justify-content: space-between; padding-bottom: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-xs); color: var(--color-muted); }
+.sheet .to .num { color: var(--color-ink); }
+.sheet ol { margin: 0; padding-left: var(--space-lg); }
+.sheet .num { font-size: var(--text-xs); }
+.props { list-style: none; margin: 0; padding: 0; border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
+.props li { display: flex; justify-content: space-between; align-items: center; min-height: 48px; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.save { display: flex; justify-content: flex-end; gap: var(--space-sm); padding-top: var(--space-md); border-top: 2px solid var(--color-ink); }
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container topbar__in"><a class="wordmark" href="/reservas" aria-label="Anfilista">Anf<span class="i">ı</span>lista</a><nav aria-label="Principal"><a href="/reservas">Reservas</a><a href="/imoveis">Imóveis</a><a href="/predios" aria-current="page">Prédios</a><a href="/plano">Plano</a></nav><div class="topbar__end"><span>Teste grátis até 12/01</span><a class="btn btn--quiet" href="/conta">Luciana Prado</a></div></div></header>
+<main class="container">
+  <p class="crumb"><a href="/predios">Prédios</a></p>
+  <div class="head">
+    <div><h1>Edifício Maré Alta</h1><p>O formato de lista que a portaria daqui aceita. Vale para todas as reservas dos imóveis deste prédio.</p></div>
+    <button class="btn btn--primary" type="button">Salvar modelo</button>
+  </div>
+  <div class="layout">
+    <div class="col">
+      <section class="blk" aria-labelledby="pt"><h2 id="pt">Portaria</h2>
+        <div class="two">
+          <label class="field"><span class="field__label">WhatsApp da portaria</span><input class="num" value="(48) 99999-0000"></label>
+          <label class="field"><span class="field__label">Endereço</span><input value="Jurerê, Florianópolis"></label>
+        </div>
+      </section>
+      <section class="blk" aria-labelledby="cp"><h2 id="cp">Campos da lista, na ordem do porteiro</h2>
+        <p>Marque o que a portaria pede. A ordem aqui é a ordem da mensagem.</p>
+        <ol class="order"><li class=""><span class="num pos">1</span><label class="tog"><input type="checkbox" checked><span><strong>Nome completo</strong><small>de cada pessoa</small></span></label><span class="mv"><button class="btn btn--quiet" type="button" aria-label="Subir Nome completo">Subir</button><button class="btn btn--quiet" type="button" aria-label="Descer Nome completo">Descer</button></span></li><li class=""><span class="num pos">2</span><label class="tog"><input type="checkbox" checked><span><strong>Tipo e número do documento</strong><small>CPF, RG, passaporte ou CRNM</small></span></label><span class="mv"><button class="btn btn--quiet" type="button" aria-label="Subir Tipo e número do documento">Subir</button><button class="btn btn--quiet" type="button" aria-label="Descer Tipo e número do documento">Descer</button></span></li><li class=""><span class="num pos">3</span><label class="tog"><input type="checkbox" checked><span><strong>Placa</strong><small>e modelo e cor do carro</small></span></label><span class="mv"><button class="btn btn--quiet" type="button" aria-label="Subir Placa">Subir</button><button class="btn btn--quiet" type="button" aria-label="Descer Placa">Descer</button></span></li><li class=""><span class="num pos">4</span><label class="tog"><input type="checkbox" checked><span><strong>Horário de chegada</strong><small>o que a hóspede informou</small></span></label><span class="mv"><button class="btn btn--quiet" type="button" aria-label="Subir Horário de chegada">Subir</button><button class="btn btn--quiet" type="button" aria-label="Descer Horário de chegada">Descer</button></span></li><li class="off"><span class="num pos">5</span><label class="tog"><input type="checkbox"><span><strong>Idade dos menores</strong><small>só para quem tem menos de 18</small></span></label><span class="mv"><button class="btn btn--quiet" type="button" aria-label="Subir Idade dos menores">Subir</button><button class="btn btn--quiet" type="button" aria-label="Descer Idade dos menores">Descer</button></span></li><li class="off"><span class="num pos">6</span><label class="tog"><input type="checkbox"><span><strong>Telefone do responsável</strong><small>a portaria do Maré Alta não pede</small></span></label><span class="mv"><button class="btn btn--quiet" type="button" aria-label="Subir Telefone do responsável">Subir</button><button class="btn btn--quiet" type="button" aria-label="Descer Telefone do responsável">Descer</button></span></li></ol>
+      </section>
+      <section class="blk" aria-labelledby="sd"><h2 id="sd">Abertura e fecho</h2>
+        <label class="field"><span class="field__label">Saudação</span><textarea>Bom dia! Segue a lista de hóspedes do apto {apto}, de {entrada} a {saída}.</textarea></label>
+        <label class="field"><span class="field__label">Despedida</span><input value="Obrigada!"></label>
+      </section>
+      <section class="blk" aria-labelledby="im"><h2 id="im">Imóveis neste prédio</h2>
+        <ul class="props"><li>Apto 704<a href="/imoveis/704">Editar guia</a></li><li>Apto 1102<a href="/imoveis/1102">Editar guia</a></li></ul>
+      </section>
+      <div class="save"><button class="btn btn--primary" type="button">Salvar modelo</button></div>
+    </div>
+    <aside class="out" aria-label="Exemplo da mensagem">
+      <p>Assim chega no WhatsApp do porteiro, com a reserva de 19/12</p>
+      <div class="sheet">
+        <div class="to"><span>Para a portaria do Maré Alta</span><span class="num">(48) 99999-0000</span></div>
+        <p>Bom dia! Segue a lista de hóspedes do apto 704, de 19/12 a 23/12.</p>
+        <ol>
+          <li>Marina Albuquerque Rocha, <span class="num">CPF 412.583.907-08</span></li>
+          <li>Rafael Rocha Lima, <span class="num">CPF 093.771.254-63</span></li>
+          <li>Clara Albuquerque Rocha, menor</li>
+        </ol>
+        <p>Carro: Jeep Renegade cinza, placa <span class="num">RTB4F17</span>.</p>
+        <p>Chegada prevista às <span class="num">15h30</span>.</p>
+        <p>Obrigada!</p>
+      </div>
+    </aside>
+  </div>
+
+  <section class="states" aria-labelledby="st">
+    <h2 id="st">Outros estados</h2>
+    <div class="states__grid">
+      <div class="state"><h3>Carregando</h3><span class="skel" style="width:50%"></span><span class="skel" style="height:44px"></span><span class="skel" style="height:44px"></span><span class="skel" style="height:44px"></span></div>
+      <div class="state"><h3>Sem WhatsApp da portaria</h3><div class="alert alert--warn"><strong>Falta o número da portaria</strong><p>Sem ele, o botão Enviar abre o WhatsApp sem destinatário e você escolhe o contato na hora.</p></div></div>
+      <div class="state"><h3>Salvo</h3><div class="alert alert--ok"><strong>Modelo salvo</strong><p>As 3 listas ainda não enviadas deste prédio já saem no formato novo.</p></div></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

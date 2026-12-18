@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x1460">
+<meta name="description" content="Tela do Anfilista: lista da portaria e guia da casa por link.">
+<title>Guia do Apto 704</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&family=Red+Hat+Text:wght@400;500&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Furrow (by request)
+ * nav: language switch only · signature: the entrance card: door code and Wi-Fi released at 14h on check-in day · states: before the day, released, after check-out
+ * axes: light/grotesk-sans/warm · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: guide sections are plain prose, kept ruled and short so the code card wins */
+
+.wordmark { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; letter-spacing: var(--tracking-display); text-decoration: none; color: var(--color-ink); display: inline-flex; align-items: baseline; }
+.wordmark .i { position: relative; display: inline-block; }
+.wordmark .i::before { content: ""; position: absolute; left: 50%; top: 0.02em; width: 0.26em; height: 0.26em; transform: translateX(-50%); background: var(--color-accent); border-radius: 1px; }
+.topbar { border-bottom: var(--rule-hair) solid var(--color-rule); background: var(--color-paper); }
+.topbar__in { display: flex; align-items: center; gap: var(--space-xl); min-height: 60px; }
+.topbar nav { display: flex; gap: var(--space-2xs); }
+.topbar nav a { text-decoration: none; padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-pill); font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); min-height: 40px; display: inline-flex; align-items: center; }
+.topbar nav a[aria-current="page"] { background: var(--color-paper-3); color: var(--color-ink); }
+.topbar nav a:hover { color: var(--color-ink); }
+.topbar__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.btn { min-height: 44px; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-pill); padding: 0 var(--space-md); font-weight: 500; font-size: var(--text-sm); background: var(--color-paper-2); color: var(--color-ink); text-decoration: none; cursor: pointer; box-shadow: inset 0 1px 0 var(--color-sheet), 0 1px 1px var(--color-rule); transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-sheet); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { color: var(--color-muted); cursor: not-allowed; box-shadow: none; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border-color: color-mix(in oklab, var(--color-accent) 78%, var(--color-ink)); box-shadow: inset 0 1px 0 color-mix(in oklab, var(--color-sheet) 32%, transparent), inset 0 -1px 0 color-mix(in oklab, var(--color-ink) 10%, transparent); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 92%, var(--color-ink)); }
+.btn--quiet { background: transparent; border-color: transparent; box-shadow: none; color: var(--color-ink-2); }
+.btn--danger { color: var(--color-error); border-color: color-mix(in oklab, var(--color-error) 40%, var(--color-rule)); }
+.num { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-muted); }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 0 var(--space-xs); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 500; background: var(--color-paper-3); color: var(--color-ink-2); white-space: nowrap; }
+.chip--ready { background: var(--color-accent-soft); color: var(--color-ink); }
+.chip--ok { background: var(--color-green-soft); color: var(--color-green); }
+.chip--done { background: transparent; border: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); }
+.field { position: relative; display: block; }
+.field__label { position: absolute; left: var(--space-sm); top: var(--space-xs); font-size: var(--text-xs); font-weight: 500; color: var(--color-muted); pointer-events: none; }
+.field input, .field select, .field textarea { width: 100%; min-height: 52px; padding: var(--space-lg) var(--space-sm) var(--space-xs); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); }
+.field textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
+.field input.num { font-family: var(--font-outlier); }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.field--error input { border-color: var(--color-error); }
+.field__hint { display: block; margin-top: var(--space-2xs); font-size: var(--text-xs); color: var(--color-muted); }
+.field--error .field__hint { color: var(--color-error); }
+.entry { border-radius: var(--radius-entry); background: var(--color-paper-2); box-shadow: 0 0 0 1px var(--color-ink), var(--shadow-lift); overflow: hidden; }
+.entry__head { background: var(--color-ink); color: var(--color-paper); padding: var(--space-sm) var(--space-md); display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); }
+.entry__head h2, .entry__head h3 { color: var(--color-paper); font-size: var(--text-md); letter-spacing: 0; }
+.entry__head .num { color: var(--color-paper-3); font-size: var(--text-sm); white-space: nowrap; }
+.notebook { background: linear-gradient(var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, linear-gradient(90deg, var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, var(--color-paper-2); }
+.sheet { background: var(--color-sheet); border-radius: 3px; box-shadow: var(--shadow-card); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: 2px solid var(--color-ink); }
+.states > h2 { font-size: var(--text-lg); margin-bottom: var(--space-md); }
+.states__grid { display: grid; gap: var(--space-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.state { border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper-2); padding: var(--space-md); display: grid; gap: var(--space-sm); align-content: start; }
+.state > .chip, .state > .btn { justify-self: start; }
+.state > h3 { font-family: var(--font-body); font-weight: 500; font-size: var(--text-xs); color: var(--color-muted); letter-spacing: 0; }
+.skel { display: block; height: 12px; border-radius: 3px; background: var(--color-paper-3); }
+.alert { display: grid; gap: var(--space-xs); padding: var(--space-sm) var(--space-md); border: var(--rule-hair) solid color-mix(in oklab, var(--color-error) 45%, var(--color-rule)); background: color-mix(in oklab, var(--color-error) 6%, var(--color-paper-2)); border-radius: var(--radius-pill); }
+.alert--ok { border-color: color-mix(in oklab, var(--color-green) 45%, var(--color-rule)); background: var(--color-green-soft); }
+.alert--warn { border-color: var(--color-accent); background: var(--color-accent-soft); }
+.alert p { font-size: var(--text-sm); }
+
+.bar { display: flex; align-items: center; justify-content: flex-end; padding: var(--space-xs) var(--space-md); min-height: 48px; }
+.lang { display: inline-flex; gap: var(--space-2xs); }
+.lang a { text-decoration: none; font-size: var(--text-xs); font-weight: 500; min-width: 44px; min-height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-pill); color: var(--color-muted); }
+.lang a[aria-current="true"] { background: var(--color-paper-3); color: var(--color-ink); }
+main { padding: 0 var(--space-md) var(--space-xl); }
+.top h1 { font-size: var(--text-3xl); }
+.top p { color: var(--color-muted); font-size: var(--text-sm); margin-top: var(--space-xs); }
+.entry { margin-top: var(--space-lg); }
+.cells { display: grid; }
+.cell { padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-ink); display: grid; gap: var(--space-2xs); }
+.cell:last-child { border-bottom: 0; }
+.cell small { font-size: var(--text-xs); color: var(--color-muted); font-weight: 500; }
+.cell .big { font-family: var(--font-outlier); font-size: var(--text-2xl); font-weight: 500; letter-spacing: 0.12em; }
+.cell .mid { font-family: var(--font-outlier); font-size: var(--text-md); font-weight: 500; overflow-wrap: anywhere; }
+.cell .copy { justify-self: start; min-height: 36px; }
+.entry__head .chip--ok { background: var(--color-green); color: var(--color-paper-2); }
+.secs { margin-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-ink); }
+.secs section { padding: var(--space-md) 0; border-bottom: var(--rule-hair) solid var(--color-rule); display: grid; gap: var(--space-2xs); font-size: var(--text-sm); }
+.secs h2 { font-size: var(--text-lg); }
+.host { margin-top: var(--space-lg); display: grid; gap: var(--space-xs); font-size: var(--text-sm); }
+.host .btn { justify-self: start; }
+footer.made { margin-top: var(--space-xl); padding: var(--space-md); text-align: center; font-size: var(--text-xs); color: var(--color-muted); border-top: var(--rule-hair) solid var(--color-rule); }
+footer.made a { font-weight: 500; color: var(--color-ink); }
+.states { margin-top: var(--space-lg); }
+.lockcell { border: var(--rule-hair) dashed var(--color-muted); border-radius: var(--radius-card); padding: var(--space-sm) var(--space-md); display: grid; gap: var(--space-2xs); }
+.lockcell .num { color: var(--color-muted); letter-spacing: 0.2em; font-size: var(--text-xl); }
+
+</style>
+</head>
+<body>
+<header class="bar"><nav class="lang" aria-label="Idioma"><a href="?lang=pt-br" aria-current="true">PT</a><a href="?lang=en">EN</a><a href="?lang=es">ES</a></nav></header>
+<main>
+  <section class="top">
+    <h1>Apto 704</h1>
+    <p>Edifício Maré Alta, Jurerê. Sexta, 19/12, a terça, 23/12. Seu nome já está na lista da portaria.</p>
+  </section>
+
+  <article class="entry" aria-labelledby="ac">
+    <div class="entry__head"><h2 id="ac">Entrada</h2><span class="chip chip--ok">Liberado às 14h</span></div>
+    <div class="cells notebook">
+      <div class="cell"><small>Código da porta</small><span class="big">4819#</span></div>
+      <div class="cell"><small>Wi-Fi</small><span class="mid">MareAlta704</span><small>Senha</small><span class="mid">praia2027jurere</span><button class="btn copy" type="button">Copiar senha</button></div>
+    </div>
+  </article>
+
+  <div class="secs">
+    <section><h2>Estacionamento</h2><p>Vaga 704 no subsolo 1, a segunda à esquerda depois da rampa. Carro de visita não entra na garagem.</p></section>
+    <section><h2>Regras do prédio</h2><p>Silêncio das 22h às 8h. Piscina das 8h às 22h, com a pulseira que fica na gaveta da cozinha. Reciclável no contêiner azul do térreo.</p></section>
+    <section><h2>Check-out</h2><p>Terça, 23/12, até 11h. Deixe a chave reserva na caixinha ao lado da porta e as toalhas usadas no box.</p></section>
+  </div>
+
+  <div class="host"><p>Alguma dúvida? A Luciana responde pelo chat da reserva.</p></div>
+
+  <section class="states" aria-labelledby="st">
+    <h2 id="st">Outros estados</h2>
+    <div class="states__grid">
+      <div class="state"><h3>Antes do dia</h3><div class="lockcell"><strong>Código da porta e Wi-Fi</strong><span class="num">• • • •</span><p class="muted">Aparecem aqui às 14h de sexta, 19/12. O resto do guia já está liberado.</p></div></div>
+      <div class="state"><h3>Depois do check-out</h3><strong>Estadia encerrada em 23/12</strong><p class="muted">O código e o Wi-Fi saíram do guia às 12h. Obrigada pela visita.</p></div>
+    </div>
+  </section>
+  <footer class="made">Guia feito com <a href="https://anfilista.com">Anfilista</a>, a lista da portaria pronta antes do hóspede chegar.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x2160">
+<meta name="description" content="Tela do Anfilista: lista da portaria e guia da casa por link.">
+<title>Pré-check-in do Apto 704</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&family=Red+Hat+Text:wght@400;500&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Furrow (by request)
+ * nav: compact top bar with language switch · signature: one ruled form, people as numbered entries, the reason for each field in plain words · states: validation error, sent, expired
+ * axes: light/grotesk-sans/warm · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: the trust line sits right above the send button, where the doubt shows up */
+
+.wordmark { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; letter-spacing: var(--tracking-display); text-decoration: none; color: var(--color-ink); display: inline-flex; align-items: baseline; }
+.wordmark .i { position: relative; display: inline-block; }
+.wordmark .i::before { content: ""; position: absolute; left: 50%; top: 0.02em; width: 0.26em; height: 0.26em; transform: translateX(-50%); background: var(--color-accent); border-radius: 1px; }
+.topbar { border-bottom: var(--rule-hair) solid var(--color-rule); background: var(--color-paper); }
+.topbar__in { display: flex; align-items: center; gap: var(--space-xl); min-height: 60px; }
+.topbar nav { display: flex; gap: var(--space-2xs); }
+.topbar nav a { text-decoration: none; padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-pill); font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); min-height: 40px; display: inline-flex; align-items: center; }
+.topbar nav a[aria-current="page"] { background: var(--color-paper-3); color: var(--color-ink); }
+.topbar nav a:hover { color: var(--color-ink); }
+.topbar__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.btn { min-height: 44px; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-pill); padding: 0 var(--space-md); font-weight: 500; font-size: var(--text-sm); background: var(--color-paper-2); color: var(--color-ink); text-decoration: none; cursor: pointer; box-shadow: inset 0 1px 0 var(--color-sheet), 0 1px 1px var(--color-rule); transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-sheet); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { color: var(--color-muted); cursor: not-allowed; box-shadow: none; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border-color: color-mix(in oklab, var(--color-accent) 78%, var(--color-ink)); box-shadow: inset 0 1px 0 color-mix(in oklab, var(--color-sheet) 32%, transparent), inset 0 -1px 0 color-mix(in oklab, var(--color-ink) 10%, transparent); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 92%, var(--color-ink)); }
+.btn--quiet { background: transparent; border-color: transparent; box-shadow: none; color: var(--color-ink-2); }
+.btn--danger { color: var(--color-error); border-color: color-mix(in oklab, var(--color-error) 40%, var(--color-rule)); }
+.num { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+.muted { color: var(--color-muted); }
+.chip { display: inline-flex; align-items: center; min-height: 26px; padding: 0 var(--space-xs); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 500; background: var(--color-paper-3); color: var(--color-ink-2); white-space: nowrap; }
+.chip--ready { background: var(--color-accent-soft); color: var(--color-ink); }
+.chip--ok { background: var(--color-green-soft); color: var(--color-green); }
+.chip--done { background: transparent; border: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); }
+.field { position: relative; display: block; }
+.field__label { position: absolute; left: var(--space-sm); top: var(--space-xs); font-size: var(--text-xs); font-weight: 500; color: var(--color-muted); pointer-events: none; }
+.field input, .field select, .field textarea { width: 100%; min-height: 52px; padding: var(--space-lg) var(--space-sm) var(--space-xs); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); }
+.field textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
+.field input.num { font-family: var(--font-outlier); }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.field--error input { border-color: var(--color-error); }
+.field__hint { display: block; margin-top: var(--space-2xs); font-size: var(--text-xs); color: var(--color-muted); }
+.field--error .field__hint { color: var(--color-error); }
+.entry { border-radius: var(--radius-entry); background: var(--color-paper-2); box-shadow: 0 0 0 1px var(--color-ink), var(--shadow-lift); overflow: hidden; }
+.entry__head { background: var(--color-ink); color: var(--color-paper); padding: var(--space-sm) var(--space-md); display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); }
+.entry__head h2, .entry__head h3 { color: var(--color-paper); font-size: var(--text-md); letter-spacing: 0; }
+.entry__head .num { color: var(--color-paper-3); font-size: var(--text-sm); white-space: nowrap; }
+.notebook { background: linear-gradient(var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, linear-gradient(90deg, var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, var(--color-paper-2); }
+.sheet { background: var(--color-sheet); border-radius: 3px; box-shadow: var(--shadow-card); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: 2px solid var(--color-ink); }
+.states > h2 { font-size: var(--text-lg); margin-bottom: var(--space-md); }
+.states__grid { display: grid; gap: var(--space-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.state { border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper-2); padding: var(--space-md); display: grid; gap: var(--space-sm); align-content: start; }
+.state > .chip, .state > .btn { justify-self: start; }
+.state > h3 { font-family: var(--font-body); font-weight: 500; font-size: var(--text-xs); color: var(--color-muted); letter-spacing: 0; }
+.skel { display: block; height: 12px; border-radius: 3px; background: var(--color-paper-3); }
+.alert { display: grid; gap: var(--space-xs); padding: var(--space-sm) var(--space-md); border: var(--rule-hair) solid color-mix(in oklab, var(--color-error) 45%, var(--color-rule)); background: color-mix(in oklab, var(--color-error) 6%, var(--color-paper-2)); border-radius: var(--radius-pill); }
+.alert--ok { border-color: color-mix(in oklab, var(--color-green) 45%, var(--color-rule)); background: var(--color-green-soft); }
+.alert--warn { border-color: var(--color-accent); background: var(--color-accent-soft); }
+.alert p { font-size: var(--text-sm); }
+
+.bar { display: flex; align-items: center; justify-content: space-between; padding: var(--space-xs) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); min-height: 56px; }
+.lang { display: inline-flex; gap: var(--space-2xs); }
+.lang a { text-decoration: none; font-size: var(--text-xs); font-weight: 500; min-width: 44px; min-height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-pill); color: var(--color-muted); }
+.lang a[aria-current="true"] { background: var(--color-paper-3); color: var(--color-ink); }
+main { padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+.intro h1 { font-size: var(--text-2xl); }
+.intro p { margin-top: var(--space-xs); color: var(--color-muted); font-size: var(--text-sm); }
+form { margin-top: var(--space-lg); display: grid; gap: var(--space-lg); }
+fieldset { border: 0; margin: 0; padding: var(--space-sm) 0 0; border-top: var(--rule-hair) solid var(--color-ink); display: grid; gap: var(--space-sm); }
+legend { float: left; width: 100%; font-family: var(--font-display); font-weight: 600; font-size: var(--text-lg); letter-spacing: var(--tracking-display); }
+legend + * { clear: both; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xs); }
+.person { display: grid; gap: var(--space-xs); padding-bottom: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.person h3, .person h2 { font-family: var(--font-body); font-weight: 500; font-size: var(--text-sm); letter-spacing: 0; display: flex; justify-content: space-between; }
+.person h3 .btn { min-height: 32px; font-size: var(--text-xs); }
+.check { display: flex; gap: var(--space-xs); align-items: center; font-size: var(--text-sm); min-height: 44px; }
+.check input { width: 20px; height: 20px; accent-color: var(--color-green); }
+.add { justify-self: start; }
+.why { font-size: var(--text-sm); color: var(--color-muted); padding: var(--space-sm) var(--space-md); background: var(--color-paper-3); border-radius: var(--radius-card); }
+.send { min-height: 52px; font-size: var(--text-md); width: 100%; }
+.states { margin-top: var(--space-xl); }
+.done strong, .gone strong { font-family: var(--font-display); font-weight: 600; font-size: var(--text-lg); }
+
+</style>
+</head>
+<body>
+<header class="bar"><a class="wordmark" href="/reservas" aria-label="Anfilista">Anf<span class="i">ı</span>lista</a><nav class="lang" aria-label="Idioma"><a href="?lang=pt-br" aria-current="true">PT</a><a href="?lang=en">EN</a><a href="?lang=es">ES</a></nav></header>
+<main>
+  <section class="intro">
+    <h1>Marina, sua estadia no Apto 704</h1>
+    <p>Sexta, 19/12, a terça, 23/12, no Edifício Maré Alta. A portaria pede o nome e o documento de quem vai entrar. Leva uns 3 minutos.</p>
+  </section>
+  <form action="#">
+    <fieldset><legend>Chegada</legend>
+      <div class="two">
+        <label class="field"><span class="field__label">Dia</span><input class="num" value="19/12/2026" readonly></label>
+        <label class="field"><span class="field__label">Horário previsto</span><input class="num" value="15:30"></label>
+      </div>
+    </fieldset>
+    <fieldset><legend><h2 style="font:inherit;letter-spacing:inherit">Quem vai entrar</h2></legend>
+      <div class="person"><h3>Pessoa 1, responsável</h3>
+        <label class="field"><span class="field__label">Nome completo</span><input value="Marina Albuquerque Rocha"></label>
+        <div class="two"><label class="field"><span class="field__label">Documento</span><select><option>CPF</option></select></label><label class="field"><span class="field__label">Número</span><input class="num" value="412.583.907-08"></label></div>
+      </div>
+      <div class="person"><h3>Pessoa 2 <button class="btn btn--quiet" type="button">Remover</button></h3>
+        <label class="field"><span class="field__label">Nome completo</span><input value="Rafael Rocha Lima"></label>
+        <div class="two"><label class="field"><span class="field__label">Documento</span><select><option>CPF</option></select></label><label class="field"><span class="field__label">Número</span><input class="num" value="093.771.254-63"></label></div>
+      </div>
+      <div class="person"><h3>Pessoa 3 <button class="btn btn--quiet" type="button">Remover</button></h3>
+        <label class="field"><span class="field__label">Nome completo</span><input value="Clara Albuquerque Rocha"></label>
+        <label class="check"><input type="checkbox" checked> Menor de 18 anos, sem documento</label>
+        <label class="field" style="max-width:50%"><span class="field__label">Idade</span><input class="num" value="9"></label>
+      </div>
+      <button class="btn add" type="button">Adicionar pessoa (cabe mais 1)</button>
+    </fieldset>
+    <fieldset><legend>Carro</legend>
+      <div class="two">
+        <label class="field"><span class="field__label">Placa</span><input class="num" value="RTB4F17"></label>
+        <label class="field"><span class="field__label">Modelo e cor</span><input value="Renegade cinza"></label>
+      </div>
+      <label class="check"><input type="checkbox"> Vamos sem carro</label>
+    </fieldset>
+    <p class="why">A Luciana manda esta lista ao porteiro pelo WhatsApp. Os dados são apagados 7 dias depois da sua saída. Ninguém pede foto do documento.</p>
+    <button class="btn btn--primary send" type="submit">Enviar dados para a Luciana</button>
+  </form>
+
+  <section class="states" aria-labelledby="st">
+    <h2 id="st">Outros estados</h2>
+    <div class="states__grid">
+      <div class="state"><h3>Erro de validação</h3>
+        <label class="field field--error"><span class="field__label">Número do CPF</span><input class="num" value="412.583.907-00" aria-invalid="true"><span class="field__hint">Este CPF não confere. Revise os dois últimos dígitos.</span></label></div>
+      <div class="state done"><h3>Enviado</h3><strong>Pronto, Marina</strong><p>A Luciana já recebeu. Neste mesmo link, o código da porta e o Wi-Fi aparecem às 14h de sexta.</p><a class="btn" href="/g/k7Q2mPx9">Abrir o guia da casa</a></div>
+      <div class="state gone"><h3>Link expirado</h3><strong>Esta estadia já terminou</strong><p>O link fechou no check-out, em 23/12. Para uma nova reserva, peça o link à anfitriã.</p></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
