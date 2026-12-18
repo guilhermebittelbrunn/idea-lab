@@ -2,19 +2,17 @@
 etapa: monetize
 veredito: continue
 data: 2026-12-18
-resumo: "Aprovada, com o modelo de cobrança em aberto. Recomendo assinatura por faixa de imóveis (R$ 19 por 1 imóvel, R$ 39 até 3): cada cliente deixa 94% depois da Stripe, 3 pagantes cobrem a infra de US$ 21 por mês, e o core já faz esse modelo."
+resumo: "Aprovada. Assinatura mensal por faixa de imóveis: R$ 19 por 1 imóvel, R$ 39 até 3, R$ 99 até 10. Cada cliente do plano de R$ 39 deixa 94% depois da Stripe, e 3 pagantes cobrem a infra de US$ 21 por mês."
 ---
 
 # Monetização: Guia do Hóspede
 
 > **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-18
 >
-> Aprovada, com o modelo de cobrança em aberto. Recomendo assinatura por faixa de imóveis (R$ 19 por 1 imóvel, R$ 39
-> até 3): cada cliente deixa 94% depois da Stripe, 3 pagantes cobrem a infra de US$ 21 por mês, e o core já faz esse
-> modelo.
+> Aprovada. Assinatura mensal por faixa de imóveis: R$ 19 por 1 imóvel, R$ 39 até 3, R$ 99 até 10. Cada cliente do
+> plano de R$ 39 deixa 94% depois da Stripe, e 3 pagantes cobrem a infra de US$ 21 por mês.
 >
-> **Próximo passo:** escolher o modelo de cobrança no card. Com a resposta, os planos fecham aqui e no
-> `kickoff.json`, e o SEO calcula o custo máximo de aquisição a partir deles.
+> **Próximo passo:** o SEO calcula o custo máximo de aquisição a partir destes planos.
 
 Valores em dólar com R$ 5,00 por dólar ([Suno](https://www.suno.com.br/analitica/moedas), cotação de 2026-10-07; não
 achei cotação de dezembro). O dossiê vinha usando R$ 5,30 sem fonte, por isso os valores em dólar daqui saem um pouco
@@ -22,8 +20,8 @@ maiores que os do `market.md`.
 
 ## Modelo de cobrança
 
-**Recomendado: assinatura mensal por faixa de imóveis**, com teste grátis de 30 dias e opção anual. A escolha final é
-de quem acompanha o board (pergunta aberta no card).
+**Assinatura mensal por faixa de imóveis**, com teste grátis de 30 dias e opção anual. Era a recomendação dos números,
+e foi a escolhida no card em 2026-12-18.
 
 Os números que decidem:
 
@@ -47,7 +45,7 @@ média de 3 a 4 noites.
 
 | Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 | --- | --- | --- | --- |
-| **Assinatura por faixa de imóveis** (recomendado) | anfitrião ou gestor, por cartão | Anfitrião, até 3 imóveis: R$ 468, US$ 94. Essencial, 1 imóvel: R$ 228, US$ 46. Gestor, até 10: R$ 1.188, US$ 238 | Hospeda cobra R$ 39,90 por mês até 3 imóveis (resumo da busca, não confirmado), e o HotelGestão R$ 99 até 3 e R$ 249 até 10 ([HotelGestão](https://hotelgestao.com.br/sistema-para-aluguel-por-temporada), 2026-12-17). Cabe no core, MVP fica em 9,5 dias |
+| **Assinatura por faixa de imóveis** (escolhido) | anfitrião ou gestor, por cartão | Anfitrião, até 3 imóveis: R$ 468, US$ 94. Essencial, 1 imóvel: R$ 228, US$ 46. Gestor, até 10: R$ 1.188, US$ 238 | Hospeda cobra R$ 39,90 por mês até 3 imóveis (resumo da busca, não confirmado), e o HotelGestão R$ 99 até 3 e R$ 249 até 10 ([HotelGestão](https://hotelgestao.com.br/sistema-para-aluguel-por-temporada), 2026-12-17). Cabe no core, MVP fica em 9,5 dias |
 | Assinatura por imóvel (R$ 19, R$ 15 a partir do 4º) | anfitrião ou gestor, por cartão | 2,5 imóveis: R$ 570, US$ 114. 1 imóvel: R$ 228, US$ 46 | Touch Stay, US$ 99 por imóvel por ano ([Touch Stay](https://touchstay.com/pricing-page?hsLang=en)); Chekin, € 3,95 por imóvel por mês ([Chekin](https://chekin.com/pt/preco/)). Precisa de quantidade no Checkout e de ajuste proporcional quando o número de imóveis muda: cerca de 1 dia, MVP em 10,5 dias |
 | Pacote de créditos por reserva (10 reservas por R$ 29) | anfitrião, por cartão, quando acaba o pacote | 2,5 imóveis com 4 reservas por mês: R$ 348, US$ 70 | Guesty Lite cobra US$ 9 por anúncio por mês mais 1% por reserva ([Capterra](https://www.capterra.com/resources/vacation-rental-software-pricing-models/), 2026-12-18); não achei ferramenta brasileira que cobre por reserva. Créditos estão fora do core: cerca de 2 dias, MVP em 11,5 dias. A tarifa fixa da Stripe (R$ 0,39) torna inviável cobrar reserva por reserva |
 | Licença para o condomínio | síndico ou administradora, por prédio | sem preço público para comparar | A Igoove é contratada pelo condomínio e integrada à Stays ([Stays](https://stays.net/blog/integracao-igoove-e-stays/)). Muda o comprador, pede venda com reunião e cobrança por organização, que o core não faz. Fica para a Expansão |
@@ -146,8 +144,6 @@ Nada daqui entra no MVP.
 
 ## Perguntas em aberto
 
-- **Modelo de cobrança** (pergunta no card): assinatura por faixa de imóveis (recomendado), por imóvel, pacote de
-  créditos por reserva ou licença para o condomínio.
 - A taxa da Stripe no Brasil veio de fontes de terceiros; conferir no painel da conta antes de publicar preço.
 - Ninguém pagou ainda: os dois compradores do painel são simulados. A lista de espera com preço, condição do conselho,
   pode usar os planos daqui.
