@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Com a festa para organizar não tenho tempo para 6 semanas de perguntas todos os dias. Gosto da ideia de conversar sobre quem paga o quê, mas acho que resolvemos isso numa noite, sem programa.",
+  "objection": "Seis semanas com uma pergunta por dia é compromisso demais em plena fase de organização do casamento, e não sei se o meu parceiro ia responder todo dia.",
+  "would_change_my_mind": "Uma versão curta, de uma ou duas semanas, ou um modo em que eu faça no meu ritmo, sem prazo diário.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 59,
+  "price_too_expensive": 90
+}

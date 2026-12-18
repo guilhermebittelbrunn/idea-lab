@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pra mim preparação pra casar é o curso de noivos da paróquia ou conversa com terapeuta, não um app. E com a festa pra organizar eu não tenho cabeça pra 6 semanas de perguntas todo dia.",
+  "objection": "Não confio num app pra tratar de assunto tão íntimo, e não tenho tempo agora com fornecedor, convidado e orçamento da festa.",
+  "would_change_my_mind": "Ser recomendado pelo padre ou pelo terapeuta, ou virar presente de padrinhos que eu use depois da festa.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P069",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Peço ao ChatGPT um roteiro de perguntas sobre dinheiro e família e saiu de graça. Já tenho o orçamento da festa a pesar, 49 euros por perguntas não me parece justificado.",
+  "objection": "Não vejo o que isto faz que uma lista de perguntas grátis não faça. Pagar por conteúdo que o chatbot me dá em cinco minutos custa-me.",
+  "would_change_my_mind": "Ver uma semana de amostra grátis e perceber que o roteiro com as nossas respostas é realmente melhor que o do ChatGPT, ou receber como presente de um padrinho.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

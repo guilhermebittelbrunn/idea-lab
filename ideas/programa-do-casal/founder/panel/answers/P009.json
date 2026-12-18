@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pra mim preparação pra casar é o curso de noivos da paróquia ou um terapeuta, não um app que eu nunca ouvi falar. Não daria isso de presente nem compraria pra mim.",
+  "objection": "O ChatGPT ou uma lista de perguntas grátis resolve, e R$ 299 por um app que não é igreja nem terapeuta me parece muito.",
+  "would_change_my_mind": "Se o curso de noivos da minha paróquia ou um terapeuta de confiança recomendasse o programa.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

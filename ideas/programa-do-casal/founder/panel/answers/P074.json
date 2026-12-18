@@ -1,0 +1,13 @@
+{
+  "id": "P074",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu gasto com o casamento sem medir, mas não dou respostas íntimas sobre dinheiro e família a um app que eu nunca ouvi falar. Como convidada, também não ia dar isso de presente sem conhecer.",
+  "objection": "Não confio num app novo com respostas íntimas. Quem guarda isso? E se vazar?",
+  "would_change_my_mind": "Ver que é de uma marca conhecida ou recomendada por alguém de confiança, com explicação clara de privacidade e de quem pode ler as respostas.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 69,
+  "price_too_expensive": 120
+}

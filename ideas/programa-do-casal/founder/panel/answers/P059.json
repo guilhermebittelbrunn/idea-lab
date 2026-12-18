@@ -1,0 +1,13 @@
+{
+  "id": "P059",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Num casamento eu dou dinheiro ou entro na cota da lua de mel, e dar um programa de perguntas como presente soa estranho. Para eles próprios, uma lista de perguntas grátis ou o ChatGPT faz o mesmo.",
+  "objection": "Não vejo um programa como presente de casamento, e 49 € por perguntas que já encontro de graça não me convence.",
+  "would_change_my_mind": "Os noivos terem pedido isto na lista de presentes, ou poder juntar o valor a uma cota em dinheiro.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 49
+}

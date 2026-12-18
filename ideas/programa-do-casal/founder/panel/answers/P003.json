@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Sou eu que puxo estes assuntos, mas consigo fazer isto com uma lista de perguntas do ChatGPT e uma noite com a minha parceira. Pagar 49 euros por perguntas que posso arranjar de graça não me convence sem ver primeiro.",
+  "objection": "Não sei se é mais do que um monte de perguntas que eu mesmo consigo gerar de graça. E o meu parceiro está focado na festa, não sei se vai responder todos os dias durante 6 semanas.",
+  "would_change_my_mind": "Poder testar o primeiro dia ou a primeira semana de graça com o meu parceiro, e ver um exemplo real do roteiro de 20 minutos montado com as respostas.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

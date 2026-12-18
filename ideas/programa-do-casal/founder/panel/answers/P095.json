@@ -1,0 +1,13 @@
+{
+  "id": "P095",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 299 é muito para algo que eu consigo pedir pro ChatGPT: um roteiro de perguntas sobre dinheiro e filhos. Ainda tem o curso de noivos da igreja, que é de graça ou barato, e a festa já está pesando no orçamento.",
+  "objection": "Pagar R$ 299 por perguntas que o ChatGPT me dá de graça, e eu nem sei se a gente ia manter o hábito de responder todo dia.",
+  "would_change_my_mind": "Preço abaixo de uns R$ 80 ou um teste grátis da primeira semana, para ver se o roteiro é melhor do que o do chatbot.",
+  "price_too_cheap": 30,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

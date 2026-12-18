@@ -1,0 +1,13 @@
+{
+  "id": "P079",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já estamos sobrecarregados com fornecedores e orçamento, e não quero guardar respostas sobre dinheiro e família num app novo que não conheço. Estas conversas fazemos ao jantar, de borla.",
+  "objection": "Respostas íntimas num app de uma empresa desconhecida, sem saber quem as vê ou o que acontece aos dados, mesmo com a opção de apagar.",
+  "would_change_my_mind": "Ver prova clara de privacidade (dados só nossos, sem conta ligada a anúncios, apagamento real) e uma semana de experiência grátis antes de pagar.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

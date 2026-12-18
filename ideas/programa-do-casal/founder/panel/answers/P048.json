@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não confio num app novo guardando respostas íntimas minhas e do meu noivo, e R$ 299 é muito por algo que a gente consegue conversar de graça no sofá. Com o casamento, já tem gasto demais.",
+  "objection": "Não sei quem está por trás, o que fazem com as respostas sobre dinheiro e família, e se eu pago R$ 299 por perguntas que eu mesma poderia fazer.",
+  "would_change_my_mind": "Ver quem faz o programa, uma política clara de privacidade, uma semana de teste grátis e indicação de um casal ou de um padre/psicólogo que eu conheço.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

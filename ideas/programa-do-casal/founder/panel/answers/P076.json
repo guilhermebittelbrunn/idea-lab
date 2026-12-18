@@ -1,0 +1,13 @@
+{
+  "id": "P076",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Ainda não decidimos quem paga o quê depois do casamento e eu é que ando a puxar o assunto. 49 € para ter um roteiro pronto, num casamento que já custa milhares, não pesa.",
+  "objection": "O meu parceiro está focado na festa e não vai querer responder todos os dias. Se só eu responder, paguei 49 € para nada.",
+  "would_change_my_mind": "Ver que o parceiro consegue começar sem esforço, por exemplo uma amostra de uma ou duas perguntas para experimentarmos os dois antes de pagar.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}

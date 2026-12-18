@@ -1,0 +1,13 @@
+{
+  "id": "P054",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Em casamento eu dou dinheiro ou cota de lua de mel, nunca um programa. Presente de R$ 299 que não é dinheiro me soa estranho, e o curso de noivos da igreja já cobre isso.",
+  "objection": "O curso de noivos da igreja já cobre isso, de graça ou barato, e dar um programa de perguntas de presente parece esquisito perto de uma cota de lua de mel.",
+  "would_change_my_mind": "Se o casal pedisse esse programa como presente e o link fosse tão fácil quanto mandar um Pix.",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

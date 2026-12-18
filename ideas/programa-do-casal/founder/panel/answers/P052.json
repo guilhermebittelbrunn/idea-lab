@@ -1,0 +1,13 @@
+{
+  "id": "P052",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "O curso de noivos da igreja já faz esse papel e custa pouco ou nada. Eu e meu noivo já conversamos essas coisas, então não vejo por que pagar R$ 299 por perguntas diárias.",
+  "objection": "Vou pagar por algo que a igreja já entrega, e meu noivo provavelmente não vai responder todo dia, aí o app fica parado.",
+  "would_change_my_mind": "Ver que é algo diferente do curso de noivos, que meu noivo toparia usar, ou ganhar de presente de padrinhos.",
+  "price_too_cheap": 49,
+  "price_cheap": 99,
+  "price_expensive": 249,
+  "price_too_expensive": 450
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P091",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Com a festa para organizar eu não tenho tempo para 6 semanas de perguntas, e lista de perguntas sobre dinheiro e filhos eu acho de graça ou peço pro ChatGPT. Pagar R$ 299 por isso, não.",
+  "objection": "Não vejo o que isso faz que o ChatGPT ou uma lista grátis não faça, e ainda ocupa a rotina de todo dia justo na fase mais corrida.",
+  "would_change_my_mind": "Uma versão bem mais curta, de 1 ou 2 semanas, com um exemplo real do roteiro e um preço bem menor, ou um teste grátis da primeira semana.",
+  "price_too_cheap": 30,
+  "price_cheap": 79,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

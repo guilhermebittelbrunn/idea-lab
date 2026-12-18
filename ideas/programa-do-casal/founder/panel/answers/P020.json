@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não confio num app novo guardando respostas tão íntimas de um casal, e como presente não é o que eu escolheria: lista de perguntas e ChatGPT de graça já fazem boa parte disso. R$ 299 por um presente de casamento sem eu saber se eles vão usar é muito.",
+  "objection": "Não confio num app novo com respostas íntimas, e não vejo o que ele faz que uma lista de perguntas grátis ou o ChatGPT não fazem.",
+  "would_change_my_mind": "Ver um casal de verdade que usou e gostou, uma garantia clara de privacidade, e um preço menor para presente (ou cota dividida entre padrinhos).",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 199,
+  "price_too_expensive": 299
+}

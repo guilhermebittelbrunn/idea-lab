@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Para mim preparação para casar é o curso de noivos da paróquia ou um terapeuta, não um app. E presente de casamento é dinheiro ou algo para a casa, não um programa.",
+  "objection": "Não confio num app para algo assim. Só confio em igreja ou terapeuta, e não vou pagar 49 euros por perguntas de celular.",
+  "would_change_my_mind": "Se a paróquia ou um terapeuta que eu conheça recomendasse o programa.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

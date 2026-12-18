@@ -1,0 +1,13 @@
+{
+  "id": "P061",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu e minha noiva já passamos a semana falando de fornecedor e orçamento, e conversar a gente conversa sem app. Não confio em app novo guardando respostas íntimas nossas, e 49 € por algo que não conheço é muito.",
+  "objection": "Não confio num app novo com respostas íntimas. Não sei quem está por trás, onde isso fica guardado, e a gente já conversa sem pagar.",
+  "would_change_my_mind": "Ver quem faz o app, como os dados são protegidos e testar de graça uma semana antes de pagar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

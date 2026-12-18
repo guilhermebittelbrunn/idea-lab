@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "R$ 299 é muito para algo que o curso de noivos da igreja já faz de graça ou quase. E eu e minha noiva já conversamos sobre isso na mesa, sem app.",
+  "objection": "O curso de noivos já cobre isso, e é barato. Pagar R$ 299 por perguntas no celular parece pagar por algo que a gente faz de graça conversando.",
+  "would_change_my_mind": "Preço bem menor, perto de R$ 80, ou um teste grátis de uma semana para ver se a conversa rende de verdade.",
+  "price_too_cheap": 29,
+  "price_cheap": 60,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

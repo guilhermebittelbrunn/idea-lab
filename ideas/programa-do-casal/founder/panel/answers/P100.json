@@ -1,0 +1,13 @@
+{
+  "id": "P100",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu mesmo peço roteiro de conversa pro ChatGPT de graça, então pagar R$ 299 por perguntas e um roteiro me parece muito. Como presente de padrinho, não sei se o casal ia querer, e eu ia gastar mais do que gasto com presente normal.",
+  "objection": "Não confio num app novo com respostas íntimas, e R$ 299 por algo que o ChatGPT faz de graça não fecha.",
+  "would_change_my_mind": "Um teste grátis de uma semana e ver que as respostas ficam privadas, por um preço de presente perto de R$ 100.",
+  "price_too_cheap": 30,
+  "price_cheap": 79,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

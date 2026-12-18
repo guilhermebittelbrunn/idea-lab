@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 299 por um presente que o casal talvez nem use é muito. Presente eu dou uma panela ou uma cota da lua de mel, e o curso de noivos da igreja já cobre isso de graça ou barato.",
+  "objection": "Acho lista de perguntas e ChatGPT de graça, e o curso da igreja já faz isso. Não vejo o que esse programa faz que eles não fazem para valer R$ 299.",
+  "would_change_my_mind": "Preço de presente na faixa de R$ 80 a R$ 100, ou o casal pedir o programa e eu só dividir o valor com outros padrinhos.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 250
+}

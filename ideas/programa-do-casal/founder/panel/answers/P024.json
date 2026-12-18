@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Sou padrinho, não sou eu que vou usar. Dar de presente algo que o casal tem de responder todo dia durante seis semanas parece trabalho para eles, e prefiro oferecer algo que se abra e se aproveite sem esforço.",
+  "objection": "O parceiro não vai querer responder todo dia. Se o casal deixar parado na segunda semana, o presente foi dinheiro deitado fora e ainda fica estranho.",
+  "would_change_my_mind": "Saber que o casal pediu isto ou ver gente que conheço a recomendar, com prova de que acabam o programa.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

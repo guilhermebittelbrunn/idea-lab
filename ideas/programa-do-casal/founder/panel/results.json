@@ -1,0 +1,280 @@
+{
+ "business": "Programa dos Noivos: programa web de 6 semanas de conversas para quem vai casar, em português, R$ 299 por casal, pago pelo casal ou de presente por link",
+ "seed": 597285,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 3,
+ "passes": 97,
+ "buy_rate": 0.03,
+ "by_segment": [
+  [
+   "Noivo ou noiva, casamento religioso com curso de noivos (Brasil, preço em R$)",
+   14,
+   0.07142857142857142
+  ],
+  [
+   "Noivo ou noiva, casamento civil e festa (Brasil, preço em R$)",
+   20,
+   0.05
+  ],
+  [
+   "Noivo ou noiva em Portugal (preço em €)",
+   35,
+   0.02857142857142857
+  ],
+  [
+   "Padrinho, madrinha, pais ou convidado que vai dar presente (Brasil, preço em R$)",
+   16,
+   0.0
+  ],
+  [
+   "Padrinho, madrinha, pais ou convidado que vai dar presente (Portugal, preço em €)",
+   15,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Quem puxa os assuntos",
+   15,
+   0.13333333333333333
+  ],
+  [
+   "Gasta com o casamento sem medir",
+   15,
+   0.06666666666666667
+  ],
+  [
+   "Compara com o grátis",
+   20,
+   0.0
+  ],
+  [
+   "Presenteia em dinheiro",
+   15,
+   0.0
+  ],
+  [
+   "Só confia em igreja ou terapeuta",
+   15,
+   0.0
+  ],
+  [
+   "Usa o ChatGPT para tudo",
+   10,
+   0.0
+  ],
+  [
+   "Cético com privacidade",
+   10,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$53,000 and up",
+   36,
+   0.05555555555555555
+  ],
+  [
+   "$35,000 to $53,000",
+   31,
+   0.03225806451612903
+  ],
+  [
+   "under $35,000",
+   33,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   44,
+   [
+    "Para mim preparação para casar é o curso de noivos da paróquia ou um terapeuta, não uma app. Se alguém dos noivos me pedisse, talvez desse 49 € em presente, mas por iniciativa própria não compro.",
+    "Pra mim preparação pra casar é o curso de noivos da paróquia ou conversa com terapeuta, não um app. E com a festa pra organizar eu não tenho cabeça pra 6 semanas de perguntas todo dia."
+   ],
+   [
+    "P004",
+    "P005"
+   ]
+  ],
+  [
+   "habit",
+   18,
+   [
+    "R$ 299 é muito para algo que o curso de noivos da igreja já faz de graça ou quase. E eu e minha noiva já conversamos sobre isso na mesa, sem app.",
+    "Já gastamos milhares na festa e eu até pagaria algo sério, mas isso depende de o meu parceiro responder todo dia, e ele mal responde mensagem de fornecedor. Com tanta coisa do casamento na cabeça, vira mais uma tarefa que fica pela metade."
+   ],
+   [
+    "P002",
+    "P018"
+   ]
+  ],
+  [
+   "price",
+   13,
+   [
+    "R$ 299 por um presente que o casal talvez nem use é muito. Presente eu dou uma panela ou uma cota da lua de mel, e o curso de noivos da igreja já cobre isso de graça ou barato.",
+    "Eu gosto da ideia de conversar antes de casar, mas R$ 299 no meio do orçamento da festa pesa, e meu parceiro está focado em outra coisa. Dá para conversar de graça com uma lista de perguntas da internet."
+   ],
+   [
+    "P001",
+    "P010"
+   ]
+  ],
+  [
+   "need",
+   10,
+   [
+    "Sou eu que puxo estes assuntos, mas consigo fazer isto com uma lista de perguntas do ChatGPT e uma noite com a minha parceira. Pagar 49 euros por perguntas que posso arranjar de graça não me convence sem ver primeiro.",
+    "R$ 299 por perguntas diárias eu não pago. Meu noivo não vai responder todo dia, e eu prefiro gastar com a festa e a lua de mel. Como presente também acho estranho, casal quer dinheiro."
+   ],
+   [
+    "P003",
+    "P008"
+   ]
+  ],
+  [
+   "timing",
+   10,
+   [
+    "Com a festa para organizar não tenho cabeça nem tempo para 6 semanas de perguntas todos os dias. 49 € vão para fornecedor ou lua de mel, e nós já falamos de dinheiro e casa quando discutimos o orçamento.",
+    "Com a festa para organizar não tenho cabeça para 6 semanas de perguntas todos os dias. E perguntas para casais e o ChatGPT de graça já me dão metade disto."
+   ],
+   [
+    "P011",
+    "P016"
+   ]
+  ],
+  [
+   "values",
+   2,
+   [
+    "Acho que isto é basicamente perguntas que eu encontro de graça e o ChatGPT faz o mesmo. O curso de noivos da igreja já cobre estas conversas e é barato ou grátis, por isso 49 € não me convence.",
+    "Para mim presente de casamento é dinheiro ou cota da lua de mel, estranho dar um programa. E nós já falamos destas coisas à noite no sofá, sem pagar 49 euros por isso."
+   ],
+   [
+    "P058",
+    "P089"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   3,
+   [
+    "Sou eu que puxo esses assuntos e meu noivo só pensa na festa. Uma pergunta curta por dia no celular, com ele ao meu lado à noite, é mais fácil do que tentar sentar para uma conversa longa. R$ 299 perto do custo do casamento é pouco.",
+    "R$ 299 perto do que a gente já gasta na festa é pouco, e conversar sobre dinheiro e casa antes de casar faz sentido. Se meu noivo topar, eu compro."
+   ],
+   [
+    "P051",
+    "P057"
+   ]
+  ]
+ ],
+ "flip": [
+  "Preço de presente na faixa de R$ 80 a R$ 100, ou o casal pedir o programa e eu só dividir o valor com outros padrinhos.",
+  "Preço bem menor, perto de R$ 80, ou um teste grátis de uma semana para ver se a conversa rende de verdade.",
+  "Poder testar o primeiro dia ou a primeira semana de graça com o meu parceiro, e ver um exemplo real do roteiro de 20 minutos montado com as respostas.",
+  "Ser recomendado pelo padre da paróquia ou por um terapeuta de confiança, ou ser pedido diretamente pelos noivos como presente.",
+  "Ser recomendado pelo padre ou pelo terapeuta, ou virar presente de padrinhos que eu use depois da festa.",
+  "Ver um exemplo real das perguntas e do roteiro, ou uma recomendação de um casal que conheço que fez e gostou.",
+  "Ser recomendado pelo padre ou por um terapeuta, ou o meu pároco incluir isto no curso de noivos.",
+  "Um teste grátis de uma semana que o meu noivo topasse fazer, e um preço bem mais baixo.",
+  "Se o curso de noivos da minha paróquia ou um terapeuta de confiança recomendasse o programa.",
+  "Preço perto de R$ 99 ou uma semana de teste grátis para ver se meu parceiro entra de verdade.",
+  "Uma versão curta, de uma ou duas semanas, ou uma amostra grátis para ver se vale a pena; ou receber como presente de um padrinho.",
+  "Ser recomendado pelo padre ou por um terapeuta que eu conheço, ou o curso da paróquia aceitar isto como complemento.",
+  "Ser indicado ou recomendado pela minha paróquia ou por um terapeuta de confiança, ou vir como brinde de padrinhos.",
+  "Ver uma amostra de verdade do roteiro montado com as respostas do casal e um preço bem menor, tipo R$ 79, ou ganhar de presente dos padrinhos.",
+  "Ver que o casal pediu isso, ou um teste grátis de uma semana que eu pudesse mostrar a eles antes de pagar.",
+  "Uma versão curta, de uma ou duas semanas, ou uma prova clara de que faz algo que o ChatGPT e as listas grátis não fazem, como mostrar as respostas dos dois só quando ambos respondem.",
+  "Um programa bem mais curto, de uns 7 a 10 dias, ou um teste grátis da primeira semana para ver se o meu noivo realmente topa responder.",
+  "Ver que o parceiro aceita fazer, por exemplo uma amostra grátis de uma semana ou perguntas que levem 1 minuto, ou o programa vir de presente de um padrinho.",
+  "Ver um exemplo real do roteiro e do combinado escrito e perceber que é bem melhor do que uma lista grátis, por um preço mais baixo, tipo 15 €.",
+  "Ver um casal de verdade que usou e gostou, uma garantia clara de privacidade, e um preço menor para presente (ou cota dividida entre padrinhos).",
+  "Uma semana de teste grátis ou uma amostra do roteiro de 20 minutos montado com respostas reais, para eu ver que é melhor que o ChatGPT.",
+  "Um teste grátis de uma semana, ou um preço bem mais baixo, ou ganhar de presente de um padrinho.",
+  "Ver que faz algo que a lista grátis e o ChatGPT não fazem, como o roteiro montado com as respostas dos dois, e um período de teste grátis ou receber de presente dos padrinhos.",
+  "Saber que o casal pediu isto ou ver gente que conheço a recomendar, com prova de que acabam o programa.",
+  "Um período de teste gratuito de alguns dias, ou ver que o parceiro aceita fazer isto antes de pagar.",
+  "Ver um exemplo real de roteiro e de combinado montado com as respostas do casal, e um preço perto de R$ 99, ou uma semana de teste grátis.",
+  "Se a minha igreja ou um terapeuta que eu conheço recomendasse o programa.",
+  "Ver explicado de forma clara que os dados ficam so com a gente, sem conta em rede social, e ter um teste gratis de alguns dias antes de pagar.",
+  "Uma versão bem mais curta, de 1 ou 2 semanas, por volta de 15 a 20 euros, ou ver um casal que conheço a usar e gostar.",
+  "Ver que foi feito por gente séria (psicólogo, planeador financeiro) e poder testar uma semana grátis com o meu parceiro antes de pagar.",
+  "Ver exemplos das perguntas e do roteiro, e saber que o meu noivo realmente toparia responder todo dia.",
+  "Ver quem está por trás, uma garantia clara de privacidade e de que posso apagar tudo, e uma amostra grátis de uma semana para o meu noivo experimentar antes de pagar.",
+  "Ser recomendado pelo padre ou por um terapeuta de confiança, ou vir como presente de padrinhos.",
+  "Ver a minha noiva topando fazer, ou um preço bem menor, ou poder testar uma semana de graça.",
+  "Ver uma amostra grátis de uma semana e uma explicação clara de privacidade, com prova de que dá para apagar tudo.",
+  "Um preço bem menor, perto de R$ 79, ou ver que o roteiro feito com as nossas respostas é bem melhor do que eu conseguiria com o ChatGPT.",
+  "Ver o roteiro da conversa de 20 minutos de uma semana de exemplo, mais uma garantia clara de privacidade e um teste grátis da primeira semana.",
+  "Se os noivos pedissem esse presente de forma explícita na lista de casamento.",
+  "Ser indicado pela minha igreja ou por um terapeuta de confiança, com a garantia de que as respostas ficam privadas.",
+  "Ser recomendado pelo padre ou por um terapeuta/curso de noivos de que eu já goste.",
+  "Poder experimentar uma semana grátis com o meu parceiro e ele gostar, ou ser um padrinho a oferecer-nos de presente.",
+  "Se a paróquia ou um terapeuta que eu conheça recomendasse o programa.",
+  "Uma versão de teste grátis ou uma semana de amostra que o meu parceiro experimentasse e gostasse, ou ele próprio pedir para fazer.",
+  "Ver prova clara de que os dados são privados e apagáveis de verdade, um período de teste grátis e um preço bem menor.",
+  "Ver uma amostra real do roteiro montado com as respostas do casal e um preço bem mais baixo, ou algum de nós receber de presente.",
+  "Aval de um padre ou terapeuta conhecido, e preco bem menor.",
+  "Uma versão curta, de uma ou duas semanas, ou um modo em que eu faça no meu ritmo, sem prazo diário.",
+  "Ver quem faz o programa, uma política clara de privacidade, uma semana de teste grátis e indicação de um casal ou de um padre/psicólogo que eu conheço.",
+  "Ver o casal pedindo isso na lista de presentes e uma explicação clara e confiável de quem guarda as respostas e como apagar.",
+  "Uma versão curta, de 1 ou 2 semanas, só com dinheiro e divisão da casa, e um teste grátis dos primeiros dias para ver se meu parceiro topa.",
+  "Ver que é algo diferente do curso de noivos, que meu noivo toparia usar, ou ganhar de presente de padrinhos.",
+  "Ver o noivo topar de verdade, por exemplo com um teste grátis de poucos dias, ou ganhar de presente dos padrinhos.",
+  "Se o casal pedisse esse programa como presente e o link fosse tão fácil quanto mandar um Pix.",
+  "Os noivos me dizerem que querem isso e me pedirem o link, ou uma explicação clara de privacidade com marca conhecida por trás.",
+  "Uma versão curta (uma ou duas semanas), com prova clara de que os dados ficam privados e se apagam mesmo, e talvez ser oferta de um padrinho.",
+  "Ver uma amostra real das perguntas e do roteiro montado com as respostas dos dois, a mostrar algo que o ChatGPT e o curso não fazem, ou um preço bem mais baixo.",
+  "Os noivos terem pedido isto na lista de presentes, ou poder juntar o valor a uma cota em dinheiro.",
+  "Ser recomendado pela minha paróquia ou por um terapeuta/padre em quem eu confio, ou ser um complemento barato ao curso de noivos.",
+  "Ver quem faz o app, como os dados são protegidos e testar de graça uma semana antes de pagar.",
+  "Ver um exemplo real do roteiro e do combinado escrito, e um preço mais perto de R$ 100 para presente, ou uma cota dividida entre os padrinhos.",
+  "Um teste grátis de uma semana que meu parceiro aceitasse fazer, ou um preço bem menor, tipo 15 euros.",
+  "Ver um exemplo real do roteiro e do combinado, e um preço bem menor, ou um teste grátis de uma semana.",
+  "Preço bem menor, perto de R$ 60 a R$ 80, ou ver que os noivos realmente pediram esse presente.",
+  "Ver um exemplo real do roteiro gerado e uma explicação clara de privacidade (onde fica guardado, quem acede), mais uma semana de teste grátis.",
+  "Ver um casal que conheço ter terminado o programa e gostado, ou poder dar o presente com devolução se não usarem.",
+  "Ver um exemplo real do roteiro personalizado e ter uma versão gratuita para experimentar uma semana antes de pagar.",
+  "Ver uma semana de amostra grátis e perceber que o roteiro com as nossas respostas é realmente melhor que o do ChatGPT, ou receber como presente de um padrinho.",
+  "Ver um exemplo real do roteiro da conversa montado com as respostas de um casal, ou uma semana de teste grátis para perceber se é mesmo melhor do que as listas gratuitas.",
+  "Se o padre ou o curso de noivos indicasse o programa, ou se alguém me desse de presente via link dos padrinhos.",
+  "Indicação do padre ou do casal que dá o curso de noivos, mais prova clara de que os dados ficam privados e podem ser apagados.",
+  "Uma prévia grátis com perguntas de exemplo e uma explicação clara de privacidade, sem guardar nada na nuvem.",
+  "Ver que é de uma marca conhecida ou recomendada por alguém de confiança, com explicação clara de privacidade e de quem pode ler as respostas.",
+  "Poder experimentar uma semana grátis com o meu noivo para ver se ele entra, ou ver que outros casais gostaram e ficaram a falar mais.",
+  "Um teste grátis da primeira semana, prova clara de que os dados ficam privados e indicação de alguém conhecido ou do padre/casal do curso de noivos.",
+  "Garantia clara de que nada fica guardado nos servidores depois da semana, ou um período de teste grátis que o meu parceiro aceitasse experimentar.",
+  "Ver prova clara de privacidade (dados só nossos, sem conta ligada a anúncios, apagamento real) e uma semana de experiência grátis antes de pagar.",
+  "Saber exatamente onde e como os dados ficam guardados, ter uma versão sem conta e meu noivo topar fazer junto antes de eu pagar.",
+  "Se o padre ou o casal que dá o curso de noivos da minha paróquia indicasse o programa.",
+  "Uma versão curta (1 ou 2 semanas) ou poder ganhar de presente dos padrinhos, sem eu ter que pagar.",
+  "Se a paróquia ou um padre ou terapeuta que eu conheço recomendasse o programa.",
+  "Ver um exemplo real das 6 semanas, ou um teste grátis de uma semana, ou um preço perto de 20 euros.",
+  "Ver um exemplo real do roteiro e do combinado, saber de quem é o app e ter uma garantia de devolução ou uma semana de teste grátis.",
+  "Uma versão de teste grátis de uma semana e uma explicação clara de que os dados ficam criptografados e que eu posso apagar tudo.",
+  "Uma semana de teste grátis que meu parceiro topasse fazer comigo, ou algo que o ChatGPT e as listas grátis claramente não fazem.",
+  "O casal pedir esse presente explicitamente, e eu ver quem está por trás e como os dados são protegidos.",
+  "Uma versão gratuita de uma semana para experimentar, ou ver casais que conheço a dizer que resultou.",
+  "Um teste de uma semana grátis, ou um preço bem mais baixo, ou ganhar de presente de padrinho.",
+  "Uma versão bem mais curta, de 1 ou 2 semanas, com um exemplo real do roteiro e um preço bem menor, ou um teste grátis da primeira semana.",
+  "Um teste grátis de uma semana, prova de que os dados ficam privados, e alguém que eu conheço me dizendo que funcionou.",
+  "Ver um exemplo real do roteiro e do combinado escrito, e um período de teste grátis ou reembolso se o casal desistir na primeira semana.",
+  "Ver que um casal conhecido usou e que a conversa sobre dinheiro e a casa realmente saiu do papel, ou uma versão de teste grátis de uma semana.",
+  "Preço abaixo de uns R$ 80 ou um teste grátis da primeira semana, para ver se o roteiro é melhor do que o do chatbot.",
+  "Um formato bem mais curto (2 semanas) e prova clara de que as respostas ficam privadas, ou ganhar de presente de padrinhos.",
+  "Uma versão curta, de 1 ou 2 semanas, ou a certeza de que o casal topa antes de eu pagar.",
+  "Ver as perguntas de uma semana de graça e uma garantia clara de que nada é guardado nos servidores, ou que as respostas ficam só nos nossos telemóveis.",
+  "Ver um exemplo real das perguntas e do roteiro, ou um período de teste grátis de uma semana para o meu parceiro experimentar.",
+  "Um teste grátis de uma semana e ver que as respostas ficam privadas, por um preço de presente perto de R$ 100."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 100
+}

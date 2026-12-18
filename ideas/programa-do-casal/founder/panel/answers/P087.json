@@ -1,0 +1,13 @@
+{
+  "id": "P087",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu acho lista de perguntas e ChatGPT de graça e a gente já conversa sobre isso. R$ 299 por uma pergunta por dia que meu parceiro provavelmente não vai responder não me convence.",
+  "objection": "O parceiro não vai querer responder todo dia, e aí eu pago R$ 299 por um app que fica parado.",
+  "would_change_my_mind": "Uma semana de teste grátis que meu parceiro topasse fazer comigo, ou algo que o ChatGPT e as listas grátis claramente não fazem.",
+  "price_too_cheap": 39,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

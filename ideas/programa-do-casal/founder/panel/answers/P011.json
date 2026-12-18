@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "Com a festa para organizar não tenho cabeça nem tempo para 6 semanas de perguntas todos os dias. 49 € vão para fornecedor ou lua de mel, e nós já falamos de dinheiro e casa quando discutimos o orçamento.",
+  "objection": "É mais uma tarefa diária no meio de uma lista enorme, e não sei se o meu noivo/a ia responder todos os dias. Dava para ficar a meio e eu tinha pago por nada.",
+  "would_change_my_mind": "Uma versão curta, de uma ou duas semanas, ou uma amostra grátis para ver se vale a pena; ou receber como presente de um padrinho.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

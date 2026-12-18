@@ -1,0 +1,13 @@
+{
+  "id": "P092",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já peço roteiro de conversa pro ChatGPT de graça, então pagar R$ 299 por perguntas e um roteiro não me convence. E não confio num app novo guardando as respostas íntimas nossas.",
+  "objection": "Não confio num app novo com respostas íntimas, e o ChatGPT já me dá roteiro de conversa de graça.",
+  "would_change_my_mind": "Um teste grátis de uma semana, prova de que os dados ficam privados, e alguém que eu conheço me dizendo que funcionou.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

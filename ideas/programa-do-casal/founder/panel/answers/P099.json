@@ -1,0 +1,13 @@
+{
+  "id": "P099",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Gosto da ideia de responder sem ver a resposta do outro, mas o curso de noivos da igreja já cobre isto por quase nada. Pagar 49 euros por perguntas diárias numa app que não conheço não me convence.",
+  "objection": "O meu parceiro está focado na festa e não ia responder todos os dias, e eu ia pagar 49 euros por uma coisa que fica a meio. Também não sei se isto é mesmo melhor do que ter estas conversas sozinhos ao jantar.",
+  "would_change_my_mind": "Ver um exemplo real das perguntas e do roteiro, ou um período de teste grátis de uma semana para o meu parceiro experimentar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

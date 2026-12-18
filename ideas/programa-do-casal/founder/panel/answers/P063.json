@@ -1,0 +1,13 @@
+{
+  "id": "P063",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já uso o ChatGPT pra pedir roteiro de conversa e não vejo por que pagar 49 euros por algo parecido. E conheço meu parceiro, ele não vai responder uma pergunta todo dia durante 6 semanas.",
+  "objection": "O parceiro não vai querer responder todo dia, e eu consigo um roteiro parecido de graça no chatbot.",
+  "would_change_my_mind": "Um teste grátis de uma semana que meu parceiro aceitasse fazer, ou um preço bem menor, tipo 15 euros.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

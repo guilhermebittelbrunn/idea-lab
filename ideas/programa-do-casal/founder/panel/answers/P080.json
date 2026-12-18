@@ -1,0 +1,13 @@
+{
+  "id": "P080",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já tenho semana cheia de fornecedor e lista de convidados, e meu noivo não vai responder pergunta todo dia por seis semanas. Ainda vamos fazer o curso de noivos na igreja, que cobre boa parte disso.",
+  "objection": "Não quero guardar respostas íntimas sobre dinheiro e família num app novo que eu não conheço, e o parceiro não vai manter o hábito diário.",
+  "would_change_my_mind": "Saber exatamente onde e como os dados ficam guardados, ter uma versão sem conta e meu noivo topar fazer junto antes de eu pagar.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

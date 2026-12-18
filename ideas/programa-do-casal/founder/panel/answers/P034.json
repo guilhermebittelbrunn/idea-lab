@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 299 é muito para algo que a gente já faz de graça conversando e ainda tem o curso de noivos da igreja. O orçamento da festa já está apertado.",
+  "objection": "Minha parceira está focada na festa e não vai responder pergunta todo dia; eu pagaria 299 para falar sozinho com um app.",
+  "would_change_my_mind": "Ver a minha noiva topando fazer, ou um preço bem menor, ou poder testar uma semana de graça.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 249
+}

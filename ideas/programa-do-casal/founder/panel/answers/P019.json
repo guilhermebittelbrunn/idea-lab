@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu dou dinheiro no casamento e acho estranho presentear um programa. Para nós mesmos, uma lista de perguntas no ChatGPT ou na internet resolve de graça, e 49 € por isso não me convence.",
+  "objection": "Pago 49 € por perguntas que o ChatGPT ou uma lista grátis me dão, e ainda não decidimos nem quem paga o quê, então nem sei se o meu parceiro ia usar.",
+  "would_change_my_mind": "Ver um exemplo real do roteiro e do combinado escrito e perceber que é bem melhor do que uma lista grátis, por um preço mais baixo, tipo 15 €.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

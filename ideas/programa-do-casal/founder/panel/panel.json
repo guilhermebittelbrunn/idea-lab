@@ -1,0 +1,107 @@
+{
+ "n": 100,
+ "seed": 597285,
+ "customer": {
+  "business": "Programa dos Noivos: programa web de 6 semanas de conversas para quem vai casar, em português, R$ 299 por casal, pago pelo casal ou de presente por link",
+  "target": "Pessoa de 25 a 40 anos, noiva ou com casamento marcado nos próximos 2 a 12 meses, que quer conversar sobre dinheiro, casa, família e filhos antes de casar, ou pessoa que vai presentear um casal de noivos",
+  "where": "Brasil e Portugal, online; metade do painel em cada mercado",
+  "age": [
+   25,
+   40
+  ],
+  "segments": [
+   {
+    "name": "Noivo ou noiva, casamento civil e festa (Brasil, preço em R$)",
+    "share": 0.2,
+    "income": [
+     30000,
+     90000
+    ]
+   },
+   {
+    "name": "Noivo ou noiva, casamento religioso com curso de noivos (Brasil, preço em R$)",
+    "share": 0.14,
+    "income": [
+     36000,
+     110000
+    ]
+   },
+   {
+    "name": "Padrinho, madrinha, pais ou convidado que vai dar presente (Brasil, preço em R$)",
+    "share": 0.16,
+    "income": [
+     36000,
+     150000
+    ]
+   },
+   {
+    "name": "Noivo ou noiva em Portugal (preço em €)",
+    "share": 0.35,
+    "income": [
+     14000,
+     40000
+    ]
+   },
+   {
+    "name": "Padrinho, madrinha, pais ou convidado que vai dar presente (Portugal, preço em €)",
+    "share": 0.15,
+    "income": [
+     16000,
+     60000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Compara com o grátis",
+    "share": 0.2,
+    "how": "Acha lista de perguntas e ChatGPT de graça e só paga se vir algo que eles não fazem."
+   },
+   {
+    "name": "Quem puxa os assuntos",
+    "share": 0.15,
+    "how": "É quem quer conversar antes do casamento; o parceiro está focado na festa."
+   },
+   {
+    "name": "Gasta com o casamento sem medir",
+    "share": 0.15,
+    "how": "Já gastou milhares na festa e aceita pagar por algo que prepara o casal, se parecer sério."
+   },
+   {
+    "name": "Só confia em igreja ou terapeuta",
+    "share": 0.15,
+    "how": "Acha que preparação para casar é o curso de noivos da paróquia ou um terapeuta, não um app."
+   },
+   {
+    "name": "Presenteia em dinheiro",
+    "share": 0.15,
+    "how": "Dá dinheiro ou cota de lua de mel no casamento e estranha presente que é um programa."
+   },
+   {
+    "name": "Usa o ChatGPT para tudo",
+    "share": 0.1,
+    "how": "Pede roteiro de conversa ao chatbot e desconfia de pagar por conteúdo."
+   },
+   {
+    "name": "Cético com privacidade",
+    "share": 0.1,
+    "how": "Não quer guardar respostas íntimas num app novo."
+   }
+  ],
+  "objections": [
+   "O curso de noivos da igreja já cobre isso, e é de graça ou barato",
+   "O ChatGPT ou uma lista de perguntas grátis resolve",
+   "Com a festa para organizar não há tempo para 6 semanas de perguntas",
+   "O parceiro não vai querer responder todo dia",
+   "Presente de casamento é dinheiro ou algo para a casa, não um programa",
+   "Não confio num app novo com respostas íntimas"
+  ],
+  "habits": [
+   "vocês passam a semana falando de fornecedor, lista de convidados e orçamento da festa",
+   "você já viu um vídeo ou reel sobre casamento ou relacionamento essa semana",
+   "o celular fica na mão à noite com o parceiro ao lado",
+   "vocês ainda não decidiram quem paga o quê depois do casamento"
+  ]
+ },
+ "pitch": "Programa dos Noivos: 6 semanas para vocês conversarem, antes do casamento, sobre dinheiro, divisão da casa, família de cada um, filhos e planos.\nTodo dia uma pergunta curta: cada um responde sem ver a resposta do outro, e as duas aparecem quando os dois respondem.\nNo fim da semana, uma conversa de 20 minutos com roteiro montado com as respostas de vocês e um combinado escrito, que fica guardado para vocês. Dá para apagar tudo quando quiserem.\nEm português, no celular ou no computador. Não é terapia de casal nem substitui o curso de noivos da igreja.\nPreço, pago uma vez por casal: R$ 299 no Brasil; € 49 em Portugal (responda os preços na moeda do seu país). Vocês compram, ou mandam um link para padrinhos, pais e convidados darem de presente."
+}

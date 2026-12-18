@@ -1,0 +1,13 @@
+{
+  "id": "P098",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não quero deixar respostas sobre dinheiro e família num app que não conheço, mesmo com opção de apagar. Isto também é coisa que se resolve a conversar à mesa, não preciso de pagar 49 € por perguntas.",
+  "objection": "Privacidade: onde ficam guardadas as respostas íntimas, quem as vê e se apagar mesmo apaga. Além disso, não sei se as perguntas valem mais do que uma lista grátis na internet.",
+  "would_change_my_mind": "Ver as perguntas de uma semana de graça e uma garantia clara de que nada é guardado nos servidores, ou que as respostas ficam só nos nossos telemóveis.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 49
+}

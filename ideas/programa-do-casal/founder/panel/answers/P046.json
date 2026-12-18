@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O curso de noivos da paroquia ja cobre isso e e barato ou de graca. Preparar pra casar, pra mim, e igreja ou terapeuta, nao um app de R$ 299.",
+  "objection": "Pagar R$ 299 por um app pra fazer o que o curso da igreja ja faz, sem ninguem de confianca por tras (padre, psicologo).",
+  "would_change_my_mind": "Aval de um padre ou terapeuta conhecido, e preco bem menor.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

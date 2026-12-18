@@ -1,0 +1,13 @@
+{
+  "id": "P060",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Para mim preparação para casar é o curso de noivos da paróquia, que é barato ou de graça. Um app pago, sem igreja nem terapeuta por trás, não me passa confiança.",
+  "objection": "O curso de noivos da igreja já cobre isso e custa quase nada. Por que eu pagaria 49 euros por um app que não tem ninguém de confiança por trás?",
+  "would_change_my_mind": "Ser recomendado pela minha paróquia ou por um terapeuta/padre em quem eu confio, ou ser um complemento barato ao curso de noivos.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 55
+}

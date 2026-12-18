@@ -1,0 +1,13 @@
+{
+  "id": "P058",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Acho que isto é basicamente perguntas que eu encontro de graça e o ChatGPT faz o mesmo. O curso de noivos da igreja já cobre estas conversas e é barato ou grátis, por isso 49 € não me convence.",
+  "objection": "Que diferença faz isto para uma lista de perguntas gratuita ou para o curso de noivos? Pagar 49 € por perguntas diárias parece pagar por algo que já existe de graça.",
+  "would_change_my_mind": "Ver uma amostra real das perguntas e do roteiro montado com as respostas dos dois, a mostrar algo que o ChatGPT e o curso não fazem, ou um preço bem mais baixo.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

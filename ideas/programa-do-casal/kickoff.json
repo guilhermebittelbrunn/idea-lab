@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "product": {
+    "name": "",
+    "tagline": "",
+    "problem": "Quem vai se casar planeja a festa e quase não conversa sobre dinheiro, divisão da casa, família de cada um e filhos; essas conversas aparecem na primeira briga.",
+    "audience": "Nicho: a pessoa que puxa os assuntos num casal noivo, com casamento marcado nos próximos 2 a 12 meses, de 25 a 40 anos, no Brasil e em Portugal. Persona: noiva de 31 anos que organiza a festa, quer conversar sobre dinheiro e casa antes do casamento, tem o parceiro focado em fornecedores e decide a compra sozinha, com o parceiro entrando pelo convite.",
+    "valueProposition": "",
+    "mode": "subscription",
+    "pricing": "",
+    "successMetric": "",
+    "outOfScope": "",
+    "competitors": "Cursos de noivos da Igreja e da Hotmart (Casais Restaurados, Casamento: Aí vou eu!, Estamos Noivos, e Agora?)\nCoupleZing, Namoridos, Nurtr e Paired (apps de casal)\nListas de perguntas grátis e ChatGPT\nMrs & Mrs, Prepare/Enrich e Ascension Press (inglês)",
+    "defaultLocale": "pt-br"
+  },
+  "features": {
+    "onboarding": true,
+    "payments": false,
+    "organizations": false,
+    "notifications": true,
+    "uploads": false,
+    "magicLink": false,
+    "emails": true,
+    "analytics": false
+  },
+  "roles": [
+    {
+      "name": "Usuário",
+      "description": "Usa o produto no painel comum."
+    },
+    {
+      "name": "Admin",
+      "description": "Gerencia usuários e acompanha a operação."
+    }
+  ],
+  "rules": "",
+  "entities": [],
+  "flows": [],
+  "screens": [],
+  "brand": {
+    "primaryColor": "#18181b",
+    "accentColor": "#f4f4f5",
+    "radius": "md",
+    "font": "Geist",
+    "style": "minimal",
+    "tone": "",
+    "references": "",
+    "logoUrl": ""
+  }
+}

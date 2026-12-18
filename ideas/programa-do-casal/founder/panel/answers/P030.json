@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A gente ainda não decidiu quem paga o quê, mas o curso de noivos da igreja já cobre isso e sai barato. Pagar 49 euros por perguntas num app que eu nem sei se o meu parceiro vai responder todo dia não me convence.",
+  "objection": "O curso de noivos da igreja já trata disso, é de graça ou barato, e não sei se um app com perguntas diárias vai ter seriedade ou se o meu parceiro vai aderir.",
+  "would_change_my_mind": "Ver que foi feito por gente séria (psicólogo, planeador financeiro) e poder testar uma semana grátis com o meu parceiro antes de pagar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

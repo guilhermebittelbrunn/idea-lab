@@ -1,0 +1,13 @@
+{
+  "id": "P089",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Para mim presente de casamento é dinheiro ou cota da lua de mel, estranho dar um programa. E nós já falamos destas coisas à noite no sofá, sem pagar 49 euros por isso.",
+  "objection": "Não sinto que precise de pagar para conversar com o meu parceiro sobre dinheiro e filhos, e como presente não é dinheiro nem algo para a casa.",
+  "would_change_my_mind": "Uma versão gratuita de uma semana para experimentar, ou ver casais que conheço a dizer que resultou.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 49
+}

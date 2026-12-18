@@ -1,0 +1,13 @@
+{
+  "id": "P085",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não confio num app novo com respostas íntimas, e a gente já está estourando o orçamento do casamento. Perguntas sobre dinheiro e família eu acho de graça e o ChatGPT faz um roteiro parecido.",
+  "objection": "Meus dados e as respostas do casal ficam num app que não conheço, e eu não vejo o que ele faz que uma lista de perguntas grátis não faça.",
+  "would_change_my_mind": "Ver um exemplo real do roteiro e do combinado, saber de quem é o app e ter uma garantia de devolução ou uma semana de teste grátis.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

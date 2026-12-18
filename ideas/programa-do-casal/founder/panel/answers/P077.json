@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não confio num app novo guardando as respostas íntimas da gente sobre dinheiro e família. E já vamos fazer o curso de noivos na igreja, e pergunta pronta eu acho de graça.",
+  "objection": "Quem garante que ninguém vê o que a gente escreveu? R$ 299 por uma lista de perguntas que o ChatGPT me dá de graça, num app que eu nunca ouvi falar.",
+  "would_change_my_mind": "Um teste grátis da primeira semana, prova clara de que os dados ficam privados e indicação de alguém conhecido ou do padre/casal do curso de noivos.",
+  "price_too_cheap": 29,
+  "price_cheap": 79,
+  "price_expensive": 199,
+  "price_too_expensive": 299
+}

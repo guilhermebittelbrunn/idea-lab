@@ -1,0 +1,13 @@
+{
+  "id": "P065",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 299 por um app de perguntas é muito para mim, e o curso de noivos da igreja já cobre boa parte disso de graça. Como convidado eu daria um presente mais tradicional.",
+  "objection": "O curso de noivos da igreja já faz isso, de graça ou barato. Pagar R$ 299 por perguntas diárias e um roteiro não me convence.",
+  "would_change_my_mind": "Preço bem menor, perto de R$ 60 a R$ 80, ou ver que os noivos realmente pediram esse presente.",
+  "price_too_cheap": 15,
+  "price_cheap": 49,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

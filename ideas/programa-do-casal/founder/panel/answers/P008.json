@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "R$ 299 por perguntas diárias eu não pago. Meu noivo não vai responder todo dia, e eu prefiro gastar com a festa e a lua de mel. Como presente também acho estranho, casal quer dinheiro.",
+  "objection": "O parceiro não vai querer responder todo dia, e R$ 299 é muito para algo que a gente conversa de graça no jantar.",
+  "would_change_my_mind": "Um teste grátis de uma semana que o meu noivo topasse fazer, e um preço bem mais baixo.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 229
+}

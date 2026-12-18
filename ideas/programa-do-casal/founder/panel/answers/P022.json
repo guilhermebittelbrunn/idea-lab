@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já peço roteiro de conversa pro ChatGPT e o curso de noivos da igreja já cobre boa parte disso. Pagar 49 euros por perguntas que eu mesma consigo gerar não me convence.",
+  "objection": "Por que pagar 49 euros se o curso da igreja é de graça ou barato e o ChatGPT me dá perguntas parecidas?",
+  "would_change_my_mind": "Um teste grátis de uma semana, ou um preço bem mais baixo, ou ganhar de presente de um padrinho.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 299 para umas perguntas e um roteiro de conversa eu mesmo peço pro ChatGPT de graça. O curso de noivos da igreja já cobre boa parte disso e custa quase nada.",
+  "objection": "Pagar R$ 299 por algo que o ChatGPT e o curso da igreja já me dão de graça ou barato, e ainda nem sei se a gente ia usar todo dia por 6 semanas.",
+  "would_change_my_mind": "Um preço bem menor, perto de R$ 79, ou ver que o roteiro feito com as nossas respostas é bem melhor do que eu conseguiria com o ChatGPT.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

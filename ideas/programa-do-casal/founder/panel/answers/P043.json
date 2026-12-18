@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu até queria conversar essas coisas antes do casamento, mas o meu parceiro está focado na festa e não vai responder uma pergunta todos os dias. Pagar 49 € por uma coisa que só eu vou usar não faz sentido.",
+  "objection": "O parceiro não vai querer responder todo dia, e se só um responde as respostas nunca aparecem. Fico com 49 € gastos e uma app parada.",
+  "would_change_my_mind": "Uma versão de teste grátis ou uma semana de amostra que o meu parceiro experimentasse e gostasse, ou ele próprio pedir para fazer.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 89
+}

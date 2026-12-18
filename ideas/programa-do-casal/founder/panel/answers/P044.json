@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "O curso de noivos da igreja já cobre boa parte disso e é de graça ou barato. E não quero guardar respostas íntimas sobre dinheiro e família num app que eu não conheço.",
+  "objection": "Respostas íntimas ficam guardadas num app novo e eu pagaria R$ 299 por algo que o curso da igreja já faz de graça.",
+  "would_change_my_mind": "Ver prova clara de que os dados são privados e apagáveis de verdade, um período de teste grátis e um preço bem menor.",
+  "price_too_cheap": 30,
+  "price_cheap": 79,
+  "price_expensive": 149,
+  "price_too_expensive": 250
+}

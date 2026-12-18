@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "49 euros por perguntas diárias é muito quando acho lista de perguntas e ChatGPT de graça. Com o casamento a pagar tudo, não vou gastar nisto.",
+  "objection": "Não vejo o que isto faz que uma lista grátis ou o ChatGPT não façam. Parece pagar por perguntas que já existem.",
+  "would_change_my_mind": "Ver uma amostra real do roteiro montado com as respostas do casal e um preço bem mais baixo, ou algum de nós receber de presente.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

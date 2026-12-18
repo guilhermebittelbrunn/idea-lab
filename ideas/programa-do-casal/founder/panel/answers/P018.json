@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já gastamos milhares na festa e eu até pagaria algo sério, mas isso depende de o meu parceiro responder todo dia, e ele mal responde mensagem de fornecedor. Com tanta coisa do casamento na cabeça, vira mais uma tarefa que fica pela metade.",
+  "objection": "O parceiro não vai querer responder todo dia, e se só um responde o programa não anda e os 49 euros ficam parados.",
+  "would_change_my_mind": "Ver que o parceiro aceita fazer, por exemplo uma amostra grátis de uma semana ou perguntas que levem 1 minuto, ou o programa vir de presente de um padrinho.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 90
+}

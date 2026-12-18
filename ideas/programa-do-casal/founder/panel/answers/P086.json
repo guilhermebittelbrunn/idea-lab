@@ -1,0 +1,13 @@
+{
+  "id": "P086",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não quero guardar resposta íntima sobre dinheiro e família num app que eu nem conheço. E já temos o curso de noivos da igreja, que cobre boa parte disso de graça.",
+  "objection": "Meu parceiro não vai querer responder todo dia por 6 semanas, e eu pagaria R$ 299 por algo que a gente larga na segunda semana. Ainda tem a dúvida de quem lê as respostas.",
+  "would_change_my_mind": "Uma versão de teste grátis de uma semana e uma explicação clara de que os dados ficam criptografados e que eu posso apagar tudo.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 190,
+  "price_too_expensive": 300
+}
