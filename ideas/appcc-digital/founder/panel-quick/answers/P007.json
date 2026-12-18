@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O papel funciona e é de graça. Eu abro às 7h e fecho à meia-noite, não vou pagar 25 euros por mês para trocar uma prancheta que já cumpre na inspeção.",
+  "objection": "Pagar todo mês por algo que o papel já faz de graça. E ainda me pedem que eu cadastre os funcionários e que eles aprendam o app.",
+  "would_change_my_mind": "Versão grátis de verdade para uma unidade, sem cartão, ou um fiscal me multando por causa do papel.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

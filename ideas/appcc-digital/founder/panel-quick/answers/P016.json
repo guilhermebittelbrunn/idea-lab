@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A folha na parede já resolve pra mim e não custa nada. Meus funcionários trocam toda hora e ficam no WhatsApp, não vão ficar registrando no celular na cozinha.",
+  "objection": "Meus funcionários não vão usar o celular na cozinha, e eu ganho pouco pra pagar 25 por mês por algo que o papel já faz.",
+  "would_change_my_mind": "Uma multa ou inspeção que me ameaçasse fechar, ou uma versão que funcionasse pelo WhatsApp que eles já usam, bem mais barata.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}
