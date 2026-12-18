@@ -1,0 +1,20 @@
+{
+  "business": "Guia do Hóspede (nome de trabalho), Brasil, plano Anfitrião (até 3 imóveis) a R$ 39 por mês, em US$ com R$ 5,00 por dólar",
+  "unit": "client-month",
+  "price": 7.80,
+  "variable": [
+    {"label": "Stripe, cartão nacional: 3,99% + R$ 0,39 sobre R$ 39 (R$ 1,95)", "cost": 0.39},
+    {"label": "Firebase Blaze: Firestore e Storage por cliente, estimativa (documento só quando o prédio exige, apagado depois da estadia)", "cost": 0.05}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro (uso comercial)", "cost": 20.00},
+    {"label": "Domínio .com, US$ 12 por ano rateado (estimativa)", "cost": 1.00},
+    {"label": "Resend, plano grátis (3.000 e-mails por mês, 100 por dia)", "cost": 0.00}
+  ],
+  "startup": [
+    {"label": "Registro do domínio no primeiro ano (estimativa; pago só depois da graduação)", "cost": 12.00}
+  ],
+  "days_per_month": 1,
+  "plan_per_day": 40,
+  "ramp_per_day": [2, 4, 6, 9, 12, 15, 19, 23, 27, 31, 35, 40]
+}
