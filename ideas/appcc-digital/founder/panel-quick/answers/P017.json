@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu consultor já me entrega o plano e vem auditar, e o papel da câmara fria funciona e não me custa nada. Eu só compraria se o consultor mandasse.",
+  "objection": "Pagar todo mês por uma coisa que o papel já faz de graça, e ainda ter que ensinar a equipe a usar o celular.",
+  "would_change_my_mind": "Meu consultor me dizer que o app dele é o que o fiscal aceita e que já vem configurado por ele.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

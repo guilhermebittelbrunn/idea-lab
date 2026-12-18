@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu consultor de segurança alimentar já me dá os modelos de registro e eu pago ele uma vez por trimestre. Pagar 25 euros por mês por unidade por cima disso, eu não faço; só instalo app grátis.",
+  "objection": "Já pago o consultor e ele me entrega os modelos. Não vou pagar mensalidade por unidade por algo que o papel e a planilha resolvem de graça.",
+  "would_change_my_mind": "Uma versão realmente gratuita para uma unidade, sem pedir cartão, ou o meu consultor me indicar e usar o app no lugar dos modelos dele.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}
