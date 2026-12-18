@@ -1,0 +1,137 @@
+{
+ "business": "Lance Certo (nome de trabalho): ferramenta para assessor de leilão, com alerta por cliente, conta do lance máximo, checklist do edital e relatório com a marca dele",
+ "seed": 877154,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 1,
+ "passes": 19,
+ "buy_rate": 0.05,
+ "by_segment": [
+  [
+   "Consultor de leilão que vende acompanhamento e curso",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "Corretor autônomo que atende alguns clientes de leilão",
+   9,
+   0.0
+  ],
+  [
+   "Pequena assessoria com 2 a 5 pessoas",
+   4,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Já paga um radar de leilão",
+   4,
+   0.25
+  ],
+  [
+   "Cuidadoso com responsabilidade",
+   2,
+   0.0
+  ],
+  [
+   "Poucos clientes, em fase de começo",
+   3,
+   0.0
+  ],
+  [
+   "Planilha própria",
+   5,
+   0.0
+  ],
+  [
+   "Segue indicação de colega",
+   3,
+   0.0
+  ],
+  [
+   "Vende consultoria a preço fechado",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$191,000 and up",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "under $123,000",
+   6,
+   0.0
+  ],
+  [
+   "$123,000 to $191,000",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   10,
+   [
+    "Já pago um radar de leilão e a conta eu faço na minha planilha, que atende meus poucos clientes. R$ 99 por mês fixo é pesado para quem fecha poucos negócios por ano, e mais uma assinatura para manter não me convence.",
+    "Atendo dois ou três compradores por ano e fujo de mensalidade fixa. Pagar R$ 99 todo mês para usar umas poucas vezes não fecha, e a minha planilha já resolve."
+   ],
+   [
+    "P002",
+    "P004"
+   ]
+  ],
+  [
+   "trust",
+   9,
+   [
+    "Atendo poucos clientes por ano e minha planilha já resolve. Se a conta do lance sair errada e o cliente reclamar, a responsabilidade é minha, não de uma ferramenta que eu não conheço.",
+    "Já tenho a planilha de conta e o modelo de PDF prontos e funcionando. Não vou trocar por uma ferramenta que depende de lista importada da Caixa que pode quebrar, ainda mais se um lance errado sai com o meu nome."
+   ],
+   [
+    "P003",
+    "P007"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   1,
+   [
+    "Refazer a conta do lance na planilha toda vez que o edital muda é o que mais me come tempo, e um relatório com o meu logo que o cliente abre sem login me poupa trabalho. Como o primeiro mês é grátis, eu testo com um cliente real."
+   ],
+   [
+    "P001"
+   ]
+  ]
+ ],
+ "flip": [
+  "Um plano por cliente ativo ou mais barato (uns R$ 39), ou uma prova de que a conta do lance bate com a minha em três imóveis reais.",
+  "Ver a conta conferida em um imóvel meu, com a fonte de cada número, e poder pagar só nos meses em que tenho cliente ativo.",
+  "Cobrança por relatório ou por cliente, sem mensalidade, e prova de que a conta do lance bate com editais reais.",
+  "Ver o relatório pronto de um imóvel real, com a conta batendo com a minha, e um plano barato só para quando eu tenho cliente ativo.",
+  "Provar que economiza várias horas por semana e que a conta bate com a minha planilha em editais reais, e ficar de graça ou bem barato enquanto eu tiver poucos clientes.",
+  "Ver a conta batendo com a minha planilha em três imóveis reais que já fechei, e saber que o sistema avisa quando a fonte da Caixa falha.",
+  "Preço por cliente ativo em vez de mensalidade fixa, ou um relatório com a minha marca que eu conferisse com um imóvel que já arrematei e visse o número bater com o meu.",
+  "Cobrança por cliente ou por relatório, ou um plano que eu pause nos meses sem cliente ativo.",
+  "Ver a conta rodando em três editais que eu já arrematei, batendo com a minha planilha até o último real, e uma cláusula clara de quem responde se o número errar.",
+  "Ver que o alerta pega imóvel que eu não pegaria sozinho e que a conta bate com a minha em dois ou três casos antigos. Ou um plano mais barato, pago só nos meses em que tenho cliente ativo.",
+  "Ver um colega do grupo de assessores usando e recomendando, e testar de graça com um imóvel real conferindo a conta contra a minha planilha.",
+  "Ver a conta de um imóvel real que eu já fechei bater com a minha planilha, e poder editar cada parâmetro e ver o relatório sem nenhuma marca do Lance Certo.",
+  "Cobrança só nos meses em que tenho cliente ativo, e ver a conta aberta, linha por linha, com a fonte de cada alíquota, para eu conferir e editar.",
+  "Ver de onde vêm os dados, com histórico de acerto e aviso quando a fonte cair, e a conta do lance batendo com as minhas últimas arrematações.",
+  "Ver a memória de cálculo de cada item com a fonte (lei municipal, trecho do edital) e poder editar os valores antes de mandar ao cliente, mais um caso real de outro consultor.",
+  "Um plano por cliente ativo ou por relatório, sem mensalidade, ou um colega do grupo me mostrando que fechou negócio usando o relatório.",
+  "Ver o PDF sair só com o meu nome e o meu logo, sem nenhuma marca da ferramenta, e um plano mais barato ou por cliente atendido.",
+  "Cobrança por cliente ou por relatório, sem mensalidade, ou um plano anual bem barato que eu possa pausar fora de temporada.",
+  "Colegas do grupo de assessores me dizerem que usaram com cliente real e a conta bateu com o edital."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

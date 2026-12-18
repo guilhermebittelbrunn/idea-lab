@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu atendo poucos clientes por ano e já tenho minha planilha e meu PDF prontos. Se a conta do sistema errar o ITBI ou uma dívida do edital, quem leva a culpa sou eu, com o meu logo na frente.",
+  "objection": "Se a conta errar o ITBI ou uma dívida, o cliente culpa a mim, e o sistema diz que não é parecer jurídico. Com poucos clientes por ano, R$ 99 por mês também não se paga em horas economizadas.",
+  "would_change_my_mind": "Ver a conta rodando em três editais que eu já arrematei, batendo com a minha planilha até o último real, e uma cláusula clara de quem responde se o número errar.",
+  "price_too_cheap": 30,
+  "price_cheap": 59,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

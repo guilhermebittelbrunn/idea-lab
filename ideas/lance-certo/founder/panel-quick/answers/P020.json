@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Atendo poucos clientes por ano e minha planilha já resolve. Não confio em ferramenta que depende de lista importada da Caixa, porque se quebrar eu passo vergonha com o cliente num lance de verdade.",
+  "objection": "Se a lista da Caixa falhar ou a conta do lance sair errada, o erro vai com o meu nome e o meu logo no relatório.",
+  "would_change_my_mind": "Colegas do grupo de assessores me dizerem que usaram com cliente real e a conta bateu com o edital.",
+  "price_too_cheap": 29,
+  "price_cheap": 49,
+  "price_expensive": 119,
+  "price_too_expensive": 199
+}
