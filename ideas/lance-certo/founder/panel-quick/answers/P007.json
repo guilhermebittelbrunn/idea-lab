@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já tenho a planilha de conta e o modelo de PDF prontos e funcionando. Não vou trocar por uma ferramenta que depende de lista importada da Caixa que pode quebrar, ainda mais se um lance errado sai com o meu nome.",
+  "objection": "Não confio em lista importada da Caixa que pode quebrar, e se o ITBI ou a dívida do edital vier errado quem responde é eu com o meu cliente.",
+  "would_change_my_mind": "Ver a conta batendo com a minha planilha em três imóveis reais que já fechei, e saber que o sistema avisa quando a fonte da Caixa falha.",
+  "price_too_cheap": 29,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 190
+}

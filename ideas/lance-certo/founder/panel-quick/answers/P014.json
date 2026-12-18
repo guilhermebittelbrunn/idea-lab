@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha já faz a conta do lance e o PDF, e não custa nada. Atendo poucos compradores por ano, então R$ 99 por mês o ano inteiro pesa na taxa fechada que eu cobro.",
+  "objection": "Se o ITBI, o registro ou uma dívida do edital sair errado no relatório com o meu nome, quem responde sou eu. Não confio em conta pronta que eu não conferi, e vou acabar refazendo na planilha.",
+  "would_change_my_mind": "Cobrança só nos meses em que tenho cliente ativo, e ver a conta aberta, linha por linha, com a fonte de cada alíquota, para eu conferir e editar.",
+  "price_too_cheap": 25,
+  "price_cheap": 49,
+  "price_expensive": 119,
+  "price_too_expensive": 199
+}

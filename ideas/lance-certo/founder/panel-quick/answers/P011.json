@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha já faz a conta e o PDF, e não custa nada. Atendo poucos clientes por ano, então não vejo horas por semana economizadas para pagar R$ 99 todo mês.",
+  "objection": "Com 3 a 20 clientes por ano, R$ 99 por mês é uns R$ 1.200 por ano para trocar algo que já funciona. Também não sei se a conta do sistema bate com a minha, e se errar o ITBI ou a dívida do edital o prejuízo é meu e do cliente.",
+  "would_change_my_mind": "Ver que o alerta pega imóvel que eu não pegaria sozinho e que a conta bate com a minha em dois ou três casos antigos. Ou um plano mais barato, pago só nos meses em que tenho cliente ativo.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 70,
+  "price_too_expensive": 110
+}

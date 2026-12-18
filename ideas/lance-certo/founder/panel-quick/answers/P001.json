@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Refazer a conta do lance na planilha toda vez que o edital muda é o que mais me come tempo, e um relatório com o meu logo que o cliente abre sem login me poupa trabalho. Como o primeiro mês é grátis, eu testo com um cliente real.",
+  "objection": "Se a conta do ITBI, da comissão ou das dívidas do edital vier errada, quem leva a culpa com o cliente sou eu. E o alerta de imóvel o Arrematou já dá de graça.",
+  "would_change_my_mind": "Ver a conta de um edital meu, que eu já fechei na planilha, bater com o resultado do sistema, e saber que o relatório se atualiza sozinho quando o edital muda.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

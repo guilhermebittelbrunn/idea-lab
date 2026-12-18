@@ -1,0 +1,86 @@
+{
+ "n": 20,
+ "seed": 877154,
+ "customer": {
+  "business": "Lance Certo (nome de trabalho): ferramenta para assessor de leilão, com alerta por cliente, conta do lance máximo, checklist do edital e relatório com a marca dele",
+  "target": "Corretor autônomo, consultor de leilão ou pequena assessoria que atende de 3 a 20 compradores pessoa física de imóvel de leilão ou da venda direta da Caixa por ano, no Brasil, e hoje faz a conta numa planilha",
+  "where": "Brasil, online",
+  "age": [
+   28,
+   58
+  ],
+  "segments": [
+   {
+    "name": "Corretor autônomo que atende alguns clientes de leilão",
+    "share": 0.45,
+    "income": [
+     60000,
+     180000
+    ]
+   },
+   {
+    "name": "Consultor de leilão que vende acompanhamento e curso",
+    "share": 0.35,
+    "income": [
+     90000,
+     300000
+    ]
+   },
+   {
+    "name": "Pequena assessoria com 2 a 5 pessoas",
+    "share": 0.2,
+    "income": [
+     180000,
+     600000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Planilha própria",
+    "share": 0.25,
+    "how": "Tem a planilha de conta e o modelo de PDF prontos e só troca de ferramenta se economizar horas por semana."
+   },
+   {
+    "name": "Já paga um radar de leilão",
+    "share": 0.18,
+    "how": "Assina Auket, Auctio ou um radar parecido e compara cada novo serviço com ele."
+   },
+   {
+    "name": "Vende consultoria a preço fechado",
+    "share": 0.15,
+    "how": "Cobra uma taxa por cliente e conta o custo de cada ferramenta contra essa taxa."
+   },
+   {
+    "name": "Poucos clientes, em fase de começo",
+    "share": 0.15,
+    "how": "Atende dois ou três compradores por ano e evita mensalidade fixa."
+   },
+   {
+    "name": "Cuidadoso com responsabilidade",
+    "share": 0.12,
+    "how": "Teme que a conta errada vire reclamação do cliente ou do conselho profissional."
+   },
+   {
+    "name": "Segue indicação de colega",
+    "share": 0.15,
+    "how": "Testa o que outros assessores do grupo recomendam."
+   }
+  ],
+  "objections": [
+   "Minha planilha já faz a conta e o PDF, e não custa nada",
+   "R$ 99 por mês é caro para quem fecha poucos clientes por ano",
+   "Se a conta errar o ITBI ou uma dívida, o cliente culpa a mim",
+   "Meu cliente não vai abrir um link de uma marca que não conhece",
+   "O Arrematou já avisa o meu cliente de graça",
+   "Não confio em lista importada da Caixa que pode quebrar"
+  ],
+  "habits": [
+   "você acompanha a lista da Caixa pelo celular entre uma visita e outra",
+   "você manda a análise do imóvel para o cliente por WhatsApp em PDF",
+   "você participa de grupos de assessores e investidores de leilão",
+   "você refaz a conta do lance toda vez que o edital muda"
+  ]
+ },
+ "pitch": "Lance Certo, ferramenta para quem assessora compradores de imóvel de leilão ou da venda direta da Caixa.\nVocê cadastra o cliente e o filtro dele (cidade, tipo, faixa de preço, desconto mínimo, financiamento ou FGTS) e recebe um e-mail quando entra um imóvel que bate. Para cada imóvel, o sistema monta a conta do lance máximo (ITBI da cidade, registro, comissão, dívidas do edital, desocupação) e o checklist do edital em linguagem simples, e entrega tudo num relatório com o seu nome e o seu logo, num link que o cliente abre sem login e em PDF. Sem parecer jurídico.\nPreço: R$ 99 por mês, com um mês grátis para testar com um cliente real.\nExistem outros serviços para o comprador final (um deles grátis, com alerta e calculadora) e serviços de R$ 79 a R$ 180 por mês para investidor, sem relatório com a sua marca."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago meu radar e minha planilha faz a conta do lance e o PDF sem custo. Atendo poucos clientes por ano, então R$ 99 por mês fixo pesa mais do que o relatório com a minha logo me devolve.",
+  "objection": "Não sei se a conta do ITBI, registro e dívidas do edital sai certa. Se errar um valor e meu cliente arrematar em cima disso, o erro é meu, não do sistema.",
+  "would_change_my_mind": "Preço por cliente ativo em vez de mensalidade fixa, ou um relatório com a minha marca que eu conferisse com um imóvel que já arrematei e visse o número bater com o meu.",
+  "price_too_cheap": 29,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

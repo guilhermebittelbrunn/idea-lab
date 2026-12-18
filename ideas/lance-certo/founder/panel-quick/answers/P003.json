@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Atendo poucos clientes por ano e minha planilha já resolve. Se a conta do lance sair errada e o cliente reclamar, a responsabilidade é minha, não de uma ferramenta que eu não conheço.",
+  "objection": "Não sei quem está por trás, se o ITBI e as dívidas do edital estão certos, e quem responde se a conta errar. Com 3 a 20 clientes por ano, R$ 99 todo mês não se paga.",
+  "would_change_my_mind": "Ver a conta conferida em um imóvel meu, com a fonte de cada número, e poder pagar só nos meses em que tenho cliente ativo.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 180
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago um radar de leilão e a conta eu faço na minha planilha, que atende meus poucos clientes. R$ 99 por mês fixo é pesado para quem fecha poucos negócios por ano, e mais uma assinatura para manter não me convence.",
+  "objection": "Atendo meia dúzia de clientes por ano. Pagar R$ 99 todo mês por uma conta que eu já faço na planilha não fecha, e se o cálculo do lance sair errado a culpa é minha com o cliente.",
+  "would_change_my_mind": "Um plano por cliente ativo ou mais barato (uns R$ 39), ou uma prova de que a conta do lance bate com a minha em três imóveis reais.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 79,
+  "price_too_expensive": 130
+}

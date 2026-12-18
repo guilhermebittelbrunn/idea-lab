@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Ana",
+  "age": 29,
+  "segment": "Consultor de leilão que vende acompanhamento e curso",
+  "income": 191000,
+  "behaviour": "Já paga um radar de leilão",
+  "behaviour_how": "Assina Auket, Auctio ou um radar parecido e compara cada novo serviço com ele.",
+  "objection": "O Arrematou já avisa o meu cliente de graça",
+  "habit": "você refaz a conta do lance toda vez que o edital muda"
+ },
+ {
+  "id": "P002",
+  "name": "Wes",
+  "age": 33,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 82000,
+  "behaviour": "Já paga um radar de leilão",
+  "behaviour_how": "Assina Auket, Auctio ou um radar parecido e compara cada novo serviço com ele.",
+  "objection": "Meu cliente não vai abrir um link de uma marca que não conhece",
+  "habit": "você manda a análise do imóvel para o cliente por WhatsApp em PDF"
+ },
+ {
+  "id": "P003",
+  "name": "Dev",
+  "age": 56,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 167000,
+  "behaviour": "Cuidadoso com responsabilidade",
+  "behaviour_how": "Teme que a conta errada vire reclamação do cliente ou do conselho profissional.",
+  "objection": "Meu cliente não vai abrir um link de uma marca que não conhece",
+  "habit": "você acompanha a lista da Caixa pelo celular entre uma visita e outra"
+ },
+ {
+  "id": "P004",
+  "name": "Priya",
+  "age": 32,
+  "segment": "Consultor de leilão que vende acompanhamento e curso",
+  "income": 182000,
+  "behaviour": "Poucos clientes, em fase de começo",
+  "behaviour_how": "Atende dois ou três compradores por ano e evita mensalidade fixa.",
+  "objection": "Se a conta errar o ITBI ou uma dívida, o cliente culpa a mim",
+  "habit": "você participa de grupos de assessores e investidores de leilão"
+ },
+ {
+  "id": "P005",
+  "name": "Ezra",
+  "age": 33,
+  "segment": "Pequena assessoria com 2 a 5 pessoas",
+  "income": 447000,
+  "behaviour": "Planilha própria",
+  "behaviour_how": "Tem a planilha de conta e o modelo de PDF prontos e só troca de ferramenta se economizar horas por semana.",
+  "objection": "Minha planilha já faz a conta e o PDF, e não custa nada",
+  "habit": "você manda a análise do imóvel para o cliente por WhatsApp em PDF"
+ },
+ {
+  "id": "P006",
+  "name": "Harper",
+  "age": 50,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 136000,
+  "behaviour": "Planilha própria",
+  "behaviour_how": "Tem a planilha de conta e o modelo de PDF prontos e só troca de ferramenta se economizar horas por semana.",
+  "objection": "Minha planilha já faz a conta e o PDF, e não custa nada",
+  "habit": "você refaz a conta do lance toda vez que o edital muda"
+ },
+ {
+  "id": "P007",
+  "name": "Nadia",
+  "age": 38,
+  "segment": "Consultor de leilão que vende acompanhamento e curso",
+  "income": 286000,
+  "behaviour": "Planilha própria",
+  "behaviour_how": "Tem a planilha de conta e o modelo de PDF prontos e só troca de ferramenta se economizar horas por semana.",
+  "objection": "Não confio em lista importada da Caixa que pode quebrar",
+  "habit": "você participa de grupos de assessores e investidores de leilão"
+ },
+ {
+  "id": "P008",
+  "name": "Elle",
+  "age": 52,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 119000,
+  "behaviour": "Já paga um radar de leilão",
+  "behaviour_how": "Assina Auket, Auctio ou um radar parecido e compara cada novo serviço com ele.",
+  "objection": "Minha planilha já faz a conta e o PDF, e não custa nada",
+  "habit": "você acompanha a lista da Caixa pelo celular entre uma visita e outra"
+ },
+ {
+  "id": "P009",
+  "name": "Luca",
+  "age": 49,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 61000,
+  "behaviour": "Poucos clientes, em fase de começo",
+  "behaviour_how": "Atende dois ou três compradores por ano e evita mensalidade fixa.",
+  "objection": "O Arrematou já avisa o meu cliente de graça",
+  "habit": "você refaz a conta do lance toda vez que o edital muda"
+ },
+ {
+  "id": "P010",
+  "name": "Grace",
+  "age": 51,
+  "segment": "Pequena assessoria com 2 a 5 pessoas",
+  "income": 545000,
+  "behaviour": "Planilha própria",
+  "behaviour_how": "Tem a planilha de conta e o modelo de PDF prontos e só troca de ferramenta se economizar horas por semana.",
+  "objection": "Se a conta errar o ITBI ou uma dívida, o cliente culpa a mim",
+  "habit": "você participa de grupos de assessores e investidores de leilão"
+ },
+ {
+  "id": "P011",
+  "name": "Idris",
+  "age": 43,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 123000,
+  "behaviour": "Planilha própria",
+  "behaviour_how": "Tem a planilha de conta e o modelo de PDF prontos e só troca de ferramenta se economizar horas por semana.",
+  "objection": "Minha planilha já faz a conta e o PDF, e não custa nada",
+  "habit": "você acompanha a lista da Caixa pelo celular entre uma visita e outra"
+ },
+ {
+  "id": "P012",
+  "name": "June",
+  "age": 53,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 106000,
+  "behaviour": "Segue indicação de colega",
+  "behaviour_how": "Testa o que outros assessores do grupo recomendam.",
+  "objection": "Meu cliente não vai abrir um link de uma marca que não conhece",
+  "habit": "você manda a análise do imóvel para o cliente por WhatsApp em PDF"
+ },
+ {
+  "id": "P013",
+  "name": "Declan",
+  "age": 31,
+  "segment": "Consultor de leilão que vende acompanhamento e curso",
+  "income": 128000,
+  "behaviour": "Vende consultoria a preço fechado",
+  "behaviour_how": "Cobra uma taxa por cliente e conta o custo de cada ferramenta contra essa taxa.",
+  "objection": "Meu cliente não vai abrir um link de uma marca que não conhece",
+  "habit": "você refaz a conta do lance toda vez que o edital muda"
+ },
+ {
+  "id": "P014",
+  "name": "Chloe",
+  "age": 46,
+  "segment": "Consultor de leilão que vende acompanhamento e curso",
+  "income": 139000,
+  "behaviour": "Vende consultoria a preço fechado",
+  "behaviour_how": "Cobra uma taxa por cliente e conta o custo de cada ferramenta contra essa taxa.",
+  "objection": "Minha planilha já faz a conta e o PDF, e não custa nada",
+  "habit": "você refaz a conta do lance toda vez que o edital muda"
+ },
+ {
+  "id": "P015",
+  "name": "Liam",
+  "age": 56,
+  "segment": "Pequena assessoria com 2 a 5 pessoas",
+  "income": 331000,
+  "behaviour": "Já paga um radar de leilão",
+  "behaviour_how": "Assina Auket, Auctio ou um radar parecido e compara cada novo serviço com ele.",
+  "objection": "Não confio em lista importada da Caixa que pode quebrar",
+  "habit": "você participa de grupos de assessores e investidores de leilão"
+ },
+ {
+  "id": "P016",
+  "name": "Talia",
+  "age": 47,
+  "segment": "Consultor de leilão que vende acompanhamento e curso",
+  "income": 136000,
+  "behaviour": "Cuidadoso com responsabilidade",
+  "behaviour_how": "Teme que a conta errada vire reclamação do cliente ou do conselho profissional.",
+  "objection": "Meu cliente não vai abrir um link de uma marca que não conhece",
+  "habit": "você refaz a conta do lance toda vez que o edital muda"
+ },
+ {
+  "id": "P017",
+  "name": "Marcus",
+  "age": 49,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 95000,
+  "behaviour": "Segue indicação de colega",
+  "behaviour_how": "Testa o que outros assessores do grupo recomendam.",
+  "objection": "O Arrematou já avisa o meu cliente de graça",
+  "habit": "você participa de grupos de assessores e investidores de leilão"
+ },
+ {
+  "id": "P018",
+  "name": "Mateo",
+  "age": 57,
+  "segment": "Pequena assessoria com 2 a 5 pessoas",
+  "income": 193000,
+  "behaviour": "Vende consultoria a preço fechado",
+  "behaviour_how": "Cobra uma taxa por cliente e conta o custo de cada ferramenta contra essa taxa.",
+  "objection": "Meu cliente não vai abrir um link de uma marca que não conhece",
+  "habit": "você manda a análise do imóvel para o cliente por WhatsApp em PDF"
+ },
+ {
+  "id": "P019",
+  "name": "Arjun",
+  "age": 56,
+  "segment": "Consultor de leilão que vende acompanhamento e curso",
+  "income": 248000,
+  "behaviour": "Poucos clientes, em fase de começo",
+  "behaviour_how": "Atende dois ou três compradores por ano e evita mensalidade fixa.",
+  "objection": "Minha planilha já faz a conta e o PDF, e não custa nada",
+  "habit": "você acompanha a lista da Caixa pelo celular entre uma visita e outra"
+ },
+ {
+  "id": "P020",
+  "name": "Poppy",
+  "age": 53,
+  "segment": "Corretor autônomo que atende alguns clientes de leilão",
+  "income": 120000,
+  "behaviour": "Segue indicação de colega",
+  "behaviour_how": "Testa o que outros assessores do grupo recomendam.",
+  "objection": "Não confio em lista importada da Caixa que pode quebrar",
+  "habit": "você participa de grupos de assessores e investidores de leilão"
+ }
+]
