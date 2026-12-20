@@ -2,12 +2,12 @@
   "id": "P002",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu já monto meus cartões no Canva e guardo as datas na planilha. Dá trabalho, mas funciona e eu não pago mensalidade por isso.",
-  "objection": "Ainda teria que subir a planilha toda vez que entra cliente novo, então o trabalho de manter a lista continua comigo. E um e-mail com link de cartão pode cair no spam e nem ser aberto.",
-  "would_change_my_mind": "Se puxasse os clientes sozinho do sistema que eu já uso, sem eu subir planilha, e se eu pudesse testar de graça por uns meses com meus clientes de verdade.",
+  "reason_code": "trust",
+  "reason": "Eu já monto isso de graça com Brevo e Google Agenda, e não vou entregar a lista dos meus segurados para uma marca que não conheço por causa da LGPD. Pagar R$ 49 por mês por um aviso que eu consigo agendar sozinho não faz sentido.",
+  "objection": "Subir a planilha com nome, telefone e e-mail dos meus segurados numa marca desconhecida é risco de LGPD, e o que ela faz eu já faço de graça.",
+  "would_change_my_mind": "Um plano grátis até umas 100 apólices para eu testar, mais uma explicação clara de onde os dados ficam e como eu apago tudo, e indicação de outros corretores que já usam.",
   "price_too_cheap": 9,
   "price_cheap": 19,
   "price_expensive": 39,
-  "price_too_expensive": 69
+  "price_too_expensive": 59
 }

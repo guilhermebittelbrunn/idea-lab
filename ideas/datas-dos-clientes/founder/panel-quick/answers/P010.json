@@ -2,12 +2,12 @@
   "id": "P010",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Eu só testo o que colega de grupo já usa e recomenda, e isso eu estou vendo pela primeira vez. Já mando parabéns no WhatsApp pros clientes mais importantes, então não sinto dor suficiente pra pagar mensalidade por um serviço que não conheço.",
-  "objection": "Vou ter que subir a planilha e manter ela atualizada toda vez que entra cliente novo, senão o cartão não sai. Eu já esqueço disso hoje, então vira mais uma tarefa. E e-mail de cartão de empresa eu desconfio que cai no spam e o cliente nem vê.",
-  "would_change_my_mind": "Um corretor que eu conheço me dizer que usa, que o cartão chega na caixa de entrada e que o cliente respondeu. Ou um teste grátis com meus clientes de verdade, sem eu ter que digitar nada além de importar a planilha.",
-  "price_too_cheap": 15,
-  "price_cheap": 25,
-  "price_expensive": 59,
-  "price_too_expensive": 99
+  "reason_code": "habit",
+  "reason": "Já tenho minha planilha de vencimentos, olho toda semana e mando o aviso no WhatsApp. Funciona, e não vou pagar mensalidade para trocar o que já faço.",
+  "objection": "Tenho que subir a planilha, manter atualizada e ainda pagar todo mês por algo que eu já resolvo de graça. E o segurado receber e-mail de um sistema que ele não conhece pode até confundir.",
+  "would_change_my_mind": "Ver um caso concreto de corretor que perdeu renovação por esquecimento e recuperou com isso, ou um teste grátis de uns 60 dias com a minha própria carteira.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 70
 }

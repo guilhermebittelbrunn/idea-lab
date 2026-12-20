@@ -1,19 +1,20 @@
-# Concorrentes: Datas dos Clientes
+# Concorrentes: Datas dos Clientes (versão lapidada: renovação de apólice)
 
-Consultas em 2026-12-20. Detalhes e fontes em `competitors.csv`; a tabela de preços completa está no `idea.md`.
+Consultas em 2026-12-20. Detalhes e fontes em `competitors.csv`.
 
 ## Quem cobra pelo mesmo problema
-- **Cartão automático, só em inglês:** BirthdayBot (US$ 5/mês), eCardWidget (US$ 30/mês com 200 cartões), CardClan (US$ 9,99/usuário). Nenhum atende pt ou es.
-- **Impresso:** Hallmark Business (EUA) e Yotru (Portugal e EUA).
-- **Sistemas que já listam ou mandam aniversário:** iClinic (Plus), AgendaPro, WebSics, Sage 50 (Portugal).
-- **Sistemas do corretor de seguros que cobram e cuidam de renovação:** Segfy Gestão a R$ 187/mês, Agger (multicálculo a R$ 79,80), Agendor com lembretes de renovação e WhatsApp ([comparativo](https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros)). Mostram que o corretor paga por software, mas de um sistema completo.
-- **WhatsApp por API:** RD Station Mensagem de WhatsApp em pacotes de R$ 305 e R$ 610/mês, Zenvia com taxa de habilitação de R$ 649, SendPulse a partir de R$ 76 ([busca](https://sendpulse.com/br/pricing/messengers?country=BR)). Caro para um profissional autônomo.
+- **Sistemas de gestão de corretora:** Segfy Gestão a R$ 187/mês (1 usuário), Agger ONE a R$ 198 por licença, SeguroLink a partir de R$ 105,76 com contrato de 12 meses ([Hackceleration](https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros)). Cuidam de vencimento dentro de um sistema completo; o Segfy é o que se apresenta para corretor autônomo.
+- **CRM:** Agendor, grátis até 3 usuários (contatos, tarefas e funil) e Pro a R$ 59 por usuário, onde entra o e-mail com modelo ([Agendor](https://agendor.com.br/planos-precos)). A página dele para corretoras diz que dispara automações de e-mail e WhatsApp a partir da data de renovação ([Agendor](https://www.agendor.com.br/clientes/sistema-crm-corretoras-seguros)).
+- **WhatsApp por API:** blogs de SocialHub, AiSensy e Aurora Inbox vendem régua de aviso 30, 15 e 7 ou 60, 30 e 15 dias antes; pacotes de WhatsApp custam de R$ 305/mês ([RD Station](https://www.rdstation.com/marketing/mensagem-de-whatsapp/)). Caro para autônomo.
 
 ## O que resolve de graça
-Brevo grátis (e-mail de aniversário até 2.000 contatos em automações, 300 e-mails por dia, modelo de aniversário pronto, pt e es), Nuvem Marketing para lojas Nuvemshop, e Google Agenda com Canva e WhatsApp à mão.
+Brevo grátis (e-mail automático até 2.000 contatos, 300 por dia), Agendor grátis, planilha com alerta de vencimento ([Hashtag](https://www.hashtagtreinamentos.com/alerta-de-vencimento-no-excel)) e o WhatsApp à mão. 15 dos 20 compradores simulados já usam um deles.
 
 ## Do que reclamam
-Não achei avaliações de cartão de aniversário em pt ou es com volume. O que existe é indireto: o blog de uma clínica recomenda mandar à mão, e as fontes de entregabilidade avisam que o Gmail com filtro de IA derruba mensagem de modelo com só o nome trocado ([Mailreach](https://www.mailreach.co/pt/blog/why-are-my-emails-going-to-spam), 2026-12-20), o que pesa contra o e-mail automático.
+Não achei reclamação sobre preço ou complexidade dos sistemas com fonte. A Quiver tem nota 2,67 e 27 reclamações no Reclame Aqui, sem detalhe do motivo ([Reclame Aqui](https://www.reclameaqui.com.br/compare/quiver/)), o que não prova nada sobre o aviso de renovação. Marcar como tema fino.
 
 ## A lacuna
-Em pt e es, não achei produto pago que monte e mande o cartão para profissional autônomo. A lacuna existe, mas o painel mostra que quem está nela não paga: o substituto é o próprio WhatsApp.
+Nenhum concorrente que achei vende só o aviso de renovação com registro do que foi enviado. Os sistemas cobram de 2 a 4 vezes o preço proposto e trazem gestão que o autônomo talvez não queira. A lacuna existe, mas o painel mostra que quem está nela já usa planilha, Brevo ou WhatsApp e não vê o registro como prova.
+
+## A ameaça
+Segfy, Agger e Agendor guardam a base de apólices e podem pôr um registro de avisos num release. Copiável em semanas.

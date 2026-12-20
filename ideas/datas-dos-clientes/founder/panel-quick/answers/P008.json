@@ -1,13 +1,13 @@
 {
   "id": "P008",
-  "buys": false,
-  "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu lembro dos aniversários que importam e mando a mensagem no WhatsApp, curta e pessoal. Gastar R$ 39 por mês para um cartão por e-mail com cara de automação não faz sentido para mim.",
-  "objection": "Cartão genérico por e-mail tira o toque pessoal que é o meu diferencial, e eu gasto uns 10 minutos por semana nisso. Ainda teria o trabalho de subir a planilha.",
-  "would_change_my_mind": "Se o cartão saísse pelo meu WhatsApp, com meu nome, e a ferramenta ainda avisasse a renovação da apólice por menos de R$ 15 por mês.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 25,
-  "price_too_expensive": 39
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "O registro de que avisei o segurado, com data, hora e se abriu o link, é o que me protege se alguém disser que não foi avisado da renovação. Por R$ 49 eu testo, é menos que qualquer sistema.",
+  "objection": "Vou ter que subir a planilha de novo toda vez que fechar apólice nova, e sei que vou esquecer. Se der trabalho, vira mais uma coisa abandonada. Também não sei se esse registro vale como prova se der problema de verdade.",
+  "would_change_my_mind": "Poder importar de forma simples e contínua as apólices novas, sem refazer a planilha inteira a cada vez.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 69,
+  "price_too_expensive": 110
 }

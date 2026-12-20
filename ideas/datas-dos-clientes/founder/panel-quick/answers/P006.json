@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Meu sistema de agenda já lista os aniversariantes e eu já mando a mensagem pelo WhatsApp do celular. Pagar R$ 39 por mês para ter um cartão por e-mail não resolve nada que eu já não faça.",
-  "objection": "O meu sistema já me avisa quem faz aniversário. O que eu ganharia a mais é só o cartão por e-mail, e cliente meu responde no WhatsApp, não abre e-mail de cartão.",
-  "would_change_my_mind": "Se o cartão fosse enviado direto pelo WhatsApp com a minha marca, e as datas de renovação de apólice puxassem sozinhas do meu sistema, sem eu subir planilha.",
+  "reason": "Já tenho minha planilha, olho toda semana e mando o aviso no WhatsApp na mão. É rápido e meu segurado responde no zap, não no e-mail. Pagar R$ 49 por mês para trocar o que já funciona não faz sentido.",
+  "objection": "O aviso vai por e-mail e meu cliente quase não abre e-mail. Ainda teria que subir a planilha e mandar o zap eu mesmo, então não tiro nada do meu trabalho.",
+  "would_change_my_mind": "Se o aviso saísse sozinho pelo WhatsApp, sem eu precisar clicar, e custasse bem menos, uns R$ 20 por mês.",
   "price_too_cheap": 9,
   "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 69
+  "price_expensive": 40,
+  "price_too_expensive": 70
 }

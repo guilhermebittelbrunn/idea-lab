@@ -36,3 +36,6 @@ Soma as duas mudanças que mais subiram a nota, sem ganho a mais: 24. A Espanha 
 
 ## Escolha
 Nenhuma passou. A de maior nota é a `corretor-renovacao` (24); a combinada empata. Ambas ficam 1 ponto abaixo do corte, presas em Disposição a pagar (2) e Aquisição (3), que só sobem com corretores reais num piloto. O conselho não rodou de novo, porque nenhuma versão passa.
+
+## Depois da lapidação
+A versão `corretor-renovacao` foi a base da lapidação (`refine.md`) e é hoje o `idea.md`. A triagem de 2026-12-20 sobre ela deu nota 25 e veredito `continue`; as notas acima são da triagem anterior, sobre a ideia original.

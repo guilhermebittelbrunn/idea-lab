@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "O meu sistema de agenda já lista os aniversariantes e eu mando a mensagem à mão no WhatsApp, que é o meu toque pessoal. Cartão automático por e-mail com logo parece propaganda e não vale R$ 39 por mês.",
-  "objection": "Já tenho a lista de aniversariantes no sistema, e cliente de salão responde WhatsApp, não abre e-mail de cartão. Ainda teria o trabalho de subir planilha e manter atualizada.",
-  "would_change_my_mind": "Se integrasse direto com o meu sistema de agenda, sem planilha, e mandasse o cartão por WhatsApp em vez de e-mail.",
+  "reason": "Minha planilha de vencimentos eu olho toda semana e mando o aviso no WhatsApp, e isso funciona pra mim. Pagar R$ 49 por mês pra fazer o que eu já faço de graça não me convence.",
+  "objection": "Ainda preciso lembrar de subir a planilha toda vez que fecho apólice nova, então não tiro a tarefa das minhas costas. E meu segurado responde no WhatsApp, não vai prestar atenção em e-mail.",
+  "would_change_my_mind": "Se ele puxasse as apólices sozinho do portal da seguradora, sem eu subir planilha, e mandasse o aviso direto no WhatsApp do segurado.",
   "price_too_cheap": 9,
   "price_cheap": 19,
-  "price_expensive": 49,
-  "price_too_expensive": 89
+  "price_expensive": 39,
+  "price_too_expensive": 69
 }

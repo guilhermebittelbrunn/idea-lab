@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Minha cliente não abre e-mail, ela responde no WhatsApp. Eu já mando parabéns com meu nome e foto, e isso é o que fideliza. Cartão de e-mail com logo parece propaganda.",
-  "objection": "O cartão sai por e-mail, e meu cliente não lê e-mail. Se o principal fosse o WhatsApp direto do meu número, eu olharia.",
-  "would_change_my_mind": "Uma colega do grupo me dizer que usa e que as clientes respondem ao cartão, ou o cartão sair direto pelo WhatsApp.",
+  "reason": "Aos 59 anos eu já tenho meu jeito: minha agenda de vencimentos e o WhatsApp, que é por onde o segurado me responde. Pagar R$ 49 por mês por e-mail que o segurado nem lê não me convence, e ainda ia ter que subir planilha.",
+  "objection": "O segurado não abre e-mail, ele fala comigo no WhatsApp. E o Brevo ou o Agendor grátis já fazem aviso, então pagar para ter só isso não faz sentido.",
+  "would_change_my_mind": "Se o aviso fosse mandado direto pelo WhatsApp e um colega do meu grupo já usasse e me indicasse, eu testava.",
   "price_too_cheap": 9,
   "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 69
+  "price_expensive": 49,
+  "price_too_expensive": 89
 }

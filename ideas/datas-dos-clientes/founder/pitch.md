@@ -1,4 +1,4 @@
-Datas dos Clientes, um serviço que manda o cartão de aniversário dos seus clientes na data, sem você lembrar.
-Você sobe a planilha de clientes uma vez (nome, e-mail, telefone, aniversário e outras datas, como a compra do imóvel ou a renovação da apólice) e escolhe um modelo de cartão com o seu logo e as suas cores. No dia, o cliente recebe um e-mail com o link do cartão, e você ganha a lista do dia com um botão que abre o WhatsApp com a mensagem pronta. Em dezembro, o cartão de fim de ano sai para a lista inteira, numa data que você marca.
-Preço: R$ 39 por mês até 500 clientes cadastrados (R$ 79 até 2.000), cancela quando quiser.
-Existem ferramentas gratuitas de e-mail em que você mesmo monta o fluxo (como o Brevo) e sistemas de clínica ou de corretor que listam os aniversariantes; este serviço entrega o cartão pronto com a sua marca e a lista para o WhatsApp.
+Datas dos Clientes, um serviço que avisa seus segurados da renovação da apólice sem você precisar lembrar, e guarda a prova de que você avisou.
+Você sobe a planilha de apólices uma vez (segurado, telefone, e-mail, ramo, seguradora e vencimento). Faltando 60, 30 e 7 dias, o segurado recebe um e-mail com o seu logo e um link para a página da apólice. Você ganha a lista do dia, com um botão que abre o seu WhatsApp com a mensagem pronta, e o registro de cada aviso: data, hora e se o segurado abriu o link. O aniversário do segurado também vai na lista.
+Preço: R$ 49 por mês até 500 apólices, cancela quando quiser.
+Existem ferramentas grátis (como o Brevo e o plano grátis do Agendor) e sistemas de gestão para corretor de R$ 105 a R$ 198 por mês; este serviço faz só o aviso de renovação, com registro, por menos da metade do preço de um sistema.

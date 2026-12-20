@@ -2,12 +2,12 @@
   "id": "P013",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Já uso o sistema da clínica, que lista os aniversariantes, e o WhatsApp eu mando na mão quando lembro. Não vou entregar a lista dos meus clientes para uma marca que não conheço só por um cartão bonito.",
-  "objection": "Dar a lista dos meus clientes para uma marca desconhecida: LGPD, e o que fazem com esses dados se vazar ou se eles mandarem algo em meu nome errado.",
-  "would_change_my_mind": "Integração direta com o meu sistema de gestão, sem subir planilha, e uma garantia clara de LGPD (contrato de operador de dados, exclusão da lista a qualquer momento).",
+  "reason_code": "habit",
+  "reason": "Meu segurado responde no WhatsApp e não abre e-mail, então o aviso principal cai no vazio. A lista do dia com botão de WhatsApp eu consigo fazer na minha planilha, e não quero mais uma mensagem mensal fixa.",
+  "objection": "O aviso vai por e-mail e meu cliente não lê e-mail. Pagar R$ 49 todo mês por um e-mail que ninguém abre, só para ter um registro, não se paga sozinho em renovação salva.",
+  "would_change_my_mind": "Aviso saindo direto no WhatsApp do segurado, com meu nome, e um teste grátis de uma renovação para eu ver se alguém responde.",
   "price_too_cheap": 9,
   "price_cheap": 19,
-  "price_expensive": 49,
-  "price_too_expensive": 89
+  "price_expensive": 39,
+  "price_too_expensive": 69
 }

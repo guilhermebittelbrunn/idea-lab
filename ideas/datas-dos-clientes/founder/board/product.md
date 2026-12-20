@@ -4,31 +4,34 @@ Score: 5 | Vote: FUND IF
 
 ## What is strong
 
-- O momento do uso é claro e curto: o cartão chega sozinho na data, com a marca do negócio, e abre por link sem login. Quem recebe não precisa de conta. Esse é o ponto de contato que mais importa, e ele é simples.
-- A promessa cabe numa frase: "o cartão de aniversário do seu cliente sai sozinho, com a sua marca". Não precisa de parágrafo.
-- O recorte do MVP já diz não a muita coisa: sem WhatsApp por API, sem cartão impresso, sem integração com CRM, sem anúncio pago. Isso protege o foco.
-- O "feito com" no rodapé do cartão faz do próprio produto o ponto de contato com o próximo comprador. A experiência do destinatário é também a aquisição.
-- A lista do dia com botão `wa.me` e mensagem pronta atende como o público já age (WhatsApp à mão), em vez de pedir um hábito novo.
+- O produto cabe em uma frase: "avisa seu segurado da renovação e guarda a prova de que você avisou". O pitch não precisa de parágrafo para ser entendido.
+- O foco melhorou muito em relação à versão anterior. Saiu o cartão para qualquer profissional e ficou um comprador, uma data (renovação) e um motivo (dever do corretor na Lei 14.430/22).
+- O registro do aviso (data, hora, link aberto) é a parte que um substituto grátis não entrega. É o que faz o produto ser uma prova, e não só um lembrete.
+- A importação da planilha uma única vez reduz o esforço de entrada. O corretor não precisa mudar de sistema.
+- Cortes certos já feitos: sem WhatsApp por API, sem integração com seguradora, sem anúncio pago.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **O produto é um conjunto de recursos sem uma coisa que ele faz com excelência.** O brief lista importação por planilha, datas com nome livre, modelos de cartão, e-mail automático, lista do WhatsApp e campanha de fim de ano. Contra o Brevo grátis, que já manda o e-mail de aniversário, nenhum item sozinho é claramente melhor. Se a "coisa única" for o cartão bonito, o gosto do modelo decide tudo, e o brief não mostra nenhum cartão que alguém diria "quero mandar esse".
-2. **A costura entre sistemas quebra no momento que importa.** O fluxo depende de e-mail (que cai em spam ou na aba Promoções), de uma planilha que o profissional precisa subir e manter, e de um toque manual no WhatsApp. O canal que o público realmente usa é o que o produto não automatiza. Se o cartão não chega ou chega sem ser visto, o cliente do profissional nunca vê a marca, e o profissional não vê valor nos R$ 39.
-3. **Os primeiros cinco minutos exigem esforço antes de qualquer prazer.** Para ver o primeiro cartão, o profissional precisa subir uma planilha de clientes, configurar logo e cores e criar datas. Quem tem 100 a 2.000 clientes numa planilha bagunçada ou no celular chega ao primeiro resultado tarde, e o aniversário real pode estar meses à frente. Sem momento de "olha, funcionou" no primeiro uso, a assinatura vira cancelamento.
+1. **O produto é duas coisas.** O e-mail automático ao segurado e a lista do dia com botão `wa.me` são experiências diferentes. Se o corretor vive no WhatsApp, o e-mail com logo pode ser a parte que ninguém abre, e o registro "abriu o link" só vale para e-mail. A lista do dia ainda depende de o corretor lembrar de abrir o painel, o que é o problema original. Aniversário é uma terceira coisa, herdada da versão que reprovou.
+2. **Os primeiros cinco minutos podem quebrar na planilha.** Planilha de corretor tem colunas, datas e telefones em formatos próprios. Se a importação erra ou pede ajuste manual, o corretor desiste antes de ver um aviso sair. É a costura mais frágil e não aparece no pitch.
+3. **O valor da prova é uma suposição.** Nada no brief mostra que o corretor ou um juiz trata um e-mail registrado como prova de assistência na renovação. A Lei 14.430/22 cita o dever, mas o brief não diz se esse registro tem peso real. Sem isso, a promessa central é só um argumento de venda.
 
 ## The questions I would ask the founder
 
-- Qual é a uma coisa que o produto faz melhor que o Brevo grátis, em uma frase, sem listar recursos?
-- Como é o cartão que o cliente do corretor abre? Já existe um modelo desenhado a que um corretor mostraria a um amigo, ou o gosto ainda é hipótese?
-- Qual é o tempo entre criar a conta e ver o primeiro cartão com a marca do profissional? Dá para mostrar um cartão de exemplo com o logo dele antes de importar qualquer cliente?
-- Como o profissional leva os clientes para dentro: só planilha, ou também digitar um a um? Qual o formato de planilha que ele realmente tem? (pergunta aberta, sem dado no brief)
-- O que acontece quando o e-mail cai em spam ou o cliente não tem e-mail cadastrado? Qual a fração de clientes com e-mail em uma carteira típica? (desconhecido)
-- O que sai do MVP se os 10,5 dias estourarem? Qual é a lista de cortes, em ordem?
-- Quem em carne e osso já viu o produto ou o cartão e reagiu? O brief diz que não há contato com corretores.
+- Qual é a única coisa que o produto faz de forma brilhante: o e-mail ao segurado, a lista do dia ou o registro? O que sai se você tiver de cortar um?
+- Descreva os cinco primeiros minutos: do cadastro à primeira apólice importada e ao primeiro aviso agendado. Quantos passos e quanto trabalho manual?
+- Quantos formatos de planilha você testou? Há um modelo único que o corretor preenche, ou o produto lê a planilha que ele já tem?
+- O segurado recebe um e-mail de um remetente desconhecido com o logo do corretor. Como evitar que vá para spam ou seja tomado por golpe? Qual domínio e qual autenticação de envio?
+- Algum corretor, advogado ou entidade confirmou que o registro serve como prova? Quem?
+- O que acontece se o segurado já renovou com outro corretor ou cancelou? O aviso sai errado e o corretor passa vergonha?
+- Quem fundou não tem acesso a corretores: quem valida a mensagem e o fluxo antes do MVP de 8,5 dias? Quantos corretores pagantes ou dispostos a pagar existem hoje? (Número em aberto.)
+- Qual a taxa de abertura esperada do e-mail ao segurado? (Número em aberto.)
 
 ## If FUND IF: the conditions
 
-1. Mostrar um cartão final, de verdade, para pelo menos alguns corretores ou profissionais do público-alvo antes de construir o resto, e registrar a reação. Sem isso, a promessa central é só hipótese.
-2. Definir por escrito a uma coisa que o produto faz com excelência e cortar o resto do MVP que não a serve. Sugestão a testar: o cartão pronto com a marca mais a lista do dia com o botão do WhatsApp, deixando datas livres e campanha de fim de ano para depois.
-3. Desenhar o primeiro uso para entregar um cartão com a marca do profissional em poucos minutos, com cliente de exemplo, antes de pedir a planilha.
-4. Tratar a entrega como parte do produto: decidir como o e-mail evita o spam e como o produto reage quando o cliente não tem e-mail, em vez de deixar para depois do lançamento.
+- Cortar o aniversário do MVP e deixar uma coisa só: aviso de renovação com registro.
+- Decidir qual canal é o principal (e-mail ou WhatsApp) com base em pelo menos alguns corretores reais, antes de construir os dois.
+- Provar a importação com 3 a 5 planilhas reais de corretores, sem ajuste manual, antes de lançar.
+- Ter a confirmação de pelo menos uma fonte jurídica ou de entidade sobre o valor do registro como prova, ou deixar de vender como "prova".
+- Combinar o envio com remetente e domínio autenticados, e ter o teste de entrega em caixas reais.
+- Obter um mínimo de corretores dispostos a pagar (pré-venda ou lista de espera com compromisso) antes de gastar os 8,5 dias.

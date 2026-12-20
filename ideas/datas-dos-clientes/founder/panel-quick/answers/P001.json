@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu mando a mensagem à mão no WhatsApp porque o toque pessoal vale mais, e um cartão genérico por e-mail não é o que meu cliente espera de mim. Pago R$ 39 por mês só para fazer uma coisa que já faço em dois minutos.",
-  "objection": "Não quero dar a lista dos meus clientes para uma marca que não conheço, por causa da LGPD. Se vazar ou for usada para outra coisa, a culpa cai em mim.",
-  "would_change_my_mind": "Ver um contrato claro de proteção de dados, saber que os dados ficam só comigo, e testar grátis com poucos clientes antes de subir a planilha inteira.",
+  "reason": "Já faço isso de graça com Google Agenda e Brevo, e meu dia é no WhatsApp, não em e-mail. Pagar R$ 49 por mês para mandar e-mail que segurado de 59 anos nem abre não me convence.",
+  "objection": "Toda vez que fecho apólice nova eu teria que lembrar de subir a planilha, então continuo dependendo da minha memória, que é o problema que ele diz resolver. E o aviso vai por e-mail, não pelo WhatsApp.",
+  "would_change_my_mind": "Se mandasse o aviso direto pelo WhatsApp do segurado e puxasse as apólices sozinho, sem eu subir planilha, e tivesse um mês grátis para eu ver se o segurado responde.",
   "price_too_cheap": 9,
   "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 69
+  "price_expensive": 49,
+  "price_too_expensive": 80
 }

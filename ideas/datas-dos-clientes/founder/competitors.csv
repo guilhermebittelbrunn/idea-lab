@@ -1,12 +1,9 @@
 name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
-Brevo (plano grátis),substitute,https://help.brevo.com/hc/en-us/articles/208580669,global; interface pt e es,grátis (2.000 contatos em automações; 300 e-mails/dia),e-mail de aniversário por automação,n/d,n/d,n/d,2026-12-20
-BirthdayBot,direct,https://birthdaybot.io/pricing,EUA; inglês,a partir de US$ 5/mês,cartão de aniversário automático,n/d,n/d,n/d,2026-12-20
-eCardWidget,direct,https://ecardwidget.com/?p=242888,EUA; inglês,grátis até 5 cartões/mês; US$ 30/mês com 200,cartão digital agendado,n/d,n/d,n/d,2026-12-20
-CardClan,direct,https://www.getapp.com/customer-management-software/a/cardclan,EUA; inglês,a partir de US$ 9.99/usuário/mês,cartão em vídeo e envio em massa por CSV,n/d,n/d,n/d,2026-12-20
-Hallmark Business,indirect,https://hallmarkbusiness.com/automatic-mailings,EUA,US$ 2.13 a 3.67 por cartão impresso,cartão impresso automático,n/d,n/d,n/d,2026-12-20
-Yotru,indirect,https://yotru.com/pt/solucoes/cartao-aniversario-clientes,Portugal e EUA,€ 2.19 a 3.29 por cartão impresso,cartão impresso por correio com API,n/d,n/d,n/d,2026-12-20
-iClinic,indirect,https://intercom.help/iclinic-bc30384852a6/pt-BR/articles/5189794-como-configurar-o-e-mail-de-aniversariante,Brasil; clínicas,plano Plus,e-mail de aniversário ao paciente,n/d,n/d,n/d,2026-12-20
-Segfy Gestão,indirect,https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros,Brasil; corretores de seguros,R$ 187/mês (1 usuário),gestão e cotação com venda por WhatsApp,n/d,n/d,n/d,2026-12-20
-Agger,indirect,https://www.agger.com.br/?p=868,Brasil; corretores de seguros,multicálculo R$ 79.80 (licença 2024),gestão com acompanhamento de renovações,n/d,n/d,n/d,2026-12-20
-Agendor,indirect,https://agendor.com.br/clientes/sistema-crm-corretoras-seguros,Brasil,n/d,CRM com lembrete de renovação e automação de WhatsApp,n/d,n/d,n/d,2026-12-20
-SendPulse,indirect,https://sendpulse.com/br/pricing/messengers?country=BR,Brasil,a partir de R$ 76/mês no anual,mensageria com automação,n/d,n/d,n/d,2026-12-20
+Segfy Gestão,direct,https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros,Brasil; corretor autônomo,R$ 187/mês (1 usuário; multicálculo incluído),gestão de corretora com multicálculo e vencimentos,n/d,n/d,n/d,2026-12-20
+Agger ONE,direct,https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros,Brasil; corretoras,R$ 198/licença/mês (Aggilizador sozinho: R$ 98),gestão e multicálculo,n/d,n/d,n/d,2026-12-20
+SeguroLink,direct,https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros,Brasil; equipes de até 3,R$ 105,76/mês (1 usuário; contrato de 12 meses),gestão de corretora,n/d,n/d,n/d,2026-12-20
+Agendor,indirect,https://agendor.com.br/planos-precos,Brasil; vendas e corretoras,grátis até 3 usuários; Pro R$ 59/usuário/mês,CRM com tarefas e funil; página para corretoras cita automação de renovação,n/d,n/d,n/d,2026-12-20
+Quiver,indirect,https://www.reclameaqui.com.br/compare/quiver/,Brasil; corretoras,não informado,sistema de gestão de corretora,n/d,2.67 no Reclame Aqui,27 reclamações,2026-12-20
+Brevo (plano grátis),substitute,https://help.brevo.com/hc/en-us/articles/208580669,global; interface pt e es,grátis (2.000 contatos em automações; 300 e-mails/dia),e-mail automático por data,n/d,n/d,n/d,2026-12-20
+Planilha com alerta e WhatsApp à mão,substitute,https://www.hashtagtreinamentos.com/alerta-de-vencimento-no-excel,Brasil,grátis,controle de vencimento com formatação condicional,n/d,n/d,n/d,2026-12-20
+SocialHub / AiSensy / Aurora Inbox,indirect,https://www.socialhub.pro/blog/whatsapp-para-seguros-corretoras/,Brasil; WhatsApp por API,pacotes de WhatsApp a partir de R$ 305/mês (RD Station),automação de renovação por WhatsApp API,n/d,n/d,n/d,2026-12-20

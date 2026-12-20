@@ -1,38 +1,43 @@
 {
- "business": "Datas dos Clientes (nome de trabalho): cartão de aniversário e de fim de ano com a marca do negócio, enviado sozinho por e-mail, com a lista do dia para o WhatsApp",
- "seed": 253660,
+ "business": "Datas dos Clientes (nome de trabalho): aviso automático de renovação de apólice e de aniversário do segurado, com registro de cada aviso e lista do dia para o WhatsApp do corretor",
+ "seed": 125874,
  "dealt": 20,
  "answered": 20,
  "skipped": [],
- "buys": 0,
- "passes": 20,
- "buy_rate": 0.0,
+ "buys": 1,
+ "passes": 19,
+ "buy_rate": 0.05,
  "by_segment": [
   [
-   "Profissional liberal com carteira de clientes (contador, dentista, personal)",
-   7,
-   0.0
-  ],
-  [
-   "Corretor autônomo de imóveis ou de seguros",
-   8,
-   0.0
-  ],
-  [
-   "Dono de salão ou clínica de estética pequena",
+   "Corretor autônomo que já usa um sistema de gestão ou CRM",
    5,
+   0.2
+  ],
+  [
+   "Corretor autônomo de seguros de saúde e vida com carteira recorrente",
+   6,
+   0.0
+  ],
+  [
+   "Corretor autônomo de seguros (auto, residencial, vida) sem sistema de gestão",
+   9,
    0.0
   ]
  ],
  "by_behaviour": [
   [
-   "Manda à mão no WhatsApp",
-   5,
+   "Preocupado com responsabilidade",
+   2,
+   0.5
+  ],
+  [
+   "Usa ferramenta grátis",
+   3,
    0.0
   ],
   [
-   "Canva e planilha",
-   3,
+   "Controla vencimentos em planilha ou agenda",
+   5,
    0.0
   ],
   [
@@ -41,99 +46,116 @@
    0.0
   ],
   [
-   "Evita mensalidade",
-   3,
-   0.0
-  ],
-  [
    "Segue indicação de colega",
    3,
    0.0
   ],
   [
-   "Usa ferramenta grátis de e-mail",
-   2,
+   "Evita mensalidade",
+   3,
    0.0
   ]
  ],
  "by_income": [
   [
-   "$95,000 to $172,000",
-   7,
-   0.0
+   "$145,000 and up",
+   8,
+   0.125
   ],
   [
-   "under $95,000",
+   "under $117,000",
    6,
    0.0
   ],
   [
-   "$172,000 and up",
-   7,
+   "$117,000 to $145,000",
+   6,
    0.0
   ]
  ],
  "why_not": [
   [
    "habit",
-   15,
+   11,
    [
-    "Eu mando a mensagem à mão no WhatsApp porque o toque pessoal vale mais, e um cartão genérico por e-mail não é o que meu cliente espera de mim. Pago R$ 39 por mês só para fazer uma coisa que já faço em dois minutos.",
-    "Eu já monto meus cartões no Canva e guardo as datas na planilha. Dá trabalho, mas funciona e eu não pago mensalidade por isso."
+    "Já faço isso de graça com Google Agenda e Brevo, e meu dia é no WhatsApp, não em e-mail. Pagar R$ 49 por mês para mandar e-mail que segurado de 59 anos nem abre não me convence.",
+    "Já pago meu sistema, que lista os vencimentos, e meu segurado responde no WhatsApp, não abre e-mail. Pagar mais R$ 49 por aviso em e-mail que ninguém lê não me convence."
    ],
    [
     "P001",
-    "P002"
+    "P005"
    ]
   ],
   [
    "trust",
    3,
    [
-    "Eu só testo o que colega de grupo já usa e recomenda, e isso eu estou vendo pela primeira vez. Já mando parabéns no WhatsApp pros clientes mais importantes, então não sinto dor suficiente pra pagar mensalidade por um serviço que não conheço.",
-    "Meu sistema da clinica ja lista os aniversariantes e eu mando a mensagem pelo WhatsApp quando lembro. Subir a lista dos meus clientes numa marca que nao conheco me incomoda por causa da LGPD."
+    "Eu já monto isso de graça com Brevo e Google Agenda, e não vou entregar a lista dos meus segurados para uma marca que não conheço por causa da LGPD. Pagar R$ 49 por mês por um aviso que eu consigo agendar sozinho não faz sentido.",
+    "Minha planilha de vencimentos funciona, olho toda semana e mando no WhatsApp do meu jeito. Subir a lista dos meus segurados numa marca que não conheço me preocupa por causa da LGPD, e eu mesma não sei se preciso do registro."
    ],
    [
-    "P010",
-    "P012"
+    "P002",
+    "P003"
    ]
   ],
   [
    "price",
-   2,
+   3,
    [
-    "Eu evito mensalidade e R$ 39 por mês é muito para uma coisa que eu resolvo em 10 minutos por semana com a minha planilha. Mandar um parabéns no WhatsApp eu já faço de graça.",
-    "Já uso Brevo grátis e monto meu aniversário lá em 10 minutos por semana. Pagar R$ 39 por mês para não fazer isso não me convence, ainda mais que eu falo com cliente pelo WhatsApp, não por e-mail."
+    "R$ 49 por mês é muito para uma coisa que eu resolvo em minutos por semana com a planilha. Me preocupo com a responsabilidade, mas o Brevo grátis já manda e-mail e eu ligo ou mando WhatsApp pros meus clientes mesmo.",
+    "R$ 49 por mês é caro para uma coisa que eu resolvo em minutos por semana, e eu fujo de mensalidade. Eu já aviso meus clientes pelo WhatsApp quando lembro, então não pago assinatura por isso."
    ],
    [
-    "P011",
-    "P019"
+    "P004",
+    "P011"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Meu segurado responde no WhatsApp e não abre e-mail, então o aviso por e-mail não resolve o meu problema. Eu já controlo as renovações pela minha planilha e pelo WhatsApp, e R$ 49 por mês por isso não me convence.",
+    "Eu já pago o Segfy e ele já lista meus vencimentos. Aviso o segurado no WhatsApp do celular e é rápido, então pagar mais R$ 49 por algo que o sistema não faz de novo não faz sentido."
+   ],
+   [
+    "P009",
+    "P018"
    ]
   ]
  ],
- "why_yes": [],
- "flip": [
-  "Ver um contrato claro de proteção de dados, saber que os dados ficam só comigo, e testar grátis com poucos clientes antes de subir a planilha inteira.",
-  "Se puxasse os clientes sozinho do sistema que eu já uso, sem eu subir planilha, e se eu pudesse testar de graça por uns meses com meus clientes de verdade.",
-  "Se o cartão fosse enviado pelo WhatsApp com o meu número e meu nome, e ainda cuidasse das datas que meu sistema não lista, como renovação de apólice.",
-  "Se o cartão saísse pelo WhatsApp, com o meu nome, e me avisasse das datas de apólice e do imóvel que o meu sistema não pega.",
-  "Se o cartão fosse enviado direto no WhatsApp, em nome do meu número, e eu visse prova de que clientes de salão respondem e voltam.",
-  "Se o cartão fosse enviado direto pelo WhatsApp com a minha marca, e as datas de renovação de apólice puxassem sozinhas do meu sistema, sem eu subir planilha.",
-  "Se outro corretor do meu grupo usasse e recomendasse, e se o cartão saísse direto pelo WhatsApp, sem eu mexer em planilha.",
-  "Se o cartão saísse pelo meu WhatsApp, com meu nome, e a ferramenta ainda avisasse a renovação da apólice por menos de R$ 15 por mês.",
-  "Se o cartão fosse enviado direto pelo WhatsApp, com o meu número e o meu nome, e não por e-mail.",
-  "Um corretor que eu conheço me dizer que usa, que o cartão chega na caixa de entrada e que o cliente respondeu. Ou um teste grátis com meus clientes de verdade, sem eu ter que digitar nada além de importar a planilha.",
-  "Um valor único pago uma vez, ou um plano gratuito para uns 100 clientes que eu pudesse testar antes.",
-  "Uma marca conhecida ou indicacao de colega, com contrato claro de LGPD, e um mes gratis para testar com poucos clientes.",
-  "Integração direta com o meu sistema de gestão, sem subir planilha, e uma garantia clara de LGPD (contrato de operador de dados, exclusão da lista a qualquer momento).",
-  "Se integrasse direto com o meu sistema de agenda, sem planilha, e mandasse o cartão por WhatsApp em vez de e-mail.",
-  "Teste grátis de um mês com a minha planilha importada e os cartões já prontos, ou um preço bem abaixo de R$ 20 por mês.",
-  "Uma colega do grupo me dizer que usa e que as clientes respondem ao cartão, ou o cartão sair direto pelo WhatsApp.",
-  "Se o cartão fosse enviado direto pelo meu WhatsApp, com meu nome, sem eu precisar clicar um por um.",
-  "Pagamento único ou plano grátis, ou prova de que o cartão de renovação de apólice gera indicação ou renovação suficiente para pagar a mensalidade.",
-  "Mandar o cartão direto pelo WhatsApp e custar uns R$ 15 por mês.",
-  "Se eu visse um cartão pronto com a minha marca que dá menos trabalho do que montar no Brevo e a lista do WhatsApp já pronta, e um mês de teste grátis com os meus clientes para eu ver o resultado."
+ "why_yes": [
+  [
+   "need",
+   1,
+   [
+    "O registro de que avisei o segurado, com data, hora e se abriu o link, é o que me protege se alguém disser que não foi avisado da renovação. Por R$ 49 eu testo, é menos que qualquer sistema."
+   ],
+   [
+    "P008"
+   ]
+  ]
  ],
- "purchases_first_month_per_buyer": null,
+ "flip": [
+  "Se mandasse o aviso direto pelo WhatsApp do segurado e puxasse as apólices sozinho, sem eu subir planilha, e tivesse um mês grátis para eu ver se o segurado responde.",
+  "Um plano grátis até umas 100 apólices para eu testar, mais uma explicação clara de onde os dados ficam e como eu apago tudo, e indicação de outros corretores que já usam.",
+  "Um corretor que eu conheço de grupo de WhatsApp me dizer que usa há meses sem problema, com explicação clara de onde ficam os dados, e um teste grátis com poucas apólices.",
+  "Um preço perto de R$ 19 a R$ 25, ou alguém me mostrando que esse registro vale como prova numa reclamação na Susep ou na Justiça.",
+  "Mandar o aviso direto pelo WhatsApp do segurado, em meu nome, com o registro de entrega e leitura, e importar a planilha do meu sistema sem digitar nada.",
+  "Se o aviso saísse sozinho pelo WhatsApp, sem eu precisar clicar, e custasse bem menos, uns R$ 20 por mês.",
+  "O aviso ir direto pro WhatsApp do segurado, em nome meu, e não só por e-mail, por um preço bem baixo.",
+  "O aviso ir direto pelo WhatsApp do segurado, sem eu clicar, e um colega do grupo de corretores me dizer que usa e que funciona.",
+  "Ver um caso concreto de corretor que perdeu renovação por esquecimento e recuperou com isso, ou um teste grátis de uns 60 dias com a minha própria carteira.",
+  "Um teste grátis em que eu veja pelo menos uma renovação salva, ou um preço bem menor (uns R$ 15 a 20) ou pago por apólice avisada.",
+  "Integração direta com o meu sistema de gestão, sem subir planilha, ou um plano que substitua o que eu já pago.",
+  "Aviso saindo direto no WhatsApp do segurado, com meu nome, e um teste grátis de uma renovação para eu ver se alguém responde.",
+  "Se ele puxasse as apólices sozinho do portal da seguradora, sem eu subir planilha, e mandasse o aviso direto no WhatsApp do segurado.",
+  "Ver quem está por trás, ter um teste grátis com poucos segurados e uma garantia clara de que os dados ficam só comigo e não são usados para outra coisa.",
+  "Se o aviso fosse mandado direto pelo WhatsApp e um colega do meu grupo já usasse e me indicasse, eu testava.",
+  "Se o aviso saísse por WhatsApp direto, sem eu clicar, e outros corretores do meu grupo me dissessem que usam e funciona.",
+  "Se mandasse o aviso direto pelo WhatsApp, integrado ao meu sistema atual sem eu subir planilha, e eu visse que isso aumenta renovação.",
+  "Mandar o aviso direto pelo WhatsApp e me mostrar, com número, que paga a mensalidade em renovações que eu perderia.",
+  "Se funcionasse junto com o meu sistema atual, sem eu subir planilha, e com um contrato claro de proteção dos dados (LGPD)."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
  "price_answers": 20
 }
