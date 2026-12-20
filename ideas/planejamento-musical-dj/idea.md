@@ -10,6 +10,8 @@ resumo: "Rascunho pronto: o DJ de casamento e 15 anos planeja as músicas com o 
 
 # Roteiro Musical
 
+> **Versão lapidada:** vem da versão A da lapidação (`refine.md`): só Brasil e português no lançamento, cobrança por evento e o histórico do DJ como peça central. A versão original (espanhol e português, US$ 12 por mês) está no git.
+
 > **Etapa:** Rascunhos (`/idea`) · **Resultado:** rascunho pronto para a triagem · 2026-12-20
 >
 > Rascunho pronto: o DJ de casamento e 15 anos planeja as músicas com o cliente por link e recebe os pedidos dos convidados por QR, por US$ 12 (R$ 59) por mês, em espanhol e português. Vibo e EMP DJ cobram de US$ 67 a US$ 179; o SongBoard dá o planejamento de graça, em inglês.
@@ -51,21 +53,20 @@ Um evento rende de R$ 950 a R$ 20 mil a uma empresa de som e luz listada no Casa
 
 ## Mercados-alvo
 
-Espanhol e português no lançamento; inglês fica para a expansão.
+Brasil, em português, no lançamento. Espanhol e inglês ficam para a expansão, cada um com a entrada condicionada
+a provar o produto no Brasil.
 
-- **Espanhol (México, Colômbia, Argentina, Espanha, Chile):** a festa de 15 anos e o casamento com DJ são o
-  padrão, e os momentos mudam (vals, cambio de zapatos, brindis, hora loca). Cartão pela Stripe; no México a
-  Stripe tem o OXXO, e a Triagem confere se ele vale para assinatura.
-- **Português (Brasil e Portugal):** mesmo problema. Cartão pela Stripe nos dois; no Brasil, Pix Automático e
-  Boleto, se a conta for elegível ([`core/docs/PAYMENTS.md`](../../core/docs/PAYMENTS.md)); em Portugal, o MB Way
-  só se a Stripe aceitar em assinatura.
-- **Inglês (EUA, Reino Unido, Canadá, Austrália):** fica para depois, não sai. Lá o Vibo, o EMP DJ, o DJ
-  Intelligence e o SongBoard já atendem, e a entrada só vale com o produto provado em espanhol e português.
+- **Português (Brasil):** a busca de 2026-12-20 não achou app em português que una momentos da festa e lista de
+  "não tocar"; só guias do Casamentos.com.br, formulários e planilhas. Cobrança por evento pela Stripe, com Pix
+  e Boleto avulsos ([`core/docs/PAYMENTS.md`](../../core/docs/PAYMENTS.md)).
+- **Espanhol (México e outros):** fica para depois. O BeatTribe lista espanhol entre os idiomas
+  ([AlternativeTo](https://alternativeto.net/software/beattribe/about/), 2026-12-20), então o idioma sozinho não
+  abre o mercado.
+- **Inglês e Portugal:** fora do lançamento. Em inglês o Vibo, o EMP DJ, o Check Cherry, o Planpage e o SongBoard
+  já atendem.
 
-Nenhum dos concorrentes achados mostra interface em espanhol ou português. A loja do Vibo no México tem a página
-traduzida, mas não diz se o app do cliente está em espanhol
-([App Store MX](https://apps.apple.com/mx/app/vibo/id1021097851), 2026-12-20). A Triagem confere isso antes de
-chamar os mercados de espanhol e português de vazios.
+O NoSongRequests e o BeatTribe funcionam no Brasil em inglês, e não foi possível confirmar a língua do primeiro
+(o site devolve 403). A Triagem trata os dois como concorrentes presentes no Brasil.
 
 ## Solução
 
@@ -160,18 +161,15 @@ depende dos diretórios e do loop.
 
 ## Monetização hipotética
 
-Assinatura do DJ:
+Cobrança por evento, sem mensalidade:
 
-- **Brasil:** R$ 59 por mês, US$ 11,80 pelo câmbio de R$ 5,008 por dólar
-  ([Suno](https://www.suno.com.br/analitica/moedas), 2026-10-07).
-- **Espanhol:** US$ 12 por mês, ou o equivalente em moeda local.
-- **Grátis:** um evento ativo por vez, com o link do cliente e o QR. O PDF, o calendário do mês e as sugestões do
-  histórico ficam no pago.
+- **Brasil:** R$ 20 por evento (US$ 4 pelo câmbio de R$ 5,008 por dólar,
+  [Suno](https://www.suno.com.br/analitica/moedas), 2026-10-07), com 3 eventos grátis para o DJ provar.
+- **O que o pago desbloqueia:** o QR dos convidados com o veto, o roteiro em PDF e as sugestões do histórico do DJ.
 
-Doze meses dão cerca de US$ 140 (R$ 710) por cliente no primeiro ano. É menos de 6% do menor preço por evento
-achado no Casamentos.com.br (R$ 950), e é pago por quem trabalha com festa toda semana, então o motivo para pagar
-de novo é o evento seguinte. O plano grátis deste produto é mais apertado que o do SongBoard (um evento contra
-ilimitados): o pago precisa se justificar pelo QR com o veto, pelo PDF e pelo idioma. O `/monetize` valida.
+Com 24 eventos por ano (2 por mês) são US$ 96 (R$ 480) por cliente no primeiro ano. É menos de 3% do menor preço
+por evento achado no Casamentos.com.br (R$ 950). O painel anterior pediu cobrança por evento (6 de 20), mas o
+plano grátis do SongBoard e os US$ 10 por mês do NoSongRequests seguem como comparação. O `/monetize` valida.
 
 ## Avisos das lições
 

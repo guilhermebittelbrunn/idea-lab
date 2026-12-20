@@ -44,3 +44,7 @@ Junta as duas versões que não perderam ponto. Mesma conta: 24. O conselho não
 ## Escolha
 
 Nenhuma passou. A melhor (`brasil-por-evento`, 24) fica empatada com a original e é a que o painel mais aceitou: foco num país e cobrança por evento. O que faria uma nova rodada passar: provar que o NoSongRequests e o BeatTribe não atendem em português e espanhol, ou achar um recurso que eles não têm, para subir Disposição a pagar para 3.
+
+## Lapidação (depois desta triagem)
+
+A resposta "Lapidar e triar de novo" gerou o `refine.md`: três versões novas, todas entre 23 e 24, e a versão escolhida (Brasil, por evento, histórico do DJ) também ficou em 24. As variantes desta tabela continuam valendo como registro da primeira rodada.
