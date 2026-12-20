@@ -5,81 +5,76 @@ status: proposed
 etapa: idea
 veredito: continue
 data: 2026-12-20
-resumo: "Rascunho pronto para a Triagem: cartão de aniversário e de fim de ano com a marca do negócio, enviado sozinho por e-mail e com a lista do dia para o WhatsApp, a R$ 39 por mês (US$ 81 no ano). O risco é o Brevo grátis, que já manda e-mail de aniversário a até 2.000 contatos."
+resumo: "Versão lapidada: aviso de renovação de apólice (60, 30 e 7 dias antes) e de aniversário para corretor de seguros autônomo, com registro de cada aviso e lista do dia no WhatsApp do corretor, a R$ 49 por mês (US$ 102 no ano)."
 ---
 
 # Datas dos Clientes
 
-> **Etapa:** Rascunhos (`/idea`) · **Resultado:** rascunho pronto para a Triagem · 2026-12-20
+> **Versão lapidada em 2026-12-20**, da versão `A` do `refine.md`: a ideia original (cartão de aniversário e de fim de ano para qualquer profissional, R$ 39) reprovou com nota 23 de 35.
 >
-> Rascunho pronto para a Triagem: cartão de aniversário e de fim de ano com a marca do negócio, enviado sozinho por e-mail e com a lista do dia para o WhatsApp, a R$ 39 por mês (US$ 81 no ano). O risco é o Brevo grátis, que já manda e-mail de aniversário a até 2.000 contatos.
+> **Etapa:** Rascunhos (`/idea`), reescrito pela lapidação · **Resultado:** versão pronta para a Triagem · 2026-12-20
 >
-> **Próximo passo:** a Triagem confere se alguém paga por isso em português ou espanhol, já que o Brevo grátis e os sistemas de clínica e de corretor fazem parte do trabalho, e se o cartão aberto pelo cliente traz novos negócios.
+> Aviso de renovação de apólice (60, 30 e 7 dias antes) e de aniversário para corretor de seguros autônomo, com registro de cada aviso e lista do dia no WhatsApp do corretor, a R$ 49 por mês (US$ 102 no ano).
+>
+> **Próximo passo:** a Triagem confere se o corretor sem sistema de gestão paga R$ 49 por um aviso de renovação com registro, quando o Brevo e o Agendor grátis existem.
 
 "Datas dos Clientes" é nome de trabalho. O nome visível sai da Marca (`/brand`) e precisa funcionar em português e espanhol.
 
-A ideia veio de uma proposta da aba Descobertas, que juntou dois pacotes de modelos de R$ 19 (mensagem de aniversário para clientes e cartão de Natal personalizado). O modelo se vende uma vez e o Canva dá de graça; o que o negócio pagaria todo mês é não precisar lembrar.
+A ideia veio de uma proposta da aba Descobertas (pacotes de modelos de aniversário e de cartão de Natal, R$ 19 cada). A primeira triagem mostrou que o público manda o parabéns à mão no WhatsApp e que o Brevo grátis manda o e-mail. O que o corretor de seguros tem de diferente é uma data que vale dinheiro e que a lei trata como dever dele: a renovação da apólice.
 
 ## Problema
 
-Quem vive de relacionamento (corretor de imóveis e de seguros, contador, dentista, clínica de estética, salão, personal) sabe que um cartão no aniversário traz o cliente de volta, mas o envio depende de alguém lembrar. A data está no cadastro ou numa planilha, o cartão é montado no Canva e mandado um por um. No fim de ano o trabalho se repete com a lista inteira, de uma vez. Na semana apertada, o cartão não sai.
+O corretor de seguros autônomo guarda os vencimentos numa planilha, na agenda ou no sistema da seguradora, e a renovação depende de ele lembrar de avisar o segurado a tempo. Se o aviso não sai, o segurado fica sem cobertura ou muda de corretor. A Lei 14.430/22 incluiu entre as atribuições do corretor a assistência ao segurado na renovação; a omissão pode gerar dever de indenizar e responsabilização administrativa e cível, com multa de R$ 30.000 a R$ 1.000.000 pela Resolução CNSP 382/2020 ([CQCS](https://cqcs.com.br/noticia/falta-de-assistencia-na-renovacao-pode-responsabilizar-corretores/), 2026-06-22, consulta em 2026-12-20). Há quem discorde: a Agger diz que, na maioria dos contratos, a renovação é do segurado ([Agger](https://www.agger.com.br/?p=634)); o que o corretor não tem hoje é um registro de que avisou.
 
-Com 500 clientes, são uns dez aniversários por semana, mais a campanha de dezembro. O custo é o tempo da secretária ou do dono e o contato perdido: o blog do Simples Dental recomenda que a secretária mande as mensagens de aniversário à mão ([Simples Dental](https://www.simplesdental.com/blog/?p=2640), consulta em 2026-12-20). Não achei número com fonte de quanto o cartão traz de volta; os fornecedores de WhatsApp falam em recompra de 12% a 18%, sem prova independente ([SocialHub](https://www.socialhub.pro/blog/disparo-aniversario-whatsapp-campanha-recompra/), consulta em 2026-12-20).
+O sistema de gestão resolve, mas custa de R$ 105,76 a R$ 198 por mês por usuário ([Hackceleration](https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros), 2026-12-20), e muitos corretores autônomos seguem na planilha.
 
 ## Público
 
-Profissional autônomo ou pequeno negócio com 100 a 2.000 clientes cadastrados, que vende de novo ao mesmo cliente ou vive de indicação. Quem paga é o negócio; quem recebe o cartão é o cliente dele, sem conta e sem login.
-
-Para os primeiros clientes, o foco é o corretor de imóveis e o de seguros: são autônomos, não têm um sistema de gestão que já mande o cartão (os sistemas de salão e de clínica já trazem parte disso, ver "Quem já cobra") e a data que importa vai além do aniversário (compra do imóvel, renovação da apólice).
+Corretor de seguros pessoa física, autônomo, com 100 a 500 apólices ativas e sem sistema de gestão, ou com um que só lista os vencimentos. O Brasil tem 85.209 corretores pessoa física ativos ([CQCS](https://cqcs.com.br/noticia/mercado-alcanca-marca-inedita-de-85-mil-corretores-pessoas-fisicas/), 2026-07-22). Quem paga é o corretor; quem recebe o aviso é o segurado, sem conta e sem login.
 
 ## Mercados-alvo
 
-- **Português, primeiro o Brasil.** Cobrança por cartão e Pix pela Stripe. O WhatsApp é onde o cliente responde, e o app grátis do WhatsApp Business não manda mensagem por data, só saudação e ausência ([SleekFlow](https://sleekflow.io/pt-br/blog/mensagem-aniversario-whatsapp-clientes), consulta em 2026-12-20).
-- **Português de Portugal.** O Sage 50 da versão 2025 já manda mensagem de aniversário para quem usa o programa de faturação ([Sage](https://communityhub.sage.com/pt/sage-50cloud-portugal/f/novidades/237825/sage-50---novidades-versao-2025-01)), e a Yotru vende cartão impresso por correio a partir de € 2,19 a unidade ([Yotru](https://yotru.com/pt/solucoes/cartao-aniversario-clientes), consulta em 2026-12-20). Cobrança em euro pela Stripe; o GDPR vale para a lista de clientes.
-- **Espanhol (México, Espanha, Colômbia, Argentina, Chile).** A AgendaPro, forte em salões e clínicas da América Latina, cita o aniversário do cliente entre os gatilhos de mensagem automática ([AgendaPro](https://agendapro.com/blog/automatizacion-con-whatsapp/), consulta em 2026-12-20). Para profissionais fora desses sistemas (corretor, contador), não achei produto em espanhol que monte e mande o cartão. O WhatsApp pesa igual ao Brasil.
-- **Inglês fica fora do lançamento**, como o pedido diz: há opções baratas e em inglês (BirthdayBot a US$ 5 por mês, eCardWidget, CardClan, Hallmark Business), e o atalho do WhatsApp conta menos nos EUA. Fica como mercado de expansão, sem diferencial hoje.
+- **Português, Brasil.** Cobrança por cartão e Pix pela Stripe. O WhatsApp é onde o segurado responde; o app grátis do WhatsApp Business não manda mensagem por data.
+- **Espanhol (Espanha, México e outros).** Fica como expansão: o aviso de renovação 60 dias antes é ponto de retenção da correduría e e-mail em massa e WhatsApp vêm à parte nos CRMs ([Clientify](https://clientify.com/blog/crm/mejores-crm-corredurias-seguros), 2026-12-20), mas não há acesso a corredores e a regra legal é outra. A versão `corretor-renovacao-es` do `variants.md` não passou do 24.
+- **Português de Portugal e inglês** ficam fora do lançamento.
 
 ## Solução
 
 O menor produto que resolve:
 
-1. importar clientes por planilha (nome, e-mail, telefone, aniversário e outras datas com nome livre, como "compra do imóvel" ou "renovação da apólice");
-2. modelos de cartão com o logo e as cores do negócio, abertos numa página por link, sem login;
-3. envio automático por e-mail na data, com o link do cartão;
-4. lista do dia no painel, com um botão `wa.me` por cliente e a mensagem pronta com o link do cartão, para quem prefere o WhatsApp;
-5. campanha de fim de ano: a lista inteira, numa data marcada, com um cartão próprio.
+1. importar apólices por planilha (nome do segurado, telefone, e-mail, ramo, seguradora, data de vencimento e aniversário);
+2. aviso automático por e-mail 60, 30 e 7 dias antes do vencimento, com o logo do corretor e um link para uma página da apólice, sem login;
+3. lista do dia no painel, com um botão `wa.me` por segurado e a mensagem pronta, para mandar do WhatsApp do próprio corretor;
+4. registro de cada aviso (data e hora de envio, se o link foi aberto), exportável, como prova de assistência na renovação;
+5. aviso de aniversário do segurado, com um cartão simples.
 
-Fica de fora: WhatsApp por API (fora do core; a mensagem de marketing custa US$ 0,0625 por envio no Brasil desde a cobrança por mensagem de julho de 2025, segundo [Wati](https://www.wati.io/pt-br/blog/precos-da-plataforma-do-whatsapp-business/), consulta em 2026-12-20), SMS, cartão impresso, integração com CRM e com sistemas de agenda, cupom e programa de fidelidade.
+Fica de fora: WhatsApp por API (fora do core; US$ 0,0625 por mensagem de marketing no Brasil, [Wati](https://www.wati.io/pt-br/blog/precos-da-plataforma-do-whatsapp-business/), 2026-12-20), SMS, cartão impresso, integração com seguradoras ou com o multicálculo, e a campanha de fim de ano, que sai do primeiro lançamento.
 
-Conta do Tamanho do MVP pela [`core-stack.md`](../../.claude/core-stack.md): importar planilha 1,5 + clientes e datas 1,5 + modelos de cartão com logo 1,5 + página pública do cartão 1,5 + tarefa agendada 2,5 + template de e-mail 0,5 + lista do dia com `wa.me` 0,5 + campanha de fim de ano 1 = 10,5 dias. Nota 4. O upload do logo usa o Cloud Storage do core, que pede o plano Blaze, e o agendador pede o Vercel Pro; os dois entram no custo do `/monetize`, junto com o volume de e-mail de uma campanha de fim de ano (2.000 envios num dia passam do plano grátis do Resend).
-
-## Por que agora
-
-Duas mudanças tornam o atalho manual do WhatsApp a saída barata. A Meta passou a cobrar por mensagem entregue em julho de 2025, e a mensagem de marketing é a categoria mais cara (US$ 0,0625 no Brasil, fonte acima): mandar 500 cartões automáticos por WhatsApp custa uns US$ 31 por ano só de tarifa, antes do provedor. E o Mailchimp tirou a automação do plano grátis: segundo a TechRadar, desde janeiro de 2026 o plano grátis tem 250 contatos e as automações ficaram só para quem paga ([TechRadar](https://www.techradar.com/reviews/mailchimp), consulta em 2026-12-20). Quem montava o e-mail de aniversário de graça ali perdeu essa saída.
+Conta do Tamanho do MVP pela [`core-stack.md`](../../.claude/core-stack.md): importar planilha 1,5 + apólices e datas 1,5 + página pública do aviso com o logo 1,5 + tarefa agendada 2,5 + template de e-mail 0,5 + lista do dia com `wa.me` 0,5 + registro de avisos 0,5 = 8,5 dias. Nota 4. O agendador pede o Vercel Pro e o upload do logo usa o Cloud Storage do core (plano Blaze); os dois entram no custo do `/monetize`.
 
 ## Diferencial
 
-O substituto grátis mais forte não é o Google Agenda com o Canva, como o pedido supunha: é o Brevo. O plano grátis guarda até 100 mil contatos, deixa até 2.000 entrarem em automações e manda 300 e-mails por dia, com o selo "Sent with Brevo" ([Brevo](https://help.brevo.com/hc/en-us/articles/208580669), consulta em 2026-12-20), e tem interface em português e espanhol. Com um campo de data e um fluxo montado à mão, ele manda o e-mail de aniversário.
+Os substitutos grátis são o Brevo (até 2.000 contatos em automações, 300 e-mails por dia, [Brevo](https://help.brevo.com/hc/en-us/articles/208580669)) e o plano grátis do Agendor (contatos, tarefas e funil, até 3 usuários; o envio de e-mail com modelo só entra no Pro, a R$ 59 por usuário, [Agendor](https://agendor.com.br/planos-precos), 2026-12-20). Nenhum dos dois guarda o registro de cada aviso de renovação enviado, com data, hora e abertura do link.
 
-O que o produto faz e o Brevo não faz:
+O que o produto faz a mais:
 
-- **Cartão pronto com a marca, sem montar nada.** O negócio sobe a planilha e o logo e escolhe um modelo; no Brevo, ele precisa criar o campo de data, o fluxo e o e-mail, e o resultado é um e-mail de marketing, não um cartão aberto num link.
-- **A lista do dia para o WhatsApp.** O Brevo manda WhatsApp só pela API paga; aqui o profissional abre a lista, toca no botão e manda do próprio número, onde o cliente responde.
-- **Datas além do aniversário, com nome.** Compra do imóvel, renovação da apólice, primeira consulta: cada uma vira um motivo de contato no ano.
+- **Registro do aviso de renovação**, que serve de prova de que o corretor assistiu o segurado.
+- **Aviso 60, 30 e 7 dias antes**, sem montar fluxo nem campo de data.
+- **Lista do dia para o WhatsApp do corretor**, onde o segurado responde, sem API e sem custo por mensagem.
 
-Contra os sistemas que já trazem aniversário (iClinic no plano Plus, AgendaPro, WebSics para corretor de seguros, Sage 50 em Portugal), a diferença é servir a quem não usa nenhum deles ou usa um que só lista os aniversariantes. O iClinic, por exemplo, manda um e-mail de aniversário de texto ([iClinic](https://intercom.help/iclinic-bc30384852a6/pt-BR/articles/5189794-como-configurar-o-e-mail-de-aniversariante)); o WebSics mostra o relatório de aniversariantes na tela inicial ([App Store](https://apps.apple.com/ba/app/websics/id768294408)). Consultas em 2026-12-20.
+Contra Segfy (R$ 187), Agger ONE (R$ 198 por licença) e SeguroLink (R$ 105,76), a diferença é o preço, menos da metade, e o recorte: só renovação e aniversário, para quem não precisa de gestão completa.
 
-O que ainda não está provado: que o profissional pague R$ 39 por mês pelo cartão pronto e pela lista do WhatsApp quando o Brevo faz o e-mail de graça. Sem concorrente pago em português ou espanhol para o mesmo público, a Disposição a pagar tende a ficar em 2 ou 3 na Triagem.
+O que ainda não está provado: que o corretor sem sistema pague R$ 49 por mês por isso. A versão `corretor-renovacao` da triagem anterior ficou com Disposição a pagar 2: 4 dos 8 corretores do painel já usavam sistema que lista datas.
 
 ## Primeiros clientes
 
-- **Loop do cartão.** Cada cartão é uma página com a marca do negócio e um "feito com" no rodapé, aberta pelo cliente. Parte desses clientes também tem negócio (o cliente do contador é dono de empresa). É hipótese: não há taxa de conversão medida.
-- **Comunidades de corretores.** Grupos de corretores de imóveis e de seguros no Facebook, no Instagram e nos sindicatos (CRECI, Sincor). Canal nomeado, mas sem contato feito.
-- **Busca de cauda longa.** "mensagem de aniversário para clientes", "cartão de fim de ano para clientes", "felicitación de cumpleaños para clientes". A primeira página é de blogs de fornecedores de WhatsApp (Zenvia, SleekFlow, AiSensy, SocialHub), não de um produto que faça o cartão (busca em 2026-12-20). Uma página com modelos grátis, que leva ao envio automático, pode competir ali.
+- **Comunidades e canais de corretores.** O CQCS administra o grupo de WhatsApp Bom Dia Seguro (mais de 4 mil profissionais em 2019, [CQCS](https://cqcs.com.br/noticia/corretores-podem-participar-de-grupo-exclusivo-sobre-seguros-no-whatsapp/)), e a Fenacor diz que cerca de 85% dos corretores usam redes sociais com clientes. Sindicatos (Sincor) e canais de conteúdo também. Canal nomeado, sem contato feito.
+- **Busca de cauda longa.** "planilha de vencimento de apólice", "aviso de renovação de seguro para cliente", "como avisar cliente que a apólice vai vencer".
+- **Loop do aviso.** A página do aviso leva um "feito com" no rodapé. O segurado quase nunca é corretor, então o loop é fraco: não conta como evidência.
 
 ## Vantagem de quem faz
 
-Nenhuma informada. Sem acesso a corretores, contadores ou clínicas, a Aquisição depende do loop do cartão e da busca.
+Nenhuma informada. Quem fundou não tem acesso a corretores.
 
 ## Quem já cobra
 
@@ -87,34 +82,22 @@ Consultas em 2026-12-20.
 
 | Produto | Preço | O que faz | Onde não atua |
 | --- | --- | --- | --- |
-| [BirthdayBot](https://birthdaybot.io/pricing) | A partir de US$ 5/mês | Cartão de aniversário automático | Só inglês, foco em equipe |
-| [eCardWidget](https://ecardwidget.com/?p=242888) | Grátis até 5 cartões/mês; US$ 30/mês com 200 | Cartão digital agendado para clientes | Só inglês, sem WhatsApp |
-| [CardClan](https://www.getapp.com/customer-management-software/a/cardclan) | A partir de US$ 9,99/usuário/mês | Cartão em vídeo e envio em massa por CSV | Só inglês; não achei automação por data |
-| [Hallmark Business](https://hallmarkbusiness.com/automatic-mailings) | US$ 2,13 a 3,67 por cartão impresso | Cartão impresso automático | Só EUA |
-| [Yotru](https://yotru.com/pt/solucoes/cartao-aniversario-clientes) | € 2,19 a 3,29 por cartão, sem IVA | Cartão impresso por correio, com API | Impresso; Portugal e EUA |
-| [Happy Birthday Email](https://apps.shopify.com/happy-birthday-email?locale=es) (Shopify) | US$ 10 e 20/mês | E-mail de aniversário com cupom | Só loja Shopify |
-| [Feliz Cumple](https://apps.shopify.com/birthday-app) (Shopify) | Até US$ 40/mês | Saudação de aniversário com cupom | Só loja Shopify |
-| [iClinic](https://intercom.help/iclinic-bc30384852a6/pt-BR/articles/5189794-como-configurar-o-e-mail-de-aniversariante) | Plano Plus | E-mail de aniversário ao paciente | Só para quem usa o sistema |
-| [SendPulse](https://sendpulse.com/br/pricing/messengers?country=BR) | A partir de R$ 76/mês, no anual | Mensageria com automação | Ferramenta genérica, sem cartão |
+| [Segfy Gestão](https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros) | R$ 187/mês, 1 usuário | Gestão de corretora com multicálculo | Sistema completo, não só avisos |
+| [Agger ONE](https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros) | R$ 198/licença/mês | Gestão e multicálculo | Idem |
+| [SeguroLink](https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros) | R$ 105,76/mês, 1 usuário, contrato de 12 meses | Gestão de corretora | Idem |
+| [Agendor](https://agendor.com.br/planos-precos) | Grátis até 3 usuários; Pro R$ 59/usuário | CRM com tarefas; automação de renovação por e-mail e WhatsApp, segundo a página para corretoras | Não é só para seguros; e-mail com modelo só no Pro |
+| [BirthdayBot](https://birthdaybot.io/pricing) | A partir de US$ 5/mês | Cartão de aniversário automático | Só inglês |
+| [eCardWidget](https://ecardwidget.com/?p=242888) | US$ 30/mês com 200 cartões | Cartão digital agendado | Só inglês |
 
-O que resolve de graça:
-
-- **Brevo**, plano grátis: e-mail de aniversário automático para até 2.000 contatos em automações, 300 e-mails por dia ([Brevo](https://help.brevo.com/hc/en-us/articles/208580669)).
-- **Nuvem Marketing**, para quem tem loja na Nuvemshop: automação de aniversário por e-mail ([Nuvemshop](https://atendimento.nuvemshop.com.br/pt_BR/configuracao-inicial/como-configurar-um-automation-de-aniversario)).
-- **Google Agenda, Canva e WhatsApp**, à mão.
+O que resolve de graça: Brevo, Agendor grátis, planilha com alerta de vencimento (Excel ou Google Sheets), Google Agenda e WhatsApp à mão.
 
 ## Monetização hipotética
 
-Paga o negócio, por assinatura mensal: R$ 39 por mês até 500 clientes cadastrados (US$ 6,76), e um plano maior, por volta de R$ 79, até 2.000. Em 12 meses, o plano de entrada rende R$ 468 (US$ 81); o maior, R$ 948 (US$ 164). Na Espanha e em Portugal, perto de € 7 e € 14 por mês. Câmbio: US$ 1 = R$ 5,77 em 2026-12-16 ([Brasil 61](https://brasil61.com/n/preco-do-dolar-fecha-em-r-5-77-e-euro-encerra-a-r-6-15-bras2617642)); o pedido usava R$ 5,008 de outubro e chegava a US$ 94 no ano.
-
-O motivo para pagar todo mês é que os aniversários caem o ano inteiro: o cartão sai toda semana, e parar de pagar é parar de mandar. A campanha de fim de ano concentra o valor em dezembro, o que traz o risco de o cliente assinar em novembro e cancelar em janeiro. O `/monetize` decide se o plano anual com desconto entra já no lançamento.
-
-US$ 81 fica no começo da faixa de Potencial de receita 4 (de US$ 80 a US$ 200 por cliente no primeiro ano). Com câmbio um pouco mais alto, cai para 3.
+Paga o corretor, por assinatura mensal: R$ 49 por mês até 500 apólices (US$ 8,49). Em 12 meses, R$ 588, ou US$ 102 (câmbio R$ 5,77 em 2026-12-16, [Brasil 61](https://brasil61.com/n/preco-do-dolar-fecha-em-r-5-77-e-euro-encerra-a-r-6-15-bras2617642)). Plano para corretora pequena (3 usuários) fica para o `/monetize` testar. A renovação cai o ano inteiro, então o aviso sai toda semana e parar de pagar é parar de ter o registro; o plano anual com desconto também fica para o `/monetize`.
 
 ## Avisos das lições
 
-- **`substituto-gratis`** (todas as 19 ideias do portfólio). O Brevo grátis entrega o e-mail de aniversário. A Triagem precisa mostrar que o cartão pronto e a lista do WhatsApp valem R$ 39 por mês para quem tem o Brevo à mão; sem isso, a Disposição a pagar fica em 2, como no APPCC Digital, que passou no limite com 2 e caiu na etapa seguinte.
-- **`copia-facil`** (13 ideias). iClinic, AgendaPro, WebSics e Sage 50 já guardam a data do cliente e podem pôr um cartão com logo em semanas. O que se acumula com o uso aqui é pouco: a lista de datas, que a planilha também guarda.
-- **Mural Coletivo** (reprovada na Decisão em 2026-12-11, nota 23 de 35, dossiê só no git). Era cartão coletivo para colegas, outro público, mas caiu por algo parecido: a automação de aniversário que sustentava o plano pago já existia em apps do Slack e no Gusto, e só 1 de 50 compradores simulados quis o plano de equipe. Aqui o rascunho já nomeia os substitutos; a Triagem precisa achar comprador para a assinatura, não para o cartão avulso.
-- **`sem-canal`** (7 ideias). As comunidades de corretores são canal nomeado, mas ninguém do lado de quem pediu tem acesso a elas. O Lance Certo reprovou com Aquisição 2 por isso.
-- **`ticket-baixo`** não se aplica: a troca do pacote de R$ 19 pela assinatura é justamente o que a ideia propõe.
+- **`substituto-gratis`**: o Brevo grátis e o Agendor grátis existem; o que a versão tem a mais é o registro do aviso. A Triagem precisa ver se o painel valoriza isso.
+- **`copia-facil`**: Segfy, Agger e Agendor podem pôr um registro de avisos em semanas. O que se acumula com o uso: o histórico de avisos do corretor.
+- **`sem-canal`**: o canal é nomeado, mas ninguém do lado de quem pediu tem porta aberta. Aquisição fica em 3 sem piloto.
+- **Lição da triagem anterior:** o público quer automatizar o WhatsApp, não o e-mail. A versão manda o aviso por e-mail e deixa o WhatsApp na lista do dia, do número do próprio corretor.
