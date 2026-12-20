@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho minhas planilhas por evento, funcionam e eu mando o cronograma em PDF no grupo do WhatsApp. Trocar isso no meio da temporada para um painel novo me dá mais trabalho que benefício.",
+  "objection": "Fornecedor não vai abrir link, prefere PDF no WhatsApp. Se metade não abre, eu continuo mandando PDF e pago R$ 79 por uma coisa a mais para manter.",
+  "would_change_my_mind": "Importar minhas planilhas prontas e gerar o PDF do cronograma por fornecedor para mandar no WhatsApp, sem eu precisar redigitar nada.",
+  "price_too_cheap": 20,
+  "price_cheap": 45,
+  "price_expensive": 100,
+  "price_too_expensive": 160
+}

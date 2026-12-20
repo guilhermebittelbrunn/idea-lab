@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu tenho minhas planilhas por evento e confiro a de pagamentos toda segunda. Já funciona e também já conheço o Assessoria VIP. Não vou largar o que dá certo para pagar mensalidade.",
+  "objection": "Tenho poucos casamentos por ano, então pagar todo mês por algo que fica parado em vários meses não faz sentido, e ainda teria de passar tudo da planilha para lá.",
+  "would_change_my_mind": "Importar minha planilha pronta e um plano barato só por evento, sem mensalidade.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 50,
+  "price_too_expensive": 90
+}

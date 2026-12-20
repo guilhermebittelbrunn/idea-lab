@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu testo app novo com frequência, então abriria o plano grátis num casamento. Pagar R$ 79 já no primeiro mês eu não pagaria, porque meus fornecedores mandam tudo por PDF no WhatsApp e já tenho meu jeito de controlar parcelas.",
+  "objection": "Fornecedor não vai abrir link, prefere PDF no WhatsApp. Se eu tiver que mandar o PDF de qualquer jeito, o painel vira trabalho em dobro.",
+  "would_change_my_mind": "Ver, num casamento real do plano grátis, a maioria dos fornecedores abrindo o link sem eu precisar cobrar, ou poder mandar o cronograma como PDF pelo WhatsApp direto do painel.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 180
+}

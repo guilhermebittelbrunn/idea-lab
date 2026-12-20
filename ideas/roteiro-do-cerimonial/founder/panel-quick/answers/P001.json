@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já resolvo tudo em grupo de WhatsApp por evento e funciona há anos. Com 3 a 8 casamentos abertos, recadastrar tudo e ensinar fornecedor a abrir link é trabalho que eu não tenho tempo de fazer.",
+  "objection": "Ter que recadastrar meus eventos e fornecedores num sistema novo, e o fornecedor continuar me mandando mensagem no WhatsApp do mesmo jeito.",
+  "would_change_my_mind": "Importar meus eventos e fornecedores de uma planilha ou do que já tenho, e o link do fornecedor ser mandado direto pelo WhatsApp com confirmação de leitura.",
+  "price_too_cheap": 19,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 150
+}

@@ -1,0 +1,33 @@
+{
+  "business": "Roteiro do Cerimonial: painel web para a cerimonialista tocar vários casamentos",
+  "target": "Cerimonialistas e assessoras de casamento autônomas (ou equipe de até 5) no Brasil, com vários eventos abertos ao mesmo tempo",
+  "where": "Brasil, contratadas por casais; trabalham pelo celular e pelo WhatsApp",
+  "age": [26, 55],
+  "segments": [
+    {"name": "Iniciante (até 10 casamentos por ano)", "share": 0.40, "income": [24000, 60000]},
+    {"name": "Estabelecida (10 a 30 casamentos por ano)", "share": 0.45, "income": [60000, 150000]},
+    {"name": "Equipe pequena de assessoria", "share": 0.15, "income": [150000, 400000]}
+  ],
+  "behaviours": [
+    {"name": "Planilha raiz", "share": 0.22, "how": "Tem planilhas próprias por evento e não quer largar."},
+    {"name": "Já usa um app", "share": 0.18, "how": "Usa Assessoria VIP, planning.wedding ou outro e está acostumada."},
+    {"name": "Grupo de WhatsApp", "share": 0.20, "how": "Resolve tudo em grupo de WhatsApp por evento."},
+    {"name": "Cética com mensalidade", "share": 0.15, "how": "Só paga se vir ganho de tempo ou de dinheiro na primeira semana."},
+    {"name": "Curiosa por ferramenta", "share": 0.15, "how": "Testa app novo com frequência."},
+    {"name": "Indica por colega", "share": 0.10, "how": "Só adota o que outra cerimonialista de confiança usa."}
+  ],
+  "objections": [
+    "Já uso planilha e WhatsApp, funciona",
+    "O planning.wedding é grátis",
+    "Já tenho o Assessoria VIP",
+    "Dar trabalho para recadastrar meus eventos",
+    "Fornecedor não vai abrir link, prefere PDF no WhatsApp",
+    "R$ 79 por mês pesa em mês sem casamento"
+  ],
+  "habits": [
+    "você tem entre 3 e 8 casamentos abertos ao mesmo tempo",
+    "você manda o cronograma em PDF no grupo de cada fornecedor",
+    "você confere a planilha de pagamentos toda segunda-feira",
+    "no mês do casamento você trabalha quase sem folga"
+  ]
+}

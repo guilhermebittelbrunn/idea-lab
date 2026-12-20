@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho um app que uso todo dia com meus casamentos abertos, e trocar no meio disso dá retrabalho. Pelo que vi, o plano grátis de 1 evento eu até testaria, mas pagar R$ 79 para largar o que já funciona não.",
+  "objection": "Fornecedor não vai abrir link, prefere PDF no WhatsApp. Se eu ainda tiver que mandar PDF por fora, o link não resolve nada.",
+  "would_change_my_mind": "Ver que dá para exportar o cronograma em PDF e mandar direto pelo WhatsApp, e que importo meus eventos do app que uso hoje sem redigitar tudo.",
+  "price_too_cheap": 20,
+  "price_cheap": 45,
+  "price_expensive": 99,
+  "price_too_expensive": 160
+}

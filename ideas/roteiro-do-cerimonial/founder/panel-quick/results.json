@@ -1,0 +1,127 @@
+{
+ "business": "Roteiro do Cerimonial: painel web para a cerimonialista tocar vários casamentos",
+ "seed": 737786,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Estabelecida (10 a 30 casamentos por ano)",
+   9,
+   0.0
+  ],
+  [
+   "Iniciante (até 10 casamentos por ano)",
+   8,
+   0.0
+  ],
+  [
+   "Equipe pequena de assessoria",
+   3,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Grupo de WhatsApp",
+   4,
+   0.0
+  ],
+  [
+   "Cética com mensalidade",
+   3,
+   0.0
+  ],
+  [
+   "Já usa um app",
+   4,
+   0.0
+  ],
+  [
+   "Curiosa por ferramenta",
+   3,
+   0.0
+  ],
+  [
+   "Planilha raiz",
+   4,
+   0.0
+  ],
+  [
+   "Indica por colega",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$38,000 to $121,000",
+   8,
+   0.0
+  ],
+  [
+   "under $38,000",
+   5,
+   0.0
+  ],
+  [
+   "$121,000 and up",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   17,
+   [
+    "Eu já resolvo tudo em grupo de WhatsApp por evento e funciona há anos. Com 3 a 8 casamentos abertos, recadastrar tudo e ensinar fornecedor a abrir link é trabalho que eu não tenho tempo de fazer.",
+    "Já tenho um app e meus eventos estão todos lá; trocar no meio de uma temporada cheia é risco. Testar com 1 evento grátis eu até testaria, mas pagar R$ 79 agora, não."
+   ],
+   [
+    "P001",
+    "P003"
+   ]
+  ],
+  [
+   "price",
+   3,
+   [
+    "Pago R$ 79 por mês e tem mês que não fecho nenhum casamento, aí o valor pesa. Uso planilha e WhatsApp hoje e dá conta com meus 3 a 8 eventos; testo o plano grátis, mas não assino antes de ver ganho real.",
+    "Faço poucos casamentos por ano e minha planilha de segunda-feira já resolve. R$ 79 todo mês pesa nos meses sem casamento. Mas como sou curioso, instalo o plano grátis para testar."
+   ],
+   [
+    "P002",
+    "P006"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Importar meus eventos e fornecedores de uma planilha ou do que já tenho, e o link do fornecedor ser mandado direto pelo WhatsApp com confirmação de leitura.",
+  "Plano mais barato para quem faz poucos casamentos (ou pagar só nos meses com evento) e prova de que os links por fornecedor me poupam mensagens no WhatsApp já no primeiro casamento.",
+  "Ver um casamento meu rodando de ponta a ponta com fornecedores realmente abrindo o link, e poder mandar o mesmo cronograma como PDF no WhatsApp, além de importar o que já tenho no meu app atual.",
+  "Ver, num casamento real no plano grátis, os fornecedores abrindo o link e eu parando de repetir horário no grupo; e saber o preço acima de 10 eventos.",
+  "Ver que dá para exportar o cronograma em PDF e mandar direto pelo WhatsApp, e que importo meus eventos do app que uso hoje sem redigitar tudo.",
+  "Cobrança só nos meses em que há evento ativo, ou um plano por evento ou mais barato para quem faz poucos casamentos.",
+  "Um plano mais barato para quem faz poucos casamentos, ou cobrança só nos meses com evento ativo.",
+  "Importar minha planilha pronta e um plano barato só por evento, sem mensalidade.",
+  "Ver que importa meus eventos e fornecedores do Assessoria VIP sem redigitar, e que o link do fornecedor resolve a confusão de versão do cronograma que eu tenho hoje.",
+  "Ver, num casamento real do plano grátis, a maioria dos fornecedores abrindo o link sem eu precisar cobrar, ou poder mandar o cronograma como PDF pelo WhatsApp direto do painel.",
+  "Importar meus eventos e fornecedores do app que eu uso hoje, e eu provar num casamento só, grátis, depois da temporada apertada.",
+  "Cobrança só nos meses em que eu tenho evento ativo, ou o link do cronograma saindo direto no grupo do WhatsApp com aviso de mudança automático.",
+  "Uma cerimonialista de confiança me indicar e mostrar que roda bem num casamento real, sem eu ter que reconstruir o que já tenho no outro sistema.",
+  "Importar minhas planilhas prontas sem eu digitar nada, e uma colega de confiança me dizer que os fornecedores realmente abrem o link e deixaram de me ligar.",
+  "Importar minhas planilhas prontas sem retrabalho, e ver uma cerimonialista que eu conheço usando e dizendo que poupou tempo.",
+  "Se o plano pago ficasse perto de R$ 25 por mês, ou se eu visse que o link por fornecedor me poupa tempo de verdade e os fornecedores realmente usam, com migração fácil dos meus eventos.",
+  "Uma colega cerimonialista de confiança me mostrar que usa e que economiza trabalho, com o plano grátis cobrindo meus poucos eventos.",
+  "Importar minha planilha de pagamentos e meus eventos atuais sozinho, e o cronograma sair já formatado para eu colar no grupo do WhatsApp.",
+  "Importar minhas planilhas prontas e gerar o PDF do cronograma por fornecedor para mandar no WhatsApp, sem eu precisar redigitar nada.",
+  "Ver o link do fornecedor chegando como mensagem no WhatsApp e dois ou três fornecedores reais abrindo sem reclamar, num evento meu no plano grátis."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

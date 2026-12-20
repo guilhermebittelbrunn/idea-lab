@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho planilha por evento e o WhatsApp com os fornecedores, e funciona há anos. No mês do casamento não tenho folga para migrar nada para outra ferramenta.",
+  "objection": "Passar meus eventos abertos para um painel novo dá trabalho justamente quando estou sem tempo, e fornecedor que hoje responde no WhatsApp pode ignorar um link.",
+  "would_change_my_mind": "Importar minhas planilhas prontas sem eu digitar nada, e uma colega de confiança me dizer que os fornecedores realmente abrem o link e deixaram de me ligar.",
+  "price_too_cheap": 25,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 180
+}

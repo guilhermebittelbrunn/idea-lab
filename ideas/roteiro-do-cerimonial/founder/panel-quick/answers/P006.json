@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Faço poucos casamentos por ano e minha planilha de segunda-feira já resolve. R$ 79 todo mês pesa nos meses sem casamento. Mas como sou curioso, instalo o plano grátis para testar.",
+  "objection": "Pagar R$ 79 por mês, inclusive nos meses em que não tenho casamento nenhum, por algo que minha planilha já faz.",
+  "would_change_my_mind": "Cobrança só nos meses em que há evento ativo, ou um plano por evento ou mais barato para quem faz poucos casamentos.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 90
+}

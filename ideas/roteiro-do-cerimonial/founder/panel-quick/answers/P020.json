@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu mando o cronograma em PDF no grupo do WhatsApp e funciona. Fornecedor não vai abrir link, então eu pagaria R$ 79 por mês e continuaria mandando PDF do mesmo jeito.",
+  "objection": "Fornecedor não vai abrir link, prefere PDF no WhatsApp. Sem ele usando, eu só ganho mais um painel para preencher e não ganho tempo na primeira semana.",
+  "would_change_my_mind": "Ver o link do fornecedor chegando como mensagem no WhatsApp e dois ou três fornecedores reais abrindo sem reclamar, num evento meu no plano grátis.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 70,
+  "price_too_expensive": 110
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já resolvo tudo em grupo de WhatsApp por evento e confiro minha planilha de pagamentos toda segunda. Recadastrar meus eventos abertos num painel novo dá trabalho e ninguém garante que fornecedor e casal vão abrir link em vez de mandar mensagem no grupo.",
+  "objection": "Ter que migrar tudo que já está na planilha e no WhatsApp, e ainda manter os dois funcionando porque os fornecedores não vão largar o grupo.",
+  "would_change_my_mind": "Importar minha planilha de pagamentos e meus eventos atuais sozinho, e o cronograma sair já formatado para eu colar no grupo do WhatsApp.",
+  "price_too_cheap": 20,
+  "price_cheap": 45,
+  "price_expensive": 100,
+  "price_too_expensive": 180
+}

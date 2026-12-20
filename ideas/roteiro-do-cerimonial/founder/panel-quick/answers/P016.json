@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já uso o planning.wedding, que é grátis, e faço poucos casamentos por ano. Pagar R$ 79 por mês para trocar o que já funciona não faz sentido pra mim.",
+  "objection": "Já tenho app grátis e mando o cronograma em PDF no grupo, que todo fornecedor já sabe abrir. Mudar de ferramenta dá trabalho e não vejo o que eu ganho que justifique pagar.",
+  "would_change_my_mind": "Se o plano pago ficasse perto de R$ 25 por mês, ou se eu visse que o link por fornecedor me poupa tempo de verdade e os fornecedores realmente usam, com migração fácil dos meus eventos.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}
