@@ -1,72 +1,75 @@
 ---
 etapa: triage
-veredito: kill
-nota: 24
+veredito: continue
+nota: 25
 data: 2026-12-20
-motivo: A nota ficou 1 ponto abaixo do corte. O planning.wedding grátis já faz o núcleo (link ao vivo, vencimentos, cronograma) e as 20 compradoras simuladas não pagariam; nenhuma versão alternativa passou.
-resumo: "Reprovada: nota 24 de 35 (mínimo 25). O planning.wedding grátis cobre o núcleo e nenhuma das 20 compradoras simuladas pagaria R$ 79; Disposição a pagar ficou em 2 de 5. Nenhuma das 5 versões alternativas passou."
+resumo: "Aprovada: nota 25 de 35 (mínimo 25), sem folga. Depois do ajuste da ideia, o planning.wedding grátis só compartilha o projeto inteiro e não lista parcelas entre eventos, o que leva Disposição a pagar a 3 de 5. Só 1 de 20 compradoras simuladas pagaria."
 ---
 
 # Triagem: Roteiro do Cerimonial
 
-> **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-20
+> **Etapa:** Triagem (`/triage`) · **Resultado:** Aprovada · 2026-12-20
 >
-> Reprovada: nota 24 de 35 (mínimo 25). O planning.wedding grátis cobre o núcleo e nenhuma das 20 compradoras simuladas pagaria R$ 79; Disposição a pagar ficou em 2 de 5. Nenhuma das 5 versões alternativas passou.
+> Aprovada: nota 25 de 35 (mínimo 25), sem folga. Depois do ajuste da ideia, o planning.wedding grátis só compartilha o projeto inteiro e não lista parcelas entre eventos, o que leva Disposição a pagar a 3 de 5. Só 1 de 20 compradoras simuladas pagaria.
 >
-> **Próximo passo:** decidir entre ajustar a ideia para tentar passar (a nota está a 1 ponto do corte), descartar, seguir mesmo assim ou seguir com a versão em espanhol.
+> **Próximo passo:** o `/market` confirma, com conta de teste do planning.wedding e do Assessoria VIP, que a lista de parcelas entre eventos e o link por fornecedor não existem neles, e mede se o fornecedor abre o link.
 
 ## Resultado
-**Reprovada: nota 24 de 35 (mínimo 25).** Faltou 1 ponto. A checagem da Triagem passa nos quatro itens, então o que reprova é só a nota, puxada por Disposição a pagar (2 de 5) e por três critérios em 3. As cinco versões alternativas (`variants.md`) ficaram em 22 e 24 e nenhuma superou a original.
+**Aprovada: nota 25 de 35 (mínimo 25).** A primeira triagem deu 24 e reprovou a ideia. O ajuste da ideia (`refine.md`) tirou o portal do casal, que o planning.wedding já dá de graça, e pôs o link por fornecedor só com o cronograma, o aviso de mudança pelo WhatsApp e a assinatura pausável. Esta triagem rodou inteira sobre a versão nova e deu 1 ponto a mais, todo em Disposição a pagar. A margem é zero: qualquer nota que caia reprova de novo.
 
 ## Notas por critério
 | Critério | Nota (de 5) | Por que esta nota | O que faria subir |
 | --- | --- | --- | --- |
-| Demanda | 3 | Sinais indiretos com fonte: 476 mil cerimônias por ano no Brasil e cerimonialista que cobra de R$ 2.000 a R$ 5.000 por evento ([Cronoshare](https://www.cronoshare.com.br/quanto-custa/cerimonialista-casamento), [Gazeta SP](https://www.gazetasp.com.br/economia/casamentos-devem-movimentar-valor-bilionario-com-quase-500-mil-festas/), consulta em 2026-12-20); cinco concorrentes pagos. Não achei volume de busca, número de cerimonialistas nem reclamação com texto de quem usa as ferramentas. | Número de cerimonialistas (CNAE, associação) ou avaliações com queixa de cronograma e parcela. |
-| Disposição a pagar | 2 | Há concorrente pago (US$ 10,99 a US$ 74,99 por mês), mas o substituto grátis cobre o núcleo: o [planning.wedding](https://planning.wedding/software-for-professionals) é grátis, sem limite de projetos, compartilha o projeto por link ao vivo, registra pagamentos e datas de vencimento no orçamento e exporta o cronograma em PDF e Excel (consulta em 2026-12-20). O que sobra de diferença (visão de parcelas de todos os eventos, link por fornecedor com o que mudou) não está confirmada como ausente nele, porque a página de venda não prova o que o produto não faz. As 20 compradoras simuladas: 0 comprariam, 17 por hábito, 3 pelo preço nos meses sem casamento. Teto de 2 pelo teste do substituto grátis. | Ler o produto por dentro (conta de teste do planning.wedding) e confirmar que ele não junta parcelas entre eventos nem avisa o fornecedor da mudança; 10 cerimonialistas dizendo que pagariam. |
-| Aquisição barata | 3 | Canal nomeado e alcançável: diretório com contato público ([Casamentos.com.br](https://www.casamentos.com.br/fornecedores), Bodas.net, Bodas.com.mx), grupos e cursos de cerimonial. O loop do link por fornecedor é hipótese, e 8 das 20 compradoras simuladas disseram que o fornecedor prefere PDF no WhatsApp. | Prova de que fornecedores abrem o link e perguntam que ferramenta é; ou canal com cerimonialistas já conhecidas. |
-| Tamanho do MVP | 4 | Conta da `core-stack.md`: evento e checklist (2 dias, recurso de domínio) + fornecedores com parcelas (2) + regra de vencimento e tela cruzando eventos (1,5) + página pública de cronograma por fornecedor (1,5) + portal do casal (1) + e-mail de acesso (0,5) = 8,5 dias, nota 4. Sem item de "fora do core" no fluxo principal; lembretes ficam fora do MVP. | Cortar o portal do casal (1 dia) e a tela cruzada dá até 7 dias; para 5, só um módulo (o cronograma). |
-| Encaixe no portfólio | 4 | Stack do core, pt-br, en e es, Stripe cobra nos três mercados (cartão; Pix no Brasil; OXXO no México). Nenhum app do portfólio no ar atende o mercado, então 4 é o máximo. | Já no máximo possível. |
-| Potencial de receita | 4 | R$ 79 por mês, 12 meses = R$ 948, cerca de US$ 190 (câmbio R$ 5,008, [Suno](https://www.suno.com.br/analitica/moedas), 2026-10-07). Com meses sem evento e desistência, o realista fica entre US$ 120 e US$ 190, ainda na faixa do 4. As faixas de preço do painel: R$ 25 a R$ 49 "pechincha", R$ 59 a R$ 100 "caro". | Plano por volume acima de 10 eventos; ticket maior para equipes (3 de 20 no painel). |
-| Operação enxuta | 4 | Cobrança e acesso automáticos pelo core. Algumas horas por semana com 100 pagantes: suporte por e-mail e ajuda a recadastrar eventos (a barreira que as compradoras mais citaram). Cada migração de evento é trabalho do cliente, não nosso. | Importação de planilha que reduza o suporte de migração. |
-| **Total** | **24 / 35** | | |
+| Demanda | 3 | Sinais indiretos com fonte: 476 mil cerimônias por ano no Brasil e cerimonialista que cobra de R$ 2.000 a R$ 5.000 por evento ([Cronoshare](https://www.cronoshare.com.br/quanto-custa/cerimonialista-casamento), [Gazeta SP](https://www.gazetasp.com.br/economia/casamentos-devem-movimentar-valor-bilionario-com-quase-500-mil-festas/)); 7.958 resultados na página de cerimonialistas do [Casamentos.com.br](https://www.casamentos.com.br/cerimonialista) e 5.424 na de wedding planners do [Bodas.com.mx](https://www.bodas.com.mx/wedding-planner); cinco concorrentes pagos (consulta em 2026-12-20). Os diretórios listam quem tem perfil, não quem trabalha nem quem pagaria. Sem volume de busca e sem reclamação com texto de quem usa as ferramentas. | Reclamações públicas sobre cronograma e parcela nas ferramentas atuais, ou o número de cerimonialistas em atividade (CNAE, associação). |
+| Disposição a pagar | 3 | Há concorrente pago (US$ 10,99 a US$ 74,99 por mês). O substituto grátis, [planning.wedding](https://planning.wedding/software-for-professionals), cobre checklist, orçamento, cronograma e projeto compartilhado, e o teste da seção 1 da política pede o que o produto faz e ele não. Duas diferenças, de força diferente: (1) o link do planning.wedding cobre "the whole project rather than single sections" ([portal do casal](https://planning.wedding/wedding-planner-client-portal)), então quem o recebe vê também o orçamento e os pagamentos do casal, e o cronograma vai ao fornecedor em PDF ou Excel ([itinerário](https://planning.wedding/itinerary)): esta está afirmada na página dele; (2) a lista de parcelas a vencer de todos os eventos e o aviso de mudança não aparecem em nenhuma página lida, o que é ausência em página de venda, não teste por dentro. Por isso 3 e não 4. Painel: 1 de 20 compraria (teto, não previsão), 16 por hábito. | Conta de teste do planning.wedding e do Assessoria VIP confirmando a ausência (2); 10 cerimonialistas reais com 3 dispostas a pagar. |
+| Aquisição barata | 3 | Canal nomeado e alcançável: os diretórios acima, com contato público e nota por perfil, mais grupos e cursos de cerimonial. O loop do link por fornecedor segue hipótese: 6 das 20 compradoras simuladas disseram que o fornecedor prefere PDF no WhatsApp, e uma só compraria. | Taxa de abertura do link pelo fornecedor em eventos reais; ou uma comunidade de cerimonialistas com acesso conhecido. |
+| Tamanho do MVP | 4 | Conta da [`core-stack.md`](../../.claude/core-stack.md): evento e checklist (2 dias) + fornecedores com parcelas (2) + lista de vencimentos entre eventos (1,5) + link por fornecedor com destaque do que mudou (1,5) + botão do WhatsApp com a mensagem pronta (0,5) + pausa da assinatura (0,5) + e-mail de acesso (0,5) = 8,5 dias. Sem item "fora do core" no fluxo principal; lembretes agendados e portal do casal ficam de fora. | Cortar o checklist ou a lista entre eventos dá até 5 dias, mas tira o que sustenta a nota de Disposição. |
+| Encaixe no portfólio | 4 | Stack do core, pt-br, en e es; Stripe cobra nos três mercados (cartão; Pix no Brasil; OXXO no México). Nenhum app do portfólio no ar atende o mercado, então 4 é o máximo. | Já no máximo possível. |
+| Potencial de receita | 4 | R$ 79 por mês durante 8 meses com evento (a assinatura pausa nos outros) dão R$ 632, cerca de US$ 126 por cliente no primeiro ano (câmbio R$ 5,008, [Suno](https://www.suno.com.br/analitica/moedas), 2026-10-07). No painel, a faixa "caro, mas ainda compraria" fica entre R$ 59 e R$ 120, e R$ 79 cai nela. Mercado escolhido: Brasil, onde há demanda e canal com fonte; o México (5.424 resultados no diretório) fica como segundo. | Plano por volume acima de 10 eventos (2 compradoras estouram o limite); ticket maior para equipe. |
+| Operação enxuta | 4 | Cobrança e acesso automáticos pelo core. Com 100 pagantes, algumas horas por semana: suporte por e-mail e ajuda a recadastrar eventos, que 10 das 20 compradoras simuladas citaram como a barreira. Importação de planilha não está no MVP e sai do suporte se entrar. | Importação de planilha, que as compradoras pediram mais que qualquer outra coisa. |
+| **Total** | **25 / 35** | | |
 
 ## Checagem da Triagem
 - [x] Conselho: a maioria não disse "não investiria": 2 investiriam com condições (notas 4 e 5), 1 não investiria (nota 3); média 4,0 de 10.
-- [x] Concorrente cobrando ou demanda de busca: Zennvue (US$ 39 por mês), Aisle Planner (US$ 54,99 a 74,99), Assessoria VIP (US$ 10,99 a 26,99), com fonte em `founder/competitors.md`.
+- [x] Concorrente cobrando ou demanda de busca: Aisle Planner (US$ 54,99 a 74,99), Zennvue (US$ 39), Assessoria VIP (US$ 10,99 a 26,99) e o perfil profissional do planning.wedding (US$ 19), com fonte em `founder/competitors.md`.
 - [x] MVP cabe no core em até 3 semanas: 8,5 dias pela conta acima.
 - [x] Área regulada: não se aplica.
 
 ## Área regulada
-Não se aplica. Organizar casamentos não é atividade regulada pelas áreas da seção 8 da política. O produto guarda nome e telefone de fornecedores e do casal (dado pessoal comum, não sensível); a LGPD e o equivalente em cada mercado pedem aviso de privacidade e exclusão de conta, que o core já traz.
+Não se aplica. Organizar casamentos não é atividade das áreas da seção 8 da política. O produto guarda nome e telefone de fornecedores e do casal, que são dado pessoal comum; a LGPD e o equivalente em cada mercado pedem aviso de privacidade e exclusão de conta, que o core já traz. O link por fornecedor não mostra valores nem dados do casal além do cronograma, o que reduz a exposição.
 
 ## Conselho
-Dois membros investiriam com condições e um não investiria. Os três levantaram os mesmos riscos: o planning.wedding grátis cobre o núcleo, quem pediu não tem acesso a cerimonialistas e nada impede a cópia em meses. Condições mais repetidas: validar com 10 cerimonialistas reais, escolher um módulo como produto (o cronograma por link, na aposta do membro de produto) e definir como o fornecedor fica sabendo da mudança. Detalhes em `founder/board.md`.
+Dois membros investiriam com condições (produto e oferta) e um não investiria (monopólio), o mesmo voto da primeira triagem. Os três levantaram os mesmos riscos: o planning.wedding grátis cobre boa parte do núcleo e a diferença vem de páginas de venda, o fornecedor pode preferir o PDF, e 0 de 20 simuladas comprariam na rodada anterior. O membro de produto achou o corte do portal do casal acertado e vê no link por fornecedor e na lista de parcelas duas peças de produto de verdade; o de monopólio vê recursos que se copiam em semanas, sem segredo nem distribuição. Condições mais repetidas: conferir por dentro o planning.wedding e o Assessoria VIP, testar com 10 cerimonialistas, medir a abertura do link e escolher uma aposta principal. Detalhes em `founder/board.md`.
 
 ## Concorrentes
 | Produto | Preço | Observação (consulta em 2026-12-20) |
 | --- | --- | --- |
-| planning.wedding | Grátis; premium US$ 9 por projeto; white-label US$ 120/mês | Link ao vivo do projeto, vencimentos no orçamento, PDF/Excel, 38 idiomas |
-| Zennvue | US$ 39/mês | "Shared timelines across vendors" |
-| Timeline Pro e Day of Timeline (apps) | Não publicado nos resultados | Geram link do cronograma para fornecedores e locais ([App Store](https://apps.apple.com/us/app/timeline-pro/id6444110859)) |
+| planning.wedding | Grátis (até 4 cronogramas, orçamentos e checklists por projeto); perfil profissional US$ 19/mês; Premium US$ 29 por projeto; white-label US$ 120/mês | Link do projeto inteiro (com orçamento), cronograma em PDF e Excel, vencimentos por projeto, 38 idiomas ([preços](https://planning.wedding/pricing)) |
+| Zennvue | US$ 39/mês | "Shared timelines across vendors"; EUA |
+| Timeline Pro e Day of Timeline (apps) | Não publicado | Geram link do cronograma para fornecedores ([App Store](https://apps.apple.com/us/app/timeline-pro/id6444110859)) |
 | Aisle Planner | US$ 54,99 a 74,99/mês | Timelines só no plano de 15 projetos |
-| Assessoria VIP | US$ 10,99 a 26,99/mês | App de iPhone e iPad; gestão financeira com VIP Pay |
+| Assessoria VIP | US$ 10,99 a 26,99/mês | App de iPhone e iPad; gestão financeira e VIP Pay; não se sabe se junta parcelas entre eventos |
+| WedAssist | Não li | App na App Store brasileira ([WedAssist](https://apps.apple.com/br/app/wedassist/id1552271245)) |
 | Bodas.net | Grátis | Orçamento do casal com vencimento por fornecedor |
 
-Reclamações de clientes: não achei nenhuma com texto em fonte pública. O `idea.md` dizia que o planning.wedding "não dá link por fornecedor" e "não controla parcelas"; as páginas dele dizem o contrário em parte, e este dossiê corrige isso. Mais em `founder/competitors.md`.
+Reclamações de clientes: nenhuma com texto em fonte pública (o Trustpilot do planning.wedding tem nota alta e poucas avaliações). Sem reclamação medida, Disposição a pagar não chega a 5. Mais em `founder/competitors.md`.
 
 ## Mercados
 | Mercado | Idioma | Concorrentes que atuam | Preço de referência (local e US$) | Sinal de demanda | Fonte |
 | --- | --- | --- | --- | --- | --- |
-| Brasil | pt | Assessoria VIP (iOS), planning.wedding | US$ 10,99 a 26,99 (cerca de R$ 55 a 135) | 476 mil cerimônias por ano; cerimonialista cobra R$ 2.000 a R$ 5.000 | [Gazeta SP](https://www.gazetasp.com.br/economia/casamentos-devem-movimentar-valor-bilionario-com-quase-500-mil-festas/) |
+| Brasil | pt | Assessoria VIP (iOS), WedAssist (iOS), planning.wedding | US$ 10,99 a 26,99 (cerca de R$ 55 a 135) | 476 mil cerimônias por ano; 7.958 resultados no diretório de cerimonialistas; cerimonialista cobra R$ 2.000 a R$ 5.000 | [Gazeta SP](https://www.gazetasp.com.br/economia/casamentos-devem-movimentar-valor-bilionario-com-quase-500-mil-festas/), [Casamentos.com.br](https://www.casamentos.com.br/cerimonialista) |
 | Portugal | pt | planning.wedding | Sem preço achado | Sem sinal próprio achado | n/d |
-| México | es | planning.wedding (grátis, es), Bodas.net | Planner cobra de MXN 10.000 a 75.000 (cerca de US$ 500 a 3.700); ferramenta a US$ 15 a 19 por mês | Cerca de 600 mil casamentos por ano; mais de 350 planners no Forever Wedding Summit 2024 | [Cronoshare MX](https://www.cronoshare.com.mx/cuanto-cuesta/wedding-planner), [Emprendedor](https://emprendedor.com/empoderando-a-los-wedding-planners-de-latam-el-futuro-de-una-industria-millonaria/) |
+| México | es | planning.wedding (grátis, es), Bodas.net | Planner cobra de MXN 10.000 a 75.000 (cerca de US$ 500 a 3.700); ferramenta a US$ 15 a 19 por mês | Cerca de 600 mil casamentos por ano; 5.424 resultados no diretório | [Cronoshare MX](https://www.cronoshare.com.mx/cuanto-cuesta/wedding-planner), [Bodas.com.mx](https://www.bodas.com.mx/wedding-planner) |
 | Espanha e outros es | es | planning.wedding, Wedinest (sem preço) | Sem preço achado | Sem sinal próprio achado | n/d |
 | EUA e en | en | Aisle Planner, Zennvue, DeskWedding, Planning Pod, Timeline Pro | US$ 29 a 75 por mês | Mercado cheio | [Aisle Planner](https://www.aisleplanner.com/pricing) |
 
-O espanhol é onde não achei concorrente pago forte, mas o planning.wedding grátis também atende em espanhol, então a lacuna de idioma não se sustenta para o produto pago.
+O Brasil entra primeiro: tem demanda com fonte, o canal de diretório e concorrentes só em iOS. O planning.wedding atende em espanhol de graça, então a lacuna de idioma não sustenta o espanhol como mercado de entrada; o argumento do produto é o link restrito e a lista de parcelas, em qualquer idioma.
 
 ## Compradores simulados
-0 de 20 comprariam (teto, não previsão). Objeções mais repetidas: já resolvem em planilha e WhatsApp ou num app (17), recadastrar os eventos no meio da temporada dá trabalho, o fornecedor prefere PDF no WhatsApp (8) e R$ 79 pesa em mês sem casamento (3 a 4). O que viraria a resposta: importar planilha ou o app atual, mandar o link e o PDF direto no WhatsApp, cobrança só nos meses com evento, e ver fornecedores reais abrindo o link num evento grátis. Detalhes em `founder/panel-quick/results.md`.
+1 de 20 compraria (teto, não previsão), uma estabelecida com 10 a 30 casamentos por ano que vive mandando PDF desatualizado. As objeções mais repetidas: hábito, com planilha, WhatsApp ou app que já funcionam (16); recadastrar os eventos no meio da temporada (cerca de 10 pedem importação de planilha ou do app atual); fornecedor que prefere o PDF (6); preço para quem faz poucos casamentos (7 pedem plano menor ou por evento); limite de 10 eventos ativos (2). O que viraria a resposta: importar planilha ou app, ver o fornecedor abrir o link num casamento real, e uma colega de confiança já usar. Detalhes em `founder/panel-quick/results.md`.
 
 ## Riscos para as próximas etapas
-Se a ideia seguir: o `/market` precisa provar que o planning.wedding não junta parcelas entre eventos nem avisa o fornecedor da mudança, e achar o número de cerimonialistas; o `/monetize` precisa testar cobrança por evento ou só nos meses com evento e um plano por volume; as Telas precisam resolver a primeira sessão (importar e enviar o primeiro link) em poucos minutos.
+- O `/market` precisa abrir o planning.wedding e o Assessoria VIP por dentro e confirmar que a lista de parcelas entre eventos e o link por fornecedor não existem, e achar quantas cerimonialistas trabalham de fato. Se um deles já faz, Disposição a pagar volta a 2 e a ideia reprova.
+- O `/monetize` testa cobrança por evento ou plano menor para quem faz poucos casamentos, e o limite de 10 eventos.
+- As Telas precisam resolver a primeira sessão: importar os eventos e mandar o primeiro link em poucos minutos. A importação de planilha, que a maioria pediu, não está no MVP; vale pesar entrar (1,5 dia, MVP de 10 dias, nota 4).
+- A nota passa por 0 pontos: o que cair de 3 para 2 em qualquer critério derruba a ideia.

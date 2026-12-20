@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Já resolvo tudo em grupo de WhatsApp por evento e confiro minha planilha de pagamentos toda segunda. Recadastrar meus eventos abertos num painel novo dá trabalho e ninguém garante que fornecedor e casal vão abrir link em vez de mandar mensagem no grupo.",
-  "objection": "Ter que migrar tudo que já está na planilha e no WhatsApp, e ainda manter os dois funcionando porque os fornecedores não vão largar o grupo.",
-  "would_change_my_mind": "Importar minha planilha de pagamentos e meus eventos atuais sozinho, e o cronograma sair já formatado para eu colar no grupo do WhatsApp.",
+  "reason": "Já tenho meu app e mando o cronograma em PDF no grupo de cada fornecedor, e funciona. Pegar mais uma ferramenta pra ensinar fornecedor a abrir link não me parece ganho suficiente pra eu mudar a rotina.",
+  "objection": "Meus fornecedores já estão acostumados com PDF no WhatsApp. Se eu trocar por link e o fornecedor não abrir, eu perco tempo e ainda tenho que mandar o PDF do mesmo jeito.",
+  "would_change_my_mind": "Ver o app atual me dar problema de versão desatualizada do cronograma, ou uma forma de importar meus eventos de lá sem digitar tudo de novo.",
   "price_too_cheap": 20,
-  "price_cheap": 45,
-  "price_expensive": 100,
-  "price_too_expensive": 180
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 129
 }

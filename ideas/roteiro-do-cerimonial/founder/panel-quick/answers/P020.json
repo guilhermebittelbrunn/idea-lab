@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu mando o cronograma em PDF no grupo do WhatsApp e funciona. Fornecedor não vai abrir link, então eu pagaria R$ 79 por mês e continuaria mandando PDF do mesmo jeito.",
-  "objection": "Fornecedor não vai abrir link, prefere PDF no WhatsApp. Sem ele usando, eu só ganho mais um painel para preencher e não ganho tempo na primeira semana.",
-  "would_change_my_mind": "Ver o link do fornecedor chegando como mensagem no WhatsApp e dois ou três fornecedores reais abrindo sem reclamar, num evento meu no plano grátis.",
-  "price_too_cheap": 15,
-  "price_cheap": 35,
-  "price_expensive": 70,
-  "price_too_expensive": 110
+  "reason": "Faço 10 a 30 casamentos por ano com planilha, PDF e grupo de WhatsApp e já funciona. Trocar o jeito que meus fornecedores recebem o cronograma, no meio da temporada, dá mais trabalho do que o ganho.",
+  "objection": "Meus fornecedores já estão acostumados com o PDF no grupo. Mais um link e mais um sistema para eu manter atualizado, e ainda tem o limite de 10 eventos ativos, que eu estouro na temporada.",
+  "would_change_my_mind": "Um plano sem limite de 10 eventos e importar minhas planilhas atuais de fornecedores e parcelas de uma vez, sem digitar tudo de novo.",
+  "price_too_cheap": 25,
+  "price_cheap": 50,
+  "price_expensive": 120,
+  "price_too_expensive": 200
 }

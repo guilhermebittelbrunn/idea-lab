@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Já tenho um app e meus eventos estão todos lá; trocar no meio de uma temporada cheia é risco. Testar com 1 evento grátis eu até testaria, mas pagar R$ 79 agora, não.",
-  "objection": "Fornecedor não vai abrir link, prefere PDF no WhatsApp. Se o link do cronograma não for usado, o que me diferencia do que eu já uso?",
-  "would_change_my_mind": "Ver um casamento meu rodando de ponta a ponta com fornecedores realmente abrindo o link, e poder mandar o mesmo cronograma como PDF no WhatsApp, além de importar o que já tenho no meu app atual.",
-  "price_too_cheap": 20,
-  "price_cheap": 45,
-  "price_expensive": 100,
-  "price_too_expensive": 180
+  "reason": "Com meus poucos casamentos por ano, planilha e WhatsApp já resolvem e não custam nada. O plano grátis de 1 evento eu até testaria, mas pagar R$ 79 por mês antes de ver ganho de tempo eu não pago.",
+  "objection": "Tenho poucos eventos, então não sei se o painel me economiza tempo de verdade ou só troca a planilha por outra coisa para aprender no mês mais corrido.",
+  "would_change_my_mind": "Ver, no casamento grátis, que o link por fornecedor me poupa as mensagens de aviso de mudança de horário, e um plano mais barato para quem faz poucos eventos.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 89
 }

@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Já uso um app e tenho todos os meus eventos lá. Trocar no meio de vários casamentos abertos é risco e trabalho que eu não tenho tempo de fazer.",
-  "objection": "Ter que recadastrar meus eventos, fornecedores e parcelas num sistema novo, e ainda ensinar fornecedor e casal a usar outro link.",
-  "would_change_my_mind": "Importar meus eventos e fornecedores do app que eu uso hoje, e eu provar num casamento só, grátis, depois da temporada apertada.",
+  "reason": "Tenho planilha pronta por evento e mando o PDF no grupo, funciona ha anos. Recadastrar tudo para ganhar um link por fornecedor nao compensa na minha semana.",
+  "objection": "Ter que recadastrar meus eventos e fornecedores do zero, e ainda manter planilha e painel ao mesmo tempo ate o fim de cada casamento.",
+  "would_change_my_mind": "Importar minhas planilhas atuais sozinho, sem eu digitar nada.",
   "price_too_cheap": 20,
   "price_cheap": 45,
-  "price_expensive": 99,
-  "price_too_expensive": 160
+  "price_expensive": 110,
+  "price_too_expensive": 180
 }

@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu já uso o planning.wedding, que é grátis, e faço poucos casamentos por ano. Pagar R$ 79 por mês para trocar o que já funciona não faz sentido pra mim.",
-  "objection": "Já tenho app grátis e mando o cronograma em PDF no grupo, que todo fornecedor já sabe abrir. Mudar de ferramenta dá trabalho e não vejo o que eu ganho que justifique pagar.",
-  "would_change_my_mind": "Se o plano pago ficasse perto de R$ 25 por mês, ou se eu visse que o link por fornecedor me poupa tempo de verdade e os fornecedores realmente usam, com migração fácil dos meus eventos.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 69
+  "reason": "Eu já resolvo tudo em grupo de WhatsApp com o PDF do cronograma e funciona há anos. Recadastrar meus eventos em andamento é trabalho que eu não tenho tempo de fazer no meio da temporada.",
+  "objection": "Faço 10 a 30 casamentos por ano e costumo ter mais de 10 abertos ao mesmo tempo, então o limite de 10 eventos me pega. Além disso, o fornecedor já está acostumado com o PDF no grupo e não vai abrir link novo.",
+  "would_change_my_mind": "Importar meus eventos e fornecedores de uma planilha ou do meu PDF sem eu redigitar, e um plano sem limite apertado de eventos para quem tem mais de 10 ativos.",
+  "price_too_cheap": 20,
+  "price_cheap": 45,
+  "price_expensive": 120,
+  "price_too_expensive": 220
 }

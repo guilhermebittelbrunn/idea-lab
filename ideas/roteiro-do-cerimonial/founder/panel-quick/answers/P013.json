@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Já uso o Assessoria VIP e tenho meus casamentos todos lá dentro. Trocar de sistema no meio de 3 a 8 eventos abertos é dor de cabeça, e eu só mudo se uma colega de confiança me disser que usa e funciona.",
-  "objection": "Já tenho o Assessoria VIP, e migrar eventos em andamento é risco. Nunca vi nenhuma cerimonialista que eu conheço usando isso.",
-  "would_change_my_mind": "Uma cerimonialista de confiança me indicar e mostrar que roda bem num casamento real, sem eu ter que reconstruir o que já tenho no outro sistema.",
-  "price_too_cheap": 25,
-  "price_cheap": 49,
-  "price_expensive": 119,
-  "price_too_expensive": 199
+  "reason": "Eu tenho minha planilha por evento e confiro os pagamentos toda segunda; funciona e eu conheço. Pagar R$ 79 por mês para trocar isso, com poucos casamentos por ano, pesa.",
+  "objection": "Sou iniciante, faço poucos casamentos e já tenho tudo na planilha. R$ 79 num mês sem evento dói, mesmo podendo pausar, e dar trabalho de migrar tudo não compensa.",
+  "would_change_my_mind": "Testar de graça num casamento real e ver que o link do fornecedor me poupa mais tempo do que a planilha, com um plano mais barato para quem faz poucos eventos.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
 }

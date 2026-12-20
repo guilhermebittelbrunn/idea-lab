@@ -26,3 +26,9 @@ Português com web e Android, e a visão de parcelas entre eventos. A lacuna de 
 
 ## Quem copia mais rápido
 Assessoria VIP (já tem financeiro) e o planning.wedding (já tem link ao vivo e vencimentos): um recurso a mais cada um.
+
+## Atualização da lapidação (consulta em 2026-12-20)
+- planning.wedding: o link compartilha o projeto inteiro ("covers the whole project rather than single sections", [portal do casal](https://planning.wedding/wedding-planner-client-portal)), então quem o recebe vê também orçamento e pagamentos. O cronograma sai em PDF ou Excel para fornecedores ([itinerário](https://planning.wedding/itinerary)). O orçamento registra pagamentos e vencimentos por projeto; as páginas lidas não citam lista de parcelas entre projetos nem lembrete ([software para profissionais](https://planning.wedding/software-for-professionals)). Limites do grátis: até 4 cronogramas, orçamentos e checklists por projeto. Perfil profissional a US$ 19/mês, Premium US$ 29 por projeto, white-label US$ 120/mês ([preços](https://planning.wedding/pricing)). É ausência em página de venda; ninguém abriu o produto por dentro.
+- WedAssist: app na App Store brasileira ([WedAssist](https://apps.apple.com/br/app/wedassist/id1552271245)); não li o produto.
+- Assessoria VIP: a ficha da loja não diz se junta parcelas entre eventos ou compartilha cronograma com fornecedor.
+- Diretórios: Casamentos.com.br mostra 7.958 resultados de cerimonialistas e o Bodas.com.mx 5.424 de wedding planners, com nota e avaliações por perfil.

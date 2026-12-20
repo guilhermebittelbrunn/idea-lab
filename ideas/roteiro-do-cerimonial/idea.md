@@ -5,16 +5,18 @@ status: proposed
 etapa: idea
 veredito: continue
 data: 2026-12-20
-resumo: "Painel da cerimonialista para tocar vários casamentos: checklist, fornecedores com parcelas e o cronograma do dia num link que cada fornecedor abre sempre atualizado. Cobra R$ 79 por mês (US$ 15,80). Assessoria VIP e Aisle Planner cobram; o planning.wedding é grátis e não controla parcelas nem dá link por fornecedor."
+resumo: "Painel da cerimonialista para tocar vários casamentos: checklist, fornecedores com parcelas, a lista de parcelas a vencer de todos os eventos e o cronograma do dia num link por fornecedor, com aviso de mudança pelo WhatsApp. R$ 79 por mês (US$ 15,80), pausável nos meses sem evento."
 ---
 
 # Roteiro do Cerimonial
 
 > **Etapa:** Rascunhos (`/idea`) · **Resultado:** rascunho pronto para a triagem · 2026-12-20
 >
-> Painel da cerimonialista para tocar vários casamentos: checklist, fornecedores com parcelas e o cronograma do dia num link que cada fornecedor abre sempre atualizado. Cobra R$ 79 por mês (US$ 15,80). Assessoria VIP e Aisle Planner cobram; o planning.wedding é grátis e não controla parcelas nem dá link por fornecedor.
+> Painel da cerimonialista para tocar vários casamentos: checklist, fornecedores com parcelas, a lista de parcelas a vencer de todos os eventos e o cronograma do dia num link por fornecedor, com aviso de mudança pelo WhatsApp. R$ 79 por mês (US$ 15,80), pausável nos meses sem evento. O planning.wedding é grátis, mas só compartilha o projeto inteiro e não lista parcelas entre eventos.
 >
-> **Próximo passo:** a Triagem confere o que o planning.wedding grátis e o Assessoria VIP já entregam, e se há concorrente pago em espanhol.
+> **Próximo passo:** a Triagem roda de novo sobre esta versão lapidada e confere se a diferença para o planning.wedding grátis basta para a cerimonialista pagar.
+
+Versão lapidada em 2026-12-20 (versão B do `refine.md`): sai o portal do casal, entram o link por fornecedor só com o que é dele, a lista de parcelas entre eventos, o aviso de mudança pelo WhatsApp e a assinatura pausável. A versão anterior está no git.
 
 "Roteiro do Cerimonial" é nome de trabalho. O nome visível sai da Marca (`/brand`) e precisa funcionar em espanhol.
 
@@ -47,8 +49,8 @@ casamento.
 pessoas), que faz de alguns a dezenas de eventos por ano. Também atende festas de 15 anos e eventos sociais
 parecidos.
 
-**Quem usa de graça:** o casal, que acompanha o andamento, os pagamentos e o cronograma por um link; e os
-fornecedores, que abrem o cronograma do dia sem criar conta.
+**Quem usa de graça:** os fornecedores, que abrem o cronograma do dia por um link próprio, sem criar conta. O casal
+fica com o projeto que a cerimonialista já divide hoje; o portal dele não está no MVP.
 
 Fica fora o casal que organiza o próprio casamento: ele tem app grátis em toda parte (Casamentos.com.br, Zola,
 iCasei) e não paga mensalidade.
@@ -76,13 +78,17 @@ O menor produto que resolve:
   e a cerimonialista ajusta.
 - **Fornecedores com parcelas.** Contato, categoria, valor total, parcelas com vencimento e quem paga (casal ou
   assessoria). Uma tela junta as parcelas que vencem nos próximos dias, de todos os eventos.
-- **Cronograma do dia por link.** Lista de horários com responsável. Cada fornecedor recebe um link (ou QR code) que
-  mostra a versão atual, com destaque para o que é dele e para o que mudou desde a última vez que abriu.
-- **Portal do casal.** Um link com o andamento do checklist, as parcelas e o cronograma, só leitura, sem cadastro.
+- **Cronograma do dia por link, um por fornecedor.** Lista de horários com responsável. Cada fornecedor recebe um
+  link (ou QR code) que mostra só o cronograma, sem orçamento nem pagamentos do casal, com destaque para o que é
+  dele e para o que mudou desde a última vez que abriu.
+- **Aviso de mudança pelo WhatsApp.** Quando o horário muda, um botão abre o WhatsApp de cada fornecedor afetado
+  com o link e a mensagem pronta (link `wa.me`, sem integração paga). O envio é da cerimonialista, não do produto.
+- **Assinatura pausável.** Ela pausa a cobrança nos meses sem evento.
 - **Conta da cerimonialista** com vários eventos ativos e e-mail de acesso.
 
-Fica de fora no MVP: proposta comercial e contrato da cerimonialista, cobrança do casal, lista de convidados e RSVP,
-mapa de mesas, site do casamento e lembretes agendados por e-mail ou WhatsApp (segunda versão).
+Fica de fora no MVP: portal do casal (o planning.wedding já dá, de graça), proposta comercial e contrato da
+cerimonialista, cobrança do casal, lista de convidados e RSVP, mapa de mesas, site do casamento e lembretes
+agendados por e-mail ou WhatsApp (segunda versão).
 
 ## Por que agora
 
@@ -104,19 +110,18 @@ O produto concorre com três coisas, e o que ele faz que cada uma não faz:
 
 - **Planilha, PDF e WhatsApp.** O cronograma é um só, e o link de cada fornecedor mostra a versão atual com o que
   mudou. As parcelas de todos os eventos aparecem numa lista por vencimento, em vez de espalhadas por planilhas.
-- **planning.wedding (grátis para profissionais).** Entrega checklist, orçamento, fornecedores, cronograma e projeto
-  compartilhado com o casal sem mensalidade
-  ([planning.wedding](https://planning.wedding/software-for-professionals), consulta em 2026-12-20). Não controla
-  parcelas com vencimento por fornecedor (o orçamento registra custo, pago e a pagar, sem calendário de parcelas), e
-  o cronograma vai ao fornecedor exportado em PDF ou Excel, que envelhece na primeira mudança. O produto também é
-  pensado para vários eventos ao mesmo tempo, com uma visão que cruza todos.
-- **Assessoria VIP e Aisle Planner.** O Assessoria VIP é app de iPhone e iPad, em português; o produto é web e roda em
-  qualquer aparelho, e abre o cronograma ao fornecedor sem cadastro. O Aisle Planner é em inglês e começa em
-  US$ 54,99 por mês; o produto fala português e espanhol e cabe no orçamento de uma autônoma.
+- **planning.wedding (grátis para profissionais).** Entrega checklist, orçamento, fornecedores, cronograma e
+  projeto compartilhado com o casal, sem mensalidade ([planning.wedding](https://planning.wedding/software-for-professionals),
+  consulta em 2026-12-20). O link dele cobre o projeto inteiro e não seções
+  ([portal do casal](https://planning.wedding/wedding-planner-client-portal)): quem o recebe vê também o orçamento e
+  os pagamentos, então o fornecedor recebe o cronograma em PDF ou Excel, que envelhece na primeira mudança. O
+  orçamento registra pagamentos e vencimentos por projeto, e as páginas lidas não citam uma lista de parcelas a
+  vencer entre projetos nem lembrete. É ausência nas páginas, não teste do produto por dentro.
+- **Assessoria VIP e Aisle Planner.** O Assessoria VIP é app de iPhone e iPad, em português; o produto é web e roda
+  em qualquer aparelho. O Aisle Planner é em inglês e começa em US$ 54,99 por mês.
 
-Preço menor não é o diferencial: o que pesa é o link vivo para os fornecedores e as parcelas por vencimento. A
-Triagem precisa conferir se o Assessoria VIP já faz as duas coisas; se fizer, o diferencial no Brasil cai para
-"web e Android", e o espanhol vira o mercado de entrada.
+Preço menor não é o diferencial: o que pesa é o link por fornecedor sem o dinheiro do casal, o aviso de mudança e as
+parcelas por vencimento entre eventos. A Triagem confere se o Assessoria VIP já faz isso.
 
 ## Primeiros clientes
 
@@ -143,10 +148,10 @@ fornecedores de evento.
 | Assessoria VIP | US$ 10,99, 20,99 e 26,99/mês (Básico, Intermediário, Avançado) | Só iPhone e iPad; 7 avaliações na loja dos EUA | [App Store](https://apps.apple.com/us/app/id1486018283) |
 | DeskWedding | US$ 29, 39 e 59/mês | Inglês | [Capterra](https://www.capterra.com/p/10034835/DeskWedding) |
 | HoneyBook, Dubsado | US$ 19 a 79/mês e US$ 20 a 40/mês, segundo comparativo da Plutio | CRM e contrato, não cronograma do dia; inglês | [Plutio](https://www.plutio.com/solutions/wedding-planners) |
-| planning.wedding | Grátis para profissionais; Premium por casamento (US$ 9 a partir do terceiro); white-label a US$ 120/mês | Sem parcelas por fornecedor; cronograma vai em PDF | [planning.wedding](https://planning.wedding/software-for-professionals) |
+| planning.wedding | Grátis para profissionais (até 4 cronogramas por projeto); Premium US$ 29 por projeto (US$ 9 a partir do terceiro); perfil profissional US$ 19/mês; white-label US$ 120/mês | Link do projeto inteiro, sem link por fornecedor; sem lista de parcelas entre projetos nas páginas lidas | [planning.wedding](https://planning.wedding/software-for-professionals) |
 
-O pedido citava um perfil profissional do planning.wedding a US$ 19 por mês; a página lida hoje mostra uso grátis,
-Premium por casamento e white-label a US$ 120 por mês. A Triagem confere qual vale.
+A página de preços do planning.wedding mostra os três: uso grátis, perfil profissional a US$ 19 por mês e white-label a
+US$ 120 por mês ([preços](https://planning.wedding/pricing), consulta em 2026-12-20).
 
 **De graça:** planilha, Google Docs, ClickUp e Airtable com modelos de casamento, os apps dos noivos (Casamentos.com.br,
 WeddingHappy, Zola) e o próprio planning.wedding. Os apps dos noivos são feitos para um casamento só; o
@@ -156,11 +161,12 @@ planning.wedding é o substituto grátis que conta, e o diferencial acima respon
 
 - **Quem paga:** a cerimonialista, por assinatura mensal.
 - **Quanto:** R$ 79 por mês (US$ 15,80 pelo câmbio de R$ 5,008 da [Suno](https://www.suno.com.br/analitica/moedas),
-  2026-10-07), com até 10 eventos ativos. Plano grátis com 1 evento ativo, para a cerimonialista testar num
-  casamento real. Em espanhol, cerca de US$ 15 a US$ 19 por mês, na faixa do Assessoria VIP intermediário.
+  2026-10-07), com até 10 eventos ativos, e a assinatura pode ser pausada nos meses sem evento. Plano grátis com 1
+  evento ativo, para a cerimonialista testar num casamento real. Em espanhol, cerca de US$ 15 a US$ 19 por mês, na faixa do Assessoria VIP intermediário.
 - **Frequência:** mensal. Ela paga de novo porque sempre tem evento aberto: o casamento seguinte já está no
   checklist antes de o anterior acontecer.
-- **Conta grosseira:** cerca de US$ 190 por cliente no primeiro ano, sem contar desistência. O `/monetize` valida o
+- **Conta grosseira:** 8 meses pagos a R$ 79 dão R$ 632, cerca de US$ 126 por cliente no primeiro ano, sem contar
+  desistência. O `/monetize` valida o
   preço e o limite de eventos.
 
 ## Avisos das lições

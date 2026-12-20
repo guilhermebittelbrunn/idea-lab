@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Já tenho minhas planilhas por evento e o WhatsApp com os fornecedores, e funciona. Não vou largar isso por R$ 79 por mês só pra ganhar um painel novo.",
-  "objection": "Passar tudo que já está nas planilhas pra outra ferramenta dá trabalho, e no mês do casamento eu não tenho tempo pra aprender nada novo.",
-  "would_change_my_mind": "Importar minhas planilhas prontas sem retrabalho, e ver uma cerimonialista que eu conheço usando e dizendo que poupou tempo.",
+  "reason": "Já tenho meu app e minha equipe está acostumada, trocar no meio de 3 a 8 casamentos abertos dá risco e retrabalho. O link por fornecedor é legal, mas não é motivo suficiente para migrar tudo agora.",
+  "objection": "Ter que cadastrar de novo os eventos que já estão rodando no outro app, e pagar R$ 79 por algo que não sei se substitui o que já uso.",
+  "would_change_my_mind": "Importar meus eventos e fornecedores do app atual sem digitar tudo de novo, ou provar num casamento real que o link do fornecedor me poupa horas de WhatsApp.",
   "price_too_cheap": 15,
-  "price_cheap": 29,
-  "price_expensive": 59,
-  "price_too_expensive": 99
+  "price_cheap": 40,
+  "price_expensive": 90,
+  "price_too_expensive": 150
 }

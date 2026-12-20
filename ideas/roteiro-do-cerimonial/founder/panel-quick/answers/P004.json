@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu resolvo tudo em grupo de WhatsApp por evento e já uso o planning.wedding de graça. Pagar R$ 79 para mudar de ferramenta no meio da temporada não me move agora, mas o link de fornecedor sem cadastro me deixa curiosa para testar no plano grátis.",
-  "objection": "Fornecedor não abre link, responde no WhatsApp. Vou acabar mantendo o grupo e o painel, e aí é trabalho em dobro. E com 10 a 30 casamentos por ano, o limite de 10 eventos ativos pode estourar.",
-  "would_change_my_mind": "Ver, num casamento real no plano grátis, os fornecedores abrindo o link e eu parando de repetir horário no grupo; e saber o preço acima de 10 eventos.",
+  "reason": "Faço poucos casamentos por ano e já tenho o Assessoria VIP, mais o PDF no grupo do WhatsApp que funciona. Pagar R$ 79 por mês para trocar o que já uso não me convence.",
+  "objection": "Com até 10 casamentos por ano, eu pagaria mensalidade em meses em que quase não uso, e já tenho outra ferramenta. Não vejo ganho de tempo ou de dinheiro na primeira semana.",
+  "would_change_my_mind": "Se o plano grátis cobrisse 2 ou 3 eventos de verdade e eu visse o link do fornecedor poupar as ligações de 'qual é o horário mesmo?' num casamento real, eu consideraria um valor menor.",
   "price_too_cheap": 15,
-  "price_cheap": 39,
-  "price_expensive": 99,
-  "price_too_expensive": 199
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
 }

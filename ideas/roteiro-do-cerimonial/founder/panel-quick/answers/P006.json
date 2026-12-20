@@ -2,12 +2,12 @@
   "id": "P006",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Faço poucos casamentos por ano e minha planilha de segunda-feira já resolve. R$ 79 todo mês pesa nos meses sem casamento. Mas como sou curioso, instalo o plano grátis para testar.",
-  "objection": "Pagar R$ 79 por mês, inclusive nos meses em que não tenho casamento nenhum, por algo que minha planilha já faz.",
-  "would_change_my_mind": "Cobrança só nos meses em que há evento ativo, ou um plano por evento ou mais barato para quem faz poucos casamentos.",
-  "price_too_cheap": 9,
-  "price_cheap": 25,
-  "price_expensive": 55,
-  "price_too_expensive": 90
+  "reason_code": "habit",
+  "reason": "Eu testo app novo, então abriria o plano grátis com um casamento. Pagar R$ 79 de cara eu não pago, porque já tenho planilha e WhatsApp rodando e ouvi falar de outra ferramenta grátis.",
+  "objection": "O planning.wedding é grátis. Por que eu pagaria mensalidade se já resolvo com planilha e grupo de WhatsApp, e ainda teria de convencer os fornecedores a abrir um link?",
+  "would_change_my_mind": "Ver um fornecedor meu usando o link e me poupando ligação na semana do casamento, num evento real, e o plano pago só começar depois disso.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 149
 }

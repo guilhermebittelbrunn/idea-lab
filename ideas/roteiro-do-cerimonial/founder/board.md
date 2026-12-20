@@ -1,23 +1,25 @@
-# Conselho: Roteiro do Cerimonial
+# Conselho: Roteiro do Cerimonial (versão lapidada, 2026-12-20)
 
-**Voto:** 2 investiriam com condições (Offers 4, Product 5) e 1 não investiria (Monopoly 3). Média 4,0 de 10. Sem maioria de "não investiria", o item do conselho na checagem da Triagem passa.
+## Voto
+2 investiriam com condições (Offers 4, Product 5) e 1 não investiria (Monopoly 3). Média 4,0 de 10. Mesmo voto da primeira rodada.
 
-## Riscos levantados por mais de um membro
-1. **O planning.wedding grátis cobre o núcleo** (os três): sem limite de projetos, link ao vivo do projeto, vencimentos de pagamento no orçamento e cronograma em PDF ou Excel, em 38 idiomas. Contra "grátis", o preço de R$ 79 exige uma diferença que o dossiê ainda não provou.
-2. **Sem acesso ao comprador e sem canal provado** (os três): quem pediu não tem contato com cerimonialistas nem com fornecedores, e não há dado de demanda ou de disposição a pagar vindo delas.
-3. **Quatro produtos num só** (Product e Monopoly): checklist, financeiro, cronograma e portal são copiáveis em meses.
+## Riscos que mais de um membro levantou
+1. **O substituto grátis.** O planning.wedding cobre checklist, orçamento com vencimentos, cronograma em PDF e projeto compartilhado, em 38 idiomas. O que sobra de exclusivo é o link restrito por fornecedor e a lista de parcelas entre eventos, e as duas diferenças vêm de ausência em página de venda, sem teste do produto por dentro. Os três citaram isso.
+2. **O fornecedor pode preferir o PDF no WhatsApp.** 8 de 20 compradoras simuladas na rodada anterior disseram isso. Sem abertura do link, o diferencial central e o loop de aquisição não existem. Os três citaram isso.
+3. **Zero de 20 compradoras simuladas comprariam**, 17 por hábito. Os três pedem prova com cerimonialistas de verdade.
+4. **Nenhum acesso nem canal provado** para as primeiras 100 clientes (Offers e Monopoly). O diretório com 7.958 e 5.424 resultados ajuda, mas é lista de quem tem perfil.
 
-## Condições (lista para o /market e o /monetize)
-- [ ] Validar com 10 cerimonialistas reais que a visão de parcelas de todos os eventos e o link vivo por fornecedor resolvem uma dor que elas já sentem e que pagariam por isso.
-- [ ] Escolher um módulo como produto (a aposta do Product: o cronograma com link por fornecedor) e uma frase de pitch.
-- [ ] Definir como o fornecedor fica sabendo que o cronograma mudou (o que vê e por qual canal).
-- [ ] Lançar num só idioma e país, o de canal mais barato.
-- [ ] Garantia e oferta empilhada além do preço (importar os eventos em andamento, modelos prontos).
-- [ ] Mostrar o custo de aquisição abaixo de alguns meses de assinatura; testar preço maior ou plano por volume.
-- [ ] Desenhar a primeira sessão (conta ao primeiro link enviado) em poucos minutos.
+## Condições (lista para as outras etapas)
+- [ ] Teste real: pelo menos 10 cerimonialistas usando 1 evento, com 3 ou mais dispostas a pagar R$ 79 por mês depois (Offers, Product).
+- [ ] Conferir por dentro, com conta de teste, que o planning.wedding e o Assessoria VIP não juntam parcelas entre eventos nem restringem o link por fornecedor (os três).
+- [ ] Medir a abertura do link pelo fornecedor em eventos reais; se não abrir, o PDF e o aviso pelo WhatsApp viram a saída principal (Offers, Product).
+- [ ] Escolher a aposta principal: as parcelas de todos os eventos ou o cronograma do fornecedor (Product).
+- [ ] Primeiro uso com um evento só, sem exigir que ela cadastre todos os casamentos; importação de planilha ajuda (Product).
+- [ ] Promessa mensurável e garantia, por exemplo reembolso se nenhum evento usar a lista de parcelas (Offers).
+- [ ] Canal das primeiras 100 clientes com custo estimado (Offers, Monopoly).
 
 ## Divergência
-O Monopoly vota não investir e só reabre com dez cerimonialistas pagando antes de existir o produto, mais um efeito de rede entre cerimonialistas e fornecedores. Offers e Product aceitam seguir se o diferencial se provar em conversa.
+O membro de produto vê duas peças com cara de produto real (a lista de parcelas e o link que nunca mostra o dinheiro do casal) e achou o corte do portal do casal acertado. O membro de monopólio vê tudo isso como recurso que se copia em semanas, sem segredo, escala ou distribuição, e não investiria. O membro de oferta fica no meio: o preço é pequeno perto do que a cerimonialista cobra, mas falta prova de que alguém troque o hábito.
 
-## A versão mais forte que o conselho enxerga
-Um produto único: o cronograma do dia por link vivo, com aviso de mudança ao fornecedor, ligado às parcelas dele, vendido a quem toca vários eventos num idioma sem concorrente pago forte. Difere do pitch, que soma quatro módulos.
+## A versão mais forte que o conselho vê
+Um produto de uma peça só, em que a cerimonialista cadastra um evento, importa a planilha e manda ao fornecedor um link que mostra só o cronograma dele, com o aviso de mudança pronto no WhatsApp; a lista de parcelas a vencer vem como segundo uso, não como aposta igual. Entra com o plano grátis de 1 evento e só cobra depois de dez cerimonialistas reais terem usado num casamento. O conselho não acha que a versão atual passe sem essa prova.

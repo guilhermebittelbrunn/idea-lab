@@ -2,12 +2,12 @@
   "id": "P005",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já tenho um app que uso todo dia com meus casamentos abertos, e trocar no meio disso dá retrabalho. Pelo que vi, o plano grátis de 1 evento eu até testaria, mas pagar R$ 79 para largar o que já funciona não.",
-  "objection": "Fornecedor não vai abrir link, prefere PDF no WhatsApp. Se eu ainda tiver que mandar PDF por fora, o link não resolve nada.",
-  "would_change_my_mind": "Ver que dá para exportar o cronograma em PDF e mandar direto pelo WhatsApp, e que importo meus eventos do app que uso hoje sem redigitar tudo.",
-  "price_too_cheap": 20,
-  "price_cheap": 45,
-  "price_expensive": 99,
-  "price_too_expensive": 160
+  "reason_code": "price",
+  "reason": "Eu faço poucos casamentos por ano e hoje me viro com planilha e WhatsApp. Testaria o plano grátis com um evento por curiosidade, mas pagar R$ 79 por mês por uma ferramenta que ainda nem sei se vou usar não me convence.",
+  "objection": "Dar trabalho para recadastrar meus eventos e fornecedores, e pagar mensalidade sendo iniciante, com poucos eventos no ano.",
+  "would_change_my_mind": "Um plano mais barato para quem faz poucos eventos, ou importar meus eventos e fornecedores da planilha sem eu digitar tudo de novo.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
 }

@@ -2,12 +2,12 @@
   "id": "P012",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu resolvo tudo no grupo de WhatsApp de cada evento e já tenho meu jeito de controlar parcela e cronograma. Pagar R$ 79 por mês, inclusive nos meses sem casamento, pesa, e eu não tenho tempo de migrar nada no mês de evento.",
-  "objection": "Fornecedor e casal já estão no WhatsApp. Se eu mandar link, vão continuar me perguntando no grupo, e aí pago por mais uma ferramenta sem largar a outra.",
-  "would_change_my_mind": "Cobrança só nos meses em que eu tenho evento ativo, ou o link do cronograma saindo direto no grupo do WhatsApp com aviso de mudança automático.",
+  "reason_code": "trust",
+  "reason": "Eu só adoto o que outra cerimonialista de confiança já usa, e ninguém que eu conheço usa isso. Meu fornecedor manda PDF no WhatsApp e não vai abrir link, então eu teria que manter meu jeito atual e o painel junto.",
+  "objection": "Fornecedor não vai abrir link, prefere PDF no WhatsApp. Aí eu pago R$ 79 para alimentar mais uma ferramenta e continuo mandando tudo à mão.",
+  "would_change_my_mind": "Uma colega cerimonialista que eu respeito me mostrar que usa há meses e que os fornecedores dela realmente abrem o link.",
   "price_too_cheap": 15,
-  "price_cheap": 35,
-  "price_expensive": 70,
-  "price_too_expensive": 110
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 159
 }

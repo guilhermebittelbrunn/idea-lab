@@ -2,12 +2,12 @@
   "id": "P007",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Tenho de 3 a 8 casamentos abertos e faço poucos por ano. R$ 79 por mês pesa nos meses sem casamento, e eu cuido disso com planilha e WhatsApp. Usaria o plano grátis com 1 evento para testar, mas não pagaria agora.",
-  "objection": "Pagar mensalidade o ano todo por uma coisa que talvez eu só use de verdade em parte dos meses, sem saber se na primeira semana ela me poupa tempo ou dinheiro de fato.",
-  "would_change_my_mind": "Um plano mais barato para quem faz poucos casamentos, ou cobrança só nos meses com evento ativo.",
+  "reason_code": "habit",
+  "reason": "Já tenho minha planilha de cada evento e confiro os pagamentos toda segunda. Funciona, e não vou migrar tudo para um painel novo no meio dos casamentos que estão abertos.",
+  "objection": "Ia ter que redigitar todos os fornecedores e parcelas dos eventos em andamento, e minha planilha já faz isso. O link por fornecedor é legal, mas o WhatsApp já resolve o aviso de mudança de horário.",
+  "would_change_my_mind": "Importar minhas planilhas prontas sem digitar nada e ver o plano gratuito funcionando num casamento meu antes de pagar.",
   "price_too_cheap": 15,
-  "price_cheap": 29,
-  "price_expensive": 59,
-  "price_too_expensive": 79
+  "price_cheap": 35,
+  "price_expensive": 90,
+  "price_too_expensive": 150
 }

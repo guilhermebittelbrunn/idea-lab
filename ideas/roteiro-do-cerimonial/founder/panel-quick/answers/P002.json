@@ -2,12 +2,12 @@
   "id": "P002",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Pago R$ 79 por mês e tem mês que não fecho nenhum casamento, aí o valor pesa. Uso planilha e WhatsApp hoje e dá conta com meus 3 a 8 eventos; testo o plano grátis, mas não assino antes de ver ganho real.",
-  "objection": "R$ 79 fixos pesam em mês sem casamento, e não sei se vou ganhar tempo ou dinheiro já na primeira semana, ou se só vou trocar a planilha por outra coisa pra preencher.",
-  "would_change_my_mind": "Plano mais barato para quem faz poucos casamentos (ou pagar só nos meses com evento) e prova de que os links por fornecedor me poupam mensagens no WhatsApp já no primeiro casamento.",
-  "price_too_cheap": 15,
-  "price_cheap": 29,
-  "price_expensive": 59,
-  "price_too_expensive": 79
+  "reason_code": "need",
+  "reason": "Eu faço poucos casamentos por ano e o PDF no grupo já resolve. Eu testaria o plano grátis, mas pagar R$ 79 por mês para quem tem 10 eventos por ano não fecha.",
+  "objection": "Ter que recadastrar todos os meus eventos e fornecedores de novo, e pagar R$ 79 por mês por uma coisa que o PDF e o WhatsApp já fazem.",
+  "would_change_my_mind": "Um preço por evento ou um plano de uns R$ 29 para quem faz poucos casamentos, e importar meus eventos de uma planilha sem digitar tudo de novo.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 90
 }

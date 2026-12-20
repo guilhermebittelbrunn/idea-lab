@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu já resolvo tudo em grupo de WhatsApp por evento e funciona há anos. Com 3 a 8 casamentos abertos, recadastrar tudo e ensinar fornecedor a abrir link é trabalho que eu não tenho tempo de fazer.",
-  "objection": "Ter que recadastrar meus eventos e fornecedores num sistema novo, e o fornecedor continuar me mandando mensagem no WhatsApp do mesmo jeito.",
-  "would_change_my_mind": "Importar meus eventos e fornecedores de uma planilha ou do que já tenho, e o link do fornecedor ser mandado direto pelo WhatsApp com confirmação de leitura.",
-  "price_too_cheap": 19,
+  "reason": "Já tenho meu app e meu fluxo de PDF no grupo de cada fornecedor, e funciona. Trocar no meio de casamentos rodando dá mais trabalho do que o ganho.",
+  "objection": "Já uso outro app e todo mundo já está acostumado com meu PDF. Migrar fornecedor para link novo e refazer cada evento é custo meu, e R$ 79 por mês pesa em mês sem casamento.",
+  "would_change_my_mind": "Importar meus eventos do app que uso hoje e ver na prática, num casamento real, fornecedor confirmando pelo link sem me ligar.",
+  "price_too_cheap": 15,
   "price_cheap": 39,
   "price_expensive": 99,
-  "price_too_expensive": 150
+  "price_too_expensive": 149
 }

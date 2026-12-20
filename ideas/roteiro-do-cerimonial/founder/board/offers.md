@@ -1,32 +1,35 @@
 # Offers lens
 
-Score: 4/10 | Vote: FUND IF
+Score: 4 | Vote: FUND IF
 
 ## What is strong
 
-- Dor concreta e recorrente: a cerimonialista autônoma toca vários casamentos ao mesmo tempo e precisa saber quais parcelas de quais fornecedores vencem esta semana. A tela que junta as parcelas a vencer de todos os eventos ataca isso direto, e é o que os concorrentes listados no brief não destacam (o planning.wedding registra vencimentos por projeto, não os consolida).
-- Esforço baixo para o comprador: o link do cronograma por fornecedor, sempre atualizado e com o que mudou destacado, tira dela o trabalho de reenviar PDF a cada alteração. Isso é ganho de tempo e de esforço, dois dos quatro termos da equação de valor.
-- Há dinheiro no mercado: o brief cita R$ 2.000 a R$ 5.000 por evento (Cronoshare). R$ 79/mês é pequeno perto de um evento só.
-- A oferta é simples de entender e tem teste sem risco: grátis com 1 evento.
+- O mercado tem dor e dinheiro. A cerimonialista cobra de R$ 2.000 a R$ 5.000 por evento, então R$ 79/mês é pouco perto da receita dela. Dobrar o preço não mudaria a conta.
+- Os compradores são fáceis de achar: o Casamentos.com.br lista 7.958 cerimonialistas e o Bodas.com.mx lista 5.424 wedding planners. Existe um diretório onde elas já estão.
+- O link por fornecedor, que mostra só o cronograma e destaca o que é dele e o que mudou, resolve um problema concreto. O concorrente com compartilhamento por link (planning.wedding) expõe o projeto inteiro, orçamento e pagamentos do casal incluídos.
+- A assinatura pausável nos meses sem evento e o plano grátis com 1 evento atacam a objeção de preço que 3 das 20 compradoras simuladas levantaram, e reduzem o esforço e o risco da compra.
+- O nome da oferta é claro: um roteiro, as parcelas de todos os eventos numa tela e o aviso de mudança pronto no WhatsApp.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **Concorrente grátis com recurso quase igual.** O planning.wedding é grátis para profissionais, sem limite de projetos, com link ao vivo, vencimentos e cronograma exportável em 38 idiomas. Sem diferença clara além de preço, a oferta vira commodity, e o preço aqui é maior. A consolidação entre eventos é a única vantagem apontada, e é fácil de copiar.
-2. **Nenhuma prova nem acesso ao comprador.** O brief diz que quem fundou não tem acesso a cerimonialistas ou fornecedores. Na equação de valor, a probabilidade percebida de dar certo depende de prova; sem prova, sem depoimento e sem canal para chegar nelas, o custo de aquisição pode passar do que R$ 79/mês sustenta. O brief não traz dado de demanda nem de disposição a pagar.
-3. **Mercado pequeno e dividido por idioma.** A cerimonialista autônoma que atende muitos eventos simultâneos é um grupo estreito. Atacar português, espanhol e inglês de uma vez dilui esforço. Há também o Assessoria VIP no Brasil, de US$ 10,99 a 26,99/mês, bem abaixo dos R$ 79, com gestão financeira. O limite de 10 eventos ativos pode ainda barrar justamente a profissional mais ocupada, que pagaria mais.
+1. **Probabilidade percebida de funcionar é quase zero.** Das 20 compradoras simuladas, 0 comprariam: 17 por hábito e 3 por preço. O brief não traz nenhuma evidência de que alguém troque o que já usa por isso. Sem prova, a equação de valor falha no fator que mais pesa.
+2. **O esforço pedido é alto e o fornecedor não pede o produto.** A cerimonialista teria de trocar de hábito e ainda convencer os fornecedores a abrir um link. 8 das 20 simuladas disseram que fornecedor prefere PDF no WhatsApp. O diferencial central (link por fornecedor) depende de um terceiro que, segundo elas, não quer mudar.
+3. **A oferta compete em preço e em recurso, não em resultado.** O concorrente gratuito (planning.wedding: grátis para profissionais, projetos ilimitados, 38 idiomas) cobre cronograma, checklist, orçamento com vencimentos e PDF para fornecedores. O que sobra de exclusivo é a tela de parcelas entre eventos e o link restrito, e o brief admite que a ausência da tela de parcelas nele não foi testada por dentro. Ainda não há o dream outcome dito em resultado (menos horas, menos erro, mais eventos), nem garantia, nem prova. A Assessoria VIP, que o Casar.com chama de principal plataforma do setor no Brasil, tem gestão financeira e não se sabe se já faz o mesmo.
 
 ## The questions I would ask the founder
 
-- Quantas cerimonialistas você já ouviu dizer, com as palavras delas, que perdem dinheiro ou noites por causa de vencimento esquecido ou cronograma desatualizado? Quantas pagariam hoje?
-- Por que alguém trocaria o planning.wedding gratuito por R$ 79/mês? O que a consolidação de parcelas entrega que ele não entrega?
-- Qual é a garantia? Reembolso, ou o primeiro evento sem custo e migração dos dados dela por você?
-- Por que o teto de 10 eventos e por que um plano único? Dobrar o preço para quem tem 10 eventos ativos mudaria a escolha dela?
-- Qual o primeiro mercado de lançamento e por quê? Qual canal alcança essas profissionais sem acesso prévio?
+- Qual é o resultado em números para a cerimonialista (horas por semana, atrasos de pagamento evitados, eventos a mais)? Onde está a prova?
+- Quantas cerimonialistas reais disseram que pagariam, e o que usam hoje? A simulação disse 0 de 20.
+- A Assessoria VIP já junta parcelas entre eventos ou compartilha cronograma com fornecedor? Alguém abriu o produto por dentro?
+- O que acontece quando o fornecedor ignora o link e pede o PDF? O produto gera o PDF também, ou a oferta perde o sentido?
+- Qual garantia você oferece que torne a decisão de teste sem risco, além de 1 evento grátis?
+- Como chegam as primeiras 100 clientes, e com que custo, se você não tem acesso a cerimonialistas?
+- Por que alguém pagaria R$ 79/mês por algo que o concorrente grátis cobre em parte?
 
 ## If FUND IF: the conditions
 
-- Validar com pelo menos 10 cerimonialistas reais, antes de construir, que a tela de vencimentos consolidada resolve uma dor que elas já sentem e que pagariam R$ 79 (ou mais) por ela. Sem isso, é PASS.
-- Lançar em um só idioma e país (o que tiver canal mais barato), não em três.
-- Definir uma garantia e uma oferta empilhada além do preço: por exemplo, importação dos eventos em andamento feita por você e modelos de checklist prontos.
-- Mostrar por que o custo de aquisição fica abaixo de alguns meses de assinatura, com canal identificado.
-- Testar preço mais alto ou plano por volume antes de fixar R$ 79.
+- Teste real, fora de simulação: pelo menos 10 cerimonialistas de verdade usando 1 evento, com pelo menos 3 dispostas a pagar R$ 79/mês depois do teste. Abaixo disso, passar.
+- Confirmação por uso (não por página de venda) de que planning.wedding e Assessoria VIP não entregam a tela de parcelas entre eventos nem o link restrito por fornecedor.
+- Prova de que fornecedor abre o link: taxa de abertura medida em eventos reais. Se não abrir, a oferta precisa gerar o PDF e o aviso de WhatsApp como saída principal.
+- Uma promessa de resultado mensurável e uma garantia (por exemplo, reembolso se um evento terminar sem que a tela de parcelas tenha sido usada).
+- Um canal identificado para as primeiras 100 clientes, com custo estimado.
