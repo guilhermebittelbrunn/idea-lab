@@ -1,0 +1,22 @@
+{
+  "business": "Roteiro do Cerimonial, Brasil: assinatura mensal da cerimonialista a R$ 79 (US$ 1 = R$ 5,77 em 2026-12-16), pausável pelo portal da Stripe",
+  "unit": "cliente-mês pago",
+  "price": 13.69,
+  "variable": [
+    {"label": "Stripe, cartão nacional: 3,99% + R$ 0,39 (R$ 3,54)", "cost": 0.61},
+    {"label": "Stripe Billing, assinatura: 0,7% do valor cobrado", "cost": 0.10},
+    {"label": "Simples Nacional, faixa inicial (estimativa de 6% da receita)", "cost": 0.82},
+    {"label": "Reembolso pelo arrependimento de 7 dias (CDC, art. 49; estimativa: 2% da receita)", "cost": 0.27},
+    {"label": "Firebase: leituras do painel e dos links de fornecedor de um mês (estimativa)", "cost": 0.02}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro (uso comercial)", "cost": 20},
+    {"label": "Domínio .com (cerca de US$ 15 por ano, estimativa)", "cost": 1.25}
+  ],
+  "startup": [
+    {"label": "Domínio, primeiro ano (estimativa)", "cost": 15}
+  ],
+  "days_per_month": 1,
+  "plan_per_day": 18,
+  "ramp_per_day": [0, 1, 2, 3, 5, 6, 8, 10, 12, 14, 16, 18]
+}

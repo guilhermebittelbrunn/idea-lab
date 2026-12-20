@@ -1,0 +1,18 @@
+{
+  "business": "Roteiro do Cerimonial, México: assinatura mensal da organizadora de bodas a MXN 290 (US$ 1 = MXN 19,8735, FIX do Banxico de 2026-12-14), cobrada pela conta da Stripe no Brasil",
+  "unit": "cliente-mês pago",
+  "price": 14.59,
+  "variable": [
+    {"label": "Stripe, cartão internacional numa conta brasileira: 3,99% + 2% + R$ 0,39", "cost": 0.94},
+    {"label": "Conversão de peso para real (estimativa de 2%)", "cost": 0.29},
+    {"label": "Stripe Billing, assinatura: 0,7% do valor cobrado", "cost": 0.10},
+    {"label": "Simples Nacional, faixa inicial (estimativa de 6% da receita)", "cost": 0.88},
+    {"label": "Reembolso (estimativa: 2% da receita)", "cost": 0.29},
+    {"label": "Firebase: leituras do painel e dos links de fornecedor de um mês (estimativa)", "cost": 0.02}
+  ],
+  "fixed_monthly": [],
+  "startup": [],
+  "days_per_month": 1,
+  "plan_per_day": 9,
+  "ramp_per_day": [0, 0, 1, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+}
