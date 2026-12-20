@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Cartão por e-mail parece propaganda e meu cliente não abre; eu mando no WhatsApp com meu nome. Pagar mensalidade por isso eu não pago, ainda mais com a lista de aniversariantes que eu já tiro do meu sistema ou de graça.",
+  "objection": "O que funciona com meu cliente é mensagem minha no WhatsApp, não e-mail com cartão. A assinatura mensal não se paga sozinha pra mim.",
+  "would_change_my_mind": "Se o cartão fosse enviado direto no WhatsApp, em nome do meu número, e eu visse prova de que clientes de salão respondem e voltam.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 39,
+  "price_too_expensive": 60
+}

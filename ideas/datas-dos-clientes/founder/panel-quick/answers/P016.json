@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha cliente não abre e-mail, ela responde no WhatsApp. Eu já mando parabéns com meu nome e foto, e isso é o que fideliza. Cartão de e-mail com logo parece propaganda.",
+  "objection": "O cartão sai por e-mail, e meu cliente não lê e-mail. Se o principal fosse o WhatsApp direto do meu número, eu olharia.",
+  "would_change_my_mind": "Uma colega do grupo me dizer que usa e que as clientes respondem ao cartão, ou o cartão sair direto pelo WhatsApp.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

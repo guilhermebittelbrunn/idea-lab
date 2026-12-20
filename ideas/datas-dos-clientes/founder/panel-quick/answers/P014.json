@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O meu sistema de agenda já lista os aniversariantes e eu mando a mensagem à mão no WhatsApp, que é o meu toque pessoal. Cartão automático por e-mail com logo parece propaganda e não vale R$ 39 por mês.",
+  "objection": "Já tenho a lista de aniversariantes no sistema, e cliente de salão responde WhatsApp, não abre e-mail de cartão. Ainda teria o trabalho de subir planilha e manter atualizada.",
+  "would_change_my_mind": "Se integrasse direto com o meu sistema de agenda, sem planilha, e mandasse o cartão por WhatsApp em vez de e-mail.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 89
+}

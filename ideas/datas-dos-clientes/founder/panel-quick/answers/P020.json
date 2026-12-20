@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho o Brevo grátis e ele manda e-mail de aniversário. Pagar R$ 39 por mês para não montar o fluxo eu mesma não me convence, porque o que eu já tenho funciona.",
+  "objection": "Brevo e Mailchimp grátis já fazem isso. Pagar todo mês por algo que consigo ter de graça, mesmo com um pouco de trabalho, não faz sentido.",
+  "would_change_my_mind": "Se eu visse um cartão pronto com a minha marca que dá menos trabalho do que montar no Brevo e a lista do WhatsApp já pronta, e um mês de teste grátis com os meus clientes para eu ver o resultado.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

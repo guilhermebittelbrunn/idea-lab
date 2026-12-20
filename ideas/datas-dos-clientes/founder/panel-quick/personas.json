@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Sofia",
+  "age": 28,
+  "segment": "Profissional liberal com carteira de clientes (contador, dentista, personal)",
+  "income": 147000,
+  "behaviour": "Manda à mão no WhatsApp",
+  "behaviour_how": "Lembra de alguns aniversários, abre o WhatsApp e escreve uma mensagem curta; acha que o toque pessoal vale mais que automação.",
+  "objection": "Não quero dar a lista dos meus clientes para uma marca que não conheço (LGPD)",
+  "habit": "você guarda os clientes numa planilha ou no sistema do seu setor"
+ },
+ {
+  "id": "P002",
+  "name": "Talia",
+  "age": 50,
+  "segment": "Corretor autônomo de imóveis ou de seguros",
+  "income": 77000,
+  "behaviour": "Canva e planilha",
+  "behaviour_how": "Monta cartões no Canva e guarda as datas numa planilha; reclama do tempo, mas não paga por mensalidade.",
+  "objection": "Preciso lembrar de subir a planilha toda vez que entra cliente novo",
+  "habit": "você guarda os clientes numa planilha ou no sistema do seu setor"
+ },
+ {
+  "id": "P003",
+  "name": "Lucia",
+  "age": 32,
+  "segment": "Profissional liberal com carteira de clientes (contador, dentista, personal)",
+  "income": 218000,
+  "behaviour": "Já usa sistema de gestão",
+  "behaviour_how": "Tem agenda ou sistema da clínica ou de seguros que já lista os aniversariantes, e só paga outro se ele fizer algo a mais.",
+  "objection": "Cartão por e-mail parece propaganda e meu cliente não abre; eu mando no WhatsApp com meu nome",
+  "habit": "você guarda os clientes numa planilha ou no sistema do seu setor"
+ },
+ {
+  "id": "P004",
+  "name": "Elena",
+  "age": 52,
+  "segment": "Corretor autônomo de imóveis ou de seguros",
+  "income": 85000,
+  "behaviour": "Manda à mão no WhatsApp",
+  "behaviour_how": "Lembra de alguns aniversários, abre o WhatsApp e escreve uma mensagem curta; acha que o toque pessoal vale mais que automação.",
+  "objection": "O meu sistema de agenda já lista os aniversariantes",
+  "habit": "você participa de grupos de colegas de profissão"
+ },
+ {
+  "id": "P005",
+  "name": "Tariq",
+  "age": 34,
+  "segment": "Dono de salão ou clínica de estética pequena",
+  "income": 76000,
+  "behaviour": "Evita mensalidade",
+  "behaviour_how": "Prefere pagar uma vez ou usar o que é grátis; assinatura mensal só se pagar sozinha.",
+  "objection": "Cartão por e-mail parece propaganda e meu cliente não abre; eu mando no WhatsApp com meu nome",
+  "habit": "você participa de grupos de colegas de profissão"
+ },
+ {
+  "id": "P006",
+  "name": "Dev",
+  "age": 28,
+  "segment": "Corretor autônomo de imóveis ou de seguros",
+  "income": 79000,
+  "behaviour": "Já usa sistema de gestão",
+  "behaviour_how": "Tem agenda ou sistema da clínica ou de seguros que já lista os aniversariantes, e só paga outro se ele fizer algo a mais.",
+  "objection": "O meu sistema de agenda já lista os aniversariantes",
+  "habit": "você responde clientes pelo WhatsApp o dia todo, do celular"
+ },
+ {
+  "id": "P007",
+  "name": "Ruby",
+  "age": 59,
+  "segment": "Corretor autônomo de imóveis ou de seguros",
+  "income": 102000,
+  "behaviour": "Segue indicação de colega",
+  "behaviour_how": "Testa o que outros corretores e profissionais do grupo recomendam.",
+  "objection": "Preciso lembrar de subir a planilha toda vez que entra cliente novo",
+  "habit": "você responde clientes pelo WhatsApp o dia todo, do celular"
+ },
+ {
+  "id": "P008",
+  "name": "Malik",
+  "age": 54,
+  "segment": "Corretor autônomo de imóveis ou de seguros",
+  "income": 238000,
+  "behaviour": "Manda à mão no WhatsApp",
+  "behaviour_how": "Lembra de alguns aniversários, abre o WhatsApp e escreve uma mensagem curta; acha que o toque pessoal vale mais que automação.",
+  "objection": "R$ 39 por mês é caro para uma coisa que eu faço em 10 minutos por semana",
+  "habit": "você participa de grupos de colegas de profissão"
+ },
+ {
+  "id": "P009",
+  "name": "Victor",
+  "age": 37,
+  "segment": "Dono de salão ou clínica de estética pequena",
+  "income": 55000,
+  "behaviour": "Manda à mão no WhatsApp",
+  "behaviour_how": "Lembra de alguns aniversários, abre o WhatsApp e escreve uma mensagem curta; acha que o toque pessoal vale mais que automação.",
+  "objection": "Cartão por e-mail parece propaganda e meu cliente não abre; eu mando no WhatsApp com meu nome",
+  "habit": "você responde clientes pelo WhatsApp o dia todo, do celular"
+ },
+ {
+  "id": "P010",
+  "name": "Rohan",
+  "age": 49,
+  "segment": "Corretor autônomo de imóveis ou de seguros",
+  "income": 95000,
+  "behaviour": "Segue indicação de colega",
+  "behaviour_how": "Testa o que outros corretores e profissionais do grupo recomendam.",
+  "objection": "Preciso lembrar de subir a planilha toda vez que entra cliente novo",
+  "habit": "você participa de grupos de colegas de profissão"
+ },
+ {
+  "id": "P011",
+  "name": "Rosa",
+  "age": 38,
+  "segment": "Profissional liberal com carteira de clientes (contador, dentista, personal)",
+  "income": 231000,
+  "behaviour": "Evita mensalidade",
+  "behaviour_how": "Prefere pagar uma vez ou usar o que é grátis; assinatura mensal só se pagar sozinha.",
+  "objection": "R$ 39 por mês é caro para uma coisa que eu faço em 10 minutos por semana",
+  "habit": "você guarda os clientes numa planilha ou no sistema do seu setor"
+ },
+ {
+  "id": "P012",
+  "name": "Pablo",
+  "age": 39,
+  "segment": "Dono de salão ou clínica de estética pequena",
+  "income": 79000,
+  "behaviour": "Já usa sistema de gestão",
+  "behaviour_how": "Tem agenda ou sistema da clínica ou de seguros que já lista os aniversariantes, e só paga outro se ele fizer algo a mais.",
+  "objection": "Não quero dar a lista dos meus clientes para uma marca que não conheço (LGPD)",
+  "habit": "você sabe que o cliente que lembra de você indica mais, mas a semana aperta"
+ },
+ {
+  "id": "P013",
+  "name": "Jonah",
+  "age": 42,
+  "segment": "Profissional liberal com carteira de clientes (contador, dentista, personal)",
+  "income": 177000,
+  "behaviour": "Já usa sistema de gestão",
+  "behaviour_how": "Tem agenda ou sistema da clínica ou de seguros que já lista os aniversariantes, e só paga outro se ele fizer algo a mais.",
+  "objection": "Não quero dar a lista dos meus clientes para uma marca que não conheço (LGPD)",
+  "habit": "você sabe que o cliente que lembra de você indica mais, mas a semana aperta"
+ },
+ {
+  "id": "P014",
+  "name": "Raj",
+  "age": 45,
+  "segment": "Dono de salão ou clínica de estética pequena",
+  "income": 136000,
+  "behaviour": "Manda à mão no WhatsApp",
+  "behaviour_how": "Lembra de alguns aniversários, abre o WhatsApp e escreve uma mensagem curta; acha que o toque pessoal vale mais que automação.",
+  "objection": "O meu sistema de agenda já lista os aniversariantes",
+  "habit": "você participa de grupos de colegas de profissão"
+ },
+ {
+  "id": "P015",
+  "name": "Eli",
+  "age": 52,
+  "segment": "Profissional liberal com carteira de clientes (contador, dentista, personal)",
+  "income": 172000,
+  "behaviour": "Canva e planilha",
+  "behaviour_how": "Monta cartões no Canva e guarda as datas numa planilha; reclama do tempo, mas não paga por mensalidade.",
+  "objection": "O Brevo ou o Mailchimp grátis já manda e-mail de aniversário",
+  "habit": "você participa de grupos de colegas de profissão"
+ },
+ {
+  "id": "P016",
+  "name": "Jordan",
+  "age": 34,
+  "segment": "Dono de salão ou clínica de estética pequena",
+  "income": 106000,
+  "behaviour": "Segue indicação de colega",
+  "behaviour_how": "Testa o que outros corretores e profissionais do grupo recomendam.",
+  "objection": "Cartão por e-mail parece propaganda e meu cliente não abre; eu mando no WhatsApp com meu nome",
+  "habit": "você participa de grupos de colegas de profissão"
+ },
+ {
+  "id": "P017",
+  "name": "Hugo",
+  "age": 55,
+  "segment": "Profissional liberal com carteira de clientes (contador, dentista, personal)",
+  "income": 145000,
+  "behaviour": "Canva e planilha",
+  "behaviour_how": "Monta cartões no Canva e guarda as datas numa planilha; reclama do tempo, mas não paga por mensalidade.",
+  "objection": "Cartão por e-mail parece propaganda e meu cliente não abre; eu mando no WhatsApp com meu nome",
+  "habit": "você guarda os clientes numa planilha ou no sistema do seu setor"
+ },
+ {
+  "id": "P018",
+  "name": "Freya",
+  "age": 60,
+  "segment": "Corretor autônomo de imóveis ou de seguros",
+  "income": 143000,
+  "behaviour": "Evita mensalidade",
+  "behaviour_how": "Prefere pagar uma vez ou usar o que é grátis; assinatura mensal só se pagar sozinha.",
+  "objection": "O meu sistema de agenda já lista os aniversariantes",
+  "habit": "você participa de grupos de colegas de profissão"
+ },
+ {
+  "id": "P019",
+  "name": "Emma",
+  "age": 44,
+  "segment": "Corretor autônomo de imóveis ou de seguros",
+  "income": 216000,
+  "behaviour": "Usa ferramenta grátis de e-mail",
+  "behaviour_how": "Já tem Brevo, Mailchimp ou RD Station grátis e compara tudo com o que já monta lá de graça.",
+  "objection": "R$ 39 por mês é caro para uma coisa que eu faço em 10 minutos por semana",
+  "habit": "você responde clientes pelo WhatsApp o dia todo, do celular"
+ },
+ {
+  "id": "P020",
+  "name": "Ana",
+  "age": 54,
+  "segment": "Profissional liberal com carteira de clientes (contador, dentista, personal)",
+  "income": 281000,
+  "behaviour": "Usa ferramenta grátis de e-mail",
+  "behaviour_how": "Já tem Brevo, Mailchimp ou RD Station grátis e compara tudo com o que já monta lá de graça.",
+  "objection": "O Brevo ou o Mailchimp grátis já manda e-mail de aniversário",
+  "habit": "você participa de grupos de colegas de profissão"
+ }
+]

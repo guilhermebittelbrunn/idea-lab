@@ -1,0 +1,86 @@
+{
+ "n": 20,
+ "seed": 253660,
+ "customer": {
+  "business": "Datas dos Clientes (nome de trabalho): cartão de aniversário e de fim de ano com a marca do negócio, enviado sozinho por e-mail, com a lista do dia para o WhatsApp",
+  "target": "Profissional autônomo ou pequeno negócio com 100 a 2.000 clientes cadastrados (corretor de imóveis e de seguros, contador, dentista, clínica de estética, salão, personal), no Brasil, que vende de novo ao mesmo cliente ou vive de indicação",
+  "where": "Brasil, online",
+  "age": [
+   28,
+   60
+  ],
+  "segments": [
+   {
+    "name": "Corretor autônomo de imóveis ou de seguros",
+    "share": 0.4,
+    "income": [
+     60000,
+     240000
+    ]
+   },
+   {
+    "name": "Profissional liberal com carteira de clientes (contador, dentista, personal)",
+    "share": 0.35,
+    "income": [
+     72000,
+     300000
+    ]
+   },
+   {
+    "name": "Dono de salão ou clínica de estética pequena",
+    "share": 0.25,
+    "income": [
+     48000,
+     200000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Manda à mão no WhatsApp",
+    "share": 0.25,
+    "how": "Lembra de alguns aniversários, abre o WhatsApp e escreve uma mensagem curta; acha que o toque pessoal vale mais que automação."
+   },
+   {
+    "name": "Já usa sistema de gestão",
+    "share": 0.18,
+    "how": "Tem agenda ou sistema da clínica ou de seguros que já lista os aniversariantes, e só paga outro se ele fizer algo a mais."
+   },
+   {
+    "name": "Usa ferramenta grátis de e-mail",
+    "share": 0.12,
+    "how": "Já tem Brevo, Mailchimp ou RD Station grátis e compara tudo com o que já monta lá de graça."
+   },
+   {
+    "name": "Canva e planilha",
+    "share": 0.15,
+    "how": "Monta cartões no Canva e guarda as datas numa planilha; reclama do tempo, mas não paga por mensalidade."
+   },
+   {
+    "name": "Evita mensalidade",
+    "share": 0.15,
+    "how": "Prefere pagar uma vez ou usar o que é grátis; assinatura mensal só se pagar sozinha."
+   },
+   {
+    "name": "Segue indicação de colega",
+    "share": 0.15,
+    "how": "Testa o que outros corretores e profissionais do grupo recomendam."
+   }
+  ],
+  "objections": [
+   "O Brevo ou o Mailchimp grátis já manda e-mail de aniversário",
+   "Cartão por e-mail parece propaganda e meu cliente não abre; eu mando no WhatsApp com meu nome",
+   "O meu sistema de agenda já lista os aniversariantes",
+   "R$ 39 por mês é caro para uma coisa que eu faço em 10 minutos por semana",
+   "Não quero dar a lista dos meus clientes para uma marca que não conheço (LGPD)",
+   "Preciso lembrar de subir a planilha toda vez que entra cliente novo"
+  ],
+  "habits": [
+   "você responde clientes pelo WhatsApp o dia todo, do celular",
+   "você guarda os clientes numa planilha ou no sistema do seu setor",
+   "você sabe que o cliente que lembra de você indica mais, mas a semana aperta",
+   "você participa de grupos de colegas de profissão"
+  ]
+ },
+ "pitch": "Datas dos Clientes, um serviço que manda o cartão de aniversário dos seus clientes na data, sem você lembrar.\nVocê sobe a planilha de clientes uma vez (nome, e-mail, telefone, aniversário e outras datas, como a compra do imóvel ou a renovação da apólice) e escolhe um modelo de cartão com o seu logo e as suas cores. No dia, o cliente recebe um e-mail com o link do cartão, e você ganha a lista do dia com um botão que abre o WhatsApp com a mensagem pronta. Em dezembro, o cartão de fim de ano sai para a lista inteira, numa data que você marca.\nPreço: R$ 39 por mês até 500 clientes cadastrados (R$ 79 até 2.000), cancela quando quiser.\nExistem ferramentas gratuitas de e-mail em que você mesmo monta o fluxo (como o Brevo) e sistemas de clínica ou de corretor que listam os aniversariantes; este serviço entrega o cartão pronto com a sua marca e a lista para o WhatsApp."
+}

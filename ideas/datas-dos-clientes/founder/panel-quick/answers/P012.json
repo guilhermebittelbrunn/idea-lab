@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu sistema da clinica ja lista os aniversariantes e eu mando a mensagem pelo WhatsApp quando lembro. Subir a lista dos meus clientes numa marca que nao conheco me incomoda por causa da LGPD.",
+  "objection": "Nao quero entregar a lista dos meus clientes para uma empresa que eu nao conheco, e o meu sistema ja me mostra quem faz aniversario.",
+  "would_change_my_mind": "Uma marca conhecida ou indicacao de colega, com contrato claro de LGPD, e um mes gratis para testar com poucos clientes.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 89
+}

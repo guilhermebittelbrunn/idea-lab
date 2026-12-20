@@ -1,0 +1,4 @@
+Datas dos Clientes, um serviço que manda o cartão de aniversário dos seus clientes na data, sem você lembrar.
+Você sobe a planilha de clientes uma vez (nome, e-mail, telefone, aniversário e outras datas, como a compra do imóvel ou a renovação da apólice) e escolhe um modelo de cartão com o seu logo e as suas cores. No dia, o cliente recebe um e-mail com o link do cartão, e você ganha a lista do dia com um botão que abre o WhatsApp com a mensagem pronta. Em dezembro, o cartão de fim de ano sai para a lista inteira, numa data que você marca.
+Preço: R$ 39 por mês até 500 clientes cadastrados (R$ 79 até 2.000), cancela quando quiser.
+Existem ferramentas gratuitas de e-mail em que você mesmo monta o fluxo (como o Brevo) e sistemas de clínica ou de corretor que listam os aniversariantes; este serviço entrega o cartão pronto com a sua marca e a lista para o WhatsApp.
