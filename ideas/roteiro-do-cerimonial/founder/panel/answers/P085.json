@@ -1,0 +1,13 @@
+{
+  "id": "P085",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso Assessoria VIP y estoy acostumbrada a cómo organizo mis bodas. Cambiar de herramienta en plena temporada me da flojera y miedo a perder cosas; 290 al mes no es lo que me frena, es que no veo por qué debería migrar.",
+  "objection": "¿Qué tan rápido puedo pasar mis checklists y proveedores actuales a este panel sin volver a capturar todo? Si cuesta mucho tiempo mudarme, no lo vale aunque sea barato.",
+  "would_change_my_mind": "Probarlo gratis en una boda real y ver que el enlace del cronograma para proveedores les ahorra llamadas y mensajes de último minuto, y que puedo importar lo que ya tengo.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

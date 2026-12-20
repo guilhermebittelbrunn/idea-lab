@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu só adoto o que outra cerimonialista de confiança já usa. Um painel novo que nenhuma colega me indicou não entra na minha semana, mesmo sendo barato.",
+  "objection": "Os proveedores não vão abrir um enlace; eles preferem o PDF por WhatsApp. Se o cronograma não chegar do jeito que eles já recebem, o painel só me dá mais trabalho.",
+  "would_change_my_mind": "Uma colega de confiança me dizer que usa com as bodas dela e que os proveedores abrem o enlace sem reclamar.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 600
+}

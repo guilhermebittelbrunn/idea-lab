@@ -1,0 +1,13 @@
+{
+  "id": "P100",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mis hojas de cálculo por evento y las reviso cada lunes; pasarme a otra herramienta me da pereza y miedo a perder datos. Pagar 290 al mes en un mes sin bodas me parece dinero tirado aunque se pueda pausar.",
+  "objection": "Que tenga que migrar todo mi control de pagos y proveedores a un panel nuevo y que el enlace del cronograma no funcione bien con los proveedores que no usan celular o WhatsApp.",
+  "would_change_my_mind": "Probarlo gratis en una boda real y comprobar que me ahorra tiempo de verdad sin perder nada de lo que ya tengo en la hoja.",
+  "price_too_cheap": 49,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 600
+}

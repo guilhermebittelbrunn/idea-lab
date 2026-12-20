@@ -1,0 +1,13 @@
+{
+  "id": "P080",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi Excel y mis grupos de WhatsApp, y me funcionan con varias bodas abiertas. Pasar un evento a otra herramienta a mitad de temporada me suena a trabajo extra antes de ver algún beneficio.",
+  "objection": "No veo en la primera semana cuánto tiempo me ahorra de verdad. Si tengo que cargar proveedores, pagos y cronogramas y después seguir mandando WhatsApp igual, es duplicar trabajo.",
+  "would_change_my_mind": "Que en la prueba gratis de una boda real me muestre que los pagos por vencer y los cambios de horario llegan solos a los proveedores, y que me ahorra horas cada semana.",
+  "price_too_cheap": 99,
+  "price_cheap": 180,
+  "price_expensive": 350,
+  "price_too_expensive": 500
+}

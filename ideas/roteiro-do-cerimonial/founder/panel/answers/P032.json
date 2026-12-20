@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Hoje o cronograma vira PDF em cada grupo de WhatsApp, e com cinco casamentos abertos isso se perde. Se o link evita um fornecedor chegar no horário errado uma vez, R$ 79 num mês cheio se paga.",
+  "objection": "Fornecedor vai mesmo abrir o link? Se ele não abrir, eu continuo mandando PDF no grupo e pago à toa.",
+  "would_change_my_mind": "Ver um fornecedor real abrindo o link do cronograma no próprio celular, sem cadastro, num casamento meu.",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 110,
+  "price_too_expensive": 160
+}

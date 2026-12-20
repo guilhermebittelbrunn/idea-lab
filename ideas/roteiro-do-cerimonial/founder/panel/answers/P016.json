@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho o Assessoria VIP e faço casamento pouco por ano. Com até 10 eventos e R$ 79 por mês, pago por uma ferramenta que quase não uso; ainda assim, testaria o plano grátis num casamento real.",
+  "objection": "Por que eu trocaria o que já uso por uma ferramenta nova, e pagaria mais, se meus eventos cabem na planilha que confiro toda segunda?",
+  "would_change_my_mind": "Se eu pudesse importar meus eventos e fornecedores do Assessoria VIP sem redigitar, e o link do fornecedor provasse que reduz os avisos de última hora.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 89,
+  "price_too_expensive": 129
+}

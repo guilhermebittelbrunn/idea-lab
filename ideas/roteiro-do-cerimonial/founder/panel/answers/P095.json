@@ -1,0 +1,13 @@
+{
+  "id": "P095",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não compro porque ninguém de confiança me indicou. Já ouvi falar de planning.wedding, que é grátis, e não vou pagar por uma ferramenta nova sem ver outra cerimonialista usando no meio de uma boda real.",
+  "objection": "Por que pagar 290 por mês se já existe uma opção gratuita que as colegas usam, e quem garante que esse painel não some no meio da temporada?",
+  "would_change_my_mind": "Uma colega de confiança que tenha usado em duas ou três bodas e me diga que o link do proveedor funcionou sem dor de cabeça.",
+  "price_too_cheap": 90,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 450
+}

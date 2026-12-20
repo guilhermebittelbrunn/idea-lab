@@ -1,0 +1,13 @@
+{
+  "id": "P070",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo una herramienta y planning.wedding es gratis; cambiar de sistema en plena temporada de bodas me da flojera y no sé si este me va a ahorrar tiempo de verdad. Primero lo pruebo con una boda, sin pagar.",
+  "objection": "Que se me pierdan datos al pasarme de mi app o de mi planilla, y que los proveedores no abran el enlace o se confundan con el cronograma.",
+  "would_change_my_mind": "Que en una boda real el enlace del cronograma funcione sin que el proveedor tenga que registrarse y que el aviso de WhatsApp me ahorre llamadas, y que pueda importar lo que ya tengo.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 450,
+  "price_too_expensive": 700
+}

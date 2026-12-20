@@ -1,0 +1,13 @@
+{
+  "id": "P072",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo el Assessoria VIP para llevar mis bodas y no veo en el anuncio qué me haría cambiar o sumar otra herramienta. Mis planillas de pagos las reviso cada lunes y eso ya me funciona.",
+  "objection": "¿Cuánto tiempo me costaría pasar todos mis eventos abiertos al nuevo panel, y el Assessoria VIP no hace lo mismo con los proveedores?",
+  "would_change_my_mind": "Que el enlace del cronograma para proveedores haga algo que el Assessoria VIP no hace, y que lo pueda probar en una boda real sin pasar mis datos antes.",
+  "price_too_cheap": 90,
+  "price_cheap": 190,
+  "price_expensive": 350,
+  "price_too_expensive": 500
+}

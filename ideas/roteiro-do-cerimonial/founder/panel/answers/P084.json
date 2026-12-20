@@ -1,0 +1,13 @@
+{
+  "id": "P084",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo planning.wedding gratis y no pago por algo que no sé si me ahorra tiempo. Con 3 a 8 bodas abiertas, un software de pago tiene que demostrarme algo en la primera semana, y esto solo lo sabré después de probarlo en una boda real.",
+  "objection": "¿Me ahorra tiempo de verdad o es una agenda más con un botón de WhatsApp? Ya uso mis hojas y mi WhatsApp, y cambiar de sistema en plena temporada de bodas me asusta.",
+  "would_change_my_mind": "Que en la prueba gratuita de una boda real me quite horas de coordinación con proveedores y que los pagos por vencer me avisen a tiempo.",
+  "price_too_cheap": 60,
+  "price_cheap": 130,
+  "price_expensive": 230,
+  "price_too_expensive": 350
+}

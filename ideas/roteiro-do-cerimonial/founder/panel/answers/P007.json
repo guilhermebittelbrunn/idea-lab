@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho o Assessoria VIP e as minhas planilhas por evento, que conheço de cor. Trocar de ferramenta no meio da temporada, com casamentos abertos, dá mais trabalho do que parece na oferta.",
+  "objection": "Não vou migrar cronograma e parcelas de vários casamentos ao mesmo tempo, justamente no mês em que não tenho folga. Se der errado, quem paga o erro é o casal.",
+  "would_change_my_mind": "Ver o link do fornecedor funcionando num casamento real, sem eu precisar importar nada, e continuar usando a planilha do lado.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

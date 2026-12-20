@@ -1,0 +1,13 @@
+{
+  "id": "P067",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso Excel y WhatsApp, y con menos de 10 bodas al año no siento que me falte una herramienta. Pagar 290 al mes por algo que todavía no me hace falta no me convence.",
+  "objection": "¿Realmente voy a usar el panel todos los meses o lo voy a dejar de lado como me pasó con otros programas? Con pocas bodas, el costo mensual no se justifica.",
+  "would_change_my_mind": "Que me demuestren que el enlace para el proveedor me ahorra llamadas y mensajes de último minuto en una boda real que yo ya tenga agendada.",
+  "price_too_cheap": 40,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 320
+}

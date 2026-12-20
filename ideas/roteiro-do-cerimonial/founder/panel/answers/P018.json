@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho o Assessoria VIP e uso todo dia com 3 a 8 casamentos abertos. Trocar de ferramenta no meio de um evento dá trabalho e risco de perder parcela ou fornecedor.",
+  "objection": "Migrar tudo para um painel novo no meio dos casamentos que já estão em andamento, e confiar que o link do fornecedor não vai mostrar o orçamento do casal.",
+  "would_change_my_mind": "Se o Assessoria VIP não juntasse as parcelas a vencer de todos os eventos numa tela só, e o novo fizesse isso sem eu precisar redigitar nada.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 150
+}

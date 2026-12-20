@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso a Assessoria VIP e me viro bem com ela. Com até 10 casamentos por ano, trocar de ferramenta agora dá mais trabalho do que resolve; a única coisa que eu testaria é o plano grátis num casamento real.",
+  "objection": "Recadastrar tudo: eu teria que digitar meus eventos, fornecedores e parcelas de novo, e não sei se compensa o trabalho de migrar.",
+  "would_change_my_mind": "Importar minhas planilhas e eventos atuais sem digitar de novo, e ver o link do fornecedor funcionar num casamento real sem ele reclamar.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 90,
+  "price_too_expensive": 130
+}

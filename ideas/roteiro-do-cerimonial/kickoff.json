@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "product": {
+    "name": "",
+    "tagline": "",
+    "problem": "Cerimonialista que toca vários casamentos ao mesmo tempo guarda checklist, fornecedores e parcelas em planilhas e manda o cronograma do dia em PDF no WhatsApp; o roteiro muda na véspera, os fornecedores ficam com versões diferentes e parcelas vencem sem ela ver.",
+    "audience": "Cerimonialista ou equipe de até 5 pessoas, com 10 a 30 casamentos por ano e 3 a 8 eventos abertos ao mesmo tempo (persona: Marina, 38, autônoma). Os fornecedores abrem o cronograma de graça, sem conta.",
+    "valueProposition": "",
+    "mode": "subscription",
+    "pricing": "",
+    "successMetric": "",
+    "outOfScope": "",
+    "competitors": "planning.wedding (grátis; link do projeto inteiro)\nAssessoria VIP (app de iPhone e iPad; US$ 10,99 a 26,99 por mês)\nAisle Planner (US$ 54,99 a 74,99 por mês; só inglês)\nZennvue (US$ 39 por mês)\nDeskWedding (US$ 29 a 59 por mês)\nWedAssist (app de iPhone)",
+    "defaultLocale": "pt-br"
+  },
+  "features": {
+    "onboarding": true,
+    "payments": false,
+    "organizations": false,
+    "notifications": true,
+    "uploads": false,
+    "magicLink": false,
+    "emails": true,
+    "analytics": false
+  },
+  "roles": [
+    {
+      "name": "Usuário",
+      "description": "Usa o produto no painel comum."
+    },
+    {
+      "name": "Admin",
+      "description": "Gerencia usuários e acompanha a operação."
+    }
+  ],
+  "rules": "",
+  "entities": [],
+  "flows": [],
+  "screens": [],
+  "brand": {
+    "primaryColor": "#18181b",
+    "accentColor": "#f4f4f5",
+    "radius": "md",
+    "font": "Geist",
+    "style": "minimal",
+    "tone": "",
+    "references": "",
+    "logoUrl": ""
+  }
+}

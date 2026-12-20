@@ -1,0 +1,13 @@
+{
+  "id": "P065",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho o Assessoria VIP e resolvo tudo no grupo de WhatsApp de cada evento. Trocar de ferramenta no meio do ano, com eventos abertos, dá mais trabalho do que o painel economiza.",
+  "objection": "Não quero migrar cronogramas, checklists e pagamentos de eventos que já estão em andamento para outra plataforma, nem ensinar fornecedores a abrir um link novo.",
+  "would_change_my_mind": "Ver que o link do cronograma funciona de verdade para os fornecedores e que o aviso de mudança de horário no WhatsApp economiza tempo real em uma boda que eu já esteja organizando.",
+  "price_too_cheap": 40,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 600
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P059",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mis hojas de cálculo por evento y las reviso cada lunes; no me veo migrando todo a otra herramienta por una suscripción mensual. Si me sirviera, lo probaría con el evento gratis, pero no pagaría ese mes.",
+  "objection": "Que me obligue a pasar todos mis eventos y pagos al panel y después me quede atada a pagar aunque no tenga bodas; lo de pausar suena bien, pero hay que confiar en que no me cobren ni pierda mis datos.",
+  "would_change_my_mind": "Que pueda importar mis planillas tal cual y que el enlace para el proveedor funcione sin problemas en una boda real, sin que me pidan que se registre.",
+  "price_too_cheap": 50,
+  "price_cheap": 150,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

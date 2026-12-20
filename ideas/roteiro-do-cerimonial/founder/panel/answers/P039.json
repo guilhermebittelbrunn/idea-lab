@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu tenho as minhas planilhas por evento e mando o cronograma em PDF no grupo de cada fornecedor. Não vejo motivo para largar isso e recadastrar tudo, ainda mais sendo só uma das poucas festas que faço por ano.",
+  "objection": "Não sei se vale o trabalho de passar todos os meus eventos para outro sistema. Se eu gastar umas horas migrando e depois ele não funcionar bem no dia do casamento, perdi tempo e dinheiro.",
+  "would_change_my_mind": "Se eu testasse no grátis num casamento real e visse que o link do cronograma poupa mensagens e erros de horário com os fornecedores, eu consideraria pagar.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P074",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ya tengo el primer pensamiento: planning.wedding es gratis, y como soy principiante con pocas bodas al año, no veo por qué pagar 290 pesos al mes por algo que hoy resuelvo en mi grupo de WhatsApp. Pagar cada mes también me da miedo cuando el ingreso es irregular.",
+  "objection": "Por qué pagar si hay una opción gratis que ya conozco, y si el panel va a ser más útil que el grupo de WhatsApp con mis proveedores.",
+  "would_change_my_mind": "Que el plan gratis me dejara llevar 3 o más eventos a la vez, así podría probarlo con bodas reales sin pagar.",
+  "price_too_cheap": 40,
+  "price_cheap": 120,
+  "price_expensive": 200,
+  "price_too_expensive": 250
+}

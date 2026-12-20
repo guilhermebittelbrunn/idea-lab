@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha raiz já faz o que preciso e eu conferiria os pagamentos nela toda segunda de qualquer jeito. Não vejo motivo para pagar mensalidade para migrar o que funciona, mesmo que o link para fornecedor seja útil.",
+  "objection": "Não sei se os fornecedores vão abrir o link de cronograma e se eles vão confiar mais nele do que no WhatsApp que já uso. Se ninguém usar, a ferramenta vira mais uma coisa para manter.",
+  "would_change_my_mind": "Testar no grátis num casamento real e ver que o link de cronograma evita as mensagens de última hora que hoje me tomam o dia.",
+  "price_too_cheap": 19,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 120
+}

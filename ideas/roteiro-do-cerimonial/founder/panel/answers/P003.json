@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso planilha e WhatsApp e isso funciona com os meus 10 casamentos por ano. Não pago R$ 79 por mês por um painel novo só porque ele promete organizar mais, ainda mais sendo iniciante.",
+  "objection": "Não conheço nenhuma cerimonialista de confiança que use isso. Sem indicação de colega, não me sinto seguro para trocar a planilha por algo desconhecido.",
+  "would_change_my_mind": "Uma colega de confiança usando de verdade e me contando que o link do fornecedor economizou tempo nas semanas de casamento.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

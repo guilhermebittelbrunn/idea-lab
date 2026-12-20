@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minhas planilhas por evento já funcionam e eu sei onde está cada coisa. Largar isso para um painel novo, com 3 a 8 casamentos abertos, dá trabalho e medo de perder dado no meio de um evento. R$ 79 por mês em mês parado ainda pesa.",
+  "objection": "Passar tudo para outro sistema no meio da temporada e confiar que o fornecedor vai abrir o link e ler o horário certo.",
+  "would_change_my_mind": "Importar minhas planilhas em um clique e ver, num casamento real do teste grátis, que o link do fornecedor me poupa ligações de última hora.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 65,
+  "price_too_expensive": 90
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P052",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Llevo mis bodas en hojas de cálculo y me funcionan. Con menos de 10 bodas al año, pagar 290 al mes por una herramienta nueva me parece mucho para lo que me resuelve hoy, y migrar todo a otro sistema me da pereza.",
+  "objection": "Que me quite tiempo pasar todos mis eventos y proveedores a un panel nuevo, y que al final siga usando la hoja de todos modos.",
+  "would_change_my_mind": "Que el enlace del cronograma para proveedores ya me esté haciendo perder tiempo en mis bodas reales durante el mes gratis, y que pausar la suscripción sea de verdad sin complicaciones.",
+  "price_too_cheap": 40,
+  "price_cheap": 110,
+  "price_expensive": 230,
+  "price_too_expensive": 300
+}

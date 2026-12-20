@@ -1,0 +1,13 @@
+{
+  "id": "P068",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya llevo cada boda en mis hojas de cálculo y no quiero aprender otra herramienta en plena temporada. Con 10 bodas al año, 290 al mes se siente caro en los meses sin bodas, aunque se pueda pausar.",
+  "objection": "Tener que pasar todos mis eventos a una herramienta nueva justo cuando más trabajo tengo, y que el enlace de cronograma de los proveedores no funcione bien en su celular.",
+  "would_change_my_mind": "Probar la versión gratis en una boda real y ver que el enlace del cronograma me ahorra las llamadas y los mensajes de último minuto a los proveedores.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 250,
+  "price_too_expensive": 320
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso app e meus fornecedores estão acostumados com o PDF no grupo. Trocar no meio da temporada dá trabalho, então eu só testaria no grátis, num casamento real, antes de pagar qualquer coisa.",
+  "objection": "Se eu pagar R$ 79 e ficar com a assinatura parada nos meses sem casamento, vou sentir que paguei por nada; e não sei se o fornecedor vai abrir o link sem reclamar.",
+  "would_change_my_mind": "Ver o link do cronograma funcionando num casamento meu, com fornecedor abrindo sem cadastro e sem eu precisar explicar nada.",
+  "price_too_cheap": 25,
+  "price_cheap": 49,
+  "price_expensive": 89,
+  "price_too_expensive": 130
+}

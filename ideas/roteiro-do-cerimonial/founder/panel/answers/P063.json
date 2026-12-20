@@ -1,0 +1,13 @@
+{
+  "id": "P063",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo Assessoria VIP y mis hojas de cálculo por evento, y ya me sé mi sistema. Otra herramienta para pasar datos de bodas me suena a trabajo extra antes de que me dé algo nuevo.",
+  "objection": "¿Y si tengo que volver a cargar todo en otro sistema y luego no me sirve? Ya me costó armar lo que tengo y no quiero migrar a la mitad de la temporada.",
+  "would_change_my_mind": "Que me deje importar mis hojas de cálculo y que el enlace del cronograma para el proveedor funcione igual de bien que lo que ya uso con Assessoria VIP.",
+  "price_too_cheap": 40,
+  "price_cheap": 120,
+  "price_expensive": 330,
+  "price_too_expensive": 500
+}

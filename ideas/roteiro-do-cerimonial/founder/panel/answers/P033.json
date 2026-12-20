@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já resolvo tudo no grupo de WhatsApp e na planilha de pagamentos, e o planning.wedding é grátis. Não pago R$ 79 por mês para trocar um processo que funciona por um painel que eu não conheço.",
+  "objection": "Por que pagar se existe uma ferramenta grátis que faz parte do que eu preciso? E quanto tempo vou gastar para passar os casamentos abertos para um sistema novo no meio da temporada.",
+  "would_change_my_mind": "Testar no grátis, num casamento real, e ver que o link do cronograma para o fornecedor economiza ligações e que o aviso pelo WhatsApp funciona de verdade.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 120
+}

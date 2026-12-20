@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho planilha e grupo de WhatsApp por evento e funciona para mim. Pagar R$ 79 por mês para mudar uma rotina que já me atende não me parece necessário, ainda mais porque cada casamento é pouco tempo de uso.",
+  "objection": "Se eu migrar meus eventos abertos para um painel novo, perco o histórico que já está no WhatsApp e na planilha, e não sei se os fornecedores vão aceitar entrar num link em vez de continuar no grupo.",
+  "would_change_my_mind": "Ver o painel funcionando num casamento real, de graça, e os fornecedores de fato usando o link sem reclamar.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 79,
+  "price_too_expensive": 150
+}

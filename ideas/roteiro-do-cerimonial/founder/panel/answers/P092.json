@@ -1,0 +1,13 @@
+{
+  "id": "P092",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Llevo años con Excel y WhatsApp y me funciona con 3 a 8 bodas abiertas. Pagar 290 al mes por un panel nuevo solo lo haría si en la primera semana veo que me ahorra horas de mensajes y pagos.",
+  "objection": "¿Cuánto tiempo me ahorra de verdad frente a lo que ya hago? Si tengo que cargar todo otra vez en un sistema nuevo, pierdo tiempo en vez de ganarlo.",
+  "would_change_my_mind": "Probarlo gratis en una boda real y ver que el enlace del cronograma y el aviso por WhatsApp me quitan trabajo de verdad en la primera semana.",
+  "price_too_cheap": 40,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 500
+}

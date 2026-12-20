@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu só adoto ferramenta que uma cerimonialista de confiança já usa, e até agora ninguém me indicou esse. Hoje eu mando o cronograma em PDF no grupo de cada fornecedor e funciona; trocar isso por um sistema novo dá trabalho e eu tenho só poucos casamentos por ano.",
+  "objection": "Vou ter que cadastrar todos os meus eventos de novo e ainda aprender um sistema, só para mandar um cronograma que eu já mando por PDF.",
+  "would_change_my_mind": "Uma colega de confiança que eu conheço usando e recomendando no dia a dia.",
+  "price_too_cheap": 19,
+  "price_cheap": 35,
+  "price_expensive": 65,
+  "price_too_expensive": 99
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Llevo mis bodas en grupos de WhatsApp con cada proveedor y así me funciona. Pasar todo a un panel nuevo es un día entero de captura, y con 3 a 8 bodas abiertas no tengo ese día libre en una semana normal.",
+  "objection": "Que tenga que volver a capturar checklist, proveedores y pagos de cada boda antes de ver algún beneficio, y que el enlace del cronograma no reemplace a los grupos que ya tengo con cada proveedor.",
+  "would_change_my_mind": "Que importe mis eventos de WhatsApp o Excel en un clic y que en mi primera boda real el enlace del proveedor me ahorre al menos una llamada de cambio de hora.",
+  "price_too_cheap": 50,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 450
+}

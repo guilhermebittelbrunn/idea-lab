@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha por evento já funciona e eu confiro a de pagamentos toda segunda. Pagar para cadastrar tudo de novo no sistema de outra pessoa me parece trabalho dobrado, e não vejo o que ganho que compense largar o que eu uso.",
+  "objection": "Dar trabalho para recadastrar meus eventos. Se eu tenho que digitar todos os fornecedores e parcelas de novo, perco uma semana antes de ver algum benefício.",
+  "would_change_my_mind": "Importar a minha planilha atual com um clique, sem digitar nada, e mostrar que as parcelas a vencer aparecem sozinhas na segunda-feira.",
+  "price_too_cheap": 15,
+  "price_cheap": 45,
+  "price_expensive": 110,
+  "price_too_expensive": 160
+}

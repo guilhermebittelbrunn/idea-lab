@@ -1,0 +1,13 @@
+{
+  "id": "P058",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso Excel y WhatsApp, funciona. Ya tengo Assessoria VIP y planning.wedding con mis bodas, y cambiar todo en medio de la temporada me da flojera.",
+  "objection": "Si ya tengo mis bodas en otra herramienta, ¿cuánto me cuesta migrar todo y cuánto tiempo pierdo antes de que me sirva?",
+  "would_change_my_mind": "Probarlo gratis en una boda real, con mis propios proveedores abriendo el enlace sin registrarse y sin que tengan que aprender nada, y que me deje importar mis eventos actuales.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 500
+}

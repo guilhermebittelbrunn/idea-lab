@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu resolvo tudo no grupo de WhatsApp de cada evento e meus fornecedores já estão acostumados com isso. No mês do casamento não tenho tempo de recadastrar eventos numa ferramenta nova.",
+  "objection": "Mais um sistema para alimentar em plena semana de casamento, e os fornecedores vão continuar mandando mensagem no WhatsApp de qualquer jeito.",
+  "would_change_my_mind": "Testar no evento gratuito e ver que o link do cronograma tira mensagens do grupo sem eu precisar digitar tudo de novo.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 150
+}

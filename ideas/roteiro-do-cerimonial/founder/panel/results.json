@@ -1,0 +1,260 @@
+{
+ "business": "Roteiro do Cerimonial: painel web para a cerimonialista tocar vários casamentos",
+ "seed": 377228,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 4,
+ "passes": 96,
+ "buy_rate": 0.04,
+ "by_segment": [
+  [
+   "Estabelecida (10 a 30 casamentos por ano)",
+   45,
+   0.06666666666666667
+  ],
+  [
+   "Equipe pequena de assessoria",
+   15,
+   0.06666666666666667
+  ],
+  [
+   "Iniciante (até 10 casamentos por ano)",
+   40,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Curiosa por ferramenta",
+   15,
+   0.2
+  ],
+  [
+   "Grupo de WhatsApp",
+   20,
+   0.05
+  ],
+  [
+   "Planilha raiz",
+   22,
+   0.0
+  ],
+  [
+   "Indica por colega",
+   10,
+   0.0
+  ],
+  [
+   "Já usa um app",
+   18,
+   0.0
+  ],
+  [
+   "Cética com mensalidade",
+   15,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$122,000 and up",
+   34,
+   0.08823529411764706
+  ],
+  [
+   "$54,000 to $122,000",
+   33,
+   0.030303030303030304
+  ],
+  [
+   "under $54,000",
+   33,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   76,
+   [
+    "Minha planilha raiz já faz o que preciso e eu conferiria os pagamentos nela toda segunda de qualquer jeito. Não vejo motivo para pagar mensalidade para migrar o que funciona, mesmo que o link para fornecedor seja útil.",
+    "Já uso planilha e WhatsApp e isso funciona com os meus 10 casamentos por ano. Não pago R$ 79 por mês por um painel novo só porque ele promete organizar mais, ainda mais sendo iniciante."
+   ],
+   [
+    "P001",
+    "P003"
+   ]
+  ],
+  [
+   "trust",
+   15,
+   [
+    "Eu só adoto ferramenta que uma cerimonialista de confiança já usa, e até agora ninguém me indicou esse. Hoje eu mando o cronograma em PDF no grupo de cada fornecedor e funciona; trocar isso por um sistema novo dá trabalho e eu tenho só poucos casamentos por ano.",
+    "Meu primeiro pensamento foi o de sempre: fornecedor não vai abrir link, prefere PDF no WhatsApp. Eu resolvo tudo num grupo de WhatsApp por evento, e um painel novo só entra se os fornecedores de fato usarem; não pago por isso antes de ver isso acontecer num casamento real."
+   ],
+   [
+    "P002",
+    "P009"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Com até 10 casamentos por ano, eu não tenho vários eventos abertos ao mesmo tempo. Pagar R$ 79 por mês por capacidade de 10 eventos ativos é pagar por uma coisa que eu não uso.",
+    "Tengo pocas bodas al año y casi nunca dos a la vez. Con un solo evento el plan gratis me basta, así que no veo por qué pagar 290 al mes en un mes sin bodas."
+   ],
+   [
+    "P004",
+    "P060"
+   ]
+  ],
+  [
+   "price",
+   2,
+   [
+    "Sou iniciante, faço até 10 casamentos por ano, e o planning.wedding é grátis. Pagar R$ 79 por mês para organizar um ou dois eventos por vez não se justifica para mim agora.",
+    "Ya tengo el primer pensamiento: planning.wedding es gratis, y como soy principiante con pocas bodas al año, no veo por qué pagar 290 pesos al mes por algo que hoy resuelvo en mi grupo de WhatsApp. Pagar cada mes también me da miedo cuando el ingreso es irregular."
+   ],
+   [
+    "P025",
+    "P074"
+   ]
+  ],
+  [
+   "timing",
+   1,
+   [
+    "A dor é real, eu vivo no WhatsApp com fornecedor no mês de casamento. Mas não pago antes de rodar num casamento de verdade; começaria pelo grátis e só assinaria quando tivesse um evento aberto pedindo."
+   ],
+   [
+    "P048"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "convenience",
+   3,
+   [
+    "Com 3 a 8 casamentos abertos, o cronograma vive espalhado em planilha e grupo de WhatsApp, e ver as parcelas de todos os eventos numa tela só me poupava tempo. Testaria no grátis com um casamento real antes de pagar.",
+    "Tengo entre 3 y 8 bodas abiertas y cada pago, proveedor y cambio de hora lo tengo que volver a capturar en otro lado. Si el cronograma llega solo a cada proveedor, eso me quita trabajo de encima, así que pagaría los 290 para ver si funciona."
+   ],
+   [
+    "P015",
+    "P066"
+   ]
+  ],
+  [
+   "need",
+   1,
+   [
+    "Hoje o cronograma vira PDF em cada grupo de WhatsApp, e com cinco casamentos abertos isso se perde. Se o link evita um fornecedor chegar no horário errado uma vez, R$ 79 num mês cheio se paga."
+   ],
+   [
+    "P032"
+   ]
+  ]
+ ],
+ "flip": [
+  "Testar no grátis num casamento real e ver que o link de cronograma evita as mensagens de última hora que hoje me tomam o dia.",
+  "Uma colega de confiança que eu conheço usando e recomendando no dia a dia.",
+  "Uma colega de confiança usando de verdade e me contando que o link do fornecedor economizou tempo nas semanas de casamento.",
+  "Ver o link do fornecedor funcionando num casamento real, no grátis, e perceber que ele me poupa várias mensagens por dia nas semanas de evento.",
+  "Ver o link do cronograma funcionando num casamento meu, com fornecedor abrindo sem cadastro e sem eu precisar explicar nada.",
+  "Uma cerimonialista que eu conheço dizer que usou num casamento real e que o fornecedor abriu o link sem dificuldade e viu a versão certa do cronograma.",
+  "Ver o link do fornecedor funcionando num casamento real, sem eu precisar importar nada, e continuar usando a planilha do lado.",
+  "Ver o link funcionando com um fornecedor real num casamento meu, sem ele precisar cadastrar nada, e as parcelas saírem prontas sem eu redigitar a planilha.",
+  "Ver um fornecedor real abrindo o link do cronograma num casamento de teste, sem cadastro, e confirmando que viu a versão atual.",
+  "Uma colega de confiança usar e recomendar, ou testar no grátis num casamento real e ver que o link do fornecedor poupa mensagens no WhatsApp sem dar erro.",
+  "Importar os eventos que já tenho no Assessoria VIP sem retrabalho e ver o link do cronograma funcionando num casamento real durante o teste grátis.",
+  "Testar no casamento grátis e ver na primeira semana que o link do fornecedor e o aviso no WhatsApp me poupam ligações e retrabalho, sem perder o que já tenho no Assessoria VIP.",
+  "Um fornecedor de verdade abrir o link no casamento de teste, sem cadastro, e aceitar o aviso de mudança pelo botão do WhatsApp.",
+  "Uma cerimonialista de confiança me mostrar o painel rodando num casamento dela, com o link do fornecedor funcionando e sem eu precisar digitar tudo do zero.",
+  "Se eu pudesse importar meus eventos e fornecedores do Assessoria VIP sem redigitar, e o link do fornecedor provasse que reduz os avisos de última hora.",
+  "Testar no meu próprio casamento, com meus dados, e ver que o link do fornecedor e o aviso de WhatsApp me poupam tempo de verdade toda semana.",
+  "Se o Assessoria VIP não juntasse as parcelas a vencer de todos os eventos numa tela só, e o novo fizesse isso sem eu precisar redigitar nada.",
+  "Importar meus eventos e fornecedores do Assessoria VIP em poucos minutos, sem recadastrar nada.",
+  "Testar num casamento real e ver que os fornecedores abrem o link sem reclamar e que o botão do WhatsApp me poupa tempo de verdade nas mudanças de horário.",
+  "Testar no grátis, num casamento real, e ver que o aviso de WhatsApp com o horário novo evitou ligações e mensagens perdidas na primeira semana.",
+  "Testar no evento grátis e ver na primeira semana a lista de parcelas a vencer e o link do fornecedor funcionando, com pouco trabalho de digitação.",
+  "Ver o painel funcionando num casamento real, de graça, e os fornecedores de fato usando o link sem reclamar.",
+  "Um fornecedor usar o link num casamento meu, ver o horário atualizado sem me ligar e eu perceber que caiu o número de mensagens de última hora no WhatsApp.",
+  "Se eu passar a ter três ou mais casamentos abertos ao mesmo tempo e o cronograma por link substituir de fato os PDFs que mando no grupo de cada fornecedor.",
+  "Testar no meu casamento real com a versão grátis e ver um fornecedor abrir o link, achar o cronograma e não me ligar para perguntar o horário.",
+  "Testar no grátis num casamento real e ver que o fornecedor abre o link sem cadastro e recebe o aviso pelo WhatsApp sem complicação.",
+  "Importar minhas planilhas e eventos atuais sem digitar de novo, e ver o link do fornecedor funcionar num casamento real sem ele reclamar.",
+  "Testar no grátis, num casamento real, e ver que os fornecedores abrem o link sem reclamar e sem me dar trabalho extra.",
+  "Testar no evento gratuito e ver que o link do cronograma tira mensagens do grupo sem eu precisar digitar tudo de novo.",
+  "Um casamento de teste grátis em que o fornecedor abre o link, vê só o que é dele e recebe o aviso de mudança sem eu explicar nada.",
+  "Testar no grátis, num casamento real, e ver que o link do cronograma para o fornecedor economiza ligações e que o aviso pelo WhatsApp funciona de verdade.",
+  "Eu usar o grátis num casamento inteiro e ver que o link do cronograma e o botão do WhatsApp poupam tempo de verdade na semana, sem eu precisar reconferir nada.",
+  "Testar no evento grátis, importar uma planilha minha de verdade e ver que o link do fornecedor e a tela de parcelas a vencer substituem a conferência de segunda.",
+  "Ver o link do fornecedor funcionando sem falha num casamento real, na versão grátis, e poder importar o que já tenho do Assessoria VIP sem redigitar tudo.",
+  "Uma cerimonialista de confiança me contar que usou num casamento real, com fornecedores que abriram o link sem problema.",
+  "Ver na primeira semana, no casamento de teste, que as parcelas a vencer e o aviso de mudança de horário me pouparam tempo de verdade e que os fornecedores abriram o link sem reclamar.",
+  "Se eu testasse no grátis num casamento real e visse que o link do cronograma poupa mensagens e erros de horário com os fornecedores, eu consideraria pagar.",
+  "Se eu conseguisse importar minhas planilhas atuais e ver o resultado num casamento real, sem precisar recadastrar nada.",
+  "Uma colega de confiança que já usa o Roteiro em casamentos reais e me recomenda.",
+  "Se eu testar no Grátis num casamento real e ver que o link do cronograma economiza as mensagens de última hora com os fornecedores, sem eu precisar reescrever tudo.",
+  "Se o plano grátis num casamento real mostrar que o link do fornecedor me poupa tempo de WhatsApp na primeira semana, e eu puder pausar sem complicação.",
+  "Ver, num casamento real do grátis, que o link do fornecedor e o botão de WhatsApp evitam ligações de mudança de horário que hoje me tomam tempo.",
+  "Importar a minha planilha atual com um clique, sem digitar nada, e mostrar que as parcelas a vencer aparecem sozinhas na segunda-feira.",
+  "Se eu testasse de graça num casamento real e visse que o fornecedor abre o link sem reclamar e que as parcelas a vencer aparecem sozinhas, sem eu precisar conferir a planilha de pagamentos toda segunda.",
+  "Ver um fornecedor real abrir o link, confirmar o horário sem me ligar, e eu conseguir importar a minha planilha atual sem redigitar.",
+  "Um casamento real rodando no grátis, com os fornecedores abrindo o link e o aviso de mudança de horário chegando sem atrito.",
+  "Importar minhas planilhas em um clique e ver, num casamento real do teste grátis, que o link do fornecedor me poupa ligações de última hora.",
+  "Ver num casamento real que o link do fornecedor economiza ligação e mensagem de última hora, e ter a garantia de que o orçamento do casal não aparece para ninguém de fora.",
+  "Probar con una boda real y ver que el enlace del proveedor funciona sin que él tenga que registrarse.",
+  "Que el enlace del cronograma para proveedores ya me esté haciendo perder tiempo en mis bodas reales durante el mes gratis, y que pausar la suscripción sea de verdad sin complicaciones.",
+  "Se eu testar no 1 evento gratuito numa boda real e o link do cronograma funcionar melhor que o PDF no grupo, eu consideraria assinar.",
+  "Que pueda pasar mis eventos actuales sin volver a capturarlos y probarlo en una boda real con el plan gratis, sin riesgo, y que los proveedores confirmen que lo abrieron sin problemas.",
+  "Que otra cerimonialista de confianza me diga que lo usa en sus bodas y que le ahorró horas de coordinación en una boda real.",
+  "Que un proveedor me confirme que abre el enlace sin problemas y que el aviso por WhatsApp me ahorra horas reales cada semana en una boda real.",
+  "Que un proveedor real abriera el enlace sin pedirle nada y que el cambio de hora le llegara solo, sin que yo tenga que avisarle a mano; eso lo probaría en una boda con el evento gratis.",
+  "Probarlo gratis en una boda real, con mis propios proveedores abriendo el enlace sin registrarse y sin que tengan que aprender nada, y que me deje importar mis eventos actuales.",
+  "Que pueda importar mis planillas tal cual y que el enlace para el proveedor funcione sin problemas en una boda real, sin que me pidan que se registre.",
+  "Que en mi primera boda de pago, con varios eventos abiertos a la vez, el cronograma por enlace me ahorre llamadas y mensajes que hoy hago a mano.",
+  "Que me dejen probarlo en una boda real con mis propios datos, sin tener que migrar nada, y que un proveedor me confirme que abrió el enlace sin registrarse.",
+  "Que en la prueba gratis de un evento real pueda importar mis datos en media hora y que el enlace del cronograma funcione sin que los proveedores tengan que registrarse.",
+  "Que me deje importar mis hojas de cálculo y que el enlace del cronograma para el proveedor funcione igual de bien que lo que ya uso con Assessoria VIP.",
+  "Que pueda exportar todo a Excel sin perder nada, y que probado en una boda real el enlace de cronograma para proveedores me ahorre llamadas de último minuto.",
+  "Ver que o link do cronograma funciona de verdade para os fornecedores e que o aviso de mudança de horário no WhatsApp economiza tempo real em uma boda que eu já esteja organizando.",
+  "Que me demuestren que el enlace para el proveedor me ahorra llamadas y mensajes de último minuto en una boda real que yo ya tenga agendada.",
+  "Probar la versión gratis en una boda real y ver que el enlace del cronograma me ahorra las llamadas y los mensajes de último minuto a los proveedores.",
+  "Que en la prueba gratis de una boda real el enlace del proveedor funcione sin que ellos tengan que registrarse y que el aviso por WhatsApp me ahorre llamadas de verdad.",
+  "Que en una boda real el enlace del cronograma funcione sin que el proveedor tenga que registrarse y que el aviso de WhatsApp me ahorre llamadas, y que pueda importar lo que ya tengo.",
+  "Que funcione bien en una boda real con el plan gratis y que el enlace del cronograma sea más fácil para mis proveedores que el PDF en el grupo.",
+  "Que el enlace del cronograma para proveedores haga algo que el Assessoria VIP no hace, y que lo pueda probar en una boda real sin pasar mis datos antes.",
+  "Ver en una boda real que mis proveedores abren el enlace sin pedir nada, y que el cronograma se actualiza solo cuando cambia la hora.",
+  "Que el plan gratis me dejara llevar 3 o más eventos a la vez, así podría probarlo con bodas reales sin pagar.",
+  "Que en el evento gratis el enlace del proveedor me quite mensajes de WhatsApp de verdad y el proveedor no tenga que registrarse ni ver el presupuesto de la pareja.",
+  "Ver que dos o tres proveedores míos abrieron el enlace en una boda real y que el aviso de WhatsApp les llegó sin que tuviera que reenviar nada.",
+  "Uma colega de confiança me dizer que usa com as bodas dela e que os proveedores abrem o enlace sem reclamar.",
+  "Que en la prueba gratis de una boda real me ahorre tiempo desde la primera semana, sobre todo con los pagos por vencer.",
+  "Que una boda real salga mejor gracias al panel, y que el enlace del cronograma haga que los proveedores dejen de escribirme cada vez que cambia algo.",
+  "Que en la prueba gratis de una boda real me muestre que los pagos por vencer y los cambios de horario llegan solos a los proveedores, y que me ahorra horas cada semana.",
+  "Probarlo en una boda real con el plan gratis y ver que los proveedores abren el enlace sin pedirme ayuda y que el aviso de WhatsApp les llega bien.",
+  "Que el enlace del cronograma por proveedor me ahorre de verdad los mensajes de cambio de hora en una boda real, sin que me quite tiempo.",
+  "Que me pase mis datos de Assessoria VIP sin tener que volver a capturarlos y que lo pruebe en una boda real sin riesgo; el enlace del cronograma para los proveedores sí me interesa mucho.",
+  "Que en la prueba gratuita de una boda real me quite horas de coordinación con proveedores y que los pagos por vencer me avisen a tiempo.",
+  "Probarlo gratis en una boda real y ver que el enlace del cronograma para proveedores les ahorra llamadas y mensajes de último minuto, y que puedo importar lo que ya tengo.",
+  "Que en la primera semana, con una boda real en el plan gratis, vea que me ahorra horas de seguimiento de pagos y cambios de horario con los proveedores.",
+  "Que importara mis planillas o mis eventos actuales de forma automática, y que los proveedores realmente abrieran el enlace sin quejarse.",
+  "Que en la prueba gratis de una boda real vea que el enlace del proveedor y el aviso de WhatsApp me quitan llamadas y mensajes, y que pueda pausar sin líos.",
+  "Probar la versión gratis en una boda real y ver que el enlace del cronograma funciona para los proveedores sin que tengan que registrarse.",
+  "Que el enlace del cronograma funcione de verdad para mis proveedores y me ahorre los mensajes de WhatsApp de último minuto, probado en una boda real con el plan gratis.",
+  "Que después de probarlo en una boda real, el enlace del cronograma para proveedores me ahorre las llamadas de último minuto, y pueda pasar un evento de Assessoria VIP sin volver a capturar todo.",
+  "Probarlo gratis en una boda real y ver que el enlace del cronograma y el aviso por WhatsApp me quitan trabajo de verdad en la primera semana.",
+  "Que pueda importar mis eventos y proveedores desde Assessoria VIP sin volver a capturarlos, y que la prueba gratis en una boda real me demuestre que me ahorra tiempo de verdad.",
+  "Uma colega de confiança que tenha usado em duas ou três bodas e me diga que o link do proveedor funcionou sem dor de cabeça.",
+  "Que importe mis eventos de WhatsApp o Excel en un clic y que en mi primera boda real el enlace del proveedor me ahorre al menos una llamada de cambio de hora.",
+  "Que el enlace del cronograma le ahorre de verdad las llamadas y mensajes a proveedores en una boda real, y que lo pueda probar sin pagar antes de decidir.",
+  "Que me dejara importar lo que ya tengo en Assessoria VIP sin rehacer nada y que los proveedores abrieran el enlace sin que yo tuviera que explicarles nada.",
+  "Tener tres o cuatro bodas activas al mismo tiempo y que el Excel empiece a fallar con los pagos por vencer. Con eso ya pagaría.",
+  "Probarlo gratis en una boda real y comprobar que me ahorra tiempo de verdad sin perder nada de lo que ya tengo en la hoja."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 100
+}

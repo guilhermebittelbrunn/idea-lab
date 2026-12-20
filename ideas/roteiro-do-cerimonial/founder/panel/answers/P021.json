@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já tenho o Assessoria VIP e ele faz o básico. Não vou pagar R$ 79 por mês por um painel novo sem ver antes que ele me economiza tempo de verdade numa semana comum. O link para fornecedor também me preocupa: eu teria de convencer cada um deles a usar.",
+  "objection": "Tenho medo de trocar uma ferramenta que funciona por outra que eu não conheço, e de passar o trabalho de cadastro e de convencimento para os fornecedores.",
+  "would_change_my_mind": "Testar no grátis, num casamento real, e ver que o aviso de WhatsApp com o horário novo evitou ligações e mensagens perdidas na primeira semana.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

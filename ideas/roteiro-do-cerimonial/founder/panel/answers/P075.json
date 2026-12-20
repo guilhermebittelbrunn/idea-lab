@@ -1,0 +1,13 @@
+{
+  "id": "P075",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Mando el cronograma en PDF por el grupo de cada proveedor y me funciona. El enlace por proveedor sí me ahorraría mensajes, pero no pago 290 al mes por algo que todavía no he visto en una boda mía; primero lo pruebo con el evento gratis.",
+  "objection": "planning.wedding es gratis. Si hay algo gratis que hace lo básico, ¿por qué pagar?",
+  "would_change_my_mind": "Que en el evento gratis el enlace del proveedor me quite mensajes de WhatsApp de verdad y el proveedor no tenga que registrarse ni ver el presupuesto de la pareja.",
+  "price_too_cheap": 40,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 600
+}

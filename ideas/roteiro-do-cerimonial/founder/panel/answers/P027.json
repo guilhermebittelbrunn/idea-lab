@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso o Assessoria VIP e estou acostumada com ele. Com 3 a 8 casamentos abertos, trocar de sistema no meio do ano dá trabalho, e eu não vejo nada aqui que me faça migrar agora.",
+  "objection": "Pagar R$ 79 por mês para migrar tudo, e ainda não ter certeza de que os fornecedores vão abrir o link e usar o cronograma.",
+  "would_change_my_mind": "Testar no grátis num casamento real e ver que o fornecedor abre o link sem cadastro e recebe o aviso pelo WhatsApp sem complicação.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 150
+}

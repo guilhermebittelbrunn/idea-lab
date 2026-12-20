@@ -1,0 +1,13 @@
+{
+  "id": "P053",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho o Assessoria VIP e uso há tempo. Mudar de ferramenta no meio das bodas dá trabalho e eu não tenho tempo para aprender outra coisa agora.",
+  "objection": "Não quero refazer o cadastro de todos os meus eventos e fornecedores num sistema novo, com a agenda de casamentos correndo.",
+  "would_change_my_mind": "Se eu testar no 1 evento gratuito numa boda real e o link do cronograma funcionar melhor que o PDF no grupo, eu consideraria assinar.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 230,
+  "price_too_expensive": 350
+}

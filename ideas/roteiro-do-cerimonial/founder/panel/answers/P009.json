@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu primeiro pensamento foi o de sempre: fornecedor não vai abrir link, prefere PDF no WhatsApp. Eu resolvo tudo num grupo de WhatsApp por evento, e um painel novo só entra se os fornecedores de fato usarem; não pago por isso antes de ver isso acontecer num casamento real.",
+  "objection": "Fornecedor não vai abrir link. Se o cronograma não chegar a quem precisa dele, eu continuo mandando PDF e o painel vira mais um lugar para atualizar.",
+  "would_change_my_mind": "Ver um fornecedor real abrindo o link do cronograma num casamento de teste, sem cadastro, e confirmando que viu a versão atual.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

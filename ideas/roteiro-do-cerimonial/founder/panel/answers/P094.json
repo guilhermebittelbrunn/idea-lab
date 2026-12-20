@@ -1,0 +1,13 @@
+{
+  "id": "P094",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya uso Assessoria VIP y estoy acostumbrado a su forma de trabajar. Con 10 bodas al año no tengo un problema de volumen que me obligue a cambiar; cambiar de herramienta en plena temporada me daría más trabajo que ganar.",
+  "objection": "Tendría que volver a cargar todos mis eventos, proveedores y pagos en otra herramienta, justo cuando ya tengo varias bodas abiertas. No veo claro que el ahorro compense ese cambio.",
+  "would_change_my_mind": "Que pueda importar mis eventos y proveedores desde Assessoria VIP sin volver a capturarlos, y que la prueba gratis en una boda real me demuestre que me ahorra tiempo de verdad.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

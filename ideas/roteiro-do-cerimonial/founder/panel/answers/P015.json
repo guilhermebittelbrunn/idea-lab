@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Com 3 a 8 casamentos abertos, o cronograma vive espalhado em planilha e grupo de WhatsApp, e ver as parcelas de todos os eventos numa tela só me poupava tempo. Testaria no grátis com um casamento real antes de pagar.",
+  "objection": "Não quero mais um lugar para cadastrar tudo. Se o fornecedor não abrir o link sem cadastro ou se eu tiver que retrabalhar a planilha, abandono em uma semana.",
+  "would_change_my_mind": "Se o link do fornecedor não funcionar direto no celular dele, na primeira tentativa, no meu teste grátis.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 120,
+  "price_too_expensive": 180
+}

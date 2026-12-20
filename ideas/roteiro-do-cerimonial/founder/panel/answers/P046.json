@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho minhas planilhas por evento e o WhatsApp com fornecedor, e funciona. Para mudar eu teria que recadastrar tudo e aprender outra ferramenta no meio da temporada, e isso não compensa só para ver um cronograma com link.",
+  "objection": "Não sei se o link do fornecedor vai ser de fato usado pelos fornecedores ou se eles vão continuar me mandando mensagem no WhatsApp pedindo a planilha. Se eu ainda tiver que ficar mandando aviso, o painel só me dá trabalho a mais.",
+  "would_change_my_mind": "Se eu testasse de graça num casamento real e visse que o fornecedor abre o link sem reclamar e que as parcelas a vencer aparecem sozinhas, sem eu precisar conferir a planilha de pagamentos toda segunda.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 65,
+  "price_too_expensive": 90
+}

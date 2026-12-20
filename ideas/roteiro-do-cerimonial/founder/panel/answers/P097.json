@@ -1,0 +1,13 @@
+{
+  "id": "P097",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo Assessoria VIP y con eso organizo mis bodas. Cambiar de herramienta en plena temporada me da pereza, y 290 al mes por otra app encima de lo que ya pago no lo justifico.",
+  "objection": "¿Me compensa migrar mis eventos abiertos y aprender otra herramienta en plena temporada, o me quedo con lo que ya uso?",
+  "would_change_my_mind": "Que el enlace del cronograma le ahorre de verdad las llamadas y mensajes a proveedores en una boda real, y que lo pueda probar sin pagar antes de decidir.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 500
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P064",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Tengo mis hojas de cálculo por evento y me funcionan. Pagar 290 al mes por algo que ya hago con Excel, y además encontrar planning.wedding gratis, me parece difícil de justificar.",
+  "objection": "¿Vale la pena cambiar planillas que ya conozco por un panel nuevo? Tardaría semanas en pasar todos mis eventos y no sé si me ahorraría tiempo de verdad.",
+  "would_change_my_mind": "Que pueda exportar todo a Excel sin perder nada, y que probado en una boda real el enlace de cronograma para proveedores me ahorre llamadas de último minuto.",
+  "price_too_cheap": 40,
+  "price_cheap": 150,
+  "price_expensive": 290,
+  "price_too_expensive": 350
+}

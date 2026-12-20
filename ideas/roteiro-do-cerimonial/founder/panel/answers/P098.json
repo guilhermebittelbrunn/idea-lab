@@ -1,0 +1,13 @@
+{
+  "id": "P098",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo Assessoria VIP y lo uso desde hace tiempo. Cambiar de app en plena semana de bodas me cuesta más que lo que ganaría, y con 10 o menos bodas al año no siento que me haga falta un panel nuevo.",
+  "objection": "¿Por qué debería migrar mis cronogramas y proveedores a otra herramienta si la que tengo ya me funciona? Ni siquiera sé si este panel va a seguir existiendo en un año.",
+  "would_change_my_mind": "Que me dejara importar lo que ya tengo en Assessoria VIP sin rehacer nada y que los proveedores abrieran el enlace sin que yo tuviera que explicarles nada.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 500
+}

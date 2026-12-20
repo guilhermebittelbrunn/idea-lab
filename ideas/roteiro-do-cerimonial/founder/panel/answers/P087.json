@@ -1,0 +1,13 @@
+{
+  "id": "P087",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya llevo mis bodas en mis hojas de cálculo y no quiero dejarlas. Para usar esto tendría que volver a capturar todos mis eventos, y eso es trabajo que no me paga nada.",
+  "objection": "Que me obligue a volver a capturar todo lo que ya tengo en mis planillas, con varias bodas abiertas al mismo tiempo, y que luego siga siendo otro sistema más que mantener.",
+  "would_change_my_mind": "Que importara mis planillas o mis eventos actuales de forma automática, y que los proveedores realmente abrieran el enlace sin quejarse.",
+  "price_too_cheap": 60,
+  "price_cheap": 150,
+  "price_expensive": 350,
+  "price_too_expensive": 500
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P078",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ahorita llevo todo en mi planilla y me funciona. Con 2 o 3 bodas al año no veo por qué pagar 290 al mes por un panel que solo usaría en algunas semanas.",
+  "objection": "Pagar mensualidad todo el año por algo que uso solo en temporada de bodas, y no sé si mis proveedores de verdad van a abrir el enlace.",
+  "would_change_my_mind": "Que en la prueba gratis de una boda real me ahorre tiempo desde la primera semana, sobre todo con los pagos por vencer.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 220,
+  "price_too_expensive": 280
+}

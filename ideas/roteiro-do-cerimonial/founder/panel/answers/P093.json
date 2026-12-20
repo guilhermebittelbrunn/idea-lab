@@ -1,0 +1,13 @@
+{
+  "id": "P093",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Con 10 a 30 bodas al año, tener cronogramas y pagos a proveedores repartidos en PDFs y chats me cuesta tiempo. 290 pesos al mes es poco frente a eso, y el enlace por proveedor que muestra solo el cronograma me convence más que cualquier PDF. Lo probaría con el plan gratis en una boda real antes de pagar.",
+  "objection": "Que los proveedores realmente abran el enlace sin registrarse y que el cronograma se vea bien en el celular a las 7 de la mañana con mala señal. Si nadie lo abre, sigo mandando PDF por WhatsApp como siempre.",
+  "would_change_my_mind": "Que en la prueba gratis un proveedor no pudiera abrir el enlace o que el aviso de WhatsApp no funcionara bien. Con eso no pago.",
+  "price_too_cheap": 99,
+  "price_cheap": 190,
+  "price_expensive": 390,
+  "price_too_expensive": 600
+}

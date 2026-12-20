@@ -1,0 +1,13 @@
+{
+  "id": "P073",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi forma de trabajar con proveedores: PDF por WhatsApp y una hoja de cálculo que me funciona. Probaría la versión gratis en una boda, pero no pagaría al primer mes sin ver si los proveedores realmente abren el enlace.",
+  "objection": "Que el proveedor no abra un enlace y termine pidiéndome el PDF de todas formas, así que tendría dos sistemas en paralelo y más trabajo, no menos.",
+  "would_change_my_mind": "Ver en una boda real que mis proveedores abren el enlace sin pedir nada, y que el cronograma se actualiza solo cuando cambia la hora.",
+  "price_too_cheap": 50,
+  "price_cheap": 150,
+  "price_expensive": 450,
+  "price_too_expensive": 700
+}

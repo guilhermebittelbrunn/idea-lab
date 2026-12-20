@@ -1,0 +1,13 @@
+{
+  "id": "P060",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Tengo pocas bodas al año y casi nunca dos a la vez. Con un solo evento el plan gratis me basta, así que no veo por qué pagar 290 al mes en un mes sin bodas.",
+  "objection": "No me convence que el ahorro de tiempo sea real en la primera semana. Si tengo que cargar todo el checklist y los proveedores antes de ver algo útil, pierdo el tiempo que quería ahorrar.",
+  "would_change_my_mind": "Que en mi primera boda de pago, con varios eventos abiertos a la vez, el cronograma por enlace me ahorre llamadas y mensajes que hoy hago a mano.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 240,
+  "price_too_expensive": 300
+}

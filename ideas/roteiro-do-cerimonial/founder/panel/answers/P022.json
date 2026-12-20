@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já confiro a planilha de pagamentos toda segunda e ela funciona. A tela que junta as parcelas de todos os eventos pode poupar tempo, mas só se eu não passar uma tarde recadastrando casamentos para descobrir isso.",
+  "objection": "Vou ter que digitar eventos, fornecedores e parcelas de novo, e no fim a planilha continua sendo a fonte em que eu confio.",
+  "would_change_my_mind": "Testar no evento grátis e ver na primeira semana a lista de parcelas a vencer e o link do fornecedor funcionando, com pouco trabalho de digitação.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 149
+}

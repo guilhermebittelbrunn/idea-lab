@@ -1,0 +1,13 @@
+{
+  "id": "P082",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo el Assessoria VIP y resuelvo todo por grupo de WhatsApp. En plena temporada de bodas no tengo tiempo para aprender y migrar otra herramienta; probaría el plan gratis en una boda, pero no pagaría todavía.",
+  "objection": "Cambiar la forma de trabajar en medio de varias bodas abiertas y que se pierda algo de lo que ya tengo montado.",
+  "would_change_my_mind": "Que el enlace del cronograma por proveedor me ahorre de verdad los mensajes de cambio de hora en una boda real, sin que me quite tiempo.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 250,
+  "price_too_expensive": 500
+}
