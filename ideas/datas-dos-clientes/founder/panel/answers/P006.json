@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha e o WhatsApp já resolvem, olho toda semana e mando o aviso na mão. Pagar R$ 49 por mês para fazer o que já faço de graça não me convence.",
+  "objection": "Não quero dar a lista dos meus segurados para uma marca que não conheço. É LGPD, e se vazar o problema é meu.",
+  "would_change_my_mind": "Ver outro corretor que eu conheço usando há meses, com política de dados clara, e um teste grátis com poucas apólices.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 89
+}

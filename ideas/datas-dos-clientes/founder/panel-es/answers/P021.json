@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Mis clientes me contestan por WhatsApp o me llaman, no abren el correo, así que el aviso por email me sirve de poco. Y no quiero otra cuota mensual con el margen que tengo.",
+  "objection": "El aviso sale por correo y mi cliente no lo lee; lo que de verdad hago es llamar o mandar un WhatsApp, y eso ya lo puedo hacer con una hoja de Excel y una alarma en el móvil.",
+  "would_change_my_mind": "Que el aviso saliera directamente por WhatsApp o SMS al asegurado, con el registro, y que pudiera probarlo un mes gratis viendo si me salva alguna renovación.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

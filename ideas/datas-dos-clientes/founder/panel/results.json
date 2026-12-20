@@ -1,0 +1,200 @@
+{
+ "business": "Datas dos Clientes (nome de trabalho): aviso automático de renovação de apólice e de aniversário do segurado, com registro de cada aviso e lista do dia para o WhatsApp do corretor",
+ "seed": 11,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 2,
+ "passes": 48,
+ "buy_rate": 0.04,
+ "by_segment": [
+  [
+   "Corretor autônomo de seguros de saúde e vida com carteira recorrente",
+   15,
+   0.06666666666666667
+  ],
+  [
+   "Corretor autônomo de seguros (auto, residencial, vida) sem sistema de gestão",
+   23,
+   0.043478260869565216
+  ],
+  [
+   "Corretor autônomo que já usa um sistema de gestão ou CRM",
+   12,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Preocupado com responsabilidade",
+   5,
+   0.4
+  ],
+  [
+   "Controla vencimentos em planilha ou agenda",
+   13,
+   0.0
+  ],
+  [
+   "Segue indicação de colega",
+   7,
+   0.0
+  ],
+  [
+   "Já usa sistema de gestão",
+   10,
+   0.0
+  ],
+  [
+   "Evita mensalidade",
+   7,
+   0.0
+  ],
+  [
+   "Usa ferramenta grátis",
+   8,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$136,000 to $171,000",
+   18,
+   0.1111111111111111
+  ],
+  [
+   "$171,000 and up",
+   17,
+   0.0
+  ],
+  [
+   "under $136,000",
+   15,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   31,
+   [
+    "Minha planilha já funciona e eu mando o aviso no WhatsApp à mão. Pagar R$ 49 por mês para mandar e-mail que meu segurado não lê não resolve o que me falta.",
+    "Já controlo os vencimentos na planilha e aviso no WhatsApp, é rápido. Pagar R$ 49 por mês para mandar e-mail que meu segurado nem lê não me convence."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "price",
+   8,
+   [
+    "R$ 49 por mês é caro para uma coisa que eu resolvo em minutos por semana com planilha e WhatsApp. O registro do aviso me interessa por causa da responsabilidade, mas não o bastante para pagar todo mês sem ter visto funcionar.",
+    "R$ 49 por mês é caro para uma coisa que eu resolvo em minutos por semana com a minha agenda e o WhatsApp. Já tem grátis e eu não vou pagar por mais um sistema só para avisar renovação."
+   ],
+   [
+    "P009",
+    "P012"
+   ]
+  ],
+  [
+   "trust",
+   7,
+   [
+    "Já uso CRM e monto meus avisos de graça com Brevo e Google Agenda. Não vou entregar a lista dos meus segurados, com telefone e e-mail, para uma marca que não conheço por causa de LGPD.",
+    "Eu teria que subir a lista inteira dos meus segurados numa marca que não conheço, e isso é LGPD na minha cara. Hoje eu monto o aviso de graça com Brevo e Google Agenda, então não tenho pressa em pagar."
+   ],
+   [
+    "P015",
+    "P019"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "Já pago meu sistema de gestão, que lista os vencimentos, e aviso no WhatsApp rapidinho. Pagar mais R$ 49 por uma coisa que já resolvo não faz sentido.",
+    "Meu segurado responde no WhatsApp e não abre e-mail, então o aviso por e-mail não resolve o meu problema. Mensalidade só se pagar sozinha, e eu consigo gerar a lista de vencimentos na planilha que já tenho."
+   ],
+   [
+    "P005",
+    "P018"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   1,
+   [
+    "Meu sistema só lista vencimento, não prova que eu avisei. Se um segurado reclamar que ninguém falou da renovação, ter data, hora e abertura do link me protege, e R$ 49 é pouco perto do risco."
+   ],
+   [
+    "P024"
+   ]
+  ],
+  [
+   "trust",
+   1,
+   [
+    "Me preocupa ser responsabilizado por esquecer uma renovação, e o registro com data, hora e abertura do link é uma prova que eu não tenho hoje. Por R$ 49 por mês, é barato como seguro contra um processo."
+   ],
+   [
+    "P033"
+   ]
+  ]
+ ],
+ "flip": [
+  "O aviso sair direto no WhatsApp do segurado, sem eu clicar, e por uns R$ 29 por mês.",
+  "Se algum colega do grupo de corretores me dissesse que usa e que renovou mais apólices por causa disso, eu testava um mês grátis.",
+  "Provar que um segurado que recebeu o aviso renovou comigo mais do que antes, ou um teste grátis em que eu veja o registro funcionando com a minha própria planilha.",
+  "Se isso viesse dentro do sistema que eu já uso, ou se o aviso saísse direto por WhatsApp sem eu precisar clicar, e o registro servisse de prova se o cliente reclamar.",
+  "Se integrasse direto com o meu sistema de gestão, sem eu subir planilha, e o aviso automático fosse incluído sem custo extra.",
+  "Ver outro corretor que eu conheço usando há meses, com política de dados clara, e um teste grátis com poucas apólices.",
+  "Se o aviso saisse direto pelo WhatsApp do segurado, em meu nome, com o registro de entrega e leitura.",
+  "Se fosse grátis ou uns R$ 15 por mês, ou se o registro de que avisei me salvasse numa reclamação de verdade.",
+  "Um teste grátis de uns 60 dias com as minhas apólices e um preço perto de R$ 25, ou alguém me mostrar que o registro vale como prova numa reclamação.",
+  "Um colega do grupo de corretores me mostrar que recuperou renovações com isso, e um teste grátis de um mês com a minha planilha.",
+  "Se o aviso saísse direto pelo WhatsApp do segurado, em vez de e-mail, e outros corretores do grupo estivessem usando e recomendando.",
+  "Se outros corretores do meu grupo de WhatsApp usassem e indicassem, e se o aviso saísse pelo WhatsApp em vez de e-mail.",
+  "Ver outro corretor do meu grupo de WhatsApp usando e me dizendo que o segurado renovou por causa do aviso; ou um teste grátis com a minha planilha.",
+  "Um teste grátis de 60 dias em que eu visse pelo menos uma renovação salva por causa do aviso, ou um preço por uso só quando o aviso sair.",
+  "Indicação de outros corretores no grupo de WhatsApp, contrato claro de tratamento de dados e a garantia de que os dados não são usados para outra coisa, mais um teste grátis com poucos segurados.",
+  "Se o aviso saísse sozinho pelo WhatsApp, sem eu precisar abrir a lista, ou se a seguradora ou um cliente me cobrasse prova de que avisei.",
+  "Ver que o aviso automático me faz perder menos renovação para concorrente, ou uma versão grátis para testar com poucas apólices.",
+  "Envio automático pelo WhatsApp direto ao segurado e um teste grátis de 60 dias para ver se pelo menos uma renovação volta por causa do aviso.",
+  "Contrato claro de tratamento de dados, servidor no Brasil e um período grátis com poucos segurados para testar antes de subir a carteira toda.",
+  "Se puxasse as apólices sozinho do meu sistema ou do portal da seguradora, sem eu subir planilha.",
+  "Um plano grátis ou de uns R$ 15 a R$ 20 por mês, ou um caso real de segurado que reclamou e o registro me salvou.",
+  "O aviso ir direto pelo WhatsApp do segurado, em nome do meu número, sem eu precisar clicar em nada.",
+  "Se integrasse direto com o meu sistema, sem subir planilha, ou se custasse bem menos, perto de R$ 20 por mês.",
+  "Um plano grátis ou bem barato (uns R$ 15 a R$ 20) para a minha carteira, ou uma prova de que o aviso recupera renovações que se perderiam e paga a mensalidade.",
+  "Teste grátis de 60 dias com a minha carteira real, e que ele me mostrasse quantas renovações avisou e quantas fechou, para eu ver que se pagou sozinho.",
+  "Uma indicação de colega do grupo de WhatsApp que usa e mostra que renovou mais apólices, mais um teste grátis de um mês.",
+  "Se integrasse direto com o meu sistema, sem planilha, ou se o registro do aviso me protegesse de verdade numa reclamação de cliente.",
+  "Um plano grátis ou bem barato (até uns R$ 15 por mês), ou ver que o registro de aviso me protege de verdade quando um segurado diz que não foi avisado.",
+  "Se o aviso saísse direto no WhatsApp do segurado, e não só por e-mail, e eu visse que o registro me protege de verdade numa reclamação de apólice vencida.",
+  "Se mandasse o aviso direto no WhatsApp do segurado, sem eu precisar clicar, e eu visse que isso segura renovação que eu perderia.",
+  "Um mês de teste grátis com poucos segurados, política de dados clara (LGPD, onde ficam os dados, como apagar) e referência de outros corretores que já usam.",
+  "Se o aviso saísse direto pelo WhatsApp e algum colega do grupo me mostrasse que renovou mais apólices com isso.",
+  "Ver que o registro de aviso me protege de verdade se o segurado reclamar de apólice vencida, e um teste grátis de uns 60 dias com a minha própria planilha.",
+  "Ver que perco renovação por esquecimento, ou um preço bem mais baixo, perto de R$ 19.",
+  "Teste grátis com poucos segurados, contrato de tratamento de dados claro e prova de que o aviso salvou renovações de outros corretores.",
+  "Um teste grátis com poucos segurados, uma explicação clara de como os dados são protegidos e indicação de outro corretor que já usa.",
+  "Que o aviso saísse sozinho pelo WhatsApp, sem eu clicar, e que a prova valesse como defesa se um segurado reclamasse de apólice vencida.",
+  "Integração direta com o meu sistema, sem eu subir planilha, e contrato claro de proteção de dados.",
+  "Um teste grátis de 60 dias com a minha planilha, mostrando renovações que eu teria perdido, ou um plano bem mais barato.",
+  "O aviso ser enviado direto pelo WhatsApp para o segurado, e não só um botão para eu mandar, e vir dentro do meu sistema atual.",
+  "Puxar as apólices direto do meu sistema, sem eu subir planilha nenhuma.",
+  "Mandar o aviso direto pelo WhatsApp e puxar os vencimentos sozinho do meu sistema, sem eu subir planilha.",
+  "Se o aviso saísse pelo WhatsApp direto, com o meu número, sem eu apertar nada, e custasse bem pouco.",
+  "Teste grátis de uns 60 dias em que eu visse uma renovação salva de verdade, ou importação automática da carteira sem eu subir planilha, ou um plano por uso bem mais barato.",
+  "Se o aviso saísse direto pelo WhatsApp e fosse grátis ou perto disso, ou se eu visse um caso real de segurado que renovou por causa do aviso.",
+  "Se vier integrado ao meu sistema de gestão, sem subir planilha, ou se o registro de aviso valer como prova perante a seguradora ou a Susep.",
+  "Ver que o registro de aviso (data, hora, abertura) é aceito como prova pela seguradora ou pela Susep, ou um preço perto de R$ 20 por mês.",
+  "Um mês de teste grátis com poucos segurados, mais explicação clara de onde ficam os dados, e alguém que eu conheça do ramo usando."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 50
+}

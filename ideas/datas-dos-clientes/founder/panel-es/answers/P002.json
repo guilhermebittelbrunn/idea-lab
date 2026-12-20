@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi hoja de vencimientos y la reviso cada semana; aviso por WhatsApp o llamo, y me funciona. Con 9 € al mes tendría que subir la hoja cada vez que cierro una póliza, y eso ya es lo que no hago con otras cosas.",
+  "objection": "Tendría que acordarme de subir la hoja cada vez que cierro una póliza nueva, así que el problema de acordarme seguiría siendo mío. Además mis clientes me llaman a mí, no quiero que reciban un correo de una plataforma.",
+  "would_change_my_mind": "Que se sincronizara solo con mi Excel o mi hoja de cálculo, sin tener que volver a subirla, y que el registro me sirviera como prueba ante la compañía o la DGSFP.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

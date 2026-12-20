@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya pago un programa que me lista vencimientos y recibos, y tendria que acordarme de subir la hoja cada vez que cierro una poliza nueva: el mismo olvido que ya tengo, solo que en otro sitio. El registro de avisos esta bien, pero no me cambia la semana.",
+  "objection": "Duplicar datos: mi programa ya tiene la cartera y esto seria una segunda hoja que mantener al dia. Si se me olvida subir una poliza, ese cliente no recibe el aviso y yo creeria que si.",
+  "would_change_my_mind": "Que se conectara solo con mi programa de gestion, sin subir nada a mano, y que el registro valiera como prueba si un cliente reclama.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 25
+}

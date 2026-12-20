@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu não passo a lista dos meus segurados para uma marca que não conheço, por causa da LGPD e porque a carteira é o meu ganha-pão. Além disso, já tenho planilha e o sistema, e mensalidade só entra se pagar sozinha.",
+  "objection": "Entregar telefone e e-mail dos segurados a um serviço desconhecido, e ainda o e-mail sair em nome do meu logo sem eu ver o que vai.",
+  "would_change_my_mind": "Teste grátis com poucos segurados, contrato de tratamento de dados claro e prova de que o aviso salvou renovações de outros corretores.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi hoja de vencimientos, la miro cada semana y llamo o mando WhatsApp yo mismo; me funciona y no me cuesta nada. No veo qué problema me resuelven por 9 € al mes.",
+  "objection": "Ya controlo los vencimientos a mano y me va bien; pagar por algo que hago en diez minutos a la semana no me compensa, y encima tendría que subir los datos de mis clientes a un tercero.",
+  "would_change_my_mind": "Que el registro de avisos me sirviera como prueba ante una reclamación de un cliente o de la compañía, y que fuera gratis o muy barato para probar un par de meses.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

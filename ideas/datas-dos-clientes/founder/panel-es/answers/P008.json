@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya pago un programa de cartera que me lista vencimientos y recibos, y los avisos los hago yo por WhatsApp en un minuto. No voy a pagar otro servicio por algo que mi programa ya cubre.",
+  "objection": "Mi programa ya hace la lista de vencimientos. Subir otra vez toda la cartera y mantener dos sitios sincronizados es trabajo extra, y el registro de avisos no me lo ha pedido nunca nadie.",
+  "would_change_my_mind": "Que se conectara solo con mi programa de gestión, sin subir hojas a mano, y que el registro me sirviera de prueba ante una reclamación de un cliente.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

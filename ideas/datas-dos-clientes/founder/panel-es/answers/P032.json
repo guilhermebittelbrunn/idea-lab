@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi programa de cartera con los vencimientos. Tener que subir una hoja cada vez que cierro una póliza nueva es otra tarea más, y acabaría olvidándome, que es justo el problema que quiero evitar.",
+  "objection": "Tendría que acordarme de subir la hoja cada vez que cierro una póliza nueva, y si no la actualizo el aviso no sale y la responsabilidad sigue siendo mía.",
+  "would_change_my_mind": "Que se sincronizara solo con mi programa de cartera, sin subir hojas a mano.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

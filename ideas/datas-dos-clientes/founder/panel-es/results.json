@@ -1,0 +1,179 @@
+{
+ "business": "Datas dos Clientes (nome de trabajo): aviso automático de renovación de póliza y de cumpleaños del asegurado, con registro de cada aviso y lista del día para el WhatsApp del corredor",
+ "seed": 12,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 0,
+ "passes": 50,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Corredor autónomo (auto, hogar, vida) sin programa de gestión",
+   20,
+   0.0
+  ],
+  [
+   "Corredor autónomo que ya usa un programa de cartera o CRM",
+   12,
+   0.0
+  ],
+  [
+   "Agente de seguros autónomo ligado a una compañía, con cartera propia",
+   18,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Sigue la recomendación de colegas",
+   7,
+   0.0
+  ],
+  [
+   "Controla vencimientos en Excel o agenda",
+   13,
+   0.0
+  ],
+  [
+   "Ya usa programa de cartera",
+   10,
+   0.0
+  ],
+  [
+   "Usa herramientas gratis",
+   8,
+   0.0
+  ],
+  [
+   "Preocupado por la responsabilidad",
+   5,
+   0.0
+  ],
+  [
+   "Evita cuotas mensuales",
+   7,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$53,000 and up",
+   19,
+   0.0
+  ],
+  [
+   "under $38,000",
+   15,
+   0.0
+  ],
+  [
+   "$38,000 to $53,000",
+   16,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   34,
+   [
+    "Ya tengo mi hoja de vencimientos y la reviso cada semana; aviso por WhatsApp o llamo, y me funciona. Con 9 € al mes tendría que subir la hoja cada vez que cierro una póliza, y eso ya es lo que no hago con otras cosas.",
+    "Ya pago un programa de cartera que me lista los vencimientos y los recibos, y no quiero mantener la misma hoja de pólizas en dos sitios. Solo pagaría otro servicio si hiciera algo que el mío no hace."
+   ],
+   [
+    "P002",
+    "P004"
+   ]
+  ],
+  [
+   "trust",
+   12,
+   [
+    "Sé que una renovación olvidada es un cliente perdido, pero no voy a subir mi cartera de asegurados a un servicio que no conozco. Con el RGPD, si algo sale mal el responsable soy yo.",
+    "Ya controlo los vencimientos en mi hoja y aviso por WhatsApp, y me funciona. Para esto tendría que subir los datos de mis asegurados a una marca que no conozco, y con el RGPD no me quiero meter en ese lío."
+   ],
+   [
+    "P001",
+    "P011"
+   ]
+  ],
+  [
+   "need",
+   3,
+   [
+    "Los avisos de renovación ya los manda la compañía, y yo ya pago un programa que me lista vencimientos y recibos. Con 9 € solo me da un correo y un registro, nada que mi programa no haga ya en lo esencial.",
+    "Los avisos de renovación ya los hago yo por WhatsApp con una plantilla, y con 100-500 pólizas me apaño con el Excel. Por 9 € al mes no me cambia tanto la vida como para añadir otra herramienta más."
+   ],
+   [
+    "P003",
+    "P044"
+   ]
+  ],
+  [
+   "price",
+   1,
+   [
+    "Con mis márgenes no me meto en otra cuota mensual por algo que Brevo o un CRM gratis ya hacen. Mis pólizas están en una hoja de cálculo y los avisos los hago yo con WhatsApp cuando toca."
+   ],
+   [
+    "P020"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Que me lo recomiende otro mediador de mi colegio o de mi grupo de WhatsApp, con contrato de encargado de tratamiento, servidores en la UE y una prueba gratis con pocas pólizas.",
+  "Que se sincronizara solo con mi Excel o mi hoja de cálculo, sin tener que volver a subirla, y que el registro me sirviera como prueba ante la compañía o la DGSFP.",
+  "Que se integrara con mi programa de gestión sin volver a subir hojas y que el registro de avisos me sirviera como prueba ante una reclamación o la DGSFP.",
+  "Que se conectara solo con mi programa de cartera, sin volver a subir la hoja, y que el registro de avisos sirviera de prueba válida ante la compañía o un reclamo.",
+  "Que enviara el aviso directamente por WhatsApp al asegurado, no solo por correo, y que el registro me sirviera de prueba ante una reclamación.",
+  "Que el registro con fecha y hora me sirviera de prueba válida ante la DGSFP o un cliente que reclama, y que viniera integrado con mi CRM sin volver a subir hojas.",
+  "Que se conectara solo con mi programa de gestión, sin subir hojas, y que el registro de avisos me valiera como prueba ante la compañía o la DGSFP.",
+  "Que se conectara solo con mi programa de gestión, sin subir hojas a mano, y que el registro me sirviera de prueba ante una reclamación de un cliente.",
+  "Que me lo recomendara un compañero de mi colegio profesional o del grupo de WhatsApp que ya lo use, y que se conecte a mi programa sin tener que subir hojas.",
+  "Que se conectara solo con mi programa de cartera, sin subir hojas a mano, y que el registro de avisos me sirviera de prueba ante una reclamación.",
+  "Que la recomendara mi colegio de mediadores o mi compañía, con contrato de encargado de tratamiento, servidores en la UE y poder borrar todo con un clic.",
+  "Que me lo recomendara un compañero de mi colegio profesional o del grupo de WhatsApp y que tuviera una prueba gratis con mi propia hoja de pólizas.",
+  "Que el aviso saliera por WhatsApp directamente al asegurado, no solo por correo, y que el registro me sirviera de prueba ante la compañía.",
+  "Que se sincronizara solo con mi programa de cartera actual, sin subir hojas a mano.",
+  "Contrato de encargado del tratamiento firmado, servidores en la UE, referencias de otros corredores de mi colegio y un mes de prueba gratis sin tarjeta.",
+  "Una prueba gratis con unas pocas pólizas, un contrato de encargado de tratamiento claro y saber que los datos están en la UE y no se usan para nada más.",
+  "Que se integrara directamente con mi programa de gestión sin subir hojas, con contrato de encargado de tratamiento y servidores en la UE.",
+  "Ver con datos que los avisos recuperan renovaciones que se me escapan, o una prueba gratis de unos meses para comprobarlo con mi cartera.",
+  "Que lo recomiende mi compañía o mi colegio profesional, con contrato de encargado de tratamiento y servidores en la UE.",
+  "Una prueba gratis de dos o tres meses con mis pólizas reales, y ver que me salvó renovaciones que yo habría perdido.",
+  "Que el aviso saliera directamente por WhatsApp o SMS al asegurado, con el registro, y que pudiera probarlo un mes gratis viendo si me salva alguna renovación.",
+  "Que fuera algo que mi programa no hace, como la prueba de aviso con fecha y apertura, y que me enseñaran contrato de encargado de tratamiento, servidores en la UE y quién está detrás.",
+  "Que se actualizara solo o con una alta de póliza de diez segundos, sin tener que volver a subir una hoja entera.",
+  "Un contrato de encargado de tratamiento claro, servidores en la UE, una prueba gratis con unos pocos clientes y alguna referencia de otros corredores que ya lo usen.",
+  "Que el servicio lea mi Excel tal cual, sin preparar nada, y que el registro de avisos me sirva de prueba si un cliente dice que no se le avisó.",
+  "Que el aviso al asegurado fuera por WhatsApp o SMS desde mi número y quedara registrado, y que cargar la hoja fuera de verdad cuestión de minutos.",
+  "Que leyera mi hoja de Excel sola, sin subirla a mano, y que el registro me sirviera de prueba si una compañía o un cliente me reclama que no avisé.",
+  "Que se sincronizara solo con mi hoja de Excel o de Google Sheets, sin tener que volver a subirla.",
+  "Que el aviso saliera por WhatsApp directamente desde mi número y que el registro me sirviera de prueba válida ante la compañía o la DGSFP si hay una reclamación.",
+  "Que el registro de avisos me sirviera como prueba ante una reclamación de un cliente o de la compañía, y que fuera gratis o muy barato para probar un par de meses.",
+  "Que el aviso saliera por WhatsApp automático con mi número y que el registro valiera como prueba ante la compañía o la DGSFP, sin tener que cambiar de programa.",
+  "Que se sincronizara solo con mi programa de cartera, sin subir hojas a mano.",
+  "Contrato de encargado de tratamiento claro, servidores en la UE y alguna referencia de otros agentes de seguros que ya lo usen.",
+  "Que se conectara solo con mi programa de gestion, sin subir nada a mano, y que el registro valiera como prueba si un cliente reclama.",
+  "Que se conectara solo con mi programa de gestión, sin subir hojas, y que el aviso saliera por WhatsApp desde un número mío en vez de por correo.",
+  "Que demostrara que mis asegurados renuevan más con el aviso, o que el registro de avisos me sirviera de prueba ante una reclamación, y que no tuviera que subir datos de mi cartera a mano.",
+  "Que me lo recomendara un compañero de mi colegio profesional o del grupo de WhatsApp que ya lo use, y poder probarlo gratis un par de meses con mi cartera.",
+  "Que lo recomendara mi compañía o mi colegio profesional, con contrato de encargado de tratamiento claro y servidores en la UE.",
+  "Que se sincronizara solo con mi programa de cartera, sin subir hojas, y que me demostraran con números que salva renovaciones.",
+  "Que fuera gratis hasta cierto número de pólizas, o que demostrara que el registro de avisos me protege ante una reclamación de un cliente por una renovación olvidada.",
+  "Que otros mediadores de mi colegio o de mi grupo de WhatsApp me dijeran que lo usan y les funciona, y que el aviso saliera directamente por WhatsApp.",
+  "Que me lo recomienden varios colegas de mi colegio de mediadores o del grupo de WhatsApp, con contrato de encargado de tratamiento RGPD y servidores en la UE.",
+  "Que se conectara solo con mi programa de cartera, sin subir hojas, y que el aviso saliera por WhatsApp desde mi número.",
+  "Que me lo recomiende un colega de mi colegio profesional o del grupo de WhatsApp que ya lo use, y que pueda probarlo gratis un mes con mi propia lista.",
+  "Que el aviso saliera por WhatsApp directamente al cliente, con prueba de entrega válida si hay una reclamación, y gratis el primer año.",
+  "Que me enseñaran un contrato de encargado de tratamiento claro, con servidores en la UE y una marca con referencias de otros corredores, y que me dejaran probar con unos pocos clientes antes de subir toda la cartera.",
+  "Que se actualizara solo desde mi programa o compañía, sin subir nada a mano, o que me demostraran que el registro de avisos sirve como prueba ante una reclamación.",
+  "Que se integrara con mi programa de cartera sin subir hojas a mano, y que el registro de avisos me sirviera de verdad como prueba ante una reclamación.",
+  "Que se sincronizara solo con mi hoja o con el portal de la compañía, sin tener que subir nada a mano.",
+  "Una prueba gratis de unos meses con mi propia cartera, o pago por aviso enviado en vez de cuota fija, y que me enseñen que un cliente avisado por mí renueva más que uno avisado solo por la compañía."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 50
+}

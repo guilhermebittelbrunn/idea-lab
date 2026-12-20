@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya llevo los vencimientos en Excel y aviso por WhatsApp, es rápido y me funciona. No veo por qué pagar para cambiar algo que ya hago sin problema.",
+  "objection": "El correo al asegurado no me sirve: mis clientes contestan por WhatsApp, no abren correos. Y yo ya sé quién vence cada semana.",
+  "would_change_my_mind": "Que el aviso saliera por WhatsApp directamente al cliente, con prueba de entrega válida si hay una reclamación, y gratis el primer año.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

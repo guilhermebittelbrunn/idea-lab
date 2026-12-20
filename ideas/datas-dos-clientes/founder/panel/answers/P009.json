@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 49 por mês é caro para uma coisa que eu resolvo em minutos por semana com planilha e WhatsApp. O registro do aviso me interessa por causa da responsabilidade, mas não o bastante para pagar todo mês sem ter visto funcionar.",
+  "objection": "Meus segurados me respondem no WhatsApp, não por e-mail. Não sei se um e-mail com meu logo vai ser aberto, nem se esse registro serve de prova de verdade se alguém me cobrar.",
+  "would_change_my_mind": "Um teste grátis de uns 60 dias com as minhas apólices e um preço perto de R$ 25, ou alguém me mostrar que o registro vale como prova numa reclamação.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

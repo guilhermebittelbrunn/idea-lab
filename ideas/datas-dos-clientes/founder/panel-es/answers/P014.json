@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo un programa de cartera y trabajo todo por WhatsApp desde el móvil. Tener que subir una hoja cada vez que cierro una póliza es una tarea más que se me va a olvidar, y entonces el aviso no sale justo en la póliza que importa.",
+  "objection": "Depende de que yo mantenga la hoja al día. Si me olvido de subir una póliza nueva, no avisa y encima creo que estoy cubierto; eso es peor que no tener nada, y mi responsabilidad sigue siendo mía.",
+  "would_change_my_mind": "Que se sincronizara solo con mi programa de cartera actual, sin subir hojas a mano.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

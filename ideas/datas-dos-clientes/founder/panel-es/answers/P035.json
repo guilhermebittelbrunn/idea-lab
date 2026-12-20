@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya pago un programa de cartera que me lista vencimientos y recibos, y la compañía ya manda sus avisos de renovación. Los clientes los llamo o les escribo por WhatsApp yo mismo; un correo con mi logo no me cambia nada.",
+  "objection": "Es un programa más que repite lo que ya hace el mío y lo que ya manda la aseguradora, y tendría que subir y mantener otra hoja de pólizas.",
+  "would_change_my_mind": "Que se conectara solo con mi programa de gestión, sin subir hojas, y que el aviso saliera por WhatsApp desde un número mío en vez de por correo.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

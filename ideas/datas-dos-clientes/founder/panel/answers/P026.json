@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho minha planilha e o grupo de corretores. O problema é que toda apólice nova eu teria que lembrar de subir a planilha aqui também, então só troco um esquecimento por outro. Pagar mensalidade por isso eu não pago.",
+  "objection": "Só funciona se eu mantiver a planilha atualizada, e é justamente isso que eu esqueço. Aí pago R$ 49 todo mês e o aviso não sai para a apólice que fechei semana passada.",
+  "would_change_my_mind": "Teste grátis de 60 dias com a minha carteira real, e que ele me mostrasse quantas renovações avisou e quantas fechou, para eu ver que se pagou sozinho.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}

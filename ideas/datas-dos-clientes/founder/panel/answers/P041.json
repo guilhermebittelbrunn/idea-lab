@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Não pago mensalidade para algo que o Brevo ou o Agendor grátis já faz de algum jeito. Eu já mando renovação pelo WhatsApp no meu celular; R$ 49 por mês só se eu visse que ele paga sozinho.",
+  "objection": "Por que pagar R$ 49 todo mês se o grátis resolve o aviso? O registro de que avisei é bom, mas não sei se vale a mensalidade.",
+  "would_change_my_mind": "Um teste grátis de 60 dias com a minha planilha, mostrando renovações que eu teria perdido, ou um plano bem mais barato.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

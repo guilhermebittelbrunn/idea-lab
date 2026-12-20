@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya controlo los vencimientos en Excel y aviso por WhatsApp, es rápido y no me cuesta nada. No me apetece otra cuota mensual por algo que ya hago.",
+  "objection": "Tendría que subir la hoja y mantenerla al día, y no sé si un correo automático con mi logo lo van a abrir mis asegurados; el WhatsApp sí lo leen. Nueve euros al mes son 108 al año y no sé si me salvan alguna renovación.",
+  "would_change_my_mind": "Ver con datos que los avisos recuperan renovaciones que se me escapan, o una prueba gratis de unos meses para comprobarlo con mi cartera.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

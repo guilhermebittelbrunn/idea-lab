@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já controlo os vencimentos na planilha e aviso no WhatsApp, é rápido. Pagar R$ 49 por mês para mandar e-mail que meu segurado nem lê não me convence.",
+  "objection": "Meu cliente responde no WhatsApp, não no e-mail. Ainda teria que subir a planilha e manter atualizada, então troco um trabalho por outro.",
+  "would_change_my_mind": "Ver outro corretor do meu grupo de WhatsApp usando e me dizendo que o segurado renovou por causa do aviso; ou um teste grátis com a minha planilha.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 89
+}

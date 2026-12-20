@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu sistema de gestão já lista os vencimentos e eu já ligo ou mando WhatsApp para a minha carteira. Pagar outro serviço só para mandar e-mail não me convence.",
+  "objection": "O meu sistema de gestão já lista os vencimentos. Eu teria que manter a planilha em dois lugares e pagar mais um por algo que quase já tenho.",
+  "would_change_my_mind": "Se integrasse direto com o meu sistema, sem subir planilha, ou se custasse bem menos, perto de R$ 20 por mês.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

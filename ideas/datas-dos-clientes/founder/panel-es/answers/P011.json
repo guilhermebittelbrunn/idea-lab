@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya controlo los vencimientos en mi hoja y aviso por WhatsApp, y me funciona. Para esto tendría que subir los datos de mis asegurados a una marca que no conozco, y con el RGPD no me quiero meter en ese lío.",
+  "objection": "No quiero dar la lista de mis clientes a una marca que no conozco. Si hay un problema con los datos, el responsable soy yo ante mis asegurados y la compañía.",
+  "would_change_my_mind": "Que la recomendara mi colegio de mediadores o mi compañía, con contrato de encargado de tratamiento, servidores en la UE y poder borrar todo con un clic.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 49 por mês para um aviso que eu resolvo em minutos por semana com o Brevo grátis e o Google Agenda. Já mando renovação pelo WhatsApp, então pagar para isso não fecha na minha conta.",
+  "objection": "Pago todo mês por algo que o grátis já faz quase igual. Ainda teria o trabalho de subir e manter a planilha.",
+  "would_change_my_mind": "Um plano grátis ou bem barato (até uns R$ 15 por mês), ou ver que o registro de aviso me protege de verdade quando um segurado diz que não foi avisado.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já tenho minha planilha e mando o aviso no WhatsApp toda semana, e funciona. Não vou subir a lista dos meus segurados para uma marca que não conheço.",
+  "objection": "Dar nome, telefone e e-mail dos meus segurados para uma empresa desconhecida: LGPD e risco de vazar ou de alguém usar a carteira.",
+  "would_change_my_mind": "Um teste grátis com poucos segurados, uma explicação clara de como os dados são protegidos e indicação de outro corretor que já usa.",
+  "price_too_cheap": 15,
+  "price_cheap": 25,
+  "price_expensive": 50,
+  "price_too_expensive": 80
+}

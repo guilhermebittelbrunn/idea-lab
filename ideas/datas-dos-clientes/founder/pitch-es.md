@@ -1,0 +1,4 @@
+Datas dos Clientes (nombre de trabajo), un servicio que avisa a tus asegurados de la renovación de la póliza sin que tengas que acordarte, y guarda la prueba de que avisaste.
+Subes la hoja de pólizas una vez (asegurado, teléfono, correo, ramo, compañía y vencimiento). Faltando 60, 30 y 7 días, el asegurado recibe un correo con tu logo y un enlace a la página de la póliza. Tú recibes la lista del día, con un botón que abre tu WhatsApp con el mensaje listo, y el registro de cada aviso: fecha, hora y si el asegurado abrió el enlace. El cumpleaños del asegurado también va en la lista.
+Precio: 9 € al mes hasta 500 pólizas, cancelas cuando quieras.
+Existen herramientas gratis (como Brevo o los CRM gratuitos) y programas de gestión para corredurías con presupuesto a medida; este servicio solo hace el aviso de renovación, con registro, por una fracción de un programa de gestión.

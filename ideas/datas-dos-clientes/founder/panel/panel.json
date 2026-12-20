@@ -1,0 +1,87 @@
+{
+ "n": 50,
+ "seed": 11,
+ "customer": {
+  "business": "Datas dos Clientes (nome de trabalho): aviso automático de renovação de apólice e de aniversário do segurado, com registro de cada aviso e lista do dia para o WhatsApp do corretor",
+  "target": "Corretor de seguros pessoa física, autônomo, com 100 a 500 apólices ativas, no Brasil, sem sistema de gestão ou com um que só lista vencimentos",
+  "where": "Brasil, online",
+  "age": [
+   28,
+   62
+  ],
+  "segments": [
+   {
+    "name": "Corretor autônomo de seguros (auto, residencial, vida) sem sistema de gestão",
+    "share": 0.45,
+    "income": [
+     60000,
+     180000
+    ]
+   },
+   {
+    "name": "Corretor autônomo de seguros de saúde e vida com carteira recorrente",
+    "share": 0.3,
+    "income": [
+     72000,
+     240000
+    ]
+   },
+   {
+    "name": "Corretor autônomo que já usa um sistema de gestão ou CRM",
+    "share": 0.25,
+    "income": [
+     96000,
+     300000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Controla vencimentos em planilha ou agenda",
+    "share": 0.25,
+    "how": "Tem uma planilha de vencimentos, olha toda semana e manda o aviso à mão no WhatsApp; acha que funciona."
+   },
+   {
+    "name": "Já usa sistema de gestão",
+    "share": 0.2,
+    "how": "Paga Segfy, Agger ou parecido, que já lista os vencimentos; só paga outro se fizer algo que o sistema não faz."
+   },
+   {
+    "name": "Usa ferramenta grátis",
+    "share": 0.15,
+    "how": "Tem Brevo, Agendor grátis ou Google Agenda e compara tudo com o que monta de graça."
+   },
+   {
+    "name": "Evita mensalidade",
+    "share": 0.15,
+    "how": "Margem apertada; assinatura mensal só se pagar sozinha em renovações salvas."
+   },
+   {
+    "name": "Preocupado com responsabilidade",
+    "share": 0.1,
+    "how": "Leu sobre a obrigação de assistir o segurado na renovação e teme ser responsabilizado por esquecer."
+   },
+   {
+    "name": "Segue indicação de colega",
+    "share": 0.15,
+    "how": "Testa o que outros corretores do grupo de WhatsApp ou do sindicato recomendam."
+   }
+  ],
+  "objections": [
+   "Já controlo os vencimentos na planilha e aviso no WhatsApp, é rápido",
+   "O Brevo ou o Agendor grátis já faz isso",
+   "O meu sistema de gestão já lista os vencimentos",
+   "Meu segurado responde no WhatsApp e não abre e-mail",
+   "R$ 49 por mês é caro para uma coisa que eu faço em minutos por semana",
+   "Não quero dar a lista dos meus segurados para uma marca que não conheço (LGPD)",
+   "Preciso lembrar de subir a planilha toda vez que fecho apólice nova"
+  ],
+  "habits": [
+   "você responde segurados pelo WhatsApp o dia todo, do celular",
+   "você guarda as apólices numa planilha, no portal da seguradora ou no sistema",
+   "você sabe que renovação esquecida é cliente perdido, mas a semana aperta",
+   "você participa de grupos de WhatsApp de corretores"
+  ]
+ },
+ "pitch": "Datas dos Clientes, um serviço que avisa seus segurados da renovação da apólice sem você precisar lembrar, e guarda a prova de que você avisou.\nVocê sobe a planilha de apólices uma vez (segurado, telefone, e-mail, ramo, seguradora e vencimento). Faltando 60, 30 e 7 dias, o segurado recebe um e-mail com o seu logo e um link para a página da apólice. Você ganha a lista do dia, com um botão que abre o seu WhatsApp com a mensagem pronta, e o registro de cada aviso: data, hora e se o segurado abriu o link. O aniversário do segurado também vai na lista.\nPreço: R$ 49 por mês até 500 apólices, cancela quando quiser.\nExistem ferramentas grátis (como o Brevo e o plano grátis do Agendor) e sistemas de gestão para corretor de R$ 105 a R$ 198 por mês; este serviço faz só o aviso de renovação, com registro, por menos da metade do preço de um sistema."
+}

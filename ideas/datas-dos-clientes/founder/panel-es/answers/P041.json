@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Mis clientes me contestan por WhatsApp o por teléfono, el correo casi no lo abren. Para avisar de renovaciones ya me apaño con mi lista y el WhatsApp, y no voy a subir mi cartera a un servicio nuevo sin que me lo recomiende alguien del colegio.",
+  "objection": "El aviso sale por correo y mi cliente no abre el correo; el WhatsApp lo sigo mandando yo a mano, así que la herramienta no me quita el trabajo de verdad.",
+  "would_change_my_mind": "Que otros mediadores de mi colegio o de mi grupo de WhatsApp me dijeran que lo usan y les funciona, y que el aviso saliera directamente por WhatsApp.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

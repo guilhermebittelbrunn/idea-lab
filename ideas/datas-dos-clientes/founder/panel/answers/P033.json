@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Me preocupa ser responsabilizado por esquecer uma renovação, e o registro com data, hora e abertura do link é uma prova que eu não tenho hoje. Por R$ 49 por mês, é barato como seguro contra um processo.",
+  "objection": "O Brevo ou o Agendor grátis já fazem aviso por e-mail. Não sei se o registro vale como prova de verdade, e o e-mail do segurado pode cair no spam.",
+  "would_change_my_mind": "Um corretor conhecido do grupo de WhatsApp me dizer que usa e que o registro serviu de prova numa reclamação na SUSEP ou na seguradora.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 69,
+  "price_too_expensive": 110
+}

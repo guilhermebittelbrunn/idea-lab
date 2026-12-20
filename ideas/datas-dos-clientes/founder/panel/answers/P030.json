@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha de vencimentos eu olho toda semana e mando o aviso no WhatsApp, e funciona. Pagar R$ 49 por mês pra trocar uma coisa que já faço de graça não me convence.",
+  "objection": "O Brevo ou o Agendor grátis já faz isso, e minha planilha já resolve. Não vejo o que eu ganho a mais pra pagar todo mês.",
+  "would_change_my_mind": "Se o aviso saísse direto no WhatsApp do segurado, e não só por e-mail, e eu visse que o registro me protege de verdade numa reclamação de apólice vencida.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

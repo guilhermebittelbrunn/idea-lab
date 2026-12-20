@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha de vencimentos funciona, eu olho toda semana e mando o WhatsApp na mão. Pagar R$ 49 por mês para trocar isso não me convence, e o Brevo grátis já manda e-mail.",
+  "objection": "Já resolvo isso de graça com planilha e WhatsApp, e o segurado que renova comigo é pelo contato pessoal, não por um e-mail automático com o meu logo.",
+  "would_change_my_mind": "Ver que o aviso automático me faz perder menos renovação para concorrente, ou uma versão grátis para testar com poucas apólices.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

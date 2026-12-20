@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Para que me avise tendría que acordarme yo de subir la hoja cada vez que cierro una póliza, y ese es justo el despiste que ya tengo. Con 9 € no es el dinero, es otra tarea más que no voy a mantener.",
+  "objection": "Si dejo de actualizar la hoja, el servicio avisa mal o no avisa, y el registro me da una falsa tranquilidad ante una reclamación. Tampoco sé si ese registro vale algo si hay un conflicto con la compañía.",
+  "would_change_my_mind": "Que se actualizara solo desde mi programa o compañía, sin subir nada a mano, o que me demostraran que el registro de avisos sirve como prueba ante una reclamación.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

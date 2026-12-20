@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Esto me lo monto gratis con Brevo y Google Calendar, y por 9 euros no me compensa entregar mi cartera entera a una marca que no conozco. Los avisos de renovación ya los hago yo con mis recordatorios.",
+  "objection": "Subir la lista de mis asegurados (nombres, teléfonos, correos, vencimientos) a un servicio desconocido es un problema de RGPD; si hay una fuga, el responsable soy yo ante la DGSFP y mis clientes.",
+  "would_change_my_mind": "Contrato de encargado del tratamiento firmado, servidores en la UE, referencias de otros corredores de mi colegio y un mes de prueba gratis sin tarjeta.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

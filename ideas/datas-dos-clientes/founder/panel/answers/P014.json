@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Não pago mensalidade por algo que só manda e-mail e eu já tenho o Brevo grátis. Minha renovação sai no WhatsApp, não por e-mail que o segurado nem abre.",
+  "objection": "R$ 49 por mês pra um aviso por e-mail que o Brevo ou o Agendor grátis já fazem. Não sei se paga sozinho em renovação salva.",
+  "would_change_my_mind": "Um teste grátis de 60 dias em que eu visse pelo menos uma renovação salva por causa do aviso, ou um preço por uso só quando o aviso sair.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

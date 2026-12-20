@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo Brevo y Google Calendar gratis, y con eso me monto los avisos de renovación. Para pagar 9 € tendría que subir mi lista de asegurados a una marca que no conozco, y con el RGPD no me la juego.",
+  "objection": "No quiero dar la lista de mis clientes (nombres, teléfonos, correos y pólizas) a una marca que no conozco. Si hay un problema con el RGPD, el responsable soy yo.",
+  "would_change_my_mind": "Que me enseñaran un contrato de encargado de tratamiento claro, con servidores en la UE y una marca con referencias de otros corredores, y que me dejaran probar con unos pocos clientes antes de subir toda la cartera.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

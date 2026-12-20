@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi hoja de vencimientos, la miro cada semana y aviso por WhatsApp o llamando; me funciona. Mis clientes no abren el correo, así que un aviso por email no me aporta nada.",
+  "objection": "Mi cliente responde por WhatsApp o llamando, no abre el correo. Y el registro de que avisé solo vale si el aviso llega por donde ellos miran.",
+  "would_change_my_mind": "Que el aviso al asegurado fuera por WhatsApp o SMS desde mi número y quedara registrado, y que cargar la hoja fuera de verdad cuestión de minutos.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

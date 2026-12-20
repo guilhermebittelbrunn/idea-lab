@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já controlo os vencimentos na minha planilha, olho toda semana e mando no WhatsApp. Funciona e leva poucos minutos, então não vou pagar R$ 49 por mês para trocar isso.",
+  "objection": "É caro para uma coisa que eu já faço em minutos por semana, de graça. Também tenho receio de segurado achar estranho receber e-mail automático em vez de mensagem minha.",
+  "would_change_my_mind": "Se fosse grátis ou uns R$ 15 por mês, ou se o registro de que avisei me salvasse numa reclamação de verdade.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

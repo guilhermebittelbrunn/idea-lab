@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo Brevo y Google Calendar con mis avisos montados gratis, y a mis clientes les hablo por WhatsApp, no por correo. Pagar 9 € al mes por algo que creo que ya hago casi igual no me lo planteo.",
+  "objection": "Brevo o el CRM gratis ya hace eso, y mis asegurados casi nunca abren un correo; me contestan por WhatsApp.",
+  "would_change_my_mind": "Que enviara el aviso directamente por WhatsApp al asegurado, no solo por correo, y que el registro me sirviera de prueba ante una reclamación.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

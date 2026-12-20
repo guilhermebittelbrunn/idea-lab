@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Subir la lista de mis asegurados a una marca que no conozco me frena por el RGPD; los datos de mis clientes son mi negocio. Los vencimientos ya los controlo con una hoja de Excel y el calendario, y 9 euros no me quitan un dolor tan grande.",
+  "objection": "No quiero dar la lista de mis clientes a una marca que no conozco (RGPD). Si hay una fuga o un problema, el responsable soy yo ante mis asegurados y ante la DGSFP.",
+  "would_change_my_mind": "Que me lo recomienden varios colegas de mi colegio de mediadores o del grupo de WhatsApp, con contrato de encargado de tratamiento RGPD y servidores en la UE.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

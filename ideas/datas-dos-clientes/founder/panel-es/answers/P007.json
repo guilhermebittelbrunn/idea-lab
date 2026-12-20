@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya pago un programa de cartera que me lista vencimientos y recibos, y los avisos los hago yo por WhatsApp o teléfono. Para algo que solo avisa por correo no me sale pagar otra cuota.",
+  "objection": "Mi programa ya me da los vencimientos, y Brevo o un CRM gratis hacen los correos. Por qué iba a pagar otros 9 € por lo mismo, y encima tendría que subir la hoja de pólizas y mantenerla al día.",
+  "would_change_my_mind": "Que se conectara solo con mi programa de gestión, sin subir hojas, y que el registro de avisos me valiera como prueba ante la compañía o la DGSFP.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

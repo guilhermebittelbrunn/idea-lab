@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mis pólizas en una hoja y un calendario gratis que me avisa. Mis clientes responden por WhatsApp o llamando, no abren el correo, así que pagar por un correo automático no me convence.",
+  "objection": "Mi cliente no abre el correo; el aviso útil es una llamada o un WhatsApp mío, y eso ya lo hago con Google Calendar gratis.",
+  "would_change_my_mind": "Que el aviso saliera por WhatsApp directamente al asegurado, no solo por correo, y que el registro me sirviera de prueba ante la compañía.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

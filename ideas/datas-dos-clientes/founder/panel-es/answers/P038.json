@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo mi hoja de vencimientos y aviso por WhatsApp; me funciona. No voy a subir los datos de mis asegurados a una marca que no conozco por un servicio que ya cubro a mano.",
+  "objection": "Darle la lista de mis clientes (nombres, teléfonos, correos) a un tercero desconocido: el RGPD me hace responsable a mí, y los correos saldrían con mi logo sin que yo controle nada.",
+  "would_change_my_mind": "Que lo recomendara mi compañía o mi colegio profesional, con contrato de encargado de tratamiento claro y servidores en la UE.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

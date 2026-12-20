@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu segurado responde no WhatsApp e não abre e-mail, então o aviso por e-mail não resolve o meu problema. Mensalidade só se pagar sozinha, e eu consigo gerar a lista de vencimentos na planilha que já tenho.",
+  "objection": "O aviso sai por e-mail e o meu cliente não lê e-mail. O WhatsApp fica na minha mão, com botão, mas aí sou eu que faço o trabalho de novo.",
+  "would_change_my_mind": "Envio automático pelo WhatsApp direto ao segurado e um teste grátis de 60 dias para ver se pelo menos uma renovação volta por causa do aviso.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

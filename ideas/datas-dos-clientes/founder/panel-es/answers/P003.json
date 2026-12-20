@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Los avisos de renovación ya los manda la compañía, y yo ya pago un programa que me lista vencimientos y recibos. Con 9 € solo me da un correo y un registro, nada que mi programa no haga ya en lo esencial.",
+  "objection": "Mi programa ya lista los vencimientos; pagar otro servicio para un aviso que la aseguradora ya envía me parece duplicar cosas, y además mis asegurados reciben correos de la compañía y no sé si les confundiría un tercero.",
+  "would_change_my_mind": "Que se integrara con mi programa de gestión sin volver a subir hojas y que el registro de avisos me sirviera como prueba ante una reclamación o la DGSFP.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 25
+}

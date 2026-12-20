@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya pago un programa de gestión que me lista vencimientos y recibos, y no voy a pagar otro por lo mismo. Además tendría que subir mi cartera entera a una marca que no conozco.",
+  "objection": "No quiero dar la lista de mis clientes, con teléfonos y correos, a una empresa desconocida: el RGPD me hace responsable a mí si algo sale mal.",
+  "would_change_my_mind": "Que fuera algo que mi programa no hace, como la prueba de aviso con fecha y apertura, y que me enseñaran contrato de encargado de tratamiento, servidores en la UE y quién está detrás.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

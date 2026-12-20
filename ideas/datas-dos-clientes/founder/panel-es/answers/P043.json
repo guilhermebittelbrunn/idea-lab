@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Mi programa de cartera ya me lista los vencimientos y los recibos, y lo que me falta lo monto gratis con Google Calendar o Brevo. Yo aviso a mis clientes por WhatsApp y teléfono, no por correo, así que pagar por un correo no me cambia el día.",
+  "objection": "Ya tengo los vencimientos en mi programa y lo demás lo hago gratis; tendría que subir la hoja y mantenerla al día en otro sitio más, solo para un correo que mis clientes casi no leen.",
+  "would_change_my_mind": "Que se conectara solo con mi programa de cartera, sin subir hojas, y que el aviso saliera por WhatsApp desde mi número.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

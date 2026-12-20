@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No voy a subir la lista de mis asegurados a una marca que no conozco; con el RGPD me juego una sanción y la confianza de mis clientes. Además, los avisos ya los hago yo por WhatsApp y 9 € al mes me cuesta justificarlos con mi margen.",
+  "objection": "Darles datos personales de mis clientes (teléfono, correo, póliza) a un tercero desconocido sin saber dónde los guardan ni si hay contrato de encargado de tratamiento.",
+  "would_change_my_mind": "Un contrato de encargado de tratamiento claro, servidores en la UE, una prueba gratis con unos pocos clientes y alguna referencia de otros corredores que ya lo usen.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

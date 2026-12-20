@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya pago un programa de gestión que me lista los vencimientos y recibos, y los avisos por WhatsApp los hago desde el móvil con mis propios textos. Un correo automático no me aporta tanto como para pagar otra suscripción.",
+  "objection": "Brevo o el CRM gratis ya hace eso, y mi programa ya me da la lista de vencimientos. Solo me quedaría el registro de avisos, y no sé si eso vale 9 euros al mes.",
+  "would_change_my_mind": "Que el aviso saliera por WhatsApp automático con mi número y que el registro valiera como prueba ante la compañía o la DGSFP, sin tener que cambiar de programa.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 49 por mês é caro para uma coisa que eu resolvo em minutos por semana com a minha agenda e o WhatsApp. Já tem grátis e eu não vou pagar por mais um sistema só para avisar renovação.",
+  "objection": "Eu já mando a renovação pelo WhatsApp, que é onde o segurado responde. E-mail ninguém abre, e a prova de aviso eu nunca precisei na prática.",
+  "would_change_my_mind": "Se outros corretores do meu grupo de WhatsApp usassem e indicassem, e se o aviso saísse pelo WhatsApp em vez de e-mail.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

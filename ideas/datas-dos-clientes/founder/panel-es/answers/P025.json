@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi hoja de vencimientos, la miro cada semana y aviso por WhatsApp o teléfono; me funciona. Además la compañía ya manda sus avisos de renovación.",
+  "objection": "Los avisos de renovación ya los manda la compañía, y yo ya llamo a mis clientes. No quiero subir mi cartera a otro servicio para algo que ya hago a mano.",
+  "would_change_my_mind": "Que el servicio lea mi Excel tal cual, sin preparar nada, y que el registro de avisos me sirva de prueba si un cliente dice que no se le avisó.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 10,
+  "price_too_expensive": 18
+}

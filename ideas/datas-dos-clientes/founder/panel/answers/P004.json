@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago um sistema que lista os vencimentos e eu aviso no WhatsApp, que é rápido e o cliente responde. Pagar mais R$ 49 por mês só pra mandar e-mail não me convence.",
+  "objection": "O segurado não lê e-mail de renovação, ele responde WhatsApp. Pra mim o sistema que já pago cobre o essencial, e subir planilha de novo é trabalho duplicado.",
+  "would_change_my_mind": "Se isso viesse dentro do sistema que eu já uso, ou se o aviso saísse direto por WhatsApp sem eu precisar clicar, e o registro servisse de prova se o cliente reclamar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

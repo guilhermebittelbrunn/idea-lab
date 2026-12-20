@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha de vencimentos eu olho toda semana e mando o aviso no WhatsApp, e funciona. Pagar R$ 49 por mês para trocar isso por e-mail do segurado não me convence.",
+  "objection": "Meu segurado responde no WhatsApp, não em e-mail, e eu ainda teria que apertar o botão para cada um. Não vejo o que muda na minha semana, e o registro de aviso nunca me foi cobrado por ninguém.",
+  "would_change_my_mind": "Se o aviso saísse sozinho pelo WhatsApp, sem eu precisar abrir a lista, ou se a seguradora ou um cliente me cobrasse prova de que avisei.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

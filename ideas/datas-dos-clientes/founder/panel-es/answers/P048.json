@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi programa de cartera que me lista los vencimientos y los recibos, y lo que falta lo monto gratis con Brevo y Google Calendar. Pagar 9 € al mes por algo que ya casi hago no me sale a cuenta.",
+  "objection": "Mi programa ya me avisa de los vencimientos; no veo qué me da esto que no tenga ya, y el correo masivo lo hago gratis con Brevo.",
+  "would_change_my_mind": "Que se integrara con mi programa de cartera sin subir hojas a mano, y que el registro de avisos me sirviera de verdad como prueba ante una reclamación.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

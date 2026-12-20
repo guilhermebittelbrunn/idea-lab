@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "La compañía ya manda sus avisos de renovación y yo con mi hoja de Excel y el teléfono me las apaño. No me meto en otra cuota mensual si no veo clara la renovación que me salva.",
+  "objection": "Los avisos de renovación ya los manda la compañía, y 9 € al mes son 108 al año con mis márgenes. Tendría que salvarme al menos una póliza para compensar, y no me lo creo sin probarlo.",
+  "would_change_my_mind": "Una prueba gratis de unos meses con mi propia cartera, o pago por aviso enviado en vez de cuota fija, y que me enseñen que un cliente avisado por mí renueva más que uno avisado solo por la compañía.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

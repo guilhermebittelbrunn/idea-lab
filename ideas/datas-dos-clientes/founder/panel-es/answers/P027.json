@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi hoja de vencimientos, la miro cada semana y aviso por WhatsApp o teléfono. Me funciona, y no voy a cambiar de método por algo que me obliga a subir datos cada vez.",
+  "objection": "Tendría que acordarme de subir la hoja cada vez que cierro una póliza nueva, o sea, el mismo trabajo que ya hago, y encima con datos de mis clientes en un servicio que no conozco.",
+  "would_change_my_mind": "Que leyera mi hoja de Excel sola, sin subirla a mano, y que el registro me sirviera de prueba si una compañía o un cliente me reclama que no avisé.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 25
+}

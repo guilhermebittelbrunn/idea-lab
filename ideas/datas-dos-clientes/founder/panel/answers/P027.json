@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já controlo os vencimentos na planilha e aviso no WhatsApp, é rápido. Pagar R$ 49 por mês para trocar isso não me convence, ainda mais sem ninguém do grupo ter indicado.",
+  "objection": "Minha planilha com o WhatsApp já resolve e não me custa nada. Não vejo o que esse serviço faz que eu já não faça, e ainda teria de subir tudo e manter atualizado.",
+  "would_change_my_mind": "Uma indicação de colega do grupo de WhatsApp que usa e mostra que renovou mais apólices, mais um teste grátis de um mês.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 49 por mês é caro para uma coisa que eu faço em minutos por semana, e tenho planilha e o Brevo grátis. O registro de aviso me interessa por causa da responsabilidade, mas não o bastante para pagar toda mês.",
+  "objection": "Pagar mensalidade para algo que eu resolvo com planilha e lembrete, quando o risco que me preocupa é ser responsabilizado e não sei se esse registro vale como prova de verdade.",
+  "would_change_my_mind": "Ver que o registro de aviso (data, hora, abertura) é aceito como prova pela seguradora ou pela Susep, ou um preço perto de R$ 20 por mês.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu segurado responde no WhatsApp e não abre e-mail, então aviso por e-mail não resolve o meu problema. Eu já mando mensagem na mão e uso a planilha; pagar para ele me mandar uma lista e abrir o WhatsApp eu mesma não me convence.",
+  "objection": "O aviso vai por e-mail e meu cliente não lê e-mail. O que ele faz é só me dar uma lista, que eu já tenho na planilha.",
+  "would_change_my_mind": "Se o aviso saísse direto pelo WhatsApp do segurado, em vez de e-mail, e outros corretores do grupo estivessem usando e recomendando.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 89
+}

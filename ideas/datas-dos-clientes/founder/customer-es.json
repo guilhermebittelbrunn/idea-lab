@@ -1,0 +1,34 @@
+{
+  "business": "Datas dos Clientes (nome de trabajo): aviso automático de renovación de póliza y de cumpleaños del asegurado, con registro de cada aviso y lista del día para el WhatsApp del corredor",
+  "target": "Corredor o agente de seguros autónomo (persona física) en España, con 100 a 500 pólizas activas, sin programa de gestión de cartera o con uno que solo lista vencimientos",
+  "where": "España, online",
+  "age": [30, 64],
+  "segments": [
+    {"name": "Corredor autónomo (auto, hogar, vida) sin programa de gestión", "share": 0.40, "income": [24000, 60000]},
+    {"name": "Agente de seguros autónomo ligado a una compañía, con cartera propia", "share": 0.35, "income": [22000, 55000]},
+    {"name": "Corredor autónomo que ya usa un programa de cartera o CRM", "share": 0.25, "income": [36000, 90000]}
+  ],
+  "behaviours": [
+    {"name": "Controla vencimientos en Excel o agenda", "share": 0.25, "how": "Tiene una hoja de vencimientos, la mira cada semana y avisa a mano por WhatsApp o teléfono; le funciona."},
+    {"name": "Ya usa programa de cartera", "share": 0.20, "how": "Paga un programa de gestión que ya lista los vencimientos y recibos; solo paga otro si hace algo que el suyo no hace."},
+    {"name": "Usa herramientas gratis", "share": 0.15, "how": "Tiene Brevo, Bigin gratis o Google Calendar y compara todo con lo que monta gratis."},
+    {"name": "Evita cuotas mensuales", "share": 0.15, "how": "Margen ajustado; solo paga una suscripción si se paga sola con renovaciones salvadas."},
+    {"name": "Preocupado por la responsabilidad", "share": 0.10, "how": "Sabe que debe asesorar al cliente en la renovación y teme una reclamación por olvidarse."},
+    {"name": "Sigue la recomendación de colegas", "share": 0.15, "how": "Prueba lo que recomiendan otros mediadores de su colegio profesional o grupo de WhatsApp."}
+  ],
+  "objections": [
+    "Ya controlo los vencimientos en Excel y aviso por WhatsApp, es rápido",
+    "Brevo o el CRM gratis ya hace eso",
+    "Mi programa de cartera ya lista los vencimientos y los recibos",
+    "Mi cliente responde por WhatsApp o llamando, no abre el correo",
+    "Los avisos de renovación ya los manda la compañía aseguradora",
+    "No quiero dar la lista de mis clientes a una marca que no conozco (RGPD)",
+    "Tendría que acordarme de subir la hoja cada vez que cierro una póliza nueva"
+  ],
+  "habits": [
+    "atiendes a tus clientes por WhatsApp y teléfono todo el día, desde el móvil",
+    "guardas las pólizas en una hoja de cálculo, en el portal de la compañía o en tu programa de cartera",
+    "sabes que una renovación olvidada es un cliente perdido, pero la semana se complica",
+    "estás en grupos de WhatsApp de mediadores o en el colegio de mediadores de seguros de tu provincia"
+  ]
+}

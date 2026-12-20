@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho minha planilha de vencimentos e mando o aviso no WhatsApp toda semana; funciona há anos. Não vou subir tudo num serviço novo por causa de um e-mail com logo.",
+  "objection": "Preciso subir a planilha toda, o segurado recebe e-mail de um sistema que ele não conhece, e eu continuo mandando o WhatsApp à mão de qualquer jeito. Não vejo o que muda de verdade no meu dia.",
+  "would_change_my_mind": "Provar que um segurado que recebeu o aviso renovou comigo mais do que antes, ou um teste grátis em que eu veja o registro funcionando com a minha própria planilha.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
+}

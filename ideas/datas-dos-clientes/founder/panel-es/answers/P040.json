@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya controlo los vencimientos en Excel y aviso por WhatsApp, es rápido. Con Brevo gratis o Google Calendar me monto los avisos sin pagar nada.",
+  "objection": "Pagar todos los meses por algo que ya hago gratis con lo que tengo; subir la hoja de pólizas a otro servicio más me parece un lío y no sé qué pasa con los datos de mis asegurados.",
+  "would_change_my_mind": "Que fuera gratis hasta cierto número de pólizas, o que demostrara que el registro de avisos me protege ante una reclamación de un cliente por una renovación olvidada.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya tengo mi hoja de vencimientos, la miro cada semana y aviso por WhatsApp o teléfono; me funciona. Tendría que acordarme de subir la hoja cada vez que cierro una póliza nueva, así que seguiría haciendo el trabajo doble.",
+  "objection": "Es una tarea más: subir y mantener la hoja al día en otro sitio, cuando ya controlo los vencimientos a mano y mis clientes me conocen por mi llamada, no por un correo automático.",
+  "would_change_my_mind": "Que se sincronizara solo con mi hoja o con el portal de la compañía, sin tener que subir nada a mano.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

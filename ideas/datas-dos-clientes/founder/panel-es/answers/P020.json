@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Con mis márgenes no me meto en otra cuota mensual por algo que Brevo o un CRM gratis ya hacen. Mis pólizas están en una hoja de cálculo y los avisos los hago yo con WhatsApp cuando toca.",
+  "objection": "Brevo o el CRM gratis ya hace eso; 9 € al mes no se pagan solos si no me demuestran renovaciones salvadas.",
+  "would_change_my_mind": "Una prueba gratis de dos o tres meses con mis pólizas reales, y ver que me salvó renovaciones que yo habría perdido.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

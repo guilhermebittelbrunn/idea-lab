@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha de vencimentos eu olho toda semana e mando no WhatsApp em poucos minutos, e funciona. Pagar R$ 49 por mês para fazer isso por mim não me parece necessário.",
+  "objection": "R$ 49 por mês é caro para uma coisa que eu faço em minutos por semana, e já tenho ferramenta grátis.",
+  "would_change_my_mind": "Ver que perco renovação por esquecimento, ou um preço bem mais baixo, perto de R$ 19.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

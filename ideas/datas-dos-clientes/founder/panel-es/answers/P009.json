@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Mi programa de cartera ya me lista los vencimientos y los recibos, y yo llamo o escribo por WhatsApp a mis clientes igual. No voy a subir mi cartera a otro servicio por un aviso que ya hago a mano.",
+  "objection": "Subir los datos de mis asegurados a un tercero me da recelo por la protección de datos, y el correo con mi logo no sustituye a mi llamada: el cliente que recibe un correo automático lo ignora.",
+  "would_change_my_mind": "Que me lo recomendara un compañero de mi colegio profesional o del grupo de WhatsApp que ya lo use, y que se conecte a mi programa sin tener que subir hojas.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}
