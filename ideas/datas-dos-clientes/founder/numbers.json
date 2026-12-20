@@ -1,0 +1,22 @@
+{
+  "business": "Datas dos Clientes (nome de trabalho): aviso de renovação de apólice para corretor autônomo, Brasil, R$ 49 por mês (US$ 8,49 a R$ 5,77)",
+  "unit": "client-month",
+  "price": 8.49,
+  "variable": [
+    {"label": "Stripe, cartão nacional 3,99% + R$ 0,39 sobre R$ 49", "cost": 0.41},
+    {"label": "Stripe Billing 0,7% do volume de assinaturas", "cost": 0.06},
+    {"label": "Imposto Simples Nacional, estimativa de 6% da receita", "cost": 0.51},
+    {"label": "Resend, ~100 e-mails por corretor por mês acima da franquia (US$ 0,90 por mil)", "cost": 0.09},
+    {"label": "Firebase Blaze (Firestore e logo no Storage), estimativa", "cost": 0.05}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro (uso comercial e Cron)", "cost": 20},
+    {"label": "Resend Pro (50 mil e-mails, sem limite diário)", "cost": 20}
+  ],
+  "startup": [
+    {"label": "Domínio, primeiro ano (estimativa)", "cost": 15}
+  ],
+  "days_per_month": 1,
+  "plan_per_day": 30,
+  "ramp_per_day": [0, 2, 4, 6, 8, 11, 14, 17, 20, 23, 26, 30]
+}
