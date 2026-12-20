@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já levei reclamação pública por excedente, então a aprovação da família com data e hora me interessa de verdade. Pra quem faz 20 festas por mês, R$ 79 é pouco se evitar uma briga só, e tem 14 dias grátis pra testar.",
+  "objection": "Meu pessoal da recepção já está atolado e a lista chega em print no WhatsApp. Se a família não usar o link ou o convidado não confirmar, vira mais um sistema que ninguém abre, e ainda é mais uma mensalidade. Também não sei se o preço vale pra todas as unidades ou só uma.",
+  "would_change_my_mind": "Saber que o preço cobre todas as minhas unidades e ver o aceite da família valer como prova se alguém contestar o excedente.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 149,
+  "price_too_expensive": 299
+}

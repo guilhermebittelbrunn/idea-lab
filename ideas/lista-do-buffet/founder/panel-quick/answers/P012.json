@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 79 por mês é mais uma mensalidade e eu já controlo a lista no caderno e no WhatsApp com a mãe do aniversariante. Faço 4 a 8 festas por mês, o excedente eu já cobro na saída, então não sinto que perco tanto assim.",
+  "objection": "Pagar todo mês por uma coisa que eu resolvo de graça com papel e WhatsApp, e ainda ter que ensinar a recepção e a família a usar.",
+  "would_change_my_mind": "Preço perto de R$ 29 a R$ 39, ou cobrar só nos meses em que eu usar, ou provar que recupero o excedente que hoje eu perco.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}
