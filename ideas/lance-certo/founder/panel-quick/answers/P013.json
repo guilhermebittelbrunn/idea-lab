@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu cliente não vai abrir um link de uma marca que não conhece, e eu não ponho meu nome num relatório cuja conta não conferi. Hoje a planilha resolve e refaço o lance quando o edital muda.",
+  "objection": "Se o edital muda ou o sistema erra o ITBI ou uma dívida, o cliente culpa a mim, e não tenho parecer jurídico para me apoiar.",
+  "would_change_my_mind": "Ver a conta de um imóvel real que eu já fechei bater com a minha planilha, e poder editar cada parâmetro e ver o relatório sem nenhuma marca do Lance Certo.",
+  "price_too_cheap": 29,
+  "price_cheap": 59,
+  "price_expensive": 129,
+  "price_too_expensive": 249
+}

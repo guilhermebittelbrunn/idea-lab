@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já paguei multa e já deixei carro parado por documento vencido, então o problema é real. Mas eu só adoto o que minha oficina ou um colega me indica, e não conheço isso.",
+  "objection": "Vou ter que cadastrar todos os veículos e documentos de novo, e ainda convencer os motoristas a usar o link. Se ninguém preencher, vira mais uma coisa que não funciona.",
+  "would_change_my_mind": "Minha oficina de confiança ou um colega dono de frota me dizer que usa e que funciona, e eles cadastrarem os veículos para mim.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 9
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya guardo recibos y capturas en mi carpeta y mi abogado los acepta así. No voy a subir datos de mis hijos a una marca que no conozco, y menos si ni siquiera garantizan que el juez acepte el informe.",
+  "objection": "No confío en dar datos de mis hijos a una marca nueva, y si el otro padre no entra al enlace el app no sirve de nada.",
+  "would_change_my_mind": "Que mi abogado o mediador me lo recomiende por nombre, y una política clara de dónde se guardan los datos y quién los puede ver.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 90,
+  "price_too_expensive": 150
+}

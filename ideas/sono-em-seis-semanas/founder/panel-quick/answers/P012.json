@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Usaria o diário grátis, claro, pero 69 euros por lecciones en texto me parece mucho cuando ya hay guías gratis en PDF y vídeos de TCC-I en YouTube. Yo me lo monto sola con blogs y foros.",
+  "objection": "Ya existe todo esto gratis y no sé qué me dan por 69 € que no pueda encontrar por mi cuenta. Son lecciones en texto, no hay nadie al otro lado.",
+  "would_change_my_mind": "Ver pruebas reales de que funciona (resultados de otras personas, estudios) y probar la primera semana gratis antes de pagar, o un precio bastante más bajo.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

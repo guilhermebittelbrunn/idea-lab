@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho PDV e sistema, e prefiro o que vem dentro dele a mais um app separado. Com 3 a 5 unidades, 25 euros por unidade vira 75 a 125 por mês, e eu não sei por que pagar isso se há concorrente mais barato.",
+  "objection": "Há concorrente de 20 euros e eu não sei por que pagar 25. Além disso, é mais um app fora do sistema que já pago.",
+  "would_change_my_mind": "Desconto por volume para várias unidades e integração com o meu PDV, para não ter app separado.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}

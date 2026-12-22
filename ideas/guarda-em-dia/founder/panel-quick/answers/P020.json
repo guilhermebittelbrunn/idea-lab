@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya uso el calendario compartido de Google gratis y con eso me arreglo. No le voy a dar los datos de mis hijos ni los recibos a una marca que no conozco, y menos pagando 65 dólares al año.",
+  "objection": "No confío en dar datos de mis hijos a una marca nueva, y además el otro padre tendría que aceptar y usarla, y no sé si un juez lo tomaría en cuenta.",
+  "would_change_my_mind": "Que fuera gratis para probar varios meses, que el otro padre ya la usara, y que mi abogado me dijera que sirve de verdad.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 65
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A folha na parede funciona e não me custa nada. Pagar 25 euros por mês por algo que o inspetor já aceita no papel não me convence.",
+  "objection": "O papel funciona e é de graça. Meus funcionários nem lembram de preencher o papel, vão lembrar de um app? E 25 euros por mês pesa para uma unidade só.",
+  "would_change_my_mind": "Uma multa ou um problema grave na inspeção por causa dos registros em papel.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

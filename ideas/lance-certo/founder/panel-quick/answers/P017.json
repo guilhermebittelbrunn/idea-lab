@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu atendo poucos clientes por ano e já faço a conta na planilha. O alerta o Arrematou dá de graça pro meu cliente, então pagar R$ 99 todo mês por algo que fica parado entre um cliente e outro não fecha.",
+  "objection": "Com 3 a 20 clientes por ano, R$ 99 por mês é mensalidade fixa pra uso esporádico. O relatório com a minha marca é bonito, mas não sei se o cliente paga mais por isso, e a conta do lance eu já tenho pronta.",
+  "would_change_my_mind": "Um plano por cliente ativo ou por relatório, sem mensalidade, ou um colega do grupo me mostrando que fechou negócio usando o relatório.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 129
+}

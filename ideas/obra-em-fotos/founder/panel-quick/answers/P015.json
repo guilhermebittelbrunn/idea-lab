@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço a marca e já resolvo foto no grupo de WhatsApp de cada obra, que a equipe já usa. Testar a primeira obra de graça até posso, mas pagar os R$ 79 só depois de ver que isso me poupou uma dor de verdade.",
+  "objection": "As fotos dos meus clientes ficam num servidor de uma empresa que eu não conheço. Se sumir ou vazar, o problema é meu, e minha equipe não vai largar o WhatsApp.",
+  "would_change_my_mind": "Ver funcionando numa obra minha, com a equipe usando sem reclamar, e saber que posso baixar todas as fotos quando quiser.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 120,
+  "price_too_expensive": 250
+}

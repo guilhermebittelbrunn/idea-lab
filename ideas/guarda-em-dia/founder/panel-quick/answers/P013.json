@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya resuelvo todo por WhatsApp y guardo capturas cuando hace falta. Pagar una suscripción para cambiar eso, y encima depender de que el otro también pague, no me convence.",
+  "objection": "Pago yo una suscripción y si el otro no se registra o no paga la suya, el app no sirve de nada. Además no garantiza que el juez acepte el informe.",
+  "would_change_my_mind": "Que bastara con que pagara solo yo y el otro pudiera usarlo gratis, o que mi abogado o mediador me lo recomendara y lo aceptara.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 50,
+  "price_too_expensive": 90
+}

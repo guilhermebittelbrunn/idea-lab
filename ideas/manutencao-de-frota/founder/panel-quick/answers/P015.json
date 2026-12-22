@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minha planilha funciona e eu confio nela. Cadastrar todos os veículos e documentos de novo dá trabalho, e o preço não me incomoda, o incômodo é largar o que já tenho.",
+  "objection": "Ter que cadastrar tudo de novo e depois depender de motorista abrir link e informar km, quando hoje eu mesmo atualizo a planilha.",
+  "would_change_my_mind": "Importar minha planilha pronta de uma vez, sem digitar nada, e ver o aviso funcionando nos meus veículos durante o teste grátis.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.5,
+  "price_expensive": 4,
+  "price_too_expensive": 7
+}

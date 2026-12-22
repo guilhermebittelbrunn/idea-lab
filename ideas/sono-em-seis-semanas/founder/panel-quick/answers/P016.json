@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já pago o Calm e acho que isso basta. Usaria o diário grátis para ver como é, mas não ponho US$ 79 num programa que não conheço sem saber quem é o profissional e o que acontece com os meus dados.",
+  "objection": "Meus dados de saúde ficam com quem? Um diário de sono todo dia é informação sensível e não vejo quem está por trás.",
+  "would_change_my_mind": "Política de privacidade clara (dados não vendidos, posso apagar), nome e credencial do profissional que revisou, e algumas semanas de uso grátis ou garantia de reembolso.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 80,
+  "price_too_expensive": 150
+}

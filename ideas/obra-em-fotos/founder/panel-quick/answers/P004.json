@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Já levei disputa de cliente e refiz serviço por falta de prova. Foto com data e hora que o servidor grava e o relatório em PDF resolvem isso, e a primeira obra é grátis, então eu testo sem risco.",
+  "objection": "Já uso o WhatsApp e funciona. Se minha equipe não largar o grupo e tirar a foto pelo app, não adianta nada.",
+  "would_change_my_mind": "Ver o time de campo usando sem reclamar numa obra de teste e o PDF aceito pelo cliente numa reclamação.",
+  "price_too_cheap": 19,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 249
+}

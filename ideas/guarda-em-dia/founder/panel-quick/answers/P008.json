@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya guardo todo en una carpeta con recibos y capturas de WhatsApp, y mi abogado ya está contratado. Pagar 65 dólares al año por algo que no sé si un juez aceptará no me convence.",
+  "objection": "Si el informe no tiene garantía de valer como prueba, es solo un WhatsApp y un Google Calendar más bonitos. Y el otro padre tendría que aceptar usarlo y pagar o dejarse invitar.",
+  "would_change_my_mind": "Que mi abogado me dijera que ya lo ha visto aceptado en juzgados de mi país y que el otro padre se registre sin costo.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 80,
+  "price_too_expensive": 130
+}

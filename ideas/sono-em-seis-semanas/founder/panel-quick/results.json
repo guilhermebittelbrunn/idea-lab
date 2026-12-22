@@ -1,0 +1,147 @@
+{
+ "business": "Programa de 6 semanas de hábitos de sono com diário e janela de sono semanal, em espanhol e português",
+ "seed": 384011,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Hispânicos nos EUA (renda anual em US$)",
+   3,
+   0.0
+  ],
+  [
+   "Espanha e Portugal, classe média urbana (renda anual em US$)",
+   6,
+   0.0
+  ],
+  [
+   "México, Colômbia, Argentina e Chile, classe média (renda anual em US$)",
+   6,
+   0.0
+  ],
+  [
+   "Brasil, classe média (renda anual em US$)",
+   5,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "só paga se o médico indicar",
+   3,
+   0.0
+  ],
+  [
+   "lê todas as avaliações",
+   3,
+   0.0
+  ],
+  [
+   "caçador de promoção",
+   3,
+   0.0
+  ],
+  [
+   "fiel ao remédio ou à melatonina",
+   2,
+   0.0
+  ],
+  [
+   "cansado e impulsivo",
+   3,
+   0.0
+  ],
+  [
+   "tenta tudo por conta própria",
+   4,
+   0.0
+  ],
+  [
+   "assinante de Calm ou Headspace",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$38,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "$19,000 to $38,000",
+   7,
+   0.0
+  ],
+  [
+   "under $19,000",
+   6,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   11,
+   [
+    "Eu só pago por algo assim se o meu médico indicar, e um app que eu vi por acaso não tem esse aval. Dormir menos tempo na cama no começo me assusta, já durmo mal e trabalho cansada.",
+    "Ganho 26.000 dólares por ano e 69 euros de uma vez, sem avaliações de ninguém para ler, é muito para entregar o cartão. Eu prefiro algo mensal que possa cancelar, e aqui não vejo prova social nenhuma."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "price",
+   8,
+   [
+    "US$ 79 de uma vez é muito para mim, que ganho uns 14 mil por ano e só pago assinatura mensal de meditação quando está em promoção. Prefiro testar o diário grátis e ver se melhora sozinho.",
+    "US$ 79 de una vez es mucho con lo que gano, y ya gasté en melatonina y apps que no sirvieron. Usaría el diario gratis, pero pagar por un programa de texto no."
+   ],
+   [
+    "P003",
+    "P009"
+   ]
+  ],
+  [
+   "habit",
+   1,
+   [
+    "Eu já tenho minha rotina com melatonina e não acredito muito que hábito resolva. R$ 249 é muito pra mim, e ainda por cima ia ficar mais cansado nas primeiras semanas."
+   ],
+   [
+    "P004"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Meu médico ou um profissional de sono me indicar o programa pelo nome, ou ele ser coberto pelo meu plano de saúde.",
+  "Muitas avaliações verificadas e independentes, ou uma opção mensal de uns 10 a 12 euros com cancelamento, ou garantia de devolução se não melhorar.",
+  "Garantia de devolução do dinheiro ou um desconto forte de lançamento, abaixo de 30 dólares.",
+  "Ver gente que dormia mal igual a mim contando que funcionou, e uma garantia de devolver o dinheiro se não melhorar.",
+  "Meu médico me indicar o programa ou ele ser coberto/recomendado por um profissional de saúde que eu conheço.",
+  "Poder testar uma ou duas semanas de graça ou com devolução do dinheiro, e ver o resultado do meu próprio diário antes de pagar.",
+  "Reseñas verificables de usuarios con insomnio parecido al mío, el nombre y credenciales del profesional del sueño, y garantía de devolución si tras las 6 semanas no mejoro.",
+  "Meu médico ou um especialista de sono que eu conheça recomendar o programa pelo nome.",
+  "Garantia de devolução clara, política de dados que diga que não vende nada, e preço em torno de US$ 35 ou parcelado.",
+  "Um preço perto de US$ 25 a 30, ou garantia de devolução, ou ver que o ajuste semanal funciona de verdade para alguém como eu, com depoimentos reais.",
+  "Um preco bem menor, perto de R$ 80, ou uns 30 dias de garantia de reembolso depois de eu ter usado o diario gratis e ver resultado.",
+  "Ver pruebas reales de que funciona (resultados de otras personas, estudios) y probar la primera semana gratis antes de pagar, o un precio bastante más bajo.",
+  "Cupom ou preço de lançamento perto de R$ 99, ou opção mensal que eu possa cancelar, ou garantia de reembolso.",
+  "Una política de datos clara (que no se vendan ni se compartan) y un estudio o testimonio real de gente que dejó la melatonina con esto.",
+  "Avaliações reais de pessoas parecidas comigo, ou garantia de devolução do dinheiro, ou um preço bem menor depois de testar o diário grátis.",
+  "Política de privacidade clara (dados não vendidos, posso apagar), nome e credencial do profissional que revisou, e algumas semanas de uso grátis ou garantia de reembolso.",
+  "Un precio en pesos locales bastante más bajo, o un mes de prueba o de pago mensual cancelable, con la primera semana gratis.",
+  "Ver pruebas reales de que funciona (estudios o resultados de gente como yo) y un precio más cerca de 25-30 euros o una garantía de devolución.",
+  "Devolução do dinheiro se eu não dormir melhor, ou um primeiro mês pago por separado, ou o diário grátis mostrar resultado em duas semanas antes de eu pagar.",
+  "Uma semana grátis do programa completo, ou garantia de devolução, ou um desconto de lançamento perto de 35 euros."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

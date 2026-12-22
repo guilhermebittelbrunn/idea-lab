@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Maya",
+  "age": 43,
+  "segment": "Hispânicos nos EUA (renda anual em US$)",
+  "income": 44000,
+  "behaviour": "só paga se o médico indicar",
+  "behaviour_how": "confia em profissional de saúde, desconfia de app sem aval",
+  "objection": "Restringir o tempo na cama vai me deixar mais cansado nas primeiras semanas",
+  "habit": "olha o celular na cama e acorda às 3h sem conseguir voltar a dormir"
+ },
+ {
+  "id": "P002",
+  "name": "Declan",
+  "age": 40,
+  "segment": "Espanha e Portugal, classe média urbana (renda anual em US$)",
+  "income": 26000,
+  "behaviour": "lê todas as avaliações",
+  "behaviour_how": "procura reclamações e prova social antes de entregar cartão",
+  "objection": "Prefiro assinar algo mensal e cancelar quando quiser",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P003",
+  "name": "Rosa",
+  "age": 28,
+  "segment": "México, Colômbia, Argentina e Chile, classe média (renda anual em US$)",
+  "income": 14000,
+  "behaviour": "caçador de promoção",
+  "behaviour_how": "espera desconto, compara preço com assinatura mensal de meditação",
+  "objection": "Prefiro assinar algo mensal e cancelar quando quiser",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P004",
+  "name": "Emil",
+  "age": 29,
+  "segment": "Brasil, classe média (renda anual em US$)",
+  "income": 11000,
+  "behaviour": "fiel ao remédio ou à melatonina",
+  "behaviour_how": "já tem rotina com remédio e desconfia que hábito resolva",
+  "objection": "Restringir o tempo na cama vai me deixar mais cansado nas primeiras semanas",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P005",
+  "name": "Lina",
+  "age": 25,
+  "segment": "Hispânicos nos EUA (renda anual em US$)",
+  "income": 48000,
+  "behaviour": "só paga se o médico indicar",
+  "behaviour_how": "confia em profissional de saúde, desconfia de app sem aval",
+  "objection": "Restringir o tempo na cama vai me deixar mais cansado nas primeiras semanas",
+  "habit": "usa o celular para tudo e prefere página web a instalar app"
+ },
+ {
+  "id": "P006",
+  "name": "Ruby",
+  "age": 27,
+  "segment": "Brasil, classe média (renda anual em US$)",
+  "income": 17000,
+  "behaviour": "cansado e impulsivo",
+  "behaviour_how": "compra à noite, depois de uma noite ruim, se a promessa parecer concreta",
+  "objection": "Não sei se funciona sem um terapeuta de verdade",
+  "habit": "toma café depois do almoço e uma taça de vinho à noite"
+ },
+ {
+  "id": "P007",
+  "name": "Ben",
+  "age": 38,
+  "segment": "Espanha e Portugal, classe média urbana (renda anual em US$)",
+  "income": 48000,
+  "behaviour": "lê todas as avaliações",
+  "behaviour_how": "procura reclamações e prova social antes de entregar cartão",
+  "objection": "Já tem guia grátis em PDF e vídeo no YouTube",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P008",
+  "name": "Mira",
+  "age": 42,
+  "segment": "México, Colômbia, Argentina e Chile, classe média (renda anual em US$)",
+  "income": 21000,
+  "behaviour": "só paga se o médico indicar",
+  "behaviour_how": "confia em profissional de saúde, desconfia de app sem aval",
+  "objection": "Não sei se funciona sem um terapeuta de verdade",
+  "habit": "olha o celular na cama e acorda às 3h sem conseguir voltar a dormir"
+ },
+ {
+  "id": "P009",
+  "name": "Noah",
+  "age": 27,
+  "segment": "México, Colômbia, Argentina e Chile, classe média (renda anual em US$)",
+  "income": 19000,
+  "behaviour": "cansado e impulsivo",
+  "behaviour_how": "compra à noite, depois de uma noite ruim, se a promessa parecer concreta",
+  "objection": "Meus dados de saúde ficam com quem?",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P010",
+  "name": "Owen",
+  "age": 36,
+  "segment": "México, Colômbia, Argentina e Chile, classe média (renda anual em US$)",
+  "income": 24000,
+  "behaviour": "tenta tudo por conta própria",
+  "behaviour_how": "lê blogs e fóruns, testa chá, melatonina e apps antes de pagar qualquer coisa",
+  "objection": "Já tem guia grátis em PDF e vídeo no YouTube",
+  "habit": "toma café depois do almoço e uma taça de vinho à noite"
+ },
+ {
+  "id": "P011",
+  "name": "Anya",
+  "age": 36,
+  "segment": "Brasil, classe média (renda anual em US$)",
+  "income": 9000,
+  "behaviour": "assinante de Calm ou Headspace",
+  "behaviour_how": "já paga meditação e acha que é o suficiente",
+  "objection": "Pagar € 69 de uma vez por um programa de um app que não conheço",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P012",
+  "name": "Chloe",
+  "age": 30,
+  "segment": "Espanha e Portugal, classe média urbana (renda anual em US$)",
+  "income": 47000,
+  "behaviour": "tenta tudo por conta própria",
+  "behaviour_how": "lê blogs e fóruns, testa chá, melatonina e apps antes de pagar qualquer coisa",
+  "objection": "Já tem guia grátis em PDF e vídeo no YouTube",
+  "habit": "olha o celular na cama e acorda às 3h sem conseguir voltar a dormir"
+ },
+ {
+  "id": "P013",
+  "name": "Jade",
+  "age": 25,
+  "segment": "Brasil, classe média (renda anual em US$)",
+  "income": 10000,
+  "behaviour": "caçador de promoção",
+  "behaviour_how": "espera desconto, compara preço com assinatura mensal de meditação",
+  "objection": "Prefiro assinar algo mensal e cancelar quando quiser",
+  "habit": "usa o celular para tudo e prefere página web a instalar app"
+ },
+ {
+  "id": "P014",
+  "name": "Clara",
+  "age": 36,
+  "segment": "México, Colômbia, Argentina e Chile, classe média (renda anual em US$)",
+  "income": 25000,
+  "behaviour": "fiel ao remédio ou à melatonina",
+  "behaviour_how": "já tem rotina com remédio e desconfia que hábito resolva",
+  "objection": "Meus dados de saúde ficam com quem?",
+  "habit": "toma café depois do almoço e uma taça de vinho à noite"
+ },
+ {
+  "id": "P015",
+  "name": "Ada",
+  "age": 28,
+  "segment": "Brasil, classe média (renda anual em US$)",
+  "income": 13000,
+  "behaviour": "lê todas as avaliações",
+  "behaviour_how": "procura reclamações e prova social antes de entregar cartão",
+  "objection": "Não sei se funciona sem um terapeuta de verdade",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P016",
+  "name": "Ava",
+  "age": 45,
+  "segment": "Hispânicos nos EUA (renda anual em US$)",
+  "income": 64000,
+  "behaviour": "assinante de Calm ou Headspace",
+  "behaviour_how": "já paga meditação e acha que é o suficiente",
+  "objection": "Meus dados de saúde ficam com quem?",
+  "habit": "usa o celular para tudo e prefere página web a instalar app"
+ },
+ {
+  "id": "P017",
+  "name": "Dana",
+  "age": 25,
+  "segment": "México, Colômbia, Argentina e Chile, classe média (renda anual em US$)",
+  "income": 19000,
+  "behaviour": "tenta tudo por conta própria",
+  "behaviour_how": "lê blogs e fóruns, testa chá, melatonina e apps antes de pagar qualquer coisa",
+  "objection": "Prefiro assinar algo mensal e cancelar quando quiser",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P018",
+  "name": "Finn",
+  "age": 26,
+  "segment": "Espanha e Portugal, classe média urbana (renda anual em US$)",
+  "income": 38000,
+  "behaviour": "tenta tudo por conta própria",
+  "behaviour_how": "lê blogs e fóruns, testa chá, melatonina e apps antes de pagar qualquer coisa",
+  "objection": "Restringir o tempo na cama vai me deixar mais cansado nas primeiras semanas",
+  "habit": "já pesquisou 'cómo dormir mejor' ou 'como regular o sono' no Google"
+ },
+ {
+  "id": "P019",
+  "name": "Oscar",
+  "age": 39,
+  "segment": "Espanha e Portugal, classe média urbana (renda anual em US$)",
+  "income": 33000,
+  "behaviour": "cansado e impulsivo",
+  "behaviour_how": "compra à noite, depois de uma noite ruim, se a promessa parecer concreta",
+  "objection": "Pagar € 69 de uma vez por um programa de um app que não conheço",
+  "habit": "olha o celular na cama e acorda às 3h sem conseguir voltar a dormir"
+ },
+ {
+  "id": "P020",
+  "name": "Callum",
+  "age": 27,
+  "segment": "Espanha e Portugal, classe média urbana (renda anual em US$)",
+  "income": 48000,
+  "behaviour": "caçador de promoção",
+  "behaviour_how": "espera desconto, compara preço com assinatura mensal de meditação",
+  "objection": "Pagar € 69 de uma vez por um programa de um app que não conheço",
+  "habit": "olha o celular na cama e acorda às 3h sem conseguir voltar a dormir"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "US$ 79 de uma vez é muito para mim, que ganho uns 14 mil por ano e só pago assinatura mensal de meditação quando está em promoção. Prefiro testar o diário grátis e ver se melhora sozinho.",
+  "objection": "Pagar 79 dólares adiantado sem saber se funciona comigo, e se o programa não for em espanhol ou o suporte ficar só em texto, perco tudo.",
+  "would_change_my_mind": "Garantia de devolução do dinheiro ou um desconto forte de lançamento, abaixo de 30 dólares.",
+  "price_too_cheap": 8,
+  "price_cheap": 20,
+  "price_expensive": 40,
+  "price_too_expensive": 65
+}

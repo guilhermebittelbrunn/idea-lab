@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tengo abogado y prefiero no dejar todo registrado, eso solo empeora la relación con mi ex. Y si no sé si el juez acepta el informe, pago 65 dólares por algo que quizá no sirva.",
+  "objection": "No sé si el juez acepta ese informe, y registrar todo puede escalar el conflicto en vez de calmarlo.",
+  "would_change_my_mind": "Que mi abogado me dijera que lo usa y que un juez de mi país ya aceptó informes así.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 110
+}

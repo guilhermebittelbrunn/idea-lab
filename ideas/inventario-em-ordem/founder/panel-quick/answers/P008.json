@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já tenho o grupo da família e uma pasta no Drive, e cobro meus irmãos por mensagem do meu jeito. Pagar R$ 297 por algo que parece uma pasta mais organizada eu não faço, principalmente antes de falar com o advogado.",
+  "objection": "O advogado já vai pedir os documentos e dizer os prazos, então não sei o que eu ganho pagando por isso. E meus irmãos nem vão querer abrir um link novo, vão responder no WhatsApp mesmo.",
+  "would_change_my_mind": "Se o advogado do inventário me indicasse e dissesse que aceita a pasta nesse formato, ou se a calculadora grátis me mostrasse uma multa grande que eu estou perto de pagar.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

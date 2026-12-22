@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu mando a análise em PDF pelo WhatsApp e meu cliente confia em mim, não em ferramenta. R$ 99 por mês pesa na taxa fechada que cobro, e minha planilha já faz a conta.",
+  "objection": "Meu cliente não vai abrir um link de uma marca que não conhece, e eu atendo poucos compradores por ano para pagar R$ 99 todo mês.",
+  "would_change_my_mind": "Ver o PDF sair só com o meu nome e o meu logo, sem nenhuma marca da ferramenta, e um plano mais barato ou por cliente atendido.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 129
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "O fiscal nunca me pediu registro digital nem me multou por isso, então não vejo por que pagar todo mês. Meus funcionários trocam toda hora e só usam o WhatsApp, ninguém ia abrir mais um app.",
+  "objection": "Pagar 25 euros por mês por unidade por uma coisa que ninguém me cobra, e ainda ter que ensinar a equipe nova a cada troca.",
+  "would_change_my_mind": "Uma versão grátis que funcione pelo WhatsApp, ou o fiscal passar a exigir o registro digital.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

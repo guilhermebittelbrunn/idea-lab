@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "O preço não me assusta, mas registrar dose em site no celular, com a mesa cheia e já na terceira cerveja, eu não faço. Prefiro um app no meu telefone, com notificação, e não vou lembrar de abrir um site.",
+  "objection": "Sendo site e não app, vou esquecer de registrar justo no sábado, que é quando eu mais preciso. Vira mais uma coisa abandonada em duas semanas.",
+  "would_change_my_mind": "Um app na loja com lembrete e registro rápido, ou um aviso que me chegue na sexta antes de sair.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 60
+}

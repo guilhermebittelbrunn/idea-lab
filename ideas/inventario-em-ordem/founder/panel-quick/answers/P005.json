@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu usaria a calculadora grátis para ver prazo e multa, mas pagar R$ 297 por uma pasta que o advogado já monta, não. A parte dos herdeiros é a que mais pesaria e é justo ela que eu acho que não vai funcionar.",
+  "objection": "Meus irmãos não vão abrir link nem cadastrar nada. Vou acabar cobrando todo mundo no WhatsApp do mesmo jeito e pagar por um app que mostra quem não mandou.",
+  "would_change_my_mind": "Ver o advogado dizer que aceita a pasta nesse formato, ou o link chegar pelo WhatsApp e os herdeiros enviarem foto do documento direto por lá, sem abrir nada além disso.",
+  "price_too_cheap": 79,
+  "price_cheap": 149,
+  "price_expensive": 297,
+  "price_too_expensive": 500
+}

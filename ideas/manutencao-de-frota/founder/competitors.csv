@@ -1,0 +1,14 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+Fleetio,direct,https://fleetio.com/pricing,Global (inglês e espanhol),US$ 4 a 5 por veículo por mês (mínimo 5 veículos),Manutenção e gestão de frota com app do motorista,n/d,4.7,247 (Capterra),2026-12-11
+Simply Fleet,direct,https://tech.co/fleet-management/fleetio-review,Global (inglês; listado em Portugal e Espanha),Grátis até 5 veículos; US$ 2 a 4 por veículo depois,Gestão de frota para pequenas e médias empresas,n/d,4.6,28 (Capterra Portugal),2026-12-11
+UpKeep,direct,https://help.onupkeep.com/en/articles/14113380-how-to-complete-fleet-vehicle-inspections-in-upkeep,Global,n/d,Inspeção por QR no navegador sem conta do motorista,n/d,n/d,n/d,2026-12-11
+QRFleet,direct,https://www.saashub.com/qrfleet,Global,n/d,Manutenção e inspeção de frota por QR sem baixar app,n/d,n/d,n/d,2026-12-11
+Whiparound,direct,https://whiparound.com/pricing/,Global,US$ 5 a 10 por ativo por mês (página antiga),Inspeção e manutenção de ativos,n/d,n/d,n/d,2026-12-11
+Drivvo,direct,https://drivvo.com/en/fleet-management/,Brasil e América Latina (pt e es),Preço não publicado; teste de 15 dias,Gestão de frotas com lembretes e checklist no app,n/d,4.0,3 (Capterra),2026-12-11
+Flota Inteligente,direct,https://www.capterra.co.uk/software/1106665/Flota-Inteligente,Colômbia,COP 10.000 por veículo por mês (cerca de US$ 2,5; até 3 veículos no plano Plus),Gestão de SOAT e revisão técnico-mecânica e manutenção,n/d,n/d,n/d,2026-12-11
+Vecon,direct,https://www.capterra.es/software/206342/vecon,México,preço inicial listado 1,90 MXN (unidade incerta),Recordatórios e controle de vigência de documentos,n/d,5.0,5 (Capterra),2026-12-11
+Fletaro,indirect,https://www.capterra.es/software/1098424/Fletaro,Espanha,10 € a 16,90 € por veículo por mês com GPS,Frota com GPS e aviso de ITV e seguro,n/d,n/d,n/d,2026-12-11
+Quartix,indirect,https://www.comparasoftware.com/vec-fleet,Espanha e Europa,8,99 € a 12,99 € por veículo por mês,Rastreamento com software,n/d,n/d,n/d,2026-12-11
+Motive e Geotab,indirect,https://gomotive.com/es-mx/productos/mantenimiento-de-flotas/,México e América Latina,Só por cotação (Geotab a partir de cerca de 25 € por veículo na Espanha),Telemática com manutenção,n/d,n/d,n/d,2026-12-11
+Planilha (Excel e Google Sheets),substitute,https://www.infoautonomos.com/utilidades/plantillas/plantilla-control-gastos-vehiculo/,Global,Grátis (alguns modelos de US$ 19),Controle manual de manutenção e gastos,n/d,n/d,n/d,2026-12-11
+Odoo Fleet,substitute,https://www.odoo.com/forum/help-1/can-i-purchase-fleet-app-only-143039,Global,Grátis como app único do Odoo Online,Módulo de frota de ERP,n/d,n/d,n/d,2026-12-11

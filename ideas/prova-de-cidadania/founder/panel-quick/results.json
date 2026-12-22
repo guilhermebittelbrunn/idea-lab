@@ -1,0 +1,153 @@
+{
+ "business": "Prova de Cidadania (nome de trabalho): treino web da prova de naturalização dos EUA explicado em espanhol ou português",
+ "seed": 221125,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 4,
+ "passes": 16,
+ "buy_rate": 0.2,
+ "by_segment": [
+  [
+   "Falante de português (brasileiro), renda média",
+   5,
+   0.4
+  ],
+  [
+   "Falante de espanhol, renda média (técnico, pequeno negócio)",
+   4,
+   0.25
+  ],
+  [
+   "Falante de espanhol, renda baixa a média (trabalho manual ou serviços)",
+   9,
+   0.1111111111111111
+  ],
+  [
+   "Cônjuge ou familiar que pede junto",
+   2,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Ansioso, quer garantia",
+   4,
+   0.75
+  ],
+  [
+   "Estuda no celular, pouco tempo",
+   2,
+   0.5
+  ],
+  [
+   "Segue indicação da comunidade",
+   4,
+   0.0
+  ],
+  [
+   "Decora no YouTube e no PDF grátis",
+   5,
+   0.0
+  ],
+  [
+   "Caçador de preço",
+   3,
+   0.0
+  ],
+  [
+   "Desconfia de marca nova",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$61,000 and up",
+   8,
+   0.375
+  ],
+  [
+   "under $41,000",
+   6,
+   0.16666666666666666
+  ],
+  [
+   "$41,000 to $61,000",
+   6,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   9,
+   [
+    "Eu não compro coisa que vi sozinha na internet, eu vou no que a igreja ou o grupo do WhatsApp indica. Se a ONG já oferece aula de cidadania de graça, não vou pagar por um site que não conheço.",
+    "No conozco esta marca y ya veo videos de preparación gratis en YouTube. Con tanto golpe por ahí, no le doy mis datos ni pago a alguien que no conozco."
+   ],
+   [
+    "P001",
+    "P004"
+   ]
+  ],
+  [
+   "price",
+   4,
+   [
+    "Eu já assisto vídeo de preparação no YouTube de graça e comparo tudo antes de pagar. Pagar vinte ou trinta dólares por uma prova que eu consigo treinar de graça não fecha pra mim.",
+    "Yo estudio con YouTube y el PDF gratis de inmigración, y con eso me alcanza. No veo un hueco claro que me haga pagar, y $20 o $30 es mucho para mi semana."
+   ],
+   [
+    "P003",
+    "P005"
+   ]
+  ],
+  [
+   "habit",
+   3,
+   [
+    "Yo estudio con los videos de YouTube y el PDF gratis del gobierno, y con eso me alcanza. No veo un hueco claro que justifique pagar.",
+    "Yo estudio con YouTube y los PDF gratis, y el sitio de USCIS ya trae las 128 preguntas. Pagar por algo que ya tengo gratis no me convence."
+   ],
+   [
+    "P002",
+    "P009"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   4,
+   [
+    "Ya pagué 710 dólares y no quiero fallar en la entrevista por no entender una respuesta en inglés. Si me lo explican en español y abre rápido en el celular, 20 dólares una sola vez me parece poco comparado con lo que ya gasté.",
+    "Já gastei US$ 710 na taxa e tenho medo de reprovar, então US$ 19,99 para treinar leitura, escrita e as 128 perguntas explicadas em português é barato perto do risco. Eu levaria o plano do meio, porque o simulado sozinho não cobre o inglês."
+   ],
+   [
+    "P006",
+    "P014"
+   ]
+  ]
+ ],
+ "flip": [
+  "Alguém do meu grupo ou da minha igreja dizer que usou e passou, ou uma ONG que eu conheço indicar.",
+  "Que me dejaran probar gratis un simulacro completo con las explicaciones en español y la garantía de que se actualiza si cambia la prueba.",
+  "Uma versão vitalícia barata, ou um teste grátis com as perguntas e o áudio funcionando para eu ver que é melhor que o YouTube.",
+  "Que lo recomiende alguien de confianza o una organización conocida, y poder probar unas preguntas gratis sin dar ningún dato antes de pagar.",
+  "Que me dejen probar gratis varias preguntas con la explicación en español y el audio, y que garanticen actualizaciones si cambia la prueba.",
+  "Que mi iglesia, una ONG o alguien del grupo de WhatsApp que ya se naturalizó me diga que lo usó y le sirvió, y que haya una parte gratis para probar.",
+  "Que mi iglesia, una ONG o un grupo de WhatsApp de confianza lo recomiende, o una prueba gratis para ver que funciona.",
+  "Que alguien de mi grupo de WhatsApp me diga que pasó el examen usándolo, o una prueba gratis de verdad con el audio y la práctica de lectura y escritura.",
+  "Un precio de 2 o 3 dólares, o una prueba gratis de varias preguntas que me muestre que la explicación en español sí ayuda de verdad.",
+  "Que me dejen probar gratis unas preguntas sin dar datos, y que lo recomiende alguien de confianza o un video que ya veo.",
+  "Ver que gente como eu, no meu grupo de WhatsApp, passou usando isso, ou uma garantia de devolver o dinheiro se eu reprovar.",
+  "Un demo gratis con unas preguntas y el dictado corregido al momento, para ver que corrige mi pronunciación y escritura de verdad, y que el precio quede en unos 5 dólares.",
+  "Que mi iglesia o una ONG de mi comunidad lo recomiende, o que un conocido diga que aprobó el examen con esto.",
+  "Que el simulado de 4,99 tenga una prueba gratis con las explicaciones en español, para ver si de verdad me ayuda a entender lo que no entiendo, sin pedir datos de mi N-400.",
+  "Um preco unico vitalicio para a familia toda, ou uma versao gratis boa o bastante para eu testar antes de pagar.",
+  "Poder testar umas perguntas de graça em português, no celular, e ver que abre rápido e que o áudio ajuda de verdade."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}
