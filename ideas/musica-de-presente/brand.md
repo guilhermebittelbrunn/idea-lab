@@ -1,19 +1,20 @@
 ---
 etapa: brand
 veredito: continue
-data: 2026-12-14
-resumo: "Aprovada: o nome é Canticor (cântico + coração), escolhido no card. Tem .com, .com.br e .app livres em 2026-12-14; o registro de marca no INPI, USPTO, EUIPO e IMPI fica para conferir antes da Graduação."
+data: 2026-12-22
+resumo: "Escolha do nome reaberta: Canticor segue livre em domínio e sem marca igual no INPI e na EUIPO, mas difere por uma letra de CANTICOS, marca de músicas infantis registrada nos EUA e na União Europeia. Recomendo trocar para Almacanto."
 ---
 
 # Marca: Canticor
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-14
+> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome reaberta · 2026-12-22
 >
-> Aprovada: o nome é Canticor (cântico + coração), escolhido no card. Tem .com, .com.br e .app livres em
-> 2026-12-14; o registro de marca no INPI, USPTO, EUIPO e IMPI fica para conferir antes da Graduação.
+> Escolha do nome reaberta: Canticor segue livre em domínio e sem marca igual no INPI e na EUIPO, mas difere por uma
+> letra de CANTICOS, marca de músicas infantis registrada nos EUA e na União Europeia. Recomendo trocar para
+> Almacanto.
 >
-> **Próximo passo:** as Telas desenham o site e a página do presente com o nome Canticor e o tema Spore descrito
-> abaixo.
+> **Próximo passo:** responder no card se o nome continua Canticor ou muda. Até lá, `kickoff.json` e telas ficam com
+> Canticor. Voz, tema e cores valem para qualquer um dos nomes.
 
 Idiomas-alvo, pelo [`market.md`](market.md): português (Brasil no lançamento, Portugal na expansão 1), inglês (EUA no
 lançamento; Reino Unido, Canadá e Austrália na expansão 3) e espanhol (México e Espanha na expansão 2; Colômbia,
@@ -28,41 +29,64 @@ Cantalma, Cantamor, Cantoalma e Dedicor (`.com` registrado em 2024 a 2026, com r
 (`.com` estacionado desde 2025-03), Canteia ("canteio" é escanteio no futebol), Tunadela ("tuna" é atum em inglês) e
 Cantiluz ("luz" não diz nada em inglês, que escreveria "Cantiloose" de ouvido).
 
-Consulta em 2026-12-14. Domínio: `.com` pelo whois da Verisign, `.app` pelo RDAP do Google Registry e `.com.br`
+Consulta em 2026-12-14; domínios e marca refeitos em 2026-12-22. Domínio: `.com` pelo whois da Verisign, `.app` pelo RDAP do Google Registry e `.com.br`
 pelo RDAP do Registro.br (404 = livre). `.pt`, `.es` e `.com.mx` por DNS (NXDOMAIN em todos; indica, não garante,
 que está livre). Marca e perfis: veja as notas abaixo da tabela.
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Almacanto** | "alma" + "canto": canto da alma | "AL-ma-CAN-to"; "alma" é conhecida (alma mater) | igual ao português | nenhum uso achado na web | `.com`, `.com.br`, `.app` livres; `.pt`, `.es`, `.com.mx` sem DNS | nenhum perfil achado | nenhum concorrente parecido; o mais próximo é a Alicanto, de marketing | passa, nos três idiomas |
-| **Contacanto** | "conta, canto": você conta, eu canto; diz o produto | opaco, mas fácil de dizer e de escrever | "contá" no espanhol do Rio da Prata; "cuenta" no padrão, então meio opaco | nenhum uso achado; "Contracanto" é um grupo argentino e um disco português, com R | `.com`, `.com.br`, `.app` livres; `.pt`, `.es`, `.com.mx` sem DNS | nenhum perfil achado | nenhum concorrente parecido | passa; forte só em português |
-| **Cantelia** | soa como nome de mulher, sem sentido | "can-TEE-lia", fácil | igual ao português | nenhum uso achado | `.com`, `.com.br`, `.app` livres; `.pt`, `.es`, `.com.mx` sem DNS | nenhum perfil achado | nenhum concorrente parecido | passa, nos três idiomas, mas não diz nada sozinho |
-| **Canticor** | "cântico" + "cor" (coração, do latim) | lembra "canticle", "can-ti-COR" | "cántico" + "cor" | nenhum uso achado | `.com`, `.com.br`, `.app` livres; `.pt`, `.es`, `.com.mx` sem DNS | nenhum perfil achado | nenhum concorrente parecido | passa; "cântico" puxa para música religiosa |
+| **Almacanto** | "alma" + "canto": canto da alma | "AL-ma-CAN-to"; "alma" é conhecida (alma mater) | igual ao português | nada no INPI em vigor nem na EUIPO | `.com`, `.com.br`, `.app` livres; `.pt`, `.es`, `.com.mx` sem DNS | nenhum perfil achado | nenhum concorrente parecido; o mais próximo é a Alicanto, de marketing | passa, nos três idiomas |
+| **Contacanto** | "conta, canto": você conta, eu canto; diz o produto | opaco, mas fácil de dizer e de escrever | "contá" no espanhol do Rio da Prata; "cuenta" no padrão, então meio opaco | nada no INPI nem na EUIPO; "Contracanto" é um grupo argentino e um disco português, com R | `.com`, `.com.br`, `.app` livres; `.pt`, `.es`, `.com.mx` sem DNS | nenhum perfil achado | nenhum concorrente parecido | passa; forte só em português |
+| **Cantelia** | soa como nome de mulher, sem sentido | "can-TEE-lia", fácil | igual ao português | nada no INPI em vigor nem na EUIPO | `.com`, `.com.br`, `.app` livres; `.pt`, `.es`, `.com.mx` sem DNS | nenhum perfil achado | nenhum concorrente parecido | passa, nos três idiomas, mas não diz nada sozinho |
+| **Canticor** | "cântico" + "cor" (coração, do latim) | lembra "canticle", "can-ti-COR" | "cántico" + "cor" | nada igual no INPI nem na EUIPO; **CANTICOS** registrada nos EUA e na UE | `.com`, `.com.br`, `.app` livres; `.pt`, `.es`, `.com.mx` sem DNS | nenhum perfil achado | uma letra de diferença para Canticos, app de músicas infantis | passa com ressalva: marca vizinha, e "cântico" puxa para música religiosa |
 
-**Marca.** A busca na web pelo nome exato não achou empresa, produto ou artista com nenhum dos quatro
-([Almacanto](https://www.google.com/search?q=%22Almacanto%22), [Contacanto](https://www.google.com/search?q=%22Contacanto%22),
-[Cantelia](https://www.google.com/search?q=%22Cantelia%22), [Canticor](https://www.google.com/search?q=%22Canticor%22),
-consulta em 2026-12-14). Os registros oficiais não foram consultados: INPI, USPTO, EUIPO, IMPI e a WIPO Global Brand
-Database só respondem por formulário no navegador, e esta etapa roda sem um. Antes do `/graduate`, consulte o nome
-escolhido nas classes 9 (software e arquivos de música), 41 (produção de música e entretenimento) e 42 (software
-como serviço):
+**Marca.** Consulta nas bases oficiais em 2026-12-22, pelo nome:
 
-- INPI: <https://busca.inpi.gov.br/pePI/>
-- USPTO: <https://tmsearch.uspto.gov/>
-- EUIPO: <https://euipo.europa.eu/eSearch/>
-- IMPI: <https://marcia.impi.gob.mx/>
-- WIPO: <https://branddb.wipo.int/>
+| Base | Canticor | Almacanto | Cantelia | Contacanto |
+| --- | --- | --- | --- | --- |
+| [INPI](https://busca.inpi.gov.br/pePI/) (Brasil), busca por radical | nada | só "Grupo Alma Canto e Dança" (classe 41, 2013), pedido arquivado | só "Encanteli Aromas" (classe 3), pedido arquivado | nada |
+| [EUIPO](https://euipo.europa.eu/eSearch/) (União Europeia) | nada | nada | nada | nada |
+| [USPTO](https://tmsearch.uspto.gov/) (EUA), busca por nome | não consultada: a página não mostrou resultado | idem | idem | idem |
+| [IMPI](https://marcia.impi.gob.mx/) (México) | não consultada: exige preencher o formulário | idem | idem | idem |
+| [WIPO](https://branddb.wipo.int/) | não consultada: exige captcha | idem | idem | idem |
 
-Isto não é parecer jurídico: só um advogado de marcas confirma, e nada está registrado.
+Conferi que as duas primeiras buscas funcionam com marcas conhecidas: "nubank" no INPI e "spotify" na EUIPO trazem
+resultado.
 
-**Perfis.** Instagram, TikTok e X exigem login para mostrar se um identificador existe, e esta etapa não tem
-navegador. A busca na web não achou perfil com nenhum dos quatro nomes, o que é indício, não confirmação. Confira
-`@canticor` no Instagram e no TikTok, onde o nicho está, antes do lançamento.
+**A marca vizinha: CANTICOS.** É a marca de músicas e livros infantis bilíngues da Encantos Media Studios, com
+[app na App Store](https://apps.apple.com/us/app/id1519515456).
 
-### Escolhido: Canticor
+- União Europeia: registro 018160883, em vigor desde 2020-08-28, classes 16, 28 e **41** (a mesma da produção de
+  música). Vale em Portugal e na Espanha, que estão na expansão.
+- EUA, país de lançamento: [registro 7133507](https://tsdr.uspto.gov/statusview/sn88713314), em vigor desde
+  2023-08-08, classe 16 (livros). O desenho da marca tem uma nota musical. A dona pode ter outros registros: só
+  conferi este.
+- Brasil: "Cânticos" (classe 41, 2009) está arquivada no INPI, sem marca em vigor nessa classe.
+
+Os dois nomes diferem na última letra, os dois tratam de canção e os dois falam com famílias. Isso pode render
+oposição ao registro ou pedido para trocar de nome depois do lançamento. O público é outro (criança em idade
+pré-escolar, não presente para a mãe) e uma marca não é cópia da outra, então o risco é real, mas não é certo.
+
+As classes a conferir no nome final são 9 (software e arquivos de música), 41 (produção de música) e 42 (software
+como serviço). Isto não é parecer jurídico: só um advogado de marcas confirma, e nada está registrado.
+
+**Perfis.** Instagram, TikTok e X não mostraram, sem login, se o identificador existe. A busca na web não achou perfil
+com nenhum dos quatro nomes, o que é indício, não confirmação.
+
+**SingMe.** Foi pedido no card e avaliado no [`seo.md`](seo.md). Fica fora da lista: há um app de música personalizada
+com o mesmo nome, o `.com` está à venda e soa vulgar no espanhol do Caribe.
+
+### Recomendação de 2026-12-22: trocar para Almacanto
+
+Almacanto junta "alma" e "canto", que existem em português e em espanhol. Em inglês, "alma" é conhecida e o nome se lê
+como se escreve. Não tem o peso religioso de "cântico" nem uma marca vizinha achada no INPI ou na EUIPO, e `.com`,
+`.com.br` e `.app` seguem livres. A troca custa uma nova passada pelas Telas e pela Decisão, que hoje dizem Canticor;
+antes do repositório e do domínio, é o momento mais barato para trocar.
+
+### Nome em uso até a resposta: Canticor
 
 Quem acompanha escolheu Canticor no card, em 2026-12-14. Recomendei Almacanto; o board preferiu Canticor, e a
-marca segue com ele. Reconferi o domínio na mesma data: `canticor.com` (whois da Verisign), `canticor.com.br`
+marca segue com ele. Reconferi o domínio em 2026-12-22: `canticor.com` (whois da Verisign), `canticor.com.br`
 (RDAP do Registro.br) e `canticor.app` (RDAP do Google Registry) continuam livres. Nada foi registrado.
 
 Como funciona em cada idioma:
@@ -78,8 +102,8 @@ religiosas (Natal, batizado) não são o mote do lançamento; o calendário de e
 Namorados e aniversário.
 
 As alternativas que ficaram para trás: Almacanto (a recomendação, com sentido nos três idiomas), Contacanto (forte
-só em português) e Cantelia (viaja bem e não diz nada). Se a checagem de marca antes da Graduação barrar Canticor,
-Almacanto é a reserva, já com domínios checados.
+só em português) e Cantelia (viaja bem e não diz nada). Em 2026-12-22 a marca CANTICOS apareceu, e
+Almacanto voltou a ser a recomendação.
 
 ## Por idioma
 
@@ -133,8 +157,8 @@ puxa para `atmospheric` e presente de família puxa para `editorial`. Saíram Al
 Ribbon e Darkroom (atmospheric). Fiquei com Spore: chão de café com grão, Young Serif, pílulas macias, fotos à luz de
 abajur e vela, e um rosa só. É a cena do presente sendo aberto à noite, em casa, e o rosa quente cabe na mãe de 60
 anos sem cair no rosa "Dia das Mães" de loja. Loom chegou perto (papel cru, serifa clássica), mas lê como ateliê de
-tecido, e Almanac, Ink, Ribbon e Darkroom são frios ou técnicos demais para o nicho. Nenhuma outra ideia do
-`ideas/` tem `brand.md`, então o tema não repete.
+tecido, e Almanac, Ink, Ribbon e Darkroom são frios ou técnicos demais para o nicho. Conferido em 2026-12-22: nenhuma
+outra ideia usa Spore, então o tema não repete.
 
 Duas versões de cor do próprio tema, cada uma num lugar:
 
@@ -177,6 +201,6 @@ autorização; a resposta à primeira reclamação oferece refazer antes de devo
 
 ## Perguntas em aberto
 
-- Antes do `/graduate`: consultar Canticor no INPI, USPTO, EUIPO, IMPI e WIPO (classes 9, 41 e 42), e `@canticor`
-  no Instagram e no TikTok, que esta etapa não conseguiu ver sem navegador. Se a marca estiver tomada, Almacanto é
-  a reserva.
+- **Para responder no card:** manter Canticor, com a marca CANTICOS por perto, ou trocar para Almacanto ou Cantelia?
+- **Antes da Graduação, com qualquer nome:** consultar USPTO, IMPI e WIPO (classes 9, 41 e 42) e o identificador no
+  Instagram e no TikTok, à mão no navegador. O IMPI avisa que o MARCia sai do ar em 2026-12-31 e indica o Marcanet 2.0.
