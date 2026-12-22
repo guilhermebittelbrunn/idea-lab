@@ -2,17 +2,18 @@
 etapa: seo
 veredito: continue
 data: 2026-12-22
-resumo: "Aprovada: há canal sem anúncio; custo máximo por cliente de US$ 5,70 nos EUA e US$ 1,40 no Brasil. SingMe não serve de nome: o .com está à venda, há app de música personalizada com esse nome e soa vulgar em espanhol do Caribe."
+resumo: "Aprovada: há canal sem anúncio. Entre os nomes no estilo SingMe, Cantamy é o melhor: .com, .com.br e .app sem registro e nenhuma marca igual no INPI. Falta você escolher entre ele, Cantayou, Cantamee e Almacanto."
 ---
 
 # SEO: Música de Presente
 
 > **Etapa:** SEO (`/seo`) · **Resultado:** Aprovada · 2026-12-22
 >
-> Aprovada: há canal sem anúncio; custo máximo por cliente de US$ 5,70 nos EUA e US$ 1,40 no Brasil. SingMe não serve de nome: o .com está à venda, há app de música personalizada com esse nome e soa vulgar em espanhol do Caribe.
+> Aprovada: há canal sem anúncio. Entre os nomes no estilo SingMe, Cantamy é o melhor: `.com`, `.com.br` e `.app`
+> sem registro e nenhuma marca igual no INPI. Falta você escolher entre ele, Cantayou, Cantamee e Almacanto.
 >
-> **Próximo passo:** o nome continua Canticor. Para trocar, peça num comentário do card; a troca refaz a Marca e as
-> Telas. Falta o volume dos termos, que só um site de teste no Search Console mostra.
+> **Próximo passo:** escolher o nome na pergunta do card. A troca ainda não chegou ao `kickoff.json` nem às telas,
+> que continuam com Canticor. Falta também o volume dos termos, que só um site de teste no Search Console mostra.
 
 ## Posicionamento
 
@@ -21,10 +22,35 @@ canção que sai da história da família: você conta, revisa a letra e ouve um
 Ao contrário do gerador que pede prompt e entrega um arquivo solto. Versões e evidência em
 [`founder/marketing.md`](founder/marketing.md).
 
-## Nome: SingMe e variações
+## Nomes no estilo SingMe
 
-Pedido no card em 2026-12-22. **Recomendação: não trocar Canticor por SingMe.** Três motivos, do mais pesado ao mais
-leve:
+Pedido no card em 2026-12-22 ("tente algo como singme"), logo depois da resposta "Trocar para Almacanto". Como o
+pedido é mais novo, procurei nomes com a mesma construção do SingMe (verbo de cantar mais um pronome curto) e reabri
+a escolha, com Almacanto entre as opções.
+
+Passaram três. A coluna de domínio cobre `.com`, `.com.br` e `.app`, todos sem registro em 2026-12-22 (RDAP da
+Verisign, do Registro.br e do Google Registry); `.pt`, `.es` e `.com.mx` não têm DNS, o que indica mas não garante que
+estão livres.
+
+| Nome | Como soa | Domínio | [INPI](https://busca.inpi.gov.br/pePI/) | App Store (EUA, Brasil, México, Espanha) | Ressalva |
+| --- | --- | --- | --- | --- | --- |
+| **Cantamy** | pt e es: "canta-mi", como "canta-me" e "cántame"; en: "canta my" | livres | nada | nenhum app com o nome | quem só ouve pode digitar `cantami.com`, que é de outra pessoa; o inglês pode ler "CAN-ta-mee" ou "can-TA-my" |
+| **Cantayou** | "canta you": metade pt/es, metade inglês | livres | nada | nenhum app com o nome | mistura de idiomas; em espanhol pode sair "cantayú" |
+| **Cantamee** | en: "canta mee"; pt e es leem "cantamê" | livres | nenhuma marca igual | nenhum app com o nome | o "ee" só funciona em inglês |
+
+**Cantamy é a recomendação entre os três:** é o único que um brasileiro e um mexicano leem como o pedido "canta pra
+mim" e que um americano consegue escrever. Contra Almacanto, ganha em dizer o que o produto faz e perde em segurança
+de marca: Almacanto também foi conferido na União Europeia, e Cantamy não.
+
+**Não conferido:** EUIPO (a busca devolveu página de erro), USPTO (os dois agregadores tentados recusaram o acesso),
+IMPI, WIPO e os perfis nas redes. A busca na web não achou produto com nenhum dos três nomes. Isto não é parecer
+jurídico.
+
+**Descartados:** CantaMe, Cantami, SongMe, SongYou, TuneMe, HearMe e outros com o `.com` registrado.
+
+### Por que não o próprio SingMe
+
+**Recomendação: não usar SingMe.** Quatro motivos:
 
 1. **Já existe um produto com o nome, na mesma categoria.** O [SingMe™](https://www.singmeapp.com/), da Lustifik AB,
    vende canções personalizadas com o nome da criança, em inglês e sueco, na App Store e no Google Play.
@@ -33,6 +59,8 @@ leve:
    México, Espanha e os demais mercados-alvo não estão nessa marcação.
 3. **O `.com` não está livre.** `singme.com` redireciona para uma página de venda da GoDaddy (preço não lido), e
    `singme.com.br` foi registrado em 2026-01-15.
+4. **Há marca registrada no Brasil.** O INPI mostra "SingMe" em vigor na classe 41 (produção de música), processo
+   938384589, de Cris Garcia Productions. Consulta em 2026-12-22.
 
 Também pesa que "sing me" ("cante para mim") descreve o serviço, o que costuma enfraquecer uma marca, e que os
 vizinhos vendem com nomes quase iguais: [SingMyName4.me](https://www.singmyname4.me/) (a partir de € 9,99) e
@@ -54,9 +82,8 @@ por um nome curto. Nada foi registrado.
 | `mysingme.app`, `getsingme.app`, `singmesong.app`, `singmeapp.app` | sem registro |
 | `singmeapp.com`, `singmesong.com`, `singtome.com`, `singforme.com`, `singmee.com`, `singmi.com`, `singyou.com`, `singmy.com` | registrados |
 
-`mysingme.com` e `getsingme.com` resolvem o domínio, não os dois primeiros motivos. A marca não foi conferida: as
-duas bases de terceiros consultadas recusaram o acesso, e a busca na web não achou registro de "SINGME", o que não
-prova que não exista.
+`mysingme.com` e `getsingme.com` resolvem o domínio, mas não o app com o mesmo nome, o sentido em espanhol nem a
+marca no INPI.
 
 ## Palavras-chave
 
@@ -194,5 +221,7 @@ cai para 1. O `variants.md` não foi criado.
 - **Foco em mãe e pai, não em casamento:** segue o nicho do `/market`. (`policy`)
 - **CAC máximo em um terço da contribuição:** convenção do dossiê, sem fonte externa. (`least_impact`)
 - **Sem variante:** o canal existe e cabe no CAC máximo, então a etapa não precisa de variante. (`policy`)
-- **SingMe recusado, Canticor mantido, sem nova pergunta:** há um app da mesma categoria com o nome e um sentido
-  vulgar em espanhol. A troca do nome continua sendo sua.
+- **SingMe recusado:** há um app da mesma categoria, uma marca no INPI e um sentido vulgar em espanhol.
+  (`least_impact`)
+- **Troca para Almacanto ainda não aplicada:** o pedido de nomes como SingMe chegou depois da resposta, então a
+  escolha voltou para você. (`policy`)
