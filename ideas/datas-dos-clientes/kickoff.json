@@ -2,7 +2,7 @@
   "version": 1,
   "product": {
     "name": "",
-    "tagline": "",
+    "tagline": "Quem vence hoje, quem já foi avisado.",
     "problem": "O corretor de seguros autônomo guarda os vencimentos numa planilha ou agenda e depende de lembrar de avisar o segurado a tempo da renovação; se o aviso não sai, perde a renovação e fica sem registro de que assistiu o segurado.",
     "audience": "Corretor de seguros pessoa física, autônomo, com 100 a 500 apólices ativas, sem sistema de gestão ou com um que só lista vencimentos. Persona: corretor de 45 a 55 anos, carteira de auto, residencial e vida, que responde segurados pelo WhatsApp o dia todo e paga a assinatura quando vê prova de que o aviso renova apólices.",
     "valueProposition": "",
@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
+    "primaryColor": "#a15c00",
+    "accentColor": "#116bb5",
     "radius": "md",
-    "font": "Geist",
+    "font": "Host Grotesk",
     "style": "minimal",
-    "tone": "",
-    "references": "",
+    "tone": "Como um colega de corretora que mantém a carteira em ordem: concreto, calmo e honesto, diz quem, quando e o que falta, sem prometer que o registro vale como prova.",
+    "references": "Tema Console da hallmark, versão clara (paper): painéis de borda fina, âmbar para o que o corretor faz, azul para o que o sistema registrou, Atkinson Hyperlegible Mono em datas e horas. Extrato bancário em papel.",
     "logoUrl": ""
   }
 }
