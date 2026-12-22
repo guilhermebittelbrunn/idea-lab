@@ -7,7 +7,7 @@
     "audience": "Corretor de seguros pessoa física, autônomo, com 100 a 500 apólices ativas, sem sistema de gestão ou com um que só lista vencimentos. Persona: corretor de 45 a 55 anos, carteira de auto, residencial e vida, que responde segurados pelo WhatsApp o dia todo e paga a assinatura quando vê prova de que o aviso renova apólices.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "Brasil (BRL, cartão pela Stripe): Essencial R$ 49/mês (US$ 8,49), até 500 apólices e 1 usuário, com 30 dias grátis sem cartão; Essencial anual R$ 490/ano (dois meses de desconto). Modelo de cobrança à espera de confirmação no board.",
+    "pricing": "Brasil (BRL, cartão pela Stripe): Essencial mensal R$ 49/mês (US$ 8,49), até 500 apólices e 1 usuário, com 30 dias grátis (cartão pedido no checkout, primeira cobrança no dia 31); Essencial anual R$ 490/ano (US$ 84,92), mesmos recursos, dois meses de desconto, sem teste.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "Segfy Gestão (R$ 187/mês)\nAgger ONE (R$ 198/licença/mês)\nSeguroLink (R$ 105,76/mês)\nAgendor (grátis até 3 usuários; Pro R$ 59/usuário)\nBrevo (e-mail grátis)\nPlanilha com alerta, Google Agenda e WhatsApp à mão",

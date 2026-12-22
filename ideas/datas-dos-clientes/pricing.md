@@ -1,52 +1,54 @@
 ---
 etapa: monetize
 veredito: continue
-data: 2026-12-20
-resumo: "Aprovada: assinatura de R$ 49 por mês (US$ 8,49) deixa US$ 7,37 por corretor depois de Stripe, imposto e envio; 6 pagantes cobrem a infra. Falta escolher o modelo de cobrança; a recomendação é mensal com teste de 30 dias e opção anual."
+data: 2026-12-22
+resumo: "Aprovada: R$ 49 por mês (US$ 8,49), com 30 dias grátis, ou R$ 490 por ano. Cada corretor deixa US$ 7,37 por mês e 6 pagantes cobrem a infra. O primeiro ano rende US$ 93 no mensal. A nota segue 25 de 35 (mínimo 25), sem folga."
 ---
 
 # Monetização: Datas dos Clientes
 
-> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-20
+> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-22
 >
-> Aprovada: assinatura de R$ 49 por mês (US$ 8,49) deixa US$ 7,37 por corretor depois de Stripe, imposto e envio; 6 pagantes cobrem a infra. Falta escolher o modelo de cobrança; a recomendação é mensal com teste de 30 dias e opção anual.
+> Aprovada: R$ 49 por mês (US$ 8,49), com 30 dias grátis, ou R$ 490 por ano. Cada corretor deixa US$ 7,37 por mês e 6 pagantes cobrem a infra. O primeiro ano rende US$ 93 no mensal. A nota segue 25 de 35 (mínimo 25), sem folga.
 >
-> **Próximo passo:** a pergunta do modelo de cobrança está no card. Com a resposta, os planos e o `kickoff.json` ficam fechados e a ideia segue para o SEO.
+> **Próximo passo:** o `/seo` calcula o custo máximo para conquistar um cliente com estes números: US$ 7,37 por mês no mensal e US$ 6,18 no anual.
 
 ## Modelo de cobrança
 
-**Recomendado, à espera da resposta no board:** assinatura de R$ 49 por mês, com 30 dias grátis sem cartão e a opção de pagar o ano à vista por R$ 490 (dois meses de desconto). Quem paga é o corretor, no cartão pela Stripe.
+**Escolhido no board em 2026-12-22:** assinatura de R$ 49 por mês, com 30 dias grátis, e a opção de pagar o ano à vista por R$ 490 (dois meses de desconto). Quem paga é o corretor, no cartão pela Stripe.
+
+O teste pede o cartão no checkout, e a primeira cobrança sai no dia 31. A versão anterior deste arquivo dizia "sem cartão", mas o core não cobre isso (`core/docs/PAYMENTS.md`). Pedir o cartão pode afastar parte de quem quer só experimentar; o painel não foi perguntado sobre isso.
 
 Por que essa e não outra:
 
 - A renovação cai o ano inteiro, então o aviso sai toda semana. Quem para de pagar deixa de ter o aviso e o registro, e isso combina com cobrança recorrente.
 - 26 dos 50 compradores do painel do Brasil pedem teste grátis antes de pagar. O core já tem teste por plano (`trial_period_days`, `core/docs/PAYMENTS.md`).
 - Baixar o preço não muda muito a compra: só 8 dos 48 que não comprariam citam preço; 31 citam hábito (planilha e WhatsApp à mão). Os dois que comprariam acharam R$ 49 barato perto do risco de responder por uma renovação esquecida.
-- O plano anual troca doze taxas de cartão por uma e segura o corretor que cancelaria em janeiro. O painel não foi perguntado sobre ele; é hipótese a medir.
+- O plano anual troca doze taxas de cartão por uma e segura o corretor que cancelaria em janeiro. O painel não foi perguntado sobre ele; é hipótese a medir. O teste grátis fica só no mensal: quem quer experimentar começa por ele.
 
 ## Modelos comparados
 
-Receita por cliente no primeiro ano sem descontar cancelamento. Câmbio R$ 5,77 por US$ 1 ([Brasil 61](https://brasil61.com/n/preco-do-dolar-fecha-em-r-5-77-e-euro-encerra-a-r-6-15-bras2617642), 2026-12-16). Mercado de lançamento: só o Brasil (`market.md`).
+Receita por cliente no primeiro ano sem descontar cancelamento. No modelo escolhido, o mês grátis deixa 11 cobranças no ano. Câmbio R$ 5,77 por US$ 1 ([Brasil 61](https://brasil61.com/n/preco-do-dolar-fecha-em-r-5-77-e-euro-encerra-a-r-6-15-bras2617642), 2026-12-16). Mercado de lançamento: só o Brasil (`market.md`).
 
 | Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 | --- | --- | --- | --- |
-| **Assinatura mensal, R$ 49** (recomendado, com teste de 30 dias) | Corretor autônomo | US$ 102 (R$ 588) | Agendor Pro R$ 59 por usuário; Segfy R$ 187 por mês ([Agendor](https://agendor.com.br/planos-precos); [Hackceleration](https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros), 2026-12-20) |
-| Assinatura anual à vista, R$ 490 | Corretor autônomo | US$ 85 (R$ 490) | SeguroLink cobra R$ 105,76 por mês com contrato de 12 meses (idem) |
-| Assinatura mensal mais barata, R$ 39 | Corretor autônomo | US$ 81 (R$ 468) | Mediana de "começa a ficar caro" do painel rápido: R$ 39 (`triage.md`) |
+| **Assinatura mensal, R$ 49** (escolhido, com teste de 30 dias) | Corretor autônomo | US$ 93 (R$ 539); sem o mês grátis, US$ 102 (R$ 588) | Agendor Pro R$ 59 por usuário; Segfy R$ 187 por mês ([Agendor](https://agendor.com.br/planos-precos); [Hackceleration](https://hackceleration.com/pt/labs/funcionalidades/sistema-gestao-corretora-seguros), 2026-12-20) |
+| **Assinatura anual à vista, R$ 490** (escolhida, como opção) | Corretor autônomo | US$ 85 (R$ 490) | SeguroLink cobra R$ 105,76 por mês com contrato de 12 meses (idem) |
+| Assinatura mensal mais barata, R$ 39, sem teste | Corretor autônomo | US$ 81 (R$ 468) | Mediana de "começa a ficar caro" do painel rápido: R$ 39 (`triage.md`) |
 | Pacote por apólice, R$ 1 por apólice por ano | Corretor autônomo | US$ 52 (R$ 300, carteira de 300 apólices) | eCardWidget, US$ 30 por mês com 200 cartões ([eCardWidget](https://ecardwidget.com/?p=242888), 2026-12-20) |
 | Licença por equipe, R$ 119 por mês até 3 usuários | Corretora pequena | US$ 247 (R$ 1.428) | Agger ONE, R$ 198 por licença por mês (Hackceleration, 2026-12-20) |
 
-A licença por equipe rende mais por conta, mas o público do lançamento é o autônomo, e organizações no core somam trabalho ao MVP. Vai para a Expansão. O pacote por apólice cobra menos de quem tem carteira pequena e não paga a infra antes de uns 50 corretores. Fica descartado.
+A licença por equipe rende mais por conta, mas o público do lançamento é o autônomo, e organizações no core somam trabalho ao MVP. Vai para a Expansão. O pacote por apólice cobra menos de quem tem carteira pequena e precisa de uns 11 corretores para pagar a infra, contra 6 no mensal. Fica descartado.
 
-**Potencial de receita:** a mensal de R$ 49 dá US$ 102 no ano, e a nota segue 4 (de US$ 80 a US$ 200). Com 20% de cancelamento sobram US$ 82, ainda no 4. A de R$ 39 dá US$ 81 e cai para 3 com qualquer cancelamento. A nota da triagem (25 de 35) não muda.
+**Potencial de receita:** o primeiro ano rende US$ 93 no mensal com teste e US$ 85 no anual, e a nota segue 4 (acima de US$ 80, até US$ 200). A triagem usou US$ 102, sem contar o mês grátis. A régua não desconta cancelamento, mas a folga é pequena: com 20% de cancelamento, o mensal cai para US$ 75. O total continua em 25 de 35, que é o mínimo; se o `/decide` baixar este critério para 3, a ideia reprova com 24.
 
 ## Planos
 
-Um plano no lançamento, com duas formas de pagar. Os planos saem das objeções do painel (`market.md`).
+Um plano no lançamento, com duas formas de pagar, fechado com a resposta do board. Os planos saem das objeções do painel (`market.md`).
 
 | Plano | O que inclui | Para quem |
 | --- | --- | --- |
-| Teste grátis, 30 dias | Tudo do Essencial, sem cartão, com a planilha do próprio corretor | Quem pede para ver funcionar antes (26 de 50 no painel) |
+| Teste grátis, 30 dias | Tudo do Essencial mensal, com a planilha do próprio corretor; pede o cartão e cobra a partir do dia 31, se não houver cancelamento | Quem pede para ver funcionar antes (26 de 50 no painel) |
 | Essencial, R$ 49 por mês | Até 500 apólices e 1 usuário; avisos por e-mail 60, 30 e 7 dias antes; lista do dia com botão do WhatsApp e mensagem pronta; registro de cada aviso (data, hora, abertura do link), exportável; aviso de aniversário; importar planilha de novo e cadastrar apólice avulsa; descadastro e exclusão a pedido (LGPD) | Corretor autônomo sem sistema de gestão, com 100 a 500 apólices |
 | Essencial anual, R$ 490 por ano | O mesmo, com dois meses de desconto (R$ 40,83 por mês) | Quem já decidiu e quer pagar uma vez |
 
@@ -82,6 +84,10 @@ Do `founder/cfo.md`, em dólar, mercado Brasil, preço R$ 49 (US$ 8,49):
 
 A margem não é o risco. O risco é a rampa: 30 pagantes em 12 meses, com 4% de compra no painel, pedem uns 750 corretores alcançados por um canal que ainda não foi testado.
 
+**Plano anual** (`founder/cfo-anual.md`): R$ 490 equivalem a US$ 7,08 por mês e deixam US$ 6,18, também 87%. Se todos os clientes escolhessem o anual, o equilíbrio seria em 7 pagantes e o lucro do ano 1, US$ 515 (R$ 2.972), com a receita distribuída mês a mês. No caixa, o ano inteiro entra na contratação.
+
+A rampa conta só quem já paga, por isso o mês 1 fica em zero durante o teste grátis.
+
 ## Custos da infra
 
 Nenhum app do portfólio está no ar (todos os `ideas/*/outcome.md` com `lancamento: null`), então o custo fixo é todo desta ideia.
@@ -110,7 +116,9 @@ Fontes detalhadas em `founder/cfo-sources.md`.
 
 ## Perguntas em aberto
 
-- **No board:** o modelo de cobrança (mensal com teste e anual, só mensal mais barata, pacote por apólice ou licença por equipe).
+Nenhuma para quem acompanha o board. O modelo de cobrança foi respondido em 2026-12-22.
+
+- Para o `/decide`: a nota está no mínimo, e o Potencial de receita passa por US$ 13 no mensal e US$ 5 no anual.
 - Para o `/decide`: a rampa de 30 pagantes em 12 meses não tem canal testado; o painel dá 4% de compra.
 - Para o `/decide`: um parecer curto sobre o valor do registro de aviso continua sendo o que mais moveria a compra.
 - Antes de cobrar: enquadramento e imposto com um contador.
