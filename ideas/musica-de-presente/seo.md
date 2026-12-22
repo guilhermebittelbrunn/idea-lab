@@ -1,19 +1,18 @@
 ---
 etapa: seo
 veredito: continue
-data: 2026-12-14
-resumo: "Aprovada: há canal sem anúncio nos dois mercados (busca de cauda longa e o convite na página do presente), mas a primeira página já é de geradores e do Suno. Custo máximo por cliente: US$ 5,70 nos EUA e US$ 1,40 no Brasil."
+data: 2026-12-22
+resumo: "Aprovada: há canal sem anúncio; custo máximo por cliente de US$ 5,70 nos EUA e US$ 1,40 no Brasil. SingMe não serve de nome: o .com está à venda, há app de música personalizada com esse nome e soa vulgar em espanhol do Caribe."
 ---
 
 # SEO: Música de Presente
 
-> **Etapa:** SEO (`/seo`) · **Resultado:** Aprovada · 2026-12-14
+> **Etapa:** SEO (`/seo`) · **Resultado:** Aprovada · 2026-12-22
 >
-> Aprovada: há canal sem anúncio nos dois mercados (busca de cauda longa e o convite na página do presente), mas a
-> primeira página já é de geradores e do Suno. Custo máximo por cliente: US$ 5,70 nos EUA e US$ 1,40 no Brasil.
+> Aprovada: há canal sem anúncio; custo máximo por cliente de US$ 5,70 nos EUA e US$ 1,40 no Brasil. SingMe não serve de nome: o .com está à venda, há app de música personalizada com esse nome e soa vulgar em espanhol do Caribe.
 >
-> **Próximo passo:** a Marca escolhe o nome, que precisa caber nas rotas e nos títulos abaixo. Antes do `/decide`,
-> vale conferir o volume dos termos no Search Console de um site de teste: não há volume com fonte pública.
+> **Próximo passo:** o nome continua Canticor. Para trocar, peça num comentário do card; a troca refaz a Marca e as
+> Telas. Falta o volume dos termos, que só um site de teste no Search Console mostra.
 
 ## Posicionamento
 
@@ -21,6 +20,43 @@ Para o filho ou a filha adulta que quer dar à mãe ou ao pai um presente que em
 canção que sai da história da família: você conta, revisa a letra e ouve uma prévia com o nome certo antes de pagar.
 Ao contrário do gerador que pede prompt e entrega um arquivo solto. Versões e evidência em
 [`founder/marketing.md`](founder/marketing.md).
+
+## Nome: SingMe e variações
+
+Pedido no card em 2026-12-22. **Recomendação: não trocar Canticor por SingMe.** Três motivos, do mais pesado ao mais
+leve:
+
+1. **Já existe um produto com o nome, na mesma categoria.** O [SingMe™](https://www.singmeapp.com/), da Lustifik AB,
+   vende canções personalizadas com o nome da criança, em inglês e sueco, na App Store e no Google Play.
+2. **Em parte do espanhol soa como palavrão.** A RAE registra [`singar`](https://dle.rae.es/singar) como termo
+   vulgar para o ato sexual em Cuba, na República Dominicana e na Venezuela. "Singme" fica perto de "síngame".
+   México, Espanha e os demais mercados-alvo não estão nessa marcação.
+3. **O `.com` não está livre.** `singme.com` redireciona para uma página de venda da GoDaddy (preço não lido), e
+   `singme.com.br` foi registrado em 2026-01-15.
+
+Também pesa que "sing me" ("cante para mim") descreve o serviço, o que costuma enfraquecer uma marca, e que os
+vizinhos vendem com nomes quase iguais: [SingMyName4.me](https://www.singmyname4.me/) (a partir de € 9,99) e
+[Sing My Message](https://www.singmymessage.com/) (US$ 39). Isto não é parecer jurídico.
+
+Consulta em 2026-12-22, por RDAP, whois e DNS. "Sem registro" não garante preço comum: o registro pode cobrar mais
+por um nome curto. Nada foi registrado.
+
+| Domínio | Situação |
+| --- | --- |
+| `singme.com` | registrado, à venda |
+| `singme.co` | registrado em 2026-07-20, à venda |
+| `singme.net` | registrado, à venda na HugeDomains |
+| `singme.io` | registrado, com um gerador de música por IA em francês |
+| `singme.com.br` | registrado em 2026-01-15; o site não respondeu |
+| `singme.app`, `singme.ai`, `singme.pt`, `singme.gift`, `singme.love` | sem registro |
+| `singme.es`, `singme.mx` | sem DNS (indica, não garante, que está livre) |
+| `mysingme.com`, `getsingme.com` | sem registro |
+| `mysingme.app`, `getsingme.app`, `singmesong.app`, `singmeapp.app` | sem registro |
+| `singmeapp.com`, `singmesong.com`, `singtome.com`, `singforme.com`, `singmee.com`, `singmi.com`, `singyou.com`, `singmy.com` | registrados |
+
+`mysingme.com` e `getsingme.com` resolvem o domínio, não os dois primeiros motivos. A marca não foi conferida: as
+duas bases de terceiros consultadas recusaram o acesso, e a busca na web não achou registro de "SINGME", o que não
+prova que não exista.
 
 ## Palavras-chave
 
@@ -158,3 +194,5 @@ cai para 1. O `variants.md` não foi criado.
 - **Foco em mãe e pai, não em casamento:** segue o nicho do `/market`. (`policy`)
 - **CAC máximo em um terço da contribuição:** convenção do dossiê, sem fonte externa. (`least_impact`)
 - **Sem variante:** o canal existe e cabe no CAC máximo, então a etapa não precisa de variante. (`policy`)
+- **SingMe recusado, Canticor mantido, sem nova pergunta:** há um app da mesma categoria com o nome e um sentido
+  vulgar em espanhol. A troca do nome continua sendo sua.
