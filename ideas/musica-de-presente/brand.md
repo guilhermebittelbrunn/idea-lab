@@ -2,19 +2,18 @@
 etapa: brand
 veredito: continue
 data: 2026-12-22
-resumo: "Escolha do nome reaberta: Canticor segue livre em domínio e sem marca igual no INPI e na EUIPO, mas difere por uma letra de CANTICOS, marca de músicas infantis registrada nos EUA e na União Europeia. Recomendo trocar para Almacanto."
+resumo: "Nome em aberto: depois da resposta 'Trocar para Almacanto', o card pediu nomes como SingMe. Cantamy, Cantayou e Cantamee têm .com, .com.br e .app sem registro e nada igual no INPI; a pergunta está no card."
 ---
 
 # Marca: Canticor
 
 > **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome reaberta · 2026-12-22
 >
-> Escolha do nome reaberta: Canticor segue livre em domínio e sem marca igual no INPI e na EUIPO, mas difere por uma
-> letra de CANTICOS, marca de músicas infantis registrada nos EUA e na União Europeia. Recomendo trocar para
-> Almacanto.
+> Nome em aberto: depois da resposta "Trocar para Almacanto", o card pediu nomes como SingMe. Cantamy, Cantayou e
+> Cantamee têm `.com`, `.com.br` e `.app` sem registro e nada igual no INPI; a pergunta está no card.
 >
-> **Próximo passo:** responder no card se o nome continua Canticor ou muda. Até lá, `kickoff.json` e telas ficam com
-> Canticor. Voz, tema e cores valem para qualquer um dos nomes.
+> **Próximo passo:** escolher o nome no card. Até lá, `kickoff.json` e telas ficam com Canticor. Voz, tema e cores
+> valem para qualquer um dos nomes. A checagem dos três nomes novos está no [`seo.md`](seo.md).
 
 Idiomas-alvo, pelo [`market.md`](market.md): português (Brasil no lançamento, Portugal na expansão 1), inglês (EUA no
 lançamento; Reino Unido, Canadá e Austrália na expansão 3) e espanhol (México e Espanha na expansão 2; Colômbia,
@@ -74,7 +73,8 @@ como serviço). Isto não é parecer jurídico: só um advogado de marcas confir
 com nenhum dos quatro nomes, o que é indício, não confirmação.
 
 **SingMe.** Foi pedido no card e avaliado no [`seo.md`](seo.md). Fica fora da lista: há um app de música personalizada
-com o mesmo nome, o `.com` está à venda e soa vulgar no espanhol do Caribe.
+com o mesmo nome, o `.com` está à venda, soa vulgar no espanhol do Caribe e há marca "SingMe" em vigor no INPI
+(classe 41).
 
 ### Recomendação de 2026-12-22: trocar para Almacanto
 
@@ -201,6 +201,6 @@ autorização; a resposta à primeira reclamação oferece refazer antes de devo
 
 ## Perguntas em aberto
 
-- **Para responder no card:** manter Canticor, com a marca CANTICOS por perto, ou trocar para Almacanto ou Cantelia?
+- **Para responder no card:** Cantamy, Cantayou, Cantamee ou Almacanto?
 - **Antes da Graduação, com qualquer nome:** consultar USPTO, IMPI e WIPO (classes 9, 41 e 42) e o identificador no
   Instagram e no TikTok, à mão no navegador. O IMPI avisa que o MARCia sai do ar em 2026-12-31 e indica o Marcanet 2.0.
