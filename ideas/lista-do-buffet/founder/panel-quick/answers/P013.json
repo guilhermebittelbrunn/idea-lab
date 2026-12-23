@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu faço tudo no Excel e imprimo a lista, e pra mim funciona. Fecho a conta na saída com a mãe do lado, não preciso de mais uma mensalidade pra isso.",
+  "objection": "R$ 79 por mês é mais uma mensalidade pra pagar e eu já tenho minha planilha. Faço 4 a 8 festas por mês, então não compensa.",
+  "would_change_my_mind": "Se fosse bem mais barato, uns R$ 30, ou se eu visse que me evita uma discussão de excedente com a mãe, mas teria que provar isso na minha festa antes.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 50,
+  "price_too_expensive": 79
+}

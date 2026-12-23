@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago meu sistema de contrato e financeiro e não quero outro sistema nem outra mensalidade. A recepção já é caótica e eu não vou arriscar mudar o jeito de receber a família num sábado cheio.",
+  "objection": "A família não vai abrir mais um link nem aprovar nada na saída, e eu ia ficar com mais uma ferramenta que não conversa com o meu sistema.",
+  "would_change_my_mind": "Se integrasse com o meu sistema de contrato e financeiro e eu visse outro buffet do meu tamanho usando sem a família reclamar.",
+  "price_too_cheap": 20,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 150
+}
