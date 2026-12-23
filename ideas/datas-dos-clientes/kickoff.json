@@ -1,7 +1,7 @@
 {
   "version": 1,
   "product": {
-    "name": "",
+    "name": "Constaviso",
     "tagline": "Quem vence hoje, quem já foi avisado.",
     "problem": "O corretor de seguros autônomo guarda os vencimentos numa planilha ou agenda e depende de lembrar de avisar o segurado a tempo da renovação; se o aviso não sai, perde a renovação e fica sem registro de que assistiu o segurado.",
     "audience": "Corretor de seguros pessoa física, autônomo, com 100 a 500 apólices ativas, sem sistema de gestão ou com um que só lista vencimentos. Persona: corretor de 45 a 55 anos, carteira de auto, residencial e vida, que responde segurados pelo WhatsApp o dia todo e paga a assinatura quando vê prova de que o aviso renova apólices.",

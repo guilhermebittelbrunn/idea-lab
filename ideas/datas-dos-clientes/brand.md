@@ -2,16 +2,16 @@
 etapa: brand
 veredito: continue
 data: 2026-12-22
-resumo: "Falta escolher o nome. Quatro passaram no INPI, no .com e no .com.br: Constaviso (recomendado), Renovaviso, Vencelista e Polivence. Voz, cores e fonte estão prontas. A marca na Europa e o Instagram não puderam ser conferidos."
+resumo: "Aprovada. O produto se chama Constaviso: sem marca igual no INPI, com .com, .com.br e .app livres. Voz, cores e fonte estão definidas. Falta conferir à mão a marca na Europa e o Instagram."
 ---
 
-# Marca: nome em aberto (recomendado: Constaviso)
+# Marca: Constaviso
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-22
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-22
 >
-> Falta escolher o nome. Quatro passaram no INPI, no .com e no .com.br: Constaviso (recomendado), Renovaviso, Vencelista e Polivence. Voz, cores e fonte estão prontas. A marca na Europa e o Instagram não puderam ser conferidos.
+> Aprovada. O produto se chama Constaviso: sem marca igual no INPI, com .com, .com.br e .app livres. Voz, cores e fonte estão definidas. Falta conferir à mão a marca na Europa e o Instagram.
 >
-> **Próximo passo:** escolher o nome no board. Depois disso, as Telas desenham o MVP com esta aparência.
+> **Próximo passo:** as Telas desenham o MVP com este nome e esta aparência.
 
 Idiomas-alvo, pelo `market.md`: português do Brasil no lançamento, espanhol da Espanha na primeira expansão e português de Portugal na segunda. O inglês e a América Latina ficaram fora na etapa de Mercado, então os nomes não foram checados para eles.
 
@@ -19,12 +19,12 @@ Idiomas-alvo, pelo `market.md`: português do Brasil no lançamento, espanhol da
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Constaviso** | "consta" + "aviso": o aviso está registrado. Risco: escrever com z ou com dois "a" | fora do escopo | Mesma leitura; risco de "b" no lugar de "v" | INPI: nenhum processo | .com, .com.br e .app livres; .es e .pt sem DNS | X e LinkedIn sem página; Instagram não conferido | Nada com esse nome na busca | **Passou, recomendado** |
+| **Constaviso** | "consta" + "aviso": o aviso está registrado. Risco: escrever com z ou com dois "a" | fora do escopo | Mesma leitura; risco de "b" no lugar de "v" | INPI: nenhum processo | .com, .com.br e .app livres; .es e .pt sem DNS | X e LinkedIn sem página; Instagram não conferido | Nada com esse nome na busca | **Escolhido** |
 | Renovaviso | "renova" + "aviso": fala da renovação | fora do escopo | Mesma leitura; mesmo risco de "b" | INPI: nenhum processo | .com, .com.br e .app livres; .es e .pt sem DNS | X e LinkedIn sem página; Instagram não conferido | Perto de [RenoViso](https://www.builtinboston.com/company/renoviso), empresa americana de reforma de casas, outro ramo e outro país | Passou |
 | Vencelista | A lista do que vence. "Vencer" também é ganhar | fora do escopo | Mesma leitura; o "c" pode virar "s" ou "z" na escrita | INPI: nenhum processo | .com, .com.br e .app livres; .es e .pt sem DNS | X e LinkedIn sem página; Instagram não conferido | Nada com esse nome na busca. Não fala do registro, que é o que vendeu no painel | Passou |
 | Polivence | "Apólice" + "vence", mas "poli" lembra "polivalente" | fora do escopo | "Póliza" + "vence"; aqui a origem fica mais clara | INPI: nenhum processo com o nome inteiro | .com, .com.br e .app livres; .es e .pt sem DNS | X e LinkedIn sem página; Instagram não conferido | Nada com esse nome na busca. Prende o produto a seguros | Passou |
 
-**Recomendado: Constaviso.** Os dois compradores do painel que pagariam escolheram o produto pelo registro do aviso, e este é o único dos quatro nomes que fala do registro. "Consta" e "aviso" são palavras comuns em português e em espanhol, com o mesmo sentido. O nome também não promete que o registro vale como prova, o que nenhum parecer sustenta até agora. O preço é ser um nome um pouco comprido, que precisa ser soletrado uma vez.
+**Escolhido no board em 2026-12-22: Constaviso.** Os dois compradores do painel que pagariam escolheram o produto pelo registro do aviso, e este é o único dos quatro nomes que fala do registro. "Consta" e "aviso" são palavras comuns em português e em espanhol, com o mesmo sentido. O nome também não promete que o registro vale como prova, o que nenhum parecer sustenta até agora. O preço é ser um nome um pouco comprido, que precisa ser soletrado uma vez.
 
 ### Fora da lista
 
@@ -39,7 +39,7 @@ Idiomas-alvo, pelo `market.md`: português do Brasil no lançamento, espanhol da
 
 ### Como foi conferido
 
-Consultas em 2026-12-22. São buscas públicas; um advogado de marcas confirma antes do registro.
+Consultas em 2026-12-22. Os domínios do Constaviso foram conferidos de novo depois da escolha e continuam livres. São buscas públicas; um advogado de marcas confirma antes do registro.
 
 | Item | Onde | O que vale |
 | --- | --- | --- |
@@ -54,15 +54,11 @@ Consultas em 2026-12-22. São buscas públicas; um advogado de marcas confirma a
 
 ## Por idioma
 
-Vale para os quatro nomes; só a pronúncia muda.
-
 | Idioma | Como se diz | Tagline | Descritor |
 | --- | --- | --- | --- |
 | Português (Brasil) | cons-ta-VI-zo | Quem vence hoje, quem já foi avisado. | Aviso de renovação para corretor de seguros |
 | Espanhol (Espanha) | cons-ta-BI-so | Quién vence hoy y a quién ya avisaste. | Avisos de renovación para corredores de seguros |
 | Português (Portugal) | conch-ta-VI-zu | Quem vence hoje, quem já foi avisado. | Aviso de renovação para mediadores de seguros |
-
-Os outros se dizem re-no-va-VI-zo, ven-ce-LIS-ta e po-li-VEN-ce no Brasil.
 
 ## Voz
 
@@ -122,6 +118,5 @@ Referências: imagem do tema (`.claude/skills/hallmark/references/themes/console
 
 ## Perguntas em aberto
 
-- **Para quem acompanha o board:** qual dos quatro nomes?
-- **Antes da Graduação:** conferir à mão o nome escolhido no TMview, na WIPO e no Instagram.
+- **Antes da Graduação:** conferir Constaviso à mão no TMview, na WIPO e no Instagram. Se houver marca igual na Espanha ou em Portugal, o lançamento no Brasil segue e a expansão precisa de outro nome.
 - **Para as Telas:** o texto não pode dizer que o registro serve de prova ou protege de multa (`triage.md`, área regulada). O `founder/pitch.md` ainda diz "prova" e não deve ser copiado.
