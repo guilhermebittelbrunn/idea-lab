@@ -2,12 +2,12 @@
   "id": "P006",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Não vou mandar foto do meu filho para um site que acabei de conhecer, e pagar R$ 40 num e-book que ele ouve uma vez e enjoa não compensa pra mim. Aniversário é daqui a dois meses, mas prefiro dar um presente que ele pegue na mão.",
-  "objection": "Não sei quem está por trás do site nem se a foto é apagada de verdade; promessa escrita qualquer um faz. E acho que meu filho vai ver uma vez e largar.",
-  "would_change_my_mind": "Ver o personagem, a capa e as duas páginas usando só a descrição, sem foto nenhuma, e um pai que eu conheço me dizer que o filho pediu pra ver de novo várias vezes.",
-  "price_too_cheap": 9.9,
-  "price_cheap": 19.9,
-  "price_expensive": 34.9,
-  "price_too_expensive": 50
+  "reason_code": "convenience",
+  "reason": "Ia ter de convencer o grupo do WhatsApp a pagar e ainda correr atrás da foto e da autorização de cada família. Para receber só um PDF, não me meto nisso numa semana normal.",
+  "objection": "Nem todas as famílias vão autorizar ou mandar a foto, e não quero que haja crianças da turma a ficar de fora do livro.",
+  "would_change_my_mind": "Ver um exemplo do livro e poder incluir toda a turma só com descrição, pagando apenas depois de todas as famílias terem respondido e de eu ver os desenhos.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 7,
+  "price_too_expensive": 10
 }

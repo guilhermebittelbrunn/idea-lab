@@ -1,95 +1,89 @@
 {
  "n": 20,
- "seed": 933885,
+ "seed": 111473,
  "customer": {
-  "business": "Herói da Vez: história ilustrada e vídeo narrado com a própria criança como protagonista",
-  "target": "Mães, pais e responsáveis de crianças de 2 a 8 anos, com celular e hábito de comprar online, no Brasil, Portugal, EUA, Espanha e México",
+  "business": "Herói da Vez: livro ilustrado em que cada criança da turma é personagem",
+  "target": "Quem organiza a lembrança de uma turma de 2 a 8 anos: professora, coordenadora de escola ou pai/mãe da comissão de pais, no Brasil, Portugal, EUA, Espanha e México",
   "where": "Online: Brasil, Portugal, Estados Unidos, Espanha e México (preço convertido para a moeda local)",
   "age": [
-   25,
-   45
+   23,
+   55
   ],
   "segments": [
    {
-    "name": "Brasil, classe C/B (renda anual em US$)",
+    "name": "Brasil (renda anual em US$)",
     "share": 0.45,
     "income": [
-     8000,
+     6000,
      30000
     ]
    },
    {
-    "name": "EUA, Reino Unido e Canadá",
+    "name": "EUA",
     "share": 0.25,
     "income": [
-     40000,
-     110000
+     30000,
+     90000
     ]
    },
    {
     "name": "Espanha e Portugal",
     "share": 0.15,
     "income": [
-     18000,
-     50000
+     16000,
+     45000
     ]
    },
    {
-    "name": "México e Colômbia",
+    "name": "México",
     "share": 0.15,
     "income": [
-     8000,
-     30000
+     6000,
+     25000
     ]
    }
   ],
   "behaviours": [
    {
-    "name": "Usa IA no celular",
-    "share": 0.2,
-    "how": "Já usa ChatGPT ou Gemini e tenta fazer sozinho antes de pagar."
+    "name": "Professora que paga do bolso",
+    "share": 0.25,
+    "how": "Ganha pouco e costuma fazer a lembrança à mão."
    },
    {
-    "name": "Cuidado com a privacidade",
-    "share": 0.2,
-    "how": "Não posta foto do filho e desconfia de site novo."
+    "name": "Mãe ou pai da comissão",
+    "share": 0.3,
+    "how": "Junta dinheiro das famílias e precisa de concordância do grupo."
    },
    {
-    "name": "Presenteador de datas",
+    "name": "Coordenação de escola",
     "share": 0.2,
-    "how": "Compra algo especial no aniversário, Dia das Crianças e Natal."
+    "how": "Decide por várias turmas, pensa em LGPD, contrato e nota fiscal."
    },
    {
-    "name": "Preço primeiro",
+    "name": "Faz no Canva ou na IA",
     "share": 0.15,
-    "how": "Compara preço e procura a opção grátis."
+    "how": "Usa modelo pronto ou Gemini e evita pagar."
    },
    {
-    "name": "Momento difícil",
-    "share": 0.15,
-    "how": "A criança vive uma fase (medo, irmão novo, escola) e a família procura ajuda."
-   },
-   {
-    "name": "Fã de livro físico",
+    "name": "Compra pronto todo ano",
     "share": 0.1,
-    "how": "Prefere livro de papel e evita mais tela."
+    "how": "Contrata fotógrafo ou gráfica para as lembranças."
    }
   ],
   "objections": [
-   "O Gemini e o ChatGPT fazem isso de graça",
-   "Não mando foto do meu filho para um site desconhecido",
-   "O desenho não vai parecer com ele",
-   "Meu filho ouve uma vez e enjoa",
-   "Não quero mais tempo de tela",
-   "Já tem concorrente mais barato",
-   "Uma assinatura de histórias eu não vou usar todo mês"
+   "Nem todas as famílias vão autorizar ou mandar a foto",
+   "A escola não deixa enviar foto de aluno para site de fora",
+   "Faço no Canva de graça",
+   "Um PDF não é lembrança, quero algo impresso",
+   "Cobrar as famílias dá trabalho",
+   "Os desenhos não vão parecer com as crianças"
   ],
   "habits": [
-   "lê ou conta história na hora de dormir algumas noites por semana",
-   "a criança vê vídeos no celular ou na TV todo dia",
-   "os avós moram longe e recebem fotos e vídeos pelo WhatsApp",
-   "o próximo aniversário da criança é em dois meses"
+   "o fim do ano letivo ou uma festa da escola está a dois meses",
+   "fala com as famílias pelo grupo de WhatsApp",
+   "no ano passado deu uma lembrancinha simples",
+   "tem uma turma de cerca de 20 crianças"
   ]
  },
- "pitch": "Herói da Vez: seu filho vira o protagonista de uma história ilustrada. Você envia uma foto (ou descreve a criança), conta do que ela gosta e o que está vivendo.\nAntes de pagar, você vê o personagem, a capa e duas páginas. A foto é apagada depois que o personagem é aprovado.\nVocê recebe um e-book de 10 a 12 páginas e um vídeo narrado de 2 a 3 minutos (as ilustrações com movimento, não é desenho animado), com um link privado para mandar aos avós.\nUma história: R$ 39,90 no Brasil, US$ 9,99 nos EUA (ou o equivalente local).\nSérie: uma história nova por mês com o mesmo personagem, continuando o que aconteceu, por R$ 199 ao ano no Brasil ou US$ 59 ao ano fora.\nPagamento por cartão (e Pix no Brasil), pelo site, no celular ou computador."
+ "pitch": "Livro da turma: uma história ilustrada em que todas as crianças da sala aparecem como personagens.\nVocê cria a turma e manda um link para cada família, que envia a foto (ou descreve a criança) e autoriza. A professora revisa o texto.\nCada família recebe o livro em PDF por e-mail. Não é impresso e não tem vídeo. As fotos são apagadas depois que os desenhos são aprovados.\nR$ 19,90 por criança no Brasil (turma de 20: R$ 398), US$ 8 por criança fora (turma de 20: US$ 160), mínimo de 10 crianças.\nUma cobrança só, paga por quem organiza, por cartão (e Pix no Brasil)."
 }

@@ -2,12 +2,12 @@
   "id": "P008",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "values",
-  "reason": "A criança já vê vídeo no celular ou na TV todo dia, e não quero pagar por mais uma coisa de tela. Numa data especial prefiro dar algo que ela possa pegar na mão e folhear comigo.",
-  "objection": "É mais tempo de tela: um e-book e um vídeo não parecem um presente de verdade. E ainda tenho de enviar a foto do meu filho a um site que não conheço.",
-  "would_change_my_mind": "Receber um livro impresso, de capa dura, com a história dele, entregue em Espanha ou Portugal a tempo do aniversário ou do Natal.",
+  "reason_code": "price",
+  "reason": "R$ 398 numa turma de 20 por um PDF é muito para juntar das famílias. No ano passado demos uma lembrancinha simples, e não vou convencer o grupo a pagar tanto por algo que a criança nem pega na mão.",
+  "objection": "Os desenhos não vão parecer com as crianças, e aí quem vai ouvir reclamação dos pais sou eu, depois de já ter cobrado todo mundo.",
+  "would_change_my_mind": "Ver o desenho da minha turma antes de pagar e só cobrar se as famílias aprovarem que ficou parecido, com um preço perto de R$ 10 por criança.",
   "price_too_cheap": 3,
-  "price_cheap": 6,
+  "price_cheap": 7,
   "price_expensive": 12,
   "price_too_expensive": 18
 }

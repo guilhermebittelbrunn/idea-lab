@@ -2,12 +2,12 @@
   "id": "P002",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "need",
-  "reason": "Meu filho ouve uma vez e enjoa, e R$ 39,90 por um e-book com um vídeo curtinho não me parece um presente de verdade. Eu compro algo especial só em data, e estou numa semana normal, além de o Natal já estar em cima.",
-  "objection": "Meu filho ouve uma vez e enjoa. E mando foto e vídeo pros avós de graça pelo WhatsApp.",
-  "would_change_my_mind": "Ver antes uma prévia em que o personagem fique realmente parecido com meu filho e a história fale do que ele está vivendo, perto do aniversário dele, a ponto de ele pedir para ouvir de novo.",
-  "price_too_cheap": 9.9,
-  "price_cheap": 19.9,
-  "price_expensive": 34.9,
-  "price_too_expensive": 49.9
+  "reason_code": "price",
+  "reason": "Faço no Canva de graça, ou peço a história pro Gemini e uso um modelo pronto. R$ 398 por um PDF não cabe no meu bolso, e ainda teria que cobrar família por família.",
+  "objection": "É caro demais para um arquivo que nem vem impresso, e sou eu que pago tudo de uma vez.",
+  "would_change_my_mind": "Se saísse por uns R$ 5 por criança, sem mínimo de 10, com cada família pagando a sua parte direto.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 8,
+  "price_too_expensive": 12
 }

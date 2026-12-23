@@ -1,39 +1,42 @@
 # Product lens
-Score: 5 | Vote: FUND IF
 
-Em uma frase: o pai conta o que a criança está vivendo e recebe uma história ilustrada em que ela é a protagonista. A frase é clara. O produto descrito em volta dela faz coisas demais para um desenvolvedor acertar de uma vez.
+Score: 6 | Vote: FUND IF
 
-## What is strong
+## O que é forte
 
-A ideia parte de um momento concreto, como o medo de dentista ou a chegada de um irmão. O pai tem um motivo para procurar naquele dia, e a história tem um uso: ser vista junto com a criança.
+O produto cabe em uma frase: a turma inteira numa história só, com cada criança como personagem. Dá para imaginar o momento de uso, que é a família abrindo o PDF e a criança procurando a si mesma e os colegas.
 
-Mostrar o personagem, a capa e duas páginas antes do pagamento é a melhor decisão do brief. Quem compra um retrato do próprio filho precisa ver se ficou parecido, e nenhum texto de venda substitui isso.
+O corte foi bem feito. Saíram vídeo, narração, impressão e a assinatura de série. Sobrou uma entrega.
 
-A série que guarda o personagem e o que já aconteceu é o único elemento proposto que pode melhorar com o uso. Ela ainda é promessa: só vale se o pai quiser a segunda história.
+O diferencial está na parte chata, que também é experiência: coleta e consentimento por família, uma cobrança por turma e revisão do texto pela professora. Segundo o brief, no Canva e no Gemini isso fica por conta de quem organiza.
 
-O escopo técnico do vídeo foi contido de propósito. Ilustrações com movimento de câmera e narração são bem mais viáveis que animação quadro a quadro, e a base pronta já cobre conta, cobrança, landing e e-mail.
+## Três maiores riscos
 
-## What would kill it (the top 3, most dangerous first)
+1. **As passagens entre pessoas.** O organizador cria a turma, cada família envia foto e autoriza, a IA gera os personagens, alguém aprova, a professora revisa o texto e a turma é cobrada. Uma família que não responde pode travar o livro de todas. O brief não diz o que acontece com a criança sem foto ou sem autorização, se ela pode entrar só por descrição depois do prazo, se o livro sai sem ela (o que numa turma de educação infantil é um problema sério) nem quem paga as que faltam para o mínimo de 10.
 
-**1. A criança não se reconhecer, ou mudar de cara entre as páginas.** A experiência inteira depende desse instante. Semelhança, consistência do personagem, mãos e rostos corretos e um texto que soe como história contada a uma criança precisam funcionar juntos. O brief não diz como isso será obtido nem traz um exemplo testado. Um erro grosseiro numa imagem do próprio filho custa mais que uma venda, porque o pai deixa de confiar o resto da foto e do cartão.
+2. **A qualidade dos personagens.** Uma turma de 20 pede 20 personagens reconhecíveis, distintos entre si, consistentes de página em página e com presença parecida na história. Se duas crianças saírem iguais, ou uma aparecer bem menos, a reclamação chega pela família. Nada no brief mostra que isso foi testado.
 
-**2. O resultado não parecer melhor que o gratuito ou o barato.** O brief registra que o Gemini Storybook faz o livro ilustrado de graça e que há concorrentes a US$ 3,99 e € 6,99, um deles com vídeo opcional. A R$ 39,90, a diferença precisa ser visível na prévia. Vídeo narrado, Pix e preço em real são conveniências. A qualidade da história e do personagem é o que sustentaria o preço, e é justamente o que ainda não foi demonstrado.
+3. **O provedor de imagem.** O brief avisa que várias APIs grandes restringem dados ou fotos de menores e que o provedor ainda precisa ser confirmado por escrito. Sem essa confirmação, a experiência descrita (foto do filho) pode não existir. O caminho só por descrição muda o produto, porque a semelhança cai.
 
-**3. Falta de foco e emendas demais.** A primeira versão junta foto ou descrição, três idiomas, quatro mercados citados, PDF, vídeo, venda avulsa e plano anual. O caminho do pai passa por envio da foto, consentimento, geração do personagem, prévia, pagamento, geração do restante e entrega. Cada passagem pode quebrar: espera longa antes da prévia, página paga que sai diferente da prévia, narração que erra o nome da criança, link privado que vaza a imagem dela. O brief não diz o que acontece quando o pai não gosta do que recebeu, nem o que é feito com a foto depois.
+Um ponto ligado aos três: o entregável é um PDF, e a alternativa impressa já existe fora do Brasil (Hero of You, Duendeo, La Cuentería). Numa lembrança de turma, a família pode esperar algo que se guarda na estante. O brief não traz evidência em nenhuma das duas direções.
 
-## The questions I would ask the founder
+## O que eu cortaria
 
-1. Você já gerou uma história completa com a foto de uma criança, com autorização do responsável? Em quantas tentativas o personagem ficou parecido e igual em todas as páginas?
-2. Qual é a única coisa que este produto precisa fazer muito bem: a semelhança, a história sobre o momento ou o vídeo narrado?
-3. Quanto tempo o pai espera entre enviar a foto e ver a prévia, e quanto custa gerar uma prévia que não vira compra?
-4. O que o pai faz se o rosto não ficou parecido? Pode refazer, corrigir ou pedir o dinheiro de volta?
-5. Onde fica a foto, por quanto tempo, e como o pai apaga tudo?
-6. O que faz a segunda história ser desejada um mês depois, se a criança não estiver vivendo nada de especial?
+- Lançar em três idiomas e dois preços. Começar em um só, com uma história e um estilo de ilustração, até a experiência da turma funcionar do começo ao fim.
+- Comunidades e marketplaces de material pedagógico como canal de lançamento. Primeiro, ver uma turma real terminar o fluxo.
 
-## If FUND IF: the conditions
+## Perguntas para o fundador
 
-1. Antes de construir o produto, produzir à mão um conjunto de histórias completas, com responsáveis que autorizaram o uso da foto, e mostrar que eles reconhecem a criança e pagariam pelo resultado. Se a consistência falhar, parar.
-2. Cortar a primeira versão para um idioma, português do Brasil, e uma compra, a história avulsa. Inglês, espanhol, Portugal e o plano anual entram depois de haver quem pague e volte.
-3. Fazer primeiro o e-book muito bem. O vídeo entra na primeira versão só se o teste manual mostrar que é ele que leva o pai a pagar.
-4. Permitir refazer o personagem antes do pagamento e definir uma regra clara de reembolso depois.
-5. Tratar a foto como parte do produto: consentimento explícito do responsável, exclusão fácil, prazo de retenção declarado e nenhum link de compartilhamento ativo sem escolha do pai.
+1. Como são os primeiros cinco minutos de quem organiza, e os da família que recebe o link no celular?
+2. O que o livro faz com a criança cuja família não respondeu ou não autorizou?
+3. Quem aprova cada personagem, a família ou o organizador, e quantas refações estão incluídas?
+4. Quem junta o dinheiro das famílias, já que a cobrança é única por turma?
+5. A professora ou a comissão sente falta de impressão, ou o PDF basta?
+6. Algum provedor de imagem já aceitou por escrito processar fotos de crianças para este uso?
+
+## Condições para FUND IF
+
+1. Confirmação escrita de um provedor de imagem que permita fotos de menores neste uso, antes de construir.
+2. Um teste com personagens fictícios ou descrições para 20 crianças: distintos, consistentes entre páginas e com destaque equilibrado. Fotos reais só depois da condição 1 e com autorização.
+3. Regra definida para família que não envia ou não autoriza, com prazo e uma forma de a criança não ficar de fora do livro.
+4. Ao menos uma turma real levando o fluxo do link ao PDF pago, com registro de onde travou.

@@ -2,12 +2,12 @@
   "id": "P004",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Para o aniversário eu quero um livro de papel que ele possa pegar, e não um e-book com vídeo que é mais tela. Ainda faltam dois meses, e por US$ 10 num arquivo eu prefiro comprar um livro de verdade.",
-  "objection": "Meu filho ouve uma vez e enjoa, e eu fico sem nada na mão, só mais um motivo para ele pedir o celular.",
-  "would_change_my_mind": "Receber um livro impresso de capa dura com ele como protagonista, entregue no México ou na Colômbia antes do aniversário.",
-  "price_too_cheap": 2,
-  "price_cheap": 4,
-  "price_expensive": 8,
-  "price_too_expensive": 12
+  "reason_code": "price",
+  "reason": "R$ 398 numa turma de 20 sai do meu bolso, é muito pra quem ganha o que eu ganho e costuma fazer a lembrancinha à mão. E ainda é só um PDF, sem nada pra criança levar na mão.",
+  "objection": "A escola não deixa enviar foto de aluno para site de fora, e eu não quero ser a professora que pediu foto das crianças e deu problema.",
+  "would_change_my_mind": "A escola aprovar por escrito e as famílias pagarem cada uma a sua parte, sem eu precisar adiantar o dinheiro.",
+  "price_too_cheap": 50,
+  "price_cheap": 100,
+  "price_expensive": 160,
+  "price_too_expensive": 250
 }

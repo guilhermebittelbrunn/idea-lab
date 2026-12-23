@@ -1,24 +1,22 @@
-# Conselho: Herói da Vez
+# Conselho: Herói da Vez (livro da turma)
 
-Dois membros investiriam com condições e um não investiria. Média 4,3 de 10. Memos em [`board/`](board/).
+Os três investiriam com condições. Média 5,3 de 10 (6, 4 e 6). Memos em [`board/`](board/).
 
 ## Riscos que mais de um levantou
 
-1. Nada separa o produto do Gemini grátis e dos concorrentes baratos (os três).
-2. Os primeiros 100 pagantes não têm canal comprovado (os três).
-3. A criança pode não se reconhecer, ou mudar de rosto entre as páginas (ofertas e produto).
-4. Mandar a foto de um filho a uma marca nova pesa na decisão (ofertas e produto).
-5. A série, que é a única diferença durável, ainda é hipótese (ofertas e monopólio).
+1. Uma família que não envia a foto ou não autoriza trava ou desfalca o livro da turma.
+2. Não há canal até a primeira turma; o link por família só circula depois da primeira venda.
+3. O fornecedor de imagem que aceite foto de menor ainda não está confirmado.
+4. Personagens que não se parecem, ou crianças com destaque desigual, viram reclamação para quem organizou.
 
 ## Condições
 
-- [ ] Vender histórias feitas à mão a um grupo pequeno de famílias antes de construir.
-- [ ] Começar em um idioma e um momento.
-- [ ] Provar semelhança e consistência e medir o custo da prévia.
-- [ ] Vender a assinatura só depois de ver a segunda compra avulsa.
-- [ ] Dizer antes do envio para que serve a foto, quanto tempo fica e como apagar.
+- [ ] Confirmação escrita do fornecedor de imagem antes de construir.
+- [ ] Pelo menos 3 turmas em pré-venda no Brasil, sem anúncio.
+- [ ] Teste com 20 personagens fictícios: distintos, consistentes e com destaque equilibrado.
+- [ ] Regra para a família que não responde, sem deixar a criança de fora.
+- [ ] Um idioma no lançamento.
 
 ## A versão mais forte que o conselho vê
 
-História avulsa no Brasil para um momento concreto, com prévia e reembolso se o personagem não parecer, validada à mão
-antes de qualquer código.
+Uma história, um estilo de ilustração, educação infantil no Brasil, validada com uma turma real do link ao PDF pago.

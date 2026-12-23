@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "price",
-  "reason": "US$ 9.99 for a 12-page e-book and a short slideshow is a lot when I already read or make up stories at bedtime for free. There are cheaper personalized books and free options, and I'd check those first.",
-  "objection": "There's already a cheaper competitor, and I can get something close for free with a library book or by putting my kid's name in a story myself.",
-  "would_change_my_mind": "A free first full story with my kid as the hero, so I could see if they actually ask for it again before paying.",
-  "price_too_cheap": 1,
-  "price_cheap": 3.99,
-  "price_expensive": 6.99,
-  "price_too_expensive": 10
+  "reason": "Com o que eu ganho, não tiro R$ 398 do bolso por um PDF. Lembrança para mim é coisa que a criança pega na mão, e essa eu faço à mão gastando bem menos.",
+  "objection": "Um PDF não é lembrança. Se eu quiser o livro impresso, ainda pago a gráfica por fora, e teria que cobrar as famílias antes, porque não consigo adiantar esse dinheiro.",
+  "would_change_my_mind": "Cada criança receber o livro impresso dentro desse preço, com cada família pagando a sua parte direto, sem eu adiantar nada.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 12,
+  "price_too_expensive": 18
 }

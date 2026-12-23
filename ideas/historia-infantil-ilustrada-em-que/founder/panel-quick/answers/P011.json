@@ -2,12 +2,12 @@
   "id": "P011",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "É um site que eu não conheço pedindo a foto ou detalhes da vida do meu filho, e eu nem posto foto dele. E numa semana normal ele já vê vídeo todo dia, então não sinto falta disso a ponto de pagar US$ 9,99.",
-  "objection": "Quem recebe a foto e as informações do meu filho? Dizem que a foto é apagada, mas não tenho como conferir, nem sei se algum serviço de IA de terceiros fica com uma cópia.",
-  "would_change_my_mind": "Ver o personagem, a capa e as duas páginas só com uma descrição, sem foto, nome real nem cadastro de cartão, com uma política de privacidade clara e indicação de outros pais que eu conheço. Aí talvez eu comprasse uma história avulsa de presente, nunca a assinatura.",
-  "price_too_cheap": 2.99,
-  "price_cheap": 5.99,
-  "price_expensive": 9.99,
-  "price_too_expensive": 15
+  "reason_code": "price",
+  "reason": "Ganho pouco e US$ 160 por uma turma de 20 é demais para sair do meu bolso, ainda mais por um PDF. Faço a lembrança à mão e as famílias guardam.",
+  "objection": "Um PDF não é lembrança, quero algo impresso que a criança possa segurar e folhear.",
+  "would_change_my_mind": "Que viesse impresso para cada criança por um preço que as famílias pudessem dividir, uns US$ 3 por criança.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.5,
+  "price_expensive": 3,
+  "price_too_expensive": 5
 }

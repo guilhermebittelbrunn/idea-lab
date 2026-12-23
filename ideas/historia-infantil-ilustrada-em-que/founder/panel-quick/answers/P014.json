@@ -2,12 +2,12 @@
   "id": "P014",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Já tem concorrente mais barato, e eu consigo fazer a historinha no ChatGPT ou no Gemini pelo celular antes de pagar R$ 39,90 num e-book com vídeo que nem é animação. O aniversário é só daqui a dois meses, dá tempo de eu tentar sozinho.",
-  "objection": "Pagar R$ 39,90 num arquivo digital que eu acho que faço quase igual de graça, ou mais barato em outro lugar.",
-  "would_change_my_mind": "Ver na prévia que o personagem fica muito parecido com a criança e igual em todas as páginas, coisa que não consigo fazer sozinho, por uns R$ 24,90.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 35,
-  "price_too_expensive": 50
+  "reason_code": "trust",
+  "reason": "Mandar foto de criança para um serviço que eu não conheço, em nome da escola, não faço sem contrato, política de LGPD e nota fiscal. E R$ 398 por turma por um PDF pesa; lembrancinha simples eu faço no Canva de graça.",
+  "objection": "Quem responde pelas fotos das crianças se vazar ou forem usadas para outra coisa? A escola é que vai ser cobrada pelas famílias, e não vi contrato, termo nem nota fiscal para a instituição.",
+  "would_change_my_mind": "Contrato com a escola que trate da LGPD (autorização dos responsáveis, onde as fotos ficam, quem processa e quando são apagadas), com nota fiscal e opção de fazer só pela descrição da criança, sem foto.",
+  "price_too_cheap": 5,
+  "price_cheap": 9.9,
+  "price_expensive": 15,
+  "price_too_expensive": 22
 }

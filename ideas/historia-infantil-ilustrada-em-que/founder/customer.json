@@ -1,35 +1,33 @@
 {
-  "business": "Herói da Vez: história ilustrada e vídeo narrado com a própria criança como protagonista",
-  "target": "Mães, pais e responsáveis de crianças de 2 a 8 anos, com celular e hábito de comprar online, no Brasil, Portugal, EUA, Espanha e México",
+  "business": "Herói da Vez: livro ilustrado em que cada criança da turma é personagem",
+  "target": "Quem organiza a lembrança de uma turma de 2 a 8 anos: professora, coordenadora de escola ou pai/mãe da comissão de pais, no Brasil, Portugal, EUA, Espanha e México",
   "where": "Online: Brasil, Portugal, Estados Unidos, Espanha e México (preço convertido para a moeda local)",
-  "age": [25, 45],
+  "age": [23, 55],
   "segments": [
-    {"name": "Brasil, classe C/B (renda anual em US$)", "share": 0.45, "income": [8000, 30000]},
-    {"name": "EUA, Reino Unido e Canadá", "share": 0.25, "income": [40000, 110000]},
-    {"name": "Espanha e Portugal", "share": 0.15, "income": [18000, 50000]},
-    {"name": "México e Colômbia", "share": 0.15, "income": [8000, 30000]}
+    {"name": "Brasil (renda anual em US$)", "share": 0.45, "income": [6000, 30000]},
+    {"name": "EUA", "share": 0.25, "income": [30000, 90000]},
+    {"name": "Espanha e Portugal", "share": 0.15, "income": [16000, 45000]},
+    {"name": "México", "share": 0.15, "income": [6000, 25000]}
   ],
   "behaviours": [
-    {"name": "Usa IA no celular", "share": 0.20, "how": "Já usa ChatGPT ou Gemini e tenta fazer sozinho antes de pagar."},
-    {"name": "Cuidado com a privacidade", "share": 0.20, "how": "Não posta foto do filho e desconfia de site novo."},
-    {"name": "Presenteador de datas", "share": 0.20, "how": "Compra algo especial no aniversário, Dia das Crianças e Natal."},
-    {"name": "Preço primeiro", "share": 0.15, "how": "Compara preço e procura a opção grátis."},
-    {"name": "Momento difícil", "share": 0.15, "how": "A criança vive uma fase (medo, irmão novo, escola) e a família procura ajuda."},
-    {"name": "Fã de livro físico", "share": 0.10, "how": "Prefere livro de papel e evita mais tela."}
+    {"name": "Professora que paga do bolso", "share": 0.25, "how": "Ganha pouco e costuma fazer a lembrança à mão."},
+    {"name": "Mãe ou pai da comissão", "share": 0.30, "how": "Junta dinheiro das famílias e precisa de concordância do grupo."},
+    {"name": "Coordenação de escola", "share": 0.20, "how": "Decide por várias turmas, pensa em LGPD, contrato e nota fiscal."},
+    {"name": "Faz no Canva ou na IA", "share": 0.15, "how": "Usa modelo pronto ou Gemini e evita pagar."},
+    {"name": "Compra pronto todo ano", "share": 0.10, "how": "Contrata fotógrafo ou gráfica para as lembranças."}
   ],
   "objections": [
-    "O Gemini e o ChatGPT fazem isso de graça",
-    "Não mando foto do meu filho para um site desconhecido",
-    "O desenho não vai parecer com ele",
-    "Meu filho ouve uma vez e enjoa",
-    "Não quero mais tempo de tela",
-    "Já tem concorrente mais barato",
-    "Uma assinatura de histórias eu não vou usar todo mês"
+    "Nem todas as famílias vão autorizar ou mandar a foto",
+    "A escola não deixa enviar foto de aluno para site de fora",
+    "Faço no Canva de graça",
+    "Um PDF não é lembrança, quero algo impresso",
+    "Cobrar as famílias dá trabalho",
+    "Os desenhos não vão parecer com as crianças"
   ],
   "habits": [
-    "lê ou conta história na hora de dormir algumas noites por semana",
-    "a criança vê vídeos no celular ou na TV todo dia",
-    "os avós moram longe e recebem fotos e vídeos pelo WhatsApp",
-    "o próximo aniversário da criança é em dois meses"
+    "o fim do ano letivo ou uma festa da escola está a dois meses",
+    "fala com as famílias pelo grupo de WhatsApp",
+    "no ano passado deu uma lembrancinha simples",
+    "tem uma turma de cerca de 20 crianças"
   ]
 }

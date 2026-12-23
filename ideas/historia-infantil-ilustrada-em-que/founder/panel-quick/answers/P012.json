@@ -2,12 +2,12 @@
   "id": "P012",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "I want a real book we can hold and read at bedtime, and this gives me an e-book and a video, which is just more screen. The grandparents might enjoy the link, but they already get photos and videos on WhatsApp.",
-  "objection": "The drawing won't look like my child, and even if it does, it lives on a phone and gets forgotten like any other file.",
-  "would_change_my_mind": "A printed hardcover book delivered to my home, after I've seen that the character really looks like my child.",
+  "reason_code": "trust",
+  "reason": "No voy a pedir a 20 familias que suban fotos de sus hijos a una web que no conozco, y menos si la escuela no lo permite. Además, 160 dólares por un PDF sin imprimir es difícil de defender en la comisión.",
+  "objection": "La escuela no deja enviar fotos de alumnos a webs externas, y si una familia se niega, su hijo se queda fuera o sale distinto y el grupo no lo aprueba.",
+  "would_change_my_mind": "Poder hacerlo solo con descripciones, sin ninguna foto, viendo antes un ejemplo de que los niños quedan reconocibles, y con la opción de libro impreso.",
   "price_too_cheap": 2,
   "price_cheap": 4,
-  "price_expensive": 8,
-  "price_too_expensive": 12
+  "price_expensive": 6,
+  "price_too_expensive": 9
 }

@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "trust",
-  "reason": "I'm not sending my kid's photo to a site I've never heard of, and I can already tell a story at bedtime for free or get one from a free AI tool or the library. Ten bucks for a short e-book and a slideshow with narration isn't something I need in a normal week.",
-  "objection": "A photo of my child going to an unknown website: they say it gets deleted, but I have no way to check that, or who processes it in the meantime.",
-  "would_change_my_mind": "A free first story made from a text description only, no photo and no card, good enough that my kid asks to hear it again.",
-  "price_too_cheap": 1.99,
-  "price_cheap": 4.99,
-  "price_expensive": 9.99,
-  "price_too_expensive": 14.99
+  "reason": "Para eu levar isso à escola, teria de mandar foto de criança de várias turmas para uma empresa sem ver um desenho de exemplo, sem saber de contrato, nota fiscal ou como tratam os dados. E se os desenhos não parecerem com as crianças, quem responde às famílias sou eu.",
+  "objection": "Os desenhos não vão parecer com as crianças, e ainda não sei quem guarda e processa as fotos, se há contrato e nota fiscal dentro da LGPD. Além disso, PDF por e-mail é pouco como lembrança de fim de ano.",
+  "would_change_my_mind": "Ver antes um livro de exemplo ou uma amostra gratuita com poucas crianças autorizadas, mostrando que ficam parecidas, junto com contrato de tratamento de dados e nota fiscal.",
+  "price_too_cheap": 6,
+  "price_cheap": 12,
+  "price_expensive": 22,
+  "price_too_expensive": 35
 }

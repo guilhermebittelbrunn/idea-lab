@@ -2,12 +2,12 @@
   "id": "P009",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "trust",
-  "reason": "Não vou mandar foto do meu filho pra um site que acabei de conhecer, e a gente só conta história algumas noites por semana. R$ 39,90 num e-book curtinho não é o que eu gasto numa semana normal.",
-  "objection": "Quem garante que a foto é apagada mesmo e não vai parar em outro lugar ou treinar alguma IA? E não conheço essa empresa.",
-  "would_change_my_mind": "Poder fazer tudo só descrevendo meu filho, sem foto, e ver a prévia de graça sem cadastrar cartão, com indicação de outras mães que já compraram.",
-  "price_too_cheap": 9.9,
-  "price_cheap": 19.9,
-  "price_expensive": 34.9,
-  "price_too_expensive": 49.9
+  "reason_code": "price",
+  "reason": "I'd just make it on Canva or with Gemini for free. $160 out of my own pocket for a PDF is a lot on what I earn, and then I'd have to chase every family on WhatsApp to get paid back.",
+  "objection": "Why pay $8 a kid for a PDF that isn't even printed, when free tools can do something close enough?",
+  "would_change_my_mind": "If it cost about $2 a kid, with a sample book showing the kids really look like themselves and stay consistent from page to page.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.5,
+  "price_expensive": 3,
+  "price_too_expensive": 5
 }

@@ -1,47 +1,37 @@
-# Concorrentes: Herói da Vez
+# Concorrentes: Herói da Vez (livro da turma)
 
-Consultas em 2026-12-22. A tabela completa está em [`competitors.csv`](competitors.csv).
+Consultas em 2026-12-23. A tabela completa está em [`competitors.csv`](competitors.csv), que também guarda os
+concorrentes do livro individual, a versão anterior da ideia.
 
-## Quem vende o mesmo
+## Quem vende livro de turma
 
-| Produto | Preço | O que já faz do que a ideia propõe |
-| --- | --- | --- |
-| [KidBook](https://kidbook.online/en) | US$ 3,99 a 8,99, vídeo à parte | foto, PDF, vídeo narrado, português |
-| [CuentosIA](https://cuentosia.ai/pt) | R$ 31 digital; clube US$ 42 por ano | foto, narração, **série mensal com o mesmo personagem**, português, impresso |
-| [KidTeller](https://kidteller.com/) | US$ 4,99 | foto, **prévia grátis sem cartão**, narração, vídeo curto |
-| [Fable](https://apps.apple.com/us/app/-/id6497625686) | Pro US$ 19,99 por mês | foto, vídeo narrado, impresso |
-| [ToonyStory](https://toonystory.com/es) | € 9,99 por mês | foto, prévia do livro inteiro, assinatura |
-| [StoryIA](https://storyia.es/) | € 5,99 | foto, primeira página grátis |
-| [Adventures Of](https://theadventureof.com/) | US$ 14,99 por mês | foto, história nova por mês |
-| [Protagonizei](https://protagonizei.com/) | R$ 49,99 | foto, PDF, Brasil |
-| [Era Uma Vez Eu](https://eraumavezeu.com.br/pt) | R$ 249,90 capa dura | foto, prévia, Pix |
-| [O Meu Livro](https://omeulivro.com/pt/precos) | € 6,99 | digital e impresso em Portugal |
+| Produto | Onde | Preço | O que já faz |
+| --- | --- | --- | --- |
+| [Hero of You](https://heroofyou.com/class) | web, em dólar; interface sem português | US$ 34,32 a 36,47 por criança, impresso, mínimo 5 | foto por link de cada família; a escola paga de uma vez ou cada família paga a sua |
+| [La Cuentería](https://lacuenteria.cl/colegios-e-instituciones/) | Chile | 9.990 pesos chilenos no digital | foto de cada aluno vira personagem, com IA |
+| [Duendeo](https://es.duendeo.com/regala-un-cuento/cobrais-mas-por-cada-nino-precios-faqcuentoprofe/) | Espanha | a partir de € 25, impresso | foto e nome de todas as crianças |
+| [Libros Únicos](https://www.mishallazgos.com/cuentos-personalizados-toda-la-clase-opinion-libros-unicos/) | Espanha | € 19,95 a 29,95 (relato de 2015) | 10 a 35 personagens |
+| [Studentreasures](https://studentreasures.com/in-person/) | EUA | grátis para a escola; famílias compram cópias | livro escrito pelos alunos, mínimo 12 |
 
-Faixa do digital avulso: de US$ 3,99 a cerca de US$ 9, com a mediana perto de US$ 6. O preço proposto em inglês
-(US$ 9,99) fica acima do topo.
+No Brasil e em Portugal não achamos quem venda o livro da turma pronto. Há modelos para a escola montar
+([Na Sala da Prô](https://nasaladapro.com.br/produto/lembranca-escolar-nossa-turma/)).
 
-## O que resolve de graça
+Faixa por criança: cerca de US$ 10 (digital no Chile, estimativa sem câmbio consultado) a US$ 36 (impresso nos EUA). O
+preço proposto, US$ 8 ou R$ 19,90, fica abaixo de todos, e a diferença principal de formato é que o nosso é só PDF.
 
-[Gemini Storybook](https://support.google.com/gemini/answer/16434396): aceita fotos, gera o livro ilustrado, lê em voz
-alta e salva em PDF. A página de ajuda não cita exportação em vídeo e informa que o recurso não está disponível para
-menores de 18 anos. Os pais podem usá-lo.
+## Grátis
 
-Para as histórias de fase (dentista, irmão), há PDFs grátis de hospitais e universidades em inglês, como o
-[Nationwide Children's](https://www.nationwidechildrens.org/-/media/nch/specialties/dentistry/w730703-dental-social-story.pdf).
+Canva e o Gemini, que faz um livro para uma criança de cada vez. Com eles, quem organiza recolhe fotos e autorizações
+por conta própria.
 
 ## Reclamações
 
-- Atraso na entrega e pouca personalização no impresso: resumo de avaliações da
-  [Wonderbly no Trustpilot](https://www.trustpilot.com/review/wonderbly.com).
-- Personagem que não parece com a criança: um cliente do
-  [Magical Children's Book](https://au.trustpilot.com/review/magicalchildrensbook.co.uk) (tema fraco, um relato).
-- O Reclame Aqui da Dentro da História recusou a leitura automática (erro 403).
+Pouco material. Na Studentreasures há relatos isolados de pedido demorado ou errado
+([fórum](https://proteacher.net/discussions/threads/student-treasures-publishing.60143/)), num produto com
+[4,8 em 656 avaliações](https://reviews.birdeye.com/studentreasures-publishing-159471072345977). Nas demais páginas não
+achamos queixas.
 
 ## A lacuna
 
-Não sobrou lacuna de produto. Série, prévia, vídeo, português e impresso já existem, cada um em pelo menos um
-concorrente. Vídeo narrado com Pix num só lugar não apareceu, mas é combinação que se copia em semanas.
-
-## Ameaça
-
-A CuentosIA já tem a série em português e pode juntar vídeo. O Google pode exportar o livro do Gemini em vídeo.
+Livro de turma digital em português, com a coleta por família. É local e fácil de copiar: La Cuentería e Hero of You
+já têm o fluxo e precisariam do idioma e do preço.

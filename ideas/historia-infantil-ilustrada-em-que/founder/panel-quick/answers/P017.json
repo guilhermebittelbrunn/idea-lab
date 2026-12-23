@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "price",
-  "reason": "Achei bonitinho, mas R$ 39,90 por uma historinha é caro pra mim numa semana normal. Primeiro eu ia tentar fazer de graça no Gemini ou no ChatGPT, e minha criança já tem vídeo no celular o dia todo.",
-  "objection": "O Gemini e o ChatGPT fazem isso de graça, então não vejo por que pagar, ainda mais sabendo que o vídeo é só ilustração com movimento e não desenho animado.",
-  "would_change_my_mind": "Custar uns R$ 14,90 no Pix, depois de eu ver a prévia e o personagem ficar bem mais parecido e bonito do que o que consigo fazer de graça.",
-  "price_too_cheap": 5,
-  "price_cheap": 12.9,
-  "price_expensive": 24.9,
-  "price_too_expensive": 35
+  "reason": "US$ 160 for a class of 20, just for a PDF, is way more than what we did last year with a simple little gift, and I'd have to get every family to agree, pay in and send a photo.",
+  "objection": "The drawings won't look like the kids, and then I'm the one the other parents blame for spending their money.",
+  "would_change_my_mind": "Seeing a preview of our own kids drawn and clearly recognizable before anyone pays.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 3,
+  "price_expensive": 5,
+  "price_too_expensive": 8
 }

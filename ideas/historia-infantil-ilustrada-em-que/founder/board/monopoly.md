@@ -1,28 +1,32 @@
 # Monopoly lens
-Score: 3 | Vote: PASS
 
-## What is strong
-O recorte "série sobre a vida real da criança" é o único ponto do brief que pode virar algo mais difícil de copiar que um gerador de livros. Se o personagem e o que já aconteceu ficam guardados, cada história nova vale um pouco mais para aquela família, e isso dá um motivo para ficar que um livro avulso não dá.
+Score: 4 | Vote: FUND IF
 
-A distribuição tem um mecanismo plausível dentro do próprio produto: o link privado que a família manda a avós e grupos, com convite para criar a próxima história. A busca por momento (medo de dentista, chegada do irmão) é uma porta estreita, com intenção clara, e pode ser o mercado pequeno a dominar primeiro.
+## O que é forte
 
-O custo de tentar é baixo para um desenvolvedor, porque conta, painel, cobrança, landing e e-mail já existem no next-boilerplate. Mostrar o personagem, a capa e duas páginas antes de cobrar responde à dúvida óbvia sobre se a ilustração vai parecer com a criança.
+- O nicho inicial é pequeno e tem contorno claro: turmas de 2 a 8 anos no Brasil, onde o brief não registra oferta pronta. Dá para buscar uma fatia grande de um mercado pequeno antes de expandir.
+- A distribuição vem embutida no produto. Cada turma entrega o link a cerca de 20 casas, sem verba de anúncio.
+- Coleta e consentimento por família, somados à turma inteira numa história só, resolvem um trabalho que o Canva e o Gemini deixam para quem organiza.
+- A construção é curta (cerca de 11,5 dias, um desenvolvedor, sobre o boilerplate), então testar a hipótese custa pouco.
 
-## What would kill it (the top 3, most dangerous first)
-1. Não há segredo nem vantagem técnica. O brief já lista KidBook (US$ 3,99 a US$ 8,99, com vídeo opcional), Protagonizei, O Meu Livro, Booklydoo, TaleMe e o Gemini Storybook, que faz o livro ilustrado de graça. Foto que vira personagem, narração e movimento de câmera são montagem de modelos de terceiros, e nada no brief indica que o resultado seja dez vezes melhor em algo que o pai perceba. Ver antes de pagar, português e Pix são fáceis de copiar em poucos meses. O preço de US$ 9,99 em inglês fica acima de um concorrente que já oferece vídeo.
+## Três maiores riscos
 
-2. A distribuição não está provada e não há verba, perfil, escola ou autor parceiro. O link privado só espalha depois que existem as primeiras famílias, e o brief não diz como chegam os primeiros 100 pagantes nem quanto custam. Avós que recebem o link não são o comprador definido nesta fase, e o presente ficou para depois. Postar vídeo de criança fictícia em perfis e grupos é trabalho manual sem audiência de partida. A busca por momento depende de posicionar uma página nova e, mesmo dando certo, atende uma necessidade pontual.
+1. **Não há vantagem durável.** A geração de imagem é de terceiros, e o brief não aponta tecnologia própria, efeito de rede, escala nem marca. O fluxo de coleta é uma melhoria incremental que um concorrente pode copiar em poucos meses. Hero of You, Duendeo e La Cuentería já vendem livro de turma e podem entrar em português. A falta de oferta no Brasil é uma brecha, e pode também indicar falta de procura, o que o brief não permite decidir.
+2. **A chegada dos primeiros 100 clientes não está demonstrada.** O link para as famílias só circula depois que alguém cria a turma, e não há escola, parceiro nem anúncio para chegar ao primeiro organizador. O alcance entre turmas depende de um pai ou uma professora de outra sala ficar sabendo, o que ainda é suposição. O custo por turma adquirida é desconhecido.
+3. **O produto depende do provedor de imagem.** Várias APIs grandes restringem dados pessoais ou fotos de menores, e o provedor ainda precisa ser confirmado por escrito. Sem essa confirmação, a promessa a partir de fotos cai; restaria a versão por descrição, mais fraca e mais perto do que o Gemini já faz de graça.
 
-3. A durabilidade depende de uma série que ainda é hipótese. A memória do personagem é um arquivo por família, sem efeito de rede: a décima família não melhora o produto da primeira. Se os pais comprarem uma história por curiosidade e não assinarem, sobra uma venda avulsa num mercado cheio, com preço puxado para baixo pelo gratuito. Lançar em português, inglês e espanhol, em quatro frentes geográficas, espalha um desenvolvedor por vários mercados onde ele não tem participação em nenhum.
+## Perguntas para o fundador
 
-## The questions I would ask the founder
-1. Qual é o primeiro mercado pequeno que você pode liderar? Um momento, um idioma e uma faixa de idade.
-2. O que você sabe sobre esses pais que KidBook, Protagonizei e o Google não sabem?
-3. Por que o pai que já tem o Gemini de graça pagaria R$ 39,90? Você já colocou os dois resultados lado a lado para alguém?
-4. De onde vêm os primeiros 100 pagantes, por qual canal e a que custo?
-5. O que faz a família voltar no segundo e no sexto mês, além do e-mail de lembrete?
-6. O que impede um concorrente de acrescentar a série no sexto mês?
-7. O personagem continua reconhecível da primeira à décima história?
+- O que você sabe sobre professoras e comissões de pais que os concorrentes não sabem?
+- Como chegam as 10 primeiras turmas, nome a nome ou canal a canal, e quanto tempo seu cada uma consome?
+- O que impede uma cópia no sexto mês?
+- Por que agora, se os livros de turma já existem em outros países?
+- A turma compra de novo no mesmo ano (formatura, Dia das Crianças) ou é uma venda por ano?
+- Qual provedor aceita fotos de menores por escrito?
 
-## If FUND IF: the conditions
-Não se aplica ao voto atual. Para eu rever o voto, o fundador precisaria mostrar três coisas antes de construir o produto completo: pais pagando por histórias feitas à mão com as ferramentas existentes, num único momento e num único idioma, sem anúncio; uma parte deles pedindo e pagando a segunda história; e um canal que se repita, com custo por cliente conhecido, para chegar aos primeiros 100.
+## Condições para financiar
+
+1. Confirmação escrita de um provedor de imagem que aceite esse uso com fotos de menores, antes de construir.
+2. Pelo menos 3 turmas pagantes em pré-venda no Brasil, obtidas sem anúncio, antes dos 11,5 dias de construção.
+3. Lançar primeiro num único segmento (Brasil, educação infantil) e deixar US$ e es/en para depois da prova de canal.
+4. Medir quantas turmas pagantes geram outra turma por indicação. Se for perto de zero, parar.
