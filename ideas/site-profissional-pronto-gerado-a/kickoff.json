@@ -2,7 +2,7 @@
   "version": 1,
   "product": {
     "name": "",
-    "tagline": "",
+    "tagline": "Só entra a foto que a cliente autorizou.",
     "problem": "Maquiadora publica o rosto da cliente para conseguir trabalho, sem registro de que a foto foi autorizada nem jeito de tirar do portfólio se a cliente voltar atrás.",
     "audience": "Maquiadoras autônomas de noivas e festas no Brasil que vendem pelo Instagram e fecham pelo WhatsApp.",
     "valueProposition": "",
@@ -38,13 +38,13 @@
   "flows": [],
   "screens": [],
   "brand": {
-    "primaryColor": "#18181b",
-    "accentColor": "#f4f4f5",
-    "radius": "md",
-    "font": "Geist",
+    "primaryColor": "#970d63",
+    "accentColor": "#e5eaef",
+    "radius": "none",
+    "font": "Hanken Grotesk",
     "style": "minimal",
-    "tone": "",
-    "references": "",
+    "tone": "Direta e de colega: diz o que acontece com a foto, sem juridiquês e sem usar medo de processo como argumento.",
+    "references": "Tema Almanac da hallmark; provas de contato de fotografia; ficha de arquivo.",
     "logoUrl": ""
   }
 }
