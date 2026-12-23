@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já combino tudo no WhatsApp com o cliente, por áudio e mensagem, e não quero outro app. Pagar mensalidade por algo que uso uma vez por semana não fecha.",
+  "objection": "Meu cliente já manda tudo no WhatsApp. Se eu ainda tiver que ensinar ele a usar um link e eu pagar todo mês, vira trabalho a mais, não menos.",
+  "would_change_my_mind": "Pagar só por evento, ou um plano grátis que sirva de verdade para os meus eventos da semana, e o cliente preencher sem eu pedir.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

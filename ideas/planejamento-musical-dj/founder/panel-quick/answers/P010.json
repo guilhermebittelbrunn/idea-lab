@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já combino tudo no WhatsApp com o cliente, por áudio e mensagem, e um formulário grátis resolve o resto. Não quero outro app nem outra assinatura.",
+  "objection": "Meu cliente já me manda a lista no WhatsApp. Pagar todo mês para ele preencher um link é trocar o que funciona por mais uma coisa para cuidar.",
+  "would_change_my_mind": "Se o plano grátis cobrisse tudo que eu uso e o QR de pedidos na festa me poupasse trabalho de verdade, eu usaria de graça e só pagaria se o PDF e o calendário fizessem falta.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Faço poucos eventos por mês e o WhatsApp com um formulário grátis já resolve. Se eu testar, fico no plano grátis com um evento só, e pagar US$ 12 por mês para poucos eventos não compensa.",
+  "objection": "Com poucos eventos por mês, não vejo por que pagar assinatura se o cliente já me manda a lista por WhatsApp e eu anoto.",
+  "would_change_my_mind": "Um plano grátis que deixasse usar mais de um evento por vez, ou um preço bem baixo, tipo por evento, só quando eu usar.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}
