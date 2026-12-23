@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1444">
+<meta name="theme-color" content="#faf8f4">
+<meta name="description" content="Confira as colunas da planilha antes de gravar as apólices.">
+<title>Importar planilha | Constaviso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&amp;family=Atkinson+Hyperlegible+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (console: paper)
+ * paper: oklch(98% 0.006 85) · accent: oklch(54% 0.14 70) · display: Host Grotesk · body: Host Grotesk
+ * nav: sidebar do core, vira menu abaixo de 60rem · signature: de-para das colunas da planilha · states: empty, loading, success, limit, error
+ * axes: light/grotesk-sans/chromatic-amber · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, uma só ação cheia por tela e o resto em contorno */
+
+body { min-height: 100dvh; }
+.m { font-family: var(--font-outlier); font-size: var(--text-sm); font-variant-numeric: tabular-nums slashed-zero; white-space: nowrap; }
+.sys { color: var(--color-cool); }
+.you { color: var(--color-accent-deep); }
+.bad { color: var(--color-error); }
+.quiet { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); font: 500 var(--text-sm)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; touch-action: manipulation; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--main { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--main:hover { background: var(--color-accent-deep); }
+.btn--you { color: var(--color-accent-deep); }
+.panel { background: var(--color-paper-2); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+@media (pointer: coarse) { .btn { min-height: 48px; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+
+.app { display: grid; grid-template-columns: 224px minmax(0, 1fr); }
+.side { display: flex; flex-direction: column; gap: var(--space-lg); padding: var(--space-lg) var(--space-md); border-right: 1px solid var(--color-rule); background: var(--color-paper-2); }
+.brand { padding: 0 var(--space-sm); font-size: var(--text-lg); font-weight: 500; letter-spacing: var(--tracking-display); text-decoration: none; }
+.nav { display: grid; gap: var(--space-2xs); }
+.nav a { display: flex; align-items: center; min-height: 40px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); color: var(--color-ink-2); text-decoration: none; }
+.nav a:hover { background: var(--color-paper-3); }
+.nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.nav a[aria-current] { background: var(--color-paper-3); color: var(--color-ink); box-shadow: inset 2px 0 0 var(--color-accent); }
+.who { margin-top: auto; padding: var(--space-md) var(--space-sm) 0; border-top: 1px solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+.who b { display: block; font-weight: 500; color: var(--color-ink); }
+.menu { display: none; }
+.main { min-width: 0; padding: var(--space-xl); }
+.main > * { max-width: 1136px; }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-md) var(--space-lg); margin-bottom: var(--space-lg); }
+.head h1 { font-size: var(--text-3xl); line-height: 1.15; max-width: 30ch; }
+.head p { margin-top: var(--space-2xs); color: var(--color-muted); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field .lab { font-size: var(--text-sm); font-weight: 500; }
+.field input, .field select, .field textarea { width: 100%; min-height: 40px; padding: 0 var(--space-sm); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); }
+.field textarea { padding: var(--space-xs) var(--space-sm); line-height: 1.45; resize: vertical; }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -1px; }
+.field [aria-invalid] { border-color: var(--color-error); }
+.help { min-height: 1lh; font-size: var(--text-sm); color: var(--color-muted); }
+.help.bad { color: var(--color-error); }
+.filters { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-sm); margin-bottom: var(--space-md); }
+.filters .grow { flex: 1 1 260px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); white-space: nowrap; border-bottom: 1px solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule); vertical-align: middle; overflow-wrap: anywhere; }
+tbody:last-child tr:last-child td { border-bottom: 0; }
+td b { font-weight: 500; }
+td small { display: block; font-size: var(--text-sm); color: var(--color-muted); }
+td a { text-decoration-color: var(--color-rule-2); }
+td a:hover { color: var(--color-accent-deep); }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); padding: var(--space-md) 0 0; color: var(--color-muted); font-size: var(--text-sm); }
+.others { padding: var(--space-xl); background: var(--color-paper-3); border-top: 1px solid var(--color-rule); }
+.others > h2 { margin-bottom: var(--space-md); }
+.sgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: var(--space-lg); }
+.state { display: grid; grid-template-rows: auto 1fr; gap: var(--space-xs); min-width: 0; }
+.state h3 { font-size: var(--text-sm); color: var(--color-muted); letter-spacing: 0; }
+.box { display: grid; align-content: start; justify-items: start; gap: var(--space-sm); padding: var(--space-lg); background: var(--color-paper-2); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+.box strong { font-weight: 500; font-size: var(--text-lg); line-height: 1.25; letter-spacing: -0.01em; }
+.box p { color: var(--color-ink-2); }
+.sk { display: block; height: 14px; width: 100%; border-radius: var(--radius-pill); background: var(--color-rule); }
+.sk + .sk { margin-top: var(--space-2xs); }
+.w6 { width: 60%; } .w8 { width: 82%; } .w4 { width: 38%; } .tall { height: 32px; }
+@media (max-width: 60rem) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .side { flex-direction: row; align-items: center; justify-content: space-between; padding: var(--space-xs) var(--space-md); border-right: 0; border-bottom: 1px solid var(--color-rule); }
+  .side > .nav, .who { display: none; }
+  .menu { display: block; position: relative; }
+  .menu summary { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-sm); font-weight: 500; cursor: pointer; border-radius: var(--radius-pill); }
+  .menu summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  .menu .nav { position: absolute; right: 0; z-index: var(--z-dropdown); width: 220px; padding: var(--space-xs); background: var(--color-paper-2); border: 1px solid var(--color-rule-2); border-radius: var(--radius-card); }
+  .nav a { min-height: 48px; }
+  .main, .others { padding: var(--space-lg) var(--space-md); }
+  .field input, .field select { min-height: 48px; }
+}
+@media (max-width: 47.99rem) {
+  table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; }
+  table.stack tr { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule); }
+  table.stack td { padding: var(--space-3xs) 0; border: 0; }
+  table.stack td[data-l]::before { content: attr(data-l) ": "; color: var(--color-muted); font-size: var(--text-sm); }
+  table.stack tbody:last-child tr:last-child { border-bottom: 0; }
+}
+
+.crumb { margin-bottom: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.file { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm) var(--space-lg); padding: var(--space-md) var(--space-lg); border-bottom: 1px solid var(--color-rule); }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) 380px; }
+.two > * { min-width: 0; padding: var(--space-lg) 0; }
+.two h2, .two .sub { padding-inline: var(--space-lg); }
+.two .sub { margin: var(--space-2xs) 0 var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.two th:first-child, .two td:first-child { padding-left: var(--space-lg); }
+.two td { padding-block: var(--space-xs); }
+.ex { font-size: var(--text-sm); color: var(--color-muted); }
+select { width: 100%; min-width: 176px; min-height: 40px; padding: 0 var(--space-sm); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); }
+select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -1px; }
+.errs { border-left: 1px solid var(--color-rule); }
+.errs ul { list-style: none; margin: 0; padding: 0 var(--space-lg); }
+.errs li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--space-sm); padding: var(--space-sm) 0; border-top: 1px solid var(--color-rule); }
+.errs b { font-weight: 500; } .errs p { font-size: var(--text-sm); color: var(--color-error); }
+.errs .btn { margin: var(--space-sm) var(--space-lg) 0; }
+.go { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-top: 1px solid var(--color-rule); }
+@media (max-width: 72rem) { .two { grid-template-columns: minmax(0, 1fr); } .errs { border-left: 0; border-top: 1px solid var(--color-rule); } }
+@media (max-width: 47.99rem) { select { min-height: 48px; } .two td:first-child { padding-left: 0; } .go .btn { width: 100%; } .go .acts { width: 100%; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="app">
+<div class="side">
+<a class="brand" href="hoje.html" translate="no">Constaviso</a>
+<nav class="nav" aria-label="Painel"><a href="hoje.html">Hoje</a><a href="apolices.html" aria-current=page>Apólices</a><a href="registro.html">Registro</a><a href="seu-aviso.html">Seu aviso</a></nav>
+<div class="who"><b>Marta Siqueira</b>Nenhuma apólice ainda</div>
+<details class="menu"><summary>Menu</summary><nav class="nav" aria-label="Painel, menu do celular"><a href="hoje.html">Hoje</a><a href="apolices.html" aria-current=page>Apólices</a><a href="registro.html">Registro</a><a href="seu-aviso.html">Seu aviso</a></nav></details>
+</div>
+<main class="main" id="conteudo">
+<nav class="crumb" aria-label="Caminho"><a href="apolices.html">Apólices</a> / Importar planilha</nav>
+<header class="head"><div><h1>312 apólices prontas para importar</h1><p>Confira as colunas. Nada é gravado nem enviado antes de você importar.</p></div></header>
+<form class="panel"><div class="file"><span><span class="m">carteira.xlsx</span> <span class="quiet small">318 linhas, 9 colunas</span></span><button class="btn " type="button">Trocar arquivo</button></div>
+<div class="two"><section aria-labelledby="cl"><h2 id="cl">Cada coluna vira</h2><p class="sub">Reconhecemos 8 das 9 colunas pelo título.</p>
+<table class="stack"><thead><tr><th scope="col">Na sua planilha</th><th scope="col">Primeira linha</th><th scope="col">No Constaviso</th></tr></thead><tbody><tr><td><b>Cliente</b></td><td class="ex" data-l="Primeira linha">Ana Paula Ribeiro</td><td><select name="c0" aria-label="A coluna Cliente vira"><option selected>Segurado</option><option>WhatsApp</option><option>E-mail</option><option>Seguro</option><option>Seguradora</option><option>Vencimento</option><option>Número da apólice</option><option>Aniversário</option><option>Não importar</option></select></td></tr><tr><td><b>Celular</b></td><td class="ex" data-l="Primeira linha">(19) 90000-0142</td><td><select name="c1" aria-label="A coluna Celular vira"><option>Segurado</option><option selected>WhatsApp</option><option>E-mail</option><option>Seguro</option><option>Seguradora</option><option>Vencimento</option><option>Número da apólice</option><option>Aniversário</option><option>Não importar</option></select></td></tr><tr><td><b>E-mail</b></td><td class="ex" data-l="Primeira linha">ana.ribeiro@email.example</td><td><select name="c2" aria-label="A coluna E-mail vira"><option>Segurado</option><option>WhatsApp</option><option selected>E-mail</option><option>Seguro</option><option>Seguradora</option><option>Vencimento</option><option>Número da apólice</option><option>Aniversário</option><option>Não importar</option></select></td></tr><tr><td><b>Ramo</b></td><td class="ex" data-l="Primeira linha">AUTO</td><td><select name="c3" aria-label="A coluna Ramo vira"><option>Segurado</option><option>WhatsApp</option><option>E-mail</option><option selected>Seguro</option><option>Seguradora</option><option>Vencimento</option><option>Número da apólice</option><option>Aniversário</option><option>Não importar</option></select></td></tr><tr><td><b>Cia</b></td><td class="ex" data-l="Primeira linha">Porto</td><td><select name="c4" aria-label="A coluna Cia vira"><option>Segurado</option><option>WhatsApp</option><option>E-mail</option><option>Seguro</option><option selected>Seguradora</option><option>Vencimento</option><option>Número da apólice</option><option>Aniversário</option><option>Não importar</option></select></td></tr><tr><td><b>Fim de vigência</b></td><td class="ex" data-l="Primeira linha">09/03/2027</td><td><select name="c5" aria-label="A coluna Fim de vigência vira"><option>Segurado</option><option>WhatsApp</option><option>E-mail</option><option>Seguro</option><option>Seguradora</option><option selected>Vencimento</option><option>Número da apólice</option><option>Aniversário</option><option>Não importar</option></select></td></tr><tr><td><b>Nº</b></td><td class="ex" data-l="Primeira linha">0531.24.1182-7</td><td><select name="c6" aria-label="A coluna Nº vira"><option>Segurado</option><option>WhatsApp</option><option>E-mail</option><option>Seguro</option><option>Seguradora</option><option>Vencimento</option><option selected>Número da apólice</option><option>Aniversário</option><option>Não importar</option></select></td></tr><tr><td><b>Nasc.</b></td><td class="ex" data-l="Primeira linha">17/08/1981</td><td><select name="c7" aria-label="A coluna Nasc. vira"><option>Segurado</option><option>WhatsApp</option><option>E-mail</option><option>Seguro</option><option>Seguradora</option><option>Vencimento</option><option>Número da apólice</option><option selected>Aniversário</option><option>Não importar</option></select></td></tr><tr><td><b>Obs.</b></td><td class="ex" data-l="Primeira linha">ligar depois das 18h</td><td><select name="c8" aria-label="A coluna Obs. vira"><option>Segurado</option><option>WhatsApp</option><option>E-mail</option><option>Seguro</option><option>Seguradora</option><option>Vencimento</option><option>Número da apólice</option><option>Aniversário</option><option selected>Não importar</option></select></td></tr></tbody></table></section>
+<section class="errs" aria-labelledby="fx"><h2 id="fx">6 linhas ficam de fora</h2><p class="sub">Corrija na planilha e suba de novo. As que já entraram não se repetem.</p><ul><li><span class="m">Linha 47</span><div><b>Wagner Pacheco</b><p>Falta o vencimento</p></div></li><li><span class="m">Linha 112</span><div><b>Ivone Sampaio</b><p>31/02/2027 não existe</p></div></li><li><span class="m">Linha 163</span><div><b>Clínica Vida Plena</b><p>Sem e-mail e sem celular</p></div></li><li><span class="m">Linha 204</span><div><b>Dirceu Alves Moreira</b><p>Falta o vencimento</p></div></li><li><span class="m">Linha 251</span><div><b>Neusa Carvalho</b><p>Celular com 7 dígitos e sem e-mail</p></div></li><li><span class="m">Linha 298</span><div><b>(em branco)</b><p>Falta o nome do segurado</p></div></li></ul><button class="btn " type="button">Baixar só estas 6 linhas</button></section></div>
+<div class="go"><p class="small quiet">Os avisos começam amanhã às 8h, só para os prazos que ainda não passaram.</p><div class="acts"><a class="btn " href="apolices.html">Voltar</a><button class="btn btn--main" type="submit">Importar 312 apólices</button></div></div></form>
+</main>
+</div>
+<section class="others" aria-labelledby="outros"><h2 id="outros">Outros estados desta tela</h2><div class="sgrid"><section class="state"><h3>Vazio</h3><div class="box"><strong>Escolha a planilha da sua carteira</strong><p>Arquivo .xlsx ou .csv, com nome, vencimento e um contato por linha.</p><div class="acts"><button class="btn btn--main" type="button">Escolher arquivo</button><a class="btn" href="#">Baixar modelo</a></div></div></section><section class="state"><h3>Carregando</h3><div class="box" role="status"><strong>Lendo carteira.xlsx…</strong><span class="sk"></span><span class="sk w8"></span><span class="sk w6"></span></div></section><section class="state"><h3>Importado</h3><div class="box" role="status"><strong>312 apólices na carteira</strong><p>Os primeiros e-mails saem amanhã às 8h. Confira como seu nome aparece neles.</p><a class="btn btn--main" href="seu-aviso.html">Ver o seu aviso</a></div></section><section class="state"><h3>Acima do plano</h3><div class="box"><strong>A planilha tem 640 apólices</strong><p>O plano aceita 500 ativas. Tire as vencidas da planilha e suba de novo.</p><button class="btn " type="button">Trocar arquivo</button></div></section><section class="state"><h3>Erro</h3><div class="box" role="alert"><strong>Não deu para ler este arquivo</strong><p>Ele parece protegido por senha. Salve uma cópia sem senha e suba de novo.</p><button class="btn " type="button">Trocar arquivo</button></div></section></div></section>
+</body>
+</html>

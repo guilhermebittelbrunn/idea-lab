@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x4436">
+<meta name="theme-color" content="#faf8f4">
+<meta name="description" content="O segurado recebe e-mail 60, 30 e 7 dias antes do vencimento, e você vê quem já foi avisado.">
+<title>Constaviso: aviso de renovação para corretor de seguros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&amp;family=Atkinson+Hyperlegible+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: Split Studio · genre: modern-minimal · theme: brand (console: paper)
+ * paper: oklch(98% 0.006 85) · accent: oklch(54% 0.14 70) · display: Host Grotesk · body: Host Grotesk
+ * nav: masthead · signature: o registro de uma apólice, linha a linha · states: padrão · hero: Settled · footer: mast · draw: 1b1226
+ * axes: light/grotesk-sans/chromatic-amber · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, uma só ação cheia por tela e o resto em contorno */
+
+:root { --text-display: clamp(2.5rem, 4.7vw, 4.25rem); --text-section: clamp(2rem, 3.4vw, 3.1rem); --text-title: 1.5rem; --text-lead: 1.3rem; --tracking-display: -0.03em; --container: 1312px; --section-gap: 136px; }
+
+body { min-height: 100dvh; }
+.m { font-family: var(--font-outlier); font-size: var(--text-sm); font-variant-numeric: tabular-nums slashed-zero; white-space: nowrap; }
+.sys { color: var(--color-cool); }
+.you { color: var(--color-accent-deep); }
+.bad { color: var(--color-error); }
+.quiet { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); font: 500 var(--text-sm)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; touch-action: manipulation; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--main { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--main:hover { background: var(--color-accent-deep); }
+.btn--you { color: var(--color-accent-deep); }
+.panel { background: var(--color-paper-2); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+@media (pointer: coarse) { .btn { min-height: 48px; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+
+.wrap { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.big { min-height: 52px; padding-inline: var(--space-lg); font-size: var(--text-md); }
+.mast { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 72px; }
+.brand { font-size: 1.4rem; font-weight: 500; letter-spacing: var(--tracking-display); text-decoration: none; }
+.links { display: flex; align-items: center; gap: var(--space-lg); }
+.links a:not(.btn) { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; white-space: nowrap; }
+.links a:not(.btn):hover { text-decoration: underline; }
+h1 { line-height: 1.03; max-width: 13ch; } h2 { line-height: 1.08; max-width: 18ch; }
+.hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: center; min-height: min(calc(100svh - 72px), 828px); padding-block: var(--space-lg) var(--space-2xl); }
+.hero .lead { margin: var(--space-lg) 0 var(--space-xl); color: var(--color-ink-2); max-width: 34ch; }
+.terms { margin-top: var(--space-md); max-width: 46ch; font-size: var(--text-sm); color: var(--color-muted); }
+.rec { min-width: 0; }
+.rec-h { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-md); align-items: end; padding: var(--space-lg); border-bottom: 1px solid var(--color-rule); }
+.rec-h b { font-size: 1.4rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; } .rec-h p { color: var(--color-muted); }
+.rec-h .m { font-size: 1.4rem; }
+.trail { list-style: none; margin: 0; padding: var(--space-lg); }
+.trail li { position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: var(--space-xl); padding-bottom: var(--space-xl); }
+.trail li:last-child { padding-bottom: 0; }
+.trail li::before { content: ""; position: absolute; left: 131px; top: 8px; width: 9px; height: 9px; border-radius: 2px; background: var(--color-cool); }
+.trail li.y::before { background: var(--color-accent); }
+.trail li::after { content: ""; position: absolute; left: 135px; top: 24px; bottom: 0; width: 1px; background: var(--color-rule-2); }
+.trail li:last-child::after { content: none; }
+.trail b { font-weight: 400; font-size: 1.05rem; } .trail .m { color: var(--color-cool); } .trail .y .m { color: var(--color-accent-deep); } .trail li .m br { display: none; }
+.sample { padding: var(--space-sm) var(--space-lg); border-top: 1px solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+section { margin-bottom: var(--section-gap); }
+.rows { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; border-top: 1px solid var(--color-rule-2); }
+.rows li { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-xl); align-items: center; padding: var(--space-lg) 0; border-bottom: 1px solid var(--color-rule); }
+.rows .n { display: flex; align-items: baseline; gap: var(--space-md); font-family: var(--font-outlier); font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1; letter-spacing: -0.04em; }
+.rows .n small { font-family: var(--font-body); font-size: var(--text-lead); letter-spacing: 0; color: var(--color-muted); }
+.rows h3 { margin-bottom: var(--space-2xs); } .rows p { color: var(--color-ink-2); }
+.band { background: var(--color-paper-3); padding-block: 112px; }
+.sp { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; }
+.sp.alt { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.sp p.t { margin-top: var(--space-md); font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 36ch; }
+.chat { padding: var(--space-xl); }
+.chat .to { display: flex; justify-content: space-between; gap: var(--space-md); padding-bottom: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.chat .to b { font-weight: 500; } .chat blockquote { margin: var(--space-lg) 0; font-size: 1.6rem; line-height: 1.35; letter-spacing: -0.015em; text-wrap: pretty; }
+.chat .do { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md); }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: var(--space-md) var(--space-lg); border-bottom: 1px solid var(--color-rule); }
+th { font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); }
+tbody tr:last-child > * { border-bottom: 0; }
+.map td:last-child { font-weight: 500; }
+.price { margin-top: var(--space-2xl); }
+.price td, .price th { padding: var(--space-md) var(--space-lg) var(--space-md) 0; font-size: var(--text-md); }
+.price tbody th { color: var(--color-ink-2); font-weight: 400; width: 30%; }
+.price .v { font-size: clamp(2.2rem, 4.4vw, 4rem); letter-spacing: -0.03em; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.price thead > tr > * { border-bottom-color: var(--color-rule-2); }
+.price thead th { font-size: var(--text-title); color: var(--color-ink); }
+.faq { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); align-items: start; }
+.faq dl { margin: 0; border-top: 1px solid var(--color-rule-2); } .faq dl div { padding: var(--space-lg) 0; border-bottom: 1px solid var(--color-rule); }
+.faq dt { font-size: var(--text-title); font-weight: 500; letter-spacing: -0.02em; line-height: 1.25; } .faq dd { margin: var(--space-xs) 0 0; color: var(--color-ink-2); max-width: 62ch; }
+.close { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-xl); }
+.fmast { padding-bottom: var(--space-xl); }
+.fmast::before { content: ""; display: block; margin-bottom: var(--space-xl); border-top: 1px solid var(--color-rule-2); }
+.fmast .brand { display: block; font-size: clamp(3rem, 9vw, 7.5rem); line-height: 1; }
+.fmast .fl { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); margin-top: var(--space-lg); }
+.fmast .fl a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+@media (max-width: 60rem) { .hero, .sp, .sp.alt, .faq { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } .hero { min-height: 0; max-height: none; } .links a:not(.btn) { display: none; } .band { padding-block: var(--space-2xl); } .sp.alt > :first-child { order: 2; } }
+@media (max-width: 40rem) { .rows li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); } .trail li { grid-template-columns: minmax(0, 1fr); gap: 0; padding-left: var(--space-lg); padding-bottom: var(--space-lg); } .trail li::before { left: 0; } .trail li::after { left: 4px; } .chat, .rec-h, .trail { padding: var(--space-md); } .trail { padding-left: var(--space-md); } .chat blockquote { font-size: 1.25rem; } .rec-h { grid-template-columns: minmax(0, 1fr); } th, td { padding: var(--space-sm); } .price th, .price td { padding: var(--space-sm) var(--space-xs) var(--space-sm) 0; font-size: var(--text-sm); } .price thead > tr > * { border-bottom-color: var(--color-rule-2); }
+.price thead th { font-size: var(--text-lg); } .price td.v { font-size: 1.7rem; } .price tbody th { width: 26%; } .big { width: 100%; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="wrap mast"><a class="brand" href="#" translate="no" aria-label="Constaviso, página inicial">Constaviso</a><nav class="links" aria-label="Principal"><a href="#planilha">Planilha</a><a href="#preco">Preço</a><a href="#perguntas">Perguntas</a><a class="btn" href="hoje.html">Entrar</a></nav></header>
+<main id="conteudo">
+<div class="wrap hero"><div><h1>Saiba quem vence e registre quem você já avisou</h1><p class="lead">O segurado recebe e-mail 60, 30 e 7 dias antes do vencimento.</p><a class="btn btn--main big" href="#">Testar com as minhas apólices</a><p class="terms">30 dias grátis, depois R$&nbsp;49 por mês. Pede cartão; cancele antes do dia 31 e não paga nada.</p></div>
+<div class="panel rec"><div class="rec-h"><div><b>Ana Paula Ribeiro</b><p>Seguro do carro</p></div><span class="m">09/03/2027</span></div><ol class="trail"><li class="s"><span class="m">02/03 <br>08:00</span><div><b>E-mail de 7 dias enviado</b></div></li><li class="y"><span class="m">08/02 <br>10:16</span><div><b>Você abriu a conversa no WhatsApp</b></div></li><li class="s"><span class="m">07/02 <br>08:00</span><div><b>E-mail de 30 dias enviado</b></div></li><li class="s"><span class="m">08/01 <br>19:42</span><div><b>Ana Paula abriu o link</b></div></li><li class="s"><span class="m">08/01 <br>08:00</span><div><b>E-mail de 60 dias enviado</b></div></li></ol><p class="sample">Exemplo com dados fictícios</p></div></div>
+<section class="wrap" aria-labelledby="pz"><h2 id="pz">Três e-mails com o seu nome</h2>
+<ol class="rows"><li><span class="n">60 <small>dias antes</small></span><div><h3>O segurado fica sabendo da data</h3><p>O e-mail diz qual seguro vence e traz um botão para o seu WhatsApp.</p></div></li><li><span class="n">30 <small>dias antes</small></span><div><h3>Você vê se ele abriu o link</h3><p>O segundo e-mail sai de qualquer jeito, e a hora de cada um fica anotada.</p></div></li><li><span class="n">7 <small>dias antes</small></span><div><h3>Ainda dá tempo de ligar</h3><p>Se o e-mail voltou ou ninguém abriu, a sua lista do dia mostra.</p></div></li></ol></section>
+<section class="band"><div class="wrap sp"><div><h2>O WhatsApp sai do seu número</h2><p class="t">Todo dia, a lista de quem vence com a mensagem escrita. Você abre, confere e envia.</p></div>
+<div class="panel chat"><div class="to"><b>Edson Takahashi</b><span class="m">01/04/2027</span></div><blockquote>Oi, Edson! Aqui é a Marta. O seu seguro de vida vence em 1º de abril, daqui a 30 dias. Posso ver a renovação para você?</blockquote><div class="do"><span class="small sys">E-mail enviado às <span class="m">08:01</span></span><span class="small you">Falta abrir no WhatsApp</span></div></div></div></section>
+<section class="wrap sp alt" id="planilha" aria-labelledby="pl"><div class="panel"><table class="map"><thead><tr><th scope="col">Na sua planilha</th><th scope="col">No Constaviso</th></tr></thead><tbody><tr><td>Cliente</td><td>Segurado</td></tr><tr><td>Celular</td><td>WhatsApp</td></tr><tr><td>Cia</td><td>Seguradora</td></tr><tr><td>Fim de vigência</td><td>Vencimento</td></tr><tr><td>Nasc.</td><td>Aniversário</td></tr></tbody></table></div>
+<div><h2 id="pl">Comece pela planilha que você já tem</h2><p class="t">Suba o arquivo e confira as colunas. Apólice nova entra na próxima planilha, sem repetir as antigas.</p></div></section>
+<section class="wrap" id="preco" aria-labelledby="pr"><h2 id="pr">Um plano, até 500 apólices</h2>
+<table class="price"><thead><tr><td></td><th scope="col">Por mês</th><th scope="col">Por ano</th></tr></thead><tbody><tr><th scope="row">Preço</th><td class="v">R$&nbsp;49</td><td class="v">R$&nbsp;490</td></tr><tr><th scope="row">Teste</th><td>30 dias grátis</td><td>Sem teste</td></tr><tr><th scope="row">Cobrança</th><td>A partir do dia 31, no cartão</td><td>Na contratação, com dois meses de desconto</td></tr></tbody></table></section>
+<section class="wrap faq" id="perguntas" aria-labelledby="pg"><h2 id="pg">Antes de testar</h2><dl><div><dt>O Constaviso manda WhatsApp sozinho?</dt><dd>Não. Ele envia o e-mail e deixa a mensagem pronta. Quem envia no WhatsApp é você.</dd></div><div><dt>O registro vale como prova?</dt><dd>Não prometemos isso. Ele mostra a data e a hora de cada envio e se o link foi aberto.</dd></div><div><dt>E se o segurado não quiser receber?</dt><dd>Todo e-mail tem um link para sair, e você pode apagar os dados dele quando ele pedir.</dd></div><div><dt>O que acontece se eu cancelar?</dt><dd>Os avisos param. O registro continua aberto para você consultar e exportar.</dd></div></dl></section>
+<section class="wrap close"><h2>Veja quem da sua carteira vence primeiro</h2><a class="btn big" href="#">Começar os 30 dias grátis</a></section>
+</main>
+<footer class="wrap fmast"><a class="brand" href="#" translate="no">Constaviso</a><nav class="fl" aria-label="Rodapé"><a href="#">Preço</a><a href="#">Planilha modelo</a><a href="#">Mensagens prontas</a><a href="#">Contato</a><a href="#">Privacidade</a><a href="#">Termos</a></nav></footer>
+</body>
+</html>

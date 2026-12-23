@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1627">
+<meta name="theme-color" content="#faf8f4">
+<meta name="description" content="Cada aviso enviado, devolvido ou aberto, com data e hora.">
+<title>Registro | Constaviso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&amp;family=Atkinson+Hyperlegible+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (console: paper)
+ * paper: oklch(98% 0.006 85) · accent: oklch(54% 0.14 70) · display: Host Grotesk · body: Host Grotesk
+ * nav: sidebar do core, vira menu abaixo de 60rem · signature: extrato de avisos · states: loading, empty, no results, exporting, error
+ * axes: light/grotesk-sans/chromatic-amber · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, uma só ação cheia por tela e o resto em contorno */
+
+body { min-height: 100dvh; }
+.m { font-family: var(--font-outlier); font-size: var(--text-sm); font-variant-numeric: tabular-nums slashed-zero; white-space: nowrap; }
+.sys { color: var(--color-cool); }
+.you { color: var(--color-accent-deep); }
+.bad { color: var(--color-error); }
+.quiet { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); font: 500 var(--text-sm)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; touch-action: manipulation; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--main { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--main:hover { background: var(--color-accent-deep); }
+.btn--you { color: var(--color-accent-deep); }
+.panel { background: var(--color-paper-2); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+@media (pointer: coarse) { .btn { min-height: 48px; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+
+.app { display: grid; grid-template-columns: 224px minmax(0, 1fr); }
+.side { display: flex; flex-direction: column; gap: var(--space-lg); padding: var(--space-lg) var(--space-md); border-right: 1px solid var(--color-rule); background: var(--color-paper-2); }
+.brand { padding: 0 var(--space-sm); font-size: var(--text-lg); font-weight: 500; letter-spacing: var(--tracking-display); text-decoration: none; }
+.nav { display: grid; gap: var(--space-2xs); }
+.nav a { display: flex; align-items: center; min-height: 40px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); color: var(--color-ink-2); text-decoration: none; }
+.nav a:hover { background: var(--color-paper-3); }
+.nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.nav a[aria-current] { background: var(--color-paper-3); color: var(--color-ink); box-shadow: inset 2px 0 0 var(--color-accent); }
+.who { margin-top: auto; padding: var(--space-md) var(--space-sm) 0; border-top: 1px solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+.who b { display: block; font-weight: 500; color: var(--color-ink); }
+.menu { display: none; }
+.main { min-width: 0; padding: var(--space-xl); }
+.main > * { max-width: 1136px; }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-md) var(--space-lg); margin-bottom: var(--space-lg); }
+.head h1 { font-size: var(--text-3xl); line-height: 1.15; max-width: 30ch; }
+.head p { margin-top: var(--space-2xs); color: var(--color-muted); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field .lab { font-size: var(--text-sm); font-weight: 500; }
+.field input, .field select, .field textarea { width: 100%; min-height: 40px; padding: 0 var(--space-sm); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); }
+.field textarea { padding: var(--space-xs) var(--space-sm); line-height: 1.45; resize: vertical; }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -1px; }
+.field [aria-invalid] { border-color: var(--color-error); }
+.help { min-height: 1lh; font-size: var(--text-sm); color: var(--color-muted); }
+.help.bad { color: var(--color-error); }
+.filters { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-sm); margin-bottom: var(--space-md); }
+.filters .grow { flex: 1 1 260px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); white-space: nowrap; border-bottom: 1px solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule); vertical-align: middle; overflow-wrap: anywhere; }
+tbody:last-child tr:last-child td { border-bottom: 0; }
+td b { font-weight: 500; }
+td small { display: block; font-size: var(--text-sm); color: var(--color-muted); }
+td a { text-decoration-color: var(--color-rule-2); }
+td a:hover { color: var(--color-accent-deep); }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); padding: var(--space-md) 0 0; color: var(--color-muted); font-size: var(--text-sm); }
+.others { padding: var(--space-xl); background: var(--color-paper-3); border-top: 1px solid var(--color-rule); }
+.others > h2 { margin-bottom: var(--space-md); }
+.sgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: var(--space-lg); }
+.state { display: grid; grid-template-rows: auto 1fr; gap: var(--space-xs); min-width: 0; }
+.state h3 { font-size: var(--text-sm); color: var(--color-muted); letter-spacing: 0; }
+.box { display: grid; align-content: start; justify-items: start; gap: var(--space-sm); padding: var(--space-lg); background: var(--color-paper-2); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+.box strong { font-weight: 500; font-size: var(--text-lg); line-height: 1.25; letter-spacing: -0.01em; }
+.box p { color: var(--color-ink-2); }
+.sk { display: block; height: 14px; width: 100%; border-radius: var(--radius-pill); background: var(--color-rule); }
+.sk + .sk { margin-top: var(--space-2xs); }
+.w6 { width: 60%; } .w8 { width: 82%; } .w4 { width: 38%; } .tall { height: 32px; }
+@media (max-width: 60rem) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .side { flex-direction: row; align-items: center; justify-content: space-between; padding: var(--space-xs) var(--space-md); border-right: 0; border-bottom: 1px solid var(--color-rule); }
+  .side > .nav, .who { display: none; }
+  .menu { display: block; position: relative; }
+  .menu summary { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-sm); font-weight: 500; cursor: pointer; border-radius: var(--radius-pill); }
+  .menu summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  .menu .nav { position: absolute; right: 0; z-index: var(--z-dropdown); width: 220px; padding: var(--space-xs); background: var(--color-paper-2); border: 1px solid var(--color-rule-2); border-radius: var(--radius-card); }
+  .nav a { min-height: 48px; }
+  .main, .others { padding: var(--space-lg) var(--space-md); }
+  .field input, .field select { min-height: 48px; }
+}
+@media (max-width: 47.99rem) {
+  table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; }
+  table.stack tr { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule); }
+  table.stack td { padding: var(--space-3xs) 0; border: 0; }
+  table.stack td[data-l]::before { content: attr(data-l) ": "; color: var(--color-muted); font-size: var(--text-sm); }
+  table.stack tbody:last-child tr:last-child { border-bottom: 0; }
+}
+
+td { padding-block: var(--space-xs); }
+.m.sys { font-size: var(--text-sm); }
+.note { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="app">
+<div class="side">
+<a class="brand" href="hoje.html" translate="no">Constaviso</a>
+<nav class="nav" aria-label="Painel"><a href="hoje.html">Hoje</a><a href="apolices.html">Apólices</a><a href="registro.html" aria-current=page>Registro</a><a href="seu-aviso.html">Seu aviso</a></nav>
+<div class="who"><b>Marta Siqueira</b>312 de 500 apólices</div>
+<details class="menu"><summary>Menu</summary><nav class="nav" aria-label="Painel, menu do celular"><a href="hoje.html">Hoje</a><a href="apolices.html">Apólices</a><a href="registro.html" aria-current=page>Registro</a><a href="seu-aviso.html">Seu aviso</a></nav></details>
+</div>
+<main class="main" id="conteudo">
+<header class="head"><div><h1>Registro de avisos</h1><p>14 linhas entre 1º e 2 de março de 2027.</p></div><div class="acts"><button class="btn btn--main" type="button">Exportar estas 14 linhas</button></div></header>
+<form class="filters" role="search"><div class="field grow"><label for="q">Segurado</label><input id="q" name="q" type="search" autocomplete="off" placeholder="Ex.: Ana Paula…"></div>
+<div class="field"><label for="de">De</label><input id="de" name="de" type="text" inputmode="numeric" autocomplete="off" value="01/03/2027"></div><div class="field"><label for="ate">Até</label><input id="ate" name="ate" type="text" inputmode="numeric" autocomplete="off" value="02/03/2027"></div>
+<div class="field"><label for="ac">O que aconteceu</label><select id="ac" name="acontecimento"><option>Tudo</option><option>E-mail enviado</option><option>E-mail voltou</option><option>Link aberto</option><option>Conversa aberta no WhatsApp</option></select></div></form>
+<div class="panel"><table class="stack"><caption class="visually-hidden">Avisos, do mais recente para o mais antigo</caption><thead><tr><th scope="col" aria-sort="descending">Data e hora</th><th scope="col">Segurado</th><th scope="col">Aviso de</th><th scope="col">O que aconteceu</th><th scope="col">Quem</th></tr></thead><tbody><tr><td class="m sys">02/03/2027&nbsp; 09:08</td><td><a href="apolice.html"><b>Renata Vasconcelos</b></a><small>Carro, HDI</small></td><td data-l="Aviso de"><span class="m">60 dias</span></td><td class="you">Conversa aberta no WhatsApp</td><td data-l="Quem"><span class="small">Marta</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 09:05</td><td><a href="apolice.html"><b>Luciana Prado Teixeira</b></a><small>Carro, Allianz</small></td><td data-l="Aviso de"><span class="m">30 dias</span></td><td class="you">Conversa aberta no WhatsApp</td><td data-l="Quem"><span class="small">Marta</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 08:47</td><td><a href="apolice.html"><b>Luciana Prado Teixeira</b></a><small>Carro, Allianz</small></td><td data-l="Aviso de"><span class="m">30 dias</span></td><td class="sys">Link do aviso aberto</td><td data-l="Quem"><span class="small">Segurado</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 08:22</td><td><a href="apolice.html"><b>Renata Vasconcelos</b></a><small>Carro, HDI</small></td><td data-l="Aviso de"><span class="m">60 dias</span></td><td class="sys">Link do aviso aberto</td><td data-l="Quem"><span class="small">Segurado</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 08:01</td><td><a href="apolice.html"><b>Paulo Henrique Duarte</b></a><small>Residencial, Porto</small></td><td data-l="Aviso de"><span class="m">60 dias</span></td><td class="sys">E-mail enviado</td><td data-l="Quem"><span class="small">Constaviso</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 08:01</td><td><a href="apolice.html"><b>Renata Vasconcelos</b></a><small>Carro, HDI</small></td><td data-l="Aviso de"><span class="m">60 dias</span></td><td class="sys">E-mail enviado</td><td data-l="Quem"><span class="small">Constaviso</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 08:01</td><td><a href="apolice.html"><b>Edson Takahashi</b></a><small>Vida, Mapfre</small></td><td data-l="Aviso de"><span class="m">30 dias</span></td><td class="sys">E-mail enviado</td><td data-l="Quem"><span class="small">Constaviso</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 08:00</td><td><a href="apolice.html"><b>José Carlos Meneghetti</b></a><small>Residencial, Tokio Marine</small></td><td data-l="Aviso de"><span class="m">7 dias</span></td><td class="bad">E-mail voltou: endereço não existe</td><td data-l="Quem"><span class="small">Constaviso</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 08:00</td><td><a href="apolice.html"><b>Luciana Prado Teixeira</b></a><small>Carro, Allianz</small></td><td data-l="Aviso de"><span class="m">30 dias</span></td><td class="sys">E-mail enviado</td><td data-l="Quem"><span class="small">Constaviso</span></td></tr><tr><td class="m sys">02/03/2027&nbsp; 08:00</td><td><a href="apolice.html"><b>Ana Paula Ribeiro</b></a><small>Carro, Porto</small></td><td data-l="Aviso de"><span class="m">7 dias</span></td><td class="sys">E-mail enviado</td><td data-l="Quem"><span class="small">Constaviso</span></td></tr><tr><td class="m sys">01/03/2027&nbsp; 12:31</td><td><a href="apolice.html"><b>Marcos Antônio Pires</b></a><small>Carro, Tokio Marine</small></td><td data-l="Aviso de"><span class="m">7 dias</span></td><td class="sys">Link do aviso aberto</td><td data-l="Quem"><span class="small">Segurado</span></td></tr><tr><td class="m sys">01/03/2027&nbsp; 10:20</td><td><a href="apolice.html"><b>Cláudia Regina Nunes</b></a><small>Vida, Mapfre</small></td><td data-l="Aviso de"><span class="m">30 dias</span></td><td class="you">Conversa aberta no WhatsApp</td><td data-l="Quem"><span class="small">Marta</span></td></tr><tr><td class="m sys">01/03/2027&nbsp; 08:00</td><td><a href="apolice.html"><b>Cláudia Regina Nunes</b></a><small>Vida, Mapfre</small></td><td data-l="Aviso de"><span class="m">30 dias</span></td><td class="sys">E-mail enviado</td><td data-l="Quem"><span class="small">Constaviso</span></td></tr><tr><td class="m sys">01/03/2027&nbsp; 08:00</td><td><a href="apolice.html"><b>Marcos Antônio Pires</b></a><small>Carro, Tokio Marine</small></td><td data-l="Aviso de"><span class="m">7 dias</span></td><td class="sys">E-mail enviado</td><td data-l="Quem"><span class="small">Constaviso</span></td></tr></tbody></table></div>
+<p class="note">Horário de Brasília. As linhas são gravadas pelo sistema e não podem ser editadas. “Conversa aberta” quer dizer que você abriu o WhatsApp por aqui; o Constaviso não sabe se a mensagem foi enviada.</p>
+</main>
+</div>
+<section class="others" aria-labelledby="outros"><h2 id="outros">Outros estados desta tela</h2><div class="sgrid"><section class="state"><h3>Carregando</h3><div class="box" role="status" aria-label="Carregando…"><span class="sk w4 tall"></span><span class="sk"></span><span class="sk w8"></span><span class="sk"></span><span class="sk w6"></span></div></section><section class="state"><h3>Vazio</h3><div class="box"><strong>O registro começa no primeiro aviso</strong><p>Importe a carteira hoje e a primeira linha aparece amanhã às 8h.</p><a class="btn btn--main" href="importar.html">Importar planilha</a></div></section><section class="state"><h3>Filtro sem resultado</h3><div class="box"><strong>Nenhum aviso neste período</strong><p>Para este filtro, o aviso mais recente é de 22 de fevereiro.</p><button class="btn " type="button">Limpar filtros</button></div></section><section class="state"><h3>Exportando</h3><div class="box" role="status"><strong>Preparando o arquivo CSV…</strong><p>Pode continuar usando o painel. O download começa sozinho.</p></div></section><section class="state"><h3>Erro</h3><div class="box" role="alert"><strong>O registro não carregou</strong><p>Nada se perdeu: as linhas continuam gravadas.</p><button class="btn " type="button">Tentar de novo</button></div></section></div></section>
+</body>
+</html>

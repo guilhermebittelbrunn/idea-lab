@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1265">
+<meta name="theme-color" content="#faf8f4">
+<meta name="description" content="O que já foi avisado sobre esta apólice e a renovação dela.">
+<title>Ana Paula Ribeiro, carro | Constaviso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&amp;family=Atkinson+Hyperlegible+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand (console: paper)
+ * paper: oklch(98% 0.006 85) · accent: oklch(54% 0.14 70) · display: Host Grotesk · body: Host Grotesk
+ * nav: sidebar do core, vira menu abaixo de 60rem · signature: trilha de avisos da apólice · states: loading, empty, success, confirm, error
+ * axes: light/grotesk-sans/chromatic-amber · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, uma só ação cheia por tela e o resto em contorno */
+
+body { min-height: 100dvh; }
+.m { font-family: var(--font-outlier); font-size: var(--text-sm); font-variant-numeric: tabular-nums slashed-zero; white-space: nowrap; }
+.sys { color: var(--color-cool); }
+.you { color: var(--color-accent-deep); }
+.bad { color: var(--color-error); }
+.quiet { color: var(--color-muted); }
+.small { font-size: var(--text-sm); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 40px; padding: 0 var(--space-md); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); font: 500 var(--text-sm)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; touch-action: manipulation; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--main { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--main:hover { background: var(--color-accent-deep); }
+.btn--you { color: var(--color-accent-deep); }
+.panel { background: var(--color-paper-2); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+@media (pointer: coarse) { .btn { min-height: 48px; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+
+.app { display: grid; grid-template-columns: 224px minmax(0, 1fr); }
+.side { display: flex; flex-direction: column; gap: var(--space-lg); padding: var(--space-lg) var(--space-md); border-right: 1px solid var(--color-rule); background: var(--color-paper-2); }
+.brand { padding: 0 var(--space-sm); font-size: var(--text-lg); font-weight: 500; letter-spacing: var(--tracking-display); text-decoration: none; }
+.nav { display: grid; gap: var(--space-2xs); }
+.nav a { display: flex; align-items: center; min-height: 40px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); color: var(--color-ink-2); text-decoration: none; }
+.nav a:hover { background: var(--color-paper-3); }
+.nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.nav a[aria-current] { background: var(--color-paper-3); color: var(--color-ink); box-shadow: inset 2px 0 0 var(--color-accent); }
+.who { margin-top: auto; padding: var(--space-md) var(--space-sm) 0; border-top: 1px solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+.who b { display: block; font-weight: 500; color: var(--color-ink); }
+.menu { display: none; }
+.main { min-width: 0; padding: var(--space-xl); }
+.main > * { max-width: 1136px; }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-md) var(--space-lg); margin-bottom: var(--space-lg); }
+.head h1 { font-size: var(--text-3xl); line-height: 1.15; max-width: 30ch; }
+.head p { margin-top: var(--space-2xs); color: var(--color-muted); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label, .field .lab { font-size: var(--text-sm); font-weight: 500; }
+.field input, .field select, .field textarea { width: 100%; min-height: 40px; padding: 0 var(--space-sm); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); }
+.field textarea { padding: var(--space-xs) var(--space-sm); line-height: 1.45; resize: vertical; }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -1px; }
+.field [aria-invalid] { border-color: var(--color-error); }
+.help { min-height: 1lh; font-size: var(--text-sm); color: var(--color-muted); }
+.help.bad { color: var(--color-error); }
+.filters { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-sm); margin-bottom: var(--space-md); }
+.filters .grow { flex: 1 1 260px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); white-space: nowrap; border-bottom: 1px solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule); vertical-align: middle; overflow-wrap: anywhere; }
+tbody:last-child tr:last-child td { border-bottom: 0; }
+td b { font-weight: 500; }
+td small { display: block; font-size: var(--text-sm); color: var(--color-muted); }
+td a { text-decoration-color: var(--color-rule-2); }
+td a:hover { color: var(--color-accent-deep); }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); padding: var(--space-md) 0 0; color: var(--color-muted); font-size: var(--text-sm); }
+.others { padding: var(--space-xl); background: var(--color-paper-3); border-top: 1px solid var(--color-rule); }
+.others > h2 { margin-bottom: var(--space-md); }
+.sgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: var(--space-lg); }
+.state { display: grid; grid-template-rows: auto 1fr; gap: var(--space-xs); min-width: 0; }
+.state h3 { font-size: var(--text-sm); color: var(--color-muted); letter-spacing: 0; }
+.box { display: grid; align-content: start; justify-items: start; gap: var(--space-sm); padding: var(--space-lg); background: var(--color-paper-2); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+.box strong { font-weight: 500; font-size: var(--text-lg); line-height: 1.25; letter-spacing: -0.01em; }
+.box p { color: var(--color-ink-2); }
+.sk { display: block; height: 14px; width: 100%; border-radius: var(--radius-pill); background: var(--color-rule); }
+.sk + .sk { margin-top: var(--space-2xs); }
+.w6 { width: 60%; } .w8 { width: 82%; } .w4 { width: 38%; } .tall { height: 32px; }
+@media (max-width: 60rem) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .side { flex-direction: row; align-items: center; justify-content: space-between; padding: var(--space-xs) var(--space-md); border-right: 0; border-bottom: 1px solid var(--color-rule); }
+  .side > .nav, .who { display: none; }
+  .menu { display: block; position: relative; }
+  .menu summary { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-sm); font-weight: 500; cursor: pointer; border-radius: var(--radius-pill); }
+  .menu summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  .menu .nav { position: absolute; right: 0; z-index: var(--z-dropdown); width: 220px; padding: var(--space-xs); background: var(--color-paper-2); border: 1px solid var(--color-rule-2); border-radius: var(--radius-card); }
+  .nav a { min-height: 48px; }
+  .main, .others { padding: var(--space-lg) var(--space-md); }
+  .field input, .field select { min-height: 48px; }
+}
+@media (max-width: 47.99rem) {
+  table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; }
+  table.stack tr { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule); }
+  table.stack td { padding: var(--space-3xs) 0; border: 0; }
+  table.stack td[data-l]::before { content: attr(data-l) ": "; color: var(--color-muted); font-size: var(--text-sm); }
+  table.stack tbody:last-child tr:last-child { border-bottom: 0; }
+}
+
+.crumb { margin-bottom: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.top { display: grid; grid-template-columns: 240px minmax(0, 1fr); border-bottom: 1px solid var(--color-rule); }
+.top > * { padding: var(--space-lg); }
+.top .d { border-right: 1px solid var(--color-rule); }
+.top .n { display: block; font-family: var(--font-outlier); font-size: 5.5rem; line-height: 0.9; letter-spacing: -0.04em; margin-bottom: var(--space-xs); }
+dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md) var(--space-lg); margin: 0; }
+dt { font-size: var(--text-sm); color: var(--color-muted); } dd { margin: 0; overflow-wrap: anywhere; }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 340px; }
+.cols > * { padding: var(--space-lg); min-width: 0; }
+.cols h2 { margin-bottom: var(--space-md); }
+.renew { border-left: 1px solid var(--color-rule); }
+.renew form { display: grid; gap: var(--space-sm); }
+.renew .btn { width: 100%; }
+.renew .arch { margin-top: var(--space-lg); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); display: grid; gap: var(--space-sm); }
+.trail { list-style: none; margin: 0; padding: 0; }
+.trail li { position: relative; display: grid; grid-template-columns: 104px minmax(0, 1fr) auto; gap: var(--space-xl); padding-bottom: var(--space-lg); }
+.trail li::before { content: ""; position: absolute; left: 123px; top: 7px; width: 9px; height: 9px; background: var(--color-cool); border-radius: 2px; }
+.trail li.y::before { background: var(--color-accent); }
+.trail li::after { content: ""; position: absolute; left: 127px; top: 22px; bottom: -1px; width: 1px; background: var(--color-rule-2); }
+.trail li:last-child::after { content: none; } .trail li:last-child { padding-bottom: 0; }
+.trail b { font-weight: 500; } .trail p { font-size: var(--text-sm); color: var(--color-muted); }
+.trail .m { color: var(--color-ink-2); }
+.who2 { font-size: var(--text-sm); color: var(--color-cool); } .y .who2 { color: var(--color-accent-deep); }
+@media (max-width: 68rem) { .cols, .top { grid-template-columns: minmax(0, 1fr); } .renew { border-left: 0; border-top: 1px solid var(--color-rule); } .top .d { border-right: 0; border-bottom: 1px solid var(--color-rule); } }
+@media (max-width: 40rem) { dl { grid-template-columns: minmax(0, 1fr); } .cols > *, .top > * { padding: var(--space-md); } .trail li { grid-template-columns: minmax(0, 1fr); gap: var(--space-3xs); padding-left: var(--space-lg); } .trail li::before { left: 0; } .trail li::after { left: 4px; } .trail li .m br { display: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="app">
+<div class="side">
+<a class="brand" href="hoje.html" translate="no">Constaviso</a>
+<nav class="nav" aria-label="Painel"><a href="hoje.html">Hoje</a><a href="apolices.html" aria-current=page>Apólices</a><a href="registro.html">Registro</a><a href="seu-aviso.html">Seu aviso</a></nav>
+<div class="who"><b>Marta Siqueira</b>312 de 500 apólices</div>
+<details class="menu"><summary>Menu</summary><nav class="nav" aria-label="Painel, menu do celular"><a href="hoje.html">Hoje</a><a href="apolices.html" aria-current=page>Apólices</a><a href="registro.html">Registro</a><a href="seu-aviso.html">Seu aviso</a></nav></details>
+</div>
+<main class="main" id="conteudo">
+<nav class="crumb" aria-label="Caminho"><a href="apolices.html">Apólices</a> / Ana Paula Ribeiro</nav>
+<header class="head"><div><h1>Ana Paula Ribeiro</h1><p>Seguro do carro, Porto</p></div><div class="acts"><a class="btn " href="#">Editar dados</a><a class="btn btn--you" href="#">Abrir no WhatsApp</a></div></header>
+<div class="panel"><div class="top"><div class="d"><span class="n">7</span>dias para vencer</div>
+<dl><div><dt>Vencimento</dt><dd class="m">09/03/2027</dd></div><div><dt>Número da apólice</dt><dd class="m">0531.24.1182-7</dd></div><div><dt>Aniversário</dt><dd class="m">17/08</dd></div><div><dt>WhatsApp</dt><dd class="m">(19) 90000-0142</dd></div><div><dt>E-mail</dt><dd>ana.ribeiro@email.example</dd></div><div><dt>Próximo e-mail</dt><dd>Nenhum: os três já saíram</dd></div></dl></div>
+<div class="cols"><section aria-labelledby="reg"><h2 id="reg">O que consta desta apólice</h2><ol class="trail"><li class="s"><span class="m">02/03/2027 <br>08:00</span><div><b>E-mail de 7 dias enviado</b><p>Link ainda não aberto</p></div><span class="who2">Constaviso</span></li><li class="y"><span class="m">08/02/2027 <br>10:16</span><div><b>Conversa aberta no WhatsApp</b></div><span class="who2">Marta</span></li><li class="s"><span class="m">07/02/2027 <br>08:00</span><div><b>E-mail de 30 dias enviado</b><p>Link não aberto</p></div><span class="who2">Constaviso</span></li><li class="s"><span class="m">08/01/2027 <br>19:42</span><div><b>Link do aviso aberto</b></div><span class="who2">Ana Paula</span></li><li class="s"><span class="m">08/01/2027 <br>08:00</span><div><b>E-mail de 60 dias enviado</b></div><span class="who2">Constaviso</span></li><li class="y"><span class="m">12/12/2026 <br>15:27</span><div><b>Apólice importada de carteira.xlsx</b></div><span class="who2">Marta</span></li></ol></section>
+<section class="renew" aria-labelledby="ren"><h2 id="ren">Renovou?</h2>
+<form><div class="field"><label for="nv">Novo vencimento</label><input id="nv" name="vencimento" type="text" inputmode="numeric" autocomplete="off" value="09/03/2028"><span class="help">Os avisos voltam a contar: o primeiro sai em 09/01/2028.</span></div><button class="btn btn--main" type="submit">Registrar renovação</button></form>
+<div class="arch"><p class="small quiet">Se não renovou, arquive. Os avisos param e o registro fica guardado.</p><button class="btn " type="button">Arquivar apólice</button></div></section></div></div>
+</main>
+</div>
+<section class="others" aria-labelledby="outros"><h2 id="outros">Outros estados desta tela</h2><div class="sgrid"><section class="state"><h3>Carregando</h3><div class="box" role="status" aria-label="Carregando…"><span class="sk w4 tall"></span><span class="sk"></span><span class="sk w8"></span><span class="sk"></span><span class="sk w6"></span></div></section><section class="state"><h3>Sem registro</h3><div class="box"><strong>Nenhum aviso saiu ainda</strong><p>O primeiro e-mail sai em 14 de abril, 60 dias antes do vencimento.</p></div></section><section class="state"><h3>Renovação registrada</h3><div class="box" role="status"><strong>Novo vencimento: 09/03/2028</strong><p>O histórico deste ano continua aqui embaixo.</p><button class="btn " type="button">Desfazer</button></div></section><section class="state"><h3>Confirmar arquivamento</h3><div class="box"><strong>Arquivar a apólice de Ana Paula?</strong><p>A apólice sai da lista e os avisos param. Dá para reativar depois.</p><div class="acts"><button class="btn " type="button">Arquivar apólice</button><button class="btn " type="button">Voltar</button></div></div></section><section class="state"><h3>Erro</h3><div class="box" role="alert"><strong>A renovação não foi salva</strong><p>O vencimento segue 09/03/2027. Confira a internet e salve de novo.</p><button class="btn " type="button">Salvar de novo</button></div></section></div></section>
+</body>
+</html>
