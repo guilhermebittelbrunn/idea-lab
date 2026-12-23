@@ -40,7 +40,7 @@ Em inglês e em espanhol, quem ouve "Cerimora" tende a escrever "Ceremora", porq
 - **Brasil:** [busca do INPI](https://busca.inpi.gov.br/pePI/), nenhum resultado para os quatro nomes.
 - **México:** [Marcia, do IMPI](https://marcia.impi.gob.mx/marcas/search/quick). A busca devolve centenas de nomes parecidos; foram lidos os primeiros de cada um. A lista não mostra a classe.
 - **EUA:** [busca do USPTO](https://tmsearch.uspto.gov/), nenhuma marca igual. A uma letra de Enlacora só há "Elacora", inativa.
-- **Lojas e web:** nenhum app com esses nomes na App Store do Brasil, do México ou dos EUA, e nenhuma empresa na busca aberta.
+- **Lojas e web:** nenhum app com esses nomes na App Store do Brasil, do México ou dos EUA, e nenhuma empresa na busca aberta. Falta a loja dos EUA para Cerimelia, que recusou a consulta.
 - **Não deu para consultar:** EUIPO, TMview, WIPO Global Brand Database, o registro de Portugal e o da Suíça. Google Play também não foi visto.
 
 Antes de registrar, uma pessoa abre a [WIPO](https://branddb.wipo.int/) e o [TMview](https://www.tmdn.org/tmview/) e procura o nome escolhido nas classes 9 (software) e 42 (software como serviço). Busca pública não substitui o parecer de um advogado de marcas.
