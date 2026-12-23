@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x2075">
+<meta name="theme-color" content="#fefdfb">
+<meta name="description" content="As parcelas de todos os eventos ativos, por vencimento.">
+<meta name="robots" content="noindex">
+<title>Parcelas a vencer | Cerimelia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: brand (ink: paper)
+ * paper: #fefdfb · accent: #00746d · display: Epilogue · body: Epilogue
+ * nav: side rail with the open events, a top bar under 60rem · signature: one ledger of instalments across every open wedding · states: loading, empty, no match, marked paid, error
+ * axes: light/grotesk-sans/chromatic-teal · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: H, three totals tied; the overdue row owns the top of the page */
+/* Hallmark · waive 22 · ink and greys at zero chroma · the Ink theme is a notice printed in plain black, teal is the only hue */
+
+h1 { max-width: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: var(--space-xs) var(--space-md); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-control); background: var(--color-paper-2); color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; line-height: 1.2; text-decoration: none; text-align: center; white-space: nowrap; cursor: pointer; touch-action: manipulation; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn--primary { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
+.btn--primary:hover { background: var(--color-ink-2); }
+.tag { display: inline-flex; align-items: center; padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; line-height: 1.35; white-space: nowrap; box-shadow: inset 0 0 0 var(--rule-hair) var(--color-muted); color: var(--color-muted); }
+.tag--in { background: var(--color-accent-soft); color: var(--color-accent-soft-ink); box-shadow: none; }
+.tag--on { background: var(--color-ink); color: var(--color-paper); box-shadow: none; }
+.time, .money { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.quiet { color: var(--color-muted); font-size: var(--text-sm); }
+.strong { font-weight: 600; }
+a { font-weight: 600; }
+a:hover { text-decoration-color: var(--color-accent); }
+.bone { display: block; height: var(--space-md); border-radius: var(--radius-pill); background: var(--color-paper-3); }
+.w40 { max-width: 40%; } .w60 { max-width: 60%; } .w80 { max-width: 80%; }
+.skip { position: absolute; inset-inline-start: var(--space-md); inset-block-start: var(--space-xs); z-index: var(--z-tooltip); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); transform: translateY(-200%); }
+.skip:focus-visible { transform: none; }
+.field { display: grid; gap: var(--space-2xs); min-width: 0; }
+.field label, .field .label { font-size: var(--text-sm); font-weight: 600; }
+.field input, .field select, .time-input { width: 100%; min-height: 40px; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-control); background: var(--color-paper); color: var(--color-ink); font-size: var(--text-md); }
+.field input:focus-visible, .field select:focus-visible, .time-input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 0; }
+.field input[aria-invalid="true"] { outline: 2px solid var(--color-ink); outline-offset: 0; }
+.field .help { font-size: var(--text-sm); color: var(--color-muted); }
+.field .problem { font-size: var(--text-sm); font-weight: 600; }
+.form { display: grid; gap: var(--space-md); justify-items: stretch; }
+.form .btn { justify-self: start; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+.app { display: grid; grid-template-columns: 248px minmax(0, 1fr); max-width: var(--container); margin-inline: auto; min-height: 100dvh; }
+.side { display: flex; flex-direction: column; gap: var(--space-lg); padding: var(--space-lg) var(--space-md); background: var(--color-paper-2); border-inline-end: var(--rule-hair) solid var(--color-rule); }
+.word { font-size: var(--text-lg); font-weight: 700; letter-spacing: var(--tracking-display); text-decoration: none; padding-inline: var(--space-xs); }
+.side ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3xs); }
+.side li a { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xs); min-height: 40px; padding: var(--space-xs); border-radius: var(--radius-control); font-size: var(--text-sm); font-weight: 400; line-height: 1.3; text-decoration: none; }
+.side li a:hover, .side li a[aria-current] { background: var(--color-paper-3); }
+.side li a[aria-current] { font-weight: 600; }
+.side .events { border-block-start: var(--rule-hair) solid var(--color-rule); padding-block-start: var(--space-md); }
+.side .events a span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side .me { margin-block-start: auto; padding-inline: var(--space-xs); font-size: var(--text-sm); }
+main { min-width: 0; padding: var(--space-xl); display: grid; gap: var(--space-xl); align-content: start; }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-md); }
+.head p { margin-block-start: var(--space-xs); }
+.tabs { display: flex; gap: var(--space-lg); border-block-end: var(--rule-hair) solid var(--color-rule); overflow-x: auto; }
+.tabs a { padding-block: var(--space-sm); font-size: var(--text-sm); text-decoration: none; color: var(--color-muted); white-space: nowrap; }
+.tabs a[aria-current] { color: var(--color-ink); box-shadow: inset 0 -2px 0 var(--color-ink); }
+.states { display: grid; gap: var(--space-lg); padding-block-start: var(--space-2xl); }
+.states > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); }
+.state { display: grid; gap: var(--space-md); align-content: start; border-block-start: var(--rule-hair) solid var(--color-ink); padding-block-start: var(--space-md); min-width: 0; }
+.state h3 { color: var(--color-muted); font-weight: 600; font-size: var(--text-sm); letter-spacing: 0; }
+.state .say { font-size: var(--text-lg); font-weight: 700; line-height: 1.3; max-width: 36ch; }
+.state .btn { justify-self: start; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+thead th { text-align: start; font-weight: 400; color: var(--color-muted); padding: var(--space-xs) var(--space-sm) var(--space-xs) 0; border-block-end: var(--rule-hair) solid var(--color-ink); white-space: nowrap; }
+tbody td, tbody th { text-align: start; font-weight: 400; padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-block-end: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+tbody th { font-weight: 600; }
+td .quiet, th .quiet { display: block; font-weight: 400; }
+.end { text-align: end; }
+thead th.end { text-align: end; }
+th:last-child, td:last-child { padding-inline-end: 0; }
+@media (max-width: 60rem) {
+  .app { grid-template-columns: minmax(0, 1fr); align-content: start; }
+  .side { flex-direction: row; align-items: center; justify-content: space-between; padding: var(--space-xs) var(--space-md); border-inline-end: 0; border-block-end: var(--rule-hair) solid var(--color-rule); }
+  .side .events, .side .me { display: none; }
+  .side nav ul { display: flex; }
+  .side li a { min-height: 44px; }
+  main { padding: var(--space-lg) var(--space-md); gap: var(--space-lg); }
+  .states > div { grid-template-columns: minmax(0, 1fr); }
+  .btn { min-height: 44px; }
+}
+@media (max-width: 48rem) {
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table, tbody { display: block; }
+  tbody tr { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-md); padding-block: var(--space-sm); border-block-end: var(--rule-hair) solid var(--color-rule); }
+  tbody td, tbody th { display: block; padding: 0; border: 0; text-align: start; }
+  .full { flex-basis: 100%; }
+}
+.late { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-lg); align-items: end; padding: var(--space-xl); background: var(--color-ink); color: var(--color-paper); border-radius: var(--radius-card); }
+.late h2 { font-size: var(--text-3xl); max-width: 26ch; line-height: 1.15; }
+.late p { margin-block-start: var(--space-sm); }
+.late .btn { border-color: var(--color-paper); }
+.late :focus-visible { outline-color: var(--color-paper); }
+.block { display: grid; gap: var(--space-sm); }
+.block > div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-xs) var(--space-md); }
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-md); }
+.filters .field { min-width: 14rem; }
+.block table { table-layout: fixed; }
+.block th:nth-child(1) { width: 6.5rem; } .block th:nth-child(4) { width: 7rem; } .block th:nth-child(5) { width: 8.5rem; } .block th:nth-child(6) { width: 12rem; }
+.block thead th { white-space: normal; }
+@media (max-width: 48rem) { .late { grid-template-columns: minmax(0, 1fr); padding: var(--space-lg); } .late .btn { justify-self: start; } .block tbody th:nth-child(n) { width: auto; } .filters .field { flex: 1 1 100%; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="app">
+<header class="side">
+<a class="word" href="eventos.html" translate="no" aria-label="Cerimelia, ir para Eventos">Cerimelia</a>
+<nav aria-label="Principal"><ul>
+<li><a href="eventos.html">Eventos</a></li>
+<li><a href="parcelas.html" aria-current="page">Parcelas a vencer</a></li>
+</ul></nav>
+<nav class="events" aria-label="Eventos ativos"><ul>
+<li><a href="cronograma.html"><span>Lívia e Caetano</span><span class="time">13/03</span></a></li>
+<li><a href="checklist.html"><span>15 anos da Manuela</span><span class="time">09/04</span></a></li>
+<li><a href="checklist.html"><span>Renata e Otávio</span><span class="time">24/04</span></a></li>
+<li><a href="checklist.html"><span>Priscila e Bruno</span><span class="time">19/06</span></a></li>
+<li><a href="checklist.html"><span>Ana Beatriz e João Guilherme de Albuquerque Montenegro</span><span class="time">18/09</span></a></li>
+</ul></nav>
+<p class="me"><span class="strong">Marina Prado</span><br><a href="#assinatura">Plano Profissional</a></p>
+</header>
+<main id="conteudo">
+<div class="head"><div><h1>Parcelas a vencer</h1><p class="quiet">Quinta-feira, 11 de março. Todos os eventos ativos, até 10/04.</p></div>
+<form class="filters"><div class="field"><label for="fe">Evento</label><select id="fe" name="evento"><option>Todos os 5 eventos</option></select></div><div class="field"><label for="fg">Quem paga</label><select id="fg" name="pagador"><option>Cliente e assessoria</option></select></div></form></div>
+<section class="late" aria-labelledby="late"><div><h2 id="late">Flores da Lapa: R$&nbsp;2.850,00 venceu há 3 dias</h2><p>Lívia e Caetano, parcela 3 de 3, vencida na segunda, 08/03.<br>Quem paga é o cliente, e o casamento é no sábado.</p></div><button class="btn" type="button">Marcar como paga</button></section>
+<section class="block" aria-labelledby="sete"><div><h2 id="sete">Próximos 7 dias</h2><p>4 parcelas, <span class="money strong">R$&nbsp;12.050,00</span></p></div><table><thead><tr><th scope="col">Vence</th><th scope="col">Fornecedor</th><th scope="col">Evento</th><th scope="col">Quem paga</th><th scope="col" class="end">Valor</th><th scope="col"><span class="visually-hidden">Ação</span></th></tr></thead><tbody>
+<tr><td><span class="time strong">12/03</span><span class="quiet">sexta</span></td><th scope="row" class="full"><a href="fornecedores.html">Buffet Alecrim</a><span class="quiet">parcela 5 de 5</span></th><td class="full ev">Lívia e Caetano</td><td>Cliente</td><td class="money end strong">R$&nbsp;6.400,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de Buffet Alecrim, Lívia e Caetano">Marcar como paga</button></td></tr>
+<tr><td><span class="time strong">12/03</span><span class="quiet">sexta</span></td><th scope="row" class="full"><a href="fornecedores.html">DJ Nando</a><span class="quiet">parcela 2 de 2</span></th><td class="full ev">Lívia e Caetano</td><td>Cliente</td><td class="money end strong">R$&nbsp;1.300,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de DJ Nando, Lívia e Caetano">Marcar como paga</button></td></tr>
+<tr><td><span class="time strong">15/03</span><span class="quiet">segunda</span></td><th scope="row" class="full"><a href="fornecedores.html">Salão Aroeira</a><span class="quiet">parcela 4 de 5</span></th><td class="full ev">15 anos da Manuela</td><td>Cliente</td><td class="money end strong">R$&nbsp;3.200,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de Salão Aroeira, 15 anos da Manuela">Marcar como paga</button></td></tr>
+<tr><td><span class="time strong">17/03</span><span class="quiet">quarta</span></td><th scope="row" class="full"><a href="fornecedores.html">Foto Clara Nogueira</a><span class="quiet">parcela 2 de 4</span></th><td class="full ev">Renata e Otávio</td><td>Cliente</td><td class="money end strong">R$&nbsp;1.150,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de Foto Clara Nogueira, Renata e Otávio">Marcar como paga</button></td></tr></tbody></table></section>
+<section class="block" aria-labelledby="mes"><div><h2 id="mes">De 19/03 a 10/04</h2><p>5 parcelas, <span class="money strong">R$&nbsp;11.830,00</span></p></div><table><thead><tr><th scope="col">Vence</th><th scope="col">Fornecedor</th><th scope="col">Evento</th><th scope="col">Quem paga</th><th scope="col" class="end">Valor</th><th scope="col"><span class="visually-hidden">Ação</span></th></tr></thead><tbody>
+<tr><td><span class="time strong">22/03</span><span class="quiet">segunda</span></td><th scope="row" class="full"><a href="fornecedores.html">Flores da Lapa</a><span class="quiet">parcela 2 de 3</span></th><td class="full ev">Renata e Otávio</td><td>Cliente</td><td class="money end strong">R$&nbsp;2.100,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de Flores da Lapa, Renata e Otávio">Marcar como paga</button></td></tr>
+<tr><td><span class="time strong">25/03</span><span class="quiet">quinta</span></td><th scope="row" class="full"><a href="fornecedores.html">Buffet Casa de Barro</a><span class="quiet">parcela 3 de 4</span></th><td class="full ev">15 anos da Manuela</td><td>Cliente</td><td class="money end strong">R$&nbsp;4.750,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de Buffet Casa de Barro, 15 anos da Manuela">Marcar como paga</button></td></tr>
+<tr><td><span class="time strong">31/03</span><span class="quiet">quarta</span></td><th scope="row" class="full"><a href="fornecedores.html">Van Rota 9</a><span class="quiet">parcela 1 de 1</span></th><td class="full ev">15 anos da Manuela</td><td>Assessoria</td><td class="money end strong">R$&nbsp;680,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de Van Rota 9, 15 anos da Manuela">Marcar como paga</button></td></tr>
+<tr><td><span class="time strong">05/04</span><span class="quiet">segunda</span></td><th scope="row" class="full"><a href="fornecedores.html">Villa Jatobá</a><span class="quiet">parcela 3 de 8</span></th><td class="full ev">Priscila e Bruno</td><td>Cliente</td><td class="money end strong">R$&nbsp;2.900,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de Villa Jatobá, Priscila e Bruno">Marcar como paga</button></td></tr>
+<tr><td><span class="time strong">09/04</span><span class="quiet">sexta</span></td><th scope="row" class="full"><a href="fornecedores.html">DJ Nando</a><span class="quiet">parcela 1 de 2</span></th><td class="full ev">Renata e Otávio</td><td>Cliente</td><td class="money end strong">R$&nbsp;1.400,00</td><td class="end"><button class="btn" type="button" aria-label="Marcar como paga a parcela de DJ Nando, Renata e Otávio">Marcar como paga</button></td></tr></tbody></table></section>
+<p class="quiet">Ana Beatriz e João Guilherme de Albuquerque Montenegro não têm parcela neste período.</p>
+<section class="states" aria-labelledby="outros"><h2 id="outros">Outros estados desta tela</h2><div>
+<section class="state"><h3>Marcada como paga</h3><p class="say" role="status">DJ Nando, parcela 2 de 2: paga em 11/03.</p><p class="quiet">Ela sai desta lista e continua no evento.</p><button class="btn" type="button">Desfazer</button></section>
+<section class="state"><h3>Filtro sem resultado</h3><p class="say">Nenhuma parcela da assessoria em Lívia e Caetano.</p><button class="btn" type="button">Limpar os filtros</button></section>
+<section class="state"><h3>Vazio</h3><p class="say">Nada vence até 10/04.</p><p class="quiet">As parcelas aparecem aqui quando você cadastra um fornecedor com vencimento.</p></section>
+<section class="state"><h3>Erro</h3><p class="say" role="alert">Não deu para carregar as parcelas.</p><p class="quiet">Não conte com esta lista até ela voltar. Os vencimentos também estão em cada evento.</p><button class="btn" type="button">Tentar de novo</button></section>
+<section class="state"><h3>Carregando</h3><div class="form" role="status" aria-label="Carregando…"><span class="bone w80"></span><span class="bone w60"></span><span class="bone w40"></span><span class="bone w80"></span></div></section>
+</div></section>
+</main>
+</div>
+</body>
+</html>

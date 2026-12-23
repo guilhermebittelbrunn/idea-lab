@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1880">
+<meta name="theme-color" content="#fefdfb">
+<meta name="description" content="Os eventos ativos em ordem de data e o que falta em cada um.">
+<meta name="robots" content="noindex">
+<title>Eventos | Cerimelia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: brand (ink: paper)
+ * paper: #fefdfb · accent: #00746d · display: Epilogue · body: Epilogue
+ * nav: side rail with the open events, a top bar under 60rem · signature: the next event set large with what is missing · states: loading, empty, error, plan limit, paused
+ * axes: light/grotesk-sans/chromatic-teal · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, a list of weddings fits any planner; led with the next one and its three open items */
+/* Hallmark · waive 22 · ink and greys at zero chroma · the Ink theme is a notice printed in plain black, teal is the only hue */
+
+h1 { max-width: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: var(--space-xs) var(--space-md); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-control); background: var(--color-paper-2); color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; line-height: 1.2; text-decoration: none; text-align: center; white-space: nowrap; cursor: pointer; touch-action: manipulation; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn--primary { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
+.btn--primary:hover { background: var(--color-ink-2); }
+.tag { display: inline-flex; align-items: center; padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; line-height: 1.35; white-space: nowrap; box-shadow: inset 0 0 0 var(--rule-hair) var(--color-muted); color: var(--color-muted); }
+.tag--in { background: var(--color-accent-soft); color: var(--color-accent-soft-ink); box-shadow: none; }
+.tag--on { background: var(--color-ink); color: var(--color-paper); box-shadow: none; }
+.time, .money { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.quiet { color: var(--color-muted); font-size: var(--text-sm); }
+.strong { font-weight: 600; }
+a { font-weight: 600; }
+a:hover { text-decoration-color: var(--color-accent); }
+.bone { display: block; height: var(--space-md); border-radius: var(--radius-pill); background: var(--color-paper-3); }
+.w40 { max-width: 40%; } .w60 { max-width: 60%; } .w80 { max-width: 80%; }
+.skip { position: absolute; inset-inline-start: var(--space-md); inset-block-start: var(--space-xs); z-index: var(--z-tooltip); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); transform: translateY(-200%); }
+.skip:focus-visible { transform: none; }
+.field { display: grid; gap: var(--space-2xs); min-width: 0; }
+.field label, .field .label { font-size: var(--text-sm); font-weight: 600; }
+.field input, .field select, .time-input { width: 100%; min-height: 40px; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-control); background: var(--color-paper); color: var(--color-ink); font-size: var(--text-md); }
+.field input:focus-visible, .field select:focus-visible, .time-input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 0; }
+.field input[aria-invalid="true"] { outline: 2px solid var(--color-ink); outline-offset: 0; }
+.field .help { font-size: var(--text-sm); color: var(--color-muted); }
+.field .problem { font-size: var(--text-sm); font-weight: 600; }
+.form { display: grid; gap: var(--space-md); justify-items: stretch; }
+.form .btn { justify-self: start; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+.app { display: grid; grid-template-columns: 248px minmax(0, 1fr); max-width: var(--container); margin-inline: auto; min-height: 100dvh; }
+.side { display: flex; flex-direction: column; gap: var(--space-lg); padding: var(--space-lg) var(--space-md); background: var(--color-paper-2); border-inline-end: var(--rule-hair) solid var(--color-rule); }
+.word { font-size: var(--text-lg); font-weight: 700; letter-spacing: var(--tracking-display); text-decoration: none; padding-inline: var(--space-xs); }
+.side ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3xs); }
+.side li a { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xs); min-height: 40px; padding: var(--space-xs); border-radius: var(--radius-control); font-size: var(--text-sm); font-weight: 400; line-height: 1.3; text-decoration: none; }
+.side li a:hover, .side li a[aria-current] { background: var(--color-paper-3); }
+.side li a[aria-current] { font-weight: 600; }
+.side .events { border-block-start: var(--rule-hair) solid var(--color-rule); padding-block-start: var(--space-md); }
+.side .events a span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side .me { margin-block-start: auto; padding-inline: var(--space-xs); font-size: var(--text-sm); }
+main { min-width: 0; padding: var(--space-xl); display: grid; gap: var(--space-xl); align-content: start; }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-md); }
+.head p { margin-block-start: var(--space-xs); }
+.tabs { display: flex; gap: var(--space-lg); border-block-end: var(--rule-hair) solid var(--color-rule); overflow-x: auto; }
+.tabs a { padding-block: var(--space-sm); font-size: var(--text-sm); text-decoration: none; color: var(--color-muted); white-space: nowrap; }
+.tabs a[aria-current] { color: var(--color-ink); box-shadow: inset 0 -2px 0 var(--color-ink); }
+.states { display: grid; gap: var(--space-lg); padding-block-start: var(--space-2xl); }
+.states > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); }
+.state { display: grid; gap: var(--space-md); align-content: start; border-block-start: var(--rule-hair) solid var(--color-ink); padding-block-start: var(--space-md); min-width: 0; }
+.state h3 { color: var(--color-muted); font-weight: 600; font-size: var(--text-sm); letter-spacing: 0; }
+.state .say { font-size: var(--text-lg); font-weight: 700; line-height: 1.3; max-width: 36ch; }
+.state .btn { justify-self: start; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+thead th { text-align: start; font-weight: 400; color: var(--color-muted); padding: var(--space-xs) var(--space-sm) var(--space-xs) 0; border-block-end: var(--rule-hair) solid var(--color-ink); white-space: nowrap; }
+tbody td, tbody th { text-align: start; font-weight: 400; padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-block-end: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+tbody th { font-weight: 600; }
+td .quiet, th .quiet { display: block; font-weight: 400; }
+.end { text-align: end; }
+thead th.end { text-align: end; }
+th:last-child, td:last-child { padding-inline-end: 0; }
+@media (max-width: 60rem) {
+  .app { grid-template-columns: minmax(0, 1fr); align-content: start; }
+  .side { flex-direction: row; align-items: center; justify-content: space-between; padding: var(--space-xs) var(--space-md); border-inline-end: 0; border-block-end: var(--rule-hair) solid var(--color-rule); }
+  .side .events, .side .me { display: none; }
+  .side nav ul { display: flex; }
+  .side li a { min-height: 44px; }
+  main { padding: var(--space-lg) var(--space-md); gap: var(--space-lg); }
+  .states > div { grid-template-columns: minmax(0, 1fr); }
+  .btn { min-height: 44px; }
+}
+@media (max-width: 48rem) {
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table, tbody { display: block; }
+  tbody tr { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-md); padding-block: var(--space-sm); border-block-end: var(--rule-hair) solid var(--color-rule); }
+  tbody td, tbody th { display: block; padding: 0; border: 0; text-align: start; }
+  .full { flex-basis: 100%; }
+}
+.next { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); padding: var(--space-xl); background: var(--color-paper-2); border-radius: var(--radius-card); }
+.next h2 { font-size: var(--text-3xl); }
+.next .when { font-size: var(--text-lg); margin-block-end: var(--space-xs); }
+.next .btn { margin-block-start: var(--space-lg); }
+.todo { list-style: none; margin: 0; padding: 0; border-block-start: var(--rule-hair) solid var(--color-ink); }
+.todo li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-md); align-items: center; padding-block: var(--space-sm); border-block-end: var(--rule-hair) solid var(--color-rule); }
+.date { font-size: var(--text-lg); font-weight: 700; white-space: nowrap; }
+@media (max-width: 60rem) { .next { grid-template-columns: minmax(0, 1fr); padding: var(--space-lg); } }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="app">
+<header class="side">
+<a class="word" href="eventos.html" translate="no" aria-label="Cerimelia, ir para Eventos">Cerimelia</a>
+<nav aria-label="Principal"><ul>
+<li><a href="eventos.html" aria-current="page">Eventos</a></li>
+<li><a href="parcelas.html">Parcelas a vencer</a></li>
+</ul></nav>
+<nav class="events" aria-label="Eventos ativos"><ul>
+<li><a href="cronograma.html"><span>Lívia e Caetano</span><span class="time">13/03</span></a></li>
+<li><a href="checklist.html"><span>15 anos da Manuela</span><span class="time">09/04</span></a></li>
+<li><a href="checklist.html"><span>Renata e Otávio</span><span class="time">24/04</span></a></li>
+<li><a href="checklist.html"><span>Priscila e Bruno</span><span class="time">19/06</span></a></li>
+<li><a href="checklist.html"><span>Ana Beatriz e João Guilherme de Albuquerque Montenegro</span><span class="time">18/09</span></a></li>
+</ul></nav>
+<p class="me"><span class="strong">Marina Prado</span><br><a href="#assinatura">Plano Profissional</a></p>
+</header>
+<main id="conteudo">
+<div class="head"><div><h1>Eventos</h1><p class="quiet">Quinta-feira, 11 de março. 5 de 10 eventos ativos.</p></div><button class="btn" type="button">Criar evento</button></div>
+<section class="next" aria-labelledby="proximo">
+<div><p class="when">Sábado, daqui a 2 dias</p><h2 id="proximo">Lívia e Caetano</h2><p class="quiet">13/03/2027<br>Chácara das Paineiras, Itu</p><a class="btn btn--primary" href="avisar.html">Avisar quem falta</a></div>
+<ul class="todo">
+<li><span><a href="avisar.html">4 fornecedores ainda não viram o horário novo</a><span class="quiet"><br>A cerimônia passou para as 17:00.</span></span><span class="tag tag--on">Mudou</span></li>
+<li><span><a href="parcelas.html">Parcela da Flores da Lapa, <span class="money">R$&nbsp;2.850,00</span></a><span class="quiet"><br>Venceu na segunda, 08/03. Quem paga é o cliente.</span></span><span class="tag tag--on">Venceu</span></li>
+<li><span><a href="checklist.html">2 tarefas do checklist</a><span class="quiet"><br>Kit de emergência e confirmação do gerador.</span></span><span class="tag">41 de 43</span></li>
+</ul>
+</section>
+<section aria-labelledby="depois"><h2 id="depois" style="margin-block-end: var(--space-md)">Depois deste</h2>
+<table><thead><tr><th scope="col">Data</th><th scope="col">Evento</th><th scope="col">Checklist</th><th scope="col">Próxima parcela</th><th scope="col">Cronograma</th></tr></thead><tbody>
+<tr><td><span class="date">09/04</span><span class="quiet">sex</span></td><th scope="row"><a href="checklist.html">15 anos da Manuela</a><span class="quiet">Salão Aroeira, Jundiaí</span></th><td>31 de 40</td><td><span class="money">R$&nbsp;3.200,00</span><span class="quiet">vence 15/03</span></td><td><span class="tag tag--in">6 de 8 abriram</span></td></tr>
+<tr><td><span class="date">24/04</span><span class="quiet">sáb</span></td><th scope="row"><a href="checklist.html">Renata e Otávio</a><span class="quiet">Casa do Lago, Vinhedo</span></th><td>29 de 43</td><td><span class="money">R$&nbsp;1.150,00</span><span class="quiet">vence 17/03</span></td><td><span class="tag">Não publicado</span></td></tr>
+<tr><td><span class="date">19/06</span><span class="quiet">sáb</span></td><th scope="row"><a href="checklist.html">Priscila e Bruno</a><span class="quiet">Villa Jatobá, Campinas</span></th><td>18 de 43</td><td><span class="money">R$&nbsp;2.900,00</span><span class="quiet">vence 05/04</span></td><td><span class="tag">Não publicado</span></td></tr>
+<tr><td><span class="date">18/09</span><span class="quiet">sáb</span></td><th scope="row"><a href="checklist.html">Ana Beatriz e João Guilherme de Albuquerque Montenegro</a><span class="quiet">Quinta do Ipê, Indaiatuba</span></th><td>9 de 43</td><td><span class="quiet">Nenhuma em 30 dias</span></td><td><span class="tag">Não publicado</span></td></tr>
+</tbody></table></section>
+<section class="states" aria-labelledby="outros"><h2 id="outros">Outros estados desta tela</h2><div>
+<section class="state"><h3>Vazio: primeiro acesso</h3><p class="say">Comece pelo próximo casamento. Os outros podem ficar na planilha.</p>
+<form class="form"><div class="field"><label for="nome">Nome do evento</label><input id="nome" name="nome" autocomplete="off" placeholder="Lívia e Caetano…"></div>
+<div class="pair"><div class="field"><label for="tipo">Tipo</label><select id="tipo" name="tipo"><option>Casamento</option><option>15 anos</option></select></div><div class="field"><label for="data">Data</label><input id="data" name="data" type="date" value="2027-03-13"></div></div>
+<p class="quiet">O checklist e o cronograma já vêm montados para a data.</p><button class="btn" type="submit">Criar evento</button></form></section>
+<section class="state"><h3>Limite do plano grátis</h3><p class="say">O plano grátis tem 1 evento ativo, e o de Lívia e Caetano ainda está aberto.</p><p>O Profissional custa <span class="money">R$&nbsp;79</span> por mês, com até 10 eventos ativos e as parcelas de todos numa lista. Dá para pausar nos meses sem evento.</p><button class="btn" type="button">Assinar o Profissional</button><p class="quiet">Ou arquive o evento quando ele terminar.</p></section>
+<section class="state"><h3>Assinatura em pausa</h3><p class="say">Sua assinatura está em pausa até 1º de junho.</p><p class="quiet">Você consulta tudo, mas não edita. Os links dos fornecedores continuam abrindo.</p><button class="btn" type="button">Voltar antes</button></section>
+<section class="state"><h3>Erro</h3><p class="say" role="alert">Não deu para carregar os eventos.</p><p class="quiet">Os links dos fornecedores não dependem desta tela e continuam no ar.</p><button class="btn" type="button">Tentar de novo</button></section>
+<section class="state"><h3>Carregando</h3><div class="form" role="status" aria-label="Carregando…"><span class="bone w80"></span><span class="bone w60"></span><span class="bone w40"></span><span class="bone w80"></span></div></section>
+</div></section>
+</main>
+</div>
+</body>
+</html>

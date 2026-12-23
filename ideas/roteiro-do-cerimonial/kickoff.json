@@ -1,50 +1,434 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Cerimelia",
-    "tagline": "Cada fornecedor na hora certa",
-    "problem": "Cerimonialista que toca vários casamentos ao mesmo tempo guarda checklist, fornecedores e parcelas em planilhas e manda o cronograma do dia em PDF no WhatsApp; o roteiro muda na véspera, os fornecedores ficam com versões diferentes e parcelas vencem sem ela ver.",
-    "audience": "Cerimonialista ou equipe de até 5 pessoas, com 10 a 30 casamentos por ano e 3 a 8 eventos abertos ao mesmo tempo (persona: Marina, 38, autônoma). Os fornecedores abrem o cronograma de graça, sem conta.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Brasil: Grátis (1 evento ativo, com link por fornecedor e aviso pelo WhatsApp) e Profissional a R$ 79 por mês (até 10 eventos ativos, lista de parcelas a vencer de todos os eventos, modelos de checklist e cronograma, pausa de até 3 meses pelo portal com a conta só leitura). México: os mesmos planos, Profissional a MXN 290 por mês, só cartão.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "planning.wedding (grátis; link do projeto inteiro)\nAssessoria VIP (app de iPhone e iPad; US$ 10,99 a 26,99 por mês)\nAisle Planner (US$ 54,99 a 74,99 por mês; só inglês)\nZennvue (US$ 39 por mês)\nDeskWedding (US$ 29 a 59 por mês)\nWedAssist (app de iPhone)",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Cerimelia",
+        "tagline": "Cada fornecedor na hora certa",
+        "problem": "Cerimonialista que toca vários casamentos ao mesmo tempo guarda checklist, fornecedores e parcelas em planilhas e manda o cronograma do dia em PDF no WhatsApp; o roteiro muda na véspera, os fornecedores ficam com versões diferentes e parcelas vencem sem ela ver.",
+        "audience": "Cerimonialista ou equipe de até 5 pessoas, com 10 a 30 casamentos por ano e 3 a 8 eventos abertos ao mesmo tempo (persona: Marina, 38, autônoma). Os fornecedores abrem o cronograma de graça, sem conta.",
+        "valueProposition": "Cada fornecedor abre, sem conta, um link com o cronograma na versão atual e sem os valores do casal; a cerimonialista vê quem abriu e tem as parcelas de todos os eventos numa lista por vencimento.",
+        "mode": "subscription",
+        "pricing": "Brasil: Grátis (1 evento ativo, com link por fornecedor e aviso pelo WhatsApp) e Profissional a R$ 79 por mês (até 10 eventos ativos, lista de parcelas a vencer de todos os eventos, modelos de checklist e cronograma, pausa de até 3 meses pelo portal com a conta só leitura). México: os mesmos planos, Profissional a MXN 290 por mês, só cartão.",
+        "successMetric": "Fornecedores que abrem a versão atual do cronograma antes do dia do evento, no primeiro casamento real de cada conta.",
+        "outOfScope": "Importação de planilha de fornecedores e parcelas (primeira da fila depois do lançamento)\nPortal do casal\nLembretes agendados por e-mail ou WhatsApp\nEnvio automático pelo WhatsApp\nModelos próprios de checklist e cronograma, e cópia de um evento anterior\nExportar o evento em planilha ou PDF\nProposta, contrato e cobrança do casal\nLista de convidados, confirmação de presença e mapa de mesas\nMais de uma pessoa por conta (plano Equipe)\nQR code do link",
+        "competitors": "planning.wedding (grátis; link do projeto inteiro)\nAssessoria VIP (app de iPhone e iPad; US$ 10,99 a 26,99 por mês)\nAisle Planner (US$ 54,99 a 74,99 por mês; só inglês)\nZennvue (US$ 39 por mês)\nDeskWedding (US$ 29 a 59 por mês)\nWedAssist (app de iPhone)",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": true,
+        "uploads": false,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Usuário",
+            "description": "A cerimonialista: cria eventos, publica o cronograma e acompanha as parcelas."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia usuários e acompanha a operação."
+        },
+        {
+            "name": "Fornecedor (sem conta)",
+            "description": "Abre o próprio link e lê o cronograma. Não edita nada e não vê valores."
+        }
+    ],
+    "rules": "O link do fornecedor mostra o cronograma e o telefone da cerimonialista, nunca parcelas, valores nem contato de outro fornecedor.\nCada fornecedor tem um link próprio, com código longo e sorteado, fora dos buscadores. A cerimonialista pode trocar o link, e o antigo deixa de abrir.\nMudança de horário só aparece no link depois de publicada. Publicar cria uma versão nova e guarda o horário anterior de cada linha que mudou.\nFornecedor afetado é o responsável por ao menos uma linha que mudou na versão publicada.\nO produto registra quando o link foi aberto na versão atual. Só conta a página carregada no navegador, para a prévia do WhatsApp não contar como abertura.\nO aviso sai do WhatsApp da cerimonialista (link wa.me). O produto registra que a conversa foi aberta, não que a mensagem foi enviada.\nParcela tem três estados: a vencer, vencida (a data passou e ninguém marcou como paga) e paga. Quem marca é a cerimonialista; o produto não recebe nem repassa dinheiro.\nA lista de parcelas a vencer junta todos os eventos ativos, da vencida mais antiga até 30 dias à frente.\nGrátis: 1 evento ativo. Profissional: até 10. O evento sai da conta de ativos quando é arquivado.\nDepois da data do evento, o link avisa que ele terminou e deixa de mostrar o cronograma.\nNa assinatura em pausa, a conta fica só para leitura e os links dos fornecedores continuam abrindo.\nO checklist e o cronograma nascem de um modelo pronto (casamento ou 15 anos), com os prazos contados a partir da data do evento.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "Nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "ex.: Lívia e Caetano"
+                },
+                {
+                    "name": "Tipo",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "casamento ou 15 anos; escolhe o modelo"
+                },
+                {
+                    "name": "Data",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Local",
+                    "type": "texto",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Situação",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "ativo ou arquivado"
+                },
+                {
+                    "name": "Versão do cronograma",
+                    "type": "número",
+                    "required": true,
+                    "notes": "sobe a cada publicação"
+                },
+                {
+                    "name": "Publicado em",
+                    "type": "data",
+                    "required": false,
+                    "notes": ""
+                }
+            ],
+            "relations": [
+                {
+                    "target": "tarefa",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "fornecedor",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "horario",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "O casamento ou a festa de 15 anos que a cerimonialista coordena.",
+            "id": "evento",
+            "name": "Evento",
+            "codeName": "event"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Descrição",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Prazo",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Fase",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "meses antes, semana do evento"
+                },
+                {
+                    "name": "Feita",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": ""
+                }
+            ],
+            "relations": [],
+            "access": "owner",
+            "role": "Item do checklist, com prazo contado a partir da data.",
+            "id": "tarefa",
+            "name": "Tarefa",
+            "codeName": "task"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Nome",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Categoria",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "buffet, som, foto, decoração…"
+                },
+                {
+                    "name": "WhatsApp",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "com DDI, para o wa.me"
+                },
+                {
+                    "name": "Valor total",
+                    "type": "dinheiro",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Código do link",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "sorteado; pode ser trocado"
+                },
+                {
+                    "name": "Versão aberta",
+                    "type": "número",
+                    "required": false,
+                    "notes": "última versão que ele abriu"
+                },
+                {
+                    "name": "Aberto em",
+                    "type": "data",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Conversa aberta em",
+                    "type": "data",
+                    "required": false,
+                    "notes": "clique no botão do WhatsApp"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "parcela",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Quem trabalha no dia e recebe o link próprio.",
+            "id": "fornecedor",
+            "name": "Fornecedor",
+            "codeName": "vendor"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Número",
+                    "type": "número",
+                    "required": true,
+                    "notes": "ex.: 2 de 5"
+                },
+                {
+                    "name": "Valor",
+                    "type": "dinheiro",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Vencimento",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Quem paga",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "cliente ou assessoria"
+                },
+                {
+                    "name": "Paga em",
+                    "type": "data",
+                    "required": false,
+                    "notes": ""
+                }
+            ],
+            "relations": [],
+            "access": "owner",
+            "role": "Pagamento combinado, com vencimento.",
+            "id": "parcela",
+            "name": "Parcela",
+            "codeName": "installment"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Hora",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "HH:MM; aceita depois da meia-noite"
+                },
+                {
+                    "name": "O que acontece",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Onde",
+                    "type": "texto",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Hora na versão anterior",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "preenchida quando a linha muda"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "fornecedor",
+                    "kind": "n-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Linha do cronograma do dia.",
+            "id": "horario",
+            "name": "Horário",
+            "codeName": "scheduleItem"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Mudou o horário (o fluxo que vende)",
+            "steps": "A cerimonialista muda a hora de uma ou mais linhas do cronograma\nA tela mostra quais fornecedores são afetados\nEla publica as mudanças e a versão nova entra em todos os links\nPara cada afetado, um botão abre o WhatsApp com a mensagem e o link\nO fornecedor abre o link sem conta e vê o que mudou para ele\nA lista mostra quem já abriu a versão nova e quem falta"
+        },
+        {
+            "name": "Primeiro evento",
+            "steps": "Cria a conta (core)\nInforma nome, tipo e data do próximo evento\nO checklist e o cronograma chegam montados pelo modelo\nCadastra os fornecedores e as parcelas\nPublica o cronograma e manda os links"
+        },
+        {
+            "name": "Parcelas da semana",
+            "steps": "Abre a lista de parcelas a vencer de todos os eventos\nVê primeiro as vencidas, depois as dos próximos 7 dias\nMarca como paga quando o cliente confirma"
+        },
+        {
+            "name": "Assinar e pausar",
+            "steps": "Ao criar o segundo evento ativo, vê o limite do plano grátis e o preço\nAssina o Profissional pelo Checkout (core)\nNos meses sem evento, pausa pelo portal da Stripe"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Página inicial",
+            "route": "/",
+            "purpose": "Mostrar o que o fornecedor vê quando o horário muda e levar ao teste grátis num casamento.",
+            "notes": "Título e subtítulo do seo.md. Vence o título. Preço em reais.",
+            "design": "inicio.html"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "erro",
+                "limite do plano grátis",
+                "assinatura em pausa"
+            ],
+            "panel": "app",
+            "name": "Eventos",
+            "route": "/eventos",
+            "entityId": "evento",
+            "purpose": "Dizer qual evento vem primeiro e o que falta nele; criar o próximo.",
+            "notes": "O estado vazio já é o formulário do primeiro evento.",
+            "design": "eventos.html"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "fase concluída",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Checklist do evento",
+            "route": "/eventos/[id]",
+            "entityId": "tarefa",
+            "purpose": "Mostrar as tarefas por fase, com a atrasada primeiro.",
+            "notes": "Prazos contados a partir da data do evento.",
+            "design": "checklist.html"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "novo fornecedor",
+                "erro no campo",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Fornecedores e parcelas",
+            "route": "/eventos/[id]/fornecedores",
+            "entityId": "fornecedor",
+            "purpose": "Contato, total, o que já foi pago e a próxima parcela de cada fornecedor do evento.",
+            "notes": "Uma linha aberta mostra as parcelas.",
+            "design": "fornecedores.html"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "sem mudanças",
+                "erro ao publicar"
+            ],
+            "panel": "app",
+            "name": "Cronograma do dia",
+            "route": "/eventos/[id]/cronograma",
+            "entityId": "horario",
+            "purpose": "Mudar horários e ver quem é afetado antes de publicar.",
+            "notes": "Nada vai para o link antes de publicar.",
+            "design": "cronograma.html"
+        },
+        {
+            "states": [
+                "carregando",
+                "todos abriram",
+                "sem telefone",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Avisar fornecedores",
+            "route": "/eventos/[id]/avisar",
+            "entityId": "fornecedor",
+            "purpose": "Avisar cada afetado pelo WhatsApp e ver quem já abriu a versão nova.",
+            "notes": "O envio é da cerimonialista; o produto só registra que a conversa foi aberta.",
+            "design": "avisar.html"
+        },
+        {
+            "states": [
+                "carregando",
+                "vazio",
+                "filtro sem resultado",
+                "marcada como paga",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Parcelas a vencer",
+            "route": "/parcelas",
+            "entityId": "parcela",
+            "purpose": "Juntar as parcelas de todos os eventos por vencimento.",
+            "notes": "Recurso do Profissional que justifica a mensalidade.",
+            "design": "parcelas.html"
+        },
+        {
+            "states": [
+                "carregando",
+                "sem mudança",
+                "link trocado",
+                "evento encerrado",
+                "erro"
+            ],
+            "panel": "web",
+            "name": "Link do fornecedor",
+            "route": "/c/[codigo]",
+            "entityId": "horario",
+            "purpose": "O fornecedor vê a que horas entra, o que mudou e o dia inteiro, sem conta e sem valores.",
+            "notes": "Celular primeiro, fora dos buscadores.",
+            "design": "link.html"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#0d0d0d",
+        "accentColor": "#00746d",
+        "radius": "lg",
+        "font": "Epilogue",
+        "style": "minimal",
+        "tone": "Exata, calma e de colega: diz a hora, o lugar e quem precisa saber, sem exclamação nem romantismo.",
+        "references": "Tema Ink da hallmark (variação paper): quadro de avisos em preto, listas com fio fino e etiqueta de estado no fim da linha; verde-azulado só para o que está em dia.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#0d0d0d",
-    "accentColor": "#00746d",
-    "radius": "lg",
-    "font": "Epilogue",
-    "style": "minimal",
-    "tone": "Exata, calma e de colega: diz a hora, o lugar e quem precisa saber, sem exclamação nem romantismo.",
-    "references": "Tema Ink da hallmark (variação paper): quadro de avisos em preto, listas com fio fino e etiqueta de estado no fim da linha; verde-azulado só para o que está em dia.",
-    "logoUrl": ""
-  }
 }
