@@ -2,12 +2,12 @@
   "id": "P016",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "O caderno e a arte no WhatsApp já resolvem pra mim, e não quero mais um sistema por fora do PDV que já pago. No Dia das Mães vendo vários de uma vez, mas passo dos 5 grátis e aí são R$ 79 todo mês pra uma coisa que aperta poucas semanas no ano.",
-  "objection": "É mais uma mensalidade e mais uma tela fora do meu caixa: a equipe vai ter que lançar o vale aqui e a venda no PDV, e no corrido isso dá confusão.",
-  "would_change_my_mind": "Vir dentro do PDV que eu já pago, sem cobrar mensalidade à parte.",
-  "price_too_cheap": 10,
-  "price_cheap": 25,
-  "price_expensive": 49,
-  "price_too_expensive": 79
+  "reason_code": "price",
+  "reason": "Vendo vale em três datas do ano, e pagar R$ 79 todo mês para ficar parado no resto não fecha. E ainda vou ter que abrir o banco e conferir cada Pix, igual faço hoje.",
+  "objection": "Ter de conferir cada Pix é o mesmo trabalho de hoje.",
+  "would_change_my_mind": "O Pix ser confirmado sozinho e o vale sair na hora, sem eu fazer nada, podendo pagar só nos meses em que eu vendo.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 60
 }

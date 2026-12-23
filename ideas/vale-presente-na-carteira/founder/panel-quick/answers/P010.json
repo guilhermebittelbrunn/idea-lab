@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "price",
-  "reason": "Ganho pouco e vendo vale mais no Dia das Mães; pagar R$ 79 todo mês não compensa quando o Canva e o caderno dão conta. Se um dia eu testar, fico só nos 5 grátis.",
-  "objection": "Meu sistema de agenda ou caixa já tem vale-presente, e não quero mais uma mensalidade e mais um lugar pra conferir.",
-  "would_change_my_mind": "Pagar só no mês em que eu vender bastante vale, algo como R$ 29, sem mensalidade no resto do ano.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 60
+  "reason": "Hoje o Pix, o WhatsApp e a arte no Canva me custam nada, e R$ 79 todo mês é muito pra resolver um problema que aparece de vez em quando. E eu ainda teria que confirmar o pagamento na mão, como já faço.",
+  "objection": "O WhatsApp com Pix e a arte no Canva já resolvem; o que muda de verdade é só o controle de saldo e prazo, e não sei se minha equipe vai usar isso no balcão.",
+  "would_change_my_mind": "Testar de graça numa data forte, tipo Dia das Mães, e ver que acabou a confusão de saldo e prazo sem complicar o balcão, por um preço perto de R$ 39.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 60,
+  "price_too_expensive": 85
 }

@@ -1,33 +1,25 @@
 # Monopoly lens
 
-Score: 3 | Vote: PASS
+Score: 4 | Vote: PASS
 
 ## What is strong
 
-- O comprador é identificável: negócios com 1 a 5 unidades que já vendem vale-presente em papel, imagem no WhatsApp, caderno ou planilha. O hábito de vender vale já existe, e o produto só precisa trocar o controle.
-- Há um ponto de entrada pequeno e com datas claras: restaurantes, spas e estúdios que anunciam vale-presente no Instagram ou no Google Maps, abordados antes de Dia das Mães, Namorados e Natal.
-- O custo de tentar é baixo: um dev, boilerplate pronto, MVP em até 3 semanas, sem repasse de dinheiro e sem integração com caixa.
-- O fluxo em que o negócio recebe como já recebe (Pix, cartão) evita a parte mais pesada de operar.
+- O comprador-alvo é concreto: negócio com 1 a 5 unidades que já vende vale em imagem, papel, caderno ou planilha. O hábito existe no público descrito, e o produto troca um controle manual.
+- O custo de construção é baixo (um dev, cerca de 9,5 dias, sobre boilerplate pronto), e o produto não toca no dinheiro do negócio.
+- Há datas que dão um "por que agora" recorrente para abordar donos: Dia das Mães, Namorados e Natal.
+- A abordagem direta a quem já anuncia vale no Instagram e no Google Maps permite achar os primeiros clientes sem verba de mídia.
 
 ## What would kill it
 
-1. **Não há vantagem que dure.** Gift Up já entrega passe nas duas carteiras, com emissão manual grátis até 5 por mês e 1,99% acima disso. GIFITI já cobra de R$ 69,90 a R$ 299,90 por mês, faixa onde caem os R$ 79. Booksy e Salão na Hora incluem vale-presente na agenda, e Square e SumUp não cobram mensalidade na Espanha. Aviso de vencimento, passe, painel em português e cobrança em reais são recursos que um concorrente copia. O brief não aponta tecnologia muito superior, efeito de rede, ganho de escala nem marca. Contra Gift Up, pela conta só das taxas, a mensalidade de R$ 79 só empata com 1,99% quando o negócio emite perto de R$ 4.000 por mês em vales além dos gratuitos.
-2. **A distribuição não está provada.** Não há acesso informado a nenhum restaurante ou loja. A abordagem direta é manual, o custo por cliente é desconhecido e um tíquete de R$ 79 paga pouco tempo de venda. A busca por "modelo de vale-presente" pode trazer quem quer só o arquivo grátis. O rodapé na página do vale o próprio brief chama de loop fraco.
-3. **O mercado inicial não é um mercado que se possa dominar.** "Restaurante, spa, salão, estúdio ou loja" são cinco segmentos, em três ou mais países, com concorrentes diferentes em cada um. Salão e spa com agenda podem já ter o vale dentro da ferramenta que usam. A venda concentrada em datas comemorativas também abre a chance de o negócio cancelar a assinatura fora delas (hipótese a testar).
+1. **Não há vantagem defensável.** Sem comissão, Pix na conta do negócio e sem loja virtual são escolhas que um concorrente copia, e o próprio brief admite que nenhuma é exclusiva. A GIFITI já vende link com uso parcial a partir de R$ 69,90, abaixo dos R$ 79 propostos, a Passtastic cobra R$ 64,90 e a Desio atende restaurantes sem mensalidade, com Pix. Não há tecnologia dez vezes melhor, efeito de rede, escala ou marca. A confirmação manual do Pix e a ausência de passe na carteira também deixam a experiência sem um salto técnico.
+2. **A distribuição não está provada.** O caminho principal é contato um a um, feito por um dev que não informa ter acesso a nenhum negócio. O nome na página de venda chega a consumidores e pouco a donos. O gerador grátis depende de buscas cujo volume o brief não mostra. O custo para trazer os 100 primeiros clientes é desconhecido.
+3. **Não há um mercado pequeno para dominar primeiro.** Restaurante, spa, salão, estúdio e loja, no Brasil, depois Portugal e espanhol, são vários mercados ao mesmo tempo. Sem um recorte, o produto entra como mais uma opção em cada um. O uso concentrado em datas também pode levar o dono a cancelar a assinatura entre elas.
 
 ## The questions I would ask the founder
 
-1. O que você sabe sobre como esses negócios vendem e controlam vale que Gift Up e GIFITI não sabem? O brief não mostra essa informação.
-2. Qual é o primeiro grupo pequeno em que você pode chegar à maioria: um tipo de negócio, numa cidade? Quantos deles vendem vale hoje?
-3. Como chegam os primeiros 100 clientes e quanto custa cada um?
-4. Um negócio que emite poucos vales por mês paga R$ 79 por quê, se pode usar Gift Up ou continuar na planilha?
-5. O que impede um concorrente, ou a ferramenta de agenda, de copiar o diferencial em seis meses?
-6. Quantos donos já perderam dinheiro ou tiveram atrito por vale vencido, usado duas vezes ou esquecido?
-
-## If FUND IF: the conditions
-
-O voto é PASS, então não há condições para financiar. Para reavaliar, seriam necessárias as três evidências abaixo:
-
-- um nicho único (um tipo de negócio e uma cidade) com concorrentes mal posicionados para atendê-lo;
-- pelo menos 5 negócios desse nicho pagando a mensalidade antes de o produto estar completo, com o custo de aquisição medido;
-- uma razão para ficar que não seja um recurso copiável, como um canal de distribuição próprio nesse nicho.
+1. Qual é o menor mercado (um segmento em uma cidade) em que você pode ter a maior parte dos negócios em 12 meses?
+2. O que você sabe sobre esses donos que a GIFITI e a Desio não sabem?
+3. Com quantos donos que vendem vale hoje você já falou, e quantos aceitaram pagar R$ 79 por mês?
+4. Quanto custa, em horas e dinheiro, conseguir um cliente pela abordagem direta?
+5. O que impede um concorrente de oferecer as mesmas três condições em seis meses?
+6. Quantos vales um negócio típico vende num mês fora das datas fortes, e por que ele não cancelaria?

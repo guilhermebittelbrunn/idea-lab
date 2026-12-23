@@ -1,6 +1,8 @@
 name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
-Passtastic,direct,https://passtastic.io/en/product/gift-cards,"online, inclusive Brasil (preço em R$)",R$ 64.90/mês ou R$ 584/ano,"vale-presente com saldo e uso parcial nas duas carteiras, mais fidelidade",,,,2026-12-23
-GIFITI,direct,https://gifiti.com.br/vendedor,Brasil,R$ 69.90 a R$ 299.90/mês,"vale com resgate parcial, carteira web, fidelidade",,,,2026-12-23
+GIFITI,direct,https://gifiti.com.br/vendedor,Brasil,R$ 69.90 a R$ 299.90/mês,"link e vitrine de venda, gateway parceiro, resgate parcial",,,,2026-12-23
+Desio,direct,https://desio.app/,"Brasil, restaurantes",sem mensalidade; 5% ou 10% por venda,"vale e experiência com Pix (trecho de busca, site recusou leitura)",,,,2026-12-23
+Passtastic,direct,https://passtastic.io/en/product/gift-cards,"online; venda online só na Europa",R$ 64.90/mês ou R$ 584/ano,"vale com saldo nas carteiras, mais fidelidade",,,,2026-12-23
+Gifty,indirect,https://gifty.lat/pt-br/precos,"lojas virtuais (Nuvemshop)",R$ 89 + 3% ou R$ 149/mês,"venda de gift card com resgate parcial",,4.8,43,2026-12-23
 Gift Up,direct,https://www.giftup.com/pricing,global,3.49% por vale vendido,"venda online e manual de vales, passe nas carteiras",,4.9,2645,2026-12-23
 Forja,direct,https://tuforja.com/gift-cards/,América Latina (espanhol),US$ 29/mês; grátis até 20 clientes,"vale com saldo nas duas carteiras",,,,2026-12-23
 Passito,direct,https://passito.app/pt/,"Colômbia e resto do mundo (pt, es, en)",US$ 29.99/mês,"cupons, carimbos e vale de uso único nas carteiras",,,,2026-12-23

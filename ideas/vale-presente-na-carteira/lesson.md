@@ -4,7 +4,7 @@ nome: Vale-Presente na Carteira
 etapa: triage
 veredito: kill
 data: 2026-12-23
-padroes: [substituto-gratis, mercado-cheio, copia-facil, sem-canal]
+padroes: [substituto-gratis, mercado-cheio, copia-facil, sem-canal, so-preco, operacao-manual]
 resumo: Um recurso a mais (o aviso de vencimento) não sustenta um produto quando já há quem venda o resto por menos e o recurso contraria o bolso de quem paga.
 ---
 
@@ -24,3 +24,14 @@ resumo: Um recurso a mais (o aviso de vencimento) não sustenta um produto quand
 - **Para a próxima ideia:** quando o diferencial é um aviso, pergunte quem ganha com ele. Aqui quem ganhava era o
   presenteado e quem pagava perdia o dinheiro do vale esquecido. E procure o produto inteiro em plataformas de
   fidelidade: o Passtastic, uma delas, já vende o vale com saldo.
+
+## Depois do ajuste (2026-12-23)
+
+- **Por que falhou de novo:** 24 de 35. Operação enxuta 2 (o dono confere cada Pix), Disposição a pagar 3 e Aquisição 3.
+  O ponto ganho veio de cortar a carteira e o aviso, e o que sobrou a GIFITI já vende por R$ 69,90. Nenhum dos 20
+  compradores simulados compraria por R$ 79.
+- **Versões testadas:** `pagina-de-venda` (24, a que seguiu), `app-nuvemshop` (23; integração), `vale-loja` (23; o PDV já
+  faz), `hotel-spa` (22), `portugal` (22), `por-pacote` (23), `pix-automatico` (24; integração) e `pix-hotel` (22).
+- **O que teria mudado o resultado:** um dono pagando antes do código, ou acesso a um grupo de negócios.
+- **Para a próxima ideia:** se o ajuste só sobe a nota tirando o diferencial, o problema está na escolha do mercado. Antes
+  de propor cobrança mensal para venda de temporada, confirme que o cliente vende o ano todo.

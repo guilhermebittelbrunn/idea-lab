@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "price",
-  "reason": "Eu ganho pouco e já pago um sistema de agenda e caixa; mais R$ 79 todo mês, num sistema por fora, só por causa de vale que vendo em data comemorativa, não compensa. E quando o cliente esquece o vale o dinheiro fica comigo, não vou pagar para lembrar ele.",
-  "objection": "Ia ter que controlar vale em um lugar e caixa em outro, pagando todo mês, para avisar o cliente de usar um dinheiro que já é meu.",
-  "would_change_my_mind": "Vir dentro do sistema de agenda e caixa que eu já pago, sem mensalidade a mais.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 35,
-  "price_too_expensive": 50
+  "reason": "Eu só vendo vale no Dia das Mães, Namorados e Natal, e poucos. Pagar R$ 79 todo mês para ficar parada o resto do ano não fecha, e na revisão do trimestre eu ia cortar.",
+  "objection": "Meu cliente prefere falar comigo antes de comprar, e eu ainda teria que conferir o Pix e confirmar cada pagamento na mão, como já faço pelo WhatsApp.",
+  "would_change_my_mind": "Pagar só nos meses em que eu vender, sem mensalidade nos meses parados.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
 }

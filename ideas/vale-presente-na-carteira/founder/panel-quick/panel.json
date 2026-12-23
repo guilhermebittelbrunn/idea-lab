@@ -1,8 +1,8 @@
 {
  "n": 20,
- "seed": 766751,
+ "seed": 70157,
  "customer": {
-  "business": "Vale-Presente na Carteira (vale-presente com saldo, passe no celular e aviso de vencimento)",
+  "business": "Vale-Presente (link que vende vale-presente com Pix direto e controla o saldo)",
   "target": "Dono ou gerente de restaurante, spa, salão, estúdio ou loja no Brasil, com 1 a 5 unidades, que já vende vale-presente",
   "where": "Brasil (cidades médias e grandes); depois Portugal",
   "age": [
@@ -76,12 +76,12 @@
    }
   ],
   "objections": [
-   "O caderno e a arte no WhatsApp já resolvem",
+   "O WhatsApp com Pix e a arte no Canva já resolvem",
    "Vendo poucos vales por mês para pagar mensalidade",
    "Meu sistema de agenda ou caixa já tem vale-presente",
-   "Existe coisa grátis ou mais barata",
-   "Minha equipe não vai ler código no balcão",
-   "Se o cliente esquece o vale, o dinheiro fica comigo, por que eu avisaria?"
+   "Existe coisa grátis ou que só cobra quando vende",
+   "Ter de conferir cada Pix é o mesmo trabalho de hoje",
+   "Meu cliente prefere falar comigo antes de comprar"
   ],
   "habits": [
    "você recebe o Pix do vale, manda a imagem pelo WhatsApp e anota o código",
@@ -90,5 +90,5 @@
    "você decide sozinho o que assinar e revisa as mensalidades todo trimestre"
   ]
  },
- "pitch": "Vale-presente digital para o seu negócio: você cria o vale (valor ou serviço), recebe o pagamento como já recebe e manda o link.\nQuem ganhou guarda o vale na carteira do celular (Apple ou Google) e recebe aviso 30 e 7 dias antes de vencer.\nNo balcão, você lê o código com a câmera do celular e o saldo baixa na hora; o mesmo vale não é usado duas vezes.\nPainel em português com vales vendidos, usados e a vencer.\nR$ 79 por mês, sem taxa por venda, cancela quando quiser. Grátis até 5 vales."
+ "pitch": "Seu negócio ganha um link que vende vale-presente: coloque no Instagram e no WhatsApp.\nO cliente escolhe o valor ou o serviço, escreve a mensagem e paga no seu Pix. Você confirma o pagamento e o presenteado recebe o link do vale.\nNo balcão, você lê o código com a câmera do celular e o saldo baixa na hora; o mesmo vale não é usado duas vezes.\nPainel com vales vendidos, usados e a vencer.\nR$ 79 por mês, sem comissão por venda, cancela quando quiser."
 }

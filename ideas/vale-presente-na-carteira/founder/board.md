@@ -1,21 +1,20 @@
 # Conselho
 
-**Voto:** 2 não investiriam, 1 investiria com condições. Média 4 de 10 (Offers 4, Monopoly 3, Product 5).
+**Voto:** 1 não investiria, 2 investiriam com condições. Média 4,7 de 10 (Offers 5, Monopoly 4, Product 5).
+Versão avaliada: página de venda do vale com Pix direto ao negócio.
 
 ## Riscos que mais de um membro levantou
-1. Nada no produto é difícil de copiar, e Gift Up, GIFITI, Booksy e Salão na Hora já cobrem boa parte (os três).
-2. R$ 79 por mês não se paga fora das datas fortes; o resultado vendido é controle sobre o que hoje sai de graça (os três).
-3. Não há acesso a nenhum negócio, e o loop do rodapé é fraco (Offers, Monopoly).
-4. O aviso de vencimento pode contrariar o interesse de quem paga e não tem canal de envio garantido (Offers, Product).
+1. A confirmação manual do Pix atrasa o presente e acrescenta tarefa ao dono (Offers, Product).
+2. Nenhum diferencial é exclusivo, e GIFITI, Passtastic e Desio vendem o mesmo ou parecido (Offers, Monopoly).
+3. R$ 79 por mês não se sustenta numa venda concentrada em datas (os três).
+4. Não há acesso a nenhum negócio nem prova de que o dono troque o WhatsApp e o caderno (os três).
 
 ## Condições
-- [ ] Pelo menos 5 negócios observados e ouvidos, com um problema que já custou dinheiro.
-- [ ] Pelo menos 3 a 5 negócios pagando adiantado antes de construir.
-- [ ] Um segmento e uma cidade só.
-- [ ] Volume mensal de vales que justifique a mensalidade, ou preço por temporada ou por vale.
-- [ ] Oferta que ajude a vender mais vales, não só a controlar os vendidos.
-- [ ] Resgate em menos de 15 s, com acesso do caixa por PIN ou link.
+- [ ] Conversar com 10 a 15 donos e ter pelo menos 3 pagando antes de construir.
+- [ ] Medir num piloto o tempo entre o pagamento e a entrega do vale.
+- [ ] Caixa dá baixa sem treinamento, com busca por código quando a câmera falhar.
+- [ ] Cobrança que acompanhe a sazonalidade.
+- [ ] Garantia ou oferta que vá além do link.
 
 ## A versão mais forte que o conselho vê
-Um nicho único (por exemplo, spas de uma cidade), com uma promessa só (o vale não se perde nem se usa duas vezes) e uma
-página de venda para as datas comemorativas, cobrada por temporada ou por vale, depois de entrevistas e pré-venda.
+Um segmento e uma cidade, com o link vendendo nas datas comemorativas e o vale entregue sem espera, depois de pré-venda.

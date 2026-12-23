@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "price",
-  "reason": "Eu testaria os 5 vales grátis porque não custa nada, mas não pagaria R$ 79 por mês. Hoje o Pix no WhatsApp e o código anotado resolvem de graça, e o aviso de vencimento ainda me tira o dinheiro de quem ia esquecer.",
-  "objection": "Se o cliente esquece o vale, o dinheiro fica comigo. Por que eu pagaria todo mês para avisar e fazer ele voltar?",
-  "would_change_my_mind": "Ver que o painel me traz venda nova de vale suficiente para pagar a mensalidade, com o aviso de vencimento podendo ser desligado.",
+  "reason": "Ganho pouco e R$ 79 todo mês, vendendo ou não, pesa demais pra trocar o Canva e o caderno que já resolvem quase tudo. Já teve discussão no balcão, mas não é toda semana.",
+  "objection": "Existe coisa grátis ou que só cobra quando vende. Vou pagar mensalidade num mês sem vender vale nenhum, e ainda tenho que conferir o Pix na mão.",
+  "would_change_my_mind": "Não ter mensalidade, só pagar uma pequena taxa quando o vale for vendido.",
   "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 39,
-  "price_too_expensive": 69
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
 }

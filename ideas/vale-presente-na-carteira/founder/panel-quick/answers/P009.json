@@ -2,12 +2,12 @@
   "id": "P009",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Faço o vale no Canva, anoto no caderno e até hoje funcionou. Vendo muito vale só em época como o Dia das Mães, não dá pra pagar R$ 79 todo mês por isso.",
-  "objection": "Minha equipe não vai ler código no balcão. Na correria um esquece, outro não sabe, e eu acabo voltando pro caderno e tendo duas anotações pra conferir.",
-  "would_change_my_mind": "",
+  "reason_code": "price",
+  "reason": "R$ 79 todo mês é muito pra mim, que vendo vale mais em data tipo Dia das Mães; o Canva, o caderno e o Pix no WhatsApp eu já tenho e acho que funciona.",
+  "objection": "Vou pagar mensalidade nos meses parados, quando quase não sai vale. Existe coisa grátis ou que só cobra quando vende.",
+  "would_change_my_mind": "Não ter mensalidade: ser grátis ou cobrar só uma taxa pequena quando eu vender um vale.",
   "price_too_cheap": 9,
-  "price_cheap": 25,
-  "price_expensive": 49,
-  "price_too_expensive": 79
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 60
 }

@@ -1,6 +1,6 @@
 {
- "business": "Vale-Presente na Carteira (vale-presente com saldo, passe no celular e aviso de vencimento)",
- "seed": 766751,
+ "business": "Vale-Presente (link que vende vale-presente com Pix direto e controla o saldo)",
+ "seed": 70157,
  "dealt": 20,
  "answered": 20,
  "skipped": [],
@@ -8,11 +8,6 @@
  "passes": 20,
  "buy_rate": 0.0,
  "by_segment": [
-  [
-   "Spa ou clínica de estética pequena (1 a 2 unidades)",
-   6,
-   0.0
-  ],
   [
    "Salão ou estúdio (pilates, tatuagem, foto)",
    5,
@@ -24,6 +19,11 @@
    0.0
   ],
   [
+   "Spa ou clínica de estética pequena (1 a 2 unidades)",
+   6,
+   0.0
+  ],
+  [
    "Loja de bairro ou pequena rede (até 5 unidades)",
    3,
    0.0
@@ -31,12 +31,22 @@
  ],
  "by_behaviour": [
   [
+   "Já usa sistema de agenda, caixa ou PDV",
+   4,
+   0.0
+  ],
+  [
    "Arte no WhatsApp e caderno por hábito",
    6,
    0.0
   ],
   [
    "Testa ferramenta nova",
+   2,
+   0.0
+  ],
+  [
+   "Sensível a preço",
    2,
    0.0
   ],
@@ -49,81 +59,83 @@
    "Vende vale o ano todo",
    2,
    0.0
-  ],
-  [
-   "Já usa sistema de agenda, caixa ou PDV",
-   4,
-   0.0
-  ],
-  [
-   "Sensível a preço",
-   2,
-   0.0
   ]
  ],
  "by_income": [
   [
-   "$8,000 to $13,000",
-   9,
+   "under $9,000",
+   2,
    0.0
   ],
   [
-   "$13,000 and up",
-   8,
+   "$9,000 to $17,000",
+   11,
    0.0
   ],
   [
-   "under $8,000",
-   3,
+   "$17,000 and up",
+   7,
    0.0
   ]
  ],
  "why_not": [
   [
    "price",
-   14,
+   17,
    [
-    "Eu testaria o grátis com uns vales, mas R$ 79 todo mês não pago, porque vendo vale de verdade só em data tipo Dia das Mães e o resto do ano é pouco. Meu controle no caderno e no WhatsApp ainda dá conta.",
-    "Vendo pouco vale, quase só no Dia das Mães, Namorados e Natal, então R$ 79 todo mês é pagar o ano inteiro pra usar em três datas. Hoje faço com Pix, imagem no WhatsApp e código anotado, de graça."
+    "Ganho pouco e vendo vale de vez em quando; R$ 79 todo mês é muito quando o WhatsApp com Pix e a arte no Canva já resolvem. E não quero mais um sistema fora do PDV que já pago.",
+    "Ganho pouco e vendo vale de verdade só em data como Dia das Mães; pagar R$ 79 todo mês, o ano inteiro, pra fazer o que o Canva, o Pix no WhatsApp e o caderno já fazem não fecha. E ainda tenho que confirmar o Pix na mão, como hoje."
    ],
    [
-    "P002",
-    "P003"
+    "P001",
+    "P002"
    ]
   ],
   [
    "habit",
-   6,
+   2,
    [
-    "Faço o vale no Canva, anoto no caderno e funciona. R$ 79 todo mês pra uma coisa que vendo mais mesmo só no Dia das Mães não compensa pra mim, e acho que o meu sistema de agenda já tem vale-presente.",
-    "Eu faço o vale no Canva, mando no WhatsApp e anoto no caderno, e pra mim funciona. R$ 79 todo mês é muito pra um restaurante que me dá uns vinte mil dólares por ano e não vende vale todo dia."
+    "Já pago o sistema do caixa e não quero outro por fora. O Pix eu continuo tendo de conferir, então não compensa pagar R$ 79 todo mês só para trocar o código anotado por um lido na câmera.",
+    "Eu já faço o vale no Canva, recebo no Pix pelo WhatsApp e anoto no caderno, e funciona. R$ 79 todo mês pra trocar isso é caro pra quantidade de vale que eu vendo."
    ],
    [
-    "P001",
-    "P006"
+    "P017",
+    "P018"
+   ]
+  ],
+  [
+   "need",
+   1,
+   [
+    "Meu sistema de agenda ou caixa já tem vale-presente, e não vou pôr mais R$ 79 por mês numa coisa que vende de vez em quando. Ainda teria que conferir o Pix e confirmar cada venda na mão."
+   ],
+   [
+    "P004"
    ]
   ]
  ],
  "why_yes": [],
  "flip": [
-  "Pagar só no mês em que eu vendo bastante, algo perto de R$ 29, e poder desligar o aviso de vencimento.",
-  "Pagar só nos meses em que vendo, ou um valor pequeno por vale, sem mensalidade, e os vales já vendidos continuarem valendo.",
-  "Pagar só quando vendo, como um pacote avulso nas datas fortes sem mensalidade, que não vença nos meses parados.",
-  "Ver que o saldo e o prazo se resolvem sozinhos sem digitar nada em dobro no meu sistema, por um valor bem menor ou pago só nos meses em que vendo bastante, como dezembro e Dia das Mães.",
-  "Se eu tomasse um prejuízo com vale usado duas vezes ou vendesse tanto vale que o caderno virasse bagunça, e o preço caísse pra perto de R$ 30 ou fosse cobrado só quando eu vendo.",
-  "Pagar só nos meses em que vendo vale, sem mensalidade parada, por algo em torno de R$ 30.",
-  "Vir dentro do sistema de agenda e caixa que eu já pago, sem mensalidade a mais.",
-  "Pagar só no mês em que eu vender bastante vale, algo como R$ 29, sem mensalidade no resto do ano.",
-  "Continuar grátis para quem vende pouco, com um limite de uns 5 vales por mês que se renova, em vez de 5 no total.",
-  "Ver minha equipe usando no grátis sem se atrapalhar e ter um plano bem mais barato, ou cobrado só nos meses em que eu vender vale.",
-  "Ver que o painel me traz venda nova de vale suficiente para pagar a mensalidade, com o aviso de vencimento podendo ser desligado.",
-  "Pagar só no mês em que eu passar de 5 vales, sem mensalidade fixa nos meses parados.",
-  "Cobrar só quando eu vender vale, ou bem pouco por mês, algo como R$ 29, com o saldo conversando com o meu caixa.",
-  "Vir dentro do PDV que eu já pago, sem cobrar mensalidade à parte.",
-  "Se funcionasse dentro do sistema de agenda ou caixa que já pago, baixando o vale lá sem lançamento em dobro.",
-  "Ver que o sistema me faz vender bem mais vales, o bastante pra pagar a mensalidade com folga.",
-  "Um plano mais barato, na faixa de R$ 29 a 39, ou pagar só nos meses em que eu vender acima do limite grátis.",
-  "Se funcionasse dentro do sistema de caixa que já pago, sem outra tela nem outro app pra equipe."
+  "Vir dentro do sistema de agenda ou PDV que já uso, sem mensalidade à parte.",
+  "Pagar só no mês em que eu vendo vale, sem mensalidade nos meses parados.",
+  "Não ter mensalidade fixa e pagar só uma taxa pequena quando vender um vale.",
+  "Testar de graça e rápido, e só começar a pagar se o link vender vales que eu não venderia sozinha.",
+  "Não ter mensalidade e pagar só uma taxa pequena quando vender um vale.",
+  "Um plano grátis, sem mensalidade, que só cobre uma taxa pequena quando eu vender um vale.",
+  "O Pix ser confirmado sozinho e o vale ir direto para o presenteado, sem eu precisar conferir nada.",
+  "Pagar só nos meses em que eu vender, sem mensalidade nos meses parados.",
+  "Não ter mensalidade: ser grátis ou cobrar só uma taxa pequena quando eu vender um vale.",
+  "Testar de graça numa data forte, tipo Dia das Mães, e ver que acabou a confusão de saldo e prazo sem complicar o balcão, por um preço perto de R$ 39.",
+  "Vir integrado ao PDV que já uso, ou não ter mensalidade e cobrar só quando vender um vale.",
+  "Não ter mensalidade e cobrar só uma taxa pequena quando eu vender um vale.",
+  "Não ter mensalidade, só pagar uma pequena taxa quando o vale for vendido.",
+  "Cobrar só quando vender, sem mensalidade nos meses parados.",
+  "Um plano por volta de R$ 29 a R$ 39 por mês, ou cobrança só quando vender vale.",
+  "O Pix ser confirmado sozinho e o vale sair na hora, sem eu fazer nada, podendo pagar só nos meses em que eu vendo.",
+  "O Pix ser confirmado sozinho e o vale sair para o presenteado sem eu precisar mexer.",
+  "Se não tivesse mensalidade e eu só pagasse um valor pequeno nos meses em que o link realmente vendesse vale.",
+  "Se não tivesse mensalidade nos meses sem venda, cobrando só um valor pequeno quando eu vender um vale.",
+  "Não ter mensalidade e pagar só uma taxa pequena quando eu vender um vale."
  ],
  "purchases_first_month_per_buyer": null,
  "price_answers": 20
