@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Tenho poucos vencimentos por ano e já anoto na minha planilha. Não vejo por que pagar mensalidade pra isso, ainda mais ganhando o que eu ganho.",
+  "objection": "Tenho poucos vencimentos por ano pra ficar pagando todo mês, e o aviso é por e-mail, mas eu resolvo quase tudo pelo WhatsApp.",
+  "would_change_my_mind": "Se os 10 itens grátis já dessem conta e o aviso chegasse no WhatsApp eu usaria de graça; pra pagar, só se fosse um valor pequeno cobrado uma vez por ano.",
+  "price_too_cheap": 2,
+  "price_cheap": 4.9,
+  "price_expensive": 9.9,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Marco",
+  "age": 28,
+  "segment": "MEI ou autônomo",
+  "income": 7000,
+  "behaviour": "caça preço",
+  "behaviour_how": "cota com vários antes de renovar, pelo WhatsApp",
+  "objection": "tenho poucos vencimentos por ano para pagar mensalidade",
+  "habit": "guarda notas e apólices no e-mail"
+ },
+ {
+  "id": "P002",
+  "name": "Kofi",
+  "age": 42,
+  "segment": "MEI ou autônomo",
+  "income": 3000,
+  "behaviour": "usa agenda do celular",
+  "behaviour_how": "põe lembrete no Google Agenda quando lembra",
+  "objection": "o corretor e a certificadora já me avisam",
+  "habit": "paga o DAS pelo app do governo"
+ },
+ {
+  "id": "P003",
+  "name": "Pablo",
+  "age": 34,
+  "segment": "MEI ou autônomo",
+  "income": 8000,
+  "behaviour": "usa planilha",
+  "behaviour_how": "anota datas numa planilha que atualiza de vez em quando",
+  "objection": "tenho poucos vencimentos por ano para pagar mensalidade",
+  "habit": "paga o DAS pelo app do governo"
+ },
+ {
+  "id": "P004",
+  "name": "Mateo",
+  "age": 45,
+  "segment": "responsável pelas contas da família, sem empresa",
+  "income": 9000,
+  "behaviour": "usa agenda do celular",
+  "behaviour_how": "põe lembrete no Google Agenda quando lembra",
+  "objection": "não conheço essa marca",
+  "habit": "resolve quase tudo pelo WhatsApp"
+ },
+ {
+  "id": "P005",
+  "name": "Felix",
+  "age": 31,
+  "segment": "dono de pequeno comércio ou serviço com poucos funcionários",
+  "income": 10000,
+  "behaviour": "usa agenda do celular",
+  "behaviour_how": "põe lembrete no Google Agenda quando lembra",
+  "objection": "não vou ficar digitando tudo num app",
+  "habit": "resolve quase tudo pelo WhatsApp"
+ },
+ {
+  "id": "P006",
+  "name": "Ada",
+  "age": 30,
+  "segment": "responsável pelas contas da família, sem empresa",
+  "income": 10000,
+  "behaviour": "caça preço",
+  "behaviour_how": "cota com vários antes de renovar, pelo WhatsApp",
+  "objection": "não vou ficar digitando tudo num app",
+  "habit": "renova o seguro do carro com o mesmo corretor há anos"
+ },
+ {
+  "id": "P007",
+  "name": "Sol",
+  "age": 45,
+  "segment": "MEI ou autônomo",
+  "income": 4000,
+  "behaviour": "usa agenda do celular",
+  "behaviour_how": "põe lembrete no Google Agenda quando lembra",
+  "objection": "o corretor e a certificadora já me avisam",
+  "habit": "paga o DAS pelo app do governo"
+ },
+ {
+  "id": "P008",
+  "name": "Julian",
+  "age": 31,
+  "segment": "responsável pelas contas da família, sem empresa",
+  "income": 3000,
+  "behaviour": "deixa para a última hora",
+  "behaviour_how": "só lembra quando vence ou alguém cobra",
+  "objection": "não vou ficar digitando tudo num app",
+  "habit": "guarda notas e apólices no e-mail"
+ },
+ {
+  "id": "P009",
+  "name": "Kenji",
+  "age": 43,
+  "segment": "MEI ou autônomo",
+  "income": 5000,
+  "behaviour": "confia em quem vende",
+  "behaviour_how": "espera o corretor, o contador ou a certificadora avisar",
+  "objection": "não vou ficar digitando tudo num app",
+  "habit": "paga o DAS pelo app do governo"
+ },
+ {
+  "id": "P010",
+  "name": "Dev",
+  "age": 39,
+  "segment": "MEI ou autônomo",
+  "income": 8000,
+  "behaviour": "usa planilha",
+  "behaviour_how": "anota datas numa planilha que atualiza de vez em quando",
+  "objection": "tenho poucos vencimentos por ano para pagar mensalidade",
+  "habit": "renova o seguro do carro com o mesmo corretor há anos"
+ },
+ {
+  "id": "P011",
+  "name": "Tomas",
+  "age": 41,
+  "segment": "MEI ou autônomo",
+  "income": 3000,
+  "behaviour": "confia em quem vende",
+  "behaviour_how": "espera o corretor, o contador ou a certificadora avisar",
+  "objection": "não conheço essa marca",
+  "habit": "guarda notas e apólices no e-mail"
+ },
+ {
+  "id": "P012",
+  "name": "Keisha",
+  "age": 30,
+  "segment": "responsável pelas contas da família, sem empresa",
+  "income": 9000,
+  "behaviour": "caça preço",
+  "behaviour_how": "cota com vários antes de renovar, pelo WhatsApp",
+  "objection": "não conheço essa marca",
+  "habit": "resolve quase tudo pelo WhatsApp"
+ },
+ {
+  "id": "P013",
+  "name": "Harper",
+  "age": 41,
+  "segment": "dono de pequeno comércio ou serviço com poucos funcionários",
+  "income": 18000,
+  "behaviour": "deixa para a última hora",
+  "behaviour_how": "só lembra quando vence ou alguém cobra",
+  "objection": "o fornecedor vai me responder no WhatsApp, não num link",
+  "habit": "resolve quase tudo pelo WhatsApp"
+ },
+ {
+  "id": "P014",
+  "name": "Leah",
+  "age": 36,
+  "segment": "dono de pequeno comércio ou serviço com poucos funcionários",
+  "income": 10000,
+  "behaviour": "deixa para a última hora",
+  "behaviour_how": "só lembra quando vence ou alguém cobra",
+  "objection": "o fornecedor vai me responder no WhatsApp, não num link",
+  "habit": "resolve quase tudo pelo WhatsApp"
+ },
+ {
+  "id": "P015",
+  "name": "Andre",
+  "age": 42,
+  "segment": "responsável pelas contas da família, sem empresa",
+  "income": 9000,
+  "behaviour": "usa planilha",
+  "behaviour_how": "anota datas numa planilha que atualiza de vez em quando",
+  "objection": "não conheço essa marca",
+  "habit": "paga o DAS pelo app do governo"
+ },
+ {
+  "id": "P016",
+  "name": "Seth",
+  "age": 34,
+  "segment": "MEI ou autônomo",
+  "income": 5000,
+  "behaviour": "confia em quem vende",
+  "behaviour_how": "espera o corretor, o contador ou a certificadora avisar",
+  "objection": "o fornecedor vai me responder no WhatsApp, não num link",
+  "habit": "paga o DAS pelo app do governo"
+ },
+ {
+  "id": "P017",
+  "name": "Olivia",
+  "age": 41,
+  "segment": "dono de pequeno comércio ou serviço com poucos funcionários",
+  "income": 17000,
+  "behaviour": "usa agenda do celular",
+  "behaviour_how": "põe lembrete no Google Agenda quando lembra",
+  "objection": "o fornecedor vai me responder no WhatsApp, não num link",
+  "habit": "paga o DAS pelo app do governo"
+ },
+ {
+  "id": "P018",
+  "name": "Raj",
+  "age": 41,
+  "segment": "responsável pelas contas da família, sem empresa",
+  "income": 10000,
+  "behaviour": "deixa para a última hora",
+  "behaviour_how": "só lembra quando vence ou alguém cobra",
+  "objection": "o corretor e a certificadora já me avisam",
+  "habit": "resolve quase tudo pelo WhatsApp"
+ },
+ {
+  "id": "P019",
+  "name": "Ethan",
+  "age": 30,
+  "segment": "dono de pequeno comércio ou serviço com poucos funcionários",
+  "income": 14000,
+  "behaviour": "usa planilha",
+  "behaviour_how": "anota datas numa planilha que atualiza de vez em quando",
+  "objection": "tenho poucos vencimentos por ano para pagar mensalidade",
+  "habit": "resolve quase tudo pelo WhatsApp"
+ },
+ {
+  "id": "P020",
+  "name": "Oscar",
+  "age": 31,
+  "segment": "MEI ou autônomo",
+  "income": 3000,
+  "behaviour": "confia em quem vende",
+  "behaviour_how": "espera o corretor, o contador ou a certificadora avisar",
+  "objection": "tenho poucos vencimentos por ano para pagar mensalidade",
+  "habit": "renova o seguro do carro com o mesmo corretor há anos"
+ }
+]

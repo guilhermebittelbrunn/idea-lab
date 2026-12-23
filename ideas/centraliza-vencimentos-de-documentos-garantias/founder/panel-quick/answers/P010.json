@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Tenho poucos vencimentos por ano, anoto na planilha e o seguro do carro o corretor de sempre já resolve comigo. Não vou pagar mensalidade para isso.",
+  "objection": "Pagar todo mês para lembrar de meia dúzia de datas que cabem na planilha ou no alarme do celular, de graça.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

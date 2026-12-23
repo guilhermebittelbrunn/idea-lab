@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já ponho lembrete no Google Agenda de graça, e o DAS eu pago pelo app do governo. Não vou pagar mensalidade para digitar data em outro lugar.",
+  "objection": "O fornecedor vai me responder no WhatsApp, não num link. Aí o tal pedido de preço, que é o que faria valer os R$ 19,90, não funciona.",
+  "would_change_my_mind": "Se a resposta do fornecedor no próprio WhatsApp entrasse sozinha na comparação e eu visse que economizei no seguro mais do que paguei no ano.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 18
+}
