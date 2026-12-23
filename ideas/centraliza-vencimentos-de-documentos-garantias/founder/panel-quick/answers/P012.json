@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Data de vencimento eu anoto de graça na agenda do celular, e cotar eu já faço sozinha pelo WhatsApp. Não vou pagar R$ 9,90 todo mês por isso, e em casa nem passo muito de 10 itens.",
+  "objection": "Não conheço essa marca, vou ter que digitar tudo à mão e ainda o aviso chega por e-mail, que eu quase não olho.",
+  "would_change_my_mind": "Aviso pelo WhatsApp e o pedido de preço incluído no plano Casa, com prova de que os fornecedores respondem e que eu economizo mais do que pago.",
+  "price_too_cheap": 1.9,
+  "price_cheap": 4.9,
+  "price_expensive": 9.9,
+  "price_too_expensive": 15
+}

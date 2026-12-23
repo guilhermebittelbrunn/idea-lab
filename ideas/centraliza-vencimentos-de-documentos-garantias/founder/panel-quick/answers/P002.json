@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "O corretor e a certificadora já me avisam, e o resto eu ponho no Google Agenda de graça. Ganhando o que ganho, não pago mensalidade só pra me lembrarem de data.",
+  "objection": "Vou ter que digitar tudo, e se eu lembrar de digitar já dava pra pôr o lembrete na agenda do celular, sem pagar nada.",
+  "would_change_my_mind": "Se avisasse pelo WhatsApp e já puxasse sozinho as datas do meu MEI e dos documentos, sem eu digitar, por uns poucos reais.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}
