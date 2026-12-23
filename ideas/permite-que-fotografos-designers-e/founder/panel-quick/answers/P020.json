@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu entendo o problema, mas o que me trava é cobrar a rodada extra. Eu não consigo mandar um preço para um cliente que já acha que estou demorando, então o app não resolve o meu medo.",
+  "objection": "Se eu mostrar o preço da rodada extra para o cliente, ele some e eu perco o trabalho.",
+  "would_change_my_mind": "Ver outros freelancers da minha área dizendo que cobrar a rodada extra não fez o cliente sumir.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

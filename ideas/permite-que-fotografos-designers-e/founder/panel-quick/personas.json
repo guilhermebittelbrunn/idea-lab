@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Clara",
+  "age": 27,
+  "segment": "Editor de vídeo",
+  "income": 53000,
+  "behaviour": "Já usa ferramenta grátis",
+  "behaviour_how": "Usa plano grátis do Frame.io, Canva ou Drive e evita pagar.",
+  "objection": "O WhatsApp e o Drive já resolvem e não custam nada",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P002",
+  "name": "Fatima",
+  "age": 26,
+  "segment": "Designer gráfico ou de identidade",
+  "income": 63000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda a prévia no WhatsApp ou Drive e acha que resolve.",
+  "objection": "Não vou cobrar rodada extra, tenho medo de perder o cliente",
+  "habit": "você já refez uma peça de graça porque não anotou quantas rodadas tinham passado"
+ },
+ {
+  "id": "P003",
+  "name": "Aria",
+  "age": 45,
+  "segment": "Editor de vídeo",
+  "income": 39000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda a prévia no WhatsApp ou Drive e acha que resolve.",
+  "objection": "R$ 39 por mês pesa quando o mês é fraco",
+  "habit": "você atende poucos clientes por mês"
+ },
+ {
+  "id": "P004",
+  "name": "Hugo",
+  "age": 30,
+  "segment": "Social media",
+  "income": 56000,
+  "behaviour": "Desconfia de assinatura",
+  "behaviour_how": "Só paga se o retorno for claro no mês.",
+  "objection": "R$ 39 por mês pesa quando o mês é fraco",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P005",
+  "name": "Leila",
+  "age": 38,
+  "segment": "Designer gráfico ou de identidade",
+  "income": 42000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda a prévia no WhatsApp ou Drive e acha que resolve.",
+  "objection": "R$ 39 por mês pesa quando o mês é fraco",
+  "habit": "você recebe feedback em áudio e print rabiscado"
+ },
+ {
+  "id": "P006",
+  "name": "Mira",
+  "age": 35,
+  "segment": "Social media",
+  "income": 50000,
+  "behaviour": "Já usa ferramenta grátis",
+  "behaviour_how": "Usa plano grátis do Frame.io, Canva ou Drive e evita pagar.",
+  "objection": "O WhatsApp e o Drive já resolvem e não custam nada",
+  "habit": "você recebe feedback em áudio e print rabiscado"
+ },
+ {
+  "id": "P007",
+  "name": "Dev",
+  "age": 22,
+  "segment": "Editor de vídeo",
+  "income": 65000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda a prévia no WhatsApp ou Drive e acha que resolve.",
+  "objection": "Já existe plano grátis em outra ferramenta",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P008",
+  "name": "Yusuf",
+  "age": 22,
+  "segment": "Fotógrafo",
+  "income": 48000,
+  "behaviour": "Já usa ferramenta grátis",
+  "behaviour_how": "Usa plano grátis do Frame.io, Canva ou Drive e evita pagar.",
+  "objection": "Não vou cobrar rodada extra, tenho medo de perder o cliente",
+  "habit": "você atende poucos clientes por mês"
+ },
+ {
+  "id": "P009",
+  "name": "Ivy",
+  "age": 34,
+  "segment": "Designer gráfico ou de identidade",
+  "income": 54000,
+  "behaviour": "Desconfia de assinatura",
+  "behaviour_how": "Só paga se o retorno for claro no mês.",
+  "objection": "A cláusula no contrato já basta",
+  "habit": "você atende poucos clientes por mês"
+ },
+ {
+  "id": "P010",
+  "name": "Ada",
+  "age": 36,
+  "segment": "Editor de vídeo",
+  "income": 37000,
+  "behaviour": "Organizado com contrato",
+  "behaviour_how": "Já escreve rodadas no orçamento e conta à mão.",
+  "objection": "Meu cliente não vai abrir link, vai mandar áudio do mesmo jeito",
+  "habit": "você já refez uma peça de graça porque não anotou quantas rodadas tinham passado"
+ },
+ {
+  "id": "P011",
+  "name": "Jordan",
+  "age": 35,
+  "segment": "Designer gráfico ou de identidade",
+  "income": 67000,
+  "behaviour": "Já usa ferramenta grátis",
+  "behaviour_how": "Usa plano grátis do Frame.io, Canva ou Drive e evita pagar.",
+  "objection": "Meu cliente não vai abrir link, vai mandar áudio do mesmo jeito",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P012",
+  "name": "Adrian",
+  "age": 21,
+  "segment": "Editor de vídeo",
+  "income": 56000,
+  "behaviour": "Sofre com alteração sem fim",
+  "behaviour_how": "Tem cliente que pede a sexta versão e não sabe cobrar.",
+  "objection": "Meu cliente não vai abrir link, vai mandar áudio do mesmo jeito",
+  "habit": "você atende poucos clientes por mês"
+ },
+ {
+  "id": "P013",
+  "name": "Ruby",
+  "age": 36,
+  "segment": "Fotógrafo",
+  "income": 51000,
+  "behaviour": "Evita confronto",
+  "behaviour_how": "Prefere fazer a alteração de graça a falar de dinheiro.",
+  "objection": "R$ 39 por mês pesa quando o mês é fraco",
+  "habit": "você atende poucos clientes por mês"
+ },
+ {
+  "id": "P014",
+  "name": "Priya",
+  "age": 29,
+  "segment": "Designer gráfico ou de identidade",
+  "income": 80000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Manda a prévia no WhatsApp ou Drive e acha que resolve.",
+  "objection": "O WhatsApp e o Drive já resolvem e não custam nada",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P015",
+  "name": "Zoe",
+  "age": 27,
+  "segment": "Editor de vídeo",
+  "income": 73000,
+  "behaviour": "Organizado com contrato",
+  "behaviour_how": "Já escreve rodadas no orçamento e conta à mão.",
+  "objection": "Não vou cobrar rodada extra, tenho medo de perder o cliente",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P016",
+  "name": "Sofia",
+  "age": 20,
+  "segment": "Social media",
+  "income": 42000,
+  "behaviour": "Sofre com alteração sem fim",
+  "behaviour_how": "Tem cliente que pede a sexta versão e não sabe cobrar.",
+  "objection": "O WhatsApp e o Drive já resolvem e não custam nada",
+  "habit": "você já refez uma peça de graça porque não anotou quantas rodadas tinham passado"
+ },
+ {
+  "id": "P017",
+  "name": "Bilal",
+  "age": 23,
+  "segment": "Designer gráfico ou de identidade",
+  "income": 40000,
+  "behaviour": "Evita confronto",
+  "behaviour_how": "Prefere fazer a alteração de graça a falar de dinheiro.",
+  "objection": "Não vou cobrar rodada extra, tenho medo de perder o cliente",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P018",
+  "name": "Raj",
+  "age": 25,
+  "segment": "Fotógrafo",
+  "income": 74000,
+  "behaviour": "Sofre com alteração sem fim",
+  "behaviour_how": "Tem cliente que pede a sexta versão e não sabe cobrar.",
+  "objection": "O WhatsApp e o Drive já resolvem e não custam nada",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P019",
+  "name": "Noor",
+  "age": 34,
+  "segment": "Designer gráfico ou de identidade",
+  "income": 39000,
+  "behaviour": "Sofre com alteração sem fim",
+  "behaviour_how": "Tem cliente que pede a sexta versão e não sabe cobrar.",
+  "objection": "Já existe plano grátis em outra ferramenta",
+  "habit": "você já cobrou cliente por Pix"
+ },
+ {
+  "id": "P020",
+  "name": "Zara",
+  "age": 29,
+  "segment": "Social media",
+  "income": 38000,
+  "behaviour": "Evita confronto",
+  "behaviour_how": "Prefere fazer a alteração de graça a falar de dinheiro.",
+  "objection": "Não vou cobrar rodada extra, tenho medo de perder o cliente",
+  "habit": "você já refez uma peça de graça porque não anotou quantas rodadas tinham passado"
+ }
+]
