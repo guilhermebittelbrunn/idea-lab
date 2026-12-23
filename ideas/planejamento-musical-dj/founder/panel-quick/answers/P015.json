@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu resolvo tudo no WhatsApp, por áudio e mensagem, e funciona há anos. Não vou pedir para o cliente abrir link e usar outro app, e no meu ritmo de poucos eventos por mês US$ 12 não se paga.",
+  "objection": "Não quero a marca de outro app na frente do meu cliente. Ele já fala comigo no WhatsApp, por que ia entrar num link e fazer tudo de novo?",
+  "would_change_my_mind": "Se o link saísse com o meu nome e a minha cara, sem marca de app, e se eu pudesse mandar o link pelo WhatsApp e o cliente respondesse ali mesmo.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 14
+}

@@ -1,0 +1,132 @@
+{
+ "business": "Roteiro Musical: assinatura para DJ de casamento e 15 anos",
+ "seed": 431556,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "DJ com eventos toda semana",
+   7,
+   0.0
+  ],
+  [
+   "DJ autônomo, poucos eventos por mês",
+   10,
+   0.0
+  ],
+  [
+   "Empresa de som e luz com equipe",
+   3,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Vive de indicação",
+   2,
+   0.0
+  ],
+  [
+   "Usa formulário grátis",
+   3,
+   0.0
+  ],
+  [
+   "Prefere software grátis",
+   4,
+   0.0
+  ],
+  [
+   "Tudo no WhatsApp",
+   5,
+   0.0
+  ],
+  [
+   "Já usa app de pedidos por QR",
+   2,
+   0.0
+  ],
+  [
+   "Profissional que investe em ferramentas",
+   3,
+   0.0
+  ],
+  [
+   "Pouco digital",
+   1,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$16,000 to $28,000",
+   7,
+   0.0
+  ],
+  [
+   "under $16,000",
+   6,
+   0.0
+  ],
+  [
+   "$28,000 and up",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   16,
+   [
+    "Já existe app de pedido por QR grátis e eu já tenho meu jeito de montar a lista com o cliente, por WhatsApp e planilha. Pagar R$ 59 por mês por algo que o cliente vai ver com a marca de outro não compensa.",
+    "Eu fecho cada evento com um áudio no WhatsApp e um formulário grátis, e funciona. Faço poucos eventos por mês, então o plano grátis de um evento ativo já me basta e eu não pagaria para trocar."
+   ],
+   [
+    "P001",
+    "P003"
+   ]
+  ],
+  [
+   "price",
+   4,
+   [
+    "Eu faço poucos eventos por mês e já resolvo com um formulário grátis e áudio no WhatsApp. Pagar mensalidade por isso não faz sentido; talvez eu use a versão grátis.",
+    "Eu fecho tudo por áudio no WhatsApp e já funciona. Pago US$ 12 por mês com poucos eventos? Não, uso o plano grátis ou o app de pedidos por QR que já é grátis."
+   ],
+   [
+    "P002",
+    "P012"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Poder colocar minha marca e meu logo no link do cliente e no QR, e ter o plano gratuito com mais de um evento ativo para eu testar num casamento de verdade.",
+  "Pagar só por evento, um valor pequeno, ou a versão grátis cobrir o PDF e o QR.",
+  "Um plano grátis que aceitasse mais de um evento ao mesmo tempo, ou o QR de pedidos funcionando de graça e mostrando que os convidados realmente usam.",
+  "Se o cliente pudesse mandar as músicas pelo próprio WhatsApp e isso virasse a lista sozinho, ou se o plano grátis cobrisse meu volume de eventos.",
+  "Poder pôr minha marca e meu logo na página do cliente e no QR, e receber os pedidos e a lista direto no WhatsApp sem instalar nada.",
+  "Cobrança por evento, uns US$ 3 só nos eventos que eu usar, em vez de mensalidade.",
+  "Se o link do cliente saísse com a minha marca e o plano grátis desse conta dos meus eventos da semana.",
+  "Pagar só por evento, ou um plano grátis que sirva de verdade para os meus eventos da semana, e o cliente preencher sem eu pedir.",
+  "Testar grátis num casamento real e ver que o cliente preenche sozinho e que me poupa pelo menos uma hora de conversa por evento.",
+  "Se o plano grátis cobrisse tudo que eu uso e o QR de pedidos na festa me poupasse trabalho de verdade, eu usaria de graça e só pagaria se o PDF e o calendário fizessem falta.",
+  "Um plano por evento ou pacote avulso barato, em vez de mensalidade.",
+  "Ficar grátis para sempre com o que eu uso, ou um preço bem menor só nos meses em que eu tenho mais de um evento.",
+  "Se o plano grátis cobrisse meus eventos de verdade e o pedido de música por QR na festa funcionasse sem eu ter que configurar nada.",
+  "Funcionar offline na festa e eu ver o link do cliente rodando num evento meu, de graça, antes de pagar.",
+  "Se o link saísse com o meu nome e a minha cara, sem marca de app, e se eu pudesse mandar o link pelo WhatsApp e o cliente respondesse ali mesmo.",
+  "Ver que clientes reais preenchem o link sozinhos e que o roteiro em PDF chega pronto para a equipe, tirando o retrabalho de montar a lista a mao.",
+  "Plano grátis com mais de um evento ativo e o PDF incluso, ou um preço por evento (tipo R$ 15) em vez de mensalidade.",
+  "Versão grátis de verdade, sem marca do app, com o meu nome na tela do cliente, e sem eu precisar criar conta.",
+  "Um plano grátis que deixasse usar mais de um evento por vez, ou um preço bem baixo, tipo por evento, só quando eu usar.",
+  "Poder colocar a minha marca no link e no QR, e um plano por evento ou anual mais barato em vez de mensalidade."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}
