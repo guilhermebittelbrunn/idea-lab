@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x3699">
+<title>Autorização de imagem para maquiadoras | Retratelia</title>
+<meta name="description" content="A cliente autoriza as fotos pelo celular e o seu portfólio mostra só o que ela liberou. Grátis para os 3 primeiros trabalhos.">
+<meta name="theme-color" content="#c4cbd2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: workbench · genre: editorial · theme: almanac (by request, from brand.md)
+ * paper: oklch(84% 0.012 245) · accent: oklch(45% 0.18 350) · display: Hanken Grotesk · body: Newsreader
+ * nav: linha única, nome com descritor e três links; ação só no hero · signature: a ficha da Juliana, com três fotos emolduradas e uma riscada · states: padrão
+ * axes: mid/grotesk-sans/chromatic-magenta · posture: restrained · contrast: pass · v2.0.0 · imagery: product sample in hero, cliente and retirada · hero: stage */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: E, tabela de preço seca; os valores em mono grande carregam a seção */
+
+body { color: var(--color-ink-2); } strong { font-weight: 500; color: var(--color-ink); }
+button, a, label { touch-action: manipulation; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); font-family: var(--font-display); font-size: var(--text-md); font-weight: 500; line-height: 1.2; white-space: nowrap; text-align: center; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-accent-2); }
+.btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; }
+.btn--block { width: 100%; }
+.actions { display: grid; gap: var(--space-xs); }
+.link { color: var(--color-ink); text-decoration-color: var(--color-accent); }
+.link:hover { text-decoration-thickness: 2px; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); line-height: 1.45; }
+.num { font-family: var(--font-outlier); font-size: 0.92em; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.sheet { background: var(--color-sheet); border-top: var(--rule-bar) solid var(--color-ink); padding: var(--space-md); }
+.shot { display: block; margin: 0; aspect-ratio: 4 / 3; }
+.is-ok .shot { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+.is-no .shot > img { filter: grayscale(1); opacity: 0.4; }
+.is-no .shot::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(to top right, transparent calc(50% - 1px), var(--color-ink) calc(50% - 1px), var(--color-ink) calc(50% + 1px), transparent calc(50% + 1px)); }
+.verdict { font-family: var(--font-display); font-weight: 600; font-size: var(--text-md); line-height: 1.25; color: var(--color-ink); }
+.is-ok .verdict { color: var(--color-accent); }
+.places { margin: 0; font-size: var(--text-sm); line-height: 1.3; }
+.places > div { display: flex; justify-content: space-between; gap: var(--space-xs); padding: var(--space-2xs) 0; border-top: var(--rule-hair) solid var(--color-rule); }
+.places dt { color: var(--color-muted); } .places dd { margin: 0; font-weight: 500; color: var(--color-ink); }
+.contact { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-md); }
+.contact > li { display: grid; gap: var(--space-xs); align-content: start; min-width: 0; }
+.field { display: grid; gap: var(--space-2xs); }
+.field > label, .legend { font-family: var(--font-display); font-weight: 500; font-size: var(--text-sm); color: var(--color-ink); }
+.input { width: 100%; min-height: 44px; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-muted); border-radius: 0; background: var(--color-sheet); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); }
+.input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.input[aria-invalid="true"] { border-color: var(--color-error); }
+textarea.input { min-height: 116px; line-height: 1.45; resize: vertical; }
+.error-text { font-size: var(--text-sm); color: var(--color-error); font-weight: 500; }
+.check { display: flex; align-items: center; gap: var(--space-xs); min-height: 44px; cursor: pointer; }
+.check input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--color-accent); }
+.skeleton { background: var(--color-paper-3); }
+.credits { font-size: var(--text-xs); line-height: 1.5; color: var(--color-muted); }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-accent-ink); }
+.skip:focus-visible { top: var(--space-md); }
+
+:root { --container: 1280px; --text-display: 4.25rem; --text-section: 2.75rem; --text-lead: 1.3rem; }
+h1 { max-width: 11ch; letter-spacing: -0.035em; line-height: 0.98; } h2 { max-width: 18ch; }
+.nav { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: var(--space-lg); }
+.mark { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; color: var(--color-ink); text-decoration: none; }
+.brand { display: flex; align-items: baseline; gap: var(--space-sm); }
+.nav nav { display: flex; align-items: center; gap: var(--space-lg); } .nav nav a:not(.btn) { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--font-display); font-weight: 500; color: var(--color-ink); text-decoration: none; } .nav nav a:not(.btn):hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; min-height: 760px; padding-block: var(--space-lg) var(--space-2xl); }
+.hero-text { display: grid; gap: var(--space-lg); justify-items: start; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-lg); }
+.cta .btn { min-height: 52px; }
+.ficha { padding: var(--space-md) var(--space-lg) var(--space-lg); display: grid; gap: var(--space-md); }
+.ficha header { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); }
+.ficha .shot { aspect-ratio: 16 / 9; } .contact { gap: var(--space-lg); }
+.client { background: var(--color-paper-2); padding-block: var(--section-gap-s); border-top: var(--rule-bar) solid var(--color-rule-2); }
+.split { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; }
+.say { display: grid; gap: var(--space-lg); }
+.pick { display: grid; gap: var(--space-sm); margin: 0; min-width: 0; padding: var(--space-lg); }
+.pick .shot { aspect-ratio: 3 / 2; } .where { display: flex; gap: var(--space-xl); }
+.both { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-sm); }
+.back { background: var(--color-ink); color: var(--color-paper); padding-block: var(--section-gap-s); } .back h2 { color: var(--color-accent-ink); }
+.log { margin: 0; border-top: var(--rule-bar) solid var(--color-paper-3); } .log > div { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: var(--space-2xl); padding: var(--space-md) 0; border-bottom: var(--rule-hair) solid var(--color-muted); } .log dt { font-family: var(--font-display); font-weight: 600; color: var(--color-accent-ink); } .log dd { margin: 0; }
+.back .shot { aspect-ratio: 3 / 2; } .back .is-no .shot::after { background: linear-gradient(to top right, transparent calc(50% - 1px), var(--color-accent-ink) calc(50% - 1px), var(--color-accent-ink) calc(50% + 1px), transparent calc(50% + 1px)); }
+.price { padding-block: var(--section-gap); display: grid; gap: var(--space-xl); }
+.plans { width: 100%; border-collapse: collapse; } .plans th, .plans td { text-align: left; padding: var(--space-md) var(--space-lg) var(--space-md) 0; vertical-align: baseline; } .plans tbody tr > * { border-top: var(--rule-hair) solid var(--color-rule); } .plans thead th { border-bottom: var(--rule-bar) solid var(--color-rule-2); font-family: var(--font-display); font-weight: 600; font-size: var(--text-lg); color: var(--color-ink); } .plans tbody th { font-weight: 500; color: var(--color-muted); } .plans td { color: var(--color-ink); }
+.fig { font-family: var(--font-outlier); font-weight: 500; font-size: 2.6rem; letter-spacing: -0.06em; font-variant-numeric: tabular-nums; line-height: 1; }
+.asks { padding-block: 0 var(--section-gap); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); }
+.qa { margin: 0; border-top: var(--rule-bar) solid var(--color-rule-2); } .qa > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); padding: var(--space-md) 0; border-bottom: var(--rule-hair) solid var(--color-rule); } .qa dt { font-family: var(--font-display); font-weight: 600; color: var(--color-ink); } .qa dd { margin: 0; }
+.foot { background: var(--color-paper-2); border-top: var(--rule-bar) solid var(--color-rule-2); padding-block: var(--space-xl); } .foot .container { display: grid; gap: var(--space-lg); } .foot-top { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); } .foot nav { display: flex; gap: var(--space-lg); } .foot nav a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 60rem) { :root { --text-display: 3rem; --text-section: 2rem; } .hero, .split, .asks { grid-template-columns: minmax(0, 1fr); } .hero { min-height: 0; } .brand p, .nav nav a:not(.btn) { display: none; } .foot-top { display: grid; } }
+@media (max-width: 40rem) { .qa > div, .log > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); } .where { gap: var(--space-md); } .both { grid-template-columns: minmax(0, 1fr); } .plans { table-layout: fixed; font-size: var(--text-sm); } .plans th, .plans td { padding-right: var(--space-xs); } .plans .btn { padding-inline: var(--space-xs); font-size: var(--text-sm); white-space: normal; } .fig { font-size: 1.2rem; } .where { flex-wrap: wrap; } .ficha, .pick { padding-inline: var(--space-md); } .foot nav { flex-wrap: wrap; } }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="container nav"><div class="brand"><a class="mark" href="/" translate="no">Retratelia</a><p class="small muted">Portfólio e autorização de imagem para maquiadoras</p></div><nav aria-label="Principal"><a href="#preco">Preço</a><a href="/modelo-autorizacao-imagem-maquiagem">Modelo grátis</a><a href="/entrar">Entrar</a></nav></header>
+<main id="conteudo">
+<section class="container hero"><div class="hero-text"><h1>Só entra a foto que a cliente autorizou.</h1><p class="lead">Você manda um link no WhatsApp e ela escolhe onde cada foto aparece.</p><div class="cta"><a class="btn btn--primary" href="/criar-conta">Criar meu portfólio grátis</a><a class="link" href="/modelo-autorizacao-imagem-maquiagem">Baixar o modelo de autorização</a></div></div>
+<div class="sheet ficha"><header><p class="verdict">Juliana Prado</p><p class="small muted">Noiva, <span class="num">12/12/2026</span></p></header><ul class="contact"><li class="is-ok"><figure class="shot" data-slot="foto-1" data-kind="product" data-alt="Noiva de renda segurando o buquê, do pescoço para baixo"><img src="photos/buque-renda.jpg" width="900" height="600" alt="Noiva de renda segurando o buquê, do pescoço para baixo" style="object-position: 50% 50%"></figure><p class="verdict">Foto 1: autorizada</p><dl class="places"><div><dt>Portfólio</dt><dd>Sim</dd></div><div><dt>Instagram</dt><dd>Sim</dd></div><div><dt>TikTok</dt><dd>Sim</dd></div></dl></li><li class="is-ok"><figure class="shot" data-slot="foto-2" data-kind="product" data-alt="Olho maquiado de perfil, com cílios longos"><img src="photos/olho.jpg" width="900" height="674" alt="Olho maquiado de perfil, com cílios longos" style="object-position: 70% 60%"></figure><p class="verdict">Foto 2: autorizada</p><dl class="places"><div><dt>Portfólio</dt><dd>Sim</dd></div><div><dt>Instagram</dt><dd>Sim</dd></div><div><dt>TikTok</dt><dd>Não</dd></div></dl></li><li class="is-ok"><figure class="shot" data-slot="foto-3" data-kind="product" data-alt="Boca com batom rosado, de perto"><img src="photos/boca.jpg" width="800" height="1066" alt="Boca com batom rosado, de perto" style="object-position: 50% 62%"></figure><p class="verdict">Foto 3: autorizada</p><dl class="places"><div><dt>Portfólio</dt><dd>Sim</dd></div><div><dt>Instagram</dt><dd>Não</dd></div><div><dt>TikTok</dt><dd>Não</dd></div></dl></li><li class="is-no"><figure class="shot" data-slot="foto-4" data-kind="product" data-alt="Olho fechado, com os cílios de perto"><img src="photos/cilios.jpg" width="800" height="600" alt="Olho fechado, com os cílios de perto" style="object-position: 50% 50%"></figure><p class="verdict">Foto 4: não autorizada</p><dl class="places"><div><dt>Portfólio</dt><dd>Não</dd></div><div><dt>Instagram</dt><dd>Não</dd></div><div><dt>TikTok</dt><dd>Não</dd></div></dl></li></ul></div></section>
+<section class="client"><div class="container split"><div class="sheet pick is-ok" role="group" aria-label="Exemplo da página que a cliente recebe"><figure class="shot" data-slot="cliente" data-kind="product" data-alt="Olho maquiado de perfil, com cílios longos"><img src="photos/olho.jpg" width="900" height="674" alt="Olho maquiado de perfil, com cílios longos" style="object-position: 70% 60%"></figure><p class="verdict">Foto 2</p><div class="where"><label class="check"><input type="checkbox" name="demo" value="Portfólio" checked>Portfólio</label><label class="check"><input type="checkbox" name="demo" value="Instagram" checked>Instagram</label><label class="check"><input type="checkbox" name="demo" value="TikTok">TikTok</label></div><div class="both"><button class="btn" type="button">Enviar minhas escolhas</button><button class="btn" type="button">Não autorizar nenhuma</button></div></div>
+<div class="say"><h2>Ela decide pelo celular, sem criar conta</h2><p class="lead">O link abre com o seu nome e a sua foto. Tudo começa desmarcado, e dizer não é tão fácil quanto dizer sim.</p></div></div></section>
+<section class="back"><div class="container split"><div class="say"><h2>Mudou de ideia? A foto sai do portfólio na hora</h2><dl class="log"><div><dt>Portfólio</dt><dd>Sai sozinha, assim que a cliente salva a resposta nova.</dd></div><div><dt>Instagram</dt><dd>Quem apaga é você. Avisamos qual foto e em que rede.</dd></div><div><dt>Termo</dt><dd>As duas respostas ficam guardadas, com data e hora.</dd></div></dl></div><div class="is-no"><figure class="shot" data-slot="retirada" data-kind="product" data-alt="Buquê da noiva no campo"><img src="photos/buque-campo.jpg" width="800" height="534" alt="Buquê da noiva no campo" style="object-position: 50% 50%"></figure></div></div></section>
+<section class="container price" id="preco"><h2>Comece com três trabalhos, sem pagar</h2>
+<table class="plans"><thead><tr><th scope="col"><span class="visually-hidden">O que inclui</span></th><th scope="col">Grátis</th><th scope="col">Pago</th></tr></thead><tbody>
+<tr><th scope="row">Por mês</th><td><span class="fig">R$&nbsp;0</span></td><td><span class="fig">R$&nbsp;39,90</span></td></tr>
+<tr><th scope="row">Trabalhos</th><td>Até 3</td><td>Sem limite</td></tr>
+<tr><th scope="row">Autorizações</th><td>Até 5 no total</td><td>Sem limite</td></tr>
+<tr><th scope="row">Termo</th><td>Na tela</td><td>Na tela e em PDF</td></tr>
+<tr><th scope="row">Portfólio</th><td>Com a marca Retratelia</td><td>Só com o seu nome</td></tr>
+<tr><th scope="row">Compromisso</th><td>Sem cartão</td><td>Sem fidelidade, devolução em 30 dias</td></tr>
+<tr><td></td><td><a class="btn" href="/criar-conta">Começar grátis</a></td><td><a class="btn" href="/criar-conta?plano=pago">Assinar o pago</a></td></tr></tbody></table></section>
+<section class="container asks"><h2>O que ele não faz</h2><dl class="qa"><div><dt>Me protege de processo?</dt><dd>Não prometemos isso. Você guarda o que a cliente aceitou, quando e para onde.</dd></div><div><dt>Apaga meu post no Instagram?</dt><dd>Não. A lista do que apagar chega para você.</dd></div><div><dt>Tem agenda e contrato?</dt><dd>Não. É portfólio e autorização de imagem.</dd></div><div><dt>Serve para menor de idade?</dt><dd>Ainda não. A página não aceita a resposta.</dd></div></dl></section>
+</main>
+<footer class="foot"><div class="container"><div class="foot-top"><p class="mark" translate="no">Retratelia</p><nav aria-label="Rodapé"><a class="link" href="/posso-postar-foto-de-cliente">Posso postar foto de cliente?</a><a class="link" href="/termos">Termos de uso</a><a class="link" href="/privacidade">Privacidade</a></nav></div><p class="credits" data-credits>Fotos de exemplo, do Wikimedia Commons, recortadas: <a href="https://commons.wikimedia.org/wiki/File:22%2C_Bridal_bouquet_%28Unsplash%29.jpg">Alvin Mahmudov (CC0)</a>, <a href="https://commons.wikimedia.org/wiki/File:Eye_makeup.jpg">Esra (uso livre)</a>, <a href="https://commons.wikimedia.org/wiki/File:Beautiful_lips.jpg">Gilberto Santa Rosa (CC BY 2.0)</a>, <a href="https://commons.wikimedia.org/wiki/File:Closed_human_eye%2C_superior_view.jpg">Rapidreflex (CC BY-SA 4.0)</a>, <a href="https://commons.wikimedia.org/wiki/File:Bridal_bouquet_%28Unsplash%29.jpg">Tamara Menzi (CC0)</a>. Nomes e datas são fictícios.</p></div></footer>
+</body>
+</html>

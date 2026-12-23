@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="390x2725">
+<title>Meu portfólio | Retratelia</title>
+<meta name="description" content="Edite sua página pública e copie o link para a bio.">
+<meta name="theme-color" content="#c4cbd2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: editorial · theme: almanac (by request, from brand.md)
+ * paper: oklch(84% 0.012 245) · accent: oklch(45% 0.18 350) · display: Hanken Grotesk · body: Newsreader
+ * nav: barra simples com Trabalhos e Portfólio · signature: o endereço da bio com a tira de fotos que as clientes liberaram · states: preenchido, salvando, salvo, endereço usado, vazio, carregando, erro
+ * axes: mid/grotesk-sans/chromatic-magenta · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: E, tela de perfil comum; abre pelo link e pelas fotos no ar */
+
+body { color: var(--color-ink-2); } strong { font-weight: 500; color: var(--color-ink); }
+button, a, label { touch-action: manipulation; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); font-family: var(--font-display); font-size: var(--text-md); font-weight: 500; line-height: 1.2; white-space: nowrap; text-align: center; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-3); }
+.btn:active { transform: scale(0.97); }
+.btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-accent-2); }
+.btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; }
+.btn--block { width: 100%; }
+.actions { display: grid; gap: var(--space-xs); }
+.link { color: var(--color-ink); text-decoration-color: var(--color-accent); }
+.link:hover { text-decoration-thickness: 2px; }
+.muted { color: var(--color-muted); }
+.small { font-size: var(--text-sm); line-height: 1.45; }
+.num { font-family: var(--font-outlier); font-size: 0.92em; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.sheet { background: var(--color-sheet); border-top: var(--rule-bar) solid var(--color-ink); padding: var(--space-md); }
+.shot { display: block; margin: 0; aspect-ratio: 4 / 3; }
+.is-ok .shot { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+.is-no .shot > img { filter: grayscale(1); opacity: 0.4; }
+.is-no .shot::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(to top right, transparent calc(50% - 1px), var(--color-ink) calc(50% - 1px), var(--color-ink) calc(50% + 1px), transparent calc(50% + 1px)); }
+.verdict { font-family: var(--font-display); font-weight: 600; font-size: var(--text-md); line-height: 1.25; color: var(--color-ink); }
+.is-ok .verdict { color: var(--color-accent); }
+.places { margin: 0; font-size: var(--text-sm); line-height: 1.3; }
+.places > div { display: flex; justify-content: space-between; gap: var(--space-xs); padding: var(--space-2xs) 0; border-top: var(--rule-hair) solid var(--color-rule); }
+.places dt { color: var(--color-muted); } .places dd { margin: 0; font-weight: 500; color: var(--color-ink); }
+.contact { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-md); }
+.contact > li { display: grid; gap: var(--space-xs); align-content: start; min-width: 0; }
+.field { display: grid; gap: var(--space-2xs); }
+.field > label, .legend { font-family: var(--font-display); font-weight: 500; font-size: var(--text-sm); color: var(--color-ink); }
+.input { width: 100%; min-height: 44px; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-muted); border-radius: 0; background: var(--color-sheet); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); }
+.input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.input[aria-invalid="true"] { border-color: var(--color-error); }
+textarea.input { min-height: 116px; line-height: 1.45; resize: vertical; }
+.error-text { font-size: var(--text-sm); color: var(--color-error); font-weight: 500; }
+.check { display: flex; align-items: center; gap: var(--space-xs); min-height: 44px; cursor: pointer; }
+.check input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--color-accent); }
+.skeleton { background: var(--color-paper-3); }
+.credits { font-size: var(--text-xs); line-height: 1.5; color: var(--color-muted); }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-accent-ink); }
+.skip:focus-visible { top: var(--space-md); }
+
+body { padding-bottom: var(--space-xl); }
+.wrap { width: 100%; max-width: 40rem; margin-inline: auto; padding-inline: var(--space-md); }
+main.wrap { display: grid; gap: var(--space-lg); padding-block: var(--space-lg); }
+main.wrap > * { min-width: 0; }
+.stack { display: grid; gap: var(--space-md); min-width: 0; } .stack-s { display: grid; gap: var(--space-2xs); }
+.bar { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 60px; }
+.mark { font-family: var(--font-display); font-weight: 600; font-size: var(--text-lg); color: var(--color-ink); text-decoration: none; }
+.bar nav { display: flex; align-items: center; gap: var(--space-md); }
+.bar nav a { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--font-display); font-weight: 500; color: var(--color-muted); text-decoration: none; }
+.bar nav a:hover { color: var(--color-ink); }
+.bar nav a[aria-current] { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
+.face { width: 36px; height: 36px; padding: 0; border: 0; background: var(--color-paper-3); cursor: pointer; overflow: hidden; }
+.face img { width: 100%; height: 100%; object-fit: cover; }
+.states { border-top: var(--rule-bar) solid var(--color-rule-2); margin-top: var(--space-xl); padding-top: var(--space-md); display: grid; gap: var(--space-xl); }
+.states > section { display: grid; gap: var(--space-sm); min-width: 0; }
+.states > section > h3 { padding-bottom: var(--space-2xs); border-bottom: var(--rule-hair) solid var(--color-rule-2); color: var(--color-muted); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; }
+.states h4 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: var(--text-lg); line-height: 1.2; color: var(--color-ink); text-wrap: balance; }
+.todo { list-style: none; margin: 0; padding: 0; } .todo li { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: var(--space-sm); padding: var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); align-items: start; }
+.todo .shot { aspect-ratio: 1; }
+
+form { display: grid; gap: var(--space-lg); }
+.addr { display: grid; gap: var(--space-xs); } .addr p { overflow-wrap: anywhere; font-family: var(--font-display); font-weight: 600; font-size: var(--text-lg); color: var(--color-ink); }
+.strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-xs); } .strip .shot { aspect-ratio: 3 / 4; }
+.me { display: flex; align-items: center; gap: var(--space-md); } .me img { width: 72px; height: 72px; object-fit: cover; }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="bar"><div class="wrap"><a class="mark" href="/trabalhos" translate="no">Retratelia</a><nav aria-label="Principal"><a href="/trabalhos">Trabalhos</a><a href="/portfolio" aria-current="page">Portfólio</a><button class="face" type="button" aria-label="Conta de Ana Moreira"><img src="photos/pincel.jpg" width="700" height="468" alt=""></button></nav></div></header><main class="wrap" id="conteudo">
+<h1>Meu portfólio</h1>
+<section class="sheet stack"><div class="addr"><p translate="no">retratelia.com/p/ana-moreira</p><button class="btn" type="button">Copiar endereço</button></div>
+<ul class="strip" aria-label="Fotos no portfólio"><li><figure class="shot" data-slot="foto" data-kind="product" data-alt="Olho maquiado de perfil, com cílios longos"><img src="photos/olho.jpg" width="900" height="674" alt="Olho maquiado de perfil, com cílios longos" style="object-position: 70% 60%"></figure></li><li><figure class="shot" data-slot="foto" data-kind="product" data-alt="Boca com batom rosado, de perto"><img src="photos/boca.jpg" width="800" height="1066" alt="Boca com batom rosado, de perto" style="object-position: 50% 62%"></figure></li><li><figure class="shot" data-slot="foto" data-kind="product" data-alt="Buquê sobre o vestido de tule"><img src="photos/buque-vestido.jpg" width="800" height="1226" alt="Buquê sobre o vestido de tule" style="object-position: 50% 30%"></figure></li><li><figure class="shot" data-slot="foto" data-kind="product" data-alt="Noiva de renda segurando o buquê, do pescoço para baixo"><img src="photos/buque-renda.jpg" width="900" height="600" alt="Noiva de renda segurando o buquê, do pescoço para baixo" style="object-position: 50% 50%"></figure></li></ul>
+<p class="small">4 fotos no ar, de 2 clientes. Elas entram e saem pela resposta das clientes, não por aqui. <a class="link" href="/p/ana-moreira">Ver como fica</a></p></section>
+<form action="#"><h2>Quem é você</h2>
+<div class="me"><img src="photos/pincel.jpg" width="700" height="468" alt="Sua foto de perfil atual"><div class="stack-s"><button class="btn" type="button">Trocar foto</button></div></div>
+<div class="field"><label for="nome">Nome profissional</label><input class="input" id="nome" name="nome" autocomplete="organization" value="Ana Moreira"></div><div class="field"><label for="cidade">Cidade</label><input class="input" id="cidade" name="cidade" autocomplete="address-level2" value="Campinas, SP"></div><div class="field"><label for="whats">WhatsApp</label><input class="input" id="whats" name="whats" autocomplete="tel" type="tel" inputmode="tel" value="(19) 90000-0000"><p class="small muted">É para cá que o botão do portfólio leva.</p></div><div class="field"><label for="insta">Instagram</label><input class="input" id="insta" name="insta" autocomplete="off" spellcheck="false" value="@anamoreira.exemplo"></div>
+<div class="field"><label for="bio">Apresentação</label><textarea class="input" id="bio" name="bio" aria-describedby="bio-h" autocomplete="off">Maquiadora de noivas e festas em Campinas. Pele leve, olho marcado e tempo de sobra para o véu.</textarea><p class="small muted" id="bio-h"><span class="num">95</span> de <span class="num">280</span> caracteres</p></div>
+<div class="field"><label for="serv">Serviços, um por linha</label><textarea class="input" id="serv" name="servicos" autocomplete="off">Noiva, com teste antes
+Madrinhas e mães
+Formatura
+Festa e ensaio</textarea></div>
+<button class="btn btn--primary btn--block" type="submit">Salvar alterações</button></form>
+<div class="states"><h2>Outros estados desta tela</h2><section><h3>Salvando</h3><button class="btn btn--primary btn--block" type="button" aria-disabled="true" aria-busy="true">Salvando…</button></section><section><h3>Salvo</h3><p role="status"><strong>Alterações salvas.</strong> O portfólio já mostra a versão nova.</p></section><section><h3>Endereço já usado</h3><div class="field"><label for="end">Endereço do portfólio</label><input class="input" id="end" name="endereco" autocomplete="off" spellcheck="false" value="ana" aria-invalid="true" aria-describedby="end-e"><p class="error-text" id="end-e">Outra pessoa já usa “ana”. Tente “ana-moreira” ou “ana-campinas”.</p></div></section><section><h3>Nenhuma foto no ar</h3><div class="stack"><div class="stack-s"><h4>Seu portfólio espera a primeira resposta</h4><p>Envie um link de autorização. A foto aprovada aparece aqui sozinha.</p></div><a class="btn" href="/trabalhos/novo">Criar um trabalho</a></div></section><section><h3>Carregando</h3><div class="stack" role="status" aria-label="Carregando o portfólio…"><div class="skeleton" style="height: 44px"></div><div class="skeleton" style="height: 96px"></div></div></section><section><h3>Erro</h3><div class="stack" role="alert"><div class="stack-s"><h4>Não deu para salvar</h4><p>O que você escreveu continua nos campos.</p></div><button class="btn" type="button">Salvar de novo</button></div></section></div><p class="credits" data-credits>Fotos de exemplo, do Wikimedia Commons, recortadas: <a href="https://commons.wikimedia.org/wiki/File:Eye_makeup.jpg">Esra (uso livre)</a>, <a href="https://commons.wikimedia.org/wiki/File:Beautiful_lips.jpg">Gilberto Santa Rosa (CC BY 2.0)</a>, <a href="https://commons.wikimedia.org/wiki/File:Bride_with_a_regal_bouquet_%28Unsplash%29.jpg">Beatriz Pérez Moya (CC0)</a>, <a href="https://commons.wikimedia.org/wiki/File:22%2C_Bridal_bouquet_%28Unsplash%29.jpg">Alvin Mahmudov (CC0)</a>, <a href="https://commons.wikimedia.org/wiki/File:A_hand_confidently_holds_a_makeup_brush.jpg">Shixart1985 (CC BY 2.0)</a>. Nomes e datas são fictícios.</p></main>
+</body>
+</html>
