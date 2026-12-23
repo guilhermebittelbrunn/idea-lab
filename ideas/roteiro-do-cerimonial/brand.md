@@ -2,48 +2,47 @@
 etapa: brand
 veredito: continue
 data: 2026-12-23
-resumo: "Falta confirmar o nome. Cerimora, o escolhido, soa igual a Ceremora, empresa suíça de convites digitais de casamento. Recomendado agora: Enlacora, com .com, .com.br, .app e perfis livres e nenhuma marca igual no Brasil, no México e nos EUA. Voz, cores e fonte estão prontas."
+resumo: "Aprovada: o produto se chama Cerimelia. Domínios livres nos sete endereços checados e nenhuma marca igual no Brasil, no México e nos EUA; faltam a União Europeia e a base mundial. No TikTok o perfil será cerimeliaapp. Voz, cores e fonte estão prontas."
 ---
 
-# Marca: nome em escolha (recomendado: Enlacora)
+# Marca: Cerimelia
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-23
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-23
 >
-> Falta confirmar o nome. Cerimora, o escolhido, soa igual a Ceremora, empresa suíça de convites digitais de casamento. Recomendado agora: Enlacora, com .com, .com.br, .app e perfis livres e nenhuma marca igual no Brasil, no México e nos EUA. Voz, cores e fonte estão prontas.
+> Aprovada: o produto se chama Cerimelia. Domínios livres nos sete endereços checados e nenhuma marca igual no Brasil, no México e nos EUA; faltam a União Europeia e a base mundial. No TikTok o perfil será cerimeliaapp. Voz, cores e fonte estão prontas.
 >
-> **Próximo passo:** confirmar o nome na pergunta do board. Com a resposta, a etapa grava o nome aqui e no `kickoff.json`, e as Telas usam a marca.
+> **Próximo passo:** as Telas desenham o MVP com este nome, o tema Ink e as cores abaixo.
 
 ## Nome
 
-Em 2026-12-23 a resposta no board foi **Cerimora**. Ao conferir o nome de novo antes de gravar, apareceu um problema que a primeira lista não mostrava, porque ela só procurou a grafia exata:
-
-- [Ceremora](https://ceremora.com/) vende convites digitais de casamento com portal de convidados, a partir de CHF 190. O site é suíço e tem versão em inglês; o domínio foi registrado em 2026-10-21.
-- [Ceremora Event](https://www.weddingwire.com/biz/ceremora-event/c4378dd54b8b23a1.html) aparece na busca como cerimonialista no Alabama, EUA. O perfil foi visto só pelo resumo da busca.
-
-Em inglês e em espanhol, quem ouve "Cerimora" tende a escrever "Ceremora", porque "ceremony" e "ceremonia" levam "e". Chegaria ao site de outra empresa de casamento. Na mesma lista, Altarvia tinha saído por estar a uma letra de uma marca existente. Por isso a pergunta volta, com dois nomes novos.
+O nome é **Cerimelia**, escolhido no board em 2026-12-23. A primeira resposta tinha sido Cerimora, e a conferência final achou a [Ceremora](https://ceremora.com/), site suíço que vende convites digitais de casamento a partir de CHF 190. Em inglês e em espanhol os dois nomes soam iguais, então a pergunta voltou e a escolha mudou.
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Enlacora** | en-la-CO-ra; vem de "enlace", o casamento | en-la-CO-ra; não lembra nada | en-la-CO-ra; "enlace" é casamento e também link | Nenhuma igual no INPI nem no USPTO; no IMPI, nenhuma entre as oito mais parecidas. A mais próxima no México é "Lacora", de classe não conferida | Livre nos sete | Livre no Instagram, X, TikTok e LinkedIn | Nenhuma com os concorrentes. Há um perfil pequeno "enlazora" no Instagram; `enlazora.com` e `enlasora.com` estão livres | Passou, recomendado |
-| **Cerimelia** | ce-ri-MÉ-lia; "cerimônia" com som de nome de mulher | se-ri-MEE-lia; lembra "ceremony" | se-ri-ME-lia; há quem escreva "Ceremelia", também livre | Nenhuma igual no INPI nem no USPTO; no IMPI, "Cerimonia" é a mais próxima, de classe não conferida | Livre nos sete | Livre no Instagram, X e LinkedIn; no TikTok é de uma pessoa, e `cerimeliaapp` está livre | Nenhuma com os concorrentes | Passou, com ressalva no TikTok |
+| **Enlacora** | en-la-CO-ra; vem de "enlace", o casamento | en-la-CO-ra; não lembra nada | en-la-CO-ra; "enlace" é casamento e também link | Nenhuma igual no INPI nem no USPTO; no IMPI, nenhuma entre as oito mais parecidas. A mais próxima no México é "Lacora", de classe não conferida | Livre nos sete | Livre no Instagram, X, TikTok e LinkedIn | Nenhuma com os concorrentes. Há um perfil pequeno "enlazora" no Instagram; `enlazora.com` e `enlasora.com` estão livres | Passou; era o recomendado |
+| **Cerimelia** | ce-ri-MÉ-lia; "cerimônia" com som de nome de mulher | se-ri-MEE-lia; lembra "ceremony" | se-ri-ME-lia; há quem escreva "Ceremelia", também livre | Nenhuma igual no INPI nem no USPTO; no IMPI, "Cerimonia" é a mais próxima, de classe não conferida | Livre nos sete | Livre no Instagram, X e LinkedIn; no TikTok é de uma pessoa, e `cerimeliaapp` está livre | Nenhuma com os concorrentes | **Escolhido**, com ressalva no TikTok |
 | **Pautelia** | pau-TÉ-lia; vem de "pauta" | po-TEE-lia; não lembra nada | pau-TE-lia; "pauta" é diretriz ou anúncio | Nenhuma igual nos três | Livre nos sete | Livre nos quatro | Nenhuma com os concorrentes. `pautalia.com` e `potelia.com` têm dono | Passou; opaco em inglês |
-| **Cerimora** | ce-ri-MO-ra; "mora" é atraso de pagamento | se-ri-MO-ra; soa igual a Ceremora | se-ri-MO-ra; soa igual a Ceremora | Nenhuma igual nos três; o registro suíço não foi consultado | Livre nos sete, mas `ceremora.com` tem dono | Livre nos quatro | Ceremora, no mesmo setor | Não passou; segue só por decisão de quem escolhe |
+| **Cerimora** | ce-ri-MO-ra; "mora" é atraso de pagamento | se-ri-MO-ra; soa igual a Ceremora | se-ri-MO-ra; soa igual a Ceremora | Nenhuma igual nos três; o registro suíço não foi consultado | Livre nos sete, mas `ceremora.com` tem dono | Livre nos quatro | Ceremora, no mesmo setor | Não passou |
 
 "Livre" no domínio quer dizer que o registro respondeu que ele não existe (`.com`, `.com.br`, `.app`) ou que não há DNS para ele (`.com.mx`, `.mx`, `.es`, `.pt`, um indício mais fraco). Nada foi registrado. Pautelia foi consultada em 2026-12-22, e os vizinhos dela em 2026-12-23.
 
-**Recomendado: Enlacora.** "Enlace" é casamento em português e em espanhol, e em espanhol é também o link, que é como o fornecedor recebe o cronograma. A dúvida é a grafia: no México, "c", "s" e "z" soam iguais. As outras duas grafias têm o `.com` livre e podem ser registradas junto. Em inglês o nome não diz nada sozinho e depende do descritor.
+**Por que Cerimelia.** O nome guarda a raiz de "cerimônia", que o cliente reconhece nos três idiomas, e fica longe de Ceremora no som: mudam a vogal forte e o final.
 
-**Cerimelia** é a saída para quem escolheu Cerimora pela raiz de "cerimônia".
+**Cuidados**
+
+- **Grafia:** quem ouve em espanhol ou em inglês pode escrever "Ceremelia", porque "ceremonia" e "ceremony" levam "e". `ceremelia.com`, `.com.br` e `.app` estão livres. Vale registrar ao menos o `.com` junto com o principal e apontar para ele.
+- **Perfis:** `cerimelia` no Instagram, no X e no LinkedIn; `cerimeliaapp` no TikTok, onde o nome curto é de uma pessoa.
+- **Descritor:** o nome sugere cerimônia, mas não diz que é ferramenta de trabalho. Nos primeiros contatos ele aparece com o descritor do idioma.
 
 ### O que foi consultado
 
 - **Brasil:** [busca do INPI](https://busca.inpi.gov.br/pePI/), nenhum resultado para os quatro nomes.
 - **México:** [Marcia, do IMPI](https://marcia.impi.gob.mx/marcas/search/quick). A busca devolve centenas de nomes parecidos; foram lidos os primeiros de cada um. A lista não mostra a classe.
 - **EUA:** [busca do USPTO](https://tmsearch.uspto.gov/), nenhuma marca igual. A uma letra de Enlacora só há "Elacora", inativa.
-- **Lojas e web:** nenhum app com esses nomes na App Store do Brasil, do México ou dos EUA, e nenhuma empresa na busca aberta. Falta a loja dos EUA para Cerimelia, que recusou a consulta.
+- **Lojas e web:** nenhum app com esses nomes na App Store do Brasil, do México ou dos EUA, e nenhuma empresa na busca aberta. A loja da Espanha foi vista só para Cerimelia e "Ceremelia", também sem resultado.
 - **Não deu para consultar:** EUIPO, TMview, WIPO Global Brand Database, o registro de Portugal e o da Suíça. Google Play também não foi visto.
 
-Antes de registrar, uma pessoa abre a [WIPO](https://branddb.wipo.int/) e o [TMview](https://www.tmdn.org/tmview/) e procura o nome escolhido nas classes 9 (software) e 42 (software como serviço). Busca pública não substitui o parecer de um advogado de marcas.
+Antes de registrar, uma pessoa abre a [WIPO](https://branddb.wipo.int/) e o [TMview](https://www.tmdn.org/tmview/) e procura Cerimelia e "Ceremelia" nas classes 9 (software) e 42 (software como serviço). Busca pública não substitui o parecer de um advogado de marcas.
 
 ### Nomes que saíram
 
@@ -60,13 +59,11 @@ Antes de registrar, uma pessoa abre a [WIPO](https://branddb.wipo.int/) e o [TMv
 
 ## Por idioma
 
-As taglines valem para qualquer um dos quatro nomes.
-
-| Idioma | Como se diz (Enlacora) | Tagline | Descritor |
+| Idioma | Como se diz | Tagline | Descritor |
 | --- | --- | --- | --- |
-| Português | en-la-CO-ra | Cada fornecedor na hora certa | cronograma e parcelas para cerimonialistas |
-| Espanhol | en-la-CO-ra | Cada proveedor a su hora | minuto a minuto y pagos para wedding planners |
-| Inglês (expansão) | en-la-CO-ra | Every vendor, right on time | day-of timelines and vendor payments for wedding planners |
+| Português | ce-ri-MÉ-lia | Cada fornecedor na hora certa | cronograma e parcelas para cerimonialistas |
+| Espanhol | se-ri-ME-lia | Cada proveedor a su hora | minuto a minuto y pagos para wedding planners |
+| Inglês (expansão) | se-ri-MEE-lia | Every vendor, right on time | day-of timelines and vendor payments for wedding planners |
 
 ## Voz
 
@@ -117,7 +114,7 @@ Todos os pares de texto passam no WCAG AA (4,5:1). A borda de campo de formulár
 
 **Primeiros contatos com a marca**
 
-1. Link do fornecedor: o próximo horário dele em tamanho grande, o que mudou logo abaixo e o rodapé "feito com".
+1. Link do fornecedor: o próximo horário dele em tamanho grande, o que mudou logo abaixo e o rodapé "feito com Cerimelia".
 2. Home: um cronograma de exemplo que muda de horário na tela.
 3. Mensagem de WhatsApp: "Mudou: o buffet entra às 16h30. Cronograma atual: <link>".
 4. E-mail de cobrança: valor, próxima data e o caminho para pausar.
@@ -125,4 +122,4 @@ Todos os pares de texto passam no WCAG AA (4,5:1). A borda de campo de formulár
 
 ## Perguntas em aberto
 
-- Qual nome o produto usa: Enlacora, Cerimelia, Pautelia, ou Cerimora apesar da Ceremora.
+Nenhuma para as Telas. Antes de registrar domínio ou marca, falta uma pessoa consultar a WIPO e o TMview, como descrito em "O que foi consultado".
