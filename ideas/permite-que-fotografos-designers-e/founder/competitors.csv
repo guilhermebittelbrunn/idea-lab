@@ -1,0 +1,13 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+RevCue,direct,https://www.revcue.app/,en,"Grátis 1 projeto; US$15-19/mês (página e FAQ divergem)","Revisão de vídeo com pedido de mudança precificado, aprovado pelo cliente e cobrado pela Stripe",,,,2026-12-22
+ClientOkay,direct,https://clientokay.com/pricing,en,US$19/mês,"Aprovação por link com contador de rodadas; extra ""may be billable"" sem preço",,,,2026-12-22
+Briproof,direct,https://briproof.com/es,"es, en, ru","Grátis 1 projeto; US$19/mês","Rodadas contadas; cliente confirma trabalho fora do combinado, sem preço",,,,2026-12-22
+FRISO Loop,direct,https://friso.id/pt/loop,"pt, es, en",R$24,90/mês,"Aprovação por link; orçamento aprovado no link; não cobra",,,,2026-12-22
+ScopeDue,indirect,https://scopedue.com/,"en, vi","Grátis; US$2,90/mês",Aceite de escopo e valor por código no e-mail,,,,2026-12-22
+eProof,direct,https://www.eproof.online/,"en, es",US$3.99-19.99/mês,Prova com aceite e fatura pela Stripe,,,,2026-12-22
+File Approved,direct,https://fileapproved.com/,en,"Grátis; US$25/mês",Link de revisão de vários formatos,,,,2026-12-22
+Aprova.ai,indirect,https://aprova.ai/,pt,R$19,90 por cliente/mês,Aprovação de posts para social media,,,,2026-12-22
+Ziflow,indirect,https://www.ziflow.com/pricing,en,"Grátis; US$199/mês",Proofing para equipes,,4.8,417,2026-12-22
+Approval Studio,indirect,https://approval.studio/express/,en,US$9,99/mês,Prova online,,4.8,39,2026-12-22
+Frame.io,indirect,https://frame.io/pricing,en,"Grátis; US$15/pessoa",Revisão de vídeo,,,,2026-12-22
+WhatsApp e Drive,substitute,,global,grátis,Envio e feedback em mensagens,,,,2026-12-22

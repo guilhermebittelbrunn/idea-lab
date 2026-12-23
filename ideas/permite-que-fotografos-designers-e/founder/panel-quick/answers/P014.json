@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já mando a prévia pelo WhatsApp ou pelo Drive e o cliente responde ali mesmo. Funciona, é de graça, e eu não vejo a dor que justifique pagar R$ 39 por mês.",
+  "objection": "Meu cliente não vai criar nada nem aprender outro app pra aprovar uma imagem. Se eu tiver que mudar o jeito que ele responde, ele simplesmente não responde.",
+  "would_change_my_mind": "Se eu perdesse dinheiro de verdade por feedback perdido no meio das conversas do WhatsApp, e a rodada extra com preço fosse cobrada sem eu ter que ficar cobrando.",
+  "price_too_cheap": 9,
+  "price_cheap": 15,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

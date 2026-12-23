@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já resolvo isso com WhatsApp e Drive, de graça. Pagar R$ 39 por mês para o cliente aprovar peça por link só faria sentido se eu perdesse trabalho por causa de feedback confuso, e hoje isso não acontece com a frequência que justifique o custo.",
+  "objection": "Mais uma ferramenta para o cliente aprender, e um custo fixo que eu não consigo repassar para ninguém.",
+  "would_change_my_mind": "Ter perdido dinheiro ou um cliente por aprovação mal registrada, e precisar de comprovante para cobrar a rodada extra.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

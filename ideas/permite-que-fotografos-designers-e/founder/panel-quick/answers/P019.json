@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já cobro por Pix e já tenho alguma ferramenta de aprovação grátis, então R$ 39 por mês para aprovar peça parece custo extra sem ganho claro. Só pagaria se o cliente já estivesse me dando trabalho com a sexta versão.",
+  "objection": "Já existe plano grátis em outra ferramenta, e não sei se o rodapé e o limite de um projeto ativo me deixam usar isso no dia a dia.",
+  "would_change_my_mind": "Se eu cobrar rodada extra e o cliente aceitar o preço antes de pedir alteração, isso economiza o tempo que eu perco com versão sem fim.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 49
+}
