@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu faço poucos eventos por mês e já resolvo com um formulário grátis e áudio no WhatsApp. Pagar mensalidade por isso não faz sentido; talvez eu use a versão grátis.",
+  "objection": "Não pago mensalidade por algo que uso uma vez por semana, e meu Google Forms já dá conta.",
+  "would_change_my_mind": "Pagar só por evento, um valor pequeno, ou a versão grátis cobrir o PDF e o QR.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

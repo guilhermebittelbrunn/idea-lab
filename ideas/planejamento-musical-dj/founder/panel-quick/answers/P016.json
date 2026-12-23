@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meus clientes ja me mandam a lista pelo WhatsApp e um formulario gratis resolve. Testaria o plano gratis com um evento, mas pagar so se vir que me poupa horas de verdade.",
+  "objection": "Nao sei se o cliente vai preencher um link novo em vez de mandar audio no WhatsApp, e se ninguem preenche eu pago por nada.",
+  "would_change_my_mind": "Ver que clientes reais preenchem o link sozinhos e que o roteiro em PDF chega pronto para a equipe, tirando o retrabalho de montar a lista a mao.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 20,
+  "price_too_expensive": 40
+}
