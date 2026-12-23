@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu controlo tudo no Excel e imprimo a lista, e funciona. Pagar R$ 79 por mês para trocar isso, e ainda pedir pra família abrir link, não me convence.",
+  "objection": "A família não vai abrir mais um link nem aprovar nada na saída. Eu acabo fazendo na planilha de qualquer jeito e pago por algo que não uso.",
+  "would_change_my_mind": "Ver funcionando de graça numa festa minha, com a família aprovando sem eu precisar insistir, e um preço bem menor, tipo por festa.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}

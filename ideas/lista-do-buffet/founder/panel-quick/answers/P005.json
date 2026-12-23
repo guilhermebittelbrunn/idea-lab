@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já resolvo no WhatsApp e minha equipe não vai mexer em celular na porta com a fila andando. Aprender mais uma ferramenta num fim de semana cheio de festa não cabe.",
+  "objection": "Minha recepção não usa tecnologia na porta com a fila andando, e a família já me manda a lista pelo WhatsApp do jeito que está.",
+  "would_change_my_mind": "Ver funcionando numa festa de verdade, com a recepção marcando entrada em poucos segundos, e a família aceitando o link sem reclamar.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 99,
+  "price_too_expensive": 180
+}

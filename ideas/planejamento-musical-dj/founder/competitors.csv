@@ -1,0 +1,12 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+NoSongRequests,direct,https://nosongrequests.com/weddings,web; mundo,US$ 10/mês Pro (US$ 100/ano); grátis com limite,"pedido por QR, modo de planejamento de casamento, lista de não tocar, página de evento",,,,2026-12-20
+BeatTribe,direct,https://alternativeto.net/software/beattribe/about/,web; mundo,"a partir de US$ 6,90-7/mês; versão grátis limitada","pedido por QR, exporta para Spotify/Apple Music/TIDAL; espanhol listado",,,,2026-12-20
+Vibo,direct,https://help.vibodj.com/en/articles/10860850-introducing-vibo-pro,"web, iOS, Android; EUA",US$ 179/mês (US$ 149 no anual); cliente grátis,planejamento completo com o cliente; app 2.0 listado em espanhol na App Store,,"4,5 (51 avaliações, Vibo 2.0 iOS)",51,2026-12-20
+EMP DJ,direct,https://www.getapp.com/all-software/a/emp-dj/,web; EUA,"US$ 79/mês (1 usuário), US$ 99, US$ 219",CRM com planejador de músicas e app do cliente,,,,2026-12-20
+SongBoard,direct,https://songboard.app/pricing,web; EUA,"grátis com eventos ilimitados; Plus US$ 49,99/mês","planejamento com o cliente, cronograma; PDF só no Plus; inglês",,,,2026-12-20
+DJ Planning Center,direct,https://apps.apple.com/us/app/id1638751912,iOS/web,"US$ 19,99, 35 e 60 (período não informado)",planejamento de evento com cliente; só inglês na loja,,,,2026-12-20
+Gigbuilder,indirect,https://www.gigbuilder.com/,web,US$ 25/mês Basic,"CRM, contrato, pagamento e portal do cliente",,,,2026-12-20
+DJ Intelligence,indirect,https://djintelligence.com/plans/,web,US$ 25/mês Standard,"CRM de DJ, e-mails e contratos; pedido de convidado não confirmado",,,,2026-12-20
+Rekwest,indirect,https://apps.apple.com/us/app/rekwest-song-requests/id6468363286,iOS/web,não conferido,pedido por QR sem conta; limita ao repertório do DJ,,,,2026-12-20
+Tell the DJ,substitute,https://apps.apple.com/br/app/tell-the-dj/id1594097997,iOS,grátis com compras no app,fila de pedidos por QR; sem lista de não tocar achada,,,,2026-12-20
+Jotform / forms.app / WhatsApp,substitute,https://www.jotform.com/app-templates/dj-request-app,web,grátis,formulário e modelo de pedidos; sem veto nem visão por evento,,,,2026-12-20

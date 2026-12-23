@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu fecho tudo por áudio no WhatsApp e já funciona. Pago US$ 12 por mês com poucos eventos? Não, uso o plano grátis ou o app de pedidos por QR que já é grátis.",
+  "objection": "Já existe app de pedidos por QR grátis, e com poucos eventos por mês US$ 12 não se paga.",
+  "would_change_my_mind": "Ficar grátis para sempre com o que eu uso, ou um preço bem menor só nos meses em que eu tenho mais de um evento.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

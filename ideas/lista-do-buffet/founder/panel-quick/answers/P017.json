@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já controlo tudo no Excel e imprimo a lista, e a conta eu fecho na saída com a minha mãe do lado. Pagar mensalidade por uma coisa que a planilha já faz eu não vou.",
+  "objection": "Já tenho sistema de gestão, e o Vindo da mãe gera PDF. Mais um sistema para cadastrar e a recepção aprender, e a família ainda ia ter que clicar em link. Em festa pequena de 4 a 8 por mês não vejo o ganho.",
+  "would_change_my_mind": "Se fosse grátis ou bem barato e eu visse num teste que a família confirma sozinha e eu não digito mais nada, sem ter que trocar o que já uso.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 79
+}
