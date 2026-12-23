@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já mando foto e PDF pelo WhatsApp e pelo Drive e não pago nada por isso. Não vejo o que muda na semana que eu já não resolva de graça, e cliente não vai abrir um link novo só porque eu mandei.",
+  "objection": "Cliente que não quer aprovar vai continuar respondendo no WhatsApp, e eu acabo com o link e o WhatsApp ao mesmo tempo.",
+  "would_change_my_mind": "Se a rodada extra cobrada pelo app evitasse a briga de cobrar cliente por Pix depois de cada alteração.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 39
+}

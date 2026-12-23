@@ -1,0 +1,94 @@
+{
+ "n": 20,
+ "seed": 449640,
+ "customer": {
+  "business": "Aprovação por Link (link de aprovação de peças com contador de rodadas e preço da rodada extra)",
+  "target": "Designer, editor de vídeo, social media ou fotógrafo no Brasil, sozinho ou em estúdio de até cinco pessoas, que entrega peças a clientes e hoje recebe feedback por WhatsApp, e-mail ou Drive",
+  "where": "Brasil, trabalho remoto, clientes chegam por indicação, redes sociais e WhatsApp",
+  "age": [
+   20,
+   45
+  ],
+  "segments": [
+   {
+    "name": "Designer gráfico ou de identidade",
+    "share": 0.35,
+    "income": [
+     30000,
+     96000
+    ]
+   },
+   {
+    "name": "Editor de vídeo",
+    "share": 0.3,
+    "income": [
+     30000,
+     90000
+    ]
+   },
+   {
+    "name": "Social media",
+    "share": 0.2,
+    "income": [
+     24000,
+     72000
+    ]
+   },
+   {
+    "name": "Fotógrafo",
+    "share": 0.15,
+    "income": [
+     36000,
+     96000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Tudo no WhatsApp",
+    "share": 0.25,
+    "how": "Manda a prévia no WhatsApp ou Drive e acha que resolve."
+   },
+   {
+    "name": "Já usa ferramenta grátis",
+    "share": 0.2,
+    "how": "Usa plano grátis do Frame.io, Canva ou Drive e evita pagar."
+   },
+   {
+    "name": "Sofre com alteração sem fim",
+    "share": 0.2,
+    "how": "Tem cliente que pede a sexta versão e não sabe cobrar."
+   },
+   {
+    "name": "Evita confronto",
+    "share": 0.15,
+    "how": "Prefere fazer a alteração de graça a falar de dinheiro."
+   },
+   {
+    "name": "Desconfia de assinatura",
+    "share": 0.1,
+    "how": "Só paga se o retorno for claro no mês."
+   },
+   {
+    "name": "Organizado com contrato",
+    "share": 0.1,
+    "how": "Já escreve rodadas no orçamento e conta à mão."
+   }
+  ],
+  "objections": [
+   "O WhatsApp e o Drive já resolvem e não custam nada",
+   "Meu cliente não vai abrir link, vai mandar áudio do mesmo jeito",
+   "Não vou cobrar rodada extra, tenho medo de perder o cliente",
+   "A cláusula no contrato já basta",
+   "R$ 39 por mês pesa quando o mês é fraco",
+   "Já existe plano grátis em outra ferramenta"
+  ],
+  "habits": [
+   "você já refez uma peça de graça porque não anotou quantas rodadas tinham passado",
+   "você recebe feedback em áudio e print rabiscado",
+   "você atende poucos clientes por mês",
+   "você já cobrou cliente por Pix"
+  ]
+ },
+ "pitch": "Aprovação por Link: você sobe a imagem, o PDF ou o vídeo e manda um link. Seu cliente abre no celular, sem criar conta, comenta em cima da peça e aprova, pede alteração ou recusa.\nVocê define quantas rodadas estão incluídas. Quando acabam, o cliente vê o preço da rodada extra e precisa aceitar antes de enviar o pedido; ele paga direto a você pelo seu Pix (o app não toca no dinheiro).\nCada decisão fica num comprovante em PDF, e o app lembra o cliente que não respondeu.\nGrátis com 1 projeto ativo (com o rodapé do produto). Plano pago a R$ 39 por mês: projetos ilimitados, sua marca, rodada extra com preço, comprovante e lembrete."
+}

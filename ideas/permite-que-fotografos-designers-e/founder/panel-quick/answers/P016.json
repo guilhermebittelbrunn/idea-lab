@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já mando as peças pelo WhatsApp e pelo Drive e não pago nada por isso. Pagar R$ 39 por mês para aprovar uma imagem me parece gasto à toa, ainda mais porque eu já consigo controlar as rodadas com um print e uma anotação.",
+  "objection": "O WhatsApp e o Drive já resolvem e não custam nada. Não sei se meu cliente vai abrir um link novo e aprender mais um sistema.",
+  "would_change_my_mind": "Se eu já tivesse perdido dinheiro com uma rodada extra que não cobrei e o app mostrasse isso com comprovante na mão.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}
