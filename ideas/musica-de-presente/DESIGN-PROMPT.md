@@ -1,10 +1,10 @@
-# Prompt de design: Canticor
+# Prompt de design: SingMyLove
 
 > Gerado pelo kickoff. Cole o bloco abaixo no Claude Design (ou na ferramenta de design que for usar).
 > Quando as telas voltarem, anexe cada uma no passo "Telas" do `pnpm kickoff`.
 
 ```text
-Você vai desenhar as telas do MVP de "Canticor".
+Você vai desenhar as telas do MVP de "SingMyLove".
 
 ## Produto
 - O que é: Você conta a história. A gente canta.

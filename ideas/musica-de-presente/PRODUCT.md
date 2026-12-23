@@ -1,10 +1,10 @@
-# Produto: Canticor
+# Produto: SingMyLove
 
 > Gerado pelo kickoff (`pnpm kickoff`) a partir de `kickoff.json`. Edite pelo formulário; mudanças feitas direto neste arquivo se perdem no próximo salvamento.
 
 ## Ideia
 
-**Canticor**: Você conta a história. A gente canta.
+**SingMyLove**: Você conta a história. A gente canta.
 
 | | |
 |---|---|

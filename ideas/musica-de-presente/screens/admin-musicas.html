@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="capture" content="1440x1150">
-<title>Pedidos | Canticor admin</title>
-<meta name="description" content="Canticor: músicas de presente com a história de quem você ama.">
+<meta name="capture" content="1440x1142">
+<title>Pedidos | SingMyLove admin</title>
+<meta name="theme-color" content="#f1eadc">
+<meta name="description" content="SingMyLove: músicas de presente com a história de quem você ama.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="base.css">
@@ -110,6 +111,8 @@ th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var
 td { padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; height: 52px; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 tr.live td { background: var(--color-paper-3); }
+tr.live .chip { background: var(--color-paper); }
+th:first-child, td:first-child { padding-left: var(--space-sm); }
 .state .btn { justify-self: start; }
 .btn--sm { min-height: 36px; padding: 0 var(--space-md); font-size: var(--text-sm); }
 .states-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); }
@@ -117,7 +120,7 @@ tr.live td { background: var(--color-paper-3); }
 </style>
 </head>
 <body>
-<header class="topbar"><span class="inline"><a class="wordmark" href="/admin">canticor</a><span class="label">admin</span></span><nav aria-label="Admin" class="inline" style="gap:var(--space-lg)"><a class="link" href="/admin/musicas" aria-current="page">Pedidos</a><a class="link" href="/admin/usuarios">Usuários</a><a class="avatar" href="/conta" aria-label="Sua conta">GB</a></nav></header>
+<header class="topbar"><span class="inline"><a class="wordmark" translate="no" href="/admin">SingMyLove</a><span class="label">admin</span></span><nav aria-label="Admin" class="inline" style="gap:var(--space-lg)"><a class="link" href="/admin/musicas" aria-current="page">Pedidos</a><a class="link" href="/admin/usuarios">Usuários</a><a class="avatar" href="/conta" aria-label="Sua conta">GB</a></nav></header>
 <main class="wrap">
 <div class="ph"><div><h1>Pedidos</h1><p class="muted" style="margin-top:var(--space-xs)">Segunda, 14 de dezembro de 2026. Falhas e devoluções primeiro.</p></div><a class="btn btn--secondary" href="#">Exportar CSV</a></div>
 <div class="metrics">
@@ -128,7 +131,14 @@ tr.live td { background: var(--color-paper-3); }
   <div><span class="label">Devoluções a confirmar</span><span class="figure">1</span></div>
 </div>
 <nav class="filters" aria-label="Filtrar por status"><a class="chip" href="?status=todos" aria-current="page">Todos</a><a class="chip" href="?status=gerando">Gerando</a><a class="chip" href="?status=falhou">Falhou</a><a class="chip" href="?status=refacao">Refação</a><a class="chip" href="?status=devolucao">Devolução</a></nav>
-<table><thead><tr><th>Hora</th><th>Comprador</th><th>Para</th><th>Ocasião</th><th class="num">Valor</th><th>Pagamento</th><th>Status</th><th>Ação</th></tr></thead><tbody><tr class=""><td class="num" style="text-align:left">14:32</td><td>Camila Rocha</td><td>Dona Dú</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>Pix</td><td><span class="chip">pronta</span></td><td><a class="link" href="#">Ver</a></td></tr><tr class=""><td class="num" style="text-align:left">13:58</td><td>Marcos Lima</td><td>Bia</td><td>Aniversário de namoro</td><td class="num">R$ 46,80</td><td>cartão</td><td><span class="chip">gerando</span></td><td><a class="link" href="#">Ver</a></td></tr><tr class="live"><td class="num" style="text-align:left">12:10</td><td>Ana Paula Souza</td><td>Vô Tião</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>cartão</td><td><span class="chip">falhou, 2 tentativas</span></td><td><button class="btn btn--primary btn--sm" type="button">Gerar de novo</button></td></tr><tr class=""><td class="num" style="text-align:left">11:47</td><td>Emily Carter</td><td>Grandma June</td><td>Birthday</td><td class="num">US$ 19,99</td><td>cartão</td><td><span class="chip">pronta</span></td><td><a class="link" href="#">Ver</a></td></tr><tr class=""><td class="num" style="text-align:left">10:05</td><td>Rodrigo Alves</td><td>Lu</td><td>Aniversário de casamento</td><td class="num">R$ 49,80</td><td>Pix</td><td><span class="chip">refação</span></td><td><a class="link" href="#">Ver</a></td></tr><tr class="live"><td class="num" style="text-align:left">09:20</td><td>Fernanda Dias</td><td>Mãe</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>cartão</td><td><span class="chip">devolução pedida</span></td><td><button class="btn btn--secondary btn--sm" type="button">Confirmar devolução</button></td></tr></tbody></table>
+<table><thead><tr><th>Hora</th><th>Comprador</th><th>Para</th><th>Ocasião</th><th class="num">Valor</th><th>Pagamento</th><th>Status</th><th>Ação</th></tr></thead><tbody>
+<tr class="live"><td class="num" style="text-align:left">12:10</td><td>Ana Paula Souza</td><td>Vô Tião</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>cartão</td><td><span class="chip">falhou, 2 tentativas</span></td><td><button class="btn btn--primary btn--sm" type="button">Gerar de novo</button></td></tr>
+<tr class="live"><td class="num" style="text-align:left">09:20</td><td>Fernanda Dias</td><td>Mãe</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>cartão</td><td><span class="chip">devolução pedida</span></td><td><button class="btn btn--secondary btn--sm" type="button">Confirmar devolução</button></td></tr>
+<tr class=""><td class="num" style="text-align:left">14:32</td><td>Camila Rocha</td><td>Dona Dú</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>Pix</td><td><span class="chip">pronta</span></td><td><a class="link" href="#">Ver</a></td></tr>
+<tr class=""><td class="num" style="text-align:left">13:58</td><td>Marcos Lima</td><td>Bia</td><td>Aniversário de namoro</td><td class="num">R$ 46,80</td><td>cartão</td><td><span class="chip">gerando</span></td><td><a class="link" href="#">Ver</a></td></tr>
+<tr class=""><td class="num" style="text-align:left">11:47</td><td>Emily Carter</td><td>Grandma June</td><td>Birthday</td><td class="num">US$ 19,99</td><td>cartão</td><td><span class="chip">pronta</span></td><td><a class="link" href="#">Ver</a></td></tr>
+<tr class=""><td class="num" style="text-align:left">10:05</td><td>Rodrigo Alves</td><td>Lu</td><td>Aniversário de casamento</td><td class="num">R$ 49,80</td><td>Pix</td><td><span class="chip">refação</span></td><td><a class="link" href="#">Ver</a></td></tr>
+</tbody></table>
 <section class="states" aria-labelledby="st"><h2 id="st">Outros estados</h2>
 <div class="states-row">
   <div class="state"><p class="label">Carregando</p><div class="lines"><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton" style="width:70%"></span></div></div>

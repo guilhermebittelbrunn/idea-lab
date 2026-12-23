@@ -1,4 +1,4 @@
-# Domínio: Canticor
+# Domínio: SingMyLove
 
 > Gerado pelo kickoff (`pnpm kickoff`) a partir de `kickoff.json`. Edite pelo formulário; mudanças feitas direto neste arquivo se perdem no próximo salvamento.
 

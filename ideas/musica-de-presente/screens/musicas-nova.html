@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="capture" content="390x1500">
-<title>Nova música | Canticor</title>
-<meta name="description" content="Canticor: músicas de presente com a história de quem você ama.">
+<meta name="capture" content="390x1688">
+<title>Nova música | SingMyLove</title>
+<meta name="theme-color" content="#f1eadc">
+<meta name="description" content="SingMyLove: músicas de presente com a história de quem você ama.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="base.css">
@@ -98,15 +99,15 @@
 </style>
 </head>
 <body>
-<header class="topbar"><a class="wordmark" href="/musicas">canticor</a><nav aria-label="Conta" style="display:flex;align-items:center;gap:var(--space-md)"><a class="link" href="/musicas">Minhas músicas</a><a class="avatar" href="/conta" aria-label="Sua conta, Camila Rocha">CR</a></nav></header>
+<header class="topbar"><a class="wordmark" translate="no" href="/musicas">SingMyLove</a><nav aria-label="Conta" style="display:flex;align-items:center;gap:var(--space-md)"><a class="link" href="/musicas">Minhas músicas</a><a class="avatar" href="/conta" aria-label="Sua conta, Camila Rocha">CR</a></nav></header>
 <main class="app">
 <div class="step"><p class="label">Passo 2 de 5: quem recebe</p><div class="track" role="progressbar" aria-valuemin="1" aria-valuemax="5" aria-valuenow="2" aria-label="Progresso da entrevista"><span style="width:40%"></span></div></div>
 <h1>Como vocês chamam ela?</h1>
 <p class="muted mt">O nome e os apelidos entram na letra do jeito que vocês falam.</p>
 <form class="form" action="#" method="post">
-  <div class="field"><label for="nome">Nome de quem recebe</label><input class="input" id="nome" value="Dulce" autocomplete="off"></div>
-  <div class="field"><label for="fala">Como se fala</label><input class="input" id="fala" value="DUL-ci" aria-describedby="fala-hint"><p class="hint" id="fala-hint">Separe as sílabas e marque a mais forte em maiúsculas.</p></div>
-  <div class="field"><label for="apelidos">Apelidos</label><input class="input" id="apelidos" value="Dona Dú, Dudu"></div>
+  <div class="field"><label for="nome">Nome de quem recebe</label><input class="input" id="nome" name="nome" value="Dulce" autocomplete="off"></div>
+  <div class="field"><label for="fala">Como se fala</label><input class="input" id="fala" name="fala" autocomplete="off" spellcheck="false" value="DUL-ci" aria-describedby="fala-hint"><p class="hint" id="fala-hint">Separe as sílabas e marque a mais forte em maiúsculas.</p></div>
+  <div class="field"><label for="apelidos">Apelidos</label><input class="input" id="apelidos" name="apelidos" autocomplete="off" value="Dona Dú, Dudu"></div>
   <fieldset class="field" style="border:0;padding:0;margin:0"><legend class="label" style="color:var(--color-ink);margin-bottom:var(--space-xs)">Ela é sua</legend>
     <div class="chips"><button type="button" class="chip" aria-pressed="true">mãe</button><button type="button" class="chip" aria-pressed="false">avó</button><button type="button" class="chip" aria-pressed="false">parceira</button><button type="button" class="chip" aria-pressed="false">amiga</button><button type="button" class="chip" aria-pressed="false">outra pessoa</button></div>
   </fieldset>
@@ -115,7 +116,7 @@
 </form>
 <section class="states" aria-labelledby="st"><h2 id="st">Outros estados</h2>
   <div class="state"><p class="label">Erro de validação, passo 3</p>
-    <div class="field"><label for="lemb">Duas ou três lembranças</label><textarea class="textarea" id="lemb" aria-invalid="true" aria-describedby="lemb-err">O bolo de fubá.</textarea><p class="error-text" id="lemb-err">Conte um pouco mais: com 80 caracteres a letra já tem de onde tirar um verso. Faltam 64.</p></div></div>
+    <div class="field"><label for="lemb">Duas ou três lembranças</label><textarea class="textarea" id="lemb" name="lembrancas" aria-invalid="true" aria-describedby="lemb-err">O bolo de fubá.</textarea><p class="error-text" id="lemb-err">Conte um pouco mais: com 80 caracteres a letra já tem de onde tirar um verso. Faltam 65.</p></div></div>
   <div class="state"><p class="label">Salvando</p><button class="btn btn--primary btn--block" type="button" aria-disabled="true">Salvando…</button></div>
   <div class="state"><p class="label">Passo 5, estilo</p><div class="chips"><button type="button" class="chip" aria-pressed="true">MPB acústico</button><button type="button" class="chip" aria-pressed="false">sertanejo romântico</button><button type="button" class="chip" aria-pressed="false">samba leve</button><button type="button" class="chip" aria-pressed="false">balada ao piano</button><button type="button" class="chip" aria-pressed="false">forró</button><button type="button" class="chip" aria-pressed="false">pop</button></div></div>
 </section>
