@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tenho poucos vencimentos por ano e já anoto na planilha; o DAS eu pago pelo app do governo. No máximo eu olharia o grátis até 10 itens, mas pagar mensalidade não.",
+  "objection": "Tenho poucos vencimentos por ano para pagar mensalidade, e ainda teria que digitar tudo de novo num site.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

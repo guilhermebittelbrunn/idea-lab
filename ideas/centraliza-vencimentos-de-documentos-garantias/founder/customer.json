@@ -1,0 +1,30 @@
+{
+  "business": "Hora de Renovar: app web de vencimentos da casa e do negócio com pedido de preço aos fornecedores",
+  "target": "dono de pequeno negócio, MEI ou autônomo no Brasil, sem equipe administrativa, e adultos que cuidam das contas da família",
+  "segments": [
+    {"name": "MEI ou autônomo", "share": 0.45, "income": [2500, 8000]},
+    {"name": "dono de pequeno comércio ou serviço com poucos funcionários", "share": 0.25, "income": [6000, 20000]},
+    {"name": "responsável pelas contas da família, sem empresa", "share": 0.30, "income": [3000, 12000]}
+  ],
+  "behaviours": [
+    {"name": "usa planilha", "share": 0.2, "how": "anota datas numa planilha que atualiza de vez em quando"},
+    {"name": "usa agenda do celular", "share": 0.25, "how": "põe lembrete no Google Agenda quando lembra"},
+    {"name": "confia em quem vende", "share": 0.2, "how": "espera o corretor, o contador ou a certificadora avisar"},
+    {"name": "caça preço", "share": 0.15, "how": "cota com vários antes de renovar, pelo WhatsApp"},
+    {"name": "deixa para a última hora", "share": 0.2, "how": "só lembra quando vence ou alguém cobra"}
+  ],
+  "objections": [
+    "a agenda do celular já avisa de graça",
+    "o corretor e a certificadora já me avisam",
+    "não vou ficar digitando tudo num app",
+    "tenho poucos vencimentos por ano para pagar mensalidade",
+    "o fornecedor vai me responder no WhatsApp, não num link",
+    "não conheço essa marca"
+  ],
+  "habits": [
+    "resolve quase tudo pelo WhatsApp",
+    "paga o DAS pelo app do governo",
+    "guarda notas e apólices no e-mail",
+    "renova o seguro do carro com o mesmo corretor há anos"
+  ]
+}
