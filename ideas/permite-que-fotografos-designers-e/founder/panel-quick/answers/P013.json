@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Atendo poucos clientes por mês, então o grátis com 1 projeto já cobre boa parte do que preciso. R$ 39 por mês pesa quando o mês é fraco, e eu não gosto de cobrar extra do cliente, quanto mais de pagar um app para isso.",
+  "objection": "Não sei se meu cliente vai aceitar pagar a rodada extra pelo link; pode achar que é cobrança demais e eu perco a conversa, que é o que eu evito.",
+  "would_change_my_mind": "Se eu tivesse muitos projetos ativos ao mesmo tempo e o grátis não desse conta, ou se o plano pago fosse bem menor no mês fraco.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 29,
+  "price_too_expensive": 39
+}

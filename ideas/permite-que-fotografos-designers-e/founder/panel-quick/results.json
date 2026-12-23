@@ -1,0 +1,142 @@
+{
+ "business": "Aprovação por Link (link de aprovação de peças com contador de rodadas e preço da rodada extra)",
+ "seed": 449640,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Editor de vídeo",
+   6,
+   0.0
+  ],
+  [
+   "Designer gráfico ou de identidade",
+   7,
+   0.0
+  ],
+  [
+   "Social media",
+   4,
+   0.0
+  ],
+  [
+   "Fotógrafo",
+   3,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Já usa ferramenta grátis",
+   4,
+   0.0
+  ],
+  [
+   "Tudo no WhatsApp",
+   5,
+   0.0
+  ],
+  [
+   "Desconfia de assinatura",
+   2,
+   0.0
+  ],
+  [
+   "Organizado com contrato",
+   2,
+   0.0
+  ],
+  [
+   "Sofre com alteração sem fim",
+   4,
+   0.0
+  ],
+  [
+   "Evita confronto",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$42,000 to $56,000",
+   7,
+   0.0
+  ],
+  [
+   "$56,000 and up",
+   8,
+   0.0
+  ],
+  [
+   "under $42,000",
+   5,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   13,
+   [
+    "Eu já mando tudo no WhatsApp e acho que resolve. Até posso testar o plano grátis com um projeto, mas não pago R$ 39 por um link enquanto meu cliente não usar.",
+    "Eu já mando a prévia pelo WhatsApp ou pelo Drive e isso resolve para mim, porque atendo poucos clientes por mês. Pagar R$ 39 por um link que eu nem sei se vou precisar, num mês fraco, não faz sentido."
+   ],
+   [
+    "P002",
+    "P003"
+   ]
+  ],
+  [
+   "price",
+   6,
+   [
+    "Eu já resolvo isso com WhatsApp e Drive, de graça. Pagar R$ 39 por mês para o cliente aprovar peça por link só faria sentido se eu perdesse trabalho por causa de feedback confuso, e hoje isso não acontece com a frequência que justifique o custo.",
+    "Eu até entendo a ideia, mas R$ 39 por mês é assinatura nova num mês que pode vir fraco. Se o cliente não aprovar nada, eu continuo pagando por uma ferramenta que não me deu retorno."
+   ],
+   [
+    "P001",
+    "P004"
+   ]
+  ],
+  [
+   "need",
+   1,
+   [
+    "Eu atendo poucos clientes por mês, então o WhatsApp e o Drive ainda dão conta. Não sinto que perco tempo o bastante para pagar R$ 39 todo mês por isso."
+   ],
+   [
+    "P009"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Ter perdido dinheiro ou um cliente por aprovação mal registrada, e precisar de comprovante para cobrar a rodada extra.",
+  "Ver um cliente meu aceitar pagar uma rodada extra pelo link sem reclamar e sem eu precisar mandar mensagem explicando.",
+  "Se um cliente me deixasse no prejuízo com uma rodada extra que ele não pagou, e o app garantisse que isso não acontece.",
+  "Ver que o cliente de fato aprova mais rápido e que eu recebo a rodada extra pelo Pix sem atrito, e poder testar o pago por um mês com cancelamento sem multa.",
+  "Se os clientes começassem a perder prazo ou a discutir o que foi aprovado, e eu precisasse do comprovante para me proteger.",
+  "Se a rodada extra com preço virasse dinheiro que eu hoje perco com retrabalho e o cliente aceitasse pagar pelo link sem reclamar.",
+  "Se o cliente parasse de sumir com as aprovações e eu perdesse dinheiro por causa disso, de forma comprovada.",
+  "Se eu passasse a ter muitos clientes por mês e o retrabalho por WhatsApp estivesse me custando dinheiro de verdade.",
+  "Se eu comprovar, no primeiro mês, que o app me fez receber aprovação mais rápido e cobrar rodada extra que eu perderia hoje.",
+  "Ver um cliente real aprovando pelo link sem me mandar áudio ou mensagem depois.",
+  "Se um cliente grande me pedisse para usar o link e eu visse que as aprovações viraram pedido de pagamento sem ninguém cobrar por WhatsApp.",
+  "Ver clientes reais abrindo o link e aprovando sem me pedir para mandar por WhatsApp.",
+  "Se eu tivesse muitos projetos ativos ao mesmo tempo e o grátis não desse conta, ou se o plano pago fosse bem menor no mês fraco.",
+  "Se eu perdesse dinheiro de verdade por feedback perdido no meio das conversas do WhatsApp, e a rodada extra com preço fosse cobrada sem eu ter que ficar cobrando.",
+  "Se eu passasse a perder dinheiro com rodada extra que não cobrei, e o comprovante em PDF fosse a prova de que o cliente aceitou por escrito.",
+  "Se eu já tivesse perdido dinheiro com uma rodada extra que não cobrei e o app mostrasse isso com comprovante na mão.",
+  "Se dois ou três clientes meus pedissem para aprovar por link, eu pagaria o plano.",
+  "Se a rodada extra cobrada pelo app evitasse a briga de cobrar cliente por Pix depois de cada alteração.",
+  "Se eu cobrar rodada extra e o cliente aceitar o preço antes de pedir alteração, isso economiza o tempo que eu perco com versão sem fim.",
+  "Ver outros freelancers da minha área dizendo que cobrar a rodada extra não fez o cliente sumir."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

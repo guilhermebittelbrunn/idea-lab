@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já cobro por Pix e mando o material pelo Drive e pelo WhatsApp, e o plano grátis do Canva e do Frame.io já cobre quase tudo que eu preciso. Pagar R$ 39 por mês para um link de aprovação não me parece necessário.",
+  "objection": "Meu cliente não vai abrir link, vai mandar áudio do mesmo jeito. Se ele não usa, o link não resolve nada.",
+  "would_change_my_mind": "Se um cliente grande me pedisse para usar o link e eu visse que as aprovações viraram pedido de pagamento sem ninguém cobrar por WhatsApp.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 39,
+  "price_too_expensive": 60
+}

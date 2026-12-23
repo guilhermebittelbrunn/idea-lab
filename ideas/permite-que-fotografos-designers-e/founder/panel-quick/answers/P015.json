@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já mando o orçamento com rodadas no contrato e controlo a conta à mão, e os clientes que eu tenho respondem pelo WhatsApp sem problema. Não vejo o que um link muda enquanto eu tiver um projeto grátis; pagar R$ 39 por mês só pensaria se eu estivesse perdendo tempo de verdade com isso.",
+  "objection": "Cobrar rodada extra por um link me dá medo de o cliente achar que estou me aproveitando e sumir. Ele já é chato com prazo e aprovação, e um botão de 'pagar a rodada extra' pode soar como desconfiança.",
+  "would_change_my_mind": "Se eu passasse a perder dinheiro com rodada extra que não cobrei, e o comprovante em PDF fosse a prova de que o cliente aceitou por escrito.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já mando a prévia pelo WhatsApp ou pelo Drive e funciona. Não quero aprender outro sistema nem pagar R$ 39 por mês para o cliente só clicar em aprovar.",
+  "objection": "R$ 39 por mês pesa quando o mês é fraco, e meu cliente já aprova por mensagem sem reclamar.",
+  "would_change_my_mind": "Se os clientes começassem a perder prazo ou a discutir o que foi aprovado, e eu precisasse do comprovante para me proteger.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}
