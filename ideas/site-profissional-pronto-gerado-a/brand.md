@@ -2,28 +2,28 @@
 etapa: brand
 veredito: continue
 data: 2026-12-23
-resumo: "Escolha do nome em aberto: recomendo Retratelia, com .com, .com.br e .app livres e nenhuma marca igual no Brasil, nos EUA nem entre as mais parecidas do México. Voz, cores e fonte estão definidas e servem para os três nomes."
+resumo: "Aprovada: o produto se chama Retratelia. Os domínios .com, .com.br e .app estão livres e não achei marca igual no Brasil nem nos EUA. Falta conferir à mão as marcas na Europa e na WIPO antes de registrar o nome."
 ---
 
-# Marca: Portfólio com Créditos (nome a escolher)
+# Marca: Retratelia
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-23
+> **Etapa:** Marca (`/brand`) · **Resultado:** Aprovada · 2026-12-23
 >
-> Escolha do nome em aberto: recomendo Retratelia, com .com, .com.br e .app livres e nenhuma marca igual no Brasil, nos EUA nem entre as mais parecidas do México. Voz, cores e fonte estão definidas e servem para os três nomes.
+> Aprovada: o produto se chama Retratelia. Os domínios .com, .com.br e .app estão livres e não achei marca igual no Brasil nem nos EUA. Falta conferir à mão as marcas na Europa e na WIPO antes de registrar o nome.
 >
-> **Próximo passo:** qual dos três nomes fica: Retratelia, Retratosi ou Permilook?
+> **Próximo passo:** as Telas usam este nome, a voz, as cores e a fonte para desenhar o MVP.
 
 ## Nome
 
-Consultas em 2026-12-23.
+Consultas em 2026-12-23. Os três domínios de Retratelia foram conferidos de novo depois da escolha e seguem livres.
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Retratelia** | re-tra-TÉ-lia; vem de "retrato" e soa como nome de mulher | re-tra-TEE-lia; não quer dizer nada, mas dá para dizer e escrever | re-tra-TE-lia; mesma leitura do português | Nada no INPI nem no USPTO. No IMPI, a mais próxima é "La Retratería by IA" | `.com`, `.com.br` e `.app` livres | Sem perfil no Instagram nem página no LinkedIn | Há apps chamados "Retrato"; nenhum com este nome | **Recomendado** |
+| **Retratelia** | re-tra-TÉ-lia; vem de "retrato" e soa como nome de mulher | re-tra-TEE-lia; não quer dizer nada, mas dá para dizer e escrever | re-tra-TE-lia; mesma leitura do português | Nada no INPI nem no USPTO. No IMPI, a mais próxima é "La Retratería by IA" | `.com`, `.com.br` e `.app` livres | Sem perfil no Instagram nem página no LinkedIn | Há apps chamados "Retrato"; nenhum com este nome | **Escolhido** |
 | Retratosi | "retrato" + "sí". Quem ouve pode entender "retratos e" ou escrever com z | Opaco | O mais claro: "retrato, sí" | Nada no INPI nem no USPTO. No IMPI, "Retratoys" é registrada | `.com`, `.com.br` e `.app` livres | Sem perfil no Instagram nem página no LinkedIn | Nada achado | Passou, mais forte em espanhol |
 | Permilook | "permissão" + "look", palavra comum na maquiagem | "Perm" é permanente de cabelo, e o nome pode parecer de salão | "Permiso" + "look" | Nada no INPI. No USPTO, "Permalook" de cosméticos está inativa. No IMPI, "Premalook" é registrada | `.com`, `.com.br` e `.app` livres | Sem perfil no Instagram nem página no LinkedIn | Perto de marcas de beleza | Passou, com o maior risco de marca |
 
-**Por que Retratelia:** funciona do mesmo jeito em português e espanhol, não significa nada ruim em inglês e fala do que
+**Escolhido no board em 2026-12-23: Retratelia.** O nome funciona do mesmo jeito em português e espanhol, não significa nada ruim em inglês e fala do que
 o produto mostra, o retrato. Também fica discreto no link que a noiva recebe. O ponto fraco é não dizer
 "autorização": o descritor precisa aparecer junto do nome no site e no título da página.
 
@@ -121,5 +121,4 @@ sempre vem escrito, nunca só pela cor.
 
 ## Perguntas em aberto
 
-1. Qual nome fica: Retratelia (recomendado), Retratosi ou Permilook?
-2. Antes do registro: TMview, WIPO, X e TikTok, à mão.
+Nenhuma escolha em aberto. Antes de registrar o nome, uma pessoa confere TMview, WIPO, X e TikTok.
