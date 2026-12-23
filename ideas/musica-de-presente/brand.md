@@ -2,18 +2,17 @@
 etapa: brand
 veredito: continue
 data: 2026-12-22
-resumo: "Nome em aberto: depois da resposta 'Trocar para Almacanto', o card pediu nomes como SingMe. Cantamy, Cantayou e Cantamee têm .com, .com.br e .app sem registro e nada igual no INPI; a pergunta está no card."
+resumo: "Nome em aberto: o card pediu mais variações de SingMe. SingMyLove, SingMoment e SingMia têm .com, .com.br e .app sem registro e nada igual no INPI; a pergunta está no card, com Almacanto entre as opções."
 ---
 
 # Marca: Canticor
 
 > **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome reaberta · 2026-12-22
 >
-> Nome em aberto: depois da resposta "Trocar para Almacanto", o card pediu nomes como SingMe. Cantamy, Cantayou e
-> Cantamee têm `.com`, `.com.br` e `.app` sem registro e nada igual no INPI; a pergunta está no card.
+> Nome em aberto: o card pediu mais variações de SingMe. SingMyLove, SingMoment e SingMia têm .com, .com.br e .app sem registro e nada igual no INPI; a pergunta está no card, com Almacanto entre as opções.
 >
 > **Próximo passo:** escolher o nome no card. Até lá, `kickoff.json` e telas ficam com Canticor. Voz, tema e cores
-> valem para qualquer um dos nomes. A checagem dos três nomes novos está no [`seo.md`](seo.md).
+> valem para qualquer um dos nomes. A checagem dos nomes novos está no [`seo.md`](seo.md).
 
 Idiomas-alvo, pelo [`market.md`](market.md): português (Brasil no lançamento, Portugal na expansão 1), inglês (EUA no
 lançamento; Reino Unido, Canadá e Austrália na expansão 3) e espanhol (México e Espanha na expansão 2; Colômbia,
@@ -201,6 +200,6 @@ autorização; a resposta à primeira reclamação oferece refazer antes de devo
 
 ## Perguntas em aberto
 
-- **Para responder no card:** Cantamy, Cantayou, Cantamee ou Almacanto?
+- **Para responder no card:** SingMyLove, SingMoment, SingMia ou Almacanto?
 - **Antes da Graduação, com qualquer nome:** consultar USPTO, IMPI e WIPO (classes 9, 41 e 42) e o identificador no
   Instagram e no TikTok, à mão no navegador. O IMPI avisa que o MARCia sai do ar em 2026-12-31 e indica o Marcanet 2.0.
