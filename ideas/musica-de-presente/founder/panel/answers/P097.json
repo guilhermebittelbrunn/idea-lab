@@ -1,0 +1,13 @@
+{
+  "id": "P097",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu compararia com umas três abas antes de pagar, e uma música feita sob medida não tem preço de comparação fácil. Sem saber se o site é sério e se a música chega antes da data, eu fico com um presente mais previsível.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo. Pago $19.99 ou mais por algo digital e, se der errado, fico sem presente e sem dinheiro.",
+  "would_change_my_mind": "Uma garantia clara de prazo de entrega, com data de chegada, e alguma prova de que outras pessoas receberam a música no prazo.",
+  "price_too_cheap": 4.99,
+  "price_cheap": 12,
+  "price_expensive": 24.99,
+  "price_too_expensive": 40
+}

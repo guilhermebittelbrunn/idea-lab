@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu até acho a ideia bonitinha, mas pagar R$ 39,90 num site que eu nunca vi, sem saber se a música chega antes do aniversário, é arriscado. Prefiro gastar R$ 30 num presente que eu sei que vai chegar.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo.",
+  "would_change_my_mind": "Ver a música de alguém conhecido ou uma avaliação de gente real que recebeu no prazo, com a entrega garantida antes da data.",
+  "price_too_cheap": 15,
+  "price_cheap": 29.9,
+  "price_expensive": 49.9,
+  "price_too_expensive": 79.9
+}

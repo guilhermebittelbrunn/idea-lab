@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I give gifts only on big dates, two or three times a year, and I already send a voice note or video on WhatsApp for the rest. A song built from our names and inside jokes sounds nice, but I'd have to upload photos and personal stories to a site I've never heard of, and that's a hard sell for me.",
+  "objection": "Sending personal photos and private stories to a new site, and not knowing who sees them or what happens to them afterward.",
+  "would_change_my_mind": "A known brand or a friend's recommendation, plus a clear privacy page saying who sees the photos and that they can be deleted.",
+  "price_too_cheap": 4,
+  "price_cheap": 10,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

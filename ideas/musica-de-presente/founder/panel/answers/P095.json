@@ -1,0 +1,13 @@
+{
+  "id": "P095",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Compro presente só em data grande, duas ou três vezes por ano, e num presente pessoal uma música genérica ou com o nome da pessoa errado estraga tudo. A prévia de 30 segundos ajuda, mas não me convence de pagar R$ 39,90 sem ouvir a música inteira.",
+  "objection": "Medo de a música sair genérica, de errar nome ou detalhe da história, e de eu ter de pagar mais ou pedir refação na véspera da data.",
+  "would_change_my_mind": "Ouvir uma amostra completa, com nome e história certos, que soe como música de verdade e não de robô, e ver exemplos de clientes reais.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 24.9,
+  "price_expensive": 49.9,
+  "price_too_expensive": 79.9
+}

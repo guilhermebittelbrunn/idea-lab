@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "timing",
+  "reason": "I always forget gifts until the last few days, and a song I can get in minutes that is about the person's own story is the kind of thing that makes a birthday feel personal. I would pay the $24.99 version with the gift page, but only for someone I really care about.",
+  "objection": "Twenty-plus dollars for a song I will play maybe three times feels like a lot. I need to be sure the lyrics sound like the people I know and not like a generic card.",
+  "would_change_my_mind": "Hearing a full example song, not just a 30-second preview, so I can judge the quality before I pay.",
+  "price_too_cheap": 7,
+  "price_cheap": 12,
+  "price_expensive": 22,
+  "price_too_expensive": 30
+}

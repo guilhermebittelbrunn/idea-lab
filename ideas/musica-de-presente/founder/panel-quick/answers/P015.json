@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Site novo, sem avaliação nenhuma e sem falar em reembolso. Com a minha renda, US$ 20 por uma música que pode sair genérica eu não arrisco, prefiro um presente que eu já sei como vai ficar.",
+  "objection": "A música de IA pode soar genérica ou errar o nome da pessoa, e eu só ouço 30 segundos antes de pagar. Se o resto ficar ruim, perdi o dinheiro.",
+  "would_change_my_mind": "Avaliações de gente de verdade com exemplos completos para ouvir, e garantia de reembolso escrita se eu não gostar ou se errar o nome.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

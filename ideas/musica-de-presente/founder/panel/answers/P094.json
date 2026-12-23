@@ -1,0 +1,13 @@
+{
+  "id": "P094",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "quality",
+  "reason": "Acho que a música de IA sai genérica, e uma música que não soa pessoal não emociona ninguém. Já testei ChatGPT e Suno e consigo fazer algo parecido sozinha, de graça, então não vejo motivo para pagar R$ 39,90.",
+  "objection": "Medo de a música ficar genérica e de a IA errar o nome ou um detalhe da história, e aí o presente vira vergonha.",
+  "would_change_my_mind": "Ouvir a prévia de 30 segundos e perceber que soa realmente bem, com meu nome e a nossa história certos.",
+  "price_too_cheap": 15,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

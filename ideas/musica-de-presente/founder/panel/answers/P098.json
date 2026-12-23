@@ -1,0 +1,13 @@
+{
+  "id": "P098",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu já testei ChatGPT e Suno e acho que consigo fazer uma música para a minha esposa sozinho, sem pagar. Mesmo que eu quisesse, não sei se o site é confiável nem se a música chega a tempo da data.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo para a data.",
+  "would_change_my_mind": "Ver exemplos reais de músicas entregues e uma garantia clara de prazo de entrega antes da data.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 19.9,
+  "price_expensive": 39.9,
+  "price_too_expensive": 59.9
+}

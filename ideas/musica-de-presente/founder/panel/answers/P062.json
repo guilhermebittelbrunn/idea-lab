@@ -1,0 +1,13 @@
+{
+  "id": "P062",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia de uma música pro meu pai é boa, mas eu não conheço o site e não sei se a música chega a tempo se eu deixar para a véspera. Prefiro mandar um áudio caprichado a pagar sem saber se entrega.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo.",
+  "would_change_my_mind": "Ver avaliações reais de outras pessoas que receberam a música no prazo e ouvir a prévia de 30 segundos com a história da minha família.",
+  "price_too_cheap": 15,
+  "price_cheap": 29.90,
+  "price_expensive": 59.90,
+  "price_too_expensive": 90
+}

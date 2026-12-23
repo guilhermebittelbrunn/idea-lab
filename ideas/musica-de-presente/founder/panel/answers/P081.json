@@ -1,0 +1,13 @@
+{
+  "id": "P081",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already send my friends and family free voice and video messages on WhatsApp, and I don't see why I'd pay $19.99 for a song when I can do something personal for nothing. Before any money goes out, I'd need to know the site is legit and the song arrives in time.",
+  "objection": "I don't know if the site is trustworthy, or whether I'll get the song in time for the date.",
+  "would_change_my_mind": "A real customer's full song and gift page, from a site I can verify, with a delivery date I can count on in writing.",
+  "price_too_cheap": 1.99,
+  "price_cheap": 4.99,
+  "price_expensive": 19.99,
+  "price_too_expensive": 24.99
+}

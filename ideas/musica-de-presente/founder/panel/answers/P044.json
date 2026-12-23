@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já consigo fazer no Suno com o ChatGPT de graça, então pagar $19.99 pela mesma coisa não faz sentido pra mim. Só mudaria se a prévia de 30 segundos me pegasse de verdade.",
+  "objection": "Por que pagar se eu mesmo faço uma música no Suno de graça? E a letra ficar genérica, sem a história que eu queria contar.",
+  "would_change_my_mind": "Uma prévia que me fizesse chorar ou que soasse claramente melhor que o que eu consigo gerar sozinho, com a história dos nossos nomes e piadas internas.",
+  "price_too_cheap": 4.99,
+  "price_cheap": 9.99,
+  "price_expensive": 29.99,
+  "price_too_expensive": 49.99
+}

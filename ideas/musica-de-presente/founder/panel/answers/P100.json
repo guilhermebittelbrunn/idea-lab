@@ -1,0 +1,13 @@
+{
+  "id": "P100",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "quality",
+  "reason": "I like the idea of a personal gift, but a song written by AI from a few form answers will probably sound generic, and I'd feel awkward handing it over. For $19.99 I'd rather write a card or buy something I can hold.",
+  "objection": "Will it actually sound like us, or like a template with our names dropped in? If it's the second, my partner will see through it immediately.",
+  "would_change_my_mind": "Hearing the free preview and it clearly using our real inside jokes and the story I typed in, not generic rhymes.",
+  "price_too_cheap": 3,
+  "price_cheap": 9.99,
+  "price_expensive": 24.99,
+  "price_too_expensive": 39.99
+}

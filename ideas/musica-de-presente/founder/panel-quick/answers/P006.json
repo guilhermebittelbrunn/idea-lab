@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu lembro do presente na véspera e preciso de algo na hora. Não sei se o site é confiável nem se a música sai a tempo, então prefiro comprar algo que já conheço.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo. Se atrasar, o presente já era.",
+  "would_change_my_mind": "Garantia clara de entrega em poucas horas, com prazo escrito, e avaliações de gente real que usou.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

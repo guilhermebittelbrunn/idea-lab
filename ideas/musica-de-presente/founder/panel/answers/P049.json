@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Presente de casal tem que mostrar esforço, e uma música gerada por IA com a minha história em poucos minutos me parece atalho. Não confio em site novo para algo tão pessoal, mesmo com prévia e reembolso.",
+  "objection": "Se eu mandar uma música feita por IA e ela parecer genérica, eu passo vergonha com a pessoa que eu amo, e não tem como desfazer isso.",
+  "would_change_my_mind": "Ouvir a prévia de 30 segundos e reconhecer nela a nossa história, com a letra cantada do jeito que a gente fala, e ver avaliações de casais reais.",
+  "price_too_cheap": 9.90,
+  "price_cheap": 19.90,
+  "price_expensive": 39.90,
+  "price_too_expensive": 59.90
+}

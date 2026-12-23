@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="capture" content="1440x1142">
+<title>Pedidos | SingMyLove admin</title>
+<meta name="theme-color" content="#f1eadc">
+<meta name="description" content="SingMyLove: músicas de presente com a história de quem você ama.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Hallmark · shape: app screen · genre: atmospheric · theme: spore (by request, from brand.md) · spore: lab
+ * paper: #f1eadc · accent: #c86556 · display: Young Serif · body: Instrument Sans
+ * nav: top bar: wordmark, Pedidos, Usuários · signature: the orders ledger with the action each status needs · states: carregando, vazio, com pedidos, erro
+ * axes: light-warm/roman-serif/warm-30 · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, conteúdo de exemplo escrito à mão para o nicho */
+@import url("./tokens.css");
+@import url("./base.css");
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font-family: var(--font-body); font-size: var(--text-md); font-weight: 600; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-accent-2); }
+.btn--secondary { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1.5px var(--color-ink-2); }
+.btn--secondary:hover { background: var(--color-paper-2); }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; transform: none; }
+.btn--block { width: 100%; }
+.link { color: var(--color-link); text-decoration: underline; text-underline-offset: 0.18em; }
+.link:hover { color: var(--color-ink); }
+.well { background: var(--color-paper-2); border-radius: var(--radius-card); }
+.grained { position: relative; isolation: isolate; }
+.grained::after { content: ""; position: absolute; inset: 0; z-index: var(--z-base); border-radius: inherit; pointer-events: none; opacity: var(--grain); mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.cellar .grained::after { mix-blend-mode: screen; }
+.grained > * { position: relative; z-index: calc(var(--z-base) + 1); }
+.label { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.muted { color: var(--color-muted); }
+.name { background: color-mix(in oklab, var(--color-accent) 30%, var(--color-paper)); color: var(--color-ink); border-radius: 4px; padding: 0 var(--space-2xs); }
+.chip { display: inline-flex; align-items: center; min-height: 32px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 500; background: var(--color-paper-3); color: var(--color-ink); }
+.chip--live { background: var(--color-accent); color: var(--color-accent-ink); }
+.field { display: grid; gap: var(--space-2xs); }
+.field label { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); }
+.field .hint { font-size: var(--text-sm); color: var(--color-muted); }
+.input, .textarea, .select { width: 100%; min-height: 44px; padding: var(--space-xs) var(--space-sm); border: 0; border-radius: 0; box-shadow: inset 0 0 0 1.5px var(--color-ink-2); background: var(--color-paper); color: var(--color-ink); font-size: var(--text-md); }
+.textarea { min-height: 112px; line-height: 1.5; resize: vertical; }
+.input:focus-visible, .textarea:focus-visible, .select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.input[aria-invalid="true"], .textarea[aria-invalid="true"] { box-shadow: inset 0 0 0 2px var(--color-error); }
+.error-text { font-size: var(--text-sm); color: var(--color-error); }
+.skeleton { background: var(--color-paper-3); border-radius: 6px; }
+.figure { font-family: var(--font-display); font-variant-numeric: lining-nums tabular-nums; line-height: 0.9; }
+.price { color: var(--color-link); }
+.cellar .price { color: var(--color-accent); }
+.states { margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); display: grid; gap: var(--space-lg); }
+.states > h2 { font-size: var(--text-lg); }
+.state { display: grid; gap: var(--space-sm); padding: var(--space-md); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.state > .label { color: var(--color-ink-2); }
+.state > .btn:not(.btn--block) { justify-self: start; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-sm) var(--gutter); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-xl); color: var(--color-ink); text-decoration: none; letter-spacing: var(--tracking-display); }
+.avatar { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--color-paper-3); font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); text-decoration: none; }
+.play { display: inline-grid; place-items: center; width: 52px; height: 52px; flex: none; border: 0; border-radius: 50%; background: var(--color-accent); color: var(--color-accent-ink); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.play:hover { background: var(--color-accent-2); }
+.play:active { transform: scale(0.97); }
+.play svg { width: 20px; height: 20px; }
+.track { height: 4px; border-radius: 2px; background: var(--color-rule); position: relative; overflow: hidden; }
+.track > span { position: absolute; inset: 0 auto 0 0; background: var(--color-ink-2); border-radius: 2px; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows > li { display: flex; justify-content: space-between; gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.app { max-width: 480px; margin-inline: auto; padding: var(--space-lg) var(--gutter) var(--space-2xl); }
+.app h1 { font-size: var(--text-2xl); }
+
+.step { display: grid; gap: var(--space-xs); margin-bottom: var(--space-lg); }
+.form { display: grid; gap: var(--space-lg); margin-top: var(--space-lg); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.chips .chip { border: 0; cursor: pointer; min-height: 40px; font-family: var(--font-body); }
+.chips .chip[aria-pressed="true"] { background: var(--color-accent); color: var(--color-accent-ink); }
+.bar-actions { display: flex; gap: var(--space-sm); margin-top: var(--space-xl); }
+.bar-actions .btn--primary { flex: 1; }
+.saved { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.sheet { padding: var(--space-lg); margin-top: var(--space-lg); }
+.sheet .lyric { font-family: var(--font-display); font-size: 1.08rem; line-height: 1.5; }
+.sheet .lyric p + p { margin-top: var(--space-2xs); }
+.sheet .gap { margin-top: var(--space-md) !important; }
+.player { display: flex; align-items: center; gap: var(--space-md); }
+.player .bar { flex: 1; display: grid; gap: var(--space-2xs); }
+.time { font-size: var(--text-sm); color: var(--color-muted); font-variant-numeric: tabular-nums; display: flex; justify-content: space-between; }
+.check { display: flex; align-items: center; gap: var(--space-sm); padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.check input { width: 20px; height: 20px; accent-color: var(--color-accent); }
+.check span:last-child { margin-left: auto; font-variant-numeric: tabular-nums; }
+.total { display: flex; align-items: baseline; justify-content: space-between; margin-top: var(--space-lg); }
+.total .figure { font-size: var(--text-3xl); font-variant-numeric: lining-nums tabular-nums; }
+.lines { display: grid; gap: var(--space-xs); }
+.lines .skeleton { height: 14px; }
+.inline { display: flex; align-items: center; gap: var(--space-sm); flex-wrap: wrap; }
+.mt { margin-top: var(--space-md); }
+
+.wrap { max-width: 1280px; margin-inline: auto; padding: var(--space-xl) var(--gutter) var(--space-2xl); }
+.ph { display: flex; justify-content: space-between; align-items: end; gap: var(--space-lg); }
+.ph h1 { font-size: var(--text-3xl); }
+.metrics { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.metrics > div { padding: var(--space-md) var(--space-lg) var(--space-md) 0; }
+.metrics > div + div { padding-left: var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); }
+.metrics .figure { font-size: var(--text-2xl); font-variant-numeric: lining-nums tabular-nums; display: block; margin-top: var(--space-2xs); }
+.filters { display: flex; gap: var(--space-xs); margin-top: var(--space-xl); }
+.filters a { text-decoration: none; }
+.filters a[aria-current="page"] { background: var(--color-accent); color: var(--color-accent-ink); }
+table { width: 100%; border-collapse: collapse; margin-top: var(--space-md); font-size: var(--text-sm); }
+th { text-align: left; font-weight: 500; color: var(--color-muted); padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+td { padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; height: 52px; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.live td { background: var(--color-paper-3); }
+tr.live .chip { background: var(--color-paper); }
+th:first-child, td:first-child { padding-left: var(--space-sm); }
+.state .btn { justify-self: start; }
+.btn--sm { min-height: 36px; padding: 0 var(--space-md); font-size: var(--text-sm); }
+.states-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); }
+
+</style>
+</head>
+<body>
+<header class="topbar"><span class="inline"><a class="wordmark" translate="no" href="/admin">SingMyLove</a><span class="label">admin</span></span><nav aria-label="Admin" class="inline" style="gap:var(--space-lg)"><a class="link" href="/admin/musicas" aria-current="page">Pedidos</a><a class="link" href="/admin/usuarios">Usuários</a><a class="avatar" href="/conta" aria-label="Sua conta">GB</a></nav></header>
+<main class="wrap">
+<div class="ph"><div><h1>Pedidos</h1><p class="muted" style="margin-top:var(--space-xs)">Segunda, 14 de dezembro de 2026. Falhas e devoluções primeiro.</p></div><a class="btn btn--secondary" href="#">Exportar CSV</a></div>
+<div class="metrics">
+  <div><span class="label">Compras hoje</span><span class="figure">6</span></div>
+  <div><span class="label">Recebido hoje no Brasil</span><span class="figure">R$ 176,40</span></div>
+  <div><span class="label">Recebido hoje nos EUA</span><span class="figure">US$ 19,99</span></div>
+  <div><span class="label">Gerações que falharam</span><span class="figure">1</span></div>
+  <div><span class="label">Devoluções a confirmar</span><span class="figure">1</span></div>
+</div>
+<nav class="filters" aria-label="Filtrar por status"><a class="chip" href="?status=todos" aria-current="page">Todos</a><a class="chip" href="?status=gerando">Gerando</a><a class="chip" href="?status=falhou">Falhou</a><a class="chip" href="?status=refacao">Refação</a><a class="chip" href="?status=devolucao">Devolução</a></nav>
+<table><thead><tr><th>Hora</th><th>Comprador</th><th>Para</th><th>Ocasião</th><th class="num">Valor</th><th>Pagamento</th><th>Status</th><th>Ação</th></tr></thead><tbody>
+<tr class="live"><td class="num" style="text-align:left">12:10</td><td>Ana Paula Souza</td><td>Vô Tião</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>cartão</td><td><span class="chip">falhou, 2 tentativas</span></td><td><button class="btn btn--primary btn--sm" type="button">Gerar de novo</button></td></tr>
+<tr class="live"><td class="num" style="text-align:left">09:20</td><td>Fernanda Dias</td><td>Mãe</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>cartão</td><td><span class="chip">devolução pedida</span></td><td><button class="btn btn--secondary btn--sm" type="button">Confirmar devolução</button></td></tr>
+<tr class=""><td class="num" style="text-align:left">14:32</td><td>Camila Rocha</td><td>Dona Dú</td><td>Aniversário</td><td class="num">R$ 39,90</td><td>Pix</td><td><span class="chip">pronta</span></td><td><a class="link" href="#">Ver</a></td></tr>
+<tr class=""><td class="num" style="text-align:left">13:58</td><td>Marcos Lima</td><td>Bia</td><td>Aniversário de namoro</td><td class="num">R$ 46,80</td><td>cartão</td><td><span class="chip">gerando</span></td><td><a class="link" href="#">Ver</a></td></tr>
+<tr class=""><td class="num" style="text-align:left">11:47</td><td>Emily Carter</td><td>Grandma June</td><td>Birthday</td><td class="num">US$ 19,99</td><td>cartão</td><td><span class="chip">pronta</span></td><td><a class="link" href="#">Ver</a></td></tr>
+<tr class=""><td class="num" style="text-align:left">10:05</td><td>Rodrigo Alves</td><td>Lu</td><td>Aniversário de casamento</td><td class="num">R$ 49,80</td><td>Pix</td><td><span class="chip">refação</span></td><td><a class="link" href="#">Ver</a></td></tr>
+</tbody></table>
+<section class="states" aria-labelledby="st"><h2 id="st">Outros estados</h2>
+<div class="states-row">
+  <div class="state"><p class="label">Carregando</p><div class="lines"><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton" style="width:70%"></span></div></div>
+  <div class="state"><p class="label">Vazio, filtro Falhou</p><p>Nenhuma geração falhou hoje.</p><a class="link" href="?status=todos">Ver todos os pedidos</a></div>
+  <div class="state"><p class="label">Erro</p><p>Não deu para carregar os pedidos da Stripe. Os dados no banco estão intactos.</p><button class="btn btn--secondary btn--sm" type="button">Tentar de novo</button></div>
+</div></section>
+</main>
+</body>
+</html>

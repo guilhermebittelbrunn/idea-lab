@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu procuro presente diferente, mas música de IA me parece presente sem esforço, e meu pai vai sentir isso. Com o que eu ganho, US$ 20 a 30 por uma coisa que talvez soe genérica é arriscado.",
+  "objection": "Música de IA pode parecer presente sem esforço, e a letra pode soar genérica ou com erro de pronúncia dos nomes.",
+  "would_change_my_mind": "Ouvir um exemplo real com uma história parecida com a do meu pai e achar bom de verdade, ou uma garantia de reembolso se a música não ficar boa.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

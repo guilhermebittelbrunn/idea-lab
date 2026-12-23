@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não conheço o site e não sei se a música chega a tempo da festa. Pra um presente de colega eu compro algo barato na loja que já conheço, e 20 dólares é muito pro que eu ganho.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo. Se eu pagar e a música vier ruim ou atrasada, perco o dinheiro e fico sem presente.",
+  "would_change_my_mind": "Preço bem menor na música completa (perto de 8 dólares), prazo de entrega garantido por escrito e exemplos reais de quem já comprou.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

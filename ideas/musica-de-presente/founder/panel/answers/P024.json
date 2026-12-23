@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I already tried ChatGPT and Suno and I can make a decent song for free, so paying $19.99 or more for something I can do myself doesn't make sense to me. The $4.99 preview is tempting as a test, but I'd probably just make my own version instead.",
+  "objection": "Why pay someone when I can write the lyrics with ChatGPT and generate the song on Suno for free? I'm not sure a service would make it any better or more personal.",
+  "would_change_my_mind": "Proof that the result is clearly better than what I get from Suno, for example a sample for my own story that sounds professional and personal, not generic.",
+  "price_too_cheap": 3,
+  "price_cheap": 9,
+  "price_expensive": 19,
+  "price_too_expensive": 25
+}
