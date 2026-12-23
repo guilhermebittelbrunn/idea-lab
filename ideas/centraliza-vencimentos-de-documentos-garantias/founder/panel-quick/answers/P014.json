@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu resolvo na última hora, quando alguém me cobra, e não vou parar pra digitar data por data num site. Aviso por e-mail eu nem vejo, meu dia é no WhatsApp.",
+  "objection": "O fornecedor vai me responder no WhatsApp, não num link. Aí eu pago R$ 19,90 por um botão que ninguém usa.",
+  "would_change_my_mind": "Se o aviso chegasse no meu WhatsApp e eu pudesse cadastrar mandando foto ou áudio do documento, com o fornecedor respondendo na própria conversa.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

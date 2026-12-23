@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já ponho no Google Agenda quando lembro e é de graça. Não vou pagar mensalidade pra um site que não conheço, e e-mail eu quase não olho, resolvo tudo no WhatsApp.",
+  "objection": "Não conheço essa marca, e teria que digitar tudo num site pra receber aviso por e-mail, que eu posso nem ver.",
+  "would_change_my_mind": "Se o aviso chegasse no meu WhatsApp e alguém de confiança já usasse, eu testaria o grátis.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

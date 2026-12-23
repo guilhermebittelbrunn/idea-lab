@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu só lembro quando vence ou quando alguém cobra, e não vou parar pra digitar tudo num site. Se o aviso vem por e-mail, que eu quase não abro, não vale R$ 19,90 por mês.",
+  "objection": "O fornecedor vai me responder no WhatsApp, não num link. Aí o pedido de preço não serve e eu acabo comparando na mão, como já faço.",
+  "would_change_my_mind": "Aviso direto no meu WhatsApp e cadastro só mandando foto do documento ou da nota, sem eu ter que digitar.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Não vou pagar por mês pra digitar data que eu boto no Google Agenda de graça. Aviso por e-mail também quase não me pega, porque resolvo tudo no WhatsApp.",
+  "objection": "Não vou ficar digitando tudo num app, e se eu parar de atualizar ele não serve pra nada.",
+  "would_change_my_mind": "Mandar foto do documento ou da nota pelo WhatsApp, o sistema preencher sozinho e me avisar por lá mesmo.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

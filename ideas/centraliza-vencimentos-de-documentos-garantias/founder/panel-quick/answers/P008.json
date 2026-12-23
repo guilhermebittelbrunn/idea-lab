@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Não vou parar pra digitar data e valor de cada coisa; minhas notas e apólices já ficam no e-mail e, quando vence, alguém me cobra. Ganhando o que ganho, não dá pra pagar mensalidade só por lembrete.",
+  "objection": "Não vou ficar digitando tudo num app, e se eu deixar pra depois ele fica vazio e não me avisa de nada.",
+  "would_change_my_mind": "Puxar as datas e os valores sozinho das notas e apólices que já estão no meu e-mail, sem eu digitar, e continuar de graça pro pouco que eu tenho.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 10
+}

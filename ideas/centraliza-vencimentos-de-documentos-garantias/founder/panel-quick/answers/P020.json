@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Tenho poucos vencimentos por ano: o seguro do carro o corretor me avisa, e o resto o contador lembra. Se fosse pra testar, ficava no grátis ou anotava na agenda do celular.",
+  "objection": "Não vale mensalidade pra lembrar de meia dúzia de datas, ainda mais tendo que digitar tudo eu mesmo.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

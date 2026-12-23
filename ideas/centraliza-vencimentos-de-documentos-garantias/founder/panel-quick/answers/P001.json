@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tenho poucos vencimentos por ano e os 10 itens grátis já dão conta; notas e apólices ficam no e-mail e cotar eu cotaria direto no WhatsApp. No máximo testo o grátis, pagar mensalidade não.",
+  "objection": "R$ 19,90 todo mês dá quase R$ 240 por ano só para mandar mensagem pedindo preço, coisa que eu já faço de graça.",
+  "would_change_my_mind": "Pagar só quando eu usar o pedido de preço, uns poucos reais por vez, e ele mostrar que economizo bem mais que isso no seguro.",
+  "price_too_cheap": 2,
+  "price_cheap": 4.9,
+  "price_expensive": 9.9,
+  "price_too_expensive": 15
+}
