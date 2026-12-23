@@ -1,13 +1,6 @@
 name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
-WhoDid,direct,https://www.whodid.com/pricing,EN,"free (3 projects); US$29/mo; US$99/mo",portfolio with client testimonials,,,,2026-12-22
-Fueler,direct,https://fueler.io/pricing,EN,"free; INR 999/yr",work portfolio,,,,2026-12-22
-Contra,direct,https://contra.com/features/get-discovered,EN,"free; US$29/mo",portfolio and proposals,,,,2026-12-22
-Journo Portfolio,direct,https://www.journoportfolio.com/pricing,EN/PT/ES,"US$9 to US$18/mo",portfolio site,,,,2026-12-22
-Pixpa,direct,https://www.pixpa.com/pt/pricing,PT/ES/EN,"US$5.40 to US$15/mo annual",creative portfolio site,,4.7 (Capterra),~600,2026-12-22
-Alboom Prosite,direct,https://suporte.alboom.com.br/hc/pt-br/articles/115003191111-Alboom-Prosite-Planos-e-Valores,BR photography,"free; R$49; R$69/mo",photographer site,,4.8 (Capterra),835,2026-12-22
-Pixelreel,indirect,https://pixelreel.io/photographers,EN wedding,"US$19/gallery; US$25 and US$45/mo promo",gallery delivery with vendor credit emails and review collection,,,,2026-12-22
-Behance,indirect,https://help.behance.net/hc/en-us/articles/204483494-Guide-Co-owning-And-Crediting,global,"free; US$9.99/mo Pro",portfolio network with co-owners and credits,,,,2026-12-22
-Senja,indirect,https://senja.io/pricing,EN,"free (15 testimonials); US$29; US$59/mo",testimonial collection,,4.6 (G2),19,2026-12-22
-Wix,substitute,https://www.wix.com/portfolio-website/ai-portfolio-generator,global,free,AI portfolio generator,,,,2026-12-22
-Instagram,substitute,https://help.instagram.com/291200585956732,global,free,profile and collab posts,,,,2026-12-22
-GitHub and GitFolio,substitute,https://community.vercel.com/t/gitfolio-github-to-portfolio-in-seconds/37367,global,"free; INR 499 to 799 once",developer portfolio,,,,2026-12-22
+Mekan Foto,direct,https://www.mekanfoto.com.br/precos,Brasil,R$ 79/mes,"Gestao para foto e video com contrato, termo de imagem e site de portfolio",,,,2026-12-23
+Consentify,indirect,https://getconsentify.com/pricing,online em ingles,US$ 9.99-39.99/mes,Formularios de consentimento para beleza,,,,2026-12-23
+ZapSign,substitute,https://zapsign.com.br/precos,Brasil,"gratis (3 documentos/mes); R$ 29,90/mes no anual",Assinatura eletronica,,,,2026-12-23
+Wix,substitute,https://www.wix.com/portfolio-website/ai-portfolio-generator,online,gratis,Site de portfolio gerado por IA,,,,2026-12-22
+Modelo de termo ou clausula de contrato,substitute,https://modeloshub.com.br/modelo/autorizacao-uso-imagem,papel e online,gratis,Texto de autorizacao,,,,2026-12-23

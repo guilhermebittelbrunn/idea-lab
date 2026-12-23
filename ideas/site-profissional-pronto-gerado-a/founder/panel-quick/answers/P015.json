@@ -2,12 +2,12 @@
   "id": "P015",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "need",
-  "reason": "Meu cliente chega por indicação e a agenda enche no boca a boca. Pagar R$ 49 todo mês por um site que, depois de pronto, fica parado não faz sentido; no máximo eu testaria o grátis.",
-  "objection": "Depois que o site fica pronto não tenho motivo para continuar pagando, e o endereço nem é meu, fica no domínio de vocês.",
-  "would_change_my_mind": "Ver que os trabalhos confirmados me trouxeram cliente novo de verdade, com contato chegando pelo site.",
-  "price_too_cheap": 8,
-  "price_cheap": 15,
-  "price_expensive": 30,
-  "price_too_expensive": 45
+  "reason_code": "trust",
+  "reason": "Já tive problema com foto, então o termo e tirar do ar me interessam, mas não quero mandar para a cliente o link de um app que ela não conhece. Eu testaria o grátis com uma ou duas clientes antes, e não pago R$ 49 por mês agora.",
+  "objection": "A cliente vai receber um link estranho no WhatsApp, achar que é golpe ou burocracia e me olhar torto, e o resultado nem sai do Instagram, que é onde eu consigo cliente.",
+  "would_change_my_mind": "Ver que as clientes abrem e autorizam sem desconfiar, com o link mostrando meu nome e deixando claro que sou eu pedindo, e que a autorização vale também para o Instagram.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
 }

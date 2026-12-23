@@ -1,9 +1,9 @@
 {
  "n": 20,
- "seed": 611878,
+ "seed": 671673,
  "customer": {
   "business": "Portfólio com Créditos",
-  "target": "Profissionais autônomos brasileiros que mostram trabalhos prontos para conseguir cliente (foto, software, vídeo, maquiagem, design)",
+  "target": "Fotógrafos, videomakers, maquiadoras e cabeleireiros autônomos brasileiros que publicam fotos de clientes para conseguir cliente",
   "where": "Brasil",
   "age": [
    20,
@@ -11,32 +11,32 @@
   ],
   "segments": [
    {
-    "name": "Fotógrafo ou videomaker de eventos e pequenos negócios",
-    "share": 0.3,
+    "name": "Fotógrafo de ensaios e eventos",
+    "share": 0.35,
     "income": [
      24000,
      96000
     ]
    },
    {
-    "name": "Maquiadora ou profissional de beleza",
-    "share": 0.25,
+    "name": "Maquiadora",
+    "share": 0.3,
     "income": [
      18000,
      60000
     ]
    },
    {
-    "name": "Desenvolvedor freelancer",
-    "share": 0.25,
+    "name": "Cabeleireiro ou designer de sobrancelha",
+    "share": 0.2,
     "income": [
-     48000,
-     180000
+     18000,
+     60000
     ]
    },
    {
-    "name": "Designer ou criador de conteúdo freelancer",
-    "share": 0.2,
+    "name": "Videomaker",
+    "share": 0.15,
     "income": [
      30000,
      96000
@@ -45,48 +45,47 @@
   ],
   "behaviours": [
    {
-    "name": "Vive do Instagram",
+    "name": "Posta sem pedir",
     "share": 0.3,
-    "how": "Manda o perfil quando pedem portfólio e nunca fez um site."
+    "how": "Publica no Instagram e, no máximo, pergunta de boca."
+   },
+   {
+    "name": "Já usa contrato com cláusula de imagem",
+    "share": 0.2,
+    "how": "O contrato de serviço já traz a autorização."
    },
    {
     "name": "Usa só o grátis",
     "share": 0.2,
-    "how": "Usa plano grátis de tudo e cancela o que começa a cobrar."
+    "how": "Baixa modelo de termo, usa plano grátis e cancela o que cobra."
    },
    {
-    "name": "Cliente vem por indicação",
+    "name": "Já teve problema com foto",
+    "share": 0.1,
+    "how": "Um cliente reclamou ou pediu para apagar uma publicação."
+   },
+   {
+    "name": "Vive de indicação e Instagram",
     "share": 0.2,
-    "how": "A agenda enche por boca a boca; portfólio é secundário."
-   },
-   {
-    "name": "Já tem site ou ferramenta",
-    "share": 0.15,
-    "how": "Paga Alboom, Wix, domínio próprio ou mantém um site em código."
-   },
-   {
-    "name": "Começando e sem prova",
-    "share": 0.15,
-    "how": "Poucos trabalhos, precisa parecer confiável para conseguir os primeiros clientes."
+    "how": "Não sente falta de site."
    }
   ],
   "objections": [
-   "Meu Instagram já é o meu portfólio",
-   "Wix, Canva ou GitHub fazem isso de graça",
-   "R$ 49 por mês é caro para um site",
-   "Meu cliente não vai parar para confirmar trabalho",
-   "Não quero mandar para o meu cliente o link de um app que ele não conhece",
-   "Quem visita não liga para um selo de confirmado",
-   "Depois que o site fica pronto não tenho motivo para continuar pagando",
+   "Nunca tive problema por postar foto de cliente",
+   "Meu contrato já tem cláusula de imagem",
+   "Baixo um termo grátis na internet",
+   "R$ 49 por mês é caro",
+   "Meu portfólio é o Instagram, e lá o sistema não controla nada",
+   "Pedir autorização formal assusta a cliente",
+   "Não quero mandar o link de um app desconhecido para a cliente",
    "Sem domínio próprio parece amador"
   ],
   "habits": [
-   "você recebe pedido de portfólio pelo WhatsApp",
-   "você guarda os trabalhos no Drive e no celular",
-   "você trabalha junto com outros profissionais em parte dos serviços",
-   "você quase sempre trabalha sozinho",
+   "você fecha trabalho pelo WhatsApp",
+   "você posta antes e depois no Instagram",
+   "você guarda as fotos no celular e no Drive",
    "você conta cada assinatura mensal no fim do mês"
   ]
  },
- "pitch": "Um site com o seu portfólio, montado por IA a partir das fotos e informações dos seus trabalhos.\nCliente e colegas confirmam cada trabalho por um link, sem criar conta, e o trabalho confirmado aparece no site de todos que participaram.\nGrátis: até 3 trabalhos, 10 fotos em cada, com a marca do serviço no rodapé. Confirmações sem limite.\nPago: R$ 49 por mês, trabalhos ilimitados, mais fotos, vídeo por link, sem a marca e com as visitas de cada trabalho.\nO endereço fica dentro do domínio do serviço (sem domínio próprio). Cartão ou Pix, cancela quando quiser."
+ "pitch": "Um portfólio online das suas fotos de clientes, com a autorização de cada um.\nVocê manda um link pelo WhatsApp; o cliente escolhe quais fotos autoriza e para quê, sem criar conta. Só o autorizado aparece no seu site, o termo fica guardado em PDF e, se o cliente voltar atrás, a foto sai do ar.\nGrátis: até 3 trabalhos e 5 autorizações, com a marca do serviço no rodapé.\nPago: R$ 49 por mês, trabalhos e autorizações sem limite, PDF dos termos, sem a marca.\nO endereço fica dentro do domínio do serviço (sem domínio próprio). Cartão ou Pix, cancela quando quiser."
 }

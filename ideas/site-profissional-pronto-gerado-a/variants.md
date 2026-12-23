@@ -1,14 +1,14 @@
 ---
-resumo: "Quatro versões alternativas e uma combinada foram testadas; as melhores ficam em 24 de 35, abaixo do mínimo de 25. Nenhuma passou."
+resumo: "As versões da primeira rodada não passaram (máximo 24 de 35). Depois do ajuste, a versão que está no idea.md (autorização de imagem) ficou em 25 de 35 e segue."
 ---
 
 # Variantes: Portfólio com Créditos
 
-> **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-22
+> **Etapa:** Triagem (`/triage`) · **Resultado:** Aprovada · 2026-12-23
 >
-> Quatro versões alternativas e uma combinada foram testadas; as melhores ficam em 24 de 35, abaixo do mínimo de 25. Nenhuma passou.
+> As versões da primeira rodada não passaram (máximo 24 de 35). Depois do ajuste, a versão que está no idea.md (autorização de imagem) ficou em 25 de 35 e segue.
 >
-> **Próximo passo:** o card pergunta se ajusta a ideia e tria de novo (recomendado), descarta, segue mesmo assim ou segue com a versão "estúdio de casamento".
+> **Próximo passo:** segue a versão do `idea.md`. A tabela abaixo registra a primeira rodada, sobre a ideia para todas as áreas, para que ninguém a repita sem evidência nova. As rodadas do ajuste estão no `refine.md`.
 
 | id | Eixo | O que muda | Nota (mínimo 25) | Passa? |
 | --- | --- | --- | --- | --- |

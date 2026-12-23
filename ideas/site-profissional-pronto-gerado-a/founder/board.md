@@ -1,24 +1,26 @@
 # Conselho
 
-Voto: 0 investiria, 1 investiria com condições (lente de produto, 5), 2 não investiriam (lente de oferta, 4; lente de monopólio, 3). Média 4 de 10. Memorandos em `board/`.
+Voto: 0 investiria, 3 investiriam com condições (oferta 4, monopólio 4, produto 5), 0 não investiriam. Média 4,3 de
+10. Memorandos em `board/`.
 
 ## Riscos levantados por mais de um membro
 
-1. "Qualquer área" não é um público que se alcance: não há lugar único para encontrá-lo nem prova comum entre as áreas, e a confirmação entre colegas só rende onde as pessoas trabalham juntas.
-2. A confirmação depende de terceiros responderem, numa taxa desconhecida. Sem resposta, sobra um gerador de portfólio, que o Wix entrega de graça.
-3. O plano grátis já contém o diferencial inteiro; o pago vende quantidade, fotos, vídeo e a retirada da marca.
-4. Nenhum canal provado para os primeiros 100 usuários.
-5. Copiável por quem já tem base.
+1. Quatro ofícios no lançamento diluem a oferta.
+2. A cliente, que não paga nem pediu nada, pode não abrir o link.
+3. Nenhum canal está provado.
+4. Cópia fácil por quem já tem base.
+5. A confiança jurídica do registro não foi revisada.
 
 ## Condições (lista para as próximas etapas)
 
-- [ ] Uma área e um idioma no MVP, onde o trabalho tem várias pessoas.
-- [ ] Antes de codar, pedir confirmações à mão com 10 profissionais; seguir se metade responder em uma semana.
-- [ ] Primeira página boa sem depender de ninguém.
-- [ ] Regras do selo: como se verifica quem confirmou, o que fica público, como se retira.
-- [ ] Cortar visitas por trabalho, vídeo e variedade de temas.
-- [ ] Pré-venda a um grupo pequeno do ofício escolhido.
+- [ ] Um ofício e só português no lançamento.
+- [ ] Conversar com 15 profissionais do ofício e ter 5 dispostos a pagar R$ 49.
+- [ ] Testar o link à mão com clientes reais; a maioria precisa concluir.
+- [ ] Cliente conclui no celular, sem conta, em menos de um minuto.
+- [ ] Termo revisado por advogado, sem promessa de blindagem.
+- [ ] Um canal com custo medido. Sem ele, o voto de oferta vira "não investiria".
 
 ## A versão mais forte que o conselho enxerga
 
-Um produto para um grupo de colaboração densa (por exemplo, os profissionais que fazem casamento ou produção audiovisual numa cidade), em português, em que o trabalho confirmado é a frase principal e a IA é só o meio de montar a página. É diferente do que foi pedido, que abre para todas as áreas.
+Um produto para um ofício só, em português, em que a autorização por foto é a frase principal e o site é uma página
+mínima com o que foi autorizado.

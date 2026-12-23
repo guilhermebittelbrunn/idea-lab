@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "need",
-  "reason": "Hoje mando meu Instagram quando pedem portfólio e isso resolve. Talvez eu testasse o grátis por curiosidade, mas não pagaria R$ 49 todo mês por um site num endereço que nem é meu.",
-  "objection": "Quem visita não liga para um selo de confirmado, e ainda vou ter que ficar pedindo para cliente e colega clicarem em link. Trabalho de software também nem sempre se mostra em foto.",
-  "would_change_my_mind": "Ver um cliente fechar comigo porque achou os trabalhos confirmados, ou receber contato de gente nova vindo dos sites de colegas com quem trabalhei.",
-  "price_too_cheap": 7,
-  "price_cheap": 15,
-  "price_expensive": 29,
-  "price_too_expensive": 45
+  "reason": "Meu trabalho chega por indicação e Instagram e não sinto falta de site. Pagar R$ 49 todo mês por um portfólio num endereço que nem é meu não faz sentido pra mim.",
+  "objection": "Não quero mandar o link de um app desconhecido para a cliente; se ela estranhar ou achar que é golpe, quem fica mal sou eu.",
+  "would_change_my_mind": "Ver fotógrafos que eu conheço usando e as clientes deles autorizando pelo link sem desconfiar, ou um caso de cliente reclamando de foto publicada que me fizesse sentir falta do termo.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
 }

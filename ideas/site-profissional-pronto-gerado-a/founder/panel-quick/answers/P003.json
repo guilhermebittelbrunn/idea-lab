@@ -2,12 +2,12 @@
   "id": "P003",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Eu uso o grátis, e R$ 49 todo mês por um portfólio num endereço que nem é meu não entra na minha conta. Talvez eu testasse os 3 trabalhos grátis, mas não pagaria.",
-  "objection": "Meu cliente não vai parar para confirmar trabalho, e sem confirmação isso é só mais um portfólio, igual aos que já existem de graça.",
-  "would_change_my_mind": "Ver que os clientes confirmam mesmo e que o site me traz contato de cliente novo que pague a mensalidade.",
+  "reason_code": "need",
+  "reason": "Meu cliente vem por indicação e Instagram, não sinto falta de site. Pagar R$ 49 todo mês pra ter um link que quase ninguém vai abrir não rola pra mim.",
+  "objection": "Meu portfólio é o Instagram, e lá o sistema não controla nada. A autorização só vale pro que aparece nesse site, e é no Instagram que eu posto.",
+  "would_change_my_mind": "Se a autorização valesse para as fotos que eu posto no Instagram e isso trouxesse cliente, por um preço bem menor.",
   "price_too_cheap": 5,
-  "price_cheap": 12,
+  "price_cheap": 15,
   "price_expensive": 25,
   "price_too_expensive": 40
 }

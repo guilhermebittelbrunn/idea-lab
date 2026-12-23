@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "price",
-  "reason": "R$ 49 todo mês é caro pra um site, e minhas clientes já veem meu trabalho no Instagram, que eu não pago. No máximo eu testaria o grátis um dia, mas pagar não.",
-  "objection": "Não sei se um site me traria alguma cliente a mais; quando pedem portfólio eu mando o perfil e pronto, e ainda ficaria sem domínio próprio pagando mensalidade.",
-  "would_change_my_mind": "Ver que o site realmente me trouxe cliente nova, o suficiente pra pagar a mensalidade com folga, por um preço perto de R$ 19.",
+  "reason": "Eu uso o grátis e, pra autorização, baixo um modelo de termo. R$ 49 todo mês por um site que meu cliente nem vai procurar, já que meu portfólio é o Instagram, eu não pago.",
+  "objection": "Meu portfólio é o Instagram, e lá o sistema não controla nada: se o cliente voltar atrás, o post continua no ar até eu apagar na mão.",
+  "would_change_my_mind": "Se a autorização e o controle valessem também para o que eu posto no Instagram, num plano grátis sem limite apertado.",
   "price_too_cheap": 5,
-  "price_cheap": 15,
-  "price_expensive": 25,
-  "price_too_expensive": 40
+  "price_cheap": 12,
+  "price_expensive": 22,
+  "price_too_expensive": 35
 }

@@ -1,46 +1,46 @@
 # Offers lens
 
-Score: 4 | Vote: PASS
+Score: 4 | Vote: FUND IF
 
 ## What is strong
 
-- **Quem usa é quem paga**, e quer um resultado ligado a dinheiro: conseguir cliente.
-- **A confirmação ataca a probabilidade percebida do lado do visitante.** Um trabalho confirmado por cliente ou colega é prova, coisa que um portfólio gerado por IA não dá sozinho.
-- **Esforço inicial baixo.** O site sai pronto a partir dos trabalhos, e quem confirma não precisa criar conta.
-- **Custo de teste pequeno.** Um dev, até 3 semanas, sobre um boilerplate que já existe.
+O risco tem exemplo concreto. O brief cita a Súmula 403 do STJ (uso comercial de imagem sem autorização gera indenização sem prova de prejuízo) e uma esteticista condenada a R$ 3 mil em 2024. Quem publica foto de cliente tem um motivo para se proteger que não depende de vaidade.
 
-Nota da equação de valor, de 1 a 5:
+A oferta se distingue do modelo de termo grátis e do site do Wix: a autorização vale por foto, o site só publica o que foi autorizado e a revogação tira a foto do ar. Isso junta prova e vitrine num passo só.
 
-| Item | Nota | Motivo |
-| --- | --- | --- |
-| Resultado sonhado | 2 | O que se quer é cliente. A oferta entrega um site. |
-| Probabilidade percebida | 2 | Nada no brief mostra que o site ou o selo trazem cliente. |
-| Tempo até o resultado | 2 | O site sai rápido; a confirmação depende de terceiros, e o cliente novo, de tráfego sem canal provado. |
-| Esforço e sacrifício | 3 | Montar é fácil; pedir confirmação a clientes e colegas antigos é trabalho e constrangimento. |
+O tempo até o resultado tende a ser curto: criar um trabalho, mandar o link, receber a confirmação. A parte que depende de terceiro é a resposta do cliente.
 
-Mercado: a dor não está demonstrada como grande; o dinheiro é modesto e variável entre autônomos; "qualquer área" não é um grupo fácil de achar nem de alcançar; o brief não traz dado de crescimento.
+O preço tem referência externa. O brief diz que ferramentas americanas de consentimento para beleza cobram de US$ 9,99 a US$ 39,99 por mês, e os US$ 12 em inglês ficam na parte baixa dessa faixa.
 
-## What would kill it (the top 3, most dangerous first)
+## O que mataria a ideia
 
-1. **Mercado sem dono.** "Profissionais de qualquer área" não tem uma dor comum, uma prova comum nem um lugar onde encontrá-los. Fotógrafo, desenvolvedor e maquiadora compram por razões diferentes. Nenhum dos quatro canais foi provado, e quem pede não informou acesso a comunidade alguma.
-2. **R$ 49 ou US$ 12 por mês não se sustentam contra o grátis.** O Wix gera portfólio com IA de graça, o GitFolio faz o mesmo a partir do GitHub e o WhoDid confirma trabalhos sem cobrar até 3 projetos. O plano pago vende mais trabalhos, mais fotos, vídeo por link, sem marca e visitas: capacidade, não mais clientes. O plano grátis já contém o diferencial inteiro (confirmações ilimitadas), então falta motivo para pagar.
-3. **O valor da confirmação depende de outros agirem.** A taxa de resposta é desconhecida. Sem resposta, o produto vira mais um gerador de portfólio. A confirmação valer no site de todos só rende quando vários participantes do mesmo trabalho têm site no produto, o que no começo será raro.
+**Mercado.** Nas quatro notas da lente, o brief sustenta pouco. A dor é real, mas ele não mostra que o autônomo a sente como grande antes de um problema acontecer. Não diz quanto esses profissionais podem gastar. Alcance é o ponto mais fraco: nenhum canal foi provado, a busca pelo termo mostra órgãos públicos, Google Docs e sites de modelo, e quem propõe a ideia não informou acesso a nenhuma comunidade ou profissional. Sobre crescimento do mercado não há nada.
+
+**Probabilidade percebida.** Não há prova de que o cliente vá abrir o link e confirmar. Também não há, no brief, nada que mostre que o aceite registrado pelo produto se sustenta numa disputa. A oferta promete proteção e ainda não pode garanti-la.
+
+**Esforço.** O profissional precisa enviar o link e cobrar a resposta a cada trabalho, o que hoje ele pode simplesmente não fazer e publicar assim mesmo. O cliente ganha uma tarefa que antes não tinha e a chance de dizer não.
+
+**Plano grátis.** Três trabalhos e 5 autorizações dão para testar. Quem atende pouco ou só guarda o termo de casos sensíveis pode demorar a sentir motivo para pagar R$ 49 por mês.
+
+**Valor contra o grátis.** Comparado a um modelo no Google Docs e uma mensagem pedindo "pode postar?", a assinatura mensal precisa entregar um resultado que o comprador queira, como mais clientes ou menos dor de cabeça. O brief não mostra que o site atrai clientes. O dobro do preço não se sustenta com o que está escrito.
+
+**Público largo.** Fotógrafos, videomakers, maquiadoras e cabeleireiras têm volume, contrato e hábito diferentes. Uma oferta só para os quatro fica genérica.
 
 ## The questions I would ask the founder
 
-- Qual é o primeiro ofício, e onde estão os primeiros 30 profissionais dele que você consegue abordar nesta semana?
-- Algum deles já perdeu um trabalho porque o cliente não acreditou no portfólio?
-- O visitante que contrata olha a confirmação e decide por causa dela? Como você mediria isso?
-- De 10 pedidos de confirmação enviados à mão, quantos voltam em 7 dias?
-- O que o pagante recebe no primeiro mês que justifique não cancelar depois de publicar o site?
-- Que garantia você consegue oferecer sem controlar se o cliente aparece?
-- Com o dobro do preço, alguém ainda escolheria este produto?
+1. Qual dos quatro ofícios sente mais essa dor hoje e tem dinheiro para pagar por mês?
+2. Quantos profissionais desse ofício você consegue contatar nesta semana, e por onde?
+3. Algum deles já teve foto contestada ou pediu autorização por escrito?
+4. Quantos clientes em cada dez confirmariam o link? Como você vai medir isso antes de construir?
+5. Um advogado confirma que o aceite e o PDF servem como prova, inclusive quando o rosto é de terceiro que não recebeu o link?
+6. O que o assinante ganha no mês em que não há disputa nenhuma?
+7. Que garantia você consegue dar sem prometer resultado jurídico?
 
 ## If FUND IF: the conditions
 
-O voto é PASS. Para eu rever:
-
-- Um ofício e um mercado só no lançamento, escolhidos por acesso real, de preferência onde um trabalho envolve várias pessoas (casamento ou produção audiovisual, por exemplo, como hipótese a testar).
-- Antes de escrever código, pedidos de confirmação enviados à mão por profissionais desse ofício, com a taxa de resposta medida contra um corte definido antes.
-- Pré-venda paga a um grupo pequeno desse ofício.
-- Oferta refeita em torno de obter prova e indicação (pedidos prontos, lembretes, depoimento junto da confirmação, apresentação aos colegas do mesmo trabalho), com devolução do valor se ninguém confirmar em um prazo definido. Só então discutir o preço.
+1. Escolher um ofício só para o lançamento e escrever a oferta para ele.
+2. Falar com pelo menos 15 profissionais desse ofício antes do código e ter 5 dispostos a pagar adiantado pelo preço de R$ 49.
+3. Testar o link à mão (formulário e PDF) com trabalhos reais e ver a maioria dos clientes confirmar.
+4. Revisão jurídica do termo e do aceite, com o produto descrito como registro da autorização, sem promessa de blindagem contra processo.
+5. Mostrar um canal que traga os primeiros usuários. Sem isso, o voto vira PASS.
+6. Montar a pilha da oferta além do PDF: textos de termo por ofício, mensagem pronta para pedir a autorização e lembrete automático a quem não respondeu, se couber nos 10 dias.

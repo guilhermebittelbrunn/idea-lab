@@ -2,12 +2,12 @@
   "id": "P009",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu mando o meu Instagram quando pedem portfólio e isso já resolve. R$ 49 todo mês por um site que talvez ninguém abra não cabe na minha rotina, e quem visita não liga para selo de confirmado.",
-  "objection": "Cliente olha a foto, não a confirmação. E não vou ficar pedindo para noiva ou colega clicar em link para confirmar maquiagem que eu já postei.",
-  "would_change_my_mind": "Ver gente da minha área fechando cliente novo que chegou por esse site, e não pelo Instagram.",
+  "reason_code": "need",
+  "reason": "Meu contrato de serviço já traz a cláusula de imagem, então a autorização eu resolvo na hora de fechar o trabalho. Para mostrar antes e depois já tenho o Instagram, e pagar R$ 49 por mês por isso não compensa.",
+  "objection": "Sem domínio próprio parece amador, e eu ainda pediria ao cliente para escolher foto por foto uma coisa que ele já assinou no contrato.",
+  "would_change_my_mind": "",
   "price_too_cheap": 9,
   "price_cheap": 19,
-  "price_expensive": 29,
-  "price_too_expensive": 45
+  "price_expensive": 39,
+  "price_too_expensive": 59
 }

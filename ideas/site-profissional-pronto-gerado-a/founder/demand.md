@@ -1,20 +1,23 @@
 # Demanda e canal
 
-Consulta em 2026-12-22.
+Consulta em 2026-12-23.
 
 ## Achei
 
-- Portfólio: Alboom Prosite com 835 avaliações ([Capterra](https://www.capterra.com/p/200360/Alboom-Prosite/reviews/)); Pixpa com cerca de 600 no [Capterra](https://www.capterra.com/p/152263/Pixpa/reviews/) e mais de 400 no [Trustpilot](https://dk.trustpilot.com/review/pixpa.com); guias de portfólio de maquiadora da [Format](https://www.format.com/pt/magazine/galleries/art/build-makeup-artist-portfolio-inspiration/) em português e espanhol.
-- Desenvolvedor: guias sobre portfólio ([Locaweb](https://www.locaweb.com.br/blog/temas/codigo-aberto/3-dicas-para-um-portfolio-de-desenvolvedor-web/), [DIO](https://www.dio.me/articles/como-fazer-seu-portfolio-falar-por-voce-mesmo-sem-ter-experiencia-94dafc4cd2e7)) e um relato no [TabNews](https://www.tabnews.com.br/alone/como-conseguir-seu-primeiro-freela-sem-precisar-de-um-portfolio-perfeito-ou-um-perfil-senior) de que a abordagem direta funcionou melhor que listar tecnologias.
-- Diretório de fornecedores de casamento com contato público: [Casamentos.com.br](https://www.casamentos.com.br/fornecedores), com planos pagos sem preço na página.
+- Súmula 403 do STJ e uma condenação de R$ 3 mil contra uma esteticista (2024).
+- Muitos modelos grátis de termo ([modeloshub](https://modeloshub.com.br/modelo/autorizacao-uso-imagem),
+  [Jusbrasil](https://www.jusbrasil.com.br/modelos-pecas/modelo-contrato-de-permissao-de-uso-de-imagem/1347978780),
+  [Wonder Legal](https://www.wonder.legal/br/modele/termo-cessao-direito-uso-imagem)) e textos de fornecedores sobre o
+  tema ([Mekan](https://www.mekanfoto.com.br/blog/postar-foto-de-cliente-nas-redes-sociais-o-que-a-lei-permite),
+  [Pozzo Advocacia](https://www.pozzoadvocacia.com.br/blog-uso-imagem-cliente-salao-beleza.html)).
 
 ## Procurei e não achei
 
-- Volume de busca para "portfólio" por ofício.
-- Alguém pedindo confirmação verificada de trabalho, ou um cliente que desconfiou do portfólio.
-- Reclamação sobre fornecedor de casamento sem crédito no Brasil.
-- Concorrente local em espanhol com confirmação de trabalho (a busca foi curta).
+- Volume de busca.
+- Maquiadora ou cabeleireiro perguntando como guardar autorizações.
+- Modelo específico de maquiadora na primeira página.
+- Concorrente em espanhol com preço.
 
-## Primeira página
+## Canal
 
-Para portfólio de maquiadora aparecem Format e Pixpa; para desenvolvedor e fotógrafo, Wix, Hostinger, HostGator e Locaweb. São sites grandes.
+Termo de cauda longa por ofício, cursos e grupos, e o link que chega à cliente. Nenhum testado.

@@ -2,12 +2,12 @@
   "id": "P008",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "Tô começando, com pouco trabalho, e R$ 49 todo mês pesa. Testaria o grátis com meus 3 trabalhos, mas não pagaria agora, porque Instagram e um link de fotos já me mostram de graça.",
-  "objection": "Quem visita não liga para um selo de confirmado, e duvido que cliente vá se dar ao trabalho de clicar num link pra confirmar. Sem domínio próprio e com marca no rodapé, também não sei se me faz parecer mais profissional.",
-  "would_change_my_mind": "Ver que esses sites trazem contato de cliente de verdade, com os trabalhos confirmados fazendo diferença na hora de fechar.",
-  "price_too_cheap": 9,
-  "price_cheap": 19,
-  "price_expensive": 35,
-  "price_too_expensive": 49
+  "reason_code": "need",
+  "reason": "Meu contrato de serviço já tem a cláusula de imagem, então não vou pagar R$ 49 por mês para pedir de novo ao cliente o que ele já assinou. E pedir foto por foto ainda abre a porta pra ele recusar.",
+  "objection": "Sem domínio próprio parece amador, e eu não vou mandar meu cliente pra um site que fica dentro do endereço de outro serviço.",
+  "would_change_my_mind": "Poder usar meu próprio domínio, sem a marca de vocês, num portfólio com cara profissional de verdade.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 39,
+  "price_too_expensive": 60
 }

@@ -2,12 +2,12 @@
   "id": "P004",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "price",
-  "reason": "R$ 49 todo mês é mais uma conta pra eu somar no fim do mês, e hoje eu mostro meu trabalho de graça. No máximo testava o grátis, mas com só 3 trabalhos e marca no rodapé não vira meu portfólio principal.",
-  "objection": "Meu cliente não vai parar pra confirmar trabalho, e sem confirmação isso é só mais um portfólio, num endereço que nem é meu.",
-  "would_change_my_mind": "Ver que clientes realmente confirmam e que o site me traz pedido de orçamento de gente nova, antes de eu pagar qualquer coisa.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 25,
-  "price_too_expensive": 40
+  "reason_code": "need",
+  "reason": "Meu trabalho vem de indicação e Instagram, e nunca senti falta de site. Pra autorização eu baixo um termo grátis na internet, não vou pagar R$ 49 todo mês por isso.",
+  "objection": "Cliente meu não vai entrar em link pra marcar foto por foto, e ainda pode aproveitar pra negar o que hoje eu posto sem ninguém reclamar.",
+  "would_change_my_mind": "Ter um problema real com um cliente por causa de foto postada sem autorização.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 49
 }

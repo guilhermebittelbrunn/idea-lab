@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "need",
-  "reason": "Minha agenda enche por indicação, e quando pedem portfólio eu mando as fotos pelo WhatsApp mesmo. Não vou pagar R$ 49 todo mês por uma coisa que é secundária pra mim.",
-  "objection": "Meu cliente não vai parar pra abrir link e confirmar trabalho, e sem isso o site é só mais um álbum de fotos.",
-  "would_change_my_mind": "Ver que o site me traz cliente novo de verdade, que não veio por indicação.",
+  "reason": "Nunca tive problema por postar foto de cliente. Posto no Instagram, quando muito pergunto de boca, e não vou pagar R$ 49 por mês para resolver uma coisa que não me aconteceu.",
+  "objection": "Se eu começar a mandar link pedindo autorização foto por foto, o cliente pode ignorar ou passar a dizer não, e eu fico com menos material para mostrar do que tenho hoje.",
+  "would_change_my_mind": "Um cliente reclamar de verdade ou me cobrar na justiça por uma foto publicada sem autorização.",
   "price_too_cheap": 7,
   "price_cheap": 15,
   "price_expensive": 29,
-  "price_too_expensive": 45
+  "price_too_expensive": 49
 }
