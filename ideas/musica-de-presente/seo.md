@@ -2,15 +2,14 @@
 etapa: seo
 veredito: continue
 data: 2026-12-22
-resumo: "Aprovada: há canal sem anúncio. Entre os nomes no estilo SingMe, Cantamy é o melhor: .com, .com.br e .app sem registro e nenhuma marca igual no INPI. Falta você escolher entre ele, Cantayou, Cantamee e Almacanto."
+resumo: "Aprovada: há canal sem anúncio. Das novas variações de SingMe, SingMyLove é a mais fácil de entender: .com, .com.br e .app sem registro e nada igual no INPI. Falta escolher entre ele, SingMoment, SingMia e Almacanto."
 ---
 
 # SEO: Música de Presente
 
 > **Etapa:** SEO (`/seo`) · **Resultado:** Aprovada · 2026-12-22
 >
-> Aprovada: há canal sem anúncio. Entre os nomes no estilo SingMe, Cantamy é o melhor: `.com`, `.com.br` e `.app`
-> sem registro e nenhuma marca igual no INPI. Falta você escolher entre ele, Cantayou, Cantamee e Almacanto.
+> Aprovada: há canal sem anúncio. Das novas variações de SingMe, SingMyLove é a mais fácil de entender: .com, .com.br e .app sem registro e nada igual no INPI. Falta escolher entre ele, SingMoment, SingMia e Almacanto.
 >
 > **Próximo passo:** escolher o nome na pergunta do card. A troca ainda não chegou ao `kickoff.json` nem às telas,
 > que continuam com Canticor. Falta também o volume dos termos, que só um site de teste no Search Console mostra.
@@ -22,13 +21,36 @@ canção que sai da história da família: você conta, revisa a letra e ouve um
 Ao contrário do gerador que pede prompt e entrega um arquivo solto. Versões e evidência em
 [`founder/marketing.md`](founder/marketing.md).
 
-## Nomes no estilo SingMe
+## Variações de SingMe
+
+Resposta no card em 2026-12-22: "Consegue trazer outras variações de SingMe.com? Algo que fica fácil de entender e
+que soaria bem pro usuário". Testei nomes que começam com "sing" e terminam numa palavra que brasileiro, mexicano e
+americano conhecem. Os três abaixo não têm registro em `.com`, `.com.br` e `.app` (RDAP, 2026-12-22), e `.pt`, `.es`
+e `.com.mx` não têm DNS, o que indica mas não garante que estão livres.
+
+| Nome | O que se entende | [INPI](https://busca.inpi.gov.br/pePI/) | App Store (EUA, Brasil, México, Espanha) | Ressalva |
+| --- | --- | --- | --- | --- |
+| **SingMyLove** | "cante meu amor"; "my love" é conhecido nos três idiomas | nada | nenhum app com o nome | o mais comprido dos três; por ser uma frase descritiva, é marca mais fraca |
+| **SingMoment** | "o momento cantado"; "moment" lembra "momento" | nada | nenhum app com o nome | diz menos sobre presente e afeto |
+| **SingMia** | curto; "Mia" lido como nome ou como "mía" | nada | nenhum app com o nome | existe o app [MIA: AI Song Generator](https://apps.apple.com/app/id6503628462), da mesma categoria |
+
+**SingMyLove é a recomendação entre os três:** é o que se entende sem explicação e o que mais combina com presente.
+A busca na web não achou serviço com nenhum dos três nomes.
+
+**Com "SingMe" dentro do nome:** SingMeNow, SingMeToo, SingMeMom e MySingMe também têm os três domínios sem registro.
+Ficaram fora porque carregam inteira a marca "SingMe", em vigor no INPI na classe 41 (processo 938384589). Entre os
+dez resultados da busca por radical "singme", ela é a única marca registrada.
+
+**Não conferido:** EUIPO (a consulta pelo TMview foi recusada), USPTO, IMPI, WIPO e os perfis nas redes. Isto não é
+parecer jurídico.
+
+## Primeira rodada de nomes no estilo SingMe
 
 Pedido no card em 2026-12-22 ("tente algo como singme"), logo depois da resposta "Trocar para Almacanto". Como o
 pedido é mais novo, procurei nomes com a mesma construção do SingMe (verbo de cantar mais um pronome curto) e reabri
 a escolha, com Almacanto entre as opções.
 
-Passaram três. A coluna de domínio cobre `.com`, `.com.br` e `.app`, todos sem registro em 2026-12-22 (RDAP da
+Passaram três nessa rodada (nenhum foi escolhido). A coluna de domínio cobre `.com`, `.com.br` e `.app`, todos sem registro em 2026-12-22 (RDAP da
 Verisign, do Registro.br e do Google Registry); `.pt`, `.es` e `.com.mx` não têm DNS, o que indica mas não garante que
 estão livres.
 
@@ -38,7 +60,7 @@ estão livres.
 | **Cantayou** | "canta you": metade pt/es, metade inglês | livres | nada | nenhum app com o nome | mistura de idiomas; em espanhol pode sair "cantayú" |
 | **Cantamee** | en: "canta mee"; pt e es leem "cantamê" | livres | nenhuma marca igual | nenhum app com o nome | o "ee" só funciona em inglês |
 
-**Cantamy é a recomendação entre os três:** é o único que um brasileiro e um mexicano leem como o pedido "canta pra
+**Cantamy era a recomendação dessa rodada:** é o único que um brasileiro e um mexicano leem como o pedido "canta pra
 mim" e que um americano consegue escrever. Contra Almacanto, ganha em dizer o que o produto faz e perde em segurança
 de marca: Almacanto também foi conferido na União Europeia, e Cantamy não.
 
@@ -223,5 +245,6 @@ cai para 1. O `variants.md` não foi criado.
 - **Sem variante:** o canal existe e cabe no CAC máximo, então a etapa não precisa de variante. (`policy`)
 - **SingMe recusado:** há um app da mesma categoria, uma marca no INPI e um sentido vulgar em espanhol.
   (`least_impact`)
-- **Troca para Almacanto ainda não aplicada:** o pedido de nomes como SingMe chegou depois da resposta, então a
-  escolha voltou para você. (`policy`)
+- **Nome ainda não trocado:** a resposta pediu mais variações de SingMe, então a etapa buscou e perguntou de novo.
+  (`policy`)
+- **Nomes com "SingMe" inteiro fora das opções:** a marca está em vigor no INPI na classe 41. (`least_impact`)
