@@ -1,11 +1,11 @@
 ---
 slug: guia-do-hospede
 nome: Guia do Hóspede
-etapa: triage
+etapa: decide
 veredito: kill
-data: 2026-12-17
+data: 2026-12-23
 padroes: [substituto-gratis, confianca, copia-facil, mercado-cheio]
-resumo: "A lição: uma ferramenta que organiza o que o cliente já faz de graça no WhatsApp e no Google Forms não vende sem prova de que o terceiro (porteiro) aceita o resultado."
+resumo: "A lição: ideia aprovada com a nota mínima cai no primeiro erro de conta. A prova de que o terceiro (porteiro) aceita o resultado e de que o cliente paga precisa vir antes das etapas de preço, marca e telas."
 ---
 
 # Guia do Hóspede: organizar o que o WhatsApp já faz de graça não basta
@@ -32,3 +32,21 @@ resumo: "A lição: uma ferramenta que organiza o que o cliente já faz de graç
 ## Atualização: lapidada e aprovada (2026-12-17)
 
 A ideia foi lapidada e a segunda triagem deu 25 de 35 (`continue`). Subiu por achar sistemas brasileiros pagos que a primeira busca perdeu e por cortar o MVP de 14 para 9,5 dias, não por prova nova do porteiro ou de pagamento. A lição acima continua valendo: se a Disposição a pagar não se provar no `/market`, a ideia volta a cair no mesmo padrão.
+
+## Decisão: reprovada com 24 de 35 (2026-12-23)
+
+> **Etapa:** Decisão (`/decide`) · **Resultado:** Reprovada · 2026-12-23
+>
+> A lição: ideia aprovada com a nota mínima cai no primeiro erro de conta. A prova de que o terceiro (porteiro) aceita o resultado e de que o cliente paga precisa vir antes das etapas de preço, marca e telas.
+>
+> **Próximo passo:** voltaria com um porteiro aceitando a lista e anfitriões pagando por ela, ou com um produto menor,
+> só com a lista da portaria.
+
+- **Por que falhou:** Tamanho do MVP caiu de 4 para 3, porque a conta de 10 dias não somava o cadastro de reservas (com
+  ele, 11 a 12 dias). Disposição a pagar ficou em 3, no limite: 2 de 50 compradores simulados no Brasil comprariam.
+- **Variantes testadas:** nenhuma nesta etapa. As cinco da primeira triagem não passaram, e a faixa para gestores
+  pequenos, a melhor delas, entrou na versão lapidada.
+- **O que teria mudado o resultado:** o aceite de um porteiro real e um compromisso de pagamento, pedidos desde a
+  Triagem e nunca obtidos, ou um MVP só com a lista.
+- **Para a próxima ideia:** some um recurso por entidade do domínio já na Triagem. Se a nota passa sem folga e depende
+  de uma prova de campo, busque a prova antes de seguir para preço, marca e telas.
