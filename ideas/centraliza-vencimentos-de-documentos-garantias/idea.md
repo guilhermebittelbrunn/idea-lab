@@ -5,198 +5,201 @@ status: proposed
 etapa: idea
 veredito: continue
 data: 2026-12-22
-resumo: "Rascunho pronto, com uma pergunta aberta: quem é o cliente. A recomendação é vender para a empresa cujo produto ou serviço vence (extintor, certificado digital, dedetização), porque a versão para famílias já reprovou com nota 21 de 35."
+resumo: "Rascunho pronto para a Triagem. Público definido: usuário final e pequeno empresário na mesma conta, com os vencimentos da casa e da empresa. Risco principal: apps grátis ou de até US$ 4 por mês já avisam; a diferença proposta é pedir preço aos fornecedores na hora de renovar."
 ---
 
 # Hora de Renovar
 
-> **Etapa:** Rascunhos (`/idea`) · **Resultado:** rascunho à espera de uma resposta · 2026-12-22
+> **Etapa:** Rascunhos (`/idea`) · **Resultado:** rascunho pronto · 2026-12-22
 >
-> Rascunho pronto, com uma pergunta aberta: quem é o cliente. A recomendação é vender para a empresa cujo produto ou
-> serviço vence (extintor, certificado digital, dedetização), porque a versão para famílias já reprovou com nota 21
-> de 35.
+> Rascunho pronto para a Triagem. Público definido: usuário final e pequeno empresário na mesma conta, com os
+> vencimentos da casa e da empresa. Risco principal: apps grátis ou de até US$ 4 por mês já avisam; a diferença
+> proposta é pedir preço aos fornecedores na hora de renovar.
 >
-> **Próximo passo:** responder quem é o cliente. A Triagem dá a nota sobre a versão escolhida.
+> **Próximo passo:** a Triagem dá a nota e testa se alguém paga por essa diferença.
 
-> Para pequenas empresas que vendem algo com data para vencer: avisa cada cliente antes da data, com o nome da
-> empresa, e abre uma página em que ele pede a renovação.
+> Para quem cuida dos vencimentos da casa e do próprio negócio: reúne as datas de documentos, garantias, seguros e
+> contratos, avisa antes e ajuda a pedir preço para renovar ou comprar de novo.
 
-"Hora de Renovar" é nome de trabalho. O nome visível sai da etapa Marca.
+"Hora de Renovar" é nome de trabalho. O nome visível sai da etapa Marca. Todas as páginas citadas foram consultadas em
+2026-12-22.
 
-O pedido original é centralizar vencimentos de documentos, garantias, seguros e contratos e avisar o usuário a tempo
-de "adquirir novamente seus produtos". Essa última parte admite mais de um cliente. O rascunho segue a leitura em que
-o aviso serve para vender de novo; as outras duas estão em "Perguntas em aberto".
+**O que mudou nesta versão.** A primeira versão vendia para a empresa cujo serviço vence, como a de extintores. Quem
+pediu a ideia respondeu em 2026-12-22 que o público é "um misto de pequenas empresas com usuário final" e que não
+pensou nela para uma empresa de extintor. Aquela versão saiu do rascunho e não deve voltar como alternativa sem um
+fato novo.
 
 ## Problema
 
-Quem vende algo com validade depende de lembrar o cliente. A empresa de extintores precisa voltar a cada 12 meses,
-que é o prazo de recarga dos aparelhos de água e de pó
-([SíndicoNet](https://www.sindiconet.com.br/guias/introducao-manutencao-contra-incendios/para-condominio-manutencao-extintores),
-consulta em 2026-12-22). O revendedor de certificado digital tem uma janela curta: a renovação abre 30 dias antes do
-vencimento no A1 e 45 dias no A3, e depois da data só resta emitir outro
-([TecnoSpeed](https://blog.tecnospeed.com.br/vencimento-certificado), consulta em 2026-12-22).
+A mesma pessoa controla o seguro do carro, a garantia da geladeira, o passaporte, o alvará da loja, o certificado
+digital e o contrato do sistema de caixa. Cada data está num lugar: e-mail, gaveta, agenda, cabeça.
 
-As datas ficam em planilha, agenda ou na memória. Num
-[fórum de contadores](https://www.contabeis.com.br/forum/Legaliza%C3%A7%C3%A3o%20de%20Empresas/415115/como-voces-controlam-vencimento-de-alvara-avcb-de-varios-clientes-ao-mesmo-tempo/)
-(julho de 2026, consulta em 2026-12-22), um escritório com mais de 500 clientes ativos conta que tem dois sistemas e
-ainda prefere a planilha para alvarás e certificados. No mesmo tópico, outro contador diz que o sistema dele já avisa
-e que nunca teve problema. A dor existe, mas não em todos.
+Esquecer custa de dois jeitos:
 
-Quando ninguém avisa, o cliente deixa vencer ou compra de quem ligou primeiro. A perda é o valor de cada renovação
-que não voltou. Quantas se perdem por ano não tem fonte ainda, e a Triagem precisa procurar esse número.
+- **Deixar vencer.** No seguro do carro, quem renova com mais de 60 dias de atraso costuma perder uma classe de bônus,
+  e a perda cresce até zerar depois de 330 dias. A regra varia por seguradora
+  ([DOK Despachante](https://www.despachantedok.com.br/blog/seguro/classe-bonus-seguro), atualizado em março de 2026).
+  O certificado digital vencido não se renova, só se emite outro
+  ([TecnoSpeed](https://blog.tecnospeed.com.br/vencimento-certificado)).
+- **Renovar sem olhar.** O contrato se renova sozinho e a pessoa perde a chance de negociar. O Reclame Aqui tem queixas
+  assim contra empresas que vendem para pequenos negócios, como esta sobre um
+  [sistema de vendas](https://www.reclameaqui.com.br/nectar-crm/renovacao-automatica-de-contrato-sem-aviso-e-falta-de-suporte-da-software_bSu0kXkm1ei_sWYU/).
+  Li só o título, no resultado da busca, porque a página não abriu.
+
+Cada item vence uma vez por ano ou menos. O problema só fica frequente para quem junta muitos, e é por isso que casa e
+empresa somadas importam. Quantos itens uma pessoa dessas tem, e quanto perde por ano, ainda não tem fonte.
 
 ## Público
 
-Quem usa e quem paga é o dono de uma pequena empresa que vende um serviço ou produto com vencimento, de 100 a 2.000
-clientes na carteira e sem sistema de gestão que faça o aviso. O primeiro nicho é o de manutenção de extintores.
-Depois vêm revenda de certificado digital, controle de pragas e outras manutenções anuais.
+Dois perfis usam o mesmo produto:
 
-Quem recebe o aviso é o cliente dessa empresa: o síndico, o lojista, o contador.
+1. **Dono de pequeno negócio, MEI ou autônomo**, sem equipe administrativa, que também cuida dos vencimentos da casa.
+   É quem tem mais itens e o melhor motivo para pagar.
+2. **Usuário final sem empresa**, que cuida das contas da família. Usa só a parte da casa, no plano grátis ou no mais
+   barato.
+
+Quem usa é quem paga. O primeiro perfil guia as decisões do produto, porque a versão só para famílias já reprovou como
+[Garantia Guardada](../garantia-guardada/lesson.md).
+
+Há sinal de que as duas vidas se misturam: em 2025, 61% dos donos de pequenos negócios pagaram despesas da empresa com
+a conta pessoal ([Sebrae](https://agenciasebrae.com.br/cultura-empreendedora/61-dos-empreendedores-brasileiros-fazem-pagamentos-da-empresa-com-a-conta-pessoal/),
+janeiro de 2026). Isso mostra mistura de dinheiro. Que a pessoa queira ver os vencimentos juntos é hipótese.
 
 ## Mercados-alvo
 
-- **Português (Brasil e Portugal), ponto de partida.** O prazo anual cria a recorrência. No Brasil o cliente final
-  responde pelo WhatsApp, então o e-mail sozinho pode não bastar. O pagamento da assinatura usa cartão, Pix ou Boleto
-  pela Stripe.
-- **Inglês (EUA, Reino Unido, Canadá e Austrália).** O problema é igual e o preço é maior, mas o Reino Unido já tem
-  concorrente forte para aquecimento e gás. Na Inglaterra, o proprietário de imóvel alugado refaz a inspeção elétrica
-  em geral a cada cinco anos, e a multa máxima subiu de £ 30 mil para £ 40 mil em novembro de 2025
-  ([NRLA](https://www.nrla.org.uk/news/eicr-regulations-are-changing-what-do-i-need-to-know), consulta em 2026-12-22).
-  A entrada seria por nichos fora do aquecimento.
-- **Espanhol (México, Espanha, Colômbia, Argentina e Chile).** Na Espanha, o extintor passa por manutenção anual feita
-  por empresa habilitada
-  ([Diario de Avisos](https://diariodeavisos.elespanol.com/canariasenred/ripci-y-mantenimiento-de-extintores-las-claves-para-cumplir-las-normativas-de-seguridad/),
-  fonte secundária, consulta em 2026-12-22). Uma busca por software de aviso para esse público em espanhol não trouxe
-  produto específico, o que não prova que ele não exista.
+- **Português (Brasil e Portugal), ponto de partida.** O Novoto já avisa garantia e seguro no Brasil. O pedido de preço
+  passa pelo WhatsApp, e a assinatura pode ser paga com cartão, Pix ou Boleto pela Stripe.
+- **Inglês (EUA, Canadá, Austrália e Reino Unido).** É onde o preço é maior e onde há mais concorrentes. O Reino Unido é
+  o mais difícil dos quatro: o app Renewal, do Go.Compare, já avisa o seguro e traz cotação de graça, e a partir de
+  janeiro de 2027 quem vende assinatura ao consumidor terá de mandar lembretes
+  ([Lewis Silkin](https://www.lewissilkin.com/insights/2026/09/15/key-takeaways-the-subscription-shake-up-are-you-ready-for-january-2027-102o14n),
+  setembro de 2026).
+- **Espanhol (México, Espanha, Colômbia, Argentina e Chile).** O problema é o mesmo. Uma busca por app que juntasse casa
+  e trabalho autônomo não trouxe produto local, só os de fora. O ExpiNotif já tem versão em espanhol.
+
+Mudam em cada país os documentos sugeridos no cadastro e o meio de pagamento.
 
 ## Solução
 
 O menor produto:
 
-- importar a carteira de uma planilha: cliente, contato, o que vence e quando;
-- prazo de renovação por tipo de item (12 meses para recarga, por exemplo);
-- e-mail automático ao cliente final 30, 15 e 3 dias antes, com o nome e o contato da empresa;
-- página por link, sem login, em que o cliente pede a renovação, escolhe uma data ou diz que já renovou;
-- lista do dia para a empresa, com um botão que abre o WhatsApp dela com a mensagem pronta;
-- ao marcar como renovado, a próxima data é criada sozinha;
-- painel com o que vence no mês, o que foi renovado e quanto isso somou.
+- cadastro de um item em poucos campos: o que é, quando vence, quanto custou, quem vendeu e se é da casa ou da empresa;
+- lista inicial com os itens mais comuns de cada lado, para a pessoa só preencher as datas;
+- painel com o que vence nos próximos meses, junto ou separado por casa e empresa;
+- e-mail 60, 30 e 7 dias antes; em contrato com aviso prévio, a contagem parte da data-limite para cancelar;
+- cópia do aviso para outra pessoa (cônjuge, sócio, funcionário), sem ela precisar de conta;
+- botão **"pedir preço"**: gera um link que a pessoa manda pelo próprio WhatsApp ou e-mail a quem vendeu e a outros
+  fornecedores que ela conhece;
+- página do link, sem login, em que o fornecedor responde com valor e condição;
+- comparação das respostas com o valor pago da última vez;
+- ao marcar como renovado, o próximo vencimento e o novo preço ficam no histórico.
 
-Pela conta da [`core-stack.md`](../../.claude/core-stack.md): clientes e itens (3 dias), regra de prazo e situação
-(1,5), agendador (2,5), página do cliente (1,5), importação (1,5), dois e-mails (1) e botão do WhatsApp (0,5) somam
-11,5 dias.
+Pela conta da [`core-stack.md`](../../.claude/core-stack.md): itens (1,5 dia), pedidos e respostas (1), regra de datas e
+situação (1,5), agendador (2,5), página do fornecedor (1,5), dois e-mails (1) e link do WhatsApp (0,5) somam 9,5 dias.
 
-Fica de fora: envio automático por WhatsApp ou SMS, leitura de documento por foto, ordem de serviço, nota fiscal,
-rota de técnicos, cobrança do cliente final e app nativo.
+Fica de fora: guardar o arquivo do documento, leitura por foto, importação do e-mail, aviso automático por WhatsApp ou
+SMS, app nativo, contas separadas por funcionário, loja própria e indicação de fornecedor. Sem o arquivo, a pessoa não
+entrega documento nem CPF a uma marca nova. Em compensação, perde-se algo que o Novoto oferece.
+
+O app também não vende seguro nem recebe comissão por ele: no Brasil, a comissão só pode ir para corretor habilitado
+([Lei 4.594/1964](https://www.planalto.gov.br/ccivil_03/Leis/l4594.htm)). A pessoa fala com o corretor que já escolheu.
 
 ## Por que agora
 
-- O Brasil emitiu 11,7 milhões de certificados digitais em 2025, 9,03% a mais que em 2024
-  ([ITI, relatório de gestão de 2025](https://www.gov.br/iti/pt-br/acesso-a-informacao/auditorias/relatorios-de-gestao/relatorio_de_gestao_2025.pdf),
-  consulta em 2026-12-22). Todos têm validade, e a base que precisa renovar cresce junto.
-- O Licenz, voltado a escritórios contábeis, abriu lista de espera com lançamento previsto para o início de 2027 e
-  promete avisar o cliente do escritório ([Licenz](https://licenz.com.br/), consulta em 2026-12-22). Outra empresa
-  apostou no mesmo mecanismo para um nicho vizinho.
+- O Brasil chegou a 24,6 milhões de pequenos negócios ativos no terceiro trimestre de 2026, 553,6 mil a mais que um ano
+  antes ([Sebrae](https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/)).
+- O Reino Unido passou a tratar a renovação sem aviso como problema de lei, com regra válida a partir de janeiro de 2027.
 
-São sinais de um mercado que cresce, não de uma urgência nova. A obrigação de recarregar extintor é antiga.
+Há um movimento contrário. A CNH de bons condutores passou a se renovar sozinha pelo app do governo em 2026
+([Agência Gov](https://agenciagov.ebc.com.br/noticias/202603/bom-condutor-mais-de-1-milhao-de-motoristas-tiveram-a-cnh-renovada-automaticamente)),
+e outros documentos podem seguir o mesmo caminho. Seguro, garantia e contrato, que envolvem compra, têm mais futuro aqui
+do que documento público. Nada disso cria uma urgência nova.
 
 ## Diferencial
 
-A planilha e a agenda avisam o dono, e ele ainda precisa ligar para cada cliente. Aqui o aviso chega ao cliente final
-sem o dono fazer nada, o pedido volta pela página e a empresa vê quanto as renovações renderam.
+O aviso sozinho não diferencia: a agenda do celular faz de graça, e pelo menos três apps já atendem casa e trabalho.
+A aposta está no que acontece depois do aviso, que é a parte do pedido sobre "adquirir novamente".
 
-Contra quem já cobra, a aposta é o tamanho. No Gas Engineer Software e no Tradify, o aviso vem dentro de um sistema
-completo de gestão de serviço, cobrado por usuário. O SocialHub faz o lembrete de retorno dentro de um CRM de
-WhatsApp. Aqui a empresa sobe a planilha que já tem e continua trabalhando como antes.
+- **O aviso termina numa compra.** A pessoa pede preço aos fornecedores dela, compara com o que pagou e decide. Nas
+  páginas que abri do Expiry Manager, do Novoto, do Gestor de Contratos e do ExpiNotif, nenhuma cita pedido de preço a
+  fornecedores.
+- **Vale para qualquer item.** O Renewal traz cotação, mas dos seguros e serviços ligados ao carro e à casa que ele
+  cobre. Aqui entra também a manutenção do ar-condicionado ou o contrato do sistema da loja.
+- **O histórico de preço se acumula.** Depois de um ano, a pessoa vê quanto cada renovação subiu.
 
-O mecanismo em si não é inédito: o plano Pro do Gas Engineer Software já deixa o cliente agendar pelo link do
-lembrete. Um concorrente com base instalada pode copiar o resto. O que se acumula com o uso é o histórico de cada
-cliente e das renovações.
+Falta provar que o fornecedor responde pela página em vez de responder no WhatsApp. Se ele responder na conversa, a
+pessoa precisa digitar o preço, e a diferença para uma planilha diminui.
 
 ## Primeiros clientes
 
-1. **Empresas de extintores.** O Inmetro contava 1.776 registros ativos de inspeção e manutenção em julho de 2025, com
-   concentração no Sul e no Sudeste, e publica a base em dados abertos
-   ([relatório do Inmetro](https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-de-resultado-regulatorio/2026/inspecao-tecnica-e-manutencao-de-extintores-de-incendio/sei_inmetro-2373600-relatorio-final.pdf),
-   consulta em 2026-12-22). É uma lista nominal de quem tem o problema. Falta conferir se ela traz contato.
-2. **Fórum Contábeis.** Contadores já discutem ali o controle de vencimentos, e muitos revendem ou acompanham
-   certificado digital.
-3. **O próprio aviso.** Cada mensagem leva a página a um síndico ou lojista, com a assinatura do produto no rodapé.
-   Parte deles também vende algo que vence. É hipótese: ninguém mediu quantos virariam clientes.
+1. **O link de pedido de preço.** Cada pedido leva a página a corretor, técnico ou lojista, que muitas vezes também tem
+   um pequeno negócio com vencimentos próprios. A página convida o fornecedor a usar o app. Ninguém mediu quantos
+   aceitariam.
+2. **Contadores.** Eles atendem MEI e pequena empresa e já discutem controle de vencimento no
+   [Fórum Contábeis](https://www.contabeis.com.br/forum/Legaliza%C3%A7%C3%A3o%20de%20Empresas/415115/como-voces-controlam-vencimento-de-alvara-avcb-de-varios-clientes-ao-mesmo-tempo/).
+   Podem repassar o app ao cliente. Nenhum foi consultado.
+3. **Busca por planilha.** Uma planilha grátis de vencimentos da casa e da empresa, com convite para o app. A
+   [Hashtag Treinamentos](https://www.hashtagtreinamentos.com/prazos-e-vencimentos-no-excel) já ocupa esse tema com um
+   modelo próprio, sinal de que há procura e também disputa.
 
 ## Vantagem de quem faz
 
-Nenhuma informada no pedido. Se quem pediu conhece uma empresa de extintores, uma revenda de certificados ou uma
-dedetizadora disposta a testar, isso muda a nota de Aquisição barata e vale escrever num comentário do card.
+Nenhuma informada no pedido. Um contador, uma associação comercial ou um grupo de MEIs disposto a testar mudaria a nota
+de Aquisição barata. Se houver, vale escrever num comentário do card.
 
 ## Quem já cobra
 
-Consulta em 2026-12-22. Câmbio de 21/12/2026: US$ 1 = R$ 5,68
-([PTAX de venda](https://www.piranot.com.br/2026/12/21/noticias/economia/dolar-ptax-fecha-em-r-56759-nesta-segunda-feira-21-12-2026-veja-a/))
-e £ 1 = R$ 7,20 ([Nomad](https://www.nomadglobal.com/cotacao/libra-esterlina-hoje)).
+Câmbio de 21/12/2026: US$ 1 = R$ 5,68
+([PTAX de venda](https://www.piranot.com.br/2026/12/21/noticias/economia/dolar-ptax-fecha-em-r-56759-nesta-segunda-feira-21-12-2026-veja-a/)).
 
-**Avisam o cliente final:**
+**Atendem casa e trabalho, os mais próximos:**
 
-| Produto | Preço | Onde não atende |
+| Produto | Preço | O que falta em relação a esta ideia |
 | --- | --- | --- |
-| [Gas Engineer Software](https://www.gasengineersoftware.co.uk/pricing/) | aviso a partir do plano Core, £ 25 por usuário por mês (cerca de US$ 32) | feito para gás e aquecimento no Reino Unido |
-| [Tradify](https://www.tradifyhq.com/uk/pricing) | aviso só no plano Plus, £ 44 por usuário por mês (cerca de US$ 56) | sistema completo para prestadores; só vi páginas em inglês |
-| [Fergus](https://fergus.com/pricing/) | a partir de 53 dólares por mês, com aviso em todos os planos; a página não diz qual dólar | sistema completo para prestadores |
-| [SocialHub](https://www.socialhub.pro/precos/) | a partir de R$ 299 por mês (cerca de US$ 53) | CRM de WhatsApp, exige montar a automação |
-| [Licenz](https://licenz.com.br/) | R$ 99 a R$ 299 por mês (US$ 17 a US$ 53), preço de lançamento | só licenças e alvarás; ainda não abriu |
+| [Expiry Manager](https://www.expirymanager.com/pricing) | grátis até 12 itens; US$ 4 por mês sem limite; US$ 6 por mês para até 5 pessoas | site só em inglês, nas páginas que abri; não cita pedido de preço |
+| [Novoto](https://apps.apple.com/br/app/novoto-guardar-nota-fiscal/id6742271998) | grátis; R$ 96,90 por ano (US$ 17) no Premium | foco em nota fiscal, garantia, seguro e benefício de cartão; não cita contrato nem alvará |
+| [ExpiNotif](https://apps.apple.com/us/app/id6450213138) | US$ 0,69 por mês ou US$ 6,99 por ano | só aviso; já tem português e espanhol |
 
-Uma avaliação do Tradify no [Capterra](https://www.capterra.com/p/152413/Tradify/reviews/) reclama do preço por
-usuário, mas a nota geral é alta (4,7 de 5, em 152 avaliações, lidas no resultado da busca).
+**Atendem um dos lados:**
 
-**Avisam só quem controla:** o [Expiration Reminder](https://www.expirationreminder.com/pricing) cobra de US$ 49 a
-US$ 399 por mês, o [Remindax](https://www.remindax.com/pricing), de US$ 23 a US$ 239, e o
-[Econsulte](https://econsulte.com/controle-certidoes-certificados), R$ 279,90 por filial.
+| Produto | Preço | Para quem |
+| --- | --- | --- |
+| [Gestor de Contratos](https://gestaodecontratos.toriocode.com.br/) | grátis até 5 contratos; R$ 9,90 por mês (US$ 1,74) até 25, com aviso por WhatsApp | empresas, só contratos |
+| [Expiration Reminder](https://www.expirationreminder.com/pricing) | US$ 49 a US$ 399 por mês | empresas com equipe |
+| [Trustworthy](https://www.trustworthy.com/pricing) | grátis; US$ 10 a US$ 40 por mês, no plano anual | famílias |
 
-**Resolve de graça:** planilha e agenda, que avisam só o dono. O Remindax tem plano grátis com 15 itens. O Licenz
-promete um plano grátis com até 15 CNPJs e mensagens prontas para enviar pelo próprio WhatsApp, que é quase a lista do
-dia desta ideia. Certificadoras também avisam o titular pelo e-mail cadastrado na emissão, o que enfraquece o nicho
-de certificado digital.
+**Resolve de graça:** agenda do celular e planilha; os planos grátis acima; e, no Reino Unido, o
+[Renewal](https://apps.apple.com/gb/app/id1562164202), com nota 4,8 em 582 avaliações. Certificadoras
+também avisam o titular pelo e-mail cadastrado na emissão.
+
+Não procurei reclamações de clientes desses apps. O ExpiNotif tem uma avaliação e o Novoto tem 14, então o público que
+paga hoje por esse tipo de app parece pequeno.
 
 ## Monetização hipotética
 
-Assinatura mensal por empresa, sem cobrar por usuário:
+| Plano | Para quem | Brasil | Inglês | Primeiro ano |
+| --- | --- | --- | --- | --- |
+| Grátis | testar, até 10 itens | R$ 0 | US$ 0 | zero |
+| Casa | usuário final, itens sem limite | R$ 9,90 por mês (US$ 1,74) | US$ 4 por mês (R$ 23) | US$ 21 no Brasil; US$ 48 em inglês |
+| Casa e Empresa | dono de pequeno negócio, com pedido de preço | R$ 19,90 por mês (US$ 3,50) | US$ 9 por mês (R$ 51) | US$ 42 no Brasil; US$ 108 em inglês |
 
-- grátis até 20 itens ativos, para testar com clientes reais;
-- R$ 79 por mês no Brasil (cerca de US$ 14), ou R$ 948 no primeiro ano (US$ 167);
-- US$ 29 por mês em inglês (cerca de R$ 165), ou US$ 348 no primeiro ano (R$ 1.975).
-
-O cliente continua pagando porque há vencimentos todos os meses. O painel mostra o valor renovado, e é essa conta que
-precisa superar a mensalidade. Tudo aqui é hipótese; a etapa Monetização valida.
+Em inglês, o plano maior custa mais que o dobro do Premium do Expiry Manager e só se sustenta se o pedido de preço
+fizer a pessoa economizar mais que a mensalidade. A cobrança se repete porque casa e empresa juntas têm renovações
+espalhadas pelo ano. Tudo é hipótese; a etapa Monetização valida.
 
 ## Avisos das lições
 
-- **`substituto-gratis`:** está em todas as 19 ideias reprovadas do portfólio. A mais próxima desta versão é
-  [Controle de vencimentos de NR e ASO](../vencimentos-sst-consultor/lesson.md) (23 de 35), em que a planilha
-  resolvia. Para ter outro resultado, é preciso mostrar que o aviso direto ao cliente final traz renovação que a
-  planilha não traz.
-- **`ticket-baixo`:** a [Garantia Guardada](../garantia-guardada/lesson.md) reprovou com 21 de 35 cobrando R$ 29 por
-  ano de famílias. A versão recomendada troca o comprador e o preço. A versão para famílias repete aquela ideia.
-- **`mercado-cheio` e `copia-facil`:** a [Frota em Dia](../manutencao-de-frota/lesson.md) passou por um ponto e saiu
-  como nicho demais, com um diferencial que concorrentes já tinham. Aqui o link de agendamento também já existe no
-  Reino Unido. A Triagem precisa achar um nicho e um país em que ele não exista.
-- **`sem-canal`:** a lição do [Lance Certo](../lance-certo/lesson.md) pede compradores com nome antes de construir. A
-  base do Inmetro dá os nomes, mas não prova que alguém responda.
-- **`confianca`:** a empresa sobe a lista de clientes numa marca nova. Só entram nome, contato e data, sem documento
-  nem CPF.
+- **`substituto-gratis`:** está nas 19 ideias reprovadas do portfólio e é o maior risco aqui. Se a Triagem não achar
+  sinal de que o pedido de preço vale dinheiro, Disposição a pagar fica em 2 de 5 no máximo.
+- **Versão parecida já testada.** A Triagem de [Assinaturas em Dia](../assinaturas-em-dia/variants.md) avaliou renovações
+  de MEI e autônomo (certificado, domínio e seguro) e deu 20 de 35: o aviso já vinha grátis e não havia diferencial. A
+  lição foi que quem precisa cadastrar tudo à mão não paga. Esta ideia mantém o cadastro à mão.
+- **`ticket-baixo`:** a [Garantia Guardada](../garantia-guardada/lesson.md) fez 21 de 35, porque ninguém paga anuidade
+  por um evento raro. Aqui, somar casa e empresa precisa dar uso o ano todo.
+- **`mercado-cheio` e `copia-facil`:** o Expiry Manager já cobre os dois públicos e pode acrescentar o pedido de preço em
+  pouco tempo. O histórico de preço ajuda a segurar o cliente, mas só depois do primeiro ano.
+- **`sem-canal`:** a lição do [Lance Certo](../lance-certo/lesson.md) pede compradores com nome antes de construir. Ainda
+  não há nenhum.
 
-## Perguntas em aberto
-
-**Quem é o cliente?** Mudam com a resposta: Problema, Público, Solução, Diferencial, Primeiros clientes, Quem já cobra
-e Monetização.
-
-1. **Empresa que vende o que vence (recomendada).** É a versão escrita acima. A renovação é receita para quem paga, e
-   os concorrentes em operação cobram a partir de cerca de US$ 32 por usuário por mês.
-2. **Pequena empresa que controla os próprios vencimentos.** Alvará, seguro e contratos num só lugar, com aviso para a
-   equipe. Há quem pague (Expiration Reminder, Remindax), mas o
-   [Gestor de Contratos](https://gestaodecontratos.toriocode.com.br/) já cobra R$ 9,90 por mês com aviso por WhatsApp
-   e tem plano grátis para até 5 contratos.
-3. **Pessoa ou família.** É a leitura mais literal: a própria pessoa guarda as datas e compra de novo. Repete a
-   Garantia Guardada, que reprovou. O [Novoto](https://apps.apple.com/br/app/novoto-guardar-nota-fiscal/id6742271998)
-   avisa o fim da garantia de graça no Brasil e cobra R$ 96,90 por ano no Premium, e o
-   [RemindMe](https://apps.apple.com/pt/app/remindme-datas-documentos/id6478255369) avisa a validade de documentos,
-   com versão grátis. Nos EUA há quem pague: o [Trustworthy](https://www.trustworthy.com/pricing) cobra a partir de
-   US$ 10 por mês, mas também tem plano grátis.
+Para ter outro resultado, a ideia precisa mostrar três coisas: que a pessoa tem itens suficientes para voltar todo mês,
+que o fornecedor responde pelo link e que comparar preços economiza mais do que a assinatura custa.
