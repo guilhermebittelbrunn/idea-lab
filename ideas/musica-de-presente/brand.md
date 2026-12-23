@@ -1,18 +1,21 @@
 ---
 etapa: brand
 veredito: continue
-data: 2026-12-22
-resumo: "Nome em aberto: o card pediu mais variações de SingMe. SingMyLove, SingMoment e SingMia têm .com, .com.br e .app sem registro e nada igual no INPI; a pergunta está no card, com Almacanto entre as opções."
+data: 2026-12-23
+resumo: "Nome escolhido no card: SingMyLove, com .com, .com.br e .app sem registro e nada igual no INPI. Falta conferir EUIPO, USPTO e IMPI, e aplicar o nome ao kickoff.json e às telas."
 ---
 
-# Marca: Canticor
+# Marca: SingMyLove
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome reaberta · 2026-12-22
+> **Etapa:** Marca (`/brand`) · **Resultado:** nome escolhido · 2026-12-23
 >
-> Nome em aberto: o card pediu mais variações de SingMe. SingMyLove, SingMoment e SingMia têm .com, .com.br e .app sem registro e nada igual no INPI; a pergunta está no card, com Almacanto entre as opções.
+> Nome escolhido no card: SingMyLove, com .com, .com.br e .app sem registro e nada igual no INPI. Falta conferir EUIPO, USPTO e IMPI, e aplicar o nome ao kickoff.json e às telas.
 >
-> **Próximo passo:** escolher o nome no card. Até lá, `kickoff.json` e telas ficam com Canticor. Voz, tema e cores
-> valem para qualquer um dos nomes. A checagem dos nomes novos está no [`seo.md`](seo.md).
+> **Próximo passo:** a Marca acerta pronúncia e descritor por idioma e grava o nome no `kickoff.json`; as Telas trocam
+> Canticor por SingMyLove. Voz, tema e cores continuam valendo.
+
+**Nome: SingMyLove**, escolhido no card em 2026-12-23. A checagem está no [`seo.md`](seo.md). As tabelas e os textos
+abaixo registram as rodadas anteriores; onde falam em Canticor (pronúncia, logo), valem só como histórico.
 
 Idiomas-alvo, pelo [`market.md`](market.md): português (Brasil no lançamento, Portugal na expansão 1), inglês (EUA no
 lançamento; Reino Unido, Canadá e Austrália na expansão 3) e espanhol (México e Espanha na expansão 2; Colômbia,
@@ -82,7 +85,7 @@ como se escreve. Não tem o peso religioso de "cântico" nem uma marca vizinha a
 `.com.br` e `.app` seguem livres. A troca custa uma nova passada pelas Telas e pela Decisão, que hoje dizem Canticor;
 antes do repositório e do domínio, é o momento mais barato para trocar.
 
-### Nome em uso até a resposta: Canticor
+### Nome anterior: Canticor
 
 Quem acompanha escolheu Canticor no card, em 2026-12-14. Recomendei Almacanto; o board preferiu Canticor, e a
 marca segue com ele. Reconferi o domínio em 2026-12-22: `canticor.com` (whois da Verisign), `canticor.com.br`
@@ -200,6 +203,6 @@ autorização; a resposta à primeira reclamação oferece refazer antes de devo
 
 ## Perguntas em aberto
 
-- **Para responder no card:** SingMyLove, SingMoment, SingMia ou Almacanto?
+- Nenhuma: o nome é SingMyLove.
 - **Antes da Graduação, com qualquer nome:** consultar USPTO, IMPI e WIPO (classes 9, 41 e 42) e o identificador no
   Instagram e no TikTok, à mão no navegador. O IMPI avisa que o MARCia sai do ar em 2026-12-31 e indica o Marcanet 2.0.

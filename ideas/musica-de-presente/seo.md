@@ -1,25 +1,37 @@
 ---
 etapa: seo
 veredito: continue
-data: 2026-12-22
-resumo: "Aprovada: há canal sem anúncio. Das novas variações de SingMe, SingMyLove é a mais fácil de entender: .com, .com.br e .app sem registro e nada igual no INPI. Falta escolher entre ele, SingMoment, SingMia e Almacanto."
+data: 2026-12-23
+resumo: "Aprovada: há canal sem anúncio e o nome escolhido é SingMyLove. O CAC máximo é de R$ 8 no Brasil e US$ 5,70 nos EUA, então o cliente tem de vir de busca e do convite na página do presente."
 ---
 
-# SEO: Música de Presente
+# SEO: SingMyLove
 
-> **Etapa:** SEO (`/seo`) · **Resultado:** Aprovada · 2026-12-22
+> **Etapa:** SEO (`/seo`) · **Resultado:** Aprovada · 2026-12-23
 >
-> Aprovada: há canal sem anúncio. Das novas variações de SingMe, SingMyLove é a mais fácil de entender: .com, .com.br e .app sem registro e nada igual no INPI. Falta escolher entre ele, SingMoment, SingMia e Almacanto.
+> Aprovada: há canal sem anúncio e o nome escolhido é SingMyLove. O CAC máximo é de R$ 8 no Brasil e US$ 5,70 nos EUA, então o cliente tem de vir de busca e do convite na página do presente.
 >
-> **Próximo passo:** escolher o nome na pergunta do card. A troca ainda não chegou ao `kickoff.json` nem às telas,
-> que continuam com Canticor. Falta também o volume dos termos, que só um site de teste no Search Console mostra.
+> **Próximo passo:** a Marca aplica o nome SingMyLove (pronúncia por idioma e `kickoff.json`), e as Telas, que ainda
+> mostram Canticor, são redesenhadas. O volume dos termos só aparece com um site de teste no Search Console.
 
 ## Posicionamento
 
-Para o filho ou a filha adulta que quer dar à mãe ou ao pai um presente que emocione, a Música de Presente é a
+Para o filho ou a filha adulta que quer dar à mãe ou ao pai um presente que emocione, o SingMyLove é a
 canção que sai da história da família: você conta, revisa a letra e ouve uma prévia com o nome certo antes de pagar.
 Ao contrário do gerador que pede prompt e entrega um arquivo solto. Versões e evidência em
 [`founder/marketing.md`](founder/marketing.md).
+
+## Nome escolhido
+
+**SingMyLove**, escolhido no card em 2026-12-23. `singmylove.com`, `.com.br` e `.app` continuam sem registro (RDAP,
+2026-12-23), e duas buscas na web no mesmo dia não acharam produto nem marca de presente com o nome.
+
+Para a busca, o nome não diz "música de presente": o título de cada página leva o descritor do idioma ao lado
+("SingMyLove: música personalizada para presentear", "custom song gifts", "canciones de regalo"). O termo que traz o
+cliente continua sendo o das tabelas abaixo, não a marca.
+
+Antes de registrar domínio: conferir EUIPO, USPTO e IMPI. "SingMy" fica a uma letra de "SingMe", marca em vigor no
+INPI na classe 41 (processo 938384589), e isso pode render oposição no Brasil. Isto não é parecer jurídico.
 
 ## Variações de SingMe
 
@@ -245,6 +257,6 @@ cai para 1. O `variants.md` não foi criado.
 - **Sem variante:** o canal existe e cabe no CAC máximo, então a etapa não precisa de variante. (`policy`)
 - **SingMe recusado:** há um app da mesma categoria, uma marca no INPI e um sentido vulgar em espanhol.
   (`least_impact`)
-- **Nome ainda não trocado:** a resposta pediu mais variações de SingMe, então a etapa buscou e perguntou de novo.
-  (`policy`)
+- **SingMyLove registrado aqui e no `brand.md`, sem mexer em `kickoff.json` e telas:** quem aplica o nome neles são a
+  Marca e as Telas, as próximas colunas. (`repo_pattern`)
 - **Nomes com "SingMe" inteiro fora das opções:** a marca está em vigor no INPI na classe 41. (`least_impact`)
