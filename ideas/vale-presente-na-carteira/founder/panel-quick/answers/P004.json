@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu vendo vale só no Dia das Mães, Namorados e Natal. Pagar R$ 79 todo mês, num negócio do meu tamanho, para ficar quase o ano inteiro parado não faz sentido.",
+  "objection": "Vendo poucos vales por mês para pagar mensalidade. E acima de 5 eu teria que pagar, enquanto hoje já recebo e controlo sem gastar nada a mais.",
+  "would_change_my_mind": "Pagar só quando vendo, como um pacote avulso nas datas fortes sem mensalidade, que não vença nos meses parados.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 60
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 79 todo mês pesa no meu bolso, e hoje faço o vale no Canva, mando no WhatsApp e anoto no caderno sem pagar nada. Teve discussão no balcão, mas não é coisa que acontece toda hora.",
+  "objection": "Existe coisa grátis ou mais barata. Vendo poucos vales, e não sei se vai valer pagar mensalidade num mês parado.",
+  "would_change_my_mind": "Continuar grátis para quem vende pouco, com um limite de uns 5 vales por mês que se renova, em vez de 5 no total.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

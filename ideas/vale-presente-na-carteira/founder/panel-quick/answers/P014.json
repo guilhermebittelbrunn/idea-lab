@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Vendo poucos vales e quase só em datas, então pagar R$ 79 todo mês não compensa. Hoje mando a imagem no WhatsApp, anoto o código e dá certo, sem custo.",
+  "objection": "Nos meses fora de Dia das Mães, Namorados e Natal eu ia pagar mensalidade quase sem vender vale nenhum.",
+  "would_change_my_mind": "Pagar só no mês em que eu passar de 5 vales, sem mensalidade fixa nos meses parados.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 60
+}

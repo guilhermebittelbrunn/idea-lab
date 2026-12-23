@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu ganho pouco e já pago um sistema de agenda e caixa; mais R$ 79 todo mês, num sistema por fora, só por causa de vale que vendo em data comemorativa, não compensa. E quando o cliente esquece o vale o dinheiro fica comigo, não vou pagar para lembrar ele.",
+  "objection": "Ia ter que controlar vale em um lugar e caixa em outro, pagando todo mês, para avisar o cliente de usar um dinheiro que já é meu.",
+  "would_change_my_mind": "Vir dentro do sistema de agenda e caixa que eu já pago, sem mensalidade a mais.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

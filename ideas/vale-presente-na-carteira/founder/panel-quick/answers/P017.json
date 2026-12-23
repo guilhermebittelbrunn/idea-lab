@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu sistema de agenda ou caixa já tem vale-presente, e não quero pagar e cuidar de outro por fora. Vendo vários de uma vez só em data como o Dia das Mães, não o ano todo.",
+  "objection": "O vale vendido por fora não entra no meu caixa nem na agenda, aí vou ter que lançar duas vezes e conferir em dois lugares, com a equipe no balcão se confundindo.",
+  "would_change_my_mind": "Se funcionasse dentro do sistema de agenda ou caixa que já pago, baixando o vale lá sem lançamento em dobro.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

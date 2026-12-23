@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho sistema de caixa e não quero outro por fora, ainda mais um que minha equipe tem de abrir no celular pra ler código no balcão. R$ 79 todo mês, com o que eu ganho, só pra controlar vale não fecha.",
+  "objection": "Minha equipe não vai ler código no balcão, e o vale vai ficar num lugar separado do caixa que eu já uso, com risco de conferir duas vezes ou esquecer de dar baixa.",
+  "would_change_my_mind": "Se funcionasse dentro do sistema de caixa que já pago, sem outra tela nem outro app pra equipe.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

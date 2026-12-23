@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Vendo poucos vales por mês, e Canva, caderno e Pix resolvem sem custar nada. R$ 79 todo mês para controlar meia dúzia de vale não fecha; no máximo eu testava os 5 grátis, sem pagar.",
+  "objection": "Pago mensalidade mesmo no mês em que quase não vendo vale, pra resolver um problema que hoje eu nem sinto.",
+  "would_change_my_mind": "Ver que o sistema me faz vender bem mais vales, o bastante pra pagar a mensalidade com folga.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Oscar",
+  "age": 38,
+  "segment": "Spa ou clínica de estética pequena (1 a 2 unidades)",
+  "income": 10000,
+  "behaviour": "Arte no WhatsApp e caderno por hábito",
+  "behaviour_how": "Faz o vale no Canva, anota num caderno; acha que funciona.",
+  "objection": "Meu sistema de agenda ou caixa já tem vale-presente",
+  "habit": "na semana do Dia das Mães você vende vários vales de uma vez"
+ },
+ {
+  "id": "P002",
+  "name": "Talia",
+  "age": 47,
+  "segment": "Spa ou clínica de estética pequena (1 a 2 unidades)",
+  "income": 9000,
+  "behaviour": "Testa ferramenta nova",
+  "behaviour_how": "Experimenta se for grátis e rápido.",
+  "objection": "Se o cliente esquece o vale, o dinheiro fica comigo, por que eu avisaria?",
+  "habit": "na semana do Dia das Mães você vende vários vales de uma vez"
+ },
+ {
+  "id": "P003",
+  "name": "Idris",
+  "age": 28,
+  "segment": "Salão ou estúdio (pilates, tatuagem, foto)",
+  "income": 8000,
+  "behaviour": "Vende poucos vales, só em datas",
+  "behaviour_how": "Vende vale no Dia das Mães, Namorados e Natal e quase nada no resto do ano.",
+  "objection": "Existe coisa grátis ou mais barata",
+  "habit": "você recebe o Pix do vale, manda a imagem pelo WhatsApp e anota o código"
+ },
+ {
+  "id": "P004",
+  "name": "Alma",
+  "age": 42,
+  "segment": "Salão ou estúdio (pilates, tatuagem, foto)",
+  "income": 15000,
+  "behaviour": "Vende poucos vales, só em datas",
+  "behaviour_how": "Vende vale no Dia das Mães, Namorados e Natal e quase nada no resto do ano.",
+  "objection": "Vendo poucos vales por mês para pagar mensalidade",
+  "habit": "na semana do Dia das Mães você vende vários vales de uma vez"
+ },
+ {
+  "id": "P005",
+  "name": "Sienna",
+  "age": 47,
+  "segment": "Spa ou clínica de estética pequena (1 a 2 unidades)",
+  "income": 14000,
+  "behaviour": "Vende vale o ano todo",
+  "behaviour_how": "Vale é parte relevante do faturamento e já deu confusão de saldo ou prazo.",
+  "objection": "Meu sistema de agenda ou caixa já tem vale-presente",
+  "habit": "você recebe o Pix do vale, manda a imagem pelo WhatsApp e anota o código"
+ },
+ {
+  "id": "P006",
+  "name": "Ezra",
+  "age": 52,
+  "segment": "Restaurante independente (1 a 3 unidades)",
+  "income": 20000,
+  "behaviour": "Arte no WhatsApp e caderno por hábito",
+  "behaviour_how": "Faz o vale no Canva, anota num caderno; acha que funciona.",
+  "objection": "Meu sistema de agenda ou caixa já tem vale-presente",
+  "habit": "você recebe o Pix do vale, manda a imagem pelo WhatsApp e anota o código"
+ },
+ {
+  "id": "P007",
+  "name": "Nia",
+  "age": 45,
+  "segment": "Salão ou estúdio (pilates, tatuagem, foto)",
+  "income": 8000,
+  "behaviour": "Vende poucos vales, só em datas",
+  "behaviour_how": "Vende vale no Dia das Mães, Namorados e Natal e quase nada no resto do ano.",
+  "objection": "Minha equipe não vai ler código no balcão",
+  "habit": "você decide sozinho o que assinar e revisa as mensalidades todo trimestre"
+ },
+ {
+  "id": "P008",
+  "name": "Anya",
+  "age": 51,
+  "segment": "Salão ou estúdio (pilates, tatuagem, foto)",
+  "income": 7000,
+  "behaviour": "Já usa sistema de agenda, caixa ou PDV",
+  "behaviour_how": "Não quer outro sistema fora do que já paga.",
+  "objection": "Se o cliente esquece o vale, o dinheiro fica comigo, por que eu avisaria?",
+  "habit": "na semana do Dia das Mães você vende vários vales de uma vez"
+ },
+ {
+  "id": "P009",
+  "name": "Leah",
+  "age": 37,
+  "segment": "Restaurante independente (1 a 3 unidades)",
+  "income": 23000,
+  "behaviour": "Arte no WhatsApp e caderno por hábito",
+  "behaviour_how": "Faz o vale no Canva, anota num caderno; acha que funciona.",
+  "objection": "Minha equipe não vai ler código no balcão",
+  "habit": "na semana do Dia das Mães você vende vários vales de uma vez"
+ },
+ {
+  "id": "P010",
+  "name": "Keisha",
+  "age": 46,
+  "segment": "Spa ou clínica de estética pequena (1 a 2 unidades)",
+  "income": 6000,
+  "behaviour": "Arte no WhatsApp e caderno por hábito",
+  "behaviour_how": "Faz o vale no Canva, anota num caderno; acha que funciona.",
+  "objection": "Meu sistema de agenda ou caixa já tem vale-presente",
+  "habit": "na semana do Dia das Mães você vende vários vales de uma vez"
+ },
+ {
+  "id": "P011",
+  "name": "Isla",
+  "age": 49,
+  "segment": "Salão ou estúdio (pilates, tatuagem, foto)",
+  "income": 13000,
+  "behaviour": "Arte no WhatsApp e caderno por hábito",
+  "behaviour_how": "Faz o vale no Canva, anota num caderno; acha que funciona.",
+  "objection": "Existe coisa grátis ou mais barata",
+  "habit": "já houve discussão no balcão sobre vale vencido ou saldo que sobrou"
+ },
+ {
+  "id": "P012",
+  "name": "Maya",
+  "age": 48,
+  "segment": "Loja de bairro ou pequena rede (até 5 unidades)",
+  "income": 12000,
+  "behaviour": "Sensível a preço",
+  "behaviour_how": "Compara mensalidade com o que sobra no mês.",
+  "objection": "Minha equipe não vai ler código no balcão",
+  "habit": "você recebe o Pix do vale, manda a imagem pelo WhatsApp e anota o código"
+ },
+ {
+  "id": "P013",
+  "name": "Hamza",
+  "age": 29,
+  "segment": "Spa ou clínica de estética pequena (1 a 2 unidades)",
+  "income": 6000,
+  "behaviour": "Testa ferramenta nova",
+  "behaviour_how": "Experimenta se for grátis e rápido.",
+  "objection": "Se o cliente esquece o vale, o dinheiro fica comigo, por que eu avisaria?",
+  "habit": "você recebe o Pix do vale, manda a imagem pelo WhatsApp e anota o código"
+ },
+ {
+  "id": "P014",
+  "name": "Aisha",
+  "age": 32,
+  "segment": "Restaurante independente (1 a 3 unidades)",
+  "income": 21000,
+  "behaviour": "Vende poucos vales, só em datas",
+  "behaviour_how": "Vende vale no Dia das Mães, Namorados e Natal e quase nada no resto do ano.",
+  "objection": "Vendo poucos vales por mês para pagar mensalidade",
+  "habit": "você recebe o Pix do vale, manda a imagem pelo WhatsApp e anota o código"
+ },
+ {
+  "id": "P015",
+  "name": "Pablo",
+  "age": 36,
+  "segment": "Restaurante independente (1 a 3 unidades)",
+  "income": 10000,
+  "behaviour": "Sensível a preço",
+  "behaviour_how": "Compara mensalidade com o que sobra no mês.",
+  "objection": "Meu sistema de agenda ou caixa já tem vale-presente",
+  "habit": "já houve discussão no balcão sobre vale vencido ou saldo que sobrou"
+ },
+ {
+  "id": "P016",
+  "name": "Rafael",
+  "age": 52,
+  "segment": "Restaurante independente (1 a 3 unidades)",
+  "income": 8000,
+  "behaviour": "Já usa sistema de agenda, caixa ou PDV",
+  "behaviour_how": "Não quer outro sistema fora do que já paga.",
+  "objection": "O caderno e a arte no WhatsApp já resolvem",
+  "habit": "na semana do Dia das Mães você vende vários vales de uma vez"
+ },
+ {
+  "id": "P017",
+  "name": "Adrian",
+  "age": 60,
+  "segment": "Spa ou clínica de estética pequena (1 a 2 unidades)",
+  "income": 11000,
+  "behaviour": "Já usa sistema de agenda, caixa ou PDV",
+  "behaviour_how": "Não quer outro sistema fora do que já paga.",
+  "objection": "Meu sistema de agenda ou caixa já tem vale-presente",
+  "habit": "na semana do Dia das Mães você vende vários vales de uma vez"
+ },
+ {
+  "id": "P018",
+  "name": "Marcus",
+  "age": 28,
+  "segment": "Restaurante independente (1 a 3 unidades)",
+  "income": 8000,
+  "behaviour": "Arte no WhatsApp e caderno por hábito",
+  "behaviour_how": "Faz o vale no Canva, anota num caderno; acha que funciona.",
+  "objection": "Vendo poucos vales por mês para pagar mensalidade",
+  "habit": "você recebe o Pix do vale, manda a imagem pelo WhatsApp e anota o código"
+ },
+ {
+  "id": "P019",
+  "name": "Luca",
+  "age": 34,
+  "segment": "Loja de bairro ou pequena rede (até 5 unidades)",
+  "income": 15000,
+  "behaviour": "Vende vale o ano todo",
+  "behaviour_how": "Vale é parte relevante do faturamento e já deu confusão de saldo ou prazo.",
+  "objection": "O caderno e a arte no WhatsApp já resolvem",
+  "habit": "já houve discussão no balcão sobre vale vencido ou saldo que sobrou"
+ },
+ {
+  "id": "P020",
+  "name": "Bilal",
+  "age": 46,
+  "segment": "Loja de bairro ou pequena rede (até 5 unidades)",
+  "income": 13000,
+  "behaviour": "Já usa sistema de agenda, caixa ou PDV",
+  "behaviour_how": "Não quer outro sistema fora do que já paga.",
+  "objection": "Minha equipe não vai ler código no balcão",
+  "habit": "você decide sozinho o que assinar e revisa as mensalidades todo trimestre"
+ }
+]
