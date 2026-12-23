@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já testei ChatGPT e Suno de graça e acho que consigo fazer sozinho. Pra minha mãe eu mando um áudio ou vídeo no WhatsApp e pronto, não vou pagar 20 dólares por isso.",
+  "objection": "Música de IA pode parecer presente sem esforço, e eu mesma consigo gerar de graça. Pagar pra isso parece pagar por algo que já tenho.",
+  "would_change_my_mind": "Uma prévia que soasse claramente melhor do que o que eu faço no Suno, com a letra realmente cheia das nossas histórias, por um preço bem baixo.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

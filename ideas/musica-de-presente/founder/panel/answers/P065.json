@@ -1,0 +1,13 @@
+{
+  "id": "P065",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu já testei ChatGPT e Suno e acho que consigo fazer a letra e a música sozinha, de graça. Pagar US$ 19,99 por uma coisa que eu mesma faria no fim de semana não me convence.",
+  "objection": "Se eu faço de graça, por que pagar? E se o resultado sair com cara de robô, eu gasto e ainda fico sem o presente.",
+  "would_change_my_mind": "Ver uma música real de outra pessoa, com a história de alguém parecido comigo, saindo melhor do que o que eu conseguiria fazer no Suno.",
+  "price_too_cheap": 1.99,
+  "price_cheap": 4.99,
+  "price_expensive": 19.99,
+  "price_too_expensive": 24.99
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu compro presente só em data grande, e pagar US$ 19,99 ou US$ 24,99 por uma música que eu vou ouvir umas duas vezes me parece muito. Eu prefiro gastar em algo que a pessoa usa ou guarda.",
+  "objection": "Se a música não ficar boa, eu perdi o dinheiro e ainda tenho que dar uma música ruim. Também não sei se a letra vai soar como eu ou como um robô.",
+  "would_change_my_mind": "Ouvir o preview de 30 segundos e achar que a voz e a letra soam como a pessoa e a nossa história, e ver um vídeo de alguém recebendo o presente e chorando.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 35
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu compararia com as três abas abertas antes de pagar, e $19.99 por uma música é mais do que eu gastaria num presente de aniversário pro meu pai. Já mando áudio e vídeo de parabéns pelo WhatsApp, então a emoção eu consigo sem pagar.",
+  "objection": "Consigo fazer de graça no Suno com o ChatGPT. Se o resultado sair parecido, por que pagar quase vinte dólares?",
+  "would_change_my_mind": "Ver uma prévia que soe claramente melhor do que o que eu consigo gerar sozinho, com os nomes e as piadas internas da minha família do jeito certo.",
+  "price_too_cheap": 1.99,
+  "price_cheap": 4.99,
+  "price_expensive": 14.99,
+  "price_too_expensive": 24.99
+}

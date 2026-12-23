@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 39,90 por uma música que eu vou ouvir umas duas vezes é caro pra mim. Pesquiso ideia de presente porque quero algo marcante, mas não vou pagar esse valor por algo que parece um cartão com trilha sonora.",
+  "objection": "Se a letra sair genérica ou com um erro na história, eu perco o dinheiro e ainda passo vergonha na frente da pessoa.",
+  "would_change_my_mind": "Ouvir a prévia de 30 segundos e reconhecer nela a minha história e o jeito de falar da pessoa.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 45,
+  "price_too_expensive": 80
+}

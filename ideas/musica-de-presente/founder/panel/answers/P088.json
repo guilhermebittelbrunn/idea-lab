@@ -1,0 +1,13 @@
+{
+  "id": "P088",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "quality",
+  "reason": "A ideia de uma música com a nossa história é bonita, mas música feita por IA pode parecer presente sem esforço. Não quero que a pessoa sinta que eu fiz o mínimo num dia que é importante.",
+  "objection": "Se ela ouvir e perceber que é gerada por IA, vai achar que terceirizei o carinho. Além disso, não sei se a letra vai soar como a gente de verdade.",
+  "would_change_my_mind": "Ouvir a prévia de 30 segundos e reconhecer nossos detalhes na letra, com uma voz e uma melodia que pareçam uma música de verdade.",
+  "price_too_cheap": 4.99,
+  "price_cheap": 12,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

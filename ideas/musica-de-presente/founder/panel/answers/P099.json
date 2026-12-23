@@ -1,0 +1,13 @@
+{
+  "id": "P099",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A ideia é bonita, mas pra fazer a música eu teria que mandar nomes, apelidos, histórias e fotos pra um site que eu nunca vi. Se não souber pra onde vai isso, não preencho.",
+  "objection": "Não sei quem está por trás do site nem o que acontece com as fotos e histórias depois. Não tem marca conhecida, nem depoimento que eu tenha visto.",
+  "would_change_my_mind": "Ver outras pessoas que já receberam a música, uma política clara de privacidade e a opção de apagar fotos e histórias depois.",
+  "price_too_cheap": 12,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 60
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Site novo, sem uma avaliação de ninguém que eu conheça, pedindo cartão por uma música feita por IA para o meu pai. Pode até ficar bonito, mas eu não sei se confio no que vou receber.",
+  "objection": "Não tenho como saber se o site é sério nem se a música vai ficar boa com a minha história. Uma música de IA para o meu pai pode soar genérica e impessoal, e eu não quero dar uma coisa constrangedora.",
+  "would_change_my_mind": "Ver avaliações reais de gente que deu a música para pai ou mãe, e ouvir uma prévia que soe como a minha história de verdade.",
+  "price_too_cheap": 4.99,
+  "price_cheap": 9.99,
+  "price_expensive": 24.99,
+  "price_too_expensive": 34.99
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Eu deixo tudo para a véspera e quero algo pronto na hora. Uma música com a história do casal, com prévia antes de pagar, resolve isso melhor que uma caixa de chocolate. Eu compraria uma vez, não todo mês.",
+  "objection": "Não sei se o site é confiável nem se vou receber a tempo. Pago cartão para um serviço que nunca vi, e se a música sair ruim na véspera eu fico sem plano B.",
+  "would_change_my_mind": "Ouvir a prévia e ver que a letra usa mesmo os detalhes certos, com prazo de entrega garantido e um e-mail de contato real.",
+  "price_too_cheap": 4.99,
+  "price_cheap": 14.99,
+  "price_expensive": 29.99,
+  "price_too_expensive": 49.99
+}

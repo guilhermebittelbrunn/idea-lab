@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "I forget gifts until the last few days, and a song with my dad's name in it, ready in minutes, is exactly the kind of thing I'd grab. I'd pay for one, probably the full song with the gift page, since a link I can schedule for his birthday is what makes it feel finished.",
+  "objection": "I'm worried it will sound like a generic AI song that could have been about anybody, and if it gets his name or our jokes wrong, it's embarrassing in front of the family.",
+  "would_change_my_mind": "Hearing the 30-second preview with his real name sung right and a melody that doesn't sound robotic.",
+  "price_too_cheap": 4.99,
+  "price_cheap": 12.99,
+  "price_expensive": 29.99,
+  "price_too_expensive": 39.99
+}

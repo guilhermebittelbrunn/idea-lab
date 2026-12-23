@@ -1,0 +1,13 @@
+{
+  "id": "P075",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Eu deixo tudo para a véspera e, se eu conseguir a música pronta em minutos com a história do meu pai, eu compro uma vez para o aniversário dele. A parte da história que eu escrevo me faz sentir que é meu, não algo genérico.",
+  "objection": "Medo de parecer preguiça: dar uma música feita por IA pode passar a impressão de que eu não me esforcei, principalmente com meu pai.",
+  "would_change_my_mind": "Ouvir a prévia de 30 segundos e perceber que a voz e a letra soam como uma música de verdade, com os detalhes da minha história.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 29.9,
+  "price_expensive": 49.9,
+  "price_too_expensive": 79.9
+}

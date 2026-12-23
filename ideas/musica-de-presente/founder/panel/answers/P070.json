@@ -1,0 +1,13 @@
+{
+  "id": "P070",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu compararia com outras opções antes de pagar. Uma música feita por IA com a minha história, sem garantia de que vai ficar boa, me deixa desconfiada para gastar R$ 39,90 num presente. Se eu comprar algo, vai ser algo que eu consiga ver antes.",
+  "objection": "Medo de a música ficar genérica ou de errar o nome e os detalhes da pessoa, e aí o presente vira constrangimento.",
+  "would_change_my_mind": "Ouvir a música completa de graça, com nomes e detalhes certos, antes de pagar qualquer valor.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 19.9,
+  "price_expensive": 49.9,
+  "price_too_expensive": 69.9
+}

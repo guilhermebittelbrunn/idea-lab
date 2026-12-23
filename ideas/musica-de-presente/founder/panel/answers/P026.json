@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu compro presente pensando em algo que a pessoa vai guardar. Uma música feita por IA, em poucos minutos, me parece coisa que o outro percebe na hora que foi pouco esforço, e aí o efeito some.",
+  "objection": "Medo de parecer que eu não me dei ao trabalho. Se a letra for genérica, minha mãe ou meu marido vão notar que não tem nada da nossa história.",
+  "would_change_my_mind": "Ouvir a prévia de 30 segundos e a letra com detalhes reais que eu contei, como um apelido e a história do nosso primeiro encontro, soando como algo escrito por gente.",
+  "price_too_cheap": 9,
+  "price_cheap": 19.9,
+  "price_expensive": 49.9,
+  "price_too_expensive": 79.9
+}

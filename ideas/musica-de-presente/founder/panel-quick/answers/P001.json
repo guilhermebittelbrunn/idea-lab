@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho pouco, e US$ 20 a 30 por uma música que a gente ouve poucas vezes pesa no meu mês. Eu até me emociono fácil, mas pra um presente eu acho algo mais barato que não dói tanto no bolso.",
+  "objection": "É caro pra uma música que se ouve poucas vezes, e eu não sei se a letra vai ficar boa de verdade com a nossa história.",
+  "would_change_my_mind": "Uma prévia que me emocione de verdade com o nome e a história do meu parceiro, e a música completa por uns US$ 10.",
+  "price_too_cheap": 2,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

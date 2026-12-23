@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu deixo o presente para a véspera e pesquiso uma semana antes, mas um site que não conheço, pedindo cartão ou Pix para algo que ainda não existe, me deixa com o pé atrás. Não sei se a música vai ficar boa nem se chega a tempo, e a prévia de 30 segundos só ajuda depois que eu já passei o nome da pessoa e a história.",
+  "objection": "Não sei se o site é confiável, se a música vai ficar com cara de feita para a pessoa ou de texto genérico com voz robótica, e se chega a tempo.",
+  "would_change_my_mind": "Ver um exemplo real de música e página de presente de outra pessoa, de preferência com depoimento de quem recebeu, e uma prévia antes de preencher o formulário inteiro.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 50,
+  "price_too_expensive": 80
+}

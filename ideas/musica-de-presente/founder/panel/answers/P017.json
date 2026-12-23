@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu deixo para a véspera e queria algo pronto, então a ideia me atrai. Mas uma música feita por IA pode sair genérica, e se errar o nome ou um apelido da pessoa, o presente estraga na hora. A prévia de 30 segundos ajuda, mas não me convence de que a música inteira vale R$ 39,90.",
+  "objection": "Medo de a música ficar genérica ou de errar um nome e um detalhe da nossa história, e eu não ter tempo de refazer na véspera.",
+  "would_change_my_mind": "Ouvir a prévia com o nome certo e um detalhe nosso, soando bem, e ter garantia de refazer antes da data.",
+  "price_too_cheap": 9.90,
+  "price_cheap": 19.90,
+  "price_expensive": 49.90,
+  "price_too_expensive": 69.90
+}

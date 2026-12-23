@@ -1,0 +1,13 @@
+{
+  "id": "P052",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "timing",
+  "reason": "I always remember the date two or three days before, so a song I can get in minutes is the only way I'd pull off something personal. I'd try the $4.99 lyrics first, and only pay for the full song if the preview sounds like them.",
+  "objection": "Will it sound like a real song or like a template with names dropped in? If my sister hears it and can tell a machine wrote it, the gesture backfires and she'll think I didn't try.",
+  "would_change_my_mind": "A preview that uses the inside jokes and names correctly and doesn't sound generic.",
+  "price_too_cheap": 2.99,
+  "price_cheap": 9.99,
+  "price_expensive": 24.99,
+  "price_too_expensive": 39.99
+}
