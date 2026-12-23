@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "O problema é real, mas o cliente é quem não responde no formato que eu peço. Mais um link não muda isso; ele vai continuar mandando áudio no WhatsApp e eu vou ter que copiar tudo para o comprovante.",
+  "objection": "Meu cliente não vai abrir link, vai mandar áudio do mesmo jeito.",
+  "would_change_my_mind": "Ver um cliente real aprovando pelo link sem me mandar áudio ou mensagem depois.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 39,
+  "price_too_expensive": 60
+}

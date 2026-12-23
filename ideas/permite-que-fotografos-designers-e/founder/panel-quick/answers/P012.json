@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu atendo poucos clientes por mês e o problema não é a falta de ferramenta, é o cliente que sempre volta com áudio e mensagem. Se ele não abrir o link, eu continuo recebendo feedback do mesmo jeito e ainda pago R$ 39 por isso.",
+  "objection": "Meu cliente não vai abrir link, vai mandar áudio do mesmo jeito.",
+  "would_change_my_mind": "Ver clientes reais abrindo o link e aprovando sem me pedir para mandar por WhatsApp.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Eu até entendo a ideia, mas R$ 39 por mês é assinatura nova num mês que pode vir fraco. Se o cliente não aprovar nada, eu continuo pagando por uma ferramenta que não me deu retorno.",
+  "objection": "Não sei se o plano pago se paga no mês. Se eu tenho só dois ou três clientes ativos, o plano ilimitado não faz diferença e eu fico pagando por um recurso que uso pouco.",
+  "would_change_my_mind": "Ver que o cliente de fato aprova mais rápido e que eu recebo a rodada extra pelo Pix sem atrito, e poder testar o pago por um mês com cancelamento sem multa.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 45,
+  "price_too_expensive": 65
+}
