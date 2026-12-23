@@ -1,20 +1,31 @@
 ---
 slug: datas-dos-clientes
 nome: Datas dos Clientes
-etapa: triage
+etapa: decide
 veredito: kill
-data: 2026-12-20
+data: 2026-12-23
 padroes: [substituto-gratis, copia-facil, sem-canal]
-resumo: "O profissional já manda o parabéns no WhatsApp e o Brevo grátis manda o e-mail: 0 de 20 compradores simulados pagariam por um cartão automático por e-mail."
+resumo: "A ideia passou na Triagem com 25 de 35, sem folga, e caiu para 24 na Decisão: o MVP desenhado soma 12,5 dias, não 8,5, e só 2 de 50 corretores simulados pagariam por aviso por e-mail."
 ---
 
-# Datas dos Clientes: o público quer automatizar o WhatsApp, não o e-mail
+# Datas dos Clientes: passar no mínimo não aguenta a conta real do MVP
 
-> **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-20
+> **Etapa:** Decisão (`/decide`) · **Resultado:** Reprovada · 2026-12-23
 >
-> O profissional já manda o parabéns no WhatsApp e o Brevo grátis manda o e-mail: 0 de 20 compradores simulados pagariam por um cartão automático por e-mail.
+> A ideia passou na Triagem com 25 de 35, sem folga, e caiu para 24 na Decisão: o MVP desenhado soma 12,5 dias, não 8,5, e só 2 de 50 corretores simulados pagariam por aviso por e-mail.
 >
-> **Próximo passo:** o card espera a decisão. O que traria a ideia de volta é um piloto com corretores que mostre pagamento por aviso de renovação.
+> **Próximo passo:** o card espera a decisão. Três corretores com pré-pagamento trariam a ideia de volta.
+
+## Decisão, 2026-12-23: a versão de renovação de apólice (Constaviso)
+
+- **Por que falhou:** Tamanho do MVP caiu de 4 para 3 (registro, remetente, renovação e devolução de e-mail estavam subestimados ou fora da conta). Disposição a pagar ficou em 2: 2 de 50 comprariam no Brasil e 0 de 50 na Espanha.
+- **Variantes testadas:** nenhuma nesta etapa. A versão julgada saiu da lapidação (`refine.md`).
+- **O que teria mudado o resultado:** três corretores com pré-pagamento, ou um parecer dizendo quanto vale o registro do aviso.
+- **Para a próxima ideia:** na Triagem, conte cada entidade pelo mínimo de 1 dia e inclua descadastro, exportação e retorno de e-mail devolvido quando o produto manda e-mail. Se a nota só passa sem folga, procure um comprador real antes de desenhar telas.
+
+## Triagem, 2026-12-20: a ideia original, de cartão de aniversário
+
+O público queria automatizar o WhatsApp, não o e-mail.
 
 - **Por que falhou:** Disposição a pagar 2 (Brevo grátis; 15 de 20 simulados já mandam à mão no WhatsApp), Aquisição 3 (sem acesso a corretores, loop sem taxa medida), Potencial 3 (US$ 81 no limite, com o preço no teto do que o painel aceita).
 - **Variantes testadas:** `corretor-renovacao` (24, renovação de apólice com preço de R$ 49), `whatsapp-credito` (18, WhatsApp por API fica fora do core), `mercado-es` (23), `plano-anual` (23) e a combinada (24). Nenhuma passou.
