@@ -1,0 +1,86 @@
+{
+ "n": 20,
+ "seed": 123396,
+ "customer": {
+  "business": "Lista do Buffet (software de lista de convidados, contagem pelo pacote, portaria e fechamento para buffet infantil)",
+  "target": "Dono ou gerente de buffet infantil, casa de festas ou salão no Brasil, com 4 a 30 festas por mês, que cobra por convidado ou faixa de idade",
+  "where": "Brasil (cidades médias e grandes); depois México e Colômbia",
+  "age": [
+   28,
+   58
+  ],
+  "segments": [
+   {
+    "name": "Buffet pequeno, dono faz tudo (4 a 8 festas/mês)",
+    "share": 0.45,
+    "income": [
+     4000,
+     12000
+    ]
+   },
+   {
+    "name": "Buffet médio com gerente e recepcionistas (9 a 18 festas/mês)",
+    "share": 0.4,
+    "income": [
+     8000,
+     25000
+    ]
+   },
+   {
+    "name": "Buffet grande ou rede de 2+ unidades (19 a 30 festas/mês)",
+    "share": 0.15,
+    "income": [
+     20000,
+     60000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Planilha e papel por hábito",
+    "share": 0.25,
+    "how": "Controla tudo no Excel e imprime a lista; acha que funciona."
+   },
+   {
+    "name": "Já paga sistema de gestão",
+    "share": 0.2,
+    "how": "Usa um sistema de contrato e financeiro e não quer trocar nem pagar mais um."
+   },
+   {
+    "name": "Queimado com excedente",
+    "share": 0.15,
+    "how": "Já teve briga ou reclamação pública por cobrança de excedente."
+   },
+   {
+    "name": "Resolve no WhatsApp",
+    "share": 0.15,
+    "how": "Pede a lista à mãe por WhatsApp e a copia à mão."
+   },
+   {
+    "name": "Sensível a preço",
+    "share": 0.15,
+    "how": "Compara mensalidade com o que sobra no mês."
+   },
+   {
+    "name": "Curioso com tecnologia",
+    "share": 0.1,
+    "how": "Testa ferramenta nova se o teste for grátis e rápido."
+   }
+  ],
+  "objections": [
+   "A lista no papel e a recepcionista já resolvem",
+   "Já tenho sistema de gestão (ou o Vindo da mãe gera PDF)",
+   "A família não vai abrir mais um link nem aprovar nada na saída",
+   "R$ 79 por mês é mais uma mensalidade",
+   "Minha equipe não usa tecnologia na porta com a fila andando",
+   "Não confio em sistema novo com dados de clientes e crianças"
+  ],
+  "habits": [
+   "você fecha a conta da festa na saída, com a mãe ao lado",
+   "você recebe a lista de convidados por WhatsApp, às vezes em print",
+   "você tem festa em todos os fins de semana e a recepção é a parte mais caótica",
+   "o contrato já traz o número de convidados e o valor do excedente"
+  ]
+ },
+ "pitch": "Lista do Buffet: a lista de convidados da festa feita para o buffet infantil.\nA família manda um link sem login; os convidados confirmam adultos e crianças com a idade. O sistema conta pela regra do seu pacote (idade que paga, colo e babá isentos) e avisa quando passa do contratado.\nNa porta, a recepção marca a entrada no celular e cadastra quem chega sem confirmar. No fim, a família aprova a contagem num link, com data e hora, e o excedente sai calculado.\nR$ 79 por mês, festas ilimitadas, 14 dias grátis. Não substitui seu sistema de contrato e financeiro."
+}

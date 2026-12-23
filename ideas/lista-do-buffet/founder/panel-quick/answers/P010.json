@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "A recepção é o que mais dá confusão nos meus fins de semana e a conta de excedente sempre vira discussão. Como o teste é grátis e R$ 79 é pouco perto de 9 a 18 festas por mês, eu testo numa festa e vejo.",
+  "objection": "A família não vai abrir mais um link nem aprovar nada na saída. Se o cliente ignorar, eu continuo contando na mão e pago à toa.",
+  "would_change_my_mind": "Ver funcionando numa festa real, com a família aprovando a contagem sem eu precisar insistir.",
+  "price_too_cheap": 25,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 249
+}

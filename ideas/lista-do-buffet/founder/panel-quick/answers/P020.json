@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu fecho a conta na saída com a mãe do lado, no caderno e na calculadora. Minha equipe não vai ficar mexendo em celular na porta com a fila andando, e R$ 79 por mês é dinheiro que pesa no meu faturamento.",
+  "objection": "A recepção não vai usar celular na porta com a fila andando, e se o sistema errar a contagem eu levo a briga na frente da família de novo.",
+  "would_change_my_mind": "Ver funcionando numa festa minha, sem mexer em nada na porta, e um mês grátis sem cartão para testar com uma família de verdade.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}
