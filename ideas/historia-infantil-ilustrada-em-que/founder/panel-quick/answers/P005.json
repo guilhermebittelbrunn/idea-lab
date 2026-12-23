@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Antes de pagar eu tentaria fazer isso no ChatGPT ou Gemini pelo celular, e uma assinatura de histórias eu não vou usar todo mês. Os avós já recebem fotos e vídeos pelo WhatsApp de graça.",
+  "objection": "Por que pagar uns 10 dólares por uma coisa que eu consigo fazer parecida sozinho com IA, com ilustrações que só se mexem um pouco?",
+  "would_change_my_mind": "Ver que o personagem fica realmente parecido e consistente em todas as páginas, coisa que eu não consigo fazer sozinho, numa história avulsa por uns 5 euros como presente de aniversário.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 13
+}

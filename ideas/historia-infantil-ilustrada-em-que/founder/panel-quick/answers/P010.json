@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I'm not sending my kid's photo to a site I've never heard of, and I can already tell a story at bedtime for free or get one from a free AI tool or the library. Ten bucks for a short e-book and a slideshow with narration isn't something I need in a normal week.",
+  "objection": "A photo of my child going to an unknown website: they say it gets deleted, but I have no way to check that, or who processes it in the meantime.",
+  "would_change_my_mind": "A free first story made from a text description only, no photo and no card, good enough that my kid asks to hear it again.",
+  "price_too_cheap": 1.99,
+  "price_cheap": 4.99,
+  "price_expensive": 9.99,
+  "price_too_expensive": 14.99
+}

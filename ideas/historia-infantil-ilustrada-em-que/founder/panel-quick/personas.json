@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Keisha",
+  "age": 28,
+  "segment": "México e Colômbia",
+  "income": 15000,
+  "behaviour": "Momento difícil",
+  "behaviour_how": "A criança vive uma fase (medo, irmão novo, escola) e a família procura ajuda.",
+  "objection": "Não quero mais tempo de tela",
+  "habit": "o próximo aniversário da criança é em dois meses"
+ },
+ {
+  "id": "P002",
+  "name": "Olivia",
+  "age": 40,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 22000,
+  "behaviour": "Presenteador de datas",
+  "behaviour_how": "Compra algo especial no aniversário, Dia das Crianças e Natal.",
+  "objection": "Meu filho ouve uma vez e enjoa",
+  "habit": "os avós moram longe e recebem fotos e vídeos pelo WhatsApp"
+ },
+ {
+  "id": "P003",
+  "name": "Lina",
+  "age": 40,
+  "segment": "México e Colômbia",
+  "income": 29000,
+  "behaviour": "Presenteador de datas",
+  "behaviour_how": "Compra algo especial no aniversário, Dia das Crianças e Natal.",
+  "objection": "O desenho não vai parecer com ele",
+  "habit": "a criança vê vídeos no celular ou na TV todo dia"
+ },
+ {
+  "id": "P004",
+  "name": "Farah",
+  "age": 40,
+  "segment": "México e Colômbia",
+  "income": 24000,
+  "behaviour": "Fã de livro físico",
+  "behaviour_how": "Prefere livro de papel e evita mais tela.",
+  "objection": "Meu filho ouve uma vez e enjoa",
+  "habit": "o próximo aniversário da criança é em dois meses"
+ },
+ {
+  "id": "P005",
+  "name": "Ravi",
+  "age": 27,
+  "segment": "Espanha e Portugal",
+  "income": 42000,
+  "behaviour": "Usa IA no celular",
+  "behaviour_how": "Já usa ChatGPT ou Gemini e tenta fazer sozinho antes de pagar.",
+  "objection": "Uma assinatura de histórias eu não vou usar todo mês",
+  "habit": "os avós moram longe e recebem fotos e vídeos pelo WhatsApp"
+ },
+ {
+  "id": "P006",
+  "name": "Ethan",
+  "age": 39,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 15000,
+  "behaviour": "Cuidado com a privacidade",
+  "behaviour_how": "Não posta foto do filho e desconfia de site novo.",
+  "objection": "Meu filho ouve uma vez e enjoa",
+  "habit": "o próximo aniversário da criança é em dois meses"
+ },
+ {
+  "id": "P007",
+  "name": "Zoe",
+  "age": 38,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 20000,
+  "behaviour": "Usa IA no celular",
+  "behaviour_how": "Já usa ChatGPT ou Gemini e tenta fazer sozinho antes de pagar.",
+  "objection": "O desenho não vai parecer com ele",
+  "habit": "lê ou conta história na hora de dormir algumas noites por semana"
+ },
+ {
+  "id": "P008",
+  "name": "Mei",
+  "age": 41,
+  "segment": "Espanha e Portugal",
+  "income": 45000,
+  "behaviour": "Presenteador de datas",
+  "behaviour_how": "Compra algo especial no aniversário, Dia das Crianças e Natal.",
+  "objection": "Não quero mais tempo de tela",
+  "habit": "a criança vê vídeos no celular ou na TV todo dia"
+ },
+ {
+  "id": "P009",
+  "name": "Sana",
+  "age": 29,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 22000,
+  "behaviour": "Cuidado com a privacidade",
+  "behaviour_how": "Não posta foto do filho e desconfia de site novo.",
+  "objection": "Uma assinatura de histórias eu não vou usar todo mês",
+  "habit": "lê ou conta história na hora de dormir algumas noites por semana"
+ },
+ {
+  "id": "P010",
+  "name": "Omar",
+  "age": 41,
+  "segment": "EUA, Reino Unido e Canadá",
+  "income": 106000,
+  "behaviour": "Preço primeiro",
+  "behaviour_how": "Compara preço e procura a opção grátis.",
+  "objection": "Não mando foto do meu filho para um site desconhecido",
+  "habit": "lê ou conta história na hora de dormir algumas noites por semana"
+ },
+ {
+  "id": "P011",
+  "name": "Kofi",
+  "age": 28,
+  "segment": "EUA, Reino Unido e Canadá",
+  "income": 69000,
+  "behaviour": "Cuidado com a privacidade",
+  "behaviour_how": "Não posta foto do filho e desconfia de site novo.",
+  "objection": "Uma assinatura de histórias eu não vou usar todo mês",
+  "habit": "a criança vê vídeos no celular ou na TV todo dia"
+ },
+ {
+  "id": "P012",
+  "name": "Poppy",
+  "age": 39,
+  "segment": "Espanha e Portugal",
+  "income": 19000,
+  "behaviour": "Fã de livro físico",
+  "behaviour_how": "Prefere livro de papel e evita mais tela.",
+  "objection": "O desenho não vai parecer com ele",
+  "habit": "os avós moram longe e recebem fotos e vídeos pelo WhatsApp"
+ },
+ {
+  "id": "P013",
+  "name": "Fatima",
+  "age": 30,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 22000,
+  "behaviour": "Momento difícil",
+  "behaviour_how": "A criança vive uma fase (medo, irmão novo, escola) e a família procura ajuda.",
+  "objection": "O Gemini e o ChatGPT fazem isso de graça",
+  "habit": "lê ou conta história na hora de dormir algumas noites por semana"
+ },
+ {
+  "id": "P014",
+  "name": "Levi",
+  "age": 38,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 25000,
+  "behaviour": "Usa IA no celular",
+  "behaviour_how": "Já usa ChatGPT ou Gemini e tenta fazer sozinho antes de pagar.",
+  "objection": "Já tem concorrente mais barato",
+  "habit": "o próximo aniversário da criança é em dois meses"
+ },
+ {
+  "id": "P015",
+  "name": "Jasper",
+  "age": 28,
+  "segment": "EUA, Reino Unido e Canadá",
+  "income": 74000,
+  "behaviour": "Cuidado com a privacidade",
+  "behaviour_how": "Não posta foto do filho e desconfia de site novo.",
+  "objection": "Não quero mais tempo de tela",
+  "habit": "a criança vê vídeos no celular ou na TV todo dia"
+ },
+ {
+  "id": "P016",
+  "name": "Hamza",
+  "age": 40,
+  "segment": "EUA, Reino Unido e Canadá",
+  "income": 72000,
+  "behaviour": "Presenteador de datas",
+  "behaviour_how": "Compra algo especial no aniversário, Dia das Crianças e Natal.",
+  "objection": "Não mando foto do meu filho para um site desconhecido",
+  "habit": "lê ou conta história na hora de dormir algumas noites por semana"
+ },
+ {
+  "id": "P017",
+  "name": "Elena",
+  "age": 29,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 9000,
+  "behaviour": "Preço primeiro",
+  "behaviour_how": "Compara preço e procura a opção grátis.",
+  "objection": "O Gemini e o ChatGPT fazem isso de graça",
+  "habit": "a criança vê vídeos no celular ou na TV todo dia"
+ },
+ {
+  "id": "P018",
+  "name": "Dev",
+  "age": 27,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 25000,
+  "behaviour": "Momento difícil",
+  "behaviour_how": "A criança vive uma fase (medo, irmão novo, escola) e a família procura ajuda.",
+  "objection": "Meu filho ouve uma vez e enjoa",
+  "habit": "a criança vê vídeos no celular ou na TV todo dia"
+ },
+ {
+  "id": "P019",
+  "name": "Gabriel",
+  "age": 45,
+  "segment": "Brasil, classe C/B (renda anual em US$)",
+  "income": 28000,
+  "behaviour": "Usa IA no celular",
+  "behaviour_how": "Já usa ChatGPT ou Gemini e tenta fazer sozinho antes de pagar.",
+  "objection": "Não mando foto do meu filho para um site desconhecido",
+  "habit": "a criança vê vídeos no celular ou na TV todo dia"
+ },
+ {
+  "id": "P020",
+  "name": "Kenji",
+  "age": 44,
+  "segment": "EUA, Reino Unido e Canadá",
+  "income": 55000,
+  "behaviour": "Preço primeiro",
+  "behaviour_how": "Compara preço e procura a opção grátis.",
+  "objection": "Já tem concorrente mais barato",
+  "habit": "lê ou conta história na hora de dormir algumas noites por semana"
+ }
+]

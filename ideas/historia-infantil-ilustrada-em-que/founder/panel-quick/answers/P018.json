@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Se o meu filho estiver numa fase difícil, com medo ou estranhando a escola, eu pago uma história avulsa para tentar ajudar, ainda mais porque vejo o personagem e duas páginas antes. A série anual eu não assino de cara.",
+  "objection": "Meu filho ouve uma vez e enjoa, e aí foram quase 40 reais num vídeo de 3 minutos que perde para o que ele já vê no celular.",
+  "would_change_my_mind": "Se as duas páginas de prévia saíssem com texto genérico ou um personagem que não parece com ele, eu não pagaria.",
+  "price_too_cheap": 9.9,
+  "price_cheap": 24.9,
+  "price_expensive": 44.9,
+  "price_too_expensive": 69.9
+}

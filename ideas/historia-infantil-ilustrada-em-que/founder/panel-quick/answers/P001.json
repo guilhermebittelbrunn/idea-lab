@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Agora não tem nenhuma fase difícil em casa que me faça pagar por isso, e não quero mais tempo de tela para a criança. US$ 9,99, ou o equivalente, por um e-book e um vídeo curto pesa no meu orçamento, ainda mais com o aniversário chegando.",
+  "objection": "É mais uma coisa na tela. Também me preocupa mandar a foto do meu filho para um site que não conheço, e não sei se o personagem vai mesmo parecer com ele.",
+  "would_change_my_mind": "Poder receber um livro que eu imprima ou um PDF bonito para ler juntos no papel, por uns US$ 5, como presente de aniversário.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 4,
+  "price_expensive": 7,
+  "price_too_expensive": 10
+}

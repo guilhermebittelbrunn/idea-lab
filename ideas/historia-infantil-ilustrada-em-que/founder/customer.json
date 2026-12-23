@@ -1,0 +1,35 @@
+{
+  "business": "Herói da Vez: história ilustrada e vídeo narrado com a própria criança como protagonista",
+  "target": "Mães, pais e responsáveis de crianças de 2 a 8 anos, com celular e hábito de comprar online, no Brasil, Portugal, EUA, Espanha e México",
+  "where": "Online: Brasil, Portugal, Estados Unidos, Espanha e México (preço convertido para a moeda local)",
+  "age": [25, 45],
+  "segments": [
+    {"name": "Brasil, classe C/B (renda anual em US$)", "share": 0.45, "income": [8000, 30000]},
+    {"name": "EUA, Reino Unido e Canadá", "share": 0.25, "income": [40000, 110000]},
+    {"name": "Espanha e Portugal", "share": 0.15, "income": [18000, 50000]},
+    {"name": "México e Colômbia", "share": 0.15, "income": [8000, 30000]}
+  ],
+  "behaviours": [
+    {"name": "Usa IA no celular", "share": 0.20, "how": "Já usa ChatGPT ou Gemini e tenta fazer sozinho antes de pagar."},
+    {"name": "Cuidado com a privacidade", "share": 0.20, "how": "Não posta foto do filho e desconfia de site novo."},
+    {"name": "Presenteador de datas", "share": 0.20, "how": "Compra algo especial no aniversário, Dia das Crianças e Natal."},
+    {"name": "Preço primeiro", "share": 0.15, "how": "Compara preço e procura a opção grátis."},
+    {"name": "Momento difícil", "share": 0.15, "how": "A criança vive uma fase (medo, irmão novo, escola) e a família procura ajuda."},
+    {"name": "Fã de livro físico", "share": 0.10, "how": "Prefere livro de papel e evita mais tela."}
+  ],
+  "objections": [
+    "O Gemini e o ChatGPT fazem isso de graça",
+    "Não mando foto do meu filho para um site desconhecido",
+    "O desenho não vai parecer com ele",
+    "Meu filho ouve uma vez e enjoa",
+    "Não quero mais tempo de tela",
+    "Já tem concorrente mais barato",
+    "Uma assinatura de histórias eu não vou usar todo mês"
+  ],
+  "habits": [
+    "lê ou conta história na hora de dormir algumas noites por semana",
+    "a criança vê vídeos no celular ou na TV todo dia",
+    "os avós moram longe e recebem fotos e vídeos pelo WhatsApp",
+    "o próximo aniversário da criança é em dois meses"
+  ]
+}

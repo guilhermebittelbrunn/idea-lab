@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não vou mandar foto do meu filho para um site que acabei de conhecer, e o que chega é mais uma coisa para ele ver numa tela. Já tem vídeo demais aqui em casa.",
+  "objection": "Dizem que apagam a foto depois de aprovar o personagem, mas não tenho como conferir, nem sei quem processa a imagem ou quem mais consegue abrir aquele link.",
+  "would_change_my_mind": "Poder só descrever a criança, sem foto, e receber um livro impresso no lugar de vídeo, de uma empresa com avaliações independentes que eu consiga verificar.",
+  "price_too_cheap": 3,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

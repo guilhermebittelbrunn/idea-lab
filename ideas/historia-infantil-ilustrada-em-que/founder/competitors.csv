@@ -1,0 +1,15 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+KidBook,direct,https://kidbook.online/en,web (12 idiomas inclui pt e es),"US$ 3,99 a 8,99; vídeo +US$ 1,99 a 3,99","foto, PDF e vídeo narrado",,,,2026-12-22
+CuentosIA,direct,https://cuentosia.ai/pt,web (pt es en),"US$ 6 ou R$ 31 digital; clube US$ 5/mês ou US$ 42/ano; capa dura R$ 233","foto, narração, clube mensal com o mesmo personagem, impresso",,,,2026-12-22
+KidTeller,direct,https://kidteller.com/,web (33 idiomas declarados),"US$ 4,99 por livro; capa dura US$ 39,99","foto, narração, vídeo de 30s, prévia grátis",,,,2026-12-22
+Fable,direct,https://apps.apple.com/us/app/-/id6497625686,App Store,"Pro US$ 19,99/mês (lido por resumo)","foto, vídeo narrado, livro impresso",,4.4,63,2026-12-22
+ToonyStory,direct,https://toonystory.com/es,web (21 idiomas),"EUR 9,99/mês; MX$ 99/mês","foto, prévia completa grátis, impresso",,,,2026-12-22
+StoryIA,direct,https://storyia.es/,web (es en),"EUR 5,99 por história","foto, primeira página grátis, PDF",,,,2026-12-22
+Adventures Of,direct,https://theadventureof.com/,web (en),"US$ 14,99/mês digital","foto, história nova por mês",,4.9 (declarado),,2026-12-22
+Protagonizei,direct,https://protagonizei.com/,Brasil,"R$ 49,99","foto, PDF",,4.9 (declarado),1247 (declarado),2026-12-22
+Era Uma Vez Eu,direct,https://eraumavezeu.com.br/pt,Brasil (Pix),"R$ 249,90 capa dura","foto, prévia, impresso",,,,2026-12-22
+O Meu Livro,direct,https://omeulivro.com/pt/precos,Portugal (MB WAY),"EUR 6,99 digital; +EUR 27,99 capa dura","digital e impresso",,4.6,33,2026-12-22
+Wonderbly,indirect,https://www.trustpilot.com/review/wonderbly.com,web internacional,,"livro impresso personalizado sem foto",,4.5,93846,2026-12-22
+Dentro da História,indirect,https://www.dentrodahistoria.com.br/,Brasil,"R$ 239,76 a 447,60 (coleções)","nome e avatar, impresso, clube",,,,2026-12-22
+GrowTale,indirect,https://www.growtale.org/,web (en),"a partir de US$ 2,99","história social sem foto, biblioteca grátis",,,,2026-12-22
+Gemini Storybook,substitute,https://support.google.com/gemini/answer/16434396,app Gemini (18+),grátis,"10 páginas ilustradas, foto, leitura em voz, PDF",,,,2026-12-22

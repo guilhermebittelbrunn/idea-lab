@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Numa semana normal eu não pago R$ 39,90 por uma historinha curta se o ChatGPT ou o Gemini fazem de graça. Eu já leio ou invento história na hora de dormir, e se meu filho estiver numa fase difícil eu tento isso primeiro.",
+  "objection": "O Gemini e o ChatGPT fazem isso de graça. Não sei se a história daqui vai ajudar mesmo no que ele está vivendo, ou se é só o rosto dele colado num texto genérico. E ainda tenho que mandar foto do meu filho.",
+  "would_change_my_mind": "Ver na prévia que a história trata de verdade o medo ou a fase dele, com o personagem igual nas páginas, bem melhor do que eu conseguiria de graça, por uns R$ 19,90.",
+  "price_too_cheap": 7,
+  "price_cheap": 17,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

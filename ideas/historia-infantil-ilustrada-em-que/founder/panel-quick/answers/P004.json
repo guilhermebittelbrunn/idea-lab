@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Para o aniversário eu quero um livro de papel que ele possa pegar, e não um e-book com vídeo que é mais tela. Ainda faltam dois meses, e por US$ 10 num arquivo eu prefiro comprar um livro de verdade.",
+  "objection": "Meu filho ouve uma vez e enjoa, e eu fico sem nada na mão, só mais um motivo para ele pedir o celular.",
+  "would_change_my_mind": "Receber um livro impresso de capa dura com ele como protagonista, entregue no México ou na Colômbia antes do aniversário.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}
