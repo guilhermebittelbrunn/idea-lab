@@ -1,38 +1,47 @@
 ---
 etapa: brand
 veredito: continue
-data: 2026-12-22
-resumo: "Falta escolher o nome. Quatro passaram na checagem de domínio, perfis e marca (Brasil, México e EUA): Minutelia, Cerimora, Pautelia e Minutalo. Recomendado: Minutelia. Voz, cores e fonte já estão definidas."
+data: 2026-12-23
+resumo: "Falta confirmar o nome. Cerimora, o escolhido, soa igual a Ceremora, empresa suíça de convites digitais de casamento. Recomendado agora: Enlacora, com .com, .com.br, .app e perfis livres e nenhuma marca igual no Brasil, no México e nos EUA. Voz, cores e fonte estão prontas."
 ---
 
-# Marca: nome em escolha (recomendado: Minutelia)
+# Marca: nome em escolha (recomendado: Enlacora)
 
-> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-22
+> **Etapa:** Marca (`/brand`) · **Resultado:** escolha do nome em aberto · 2026-12-23
 >
-> Falta escolher o nome. Quatro passaram na checagem de domínio, perfis e marca (Brasil, México e EUA): Minutelia, Cerimora, Pautelia e Minutalo. Recomendado: Minutelia. Voz, cores e fonte já estão definidas.
+> Falta confirmar o nome. Cerimora, o escolhido, soa igual a Ceremora, empresa suíça de convites digitais de casamento. Recomendado agora: Enlacora, com .com, .com.br, .app e perfis livres e nenhuma marca igual no Brasil, no México e nos EUA. Voz, cores e fonte estão prontas.
 >
-> **Próximo passo:** escolher o nome na pergunta do board. Com a resposta, a etapa grava o nome aqui e no `kickoff.json`, e as Telas usam a marca.
+> **Próximo passo:** confirmar o nome na pergunta do board. Com a resposta, a etapa grava o nome aqui e no `kickoff.json`, e as Telas usam a marca.
 
 ## Nome
 
-Consultas em 2026-12-22. "Livre" no domínio quer dizer que o registro respondeu que ele não existe (`.com`, `.com.br`, `.app`) ou que não há DNS para ele (`.com.mx`, `.mx`, `.es`, `.pt`, um indício mais fraco). Nada foi registrado.
+Em 2026-12-23 a resposta no board foi **Cerimora**. Ao conferir o nome de novo antes de gravar, apareceu um problema que a primeira lista não mostrava, porque ela só procurou a grafia exata:
+
+- [Ceremora](https://ceremora.com/) vende convites digitais de casamento com portal de convidados, a partir de CHF 190. O site é suíço e tem versão em inglês; o domínio foi registrado em 2026-10-21.
+- [Ceremora Event](https://www.weddingwire.com/biz/ceremora-event/c4378dd54b8b23a1.html) aparece na busca como cerimonialista no Alabama, EUA. O perfil foi visto só pelo resumo da busca.
+
+Em inglês e em espanhol, quem ouve "Cerimora" tende a escrever "Ceremora", porque "ceremony" e "ceremonia" levam "e". Chegaria ao site de outra empresa de casamento. Na mesma lista, Altarvia tinha saído por estar a uma letra de uma marca existente. Por isso a pergunta volta, com dois nomes novos.
 
 | Nome | pt | en | es | Marca | Domínio | Perfis | Confusão | Resultado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Minutelia** | mi-nu-TÉ-lia; lembra "minuto" e soa como nome de mulher (Amélia, Ofélia) | mi-nu-TEE-lia; lembra "minute" | mi-nu-TE-lia; lembra "minuto a minuto", o termo que a planner usa | Nenhuma igual no INPI, no IMPI nem no USPTO | Livre nos sete | Livre no Instagram, X, TikTok e LinkedIn | Nenhuma com os concorrentes | Passou, recomendado |
-| **Cerimora** | ce-ri-MO-ra; vem de "cerimônia" | se-ri-MO-ra; lembra "ceremony" | se-ri-MO-ra; "ceremonia" se escreve com "e", então há quem erre a grafia | Nenhuma igual nos três. No México existe "Cerimonia", cuja classe não foi conferida | Livre nos sete | Livre nos quatro | Nenhuma com os concorrentes | Passou, com ressalva: "mora" é atraso de pagamento em português e espanhol, e o produto controla parcelas |
-| **Pautelia** | pau-TÉ-lia; vem de "pauta" | po-TEE-lia; não lembra nada | pau-TE-lia; "pauta" é diretriz ou anúncio | Nenhuma igual nos três | Livre nos sete | Livre nos quatro | Nenhuma com os concorrentes | Passou; opaco em inglês |
-| **Minutalo** | mi-nu-TA-lo; parece "minutá-lo" | mi-nu-TA-lo; lembra "minute" | mi-NU-ta-lo ou mi-nu-TA-lo; parece "minútalo" | Nenhuma igual nos três | Livre nos sete | Livre nos quatro | Nenhuma com os concorrentes | Passou; a sílaba forte muda de pessoa para pessoa, e "minutar" também é redigir um rascunho |
+| **Enlacora** | en-la-CO-ra; vem de "enlace", o casamento | en-la-CO-ra; não lembra nada | en-la-CO-ra; "enlace" é casamento e também link | Nenhuma igual no INPI nem no USPTO; no IMPI, nenhuma entre as oito mais parecidas. A mais próxima no México é "Lacora", de classe não conferida | Livre nos sete | Livre no Instagram, X, TikTok e LinkedIn | Nenhuma com os concorrentes. Há um perfil pequeno "enlazora" no Instagram; `enlazora.com` e `enlasora.com` estão livres | Passou, recomendado |
+| **Cerimelia** | ce-ri-MÉ-lia; "cerimônia" com som de nome de mulher | se-ri-MEE-lia; lembra "ceremony" | se-ri-ME-lia; há quem escreva "Ceremelia", também livre | Nenhuma igual no INPI nem no USPTO; no IMPI, "Cerimonia" é a mais próxima, de classe não conferida | Livre nos sete | Livre no Instagram, X e LinkedIn; no TikTok é de uma pessoa, e `cerimeliaapp` está livre | Nenhuma com os concorrentes | Passou, com ressalva no TikTok |
+| **Pautelia** | pau-TÉ-lia; vem de "pauta" | po-TEE-lia; não lembra nada | pau-TE-lia; "pauta" é diretriz ou anúncio | Nenhuma igual nos três | Livre nos sete | Livre nos quatro | Nenhuma com os concorrentes. `pautalia.com` e `potelia.com` têm dono | Passou; opaco em inglês |
+| **Cerimora** | ce-ri-MO-ra; "mora" é atraso de pagamento | se-ri-MO-ra; soa igual a Ceremora | se-ri-MO-ra; soa igual a Ceremora | Nenhuma igual nos três; o registro suíço não foi consultado | Livre nos sete, mas `ceremora.com` tem dono | Livre nos quatro | Ceremora, no mesmo setor | Não passou; segue só por decisão de quem escolhe |
 
-**Recomendado: Minutelia.** Lembra o minuto a minuto do dia nos três idiomas, que é o que o fornecedor recebe pelo link. Quem ouve em português ou espanhol escreve certo. O nome não fala em casamento, então serve também para festas de 15 anos. O ponto fraco é ser inventado: precisa do descritor ao lado até ficar conhecido.
+"Livre" no domínio quer dizer que o registro respondeu que ele não existe (`.com`, `.com.br`, `.app`) ou que não há DNS para ele (`.com.mx`, `.mx`, `.es`, `.pt`, um indício mais fraco). Nada foi registrado. Pautelia foi consultada em 2026-12-22, e os vizinhos dela em 2026-12-23.
+
+**Recomendado: Enlacora.** "Enlace" é casamento em português e em espanhol, e em espanhol é também o link, que é como o fornecedor recebe o cronograma. A dúvida é a grafia: no México, "c", "s" e "z" soam iguais. As outras duas grafias têm o `.com` livre e podem ser registradas junto. Em inglês o nome não diz nada sozinho e depende do descritor.
+
+**Cerimelia** é a saída para quem escolheu Cerimora pela raiz de "cerimônia".
 
 ### O que foi consultado
 
 - **Brasil:** [busca do INPI](https://busca.inpi.gov.br/pePI/), nenhum resultado para os quatro nomes.
-- **México:** [Marcia, do IMPI](https://marcia.impi.gob.mx/marcas/search/quick). A busca devolve nomes parecidos; nenhum igual apareceu entre os cinco primeiros de cada um.
-- **EUA:** [busca do USPTO](https://tmsearch.uspto.gov/), nenhuma marca igual. Com uma letra de diferença, só "Minu Tela", inativa, na classe 30.
+- **México:** [Marcia, do IMPI](https://marcia.impi.gob.mx/marcas/search/quick). A busca devolve centenas de nomes parecidos; foram lidos os primeiros de cada um. A lista não mostra a classe.
+- **EUA:** [busca do USPTO](https://tmsearch.uspto.gov/), nenhuma marca igual. A uma letra de Enlacora só há "Elacora", inativa.
 - **Lojas e web:** nenhum app com esses nomes na App Store do Brasil, do México ou dos EUA, e nenhuma empresa na busca aberta.
-- **Não deu para consultar:** EUIPO (o site não respondeu e o TMview recusou o acesso automático), a WIPO Global Brand Database (abre só com navegador) e o registro de Portugal. Google Play também não foi visto.
+- **Não deu para consultar:** EUIPO, TMview, WIPO Global Brand Database, o registro de Portugal e o da Suíça. Google Play também não foi visto.
 
 Antes de registrar, uma pessoa abre a [WIPO](https://branddb.wipo.int/) e o [TMview](https://www.tmdn.org/tmview/) e procura o nome escolhido nas classes 9 (software) e 42 (software como serviço). Busca pública não substitui o parecer de um advogado de marcas.
 
@@ -40,6 +49,8 @@ Antes de registrar, uma pessoa abre a [WIPO](https://branddb.wipo.int/) e o [TMv
 
 | Nome | Motivo |
 | --- | --- |
+| Minutelia (recomendado na primeira lista) | A uma letra de [Minutalia](https://minutalia.com/), site de modelos de documentos em português e espanhol, no Brasil, em Portugal e na Espanha |
+| Minutalo | A uma letra de [Minutelo](https://minutelo.com/), app de controle de horas; a sílaba forte também muda de pessoa para pessoa |
 | Altarvia | Altavia tem marca ativa nos EUA nas classes 9 e 35, a uma letra de distância; perfil no X ocupado |
 | Minutavia, Bodavia, Ceremundo, Tempavia | Instagram ocupado |
 | Escaletia | X ocupado, e "La Escaleta" já é marca no México |
@@ -51,11 +62,11 @@ Antes de registrar, uma pessoa abre a [WIPO](https://branddb.wipo.int/) e o [TMv
 
 As taglines valem para qualquer um dos quatro nomes.
 
-| Idioma | Como se diz (Minutelia) | Tagline | Descritor |
+| Idioma | Como se diz (Enlacora) | Tagline | Descritor |
 | --- | --- | --- | --- |
-| Português | mi-nu-TÉ-lia | Cada fornecedor na hora certa | cronograma e parcelas para cerimonialistas |
-| Espanhol | mi-nu-TE-lia | Cada proveedor a su hora | minuto a minuto y pagos para wedding planners |
-| Inglês (expansão) | mi-nu-TEE-lia | Every vendor, right on time | day-of timelines and vendor payments for wedding planners |
+| Português | en-la-CO-ra | Cada fornecedor na hora certa | cronograma e parcelas para cerimonialistas |
+| Espanhol | en-la-CO-ra | Cada proveedor a su hora | minuto a minuto y pagos para wedding planners |
+| Inglês (expansão) | en-la-CO-ra | Every vendor, right on time | day-of timelines and vendor payments for wedding planners |
 
 ## Voz
 
@@ -114,4 +125,4 @@ Todos os pares de texto passam no WCAG AA (4,5:1). A borda de campo de formulár
 
 ## Perguntas em aberto
 
-- Qual dos quatro nomes o produto usa.
+- Qual nome o produto usa: Enlacora, Cerimelia, Pautelia, ou Cerimora apesar da Ceremora.
