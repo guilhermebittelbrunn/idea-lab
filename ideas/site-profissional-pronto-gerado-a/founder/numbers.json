@@ -1,0 +1,23 @@
+{
+  "business": "Portfólio com Créditos",
+  "unit": "client-month",
+  "price": 7.05,
+  "variable": [
+    {"label": "Stripe: card 3.99% + R$ 0.39, Billing 0.7%", "cost": 0.40},
+    {"label": "Tax: Simples Nacional, Anexo V, 15.5% (conservative estimate)", "cost": 1.09},
+    {"label": "Photo storage and download (estimate)", "cost": 0.15},
+    {"label": "Share of free accounts (estimate)", "cost": 0.10},
+    {"label": "30-day refunds (estimate)", "cost": 0.06}
+  ],
+  "fixed_monthly": [
+    {"label": "Vercel Pro", "cost": 20},
+    {"label": "Domain (estimate, US$ 12 a year)", "cost": 1},
+    {"label": "Resend free plan", "cost": 0}
+  ],
+  "startup": [
+    {"label": "Lawyer review of the consent text (estimate, R$ 1,500)", "cost": 265}
+  ],
+  "days_per_month": 1,
+  "plan_per_day": 25,
+  "ramp_per_day": [0, 1, 2, 3, 5, 7, 9, 12, 15, 18, 21, 25]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu contrato de serviço já tem a cláusula de imagem e a cliente autoriza quando assina. Não vou pagar R$ 39,90 por mês, nem mandar mais um link pra noiva, pra resolver o que já está resolvido.",
+  "objection": "Sem domínio próprio parece amador. Portfólio dentro do endereço de outro serviço, e no grátis ainda com a marca deles no rodapé, não passa a imagem que eu quero pra noiva.",
+  "would_change_my_mind": "Uma cliente voltar atrás ou reclamar de foto publicada e a minha cláusula do contrato não me proteger.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

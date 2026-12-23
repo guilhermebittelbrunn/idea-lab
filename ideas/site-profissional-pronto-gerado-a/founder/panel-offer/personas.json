@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Jonah",
+  "age": 23,
+  "segment": "Maquiadora de noivas",
+  "income": 70000,
+  "behaviour": "Já teve problema com foto",
+  "behaviour_how": "Um cliente reclamou ou pediu para apagar uma publicação.",
+  "objection": "Meu contrato já tem cláusula de imagem",
+  "habit": "você posta antes e depois no Instagram"
+ },
+ {
+  "id": "P002",
+  "name": "Ana",
+  "age": 36,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 32000,
+  "behaviour": "Posta sem pedir",
+  "behaviour_how": "Publica no Instagram e, no máximo, pergunta de boca.",
+  "objection": "Não quero mandar o link de um app desconhecido para a cliente",
+  "habit": "você guarda as fotos no celular e no Drive"
+ },
+ {
+  "id": "P003",
+  "name": "Victor",
+  "age": 28,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 38000,
+  "behaviour": "Vive de indicação e Instagram",
+  "behaviour_how": "Não sente falta de site.",
+  "objection": "Não quero mandar o link de um app desconhecido para a cliente",
+  "habit": "você fecha trabalho pelo WhatsApp"
+ },
+ {
+  "id": "P004",
+  "name": "Sol",
+  "age": 40,
+  "segment": "Maquiadora de noivas",
+  "income": 28000,
+  "behaviour": "Usa só o grátis",
+  "behaviour_how": "Baixa modelo de termo, usa plano grátis e cancela o que cobra.",
+  "objection": "Não quero mandar o link de um app desconhecido para a cliente",
+  "habit": "você posta antes e depois no Instagram"
+ },
+ {
+  "id": "P005",
+  "name": "Nia",
+  "age": 43,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 23000,
+  "behaviour": "Posta sem pedir",
+  "behaviour_how": "Publica no Instagram e, no máximo, pergunta de boca.",
+  "objection": "Tem sistema de agenda que já traz autorização de imagem por preço parecido",
+  "habit": "você fecha trabalho pelo WhatsApp"
+ },
+ {
+  "id": "P006",
+  "name": "Olivia",
+  "age": 35,
+  "segment": "Maquiadora de noivas",
+  "income": 39000,
+  "behaviour": "Usa só o grátis",
+  "behaviour_how": "Baixa modelo de termo, usa plano grátis e cancela o que cobra.",
+  "objection": "Tem sistema de agenda que já traz autorização de imagem por preço parecido",
+  "habit": "você posta antes e depois no Instagram"
+ },
+ {
+  "id": "P007",
+  "name": "Chloe",
+  "age": 45,
+  "segment": "Maquiadora de noivas",
+  "income": 47000,
+  "behaviour": "Já teve problema com foto",
+  "behaviour_how": "Um cliente reclamou ou pediu para apagar uma publicação.",
+  "objection": "Sem domínio próprio parece amador",
+  "habit": "você guarda as fotos no celular e no Drive"
+ },
+ {
+  "id": "P008",
+  "name": "Yusuf",
+  "age": 27,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 47000,
+  "behaviour": "Já usa contrato com cláusula de imagem",
+  "behaviour_how": "O contrato de serviço já traz a autorização.",
+  "objection": "Sem domínio próprio parece amador",
+  "habit": "você guarda as fotos no celular e no Drive"
+ },
+ {
+  "id": "P009",
+  "name": "Aria",
+  "age": 35,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 24000,
+  "behaviour": "Já usa contrato com cláusula de imagem",
+  "behaviour_how": "O contrato de serviço já traz a autorização.",
+  "objection": "Sem domínio próprio parece amador",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P010",
+  "name": "Elle",
+  "age": 37,
+  "segment": "Maquiadora de noivas",
+  "income": 24000,
+  "behaviour": "Vive de indicação e Instagram",
+  "behaviour_how": "Não sente falta de site.",
+  "objection": "Um link de portfólio que ninguém abre não me traz cliente",
+  "habit": "você fecha trabalho pelo WhatsApp"
+ },
+ {
+  "id": "P011",
+  "name": "Jasper",
+  "age": 45,
+  "segment": "Maquiadora de noivas",
+  "income": 57000,
+  "behaviour": "Já usa contrato com cláusula de imagem",
+  "behaviour_how": "O contrato de serviço já traz a autorização.",
+  "objection": "Tem sistema de agenda que já traz autorização de imagem por preço parecido",
+  "habit": "você posta antes e depois no Instagram"
+ },
+ {
+  "id": "P012",
+  "name": "Lucia",
+  "age": 40,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 19000,
+  "behaviour": "Já usa contrato com cláusula de imagem",
+  "behaviour_how": "O contrato de serviço já traz a autorização.",
+  "objection": "Não quero mandar o link de um app desconhecido para a cliente",
+  "habit": "você guarda as fotos no celular e no Drive"
+ },
+ {
+  "id": "P013",
+  "name": "Tomas",
+  "age": 34,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 25000,
+  "behaviour": "Usa só o grátis",
+  "behaviour_how": "Baixa modelo de termo, usa plano grátis e cancela o que cobra.",
+  "objection": "R$ 39,90 por mês é caro",
+  "habit": "você posta antes e depois no Instagram"
+ },
+ {
+  "id": "P014",
+  "name": "Quinn",
+  "age": 22,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 37000,
+  "behaviour": "Posta sem pedir",
+  "behaviour_how": "Publica no Instagram e, no máximo, pergunta de boca.",
+  "objection": "Não quero mandar o link de um app desconhecido para a cliente",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P015",
+  "name": "Priya",
+  "age": 31,
+  "segment": "Maquiadora de noivas",
+  "income": 58000,
+  "behaviour": "Posta sem pedir",
+  "behaviour_how": "Publica no Instagram e, no máximo, pergunta de boca.",
+  "objection": "Tem sistema de agenda que já traz autorização de imagem por preço parecido",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P016",
+  "name": "Raj",
+  "age": 34,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 28000,
+  "behaviour": "Vive de indicação e Instagram",
+  "behaviour_how": "Não sente falta de site.",
+  "objection": "Meu portfólio é o Instagram, e lá o sistema não controla nada",
+  "habit": "você guarda as fotos no celular e no Drive"
+ },
+ {
+  "id": "P017",
+  "name": "Hamza",
+  "age": 26,
+  "segment": "Maquiadora de noivas",
+  "income": 56000,
+  "behaviour": "Posta sem pedir",
+  "behaviour_how": "Publica no Instagram e, no máximo, pergunta de boca.",
+  "objection": "R$ 39,90 por mês é caro",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P018",
+  "name": "Emil",
+  "age": 27,
+  "segment": "Maquiadora de noivas",
+  "income": 37000,
+  "behaviour": "Posta sem pedir",
+  "behaviour_how": "Publica no Instagram e, no máximo, pergunta de boca.",
+  "objection": "Nunca tive problema por postar foto de cliente",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P019",
+  "name": "Luis",
+  "age": 26,
+  "segment": "Maquiadora de noivas",
+  "income": 59000,
+  "behaviour": "Usa só o grátis",
+  "behaviour_how": "Baixa modelo de termo, usa plano grátis e cancela o que cobra.",
+  "objection": "Sem domínio próprio parece amador",
+  "habit": "você fecha trabalho pelo WhatsApp"
+ },
+ {
+  "id": "P020",
+  "name": "Isla",
+  "age": 27,
+  "segment": "Maquiadora de festas e formaturas",
+  "income": 42000,
+  "behaviour": "Vive de indicação e Instagram",
+  "behaviour_how": "Não sente falta de site.",
+  "objection": "Um link de portfólio que ninguém abre não me traz cliente",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ }
+]

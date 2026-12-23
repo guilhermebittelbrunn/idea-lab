@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu posto sem pedir e, quando muito, pergunto de boca na hora. Não vou pagar R$ 39,90 por mês pra cliente preencher autorização, ainda mais pra um portfólio que não é o meu Instagram.",
+  "objection": "Tem sistema de agenda por preço parecido que já traz autorização de imagem e ainda organiza os meus horários. Esse aqui cobra o mesmo só pelas fotos, e no Instagram ainda sou eu que apago.",
+  "would_change_my_mind": "Vir junto com agenda e confirmação de horário pelo WhatsApp, pelo mesmo preço.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 39
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu contrato já tem cláusula de imagem, e quando uma cliente pede pra apagar eu apago na mão. R$ 39,90 todo mês pra isso não compensa, ainda mais se no Instagram quem apaga continua sendo eu.",
+  "objection": "Meu cliente chega pelo Instagram, não por um portfólio num domínio que nem é meu. E noiva mal responde mensagem, imagina abrir link pra escolher foto por foto.",
+  "would_change_my_mind": "Se a autorização por foto apagasse ou bloqueasse sozinha a publicação no Instagram quando a cliente voltasse atrás.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

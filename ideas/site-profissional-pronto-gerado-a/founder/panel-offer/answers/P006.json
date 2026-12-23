@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 39,90 todo mês só pra guardar autorização eu não pago, ainda mais que já ouvi que tem sistema de agenda com autorização de imagem por preço parecido. No máximo testo o grátis, e pro resto baixo um modelo de termo.",
+  "objection": "Pelo mesmo dinheiro tem sistema que faz agenda e ainda traz a autorização; aqui é só foto e termo, e no Instagram eu ainda tenho que apagar na mão.",
+  "would_change_my_mind": "Um plano grátis sem limite de trabalhos e autorizações, mesmo com a marca do serviço no rodapé.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 20,
+  "price_too_expensive": 30
+}

@@ -1,0 +1,77 @@
+{
+ "n": 20,
+ "seed": 454747,
+ "customer": {
+  "business": "Portfólio com Créditos",
+  "target": "Maquiadoras autônomas brasileiras de noivas e festas que publicam fotos de clientes para conseguir cliente",
+  "where": "Brasil",
+  "age": [
+   20,
+   45
+  ],
+  "segments": [
+   {
+    "name": "Maquiadora de noivas",
+    "share": 0.5,
+    "income": [
+     24000,
+     72000
+    ]
+   },
+   {
+    "name": "Maquiadora de festas e formaturas",
+    "share": 0.5,
+    "income": [
+     18000,
+     48000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Posta sem pedir",
+    "share": 0.3,
+    "how": "Publica no Instagram e, no máximo, pergunta de boca."
+   },
+   {
+    "name": "Já usa contrato com cláusula de imagem",
+    "share": 0.2,
+    "how": "O contrato de serviço já traz a autorização."
+   },
+   {
+    "name": "Usa só o grátis",
+    "share": 0.2,
+    "how": "Baixa modelo de termo, usa plano grátis e cancela o que cobra."
+   },
+   {
+    "name": "Já teve problema com foto",
+    "share": 0.1,
+    "how": "Um cliente reclamou ou pediu para apagar uma publicação."
+   },
+   {
+    "name": "Vive de indicação e Instagram",
+    "share": 0.2,
+    "how": "Não sente falta de site."
+   }
+  ],
+  "objections": [
+   "Nunca tive problema por postar foto de cliente",
+   "Meu contrato já tem cláusula de imagem",
+   "Baixo um termo grátis na internet",
+   "R$ 39,90 por mês é caro",
+   "Meu portfólio é o Instagram, e lá o sistema não controla nada",
+   "Pedir autorização formal assusta a cliente",
+   "Não quero mandar o link de um app desconhecido para a cliente",
+   "Sem domínio próprio parece amador",
+   "Um link de portfólio que ninguém abre não me traz cliente",
+   "Tem sistema de agenda que já traz autorização de imagem por preço parecido"
+  ],
+  "habits": [
+   "você fecha trabalho pelo WhatsApp",
+   "você posta antes e depois no Instagram",
+   "você guarda as fotos no celular e no Drive",
+   "você conta cada assinatura mensal no fim do mês"
+  ]
+ },
+ "pitch": "Para maquiadoras: a cliente autoriza as fotos pelo celular, e o seu portfólio só mostra o que ela autorizou.\nVocê manda um link pelo WhatsApp, com o seu nome e a sua foto. Sem criar conta, a cliente escolhe quais fotos libera e onde: no seu portfólio, no Instagram ou no TikTok. O termo fica guardado junto com as fotos.\nSe ela voltar atrás, a foto sai do portfólio na hora e você recebe a lista do que ainda precisa apagar nas redes. No Instagram, quem apaga é você.\nGrátis: até 3 trabalhos e 5 autorizações no total, com a marca do serviço no rodapé.\nPago: R$ 39,90 por mês no cartão, trabalhos e autorizações sem limite, PDF dos termos, sem a marca. Sem fidelidade; se não servir nos primeiros 30 dias, o dinheiro volta.\nO endereço do portfólio fica dentro do domínio do serviço (sem domínio próprio)."
+}

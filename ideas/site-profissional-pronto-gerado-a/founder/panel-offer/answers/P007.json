@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já tive dor de cabeça com foto, então a autorização me interessa, mas R$ 39,90 todo mês é caro para guardar um sim que hoje eu peço no WhatsApp. Eu até testaria o grátis, sem pagar.",
+  "objection": "Sem domínio próprio parece amador, e não sei se uma noiva vai querer abrir um link e marcar foto por foto. No Instagram, que é onde eu consigo cliente, ainda sou eu que tenho que apagar.",
+  "would_change_my_mind": "Poder usar meu próprio domínio no portfólio, pagando cerca de R$ 20 por mês.",
+  "price_too_cheap": 7,
+  "price_cheap": 19.9,
+  "price_expensive": 34.9,
+  "price_too_expensive": 49.9
+}
