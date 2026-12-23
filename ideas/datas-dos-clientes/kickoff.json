@@ -1,50 +1,363 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Constaviso",
-    "tagline": "Quem vence hoje, quem já foi avisado.",
-    "problem": "O corretor de seguros autônomo guarda os vencimentos numa planilha ou agenda e depende de lembrar de avisar o segurado a tempo da renovação; se o aviso não sai, perde a renovação e fica sem registro de que assistiu o segurado.",
-    "audience": "Corretor de seguros pessoa física, autônomo, com 100 a 500 apólices ativas, sem sistema de gestão ou com um que só lista vencimentos. Persona: corretor de 45 a 55 anos, carteira de auto, residencial e vida, que responde segurados pelo WhatsApp o dia todo e paga a assinatura quando vê prova de que o aviso renova apólices.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Brasil (BRL, cartão pela Stripe): Essencial mensal R$ 49/mês (US$ 8,49), até 500 apólices e 1 usuário, com 30 dias grátis (cartão pedido no checkout, primeira cobrança no dia 31); Essencial anual R$ 490/ano (US$ 84,92), mesmos recursos, dois meses de desconto, sem teste.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Segfy Gestão (R$ 187/mês)\nAgger ONE (R$ 198/licença/mês)\nSeguroLink (R$ 105,76/mês)\nAgendor (grátis até 3 usuários; Pro R$ 59/usuário)\nBrevo (e-mail grátis)\nPlanilha com alerta, Google Agenda e WhatsApp à mão",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Constaviso",
+        "tagline": "Quem vence hoje, quem já foi avisado.",
+        "problem": "O corretor de seguros autônomo guarda os vencimentos numa planilha ou agenda e depende de lembrar de avisar o segurado a tempo da renovação; se o aviso não sai, perde a renovação e fica sem registro de que assistiu o segurado.",
+        "audience": "Corretor de seguros pessoa física, autônomo, com 100 a 500 apólices ativas, sem sistema de gestão ou com um que só lista vencimentos. Persona: corretor de 45 a 55 anos, carteira de auto, residencial e vida, que responde segurados pelo WhatsApp o dia todo e paga a assinatura quando vê prova de que o aviso renova apólices.",
+        "valueProposition": "O segurado recebe um e-mail 60, 30 e 7 dias antes do vencimento, e o corretor vê todo dia com quem falta falar, com a mensagem do WhatsApp pronta. Cada aviso fica registrado com data e hora.",
+        "mode": "subscription",
+        "pricing": "Brasil (BRL, cartão pela Stripe): Essencial mensal R$ 49/mês (US$ 8,49), até 500 apólices e 1 usuário, com 30 dias grátis (cartão pedido no checkout, primeira cobrança no dia 31); Essencial anual R$ 490/ano (US$ 84,92), mesmos recursos, dois meses de desconto, sem teste.",
+        "successMetric": "Corretores que importam a carteira e continuam pagando depois da primeira cobrança (dia 31). Meta do ano 1: 30 pagantes.",
+        "outOfScope": "Envio automático pelo WhatsApp (API paga)\nSMS e cartão impresso\nE-mail de aniversário com cartão (o aniversário aparece na lista do dia, com mensagem para o WhatsApp)\nCampanha de fim de ano\nIntegração com seguradora, multicálculo ou sistema de gestão\nEquipe com mais de um usuário\nEscolher outros prazos além de 60, 30 e 7 dias\nRegistro em PDF (sai em CSV)\nInterface em espanhol",
+        "competitors": "Segfy Gestão (R$ 187/mês)\nAgger ONE (R$ 198/licença/mês)\nSeguroLink (R$ 105,76/mês)\nAgendor (grátis até 3 usuários; Pro R$ 59/usuário)\nBrevo (e-mail grátis)\nPlanilha com alerta, Google Agenda e WhatsApp à mão",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": false,
+        "uploads": true,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Usuário",
+            "description": "O corretor. Importa a carteira, fala com os segurados e consulta o registro."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia usuários e acompanha a operação, com as telas que o core já traz."
+        }
+    ],
+    "rules": "Os avisos por e-mail saem às 8h de Brasília, 60, 30 e 7 dias antes do vencimento, todos os dias da semana.\nCada apólice recebe no máximo um e-mail por prazo e por vencimento, mesmo que a tarefa rode duas vezes.\nApólice que entra depois de um prazo não recebe o e-mail atrasado: segue para o próximo prazo.\nImportar a planilha de novo atualiza a apólice que já existe (mesmo número ou, sem número, mesmo segurado, ramo e seguradora) e não duplica.\nRenovar é trocar a data de vencimento: os três avisos voltam a contar para a data nova. Arquivar encerra os avisos.\nO plano Essencial aceita até 500 apólices ativas; arquivadas não contam.\nA lista do dia junta as apólices que chegaram hoje a 60, 30 ou 7 dias e os aniversários de hoje.\nNo WhatsApp, o registro diz que o corretor abriu a conversa. O produto não sabe se a mensagem foi enviada e não afirma que foi.\nO registro guarda envio, devolução e abertura do link. Ninguém edita nem apaga uma linha à mão.\nNenhum texto diz que o registro serve de prova ou protege de multa.\nTodo e-mail tem link de descadastro. O descadastro vale para o endereço, em todas as apólices do corretor, inclusive nas importadas depois.\nA exclusão a pedido do segurado apaga os dados pessoais dele e deixa no registro só data, prazo e resultado.\nA página do aviso mostra ramo, seguradora e vencimento. Não mostra CPF, placa, endereço nem valor.\nO link da página do aviso deixa de abrir 30 dias depois do vencimento.\nSem assinatura ativa, os avisos param. O registro continua aberto para consulta e exportação.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "Segurado",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "WhatsApp",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "obrigatório se não houver e-mail"
+                },
+                {
+                    "name": "E-mail",
+                    "type": "e-mail",
+                    "required": false,
+                    "notes": "obrigatório se não houver WhatsApp"
+                },
+                {
+                    "name": "Aniversário",
+                    "type": "data",
+                    "required": false,
+                    "notes": "usado só na lista do dia"
+                },
+                {
+                    "name": "Ramo",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "auto, residencial, vida, empresarial, outros"
+                },
+                {
+                    "name": "Seguradora",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Número da apólice",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "identifica a apólice ao importar de novo"
+                },
+                {
+                    "name": "Vencimento",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Arquivada em",
+                    "type": "data",
+                    "required": false,
+                    "notes": "vazio enquanto a apólice está ativa"
+                },
+                {
+                    "name": "E-mail descadastrado em",
+                    "type": "data",
+                    "required": false,
+                    "notes": "vale para o mesmo endereço em todas as apólices"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "registro",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Uma linha da planilha do corretor: o segurado, o seguro e a data em que vence. É dela que saem os avisos.",
+            "id": "apolice",
+            "name": "Apólice"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Prazo",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "60, 30 ou 7 dias, ou aniversário"
+                },
+                {
+                    "name": "Vencimento avisado",
+                    "type": "data",
+                    "required": true,
+                    "notes": "separa um ciclo de renovação do outro"
+                },
+                {
+                    "name": "Acontecimento",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "e-mail enviado, e-mail devolvido, link aberto, WhatsApp aberto"
+                },
+                {
+                    "name": "Data e hora",
+                    "type": "data",
+                    "required": true,
+                    "notes": "horário de Brasília"
+                },
+                {
+                    "name": "Autor",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "Constaviso ou o corretor"
+                },
+                {
+                    "name": "Motivo da devolução",
+                    "type": "texto",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Código do link",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "endereço da página do aviso, sem dado pessoal"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "apolice",
+                    "kind": "n-1"
+                }
+            ],
+            "access": "owner",
+            "role": "Uma linha do que aconteceu com um aviso: e-mail enviado, e-mail devolvido, link aberto ou conversa aberta no WhatsApp. Só o sistema grava.",
+            "id": "registro",
+            "name": "Registro"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Nome que aparece",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Logo",
+                    "type": "arquivo",
+                    "required": false,
+                    "notes": "PNG ou JPG; sem logo, aparece o nome"
+                },
+                {
+                    "name": "WhatsApp",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "E-mail para resposta",
+                    "type": "e-mail",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Mensagem do WhatsApp",
+                    "type": "texto longo",
+                    "required": true,
+                    "notes": "modelo com nome, seguro e data"
+                }
+            ],
+            "relations": [],
+            "access": "owner",
+            "role": "Como o corretor aparece para o segurado no e-mail e na página do aviso.",
+            "id": "remetente",
+            "name": "Remetente"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Do teste ao primeiro aviso",
+            "steps": "O corretor chega pela landing e escolhe testar por 30 dias\nCria a conta e informa o cartão no checkout da Stripe\nPreenche nome, WhatsApp e e-mail de resposta em Seu aviso\nSobe a planilha e confere as colunas\nCorrige ou deixa de fora as linhas com problema e importa\nNo dia seguinte, às 8h, saem os primeiros e-mails e a lista do dia aparece"
+        },
+        {
+            "name": "Lista do dia",
+            "steps": "O corretor abre Hoje e vê com quem falta falar\nLê o que o sistema já fez com cada pessoa\nAbre a conversa no WhatsApp com a mensagem pronta\nO registro guarda a hora em que a conversa foi aberta"
+        },
+        {
+            "name": "O segurado recebe o aviso",
+            "steps": "O e-mail chega com o nome e o logo do corretor\nO segurado abre o link e vê qual seguro vence e quando\nToca no botão e fala com o corretor no WhatsApp\nA hora da abertura aparece para o corretor"
+        },
+        {
+            "name": "Renovação",
+            "steps": "O corretor abre a apólice\nInforma a nova data de vencimento, ou arquiva se o segurado não renovou\nOs avisos são marcados para a data nova"
+        },
+        {
+            "name": "Consulta ao registro",
+            "steps": "O corretor filtra por segurado ou período\nLê o que foi enviado, devolvido e aberto\nExporta o arquivo CSV"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Página inicial",
+            "route": "/",
+            "entityId": "",
+            "purpose": "Explicar o aviso e o registro e levar o corretor ao teste de 30 dias",
+            "notes": "Diz que quem manda o WhatsApp é o corretor e que o registro não vale como prova. O preço aparece aqui; /precos vem do core.",
+            "design": "inicio.png"
+        },
+        {
+            "states": [
+                "padrão",
+                "vazio",
+                "carregando",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Importar planilha",
+            "route": "/apolices/importar",
+            "entityId": "apolice",
+            "purpose": "Trazer a carteira da planilha, conferir as colunas e ver as linhas com problema antes de gravar",
+            "notes": "Nada é gravado nem enviado antes do botão de importar.",
+            "design": "importar.png"
+        },
+        {
+            "states": [
+                "padrão",
+                "carregando",
+                "vazio",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Hoje",
+            "route": "/hoje",
+            "entityId": "registro",
+            "purpose": "Mostrar com quem falta falar hoje e abrir o WhatsApp com a mensagem pronta",
+            "notes": "Tela de entrada do painel. Azul é o que o sistema registrou; âmbar é o que cabe ao corretor.",
+            "design": "hoje.png"
+        },
+        {
+            "states": [
+                "padrão",
+                "carregando",
+                "vazio",
+                "erro",
+                "sem resultado"
+            ],
+            "panel": "app",
+            "name": "Apólices",
+            "route": "/apolices",
+            "entityId": "apolice",
+            "purpose": "Achar uma apólice e ver o que vence primeiro",
+            "notes": "Busca, filtro por ramo e paginação ficam na URL. O formulário de apólice avulsa usa o padrão do core.",
+            "design": "apolices.png"
+        },
+        {
+            "states": [
+                "padrão",
+                "carregando",
+                "vazio",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Apólice",
+            "route": "/apolices/[id]",
+            "entityId": "apolice",
+            "purpose": "Ver tudo o que foi avisado sobre uma apólice e registrar a renovação",
+            "notes": "Renovar troca o vencimento; arquivar pede confirmação.",
+            "design": "apolice.png"
+        },
+        {
+            "states": [
+                "padrão",
+                "carregando",
+                "vazio",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Registro",
+            "route": "/registro",
+            "entityId": "registro",
+            "purpose": "Consultar e exportar cada aviso, com data e hora",
+            "notes": "Somente leitura.",
+            "design": "registro.png"
+        },
+        {
+            "states": [
+                "padrão",
+                "carregando",
+                "erro",
+                "sucesso"
+            ],
+            "panel": "app",
+            "name": "Seu aviso",
+            "route": "/seu-aviso",
+            "entityId": "remetente",
+            "purpose": "Definir como o corretor aparece e conferir o e-mail que o segurado recebe",
+            "notes": "Prévia do e-mail ao lado do formulário.",
+            "design": "seu-aviso.png"
+        },
+        {
+            "states": [
+                "padrão",
+                "carregando",
+                "erro",
+                "descadastrado"
+            ],
+            "panel": "web",
+            "name": "Página do aviso",
+            "route": "/aviso/[codigo]",
+            "entityId": "apolice",
+            "purpose": "Dizer ao segurado qual seguro vence e quando, e levar à conversa com o corretor",
+            "notes": "Sem login, no celular, fora do Google. O nome do corretor vem primeiro; o Constaviso aparece só no rodapé.",
+            "design": "aviso.png"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#a15c00",
+        "accentColor": "#116bb5",
+        "radius": "md",
+        "font": "Host Grotesk",
+        "style": "minimal",
+        "tone": "Como um colega de corretora que mantém a carteira em ordem: concreto, calmo e honesto, diz quem, quando e o que falta, sem prometer que o registro vale como prova.",
+        "references": "Tema Console da hallmark, versão clara (paper): painéis de borda fina, âmbar para o que o corretor faz, azul para o que o sistema registrou, Atkinson Hyperlegible Mono em datas e horas. Extrato bancário em papel.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#a15c00",
-    "accentColor": "#116bb5",
-    "radius": "md",
-    "font": "Host Grotesk",
-    "style": "minimal",
-    "tone": "Como um colega de corretora que mantém a carteira em ordem: concreto, calmo e honesto, diz quem, quando e o que falta, sem prometer que o registro vale como prova.",
-    "references": "Tema Console da hallmark, versão clara (paper): painéis de borda fina, âmbar para o que o corretor faz, azul para o que o sistema registrou, Atkinson Hyperlegible Mono em datas e horas. Extrato bancário em papel.",
-    "logoUrl": ""
-  }
 }
