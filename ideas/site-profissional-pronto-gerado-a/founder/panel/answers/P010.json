@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Hoje eu posto sem pedir e, quando precisa, pergunto de boca, e meu Instagram já faz o papel de vitrine. Não vou pôr mais R$ 49 na conta do fim do mês por um site de fotos, sendo que trabalho com vídeo, ainda mais num endereço que não é meu.",
+  "objection": "Sem domínio próprio parece amador: pago todo mês e o link ainda leva o nome do serviço. E não vi nada falando de vídeo.",
+  "would_change_my_mind": "Aceitar vídeo e me deixar usar meu próprio domínio pelo mesmo preço.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

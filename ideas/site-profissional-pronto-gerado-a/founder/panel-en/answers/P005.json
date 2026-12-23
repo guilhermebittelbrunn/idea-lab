@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My work comes from referrals and Instagram, and I don't miss having a website. I'm not going to pay $12 a month, or chase clients to tap through photo approvals, for a page nobody is asking me for.",
+  "objection": "My portfolio is Instagram, and this does not control anything there. If a client says no or changes their mind, I still have to pull the post myself.",
+  "would_change_my_mind": "If the release and approval also managed what I post on Instagram, showing me which photos are cleared and flagging or removing posts when a client revokes.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

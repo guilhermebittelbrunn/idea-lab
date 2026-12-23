@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I post before and afters on Instagram and use a free release template, so I'm not paying $12 a month for another portfolio. I might poke at the free plan, but I wouldn't buy.",
+  "objection": "I don't want to send my client a link from an app they don't know. It could look sketchy and make them say no to photos they'd normally be fine with.",
+  "would_change_my_mind": "A free plan with unlimited releases that clients clearly trust, with the signing page under my own name and not some unfamiliar app's.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

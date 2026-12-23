@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I just post my work on Instagram without asking, and if I want a release I can download a free one. I'm not paying $12 a month for another portfolio on someone else's domain when my bookings come through DMs and texts.",
+  "objection": "My clients find me on Instagram, and this only pulls a photo off this portfolio site, not off my socials where the work actually gets seen. It's also built around photos, and I shoot video.",
+  "would_change_my_mind": "If it handled video and the client's approval clearly covered posting on Instagram too, saved as a release I could show if there was ever a complaint.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

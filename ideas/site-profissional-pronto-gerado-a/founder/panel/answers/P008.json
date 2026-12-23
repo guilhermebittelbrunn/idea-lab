@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu portfólio é o Instagram, eu posto a foto e pronto, no máximo pergunto de boca. Não vou pagar R$ 49 por mês por um site separado que minha cliente quase não vai ver.",
+  "objection": "O sistema não controla nada no Instagram, que é onde as fotos aparecem de verdade e onde as clientes me acham.",
+  "would_change_my_mind": "Se a autorização valesse também para o que posto no Instagram e o link virasse meu jeito rápido de registrar o ok da cliente, por um preço bem baixo.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 40
+}

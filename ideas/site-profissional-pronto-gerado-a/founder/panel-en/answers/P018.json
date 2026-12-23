@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "quality",
+  "reason": "Without my own domain it looks amateur, and I already post on Instagram and ask out loud if I need to. $12 a month for an address under somebody else's name is one more subscription I'd cut when money gets tight.",
+  "objection": "Without my own domain it looks amateur.",
+  "would_change_my_mind": "Letting me use my own custom domain on the $12 plan.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 18
+}

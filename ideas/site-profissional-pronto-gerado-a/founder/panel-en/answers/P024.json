@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I just post on Instagram and ask out loud if I ask at all. Texting clients a permission form feels like it would spook them, and $12 a month for a second portfolio isn't something I'd take on in a normal week.",
+  "objection": "Asking formally will scare the client off, and they might say no to photos I would have just posted. It also doesn't cover Instagram, which is where my before and afters actually get me clients.",
+  "would_change_my_mind": "Proof that clients tap yes almost every time and that the same approval clearly covers my Instagram posts.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 18
+}

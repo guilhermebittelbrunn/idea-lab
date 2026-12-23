@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já posto no Instagram e, quando preciso, pergunto pro cliente de boca. Um link de portfólio que ninguém abre não me traz cliente, e R$ 49 todo mês por isso eu não pago.",
+  "objection": "Quem vai abrir esse site? É mais um link num domínio que nem é meu, e ainda dá trabalho pro cliente marcar foto por foto, podendo deixar de autorizar o que hoje eu postaria numa boa.",
+  "would_change_my_mind": "Ver que o link traz cliente novo de verdade, por exemplo um fotógrafo como eu mostrando contratos que fechou por causa dele.",
+  "price_too_cheap": 8,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

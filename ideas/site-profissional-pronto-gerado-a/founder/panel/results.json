@@ -1,0 +1,167 @@
+{
+ "business": "Portfólio com Créditos",
+ "seed": 454747,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 0,
+ "passes": 50,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Videomaker",
+   7,
+   0.0
+  ],
+  [
+   "Cabeleireiro ou designer de sobrancelha",
+   10,
+   0.0
+  ],
+  [
+   "Fotógrafo de ensaios e eventos",
+   18,
+   0.0
+  ],
+  [
+   "Maquiadora",
+   15,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Já usa contrato com cláusula de imagem",
+   10,
+   0.0
+  ],
+  [
+   "Posta sem pedir",
+   15,
+   0.0
+  ],
+  [
+   "Vive de indicação e Instagram",
+   10,
+   0.0
+  ],
+  [
+   "Usa só o grátis",
+   10,
+   0.0
+  ],
+  [
+   "Já teve problema com foto",
+   5,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $40,000",
+   15,
+   0.0
+  ],
+  [
+   "$52,000 and up",
+   19,
+   0.0
+  ],
+  [
+   "$40,000 to $52,000",
+   16,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "need",
+   26,
+   [
+    "Meu contrato de serviço já tem a cláusula de imagem, então a autorização eu já resolvo sem pagar mais uma mensalidade. E um link de portfólio que ninguém abre não me traz cliente.",
+    "Meu contrato de serviço já tem a cláusula de imagem, então não vou pagar R$ 49 todo mês para pedir autorização de novo. Para mostrar meu trabalho, eu já posto foto sem gastar nada."
+   ],
+   [
+    "P001",
+    "P003"
+   ]
+  ],
+  [
+   "price",
+   13,
+   [
+    "R$ 49 todo mês é mais uma assinatura pra eu contar no fim do mês, e termo de autorização eu baixo de graça. No máximo testaria o plano grátis, mas pagar não pago.",
+    "Baixo um termo grátis na internet e mando pelo WhatsApp mesmo. R$ 49 todo mês pra guardar autorização e mostrar foto eu não pago; no máximo testava o grátis."
+   ],
+   [
+    "P006",
+    "P012"
+   ]
+  ],
+  [
+   "habit",
+   11,
+   [
+    "Meu portfólio é o Instagram, e eu posto sem pedir ou só confirmo de boca. R$ 49 por mês por um site separado, que não controla nada do que sai no Instagram, não resolve um problema que eu sinto hoje.",
+    "Eu posto no Instagram sem pedir e nunca me deu problema; quando quero garantir, pergunto de boca. R$ 49 todo mês pra resolver uma coisa que não me doeu não passa na minha conta de assinaturas."
+   ],
+   [
+    "P002",
+    "P004"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Prova de que o portfólio realmente traz cliente novo, com gente como eu fechando trabalho por causa dele.",
+  "Um cliente grande exigir termo assinado, ou eu levar uma reclamação séria por uso de imagem; aí eu testaria o grátis e só pagaria se bastante trabalho passasse por ali.",
+  "Se o portfólio trouxesse cliente nova de verdade, com agendamento vindo dele, por uns R$ 19 por mês.",
+  "Levar uma reclamação ou notificação séria de um cliente por causa de foto publicada sem autorização.",
+  "Ter domínio próprio incluso no plano pago.",
+  "A autorização valer claramente para Instagram e outras redes, com PDF do termo no plano grátis ou pagando só quando eu precisar, sem mensalidade.",
+  "Se a autorização cobrisse claramente o que eu posto no Instagram, com prova por foto, e se uma cliente revogando não me desse mais trabalho do que hoje.",
+  "Se a autorização valesse também para o que posto no Instagram e o link virasse meu jeito rápido de registrar o ok da cliente, por um preço bem baixo.",
+  "Ver gente como eu conseguindo cliente novo por causa desse link, com número, e não só uma página bonita.",
+  "Aceitar vídeo e me deixar usar meu próprio domínio pelo mesmo preço.",
+  "A autorização valer claramente para o que eu posto no Instagram, com o termo cobrindo rede social, e não só para o que aparece nesse site.",
+  "Um plano grátis com trabalhos e autorizações sem limite, mesmo com a marca do serviço no rodapé.",
+  "Um cliente reclamar ou ameaçar processo por foto ou vídeo postado sem autorização.",
+  "Ver que clientes novas realmente me acham e fecham por esse portfólio, mais do que pelo Instagram.",
+  "Uma cliente reclamar ou ameaçar processo por causa de foto que postei, comigo ou com alguém do meu ramo que eu conheça.",
+  "Se uma cliente me desse problema sério por foto postada sem autorização, ou se eu visse colega maquiadora sendo processada por isso.",
+  "Se uma cliente reclamasse ou ameaçasse processo por foto postada e isso servisse de autorização válida também para o Instagram, sem dar trabalho para ela nem para mim.",
+  "Ver que o termo vale de verdade como prova e poder usar a autorização também no Instagram e no meu próprio site, por uns R$ 25 por mês.",
+  "A autorização valer pro Instagram: um link rápido em que o cliente libera as fotos pra postar lá e o termo fica guardado, sem eu precisar de site.",
+  "Um problema de verdade com uso de imagem, tipo um cliente ou uma marca grande exigindo a autorização por escrito para eu fechar o trabalho.",
+  "Um plano grátis com autorizações sem limite, para eu coletar e guardar os termos pelo WhatsApp mesmo com a marca de vocês no rodapé.",
+  "Ver meus próprios clientes responderem rápido no grátis e ter segurança de que o termo vale juridicamente, com o preço perto de R$ 25 por mês.",
+  "Ver prova de que fotógrafos como eu fecharam trabalho novo por causa desse site.",
+  "Ver que o portfólio me traz cliente nova que o Instagram não traz.",
+  "Uma cliente reclamar ou ameaçar me processar por foto postada sem autorização, ou eu ver que esse portfólio traz cliente nova de verdade.",
+  "Se uma cliente reclamasse de verdade de uma foto postada, ou alguma maquiadora conhecida tomasse um processo por isso.",
+  "Ver que o link traz cliente novo de verdade, por exemplo um fotógrafo como eu mostrando contratos que fechou por causa dele.",
+  "Um caso real de colega que teve problema mesmo com a cláusula no contrato, mostrando que ela não protege e que o termo por foto resolve.",
+  "Um cliente voltar atrás ou me cobrar por uma foto publicada e eu perceber que a cláusula do meu contrato não me protege.",
+  "Ver que o portfólio me traz cliente novo de verdade, com domínio próprio e preço perto de R$ 19 por mês.",
+  "Um plano grátis sem limite apertado de autorizações, ou ver que as clientes assinam numa boa e que o portfólio me traz cliente nova de verdade.",
+  "Um cliente reclamar ou me notificar, mostrando que a cláusula do meu contrato não me protege; e o serviço aceitar vídeo com meu domínio.",
+  "Se a autorização pelo link cobrisse o que eu posto no Instagram, com termo guardado e aviso para eu tirar o post quando o cliente revogar, por uns R$ 20 por mês.",
+  "Ver colegas que eu conheço usando e as clientes autorizando numa boa, sem estranhar o link.",
+  "Um plano grátis sem limite apertado, que eu visse outras maquiadoras usando e a cliente abrindo o link sem estranhar.",
+  "Ver maquiadoras que eu conheço usando e contando que as clientes autorizam sem estranhar e que o link trouxe cliente nova.",
+  "O termo que o cliente aceita no link valer claramente para o Instagram também, com registro que eu possa mostrar se ele reclamar e aviso para eu tirar o post quando ele voltar atrás.",
+  "Ver que o cliente responde o link em menos de um minuto e pagar uns R$ 19 por mês sem limite de autorizações.",
+  "Se uma cliente reclamasse de foto postada e me desse dor de cabeça, ou se o termo em PDF valesse pra foto que eu posto no Instagram, num plano bem mais barato.",
+  "A autorização valer claramente para os posts no Instagram, com o termo dizendo isso, por um preço bem menor que R$ 49.",
+  "Se a autorização e a retirada valessem também pro que eu posto no Instagram, que é onde as clientes realmente me encontram.",
+  "O termo valer claramente para Instagram e outras redes, com registro que me proteja melhor que a cláusula do meu contrato caso um cliente reclame.",
+  "Ser um portfólio bem feito, com meu domínio próprio e galeria que me traga cliente, por uns R$ 25 por mês.",
+  "Um cliente reclamar de verdade de uma foto publicada e a cláusula do contrato não me proteger.",
+  "Um plano grátis sem limite apertado de autorizações, ou pagar só um valor avulso baixo quando um trabalho grande exigisse o termo.",
+  "Ver maquiadoras que conheço usando e me contando que as clientes abriram o link sem estranhar e que isso trouxe cliente nova.",
+  "Um plano grátis sem limite de autorizações, mesmo com a marca de vocês no rodapé.",
+  "Ver prova de que o link traz cliente novo de verdade, tipo gente me achando por ele e chamando no WhatsApp."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 50
+}

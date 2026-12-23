@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "My contract already covers photo use and clients sign it before I shoot, so I'd be asking them for permission a second time. I'm not paying monthly for that.",
+  "objection": "Asking clients to approve photo by photo means some will say no or never open the link, and I'd end up with less to show than my signed contract already allows.",
+  "would_change_my_mind": "If it were a really good portfolio site on my own domain that replaced the website I'd otherwise pay for, with the client approval as a bonus.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

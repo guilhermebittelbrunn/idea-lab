@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu portfólio é o Instagram, e eu posto sem pedir ou só confirmo de boca. R$ 49 por mês por um site separado, que não controla nada do que sai no Instagram, não resolve um problema que eu sinto hoje.",
+  "objection": "O cliente me acha pelo Instagram, e lá o sistema não controla nada: se a pessoa voltar atrás, a foto sai desse link, mas continua no meu perfil. E pedir autorização por escrito ainda pode fazer o cliente negar o que hoje passa batido.",
+  "would_change_my_mind": "Um cliente grande exigir termo assinado, ou eu levar uma reclamação séria por uso de imagem; aí eu testaria o grátis e só pagaria se bastante trabalho passasse por ali.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 55
+}

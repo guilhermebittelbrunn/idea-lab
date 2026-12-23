@@ -2,19 +2,70 @@
   "business": "Portfólio com Créditos",
   "target": "Fotógrafos, videomakers, maquiadoras e cabeleireiros autônomos brasileiros que publicam fotos de clientes para conseguir cliente",
   "where": "Brasil",
-  "age": [20, 45],
+  "age": [
+    20,
+    45
+  ],
   "segments": [
-    {"name": "Fotógrafo de ensaios e eventos", "share": 0.35, "income": [24000, 96000]},
-    {"name": "Maquiadora", "share": 0.30, "income": [18000, 60000]},
-    {"name": "Cabeleireiro ou designer de sobrancelha", "share": 0.20, "income": [18000, 60000]},
-    {"name": "Videomaker", "share": 0.15, "income": [30000, 96000]}
+    {
+      "name": "Fotógrafo de ensaios e eventos",
+      "share": 0.35,
+      "income": [
+        24000,
+        96000
+      ]
+    },
+    {
+      "name": "Maquiadora",
+      "share": 0.3,
+      "income": [
+        18000,
+        60000
+      ]
+    },
+    {
+      "name": "Cabeleireiro ou designer de sobrancelha",
+      "share": 0.2,
+      "income": [
+        18000,
+        60000
+      ]
+    },
+    {
+      "name": "Videomaker",
+      "share": 0.15,
+      "income": [
+        30000,
+        96000
+      ]
+    }
   ],
   "behaviours": [
-    {"name": "Posta sem pedir", "share": 0.30, "how": "Publica no Instagram e, no máximo, pergunta de boca."},
-    {"name": "Já usa contrato com cláusula de imagem", "share": 0.20, "how": "O contrato de serviço já traz a autorização."},
-    {"name": "Usa só o grátis", "share": 0.20, "how": "Baixa modelo de termo, usa plano grátis e cancela o que cobra."},
-    {"name": "Já teve problema com foto", "share": 0.10, "how": "Um cliente reclamou ou pediu para apagar uma publicação."},
-    {"name": "Vive de indicação e Instagram", "share": 0.20, "how": "Não sente falta de site."}
+    {
+      "name": "Posta sem pedir",
+      "share": 0.3,
+      "how": "Publica no Instagram e, no máximo, pergunta de boca."
+    },
+    {
+      "name": "Já usa contrato com cláusula de imagem",
+      "share": 0.2,
+      "how": "O contrato de serviço já traz a autorização."
+    },
+    {
+      "name": "Usa só o grátis",
+      "share": 0.2,
+      "how": "Baixa modelo de termo, usa plano grátis e cancela o que cobra."
+    },
+    {
+      "name": "Já teve problema com foto",
+      "share": 0.1,
+      "how": "Um cliente reclamou ou pediu para apagar uma publicação."
+    },
+    {
+      "name": "Vive de indicação e Instagram",
+      "share": 0.2,
+      "how": "Não sente falta de site."
+    }
   ],
   "objections": [
     "Nunca tive problema por postar foto de cliente",
@@ -24,7 +75,9 @@
     "Meu portfólio é o Instagram, e lá o sistema não controla nada",
     "Pedir autorização formal assusta a cliente",
     "Não quero mandar o link de um app desconhecido para a cliente",
-    "Sem domínio próprio parece amador"
+    "Sem domínio próprio parece amador",
+    "Autorização que não vale para o que eu posto no Instagram não me adianta",
+    "Um link de portfólio que ninguém abre não me traz cliente"
   ],
   "habits": [
     "você fecha trabalho pelo WhatsApp",

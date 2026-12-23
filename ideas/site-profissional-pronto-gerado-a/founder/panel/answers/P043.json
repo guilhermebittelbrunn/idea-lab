@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu contrato de serviço já tem a cláusula de imagem e o cliente assina ali mesmo. Pagar R$ 49 por mês para pedir de novo pelo link é retrabalho, e ainda dou ao cliente a chance de dizer não.",
+  "objection": "Autorização que só vale para um site dentro do domínio de outro não me adianta: o que me traz cliente é o Instagram, e não está claro que o termo cobre o que eu posto lá.",
+  "would_change_my_mind": "O termo valer claramente para Instagram e outras redes, com registro que me proteja melhor que a cláusula do meu contrato caso um cliente reclame.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

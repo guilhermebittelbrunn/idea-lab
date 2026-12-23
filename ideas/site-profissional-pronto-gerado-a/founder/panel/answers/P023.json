@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já tive cliente pedindo para apagar publicação, então o termo guardado me interessa, mas R$ 49 todo mês é caro para algo que hoje resolvo com uma mensagem no WhatsApp, o Drive e o Instagram. Eu testaria o grátis em um ou dois trabalhos antes de pensar em pagar.",
+  "objection": "R$ 49 por mês por um portfólio que nem tem meu domínio, e não sei se o cliente vai abrir o link e marcar foto por foto, nem se esse termo me protege de verdade se der problema.",
+  "would_change_my_mind": "Ver meus próprios clientes responderem rápido no grátis e ter segurança de que o termo vale juridicamente, com o preço perto de R$ 25 por mês.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

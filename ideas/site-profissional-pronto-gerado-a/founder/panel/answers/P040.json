@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu posto direto no Instagram e, no máximo, pergunto de boca se pode. Mandar link pra cliente marcar foto por foto é um passo a mais, e R$ 49 todo mês pesa pra quem ganha o que eu ganho.",
+  "objection": "Meu contrato já tem cláusula de imagem, e minha cliente me acha é no Instagram, não num site dentro do domínio dos outros.",
+  "would_change_my_mind": "Se uma cliente reclamasse de foto postada e me desse dor de cabeça, ou se o termo em PDF valesse pra foto que eu posto no Instagram, num plano bem mais barato.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

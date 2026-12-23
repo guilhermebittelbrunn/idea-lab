@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Minhas clientes chegam por indicação e Instagram e eu fecho tudo no WhatsApp; não sinto falta de site. R$ 49 por mês pra ter um endereço que nem é meu não se paga pra mim.",
+  "objection": "Não quero mandar o link de um app desconhecido para a cliente; ela pode achar que é golpe ou se incomodar com um termo formal só por causa de uma foto.",
+  "would_change_my_mind": "Ver colegas que eu conheço usando e as clientes autorizando numa boa, sem estranhar o link.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

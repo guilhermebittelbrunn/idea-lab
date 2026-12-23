@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "R$ 49 todo mês é muito para guardar autorização, e foto eu já posto no Instagram e guardo no celular e no Drive. Quando um cliente pede, eu apago e pronto; o grátis com 3 trabalhos e 5 autorizações não cobre nem uma semana.",
+  "objection": "Cliente de salão não vai querer abrir link e escolher foto e finalidade; vou ficar cobrando resposta e a maioria já autoriza de boca na cadeira.",
+  "would_change_my_mind": "Ver que o cliente responde o link em menos de um minuto e pagar uns R$ 19 por mês sem limite de autorizações.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

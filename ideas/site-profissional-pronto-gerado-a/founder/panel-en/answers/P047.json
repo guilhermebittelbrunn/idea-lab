@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I might poke around the free version, but I'm not paying $12 a month when I can download a free release form and post on Instagram, where my bookings actually come from.",
+  "objection": "Texting clients a formal release link will feel weird and might scare them off, or they just won't approve anything and my portfolio ends up empty.",
+  "would_change_my_mind": "Seeing that clients tap approve in seconds without getting spooked, on a free plan with a lot more than 5 releases.",
+  "price_too_cheap": 1,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

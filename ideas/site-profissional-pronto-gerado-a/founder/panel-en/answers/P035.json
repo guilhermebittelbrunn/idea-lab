@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I stick to free stuff, and $12 a month is a lot just to collect permission slips when I can download a free release template. My booking or gallery software already has forms.",
+  "objection": "My booking or gallery software already has forms, so I don't see why I'd pay for another portfolio on someone else's domain.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 12
+}

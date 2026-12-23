@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu posto o antes e depois direto no Instagram e, quando muito, pergunto de boca. Pagar R$ 49 por mês pra cliente ficar marcando autorização num link não entra na minha rotina, e qualquer coisa eu baixo um termo grátis na internet.",
+  "objection": "Minha cliente chega no Instagram, não num site num endereço que nem é meu. E pedir pra ela escolher foto e autorizar pode travar ou fazer ela dizer não pra coisa que hoje eu posto sem problema.",
+  "would_change_my_mind": "Se uma cliente me desse problema sério por foto postada sem autorização, ou se eu visse colega maquiadora sendo processada por isso.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

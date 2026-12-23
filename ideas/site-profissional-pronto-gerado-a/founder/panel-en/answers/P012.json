@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I already have booking and gallery software with forms, plus a free release template I downloaded. I'm not paying $12 a month to collect a permission I can get for nothing before I post to Instagram.",
+  "objection": "My booking or gallery software already does forms, and this would be one more site, on someone else's domain, that my clients don't look at; taking a photo off it doesn't pull it from my Instagram.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

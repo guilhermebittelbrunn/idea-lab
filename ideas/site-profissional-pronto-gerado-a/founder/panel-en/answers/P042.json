@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My clients come from referrals and Instagram and I don't miss having a website, so I wouldn't pay $12 a month for one. Sending people a permission form also feels like it could make things awkward after a nice shoot.",
+  "objection": "Asking formally will scare the client off. Right now they're happy to be tagged, and a form might make them say no or wonder why it's suddenly legal paperwork.",
+  "would_change_my_mind": "Hearing from photographers I know that their clients approve the link quickly and without feeling weird about it.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

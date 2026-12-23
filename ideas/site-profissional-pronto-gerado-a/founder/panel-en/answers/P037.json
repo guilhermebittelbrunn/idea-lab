@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My intake form already has a photo release clause, so I'm not paying $12 a month to collect permission I already have. I'm also checking my subscriptions when money is tight, and this would be one of the first I'd cut.",
+  "objection": "My contract already has a model release clause, and I can post my client photos for free where people already look at them.",
+  "would_change_my_mind": "If it were clear that my existing release doesn't actually protect me and this one does.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

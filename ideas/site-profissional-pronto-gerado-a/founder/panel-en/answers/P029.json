@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My intake form already covers photo use and I post my before and afters on Instagram, so I'd be paying to redo something I've got handled.",
+  "objection": "Without my own domain it looks amateur, and $12 a month for an address under somebody else's name doesn't fix that.",
+  "would_change_my_mind": "Letting me put the portfolio on my own domain at that same price.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

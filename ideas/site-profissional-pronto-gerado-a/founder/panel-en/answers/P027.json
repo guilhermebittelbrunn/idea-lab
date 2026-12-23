@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My contract already covers photo use and I've never had a problem posting client photos. On $29k I'm not paying $144 a year, or asking clients to approve shots one by one, to fix something that isn't broken.",
+  "objection": "Sending clients a link to pick photos just invites them to say no to images my signed release already lets me use.",
+  "would_change_my_mind": "A real dispute or takedown demand from a client that my current contract wording didn't protect me from.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

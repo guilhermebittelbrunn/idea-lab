@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu cliente vem de indicação e do Instagram, não sinto falta de site. R$ 49 por mês por um link de portfólio que ninguém abre eu não pago.",
+  "objection": "Um link de portfólio que ninguém abre não me traz cliente. E pedir pra cliente entrar num link pra autorizar foto é mais trabalho do que perguntar no WhatsApp.",
+  "would_change_my_mind": "Ver gente como eu conseguindo cliente novo por causa desse link, com número, e não só uma página bonita.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

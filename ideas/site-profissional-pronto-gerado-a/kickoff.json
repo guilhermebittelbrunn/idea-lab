@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "product": {
+    "name": "",
+    "tagline": "",
+    "problem": "Maquiadora publica o rosto da cliente para conseguir trabalho, sem registro de que a foto foi autorizada nem jeito de tirar do portfólio se a cliente voltar atrás.",
+    "audience": "Maquiadoras autônomas de noivas e festas no Brasil que vendem pelo Instagram e fecham pelo WhatsApp.",
+    "valueProposition": "",
+    "mode": "subscription",
+    "pricing": "",
+    "successMetric": "",
+    "outOfScope": "",
+    "competitors": "Agendiva\nMekan Foto\nZapSign\nModelos grátis de termo de autorização",
+    "defaultLocale": "pt-br"
+  },
+  "features": {
+    "onboarding": true,
+    "payments": false,
+    "organizations": false,
+    "notifications": true,
+    "uploads": false,
+    "magicLink": false,
+    "emails": true,
+    "analytics": false
+  },
+  "roles": [
+    {
+      "name": "Usuário",
+      "description": "Usa o produto no painel comum."
+    },
+    {
+      "name": "Admin",
+      "description": "Gerencia usuários e acompanha a operação."
+    }
+  ],
+  "rules": "",
+  "entities": [],
+  "flows": [],
+  "screens": [],
+  "brand": {
+    "primaryColor": "#18181b",
+    "accentColor": "#f4f4f5",
+    "radius": "md",
+    "font": "Geist",
+    "style": "minimal",
+    "tone": "",
+    "references": "",
+    "logoUrl": ""
+  }
+}

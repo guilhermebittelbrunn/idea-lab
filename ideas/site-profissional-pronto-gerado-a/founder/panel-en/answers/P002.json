@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My contract already has a model release clause and I post my before and afters on Instagram for free. I'm not paying $12 a month for a second portfolio with someone else's address on it.",
+  "objection": "My clients already sign a release in my contract, so asking them to pick photos again through a link just gives them a chance to say no to ones I can use now.",
+  "would_change_my_mind": "If a client dispute over a posted photo showed me my contract clause doesn't protect me and this per-photo approval would.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

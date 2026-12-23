@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I got a complaint once, so I get the point, but sending a client a release link feels like asking them to say no. I'd try the free tier at most, and I'm not paying $12 a month for a portfolio that sits on someone else's domain when my videos already live on my phone, cloud and socials.",
+  "objection": "Asking formally will scare the client off, and if they can pull it anytime, the release doesn't protect me much. It also only takes things off this site, not anywhere else I posted them.",
+  "would_change_my_mind": "If it clearly handled video and the client's approval also covered my Instagram and TikTok posts, with a request that felt casual instead of legal.",
+  "price_too_cheap": 2,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

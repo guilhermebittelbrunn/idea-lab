@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Baixo um termo grátis na internet e mando pelo WhatsApp mesmo. R$ 49 todo mês pra guardar autorização e mostrar foto eu não pago; no máximo testava o grátis.",
+  "objection": "O grátis acaba rápido, com 3 trabalhos e 5 autorizações, e depois vira mensalidade por uma coisa que hoje faço de graça, num endereço que nem é meu.",
+  "would_change_my_mind": "Um plano grátis com trabalhos e autorizações sem limite, mesmo com a marca do serviço no rodapé.",
+  "price_too_cheap": 5,
+  "price_cheap": 12,
+  "price_expensive": 25,
+  "price_too_expensive": 39
+}

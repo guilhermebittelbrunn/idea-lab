@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu portfólio é o Instagram, é lá que a cliente me acha. Eu posto o antes e depois sem pedir, no máximo pergunto de boca, e não vou pagar R$ 49 por mês para mandar link de autorização para cada uma.",
+  "objection": "O sistema não controla nada do que está no Instagram, que é onde as fotos realmente aparecem. Seria mais um site que ninguém visita e um passo a mais que a cliente pode ignorar ou usar para dizer não.",
+  "would_change_my_mind": "Se uma cliente reclamasse ou ameaçasse processo por foto postada e isso servisse de autorização válida também para o Instagram, sem dar trabalho para ela nem para mim.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

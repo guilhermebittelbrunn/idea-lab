@@ -1,0 +1,88 @@
+{
+  "business": "Portfolio with consent (working name)",
+  "target": "Self-employed photographers, videographers, makeup artists and hair stylists in the United States who publish photos of clients to win new clients",
+  "where": "United States",
+  "age": [
+    20,
+    45
+  ],
+  "segments": [
+    {
+      "name": "Portrait and event photographer",
+      "share": 0.35,
+      "income": [
+        25000,
+        80000
+      ]
+    },
+    {
+      "name": "Makeup artist",
+      "share": 0.3,
+      "income": [
+        22000,
+        60000
+      ]
+    },
+    {
+      "name": "Hair stylist or brow and lash artist",
+      "share": 0.2,
+      "income": [
+        24000,
+        60000
+      ]
+    },
+    {
+      "name": "Videographer",
+      "share": 0.15,
+      "income": [
+        30000,
+        85000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Posts without asking",
+      "share": 0.3,
+      "how": "Publishes on Instagram and at most asks out loud."
+    },
+    {
+      "name": "Already has a release clause or signed form",
+      "share": 0.2,
+      "how": "The service contract or intake form already covers photo use."
+    },
+    {
+      "name": "Sticks to free tools",
+      "share": 0.2,
+      "how": "Downloads a free release template, uses free plans and cancels what charges."
+    },
+    {
+      "name": "Has had a photo problem",
+      "share": 0.1,
+      "how": "A client complained or asked to take a post down."
+    },
+    {
+      "name": "Lives on referrals and Instagram",
+      "share": 0.2,
+      "how": "Does not feel the lack of a website."
+    }
+  ],
+  "objections": [
+    "I have never had a problem posting client photos",
+    "My contract already has a model release clause",
+    "I can download a free release form",
+    "$12 a month is another subscription",
+    "My portfolio is Instagram, and this does not control anything there",
+    "Asking formally will scare the client off",
+    "I do not want to send my client a link from an app they do not know",
+    "Without my own domain it looks amateur",
+    "My booking or gallery software already has forms",
+    "A portfolio link nobody opens will not bring me clients"
+  ],
+  "habits": [
+    "you book work by text message and Instagram DMs",
+    "you post before and after shots on Instagram",
+    "your photos live on your phone and in cloud storage",
+    "you review your subscriptions when money is tight"
+  ]
+}

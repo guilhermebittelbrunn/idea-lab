@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I post my client photos on Instagram without sending anyone a form, and that's where people actually find me. $12 a month for a second place to put them, on someone else's domain, isn't worth it on what I make.",
+  "objection": "A portfolio link nobody opens will not bring me clients.",
+  "would_change_my_mind": "Proof that makeup artists like me get real bookings from people finding these portfolio pages, not just from links I send them myself.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

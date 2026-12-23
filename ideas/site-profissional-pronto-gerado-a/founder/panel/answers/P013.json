@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu posto no Instagram sem pedir e, quando precisa, pergunto de boca. R$ 49 todo mês pra resolver uma coisa que nunca me deu problema não rola, e se precisar de termo eu baixo um grátis na internet.",
+  "objection": "Se eu mandar link pro cliente autorizar foto, ele pode travar ou negar uma coisa que hoje eu só posto. E meu portfólio já é o Instagram, ninguém vai entrar num site dentro do domínio de outro.",
+  "would_change_my_mind": "Um cliente reclamar ou ameaçar processo por foto ou vídeo postado sem autorização.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

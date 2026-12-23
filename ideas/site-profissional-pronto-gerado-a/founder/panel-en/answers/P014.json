@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "$12 a month is another subscription, and I already get work through Instagram DMs and texts with a free release template I downloaded. I might poke at the free plan, but I wouldn't pay.",
+  "objection": "I'd be paying $144 a year for a portfolio that isn't even on my own domain, and I don't know that it books me a single extra job.",
+  "would_change_my_mind": "A free plan with enough releases for my normal workload, or a cheap one-time payment in place of a monthly charge.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 7,
+  "price_too_expensive": 11
+}

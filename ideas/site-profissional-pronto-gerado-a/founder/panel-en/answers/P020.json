@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I had a client ask me to take a post down, I took it down, and that was it. My work gets seen on Instagram, so I'm not paying $12 a month for a separate site, though I might poke at the free one sometime and probably wouldn't keep it up.",
+  "objection": "Taking a photo off this portfolio does nothing about the post on Instagram, which is where people see my work and where a complaint would come from.",
+  "would_change_my_mind": "If the client's yes or no covered my Instagram posts too, with a signed record I could pull up, and it took them a few seconds from a text.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

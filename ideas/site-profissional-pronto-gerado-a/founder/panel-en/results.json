@@ -1,0 +1,172 @@
+{
+ "business": "Portfolio with consent (working name)",
+ "seed": 152059,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 0,
+ "passes": 50,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Portrait and event photographer",
+   18,
+   0.0
+  ],
+  [
+   "Makeup artist",
+   15,
+   0.0
+  ],
+  [
+   "Videographer",
+   7,
+   0.0
+  ],
+  [
+   "Hair stylist or brow and lash artist",
+   10,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Already has a release clause or signed form",
+   10,
+   0.0
+  ],
+  [
+   "Sticks to free tools",
+   10,
+   0.0
+  ],
+  [
+   "Has had a photo problem",
+   5,
+   0.0
+  ],
+  [
+   "Lives on referrals and Instagram",
+   10,
+   0.0
+  ],
+  [
+   "Posts without asking",
+   15,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$49,000 and up",
+   17,
+   0.0
+  ],
+  [
+   "$36,000 to $49,000",
+   17,
+   0.0
+  ],
+  [
+   "under $36,000",
+   16,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "need",
+   30,
+   [
+    "My service contract and intake form already cover photo use, so I'd be paying $144 a year to solve something I've already handled. I'm not asking past clients to go through my photos one by one and maybe say no to the good ones.",
+    "My contract already has a model release clause and I post my before and afters on Instagram for free. I'm not paying $12 a month for a second portfolio with someone else's address on it."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "price",
+   10,
+   [
+    "$12 a month is another subscription, and I already post on Instagram and just ask clients out loud or by text. That's been fine for me, so I'm not paying to host the same photos somewhere else.",
+    "I already have booking and gallery software with forms, plus a free release template I downloaded. I'm not paying $12 a month to collect a permission I can get for nothing before I post to Instagram."
+   ],
+   [
+    "P008",
+    "P012"
+   ]
+  ],
+  [
+   "habit",
+   9,
+   [
+    "My service contract and intake form already cover photo use, and I post my before and afters on Instagram. I don't want to pay $12 a month or send clients another link to solve something I've already handled.",
+    "I post my client photos on Instagram without sending anyone a form, and that's where people actually find me. $12 a month for a second place to put them, on someone else's domain, isn't worth it on what I make."
+   ],
+   [
+    "P007",
+    "P010"
+   ]
+  ],
+  [
+   "quality",
+   1,
+   [
+    "Without my own domain it looks amateur, and I already post on Instagram and ask out loud if I need to. $12 a month for an address under somebody else's name is one more subscription I'd cut when money gets tight."
+   ],
+   [
+    "P018"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "If it built a portfolio on my own domain that I'd want to use instead of my current setup, with the permission step only for the sensitive jobs.",
+  "If a client dispute over a posted photo showed me my contract clause doesn't protect me and this per-photo approval would.",
+  "If it clearly handled video and the client's approval also covered my Instagram and TikTok posts, with a request that felt casual instead of legal.",
+  "If the release and approval also managed what I post on Instagram, showing me which photos are cleared and flagging or removing posts when a client revokes.",
+  "If it plugged the photo-by-photo approval into the gallery software and website I already use, so I didn't have to run a separate portfolio.",
+  "A client or brand refusing to let me post, or complaining about it, where a signed release would have covered me, as long as the tool handled video too.",
+  "Proof that makeup artists like me get real bookings from people finding these portfolio pages, not just from links I send them myself.",
+  "If the client's yes or no and the signed release covered my Instagram posts too, with unlimited releases, so I had proof for every before and after I post.",
+  "A free plan with enough releases for my normal workload, or a cheap one-time payment in place of a monthly charge.",
+  "Seeing that the portfolio actually brings me new bookings, not just stores permissions I already have.",
+  "If a client ever complained or threatened me over a photo I posted, or if the signed release clearly covered my Instagram posts and that protection mattered to me, I'd try the free tier or pay.",
+  "A client actually making trouble over a photo I posted, or losing a job because I couldn't show I had permission.",
+  "Letting me use my own custom domain on the $12 plan.",
+  "Losing a real job, or getting a client complaint over posted footage, that this would clearly have prevented.",
+  "If the client's yes or no covered my Instagram posts too, with a signed record I could pull up, and it took them a few seconds from a text.",
+  "Proof that people actually find and book stylists or lash artists through these pages, not just through Instagram.",
+  "If it plugged into my booking software and got the photo permission automatically, then let me post the approved shots straight to Instagram.",
+  "A client actually complaining or threatening me over a photo I posted, so that I needed written proof of permission.",
+  "Proof that clients tap yes almost every time and that the same approval clearly covers my Instagram posts.",
+  "A client making me take photos down or disputing my contract clause, so that I actually needed per-photo proof of permission.",
+  "If approved photos could go straight to my Instagram with the client's permission tracked there, not only on a separate site.",
+  "A real dispute or takedown demand from a client that my current contract wording didn't protect me from.",
+  "A free plan with no tight limit on releases; if I kept losing bookings or had a client dispute over a photo, I might reconsider paying.",
+  "Letting me put the portfolio on my own domain at that same price.",
+  "If the same client approval and release clearly covered my Instagram posts, with a record I could show and a reminder to take the post down when consent is withdrawn.",
+  "A client complaint or a platform takedown over a video or photo I posted without permission, which would make a signed release feel necessary.",
+  "If the signed release clearly covered my Instagram and other marketing too, so one texted link protected me everywhere I post.",
+  "If it handled video and the client's approval clearly covered posting on Instagram too, saved as a release I could show if there was ever a complaint.",
+  "If the same text-a-link release also managed my Instagram posts and fit into the booking tool I already use.",
+  "A client refusing or complaining about a post, or a job where I really needed a signed release and didn't have one.",
+  "If it were clear that my existing release doesn't actually protect me and this one does.",
+  "A free plan with unlimited releases that clients clearly trust, with the signing page under my own name and not some unfamiliar app's.",
+  "A client complaining or threatening me over a posted photo, or a brand or venue requiring proof of releases before hiring me.",
+  "Letting me use my own domain at the $12 price.",
+  "Hearing from photographers I know that their clients approve the link quickly and without feeling weird about it.",
+  "If the permission also covered my Instagram posts and a client's yes or no was saved right there, so it protected me where I really publish.",
+  "A client getting upset or disputing a photo I posted, so that I really needed a signed release on file.",
+  "A good client or a brand job asking me for written proof of permission before I could use the photos, so the release became something I really had to have.",
+  "If it were a really good portfolio site on my own domain that replaced the website I'd otherwise pay for, with the client approval as a bonus.",
+  "Seeing that clients tap approve in seconds without getting spooked, on a free plan with a lot more than 5 releases.",
+  "A client actually complaining or threatening me over a photo I posted.",
+  "If the permission link also covered my Instagram posts, showing right away what each client allowed and taking a post down or flagging it when they change their mind.",
+  "A client or a venue pushing back over a photo I posted, so that I really needed a signed release on file, and seeing that clients open the link and sign without hesitating."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 50
+}

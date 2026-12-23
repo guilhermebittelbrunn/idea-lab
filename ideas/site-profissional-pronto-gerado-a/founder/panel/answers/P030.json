@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu contrato de serviço já tem cláusula de imagem e o cliente assina junto, então pagar R$ 49 por mês pra pedir autorização de novo não faz sentido. Nunca tive problema por postar foto de cliente, e pras fotos eu já uso o celular e o Drive.",
+  "objection": "Eu já resolvo a autorização no contrato; mandar mais um link pro cliente escolher foto por foto pode é fazer ele negar o que já tinha liberado.",
+  "would_change_my_mind": "Um cliente voltar atrás ou me cobrar por uma foto publicada e eu perceber que a cláusula do meu contrato não me protege.",
+  "price_too_cheap": 8,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

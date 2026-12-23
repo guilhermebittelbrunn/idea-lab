@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My service contract and intake form already cover photo use, so I'd be paying $144 a year to solve something I've already handled. I'm not asking past clients to go through my photos one by one and maybe say no to the good ones.",
+  "objection": "Letting clients pick which photos I can show, and pull them later, gives away control I already have in my signed contract.",
+  "would_change_my_mind": "If it built a portfolio on my own domain that I'd want to use instead of my current setup, with the permission step only for the sensitive jobs.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 10,
+  "price_too_expensive": 16
+}

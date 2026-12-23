@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already post my before and after shots on Instagram without asking, and if I ask at all it's out loud. Sending a client a formal release link could scare them off, and a second portfolio site isn't something I'm missing in a normal week.",
+  "objection": "Asking formally will scare the client off, or get me a 'no' on work I'd otherwise just post. And it only pulls the photo from that site, not from Instagram where my clients actually find me.",
+  "would_change_my_mind": "A client complaint or a platform takedown over a video or photo I posted without permission, which would make a signed release feel necessary.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

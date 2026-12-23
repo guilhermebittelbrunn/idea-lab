@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu contrato de serviço já traz a cláusula de imagem e nunca tive problema por postar foto de cliente. E eu trabalho com vídeo, isso aqui fala de foto.",
+  "objection": "É um passo a mais pro cliente pelo WhatsApp: ele pode não autorizar o que eu já posso usar pelo contrato, e aí meu portfólio encolhe.",
+  "would_change_my_mind": "Um cliente reclamar ou me notificar, mostrando que a cláusula do meu contrato não me protege; e o serviço aceitar vídeo com meu domínio.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I can download a free release form, and I already post my work on Instagram without asking and nobody's made a fuss. I'm not adding another monthly bill for a second portfolio people may never visit.",
+  "objection": "My clients find me on Instagram, and this only takes a photo down from the portfolio site, not from where I actually post. And why would my clients bother clicking a link to approve photos one by one?",
+  "would_change_my_mind": "If the permission also covered my Instagram posts and a client's yes or no was saved right there, so it protected me where I really publish.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

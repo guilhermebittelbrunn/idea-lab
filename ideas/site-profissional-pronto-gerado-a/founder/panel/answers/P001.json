@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu contrato de serviço já tem a cláusula de imagem, então a autorização eu já resolvo sem pagar mais uma mensalidade. E um link de portfólio que ninguém abre não me traz cliente.",
+  "objection": "Um link de portfólio que ninguém abre não me traz cliente, e o que isso faria a mais do que o meu contrato já faz não justifica R$ 49 todo mês. Sou videomaker, e a oferta só fala de fotos.",
+  "would_change_my_mind": "Prova de que o portfólio realmente traz cliente novo, com gente como eu fechando trabalho por causa dele.",
+  "price_too_cheap": 8,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

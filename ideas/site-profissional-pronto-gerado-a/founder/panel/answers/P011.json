@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu posto no Instagram e pergunto de boca, e é lá que o cliente me acha. Não vou pagar R$ 49 todo mês por um site à parte, num endereço que nem é meu, e ainda ter que ficar cobrando cliente pra marcar foto.",
+  "objection": "Autorização que não vale para o que eu posto no Instagram não me adianta.",
+  "would_change_my_mind": "A autorização valer claramente para o que eu posto no Instagram, com o termo cobrindo rede social, e não só para o que aparece nesse site.",
+  "price_too_cheap": 8,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

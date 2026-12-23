@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu posto no Instagram sem pedir e nunca me deu problema; quando quero garantir, pergunto de boca. R$ 49 todo mês pra resolver uma coisa que não me doeu não passa na minha conta de assinaturas.",
+  "objection": "Nunca tive problema por postar foto de cliente. E se eu mandar um termo pro cliente, ele pode começar a negar foto que hoje eu postaria sem ninguém reclamar.",
+  "would_change_my_mind": "Levar uma reclamação ou notificação séria de um cliente por causa de foto publicada sem autorização.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

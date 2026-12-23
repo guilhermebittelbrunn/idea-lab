@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu contrato de serviço já traz a autorização de imagem, então eu pagaria R$ 49 por mês para resolver uma coisa que já resolvo na assinatura. E um link de portfólio que ninguém abre não me traz cliente.",
+  "objection": "Não vejo isso me trazendo cliente: é mais um link, num endereço que nem é meu, e ainda pede pro meu cliente escolher foto por foto, o que pode fazer ele liberar menos do que já liberou no contrato.",
+  "would_change_my_mind": "Ver prova de que fotógrafos como eu fecharam trabalho novo por causa desse site.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}
