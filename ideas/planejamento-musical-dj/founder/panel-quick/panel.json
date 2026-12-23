@@ -1,0 +1,91 @@
+{
+ "n": 20,
+ "seed": 431556,
+ "customer": {
+  "business": "Roteiro Musical: assinatura para DJ de casamento e 15 anos",
+  "target": "DJ autônomo ou pequena empresa de som e luz que toca casamentos, 15 anos e festas de família, em português ou espanhol",
+  "where": "Brasil, México, Colômbia, Argentina, Espanha, Chile e Portugal",
+  "age": [
+   24,
+   52
+  ],
+  "segments": [
+   {
+    "name": "DJ autônomo, poucos eventos por mês",
+    "share": 0.5,
+    "income": [
+     6000,
+     20000
+    ]
+   },
+   {
+    "name": "DJ com eventos toda semana",
+    "share": 0.35,
+    "income": [
+     20000,
+     60000
+    ]
+   },
+   {
+    "name": "Empresa de som e luz com equipe",
+    "share": 0.15,
+    "income": [
+     60000,
+     200000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Tudo no WhatsApp",
+    "share": 0.25,
+    "how": "Combina músicas por áudio e mensagem com o cliente e não quer outro app."
+   },
+   {
+    "name": "Usa formulário grátis",
+    "share": 0.15,
+    "how": "Já montou um Google Forms ou forms.app e acha suficiente."
+   },
+   {
+    "name": "Prefere software grátis",
+    "share": 0.2,
+    "how": "Só testa ferramenta com plano grátis e troca se o grátis for bom."
+   },
+   {
+    "name": "Já usa app de pedidos por QR",
+    "share": 0.1,
+    "how": "Tem Tell the DJ ou similar e já pediu aos convidados."
+   },
+   {
+    "name": "Profissional que investe em ferramentas",
+    "share": 0.15,
+    "how": "Paga por software se economiza horas por evento."
+   },
+   {
+    "name": "Vive de indicação",
+    "share": 0.1,
+    "how": "Desconfia de qualquer coisa que o cliente veja com outra marca."
+   },
+   {
+    "name": "Pouco digital",
+    "share": 0.05,
+    "how": "Usa o celular para o essencial; resiste a conta e senha."
+   }
+  ],
+  "objections": [
+   "O WhatsApp e um formulário grátis já resolvem",
+   "Já existe app de pedidos por QR grátis",
+   "Meu cliente não vai preencher outro link",
+   "Preciso disso em um evento real, e o sinal da festa é ruim",
+   "Não pago mensalidade por algo que uso uma vez por semana",
+   "Não quero a marca de outro app na frente do meu cliente"
+  ],
+  "habits": [
+   "você fecha cada evento com uma conversa de áudio pelo WhatsApp uma semana antes",
+   "você leva o notebook com as músicas e a controladora",
+   "você recebe pedidos no ouvido durante a festa e anota no celular",
+   "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+  ]
+ },
+ "pitch": "Roteiro Musical: assinatura para DJ de casamento e 15 anos.\nO seu cliente recebe um link, sem login, e monta as músicas de cada momento da festa, com \"tem que tocar\" e \"não pode tocar\", pronúncia dos nomes e horários.\nNa festa, os convidados pedem música por um QR e recebem aviso quando a música está na lista de \"não pode tocar\". Você vê a fila no celular. Roteiro em PDF para a equipe.\nEm português e espanhol. Grátis com um evento ativo; US$ 12 por mês (R$ 59 no Brasil) para eventos ilimitados, PDF, calendário do mês e sugestões do seu histórico."
+}

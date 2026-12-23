@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Faço poucos eventos por mês, então não pago mensalidade por algo que uso uma vez por semana. A versão grátis com um evento ativo já me serve e eu continuo anotando os pedidos no celular como sempre.",
+  "objection": "Com poucos eventos por mês, US$ 12 todo mês não se paga; o que eu economizo em horas é pouco e o cliente ainda pode não preencher o link.",
+  "would_change_my_mind": "Um plano por evento ou pacote avulso barato, em vez de mensalidade.",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}
