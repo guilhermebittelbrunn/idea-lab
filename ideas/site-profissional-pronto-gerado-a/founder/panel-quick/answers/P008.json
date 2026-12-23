@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tô começando, com pouco trabalho, e R$ 49 todo mês pesa. Testaria o grátis com meus 3 trabalhos, mas não pagaria agora, porque Instagram e um link de fotos já me mostram de graça.",
+  "objection": "Quem visita não liga para um selo de confirmado, e duvido que cliente vá se dar ao trabalho de clicar num link pra confirmar. Sem domínio próprio e com marca no rodapé, também não sei se me faz parecer mais profissional.",
+  "would_change_my_mind": "Ver que esses sites trazem contato de cliente de verdade, com os trabalhos confirmados fazendo diferença na hora de fechar.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

@@ -1,0 +1,36 @@
+{
+  "business": "Portfólio com Créditos",
+  "target": "Profissionais autônomos brasileiros que mostram trabalhos prontos para conseguir cliente (foto, software, vídeo, maquiagem, design)",
+  "where": "Brasil",
+  "age": [20, 45],
+  "segments": [
+    {"name": "Fotógrafo ou videomaker de eventos e pequenos negócios", "share": 0.30, "income": [24000, 96000]},
+    {"name": "Maquiadora ou profissional de beleza", "share": 0.25, "income": [18000, 60000]},
+    {"name": "Desenvolvedor freelancer", "share": 0.25, "income": [48000, 180000]},
+    {"name": "Designer ou criador de conteúdo freelancer", "share": 0.20, "income": [30000, 96000]}
+  ],
+  "behaviours": [
+    {"name": "Vive do Instagram", "share": 0.30, "how": "Manda o perfil quando pedem portfólio e nunca fez um site."},
+    {"name": "Usa só o grátis", "share": 0.20, "how": "Usa plano grátis de tudo e cancela o que começa a cobrar."},
+    {"name": "Cliente vem por indicação", "share": 0.20, "how": "A agenda enche por boca a boca; portfólio é secundário."},
+    {"name": "Já tem site ou ferramenta", "share": 0.15, "how": "Paga Alboom, Wix, domínio próprio ou mantém um site em código."},
+    {"name": "Começando e sem prova", "share": 0.15, "how": "Poucos trabalhos, precisa parecer confiável para conseguir os primeiros clientes."}
+  ],
+  "objections": [
+    "Meu Instagram já é o meu portfólio",
+    "Wix, Canva ou GitHub fazem isso de graça",
+    "R$ 49 por mês é caro para um site",
+    "Meu cliente não vai parar para confirmar trabalho",
+    "Não quero mandar para o meu cliente o link de um app que ele não conhece",
+    "Quem visita não liga para um selo de confirmado",
+    "Depois que o site fica pronto não tenho motivo para continuar pagando",
+    "Sem domínio próprio parece amador"
+  ],
+  "habits": [
+    "você recebe pedido de portfólio pelo WhatsApp",
+    "você guarda os trabalhos no Drive e no celular",
+    "você trabalha junto com outros profissionais em parte dos serviços",
+    "você quase sempre trabalha sozinho",
+    "você conta cada assinatura mensal no fim do mês"
+  ]
+}

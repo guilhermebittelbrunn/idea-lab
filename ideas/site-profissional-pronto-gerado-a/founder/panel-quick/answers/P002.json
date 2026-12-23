@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Meu Instagram já serve de portfólio de graça. R$ 49 todo mês por um site num endereço que nem é meu não cabe; no máximo eu testaria o grátis com 3 trabalhos.",
+  "objection": "Sem domínio próprio parece amador, e aí eu estaria pagando para continuar parecendo amadora.",
+  "would_change_my_mind": "Ter domínio próprio incluído por uns R$ 25 por mês.",
+  "price_too_cheap": 8,
+  "price_cheap": 19,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

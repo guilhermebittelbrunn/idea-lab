@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Jonah",
+  "age": 39,
+  "segment": "Desenvolvedor freelancer",
+  "income": 148000,
+  "behaviour": "Cliente vem por indicação",
+  "behaviour_how": "A agenda enche por boca a boca; portfólio é secundário.",
+  "objection": "Wix, Canva ou GitHub fazem isso de graça",
+  "habit": "você recebe pedido de portfólio pelo WhatsApp"
+ },
+ {
+  "id": "P002",
+  "name": "Clara",
+  "age": 45,
+  "segment": "Designer ou criador de conteúdo freelancer",
+  "income": 31000,
+  "behaviour": "Vive do Instagram",
+  "behaviour_how": "Manda o perfil quando pedem portfólio e nunca fez um site.",
+  "objection": "Sem domínio próprio parece amador",
+  "habit": "você trabalha junto com outros profissionais em parte dos serviços"
+ },
+ {
+  "id": "P003",
+  "name": "Nora",
+  "age": 44,
+  "segment": "Designer ou criador de conteúdo freelancer",
+  "income": 83000,
+  "behaviour": "Usa só o grátis",
+  "behaviour_how": "Usa plano grátis de tudo e cancela o que começa a cobrar.",
+  "objection": "Meu cliente não vai parar para confirmar trabalho",
+  "habit": "você quase sempre trabalha sozinho"
+ },
+ {
+  "id": "P004",
+  "name": "Andre",
+  "age": 29,
+  "segment": "Fotógrafo ou videomaker de eventos e pequenos negócios",
+  "income": 78000,
+  "behaviour": "Usa só o grátis",
+  "behaviour_how": "Usa plano grátis de tudo e cancela o que começa a cobrar.",
+  "objection": "Meu cliente não vai parar para confirmar trabalho",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P005",
+  "name": "Hamza",
+  "age": 35,
+  "segment": "Designer ou criador de conteúdo freelancer",
+  "income": 55000,
+  "behaviour": "Já tem site ou ferramenta",
+  "behaviour_how": "Paga Alboom, Wix, domínio próprio ou mantém um site em código.",
+  "objection": "Meu cliente não vai parar para confirmar trabalho",
+  "habit": "você quase sempre trabalha sozinho"
+ },
+ {
+  "id": "P006",
+  "name": "Keisha",
+  "age": 22,
+  "segment": "Designer ou criador de conteúdo freelancer",
+  "income": 90000,
+  "behaviour": "Usa só o grátis",
+  "behaviour_how": "Usa plano grátis de tudo e cancela o que começa a cobrar.",
+  "objection": "Meu cliente não vai parar para confirmar trabalho",
+  "habit": "você quase sempre trabalha sozinho"
+ },
+ {
+  "id": "P007",
+  "name": "Mei",
+  "age": 22,
+  "segment": "Desenvolvedor freelancer",
+  "income": 143000,
+  "behaviour": "Usa só o grátis",
+  "behaviour_how": "Usa plano grátis de tudo e cancela o que começa a cobrar.",
+  "objection": "Sem domínio próprio parece amador",
+  "habit": "você quase sempre trabalha sozinho"
+ },
+ {
+  "id": "P008",
+  "name": "Idris",
+  "age": 31,
+  "segment": "Fotógrafo ou videomaker de eventos e pequenos negócios",
+  "income": 53000,
+  "behaviour": "Começando e sem prova",
+  "behaviour_how": "Poucos trabalhos, precisa parecer confiável para conseguir os primeiros clientes.",
+  "objection": "Quem visita não liga para um selo de confirmado",
+  "habit": "você quase sempre trabalha sozinho"
+ },
+ {
+  "id": "P009",
+  "name": "Sana",
+  "age": 41,
+  "segment": "Maquiadora ou profissional de beleza",
+  "income": 36000,
+  "behaviour": "Vive do Instagram",
+  "behaviour_how": "Manda o perfil quando pedem portfólio e nunca fez um site.",
+  "objection": "Quem visita não liga para um selo de confirmado",
+  "habit": "você guarda os trabalhos no Drive e no celular"
+ },
+ {
+  "id": "P010",
+  "name": "Selin",
+  "age": 30,
+  "segment": "Maquiadora ou profissional de beleza",
+  "income": 42000,
+  "behaviour": "Cliente vem por indicação",
+  "behaviour_how": "A agenda enche por boca a boca; portfólio é secundário.",
+  "objection": "Meu cliente não vai parar para confirmar trabalho",
+  "habit": "você recebe pedido de portfólio pelo WhatsApp"
+ },
+ {
+  "id": "P011",
+  "name": "Malik",
+  "age": 43,
+  "segment": "Fotógrafo ou videomaker de eventos e pequenos negócios",
+  "income": 60000,
+  "behaviour": "Já tem site ou ferramenta",
+  "behaviour_how": "Paga Alboom, Wix, domínio próprio ou mantém um site em código.",
+  "objection": "Wix, Canva ou GitHub fazem isso de graça",
+  "habit": "você recebe pedido de portfólio pelo WhatsApp"
+ },
+ {
+  "id": "P012",
+  "name": "Sam",
+  "age": 23,
+  "segment": "Fotógrafo ou videomaker de eventos e pequenos negócios",
+  "income": 73000,
+  "behaviour": "Cliente vem por indicação",
+  "behaviour_how": "A agenda enche por boca a boca; portfólio é secundário.",
+  "objection": "Wix, Canva ou GitHub fazem isso de graça",
+  "habit": "você quase sempre trabalha sozinho"
+ },
+ {
+  "id": "P013",
+  "name": "Marcus",
+  "age": 22,
+  "segment": "Maquiadora ou profissional de beleza",
+  "income": 22000,
+  "behaviour": "Vive do Instagram",
+  "behaviour_how": "Manda o perfil quando pedem portfólio e nunca fez um site.",
+  "objection": "R$ 49 por mês é caro para um site",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P014",
+  "name": "Dev",
+  "age": 24,
+  "segment": "Fotógrafo ou videomaker de eventos e pequenos negócios",
+  "income": 69000,
+  "behaviour": "Vive do Instagram",
+  "behaviour_how": "Manda o perfil quando pedem portfólio e nunca fez um site.",
+  "objection": "Depois que o site fica pronto não tenho motivo para continuar pagando",
+  "habit": "você recebe pedido de portfólio pelo WhatsApp"
+ },
+ {
+  "id": "P015",
+  "name": "Rohan",
+  "age": 43,
+  "segment": "Fotógrafo ou videomaker de eventos e pequenos negócios",
+  "income": 35000,
+  "behaviour": "Cliente vem por indicação",
+  "behaviour_how": "A agenda enche por boca a boca; portfólio é secundário.",
+  "objection": "Depois que o site fica pronto não tenho motivo para continuar pagando",
+  "habit": "você quase sempre trabalha sozinho"
+ },
+ {
+  "id": "P016",
+  "name": "Zoe",
+  "age": 27,
+  "segment": "Maquiadora ou profissional de beleza",
+  "income": 41000,
+  "behaviour": "Começando e sem prova",
+  "behaviour_how": "Poucos trabalhos, precisa parecer confiável para conseguir os primeiros clientes.",
+  "objection": "Depois que o site fica pronto não tenho motivo para continuar pagando",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P017",
+  "name": "Freya",
+  "age": 32,
+  "segment": "Desenvolvedor freelancer",
+  "income": 146000,
+  "behaviour": "Vive do Instagram",
+  "behaviour_how": "Manda o perfil quando pedem portfólio e nunca fez um site.",
+  "objection": "Quem visita não liga para um selo de confirmado",
+  "habit": "você trabalha junto com outros profissionais em parte dos serviços"
+ },
+ {
+  "id": "P018",
+  "name": "Daniel",
+  "age": 39,
+  "segment": "Desenvolvedor freelancer",
+  "income": 116000,
+  "behaviour": "Já tem site ou ferramenta",
+  "behaviour_how": "Paga Alboom, Wix, domínio próprio ou mantém um site em código.",
+  "objection": "Meu Instagram já é o meu portfólio",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ },
+ {
+  "id": "P019",
+  "name": "Seth",
+  "age": 39,
+  "segment": "Maquiadora ou profissional de beleza",
+  "income": 52000,
+  "behaviour": "Começando e sem prova",
+  "behaviour_how": "Poucos trabalhos, precisa parecer confiável para conseguir os primeiros clientes.",
+  "objection": "R$ 49 por mês é caro para um site",
+  "habit": "você quase sempre trabalha sozinho"
+ },
+ {
+  "id": "P020",
+  "name": "Liam",
+  "age": 39,
+  "segment": "Desenvolvedor freelancer",
+  "income": 122000,
+  "behaviour": "Vive do Instagram",
+  "behaviour_how": "Manda o perfil quando pedem portfólio e nunca fez um site.",
+  "objection": "Meu cliente não vai parar para confirmar trabalho",
+  "habit": "você conta cada assinatura mensal no fim do mês"
+ }
+]

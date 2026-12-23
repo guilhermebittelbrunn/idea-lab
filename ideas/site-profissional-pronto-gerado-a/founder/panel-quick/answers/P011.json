@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já tenho site e pago por ele. R$ 49 por mês num endereço que nem é meu, para mostrar foto e vídeo que no Wix, Canva ou GitHub eu mostro de graça ou já resolvi, não faz sentido.",
+  "objection": "Sem domínio próprio, o portfólio fica preso no serviço de outro, e duvido que cliente de evento vá clicar em link para confirmar trabalho.",
+  "would_change_my_mind": "Poder usar meu domínio próprio e ver que os trabalhos confirmados me trazem cliente novo de verdade.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Eu já tenho site e domínio próprio. Pagar R$ 49 por mês por um endereço dentro do domínio de outra empresa não me resolve nada.",
+  "objection": "Meu cliente não vai parar para confirmar trabalho. Sem essas confirmações, sobra só um portfólio comum, que eu já tenho.",
+  "would_change_my_mind": "Poder usar meu domínio próprio e ver que clientes como os meus realmente confirmam pelo link e que isso traz contato novo.",
+  "price_too_cheap": 8,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 50
+}

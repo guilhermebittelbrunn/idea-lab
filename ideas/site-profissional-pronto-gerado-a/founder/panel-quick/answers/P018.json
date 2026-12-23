@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Meu Instagram já é o meu portfólio e eu já pago por site, ou mantenho em código, que eu mesmo faço. Mais R$ 49 por mês pra um endereço dentro do domínio dos outros não entra na minha conta do fim do mês.",
+  "objection": "Sem domínio próprio, eu pago R$ 588 por ano pra construir presença no endereço de outra empresa, e sou dev: monto isso sozinho. Também duvido que cliente vá clicar num link pra confirmar trabalho.",
+  "would_change_my_mind": "Poder usar meu domínio próprio no plano pago, por um preço bem menor, perto de R$ 19 por mês.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

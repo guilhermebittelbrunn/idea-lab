@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Meu cliente chega por indicação e a agenda enche no boca a boca. Pagar R$ 49 todo mês por um site que, depois de pronto, fica parado não faz sentido; no máximo eu testaria o grátis.",
+  "objection": "Depois que o site fica pronto não tenho motivo para continuar pagando, e o endereço nem é meu, fica no domínio de vocês.",
+  "would_change_my_mind": "Ver que os trabalhos confirmados me trouxeram cliente novo de verdade, com contato chegando pelo site.",
+  "price_too_cheap": 8,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 45
+}

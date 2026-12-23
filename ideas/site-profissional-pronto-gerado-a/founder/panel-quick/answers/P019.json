@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Tô começando e quase não tenho trabalho pra mostrar, então R$ 49 todo mês não cabe. Testaria o grátis com 3 trabalhos, mas pagar agora não.",
+  "objection": "R$ 49 por mês é caro pra um site sem domínio meu, e não sei se alguma cliente vai me achar ou confiar em mim por causa dele. Meu Instagram já mostra minhas maquiagens de graça.",
+  "would_change_my_mind": "Ver maquiadora começando que conseguiu cliente pagante de verdade por causa desse site.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

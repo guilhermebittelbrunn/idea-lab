@@ -1,0 +1,138 @@
+{
+ "business": "Portfólio com Créditos",
+ "seed": 611878,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Desenvolvedor freelancer",
+   5,
+   0.0
+  ],
+  [
+   "Designer ou criador de conteúdo freelancer",
+   4,
+   0.0
+  ],
+  [
+   "Fotógrafo ou videomaker de eventos e pequenos negócios",
+   6,
+   0.0
+  ],
+  [
+   "Maquiadora ou profissional de beleza",
+   5,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Cliente vem por indicação",
+   4,
+   0.0
+  ],
+  [
+   "Vive do Instagram",
+   6,
+   0.0
+  ],
+  [
+   "Usa só o grátis",
+   4,
+   0.0
+  ],
+  [
+   "Já tem site ou ferramenta",
+   3,
+   0.0
+  ],
+  [
+   "Começando e sem prova",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$83,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "under $52,000",
+   6,
+   0.0
+  ],
+  [
+   "$52,000 to $83,000",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "price",
+   10,
+   [
+    "Meu Instagram já serve de portfólio de graça. R$ 49 todo mês por um site num endereço que nem é meu não cabe; no máximo eu testaria o grátis com 3 trabalhos.",
+    "Eu uso o grátis, e R$ 49 todo mês por um portfólio num endereço que nem é meu não entra na minha conta. Talvez eu testasse os 3 trabalhos grátis, mas não pagaria."
+   ],
+   [
+    "P002",
+    "P003"
+   ]
+  ],
+  [
+   "need",
+   6,
+   [
+    "Minha agenda enche por indicação, e quando pedem portfólio no WhatsApp eu mando o GitHub ou um link que já tenho. Não vou pagar R$ 49 todo mês por uma coisa que é secundária para fechar trabalho.",
+    "Eu já tenho site e domínio próprio. Pagar R$ 49 por mês por um endereço dentro do domínio de outra empresa não me resolve nada."
+   ],
+   [
+    "P001",
+    "P005"
+   ]
+  ],
+  [
+   "habit",
+   4,
+   [
+    "Eu mando o meu Instagram quando pedem portfólio e isso já resolve. R$ 49 todo mês por um site que talvez ninguém abra não cabe na minha rotina, e quem visita não liga para selo de confirmado.",
+    "Já tenho site e pago por ele. R$ 49 por mês num endereço que nem é meu, para mostrar foto e vídeo que no Wix, Canva ou GitHub eu mostro de graça ou já resolvi, não faz sentido."
+   ],
+   [
+    "P009",
+    "P011"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Ver que clientes novos, fora da minha rede de indicação, me acham e me contratam por causa dos trabalhos confirmados no site.",
+  "Ter domínio próprio incluído por uns R$ 25 por mês.",
+  "Ver que os clientes confirmam mesmo e que o site me traz contato de cliente novo que pague a mensalidade.",
+  "Ver que clientes realmente confirmam e que o site me traz pedido de orçamento de gente nova, antes de eu pagar qualquer coisa.",
+  "Poder usar meu domínio próprio e ver que clientes como os meus realmente confirmam pelo link e que isso traz contato novo.",
+  "Ver que um cliente novo me achou e me chamou por causa dos trabalhos confirmados no site.",
+  "Ver que esses sites trazem contato de cliente de verdade, com os trabalhos confirmados fazendo diferença na hora de fechar.",
+  "Ver gente da minha área fechando cliente novo que chegou por esse site, e não pelo Instagram.",
+  "Ver que o site me traz cliente novo de verdade, que não veio por indicação.",
+  "Poder usar meu domínio próprio e ver que os trabalhos confirmados me trazem cliente novo de verdade.",
+  "Ver que as confirmações e o site compartilhado trazem cliente novo de verdade, com pedido de orçamento chegando por ali.",
+  "Ver que o site realmente me trouxe cliente nova, o suficiente pra pagar a mensalidade com folga, por um preço perto de R$ 19.",
+  "Ver que o link me traz cliente de verdade, tipo trabalho fechado que veio do site ou das confirmações, e que não veio pelo Instagram.",
+  "Ver que os trabalhos confirmados me trouxeram cliente novo de verdade, com contato chegando pelo site.",
+  "Ver que o site me trouxe cliente de verdade, com pelo menos um agendamento por mês vindo dele, já pagaria a mensalidade.",
+  "Ver um cliente fechar comigo porque achou os trabalhos confirmados, ou receber contato de gente nova vindo dos sites de colegas com quem trabalhei.",
+  "Poder usar meu domínio próprio no plano pago, por um preço bem menor, perto de R$ 19 por mês.",
+  "Ver maquiadora começando que conseguiu cliente pagante de verdade por causa desse site.",
+  "Ver clientes confirmando de verdade no grátis e um cliente novo chegando por causa dessa página."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}
