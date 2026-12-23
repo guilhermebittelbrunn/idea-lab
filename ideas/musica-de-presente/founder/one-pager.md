@@ -1,4 +1,4 @@
-# Canticor em uma página
+# SingMyLove em uma página
 
 **Problema.** Quem quer dar à mãe ou ao pai um presente que emocione tem duas saídas ruins: a música feita por um
 compositor custa de US$ 179 a US$ 300 e leva até uma semana (Songfinch), e o gerador de música por IA pede prompt e

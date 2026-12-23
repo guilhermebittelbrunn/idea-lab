@@ -1,6 +1,6 @@
-# Resumo do plano: Canticor
+# Resumo do plano: SingMyLove
 
-O Canticor transforma a história de quem vai receber o presente numa canção: o comprador responde uma entrevista
+O SingMyLove transforma a história de quem vai receber o presente numa canção: o comprador responde uma entrevista
 curta, revisa a letra, ouve uma prévia de 30 segundos com o nome certo e paga para receber duas versões completas
 numa página do presente, aberta por link ou QR. O público de entrada é o filho ou a filha adulta que presenteia a mãe
 ou o pai, no Brasil (R$ 39,90) e nos EUA (US$ 19,99).
@@ -26,7 +26,7 @@ clientes dos EUA comprando, a média chega a cerca de US$ 29. O lançamento mede
 **Para começar:** US$ 48 de caixa (músicas de exemplo e testes de pronúncia) e US$ 28 por mês de infra. O primeiro
 teste é a prévia grátis em português e em inglês, com 20 músicas de exemplo publicadas.
 
-**Esta semana:** gerar as mesmas três histórias no Canticor, no CustomSong e no Suno grátis e comparar a letra e a
+**Esta semana:** gerar as mesmas três histórias na API da ElevenLabs, no CustomSong e no Suno grátis e comparar a letra e a
 pronúncia dos nomes. É o teste que falta para a diferença contra o substituto grátis deixar de ser hipótese.
 
 Os compradores são simulados e os números são projeções; clientes reais e cotações reais confirmam ou derrubam
