@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já uso Tell the DJ e fecho tudo com o cliente por áudio no WhatsApp, funciona. Faço poucos eventos por mês, então pagar assinatura todo mês para isso não compensa. Usaria no máximo o plano grátis.",
+  "objection": "Preciso testar isso num evento real, e o sinal da festa é ruim. Se o QR cair no meio do casamento, eu que passo vergonha.",
+  "would_change_my_mind": "Funcionar offline na festa e eu ver o link do cliente rodando num evento meu, de graça, antes de pagar.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

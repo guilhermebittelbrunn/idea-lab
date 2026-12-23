@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já existe app de pedido por QR grátis e eu já tenho meu jeito de montar a lista com o cliente, por WhatsApp e planilha. Pagar R$ 59 por mês por algo que o cliente vai ver com a marca de outro não compensa.",
+  "objection": "O cliente abre o link e vê a marca de outra pessoa, não a minha. Eu vivo de indicação, então isso me queima. E o pedido por QR eu já tenho grátis.",
+  "would_change_my_mind": "Poder colocar minha marca e meu logo no link do cliente e no QR, e ter o plano gratuito com mais de um evento ativo para eu testar num casamento de verdade.",
+  "price_too_cheap": 5,
+  "price_cheap": 8,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}
