@@ -2,23 +2,23 @@
 etapa: monetize
 veredito: continue
 data: 2026-12-23
-resumo: "Aprovada, no limite: assinatura de R$ 39,90 por mês (US$ 7,05), com 74% de margem e 4 assinantes para pagar a infra. Nenhuma das 10 maquiadoras simuladas pagaria; elas aceitam até uns R$ 30. Falta escolher o modelo."
+resumo: "Aprovada, no limite: assinatura de R$ 39,90 por mês (US$ 7,05), com 74% de margem e 4 assinantes para pagar a infra. Nenhuma das 10 maquiadoras simuladas pagaria; elas aceitam até uns R$ 30. Modelo escolhido no board."
 ---
 
 # Monetização: Portfólio com Créditos
 
 > **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-23
 >
-> Aprovada, no limite: assinatura de R$ 39,90 por mês (US$ 7,05), com 74% de margem e 4 assinantes para pagar a infra. Nenhuma das 10 maquiadoras simuladas pagaria; elas aceitam até uns R$ 30. Falta escolher o modelo.
+> Aprovada, no limite: assinatura de R$ 39,90 por mês (US$ 7,05), com 74% de margem e 4 assinantes para pagar a infra. Nenhuma das 10 maquiadoras simuladas pagaria; elas aceitam até uns R$ 30. Modelo escolhido no board.
 >
-> **Próximo passo:** escolher o modelo de cobrança no board. Depois da resposta, esta etapa fecha os planos e o SEO calcula quanto dá para gastar por cliente.
+> **Próximo passo:** o SEO calcula quanto dá para gastar por cliente com margem de US$ 5,25 por mensalidade e procura termos que tragam maquiadoras sem anúncio.
 
 O custo não é problema nesta ideia. O risco é ninguém pagar. A nota segue em 25 de 35 (mínimo 25), e só a assinatura
 de R$ 38 ou mais por mês a mantém ali.
 
 ## Modelo de cobrança
 
-**Recomendado, à espera da resposta no board: assinatura mensal de R$ 39,90, sem fidelidade, com plano grátis.**
+**Assinatura mensal de R$ 39,90, sem fidelidade, com plano grátis.** Escolhida no board em 2026-12-23; era a recomendada.
 
 - Entre os modelos para a maquiadora autônoma, é o único que passa de US$ 80 por cliente no ano, o valor que mantém
   Potencial de receita em 4 de 5.
@@ -130,7 +130,6 @@ Nada disto entra no MVP nem na conta acima.
 
 ## Perguntas em aberto
 
-1. **No board:** qual modelo de cobrança.
-2. Cinco maquiadoras reais pagam R$ 39,90 adiantado? Quantas preferem R$ 29,90?
-3. Quantas clientes abrem o link e autorizam?
-4. O que faz a maquiadora escolher este produto, e não a agenda que já traz autorização?
+1. Cinco maquiadoras reais pagam R$ 39,90 adiantado? Quantas preferem R$ 29,90?
+2. Quantas clientes abrem o link e autorizam?
+3. O que faz a maquiadora escolher este produto, e não a agenda que já traz autorização?

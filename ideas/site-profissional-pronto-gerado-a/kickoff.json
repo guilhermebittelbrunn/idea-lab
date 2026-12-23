@@ -7,7 +7,7 @@
     "audience": "Maquiadoras autônomas de noivas e festas no Brasil que vendem pelo Instagram e fecham pelo WhatsApp.",
     "valueProposition": "",
     "mode": "subscription",
-    "pricing": "",
+    "pricing": "Brasil (lançamento), assinatura mensal no cartão, sem fidelidade:\nGrátis: até 3 trabalhos e 5 autorizações no total, portfólio com a marca do produto.\nPago, R$ 39,90 por mês (US$ 7,05): trabalhos e autorizações sem limite, PDF dos termos, sem a marca do produto, devolução em 30 dias.",
     "successMetric": "",
     "outOfScope": "",
     "competitors": "Agendiva\nMekan Foto\nZapSign\nModelos grátis de termo de autorização",
@@ -15,7 +15,7 @@
   },
   "features": {
     "onboarding": true,
-    "payments": false,
+    "payments": true,
     "organizations": false,
     "notifications": true,
     "uploads": false,
