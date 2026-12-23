@@ -1,19 +1,19 @@
 ---
 etapa: monetize
 veredito: continue
-data: 2026-12-20
-resumo: "Aprovada: assinatura mensal de R$ 79 no Brasil (US$ 13,69) e MXN 290 no México (US$ 14,59), pausável e com 1 evento grátis. Cada mês pago deixa US$ 11,87 (87%) e o equilíbrio vem com 2 clientes. Falta escolher o modelo de cobrança."
+data: 2026-12-22
+resumo: "Aprovada: assinatura mensal de R$ 79 no Brasil (US$ 13,69) e MXN 290 no México (US$ 14,59), pausável e com 1 evento grátis. Cada mês pago deixa US$ 11,87 (87%) e o equilíbrio vem com 2 clientes. Modelo de cobrança escolhido no board."
 ---
 
 # Monetização: Roteiro do Cerimonial
 
-> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-20
+> **Etapa:** Monetização (`/monetize`) · **Resultado:** Aprovada · 2026-12-22
 >
 > Aprovada: assinatura mensal de R$ 79 no Brasil (US$ 13,69) e MXN 290 no México (US$ 14,59), pausável e com 1 evento
-> grátis. Cada mês pago deixa US$ 11,87 (87%) e o equilíbrio vem com 2 clientes. Falta escolher o modelo de cobrança.
+> grátis. Cada mês pago deixa US$ 11,87 (87%) e o equilíbrio vem com 2 clientes. Modelo de cobrança escolhido no board.
 >
-> **Próximo passo:** quem acompanha o board escolhe o modelo de cobrança. Com a resposta, a Monetização fecha os planos,
-> e o SEO calcula o custo máximo de aquisição sobre US$ 11,87 por mês pago.
+> **Próximo passo:** o SEO calcula o custo máximo de aquisição sobre US$ 11,87 por mês pago no Brasil e US$ 12,07 no
+> México.
 
 Câmbio: US$ 1 = R$ 5,77 em 2026-12-16
 ([Brasil 61](https://brasil61.com/n/preco-do-dolar-fecha-em-r-5-77-e-euro-encerra-a-r-6-15-bras2617642)) e
@@ -24,7 +24,8 @@ US$ 1 = MXN 19,8735, FIX do Banxico de 2026-12-14
 
 ## Modelo de cobrança
 
-**Recomendado: assinatura mensal da cerimonialista, pausável pelo portal da Stripe, com plano grátis de 1 evento.**
+**Assinatura mensal da cerimonialista, pausável pelo portal da Stripe, com plano grátis de 1 evento.** Escolhida no board
+em 2026-12-22, entre os quatro modelos comparados abaixo; era a recomendação desta etapa.
 
 Por que este modelo:
 
@@ -39,8 +40,6 @@ Por que este modelo:
 - Cobrar por evento rende um pouco mais no papel, mas nenhuma compradora do painel respondeu a esse preço, e o core
   deixa de fora créditos e cotas (1,5 dia a construir).
 
-A escolha está em aberto: é a pergunta desta etapa.
-
 ## Modelos comparados
 
 Receita do primeiro ano por cliente. A assinatura conta 8 meses pagos, como na Triagem: a cliente entra ao longo do
@@ -49,7 +48,7 @@ porque os que já estão abertos ficam na planilha.
 
 | Modelo | Quem paga | Receita por cliente no 1º ano | Referência |
 | --- | --- | --- | --- |
-| **Assinatura mensal pausável, R$ 79 ou MXN 290, até 10 eventos** (recomendado) | a cerimonialista | Brasil: R$ 632 (US$ 109,53). México: MXN 2.320 (US$ 116,74), R$ 674 | Assessoria VIP, US$ 10,99 a US$ 26,99 por mês; Aisle Planner, US$ 54,99 a US$ 74,99 por mês ([App Store](https://apps.apple.com/us/app/id1486018283), [Aisle Planner](https://www.aisleplanner.com/pricing)) |
+| **Assinatura mensal pausável, R$ 79 ou MXN 290, até 10 eventos** (escolhido) | a cerimonialista | Brasil: R$ 632 (US$ 109,53). México: MXN 2.320 (US$ 116,74), R$ 674 | Assessoria VIP, US$ 10,99 a US$ 26,99 por mês; Aisle Planner, US$ 54,99 a US$ 74,99 por mês ([App Store](https://apps.apple.com/us/app/id1486018283), [Aisle Planner](https://www.aisleplanner.com/pricing)) |
 | Por evento, R$ 49 ou MXN 180 por casamento | a cerimonialista, que pode repassar ao casal | Brasil: R$ 735 (US$ 127,38). México: MXN 2.700 (US$ 135,86), R$ 784 | planning.wedding Premium, US$ 29 por projeto e US$ 9 a partir do terceiro ([planning.wedding](https://planning.wedding/pricing)) |
 | Anual pago de uma vez, R$ 790 ou MXN 2.900 | a cerimonialista | Brasil: R$ 790 (US$ 136,92). México: MXN 2.900 (US$ 145,92), R$ 842 | nenhum concorrente com plano anual achado nas páginas lidas |
 | Licença de equipe, R$ 149 ou MXN 550 por mês, até 5 pessoas | a dona da assessoria | Brasil: R$ 1.192 (US$ 206,59). México: MXN 4.400 (US$ 221,40), R$ 1.277 | Aisle Planner cobra mais pelo plano com mais projetos; DeskWedding, US$ 29 a US$ 59 por mês ([Capterra](https://www.capterra.com/p/10034835/DeskWedding)) |
@@ -62,7 +61,7 @@ não há preço do painel para ele, e quem tem 3 a 8 eventos abertos pagaria vá
 
 ## Planos
 
-Com o modelo recomendado:
+Fechados com o modelo escolhido:
 
 | Plano | O que inclui | Para quem |
 | --- | --- | --- |
@@ -168,8 +167,6 @@ Fora do MVP.
 
 ## Perguntas em aberto
 
-- **Modelo de cobrança** (pergunta no board): assinatura mensal pausável (recomendado), por evento, anual pago de uma
-  vez ou licença de equipe.
 - **Importação de planilha e "visto por"** (1,5 e 0,5 dia): a conta da Triagem dá 8,5 dias, já com a pausa. A
   importação, que responde à segunda objeção do painel (cerca de 35), leva a 10 dias e mantém a nota 4 de Tamanho. Com o
   "visto por" junto, são 10,5 dias e a nota cai para 3, o que reprova a ideia, que está no corte. Só cabe um dos dois; as
