@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu combino tudo por áudio e mensagem no WhatsApp com o cliente, e funciona. Não quero mandar o cliente para o link de outro app com a marca de terceiros na frente dele.",
+  "objection": "O cliente vai ver a marca de outro app, não a minha, e eu já resolvo isso no WhatsApp sem custo.",
+  "would_change_my_mind": "Poder pôr minha marca e meu logo na página do cliente e no QR, e receber os pedidos e a lista direto no WhatsApp sem instalar nada.",
+  "price_too_cheap": 3,
+  "price_cheap": 8,
+  "price_expensive": 20,
+  "price_too_expensive": 35
+}

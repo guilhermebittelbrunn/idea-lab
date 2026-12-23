@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu vivo de indicação e já tenho meu jeito de pegar as músicas com o cliente. Pagar mensalidade por algo que uso uma vez por semana não me convence, e o plano grátis com um evento já me serve para testar.",
+  "objection": "O cliente e os convidados vão ver outra marca na tela, e não pago mensalidade por algo de uso semanal. Se der problema no QR na festa, quem passa vergonha sou eu.",
+  "would_change_my_mind": "Poder colocar a minha marca no link e no QR, e um plano por evento ou anual mais barato em vez de mensalidade.",
+  "price_too_cheap": 3,
+  "price_cheap": 6,
+  "price_expensive": 15,
+  "price_too_expensive": 30
+}

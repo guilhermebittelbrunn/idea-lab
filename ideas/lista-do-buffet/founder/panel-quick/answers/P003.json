@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago meu sistema de contrato e financeiro e não quero outra mensalidade nem mais um sistema pra equipe aprender. A lista na porta hoje se resolve com o que a gente já faz.",
+  "objection": "É mais uma mensalidade e mais uma ferramenta separada do meu sistema. Se não conversa com o contrato e o financeiro, vou digitar o excedente duas vezes.",
+  "would_change_my_mind": "Integrar com o meu sistema de contrato e financeiro, jogando o excedente direto na cobrança da festa, sem custo extra.",
+  "price_too_cheap": 19,
+  "price_cheap": 39,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

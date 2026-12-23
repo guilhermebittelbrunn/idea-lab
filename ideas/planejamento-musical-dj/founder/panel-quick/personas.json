@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Rosa",
+  "age": 28,
+  "segment": "DJ com eventos toda semana",
+  "income": 23000,
+  "behaviour": "Vive de indicação",
+  "behaviour_how": "Desconfia de qualquer coisa que o cliente veja com outra marca.",
+  "objection": "Já existe app de pedidos por QR grátis",
+  "habit": "você leva o notebook com as músicas e a controladora"
+ },
+ {
+  "id": "P002",
+  "name": "Nia",
+  "age": 51,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 13000,
+  "behaviour": "Usa formulário grátis",
+  "behaviour_how": "Já montou um Google Forms ou forms.app e acha suficiente.",
+  "objection": "Não pago mensalidade por algo que uso uma vez por semana",
+  "habit": "você fecha cada evento com uma conversa de áudio pelo WhatsApp uma semana antes"
+ },
+ {
+  "id": "P003",
+  "name": "Julian",
+  "age": 49,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 17000,
+  "behaviour": "Prefere software grátis",
+  "behaviour_how": "Só testa ferramenta com plano grátis e troca se o grátis for bom.",
+  "objection": "O WhatsApp e um formulário grátis já resolvem",
+  "habit": "você fecha cada evento com uma conversa de áudio pelo WhatsApp uma semana antes"
+ },
+ {
+  "id": "P004",
+  "name": "Grace",
+  "age": 39,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 15000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Combina músicas por áudio e mensagem com o cliente e não quer outro app.",
+  "objection": "Meu cliente não vai preencher outro link",
+  "habit": "você leva o notebook com as músicas e a controladora"
+ },
+ {
+  "id": "P005",
+  "name": "Esme",
+  "age": 40,
+  "segment": "Empresa de som e luz com equipe",
+  "income": 125000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Combina músicas por áudio e mensagem com o cliente e não quer outro app.",
+  "objection": "Não quero a marca de outro app na frente do meu cliente",
+  "habit": "você leva o notebook com as músicas e a controladora"
+ },
+ {
+  "id": "P006",
+  "name": "Iris",
+  "age": 47,
+  "segment": "DJ com eventos toda semana",
+  "income": 35000,
+  "behaviour": "Já usa app de pedidos por QR",
+  "behaviour_how": "Tem Tell the DJ ou similar e já pediu aos convidados.",
+  "objection": "Não pago mensalidade por algo que uso uma vez por semana",
+  "habit": "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+ },
+ {
+  "id": "P007",
+  "name": "Talia",
+  "age": 27,
+  "segment": "DJ com eventos toda semana",
+  "income": 21000,
+  "behaviour": "Usa formulário grátis",
+  "behaviour_how": "Já montou um Google Forms ou forms.app e acha suficiente.",
+  "objection": "Não quero a marca de outro app na frente do meu cliente",
+  "habit": "você fecha cada evento com uma conversa de áudio pelo WhatsApp uma semana antes"
+ },
+ {
+  "id": "P008",
+  "name": "Nico",
+  "age": 50,
+  "segment": "DJ com eventos toda semana",
+  "income": 22000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Combina músicas por áudio e mensagem com o cliente e não quer outro app.",
+  "objection": "Não pago mensalidade por algo que uso uma vez por semana",
+  "habit": "você leva o notebook com as músicas e a controladora"
+ },
+ {
+  "id": "P009",
+  "name": "Nora",
+  "age": 47,
+  "segment": "DJ com eventos toda semana",
+  "income": 28000,
+  "behaviour": "Profissional que investe em ferramentas",
+  "behaviour_how": "Paga por software se economiza horas por evento.",
+  "objection": "O WhatsApp e um formulário grátis já resolvem",
+  "habit": "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+ },
+ {
+  "id": "P010",
+  "name": "Sana",
+  "age": 46,
+  "segment": "DJ com eventos toda semana",
+  "income": 38000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Combina músicas por áudio e mensagem com o cliente e não quer outro app.",
+  "objection": "O WhatsApp e um formulário grátis já resolvem",
+  "habit": "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+ },
+ {
+  "id": "P011",
+  "name": "Clara",
+  "age": 27,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 18000,
+  "behaviour": "Profissional que investe em ferramentas",
+  "behaviour_how": "Paga por software se economiza horas por evento.",
+  "objection": "Não pago mensalidade por algo que uso uma vez por semana",
+  "habit": "você recebe pedidos no ouvido durante a festa e anota no celular"
+ },
+ {
+  "id": "P012",
+  "name": "Hamza",
+  "age": 32,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 12000,
+  "behaviour": "Prefere software grátis",
+  "behaviour_how": "Só testa ferramenta com plano grátis e troca se o grátis for bom.",
+  "objection": "Já existe app de pedidos por QR grátis",
+  "habit": "você fecha cada evento com uma conversa de áudio pelo WhatsApp uma semana antes"
+ },
+ {
+  "id": "P013",
+  "name": "Isla",
+  "age": 39,
+  "segment": "DJ com eventos toda semana",
+  "income": 39000,
+  "behaviour": "Usa formulário grátis",
+  "behaviour_how": "Já montou um Google Forms ou forms.app e acha suficiente.",
+  "objection": "O WhatsApp e um formulário grátis já resolvem",
+  "habit": "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+ },
+ {
+  "id": "P014",
+  "name": "Sienna",
+  "age": 42,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 10000,
+  "behaviour": "Já usa app de pedidos por QR",
+  "behaviour_how": "Tem Tell the DJ ou similar e já pediu aos convidados.",
+  "objection": "Preciso disso em um evento real, e o sinal da festa é ruim",
+  "habit": "você fecha cada evento com uma conversa de áudio pelo WhatsApp uma semana antes"
+ },
+ {
+  "id": "P015",
+  "name": "Rhys",
+  "age": 52,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 13000,
+  "behaviour": "Tudo no WhatsApp",
+  "behaviour_how": "Combina músicas por áudio e mensagem com o cliente e não quer outro app.",
+  "objection": "Não quero a marca de outro app na frente do meu cliente",
+  "habit": "você leva o notebook com as músicas e a controladora"
+ },
+ {
+  "id": "P016",
+  "name": "Daniel",
+  "age": 49,
+  "segment": "Empresa de som e luz com equipe",
+  "income": 83000,
+  "behaviour": "Profissional que investe em ferramentas",
+  "behaviour_how": "Paga por software se economiza horas por evento.",
+  "objection": "O WhatsApp e um formulário grátis já resolvem",
+  "habit": "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+ },
+ {
+  "id": "P017",
+  "name": "Aria",
+  "age": 31,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 16000,
+  "behaviour": "Prefere software grátis",
+  "behaviour_how": "Só testa ferramenta com plano grátis e troca se o grátis for bom.",
+  "objection": "Já existe app de pedidos por QR grátis",
+  "habit": "você leva o notebook com as músicas e a controladora"
+ },
+ {
+  "id": "P018",
+  "name": "Owen",
+  "age": 37,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 9000,
+  "behaviour": "Pouco digital",
+  "behaviour_how": "Usa o celular para o essencial; resiste a conta e senha.",
+  "objection": "Não quero a marca de outro app na frente do meu cliente",
+  "habit": "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+ },
+ {
+  "id": "P019",
+  "name": "Cole",
+  "age": 45,
+  "segment": "DJ autônomo, poucos eventos por mês",
+  "income": 16000,
+  "behaviour": "Prefere software grátis",
+  "behaviour_how": "Só testa ferramenta com plano grátis e troca se o grátis for bom.",
+  "objection": "O WhatsApp e um formulário grátis já resolvem",
+  "habit": "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+ },
+ {
+  "id": "P020",
+  "name": "Kofi",
+  "age": 34,
+  "segment": "Empresa de som e luz com equipe",
+  "income": 134000,
+  "behaviour": "Vive de indicação",
+  "behaviour_how": "Desconfia de qualquer coisa que o cliente veja com outra marca.",
+  "objection": "Não pago mensalidade por algo que uso uma vez por semana",
+  "habit": "você consegue clientes por indicação e por um perfil em diretório de fornecedores"
+ }
+]

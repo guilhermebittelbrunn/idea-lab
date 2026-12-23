@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Já pago sistema de contrato e financeiro e a lista de convidados a gente resolve com planilha e o pessoal da recepção. R$ 79 é mais uma mensalidade e não vejo o que sobra no mês com isso.",
+  "objection": "Não substitui meu sistema, então é custo a mais por cima do que já pago. Não sei se a conta do excedente que eu deixo de cobrar paga essa mensalidade.",
+  "would_change_my_mind": "Se eu visse que o excedente cobrado de verdade na porta paga a mensalidade já na primeira festa, ou se fosse bem mais barato.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}
