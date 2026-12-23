@@ -1,50 +1,403 @@
 {
-  "version": 1,
-  "product": {
-    "name": "Retratelia",
-    "tagline": "Só entra a foto que a cliente autorizou.",
-    "problem": "Maquiadora publica o rosto da cliente para conseguir trabalho, sem registro de que a foto foi autorizada nem jeito de tirar do portfólio se a cliente voltar atrás.",
-    "audience": "Maquiadoras autônomas de noivas e festas no Brasil que vendem pelo Instagram e fecham pelo WhatsApp.",
-    "valueProposition": "",
-    "mode": "subscription",
-    "pricing": "Brasil (lançamento), assinatura mensal no cartão, sem fidelidade:\nGrátis: até 3 trabalhos e 5 autorizações no total, portfólio com a marca do produto.\nPago, R$ 39,90 por mês (US$ 7,05): trabalhos e autorizações sem limite, PDF dos termos, sem a marca do produto, devolução em 30 dias.",
-    "successMetric": "",
-    "outOfScope": "",
-    "competitors": "Agendiva\nMekan Foto\nZapSign\nModelos grátis de termo de autorização",
-    "defaultLocale": "pt-br"
-  },
-  "features": {
-    "onboarding": true,
-    "payments": true,
-    "organizations": false,
-    "notifications": true,
-    "uploads": false,
-    "magicLink": false,
-    "emails": true,
-    "analytics": false
-  },
-  "roles": [
-    {
-      "name": "Usuário",
-      "description": "Usa o produto no painel comum."
+    "version": 1,
+    "product": {
+        "name": "Retratelia",
+        "tagline": "Só entra a foto que a cliente autorizou.",
+        "problem": "Maquiadora publica o rosto da cliente para conseguir trabalho, sem registro de que a foto foi autorizada nem jeito de tirar do portfólio se a cliente voltar atrás.",
+        "audience": "Maquiadoras autônomas de noivas e festas no Brasil que vendem pelo Instagram e fecham pelo WhatsApp.",
+        "valueProposition": "A maquiadora manda um link no WhatsApp, a cliente escolhe foto a foto o que pode aparecer e onde, e o portfólio publica só isso. Se a cliente volta atrás, a foto sai do portfólio na hora e a maquiadora recebe a lista do que apagar nas redes.",
+        "mode": "subscription",
+        "pricing": "Brasil (lançamento), assinatura mensal no cartão, sem fidelidade:\nGrátis: até 3 trabalhos e 5 autorizações no total, portfólio com a marca do produto.\nPago, R$ 39,90 por mês (US$ 7,05): trabalhos e autorizações sem limite, PDF dos termos, sem a marca do produto, devolução em 30 dias.",
+        "successMetric": "De cada 10 links enviados, quantos a cliente responde; e quantas maquiadoras com 3 trabalhos passam para o plano pago.",
+        "outOfScope": "Domínio próprio\nAgenda, contrato de serviço e pagamento da cliente\nApagar posts do Instagram ou do TikTok pelo sistema: quem apaga é a maquiadora\nAutorização de menor de idade: o MVP bloqueia e avisa\nVídeo\nTexto de portfólio gerado por IA\nFrase ou depoimento da cliente no portfólio\nLembrete automático para a cliente que não respondeu\nPlano de equipe para estúdio ou salão\nFotógrafos, cabeleireiros e outros ofícios\nInglês e espanhol na página da cliente: dependem da regra de imagem de cada país",
+        "competitors": "Agendiva\nMekan Foto\nZapSign\nModelos grátis de termo de autorização",
+        "defaultLocale": "pt-br"
     },
-    {
-      "name": "Admin",
-      "description": "Gerencia usuários e acompanha a operação."
+    "features": {
+        "onboarding": true,
+        "payments": true,
+        "organizations": false,
+        "notifications": true,
+        "uploads": true,
+        "magicLink": false,
+        "emails": true,
+        "analytics": false
+    },
+    "roles": [
+        {
+            "name": "Usuário",
+            "description": "Maquiadora: cadastra trabalhos, manda o link e publica o portfólio."
+        },
+        {
+            "name": "Admin",
+            "description": "Gerencia usuários e acompanha assinaturas pelas telas que o core já traz."
+        },
+        {
+            "name": "Cliente (sem conta)",
+            "description": "Pessoa fotografada: responde e muda a resposta pelo link que recebeu."
+        }
+    ],
+    "rules": "Nenhuma foto nasce autorizada: na página da cliente, todas as opções começam desmarcadas.\nA autorização vale por foto e por lugar: portfólio, Instagram e TikTok, cada um marcado à parte.\nO portfólio público mostra só a foto com o lugar Portfólio autorizado; quem publica é a resposta da cliente, não a maquiadora.\nNão autorizar nenhuma tem o mesmo destaque visual que enviar as escolhas, e as duas respostas encerram o pedido.\nA cliente responde sem criar conta, declara ter 18 anos ou mais e escreve o próprio nome. Quem se declara menor não consegue autorizar.\nO mesmo link serve para mudar a resposta depois, sem prazo. Retirar o lugar Portfólio tira a foto da página pública na hora.\nQuando a cliente retira Instagram ou TikTok, a maquiadora recebe aviso no painel e por e-mail com a lista do que apagar, e marca cada item como apagado.\nCada resposta grava um registro novo e imutável com data, nome, fotos, lugares e versão do texto do termo; o anterior continua no histórico.\nTrocar ou acrescentar foto depois da resposta exige novo pedido só para a foto nova.\nPlano grátis: até 3 trabalhos e 5 autorizações no total, com a marca Retratelia no portfólio. Uma autorização é um pedido respondido por uma cliente; mudar ou retirar a resposta não conta outra.\nO limite do grátis impede criar trabalho e enviar pedido novo; nunca impede a cliente de responder ou retirar uma autorização já pedida.\nPlano pago, R$ 39,90 por mês: trabalhos e autorizações sem limite, PDF do termo e portfólio sem a marca. Quem cancela volta aos limites do grátis e mantém os registros.\nO portfólio não mostra o nome da cliente.\nO produto não promete proteção contra processo. O texto do termo precisa de revisão de advogado antes do lançamento.",
+    "entities": [
+        {
+            "fields": [
+                {
+                    "name": "Nome profissional",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "aparece no portfólio e no topo da página da cliente"
+                },
+                {
+                    "name": "Endereço público",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "único; vira retratelia.com/p/<endereço>"
+                },
+                {
+                    "name": "Foto",
+                    "type": "arquivo",
+                    "required": false,
+                    "notes": "mostrada à cliente para ela reconhecer quem mandou o link"
+                },
+                {
+                    "name": "Cidade",
+                    "type": "texto",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "WhatsApp",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "usado no botão de contato do portfólio"
+                },
+                {
+                    "name": "Instagram",
+                    "type": "texto",
+                    "required": false,
+                    "notes": ""
+                },
+                {
+                    "name": "Apresentação",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "até 280 caracteres"
+                },
+                {
+                    "name": "Serviços",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "um por linha; até 8"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "work",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "A página pública da maquiadora: quem ela é, o que faz e como chamar.",
+            "id": "profile",
+            "name": "Perfil"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Cliente",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "só a maquiadora e a própria cliente veem"
+                },
+                {
+                    "name": "Ocasião",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "noiva, madrinha, formatura, festa, ensaio"
+                },
+                {
+                    "name": "Data",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Situação",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "rascunho, aguardando resposta, respondido, mudou de ideia; calculada a partir da autorização"
+                }
+            ],
+            "relations": [
+                {
+                    "target": "photo",
+                    "kind": "1-n"
+                },
+                {
+                    "target": "authorization",
+                    "kind": "1-n"
+                }
+            ],
+            "access": "owner",
+            "role": "Um atendimento com as fotos dele e o pedido enviado à cliente.",
+            "id": "work",
+            "name": "Trabalho"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Arquivo",
+                    "type": "arquivo",
+                    "required": true,
+                    "notes": "JPEG, PNG ou WebP até 10 MB; até 12 por trabalho"
+                },
+                {
+                    "name": "Ordem",
+                    "type": "número",
+                    "required": true,
+                    "notes": "o número que identifica a foto no termo"
+                },
+                {
+                    "name": "Portfólio",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "última resposta da cliente; começa em não"
+                },
+                {
+                    "name": "Instagram",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "última resposta da cliente; começa em não"
+                },
+                {
+                    "name": "TikTok",
+                    "type": "sim/não",
+                    "required": true,
+                    "notes": "última resposta da cliente; começa em não"
+                },
+                {
+                    "name": "Apagada das redes em",
+                    "type": "data",
+                    "required": false,
+                    "notes": "a maquiadora marca depois de uma retirada"
+                }
+            ],
+            "relations": [],
+            "access": "owner",
+            "role": "Uma imagem do trabalho e os lugares onde ela pode aparecer agora.",
+            "id": "photo",
+            "name": "Foto"
+        },
+        {
+            "fields": [
+                {
+                    "name": "Código do link",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "aleatório, abre retratelia.com/a/<código> sem conta"
+                },
+                {
+                    "name": "Situação",
+                    "type": "lista de opções",
+                    "required": true,
+                    "notes": "enviada, respondida, substituída por resposta nova"
+                },
+                {
+                    "name": "Enviada em",
+                    "type": "data",
+                    "required": true,
+                    "notes": ""
+                },
+                {
+                    "name": "Respondida em",
+                    "type": "data",
+                    "required": false,
+                    "notes": "dia e hora"
+                },
+                {
+                    "name": "Nome de quem respondeu",
+                    "type": "texto",
+                    "required": false,
+                    "notes": "digitado pela cliente"
+                },
+                {
+                    "name": "Tem 18 anos ou mais",
+                    "type": "sim/não",
+                    "required": false,
+                    "notes": "sem isso não há autorização"
+                },
+                {
+                    "name": "Escolhas",
+                    "type": "texto longo",
+                    "required": false,
+                    "notes": "cópia fixa de cada foto e lugar no momento da resposta"
+                },
+                {
+                    "name": "Versão do termo",
+                    "type": "texto",
+                    "required": true,
+                    "notes": "texto exato que a cliente leu"
+                }
+            ],
+            "relations": [],
+            "access": "owner",
+            "role": "O registro do que a cliente respondeu pelo link, com data e texto do termo.",
+            "id": "authorization",
+            "name": "Autorização"
+        }
+    ],
+    "flows": [
+        {
+            "name": "Primeira venda",
+            "steps": "A maquiadora cria a conta e preenche nome, cidade e WhatsApp\nCadastra o trabalho com cliente, ocasião, data e fotos\nToca em Enviar pelo WhatsApp e o wa.me abre com a mensagem e o link\nA cliente marca o que pode aparecer e envia, sem conta\nAs fotos autorizadas entram no portfólio e a maquiadora recebe o aviso\nNo quarto trabalho ou no sexto pedido, o limite do grátis mostra o plano de R$ 39,90\nEla assina pelo checkout da Stripe e o envio segue de onde parou"
+        },
+        {
+            "name": "A cliente muda de ideia",
+            "steps": "A cliente abre o mesmo link e desmarca a foto ou o lugar\nA foto sai do portfólio na hora\nO sistema grava a resposta nova e avisa a maquiadora\nA maquiadora vê a lista do que apagar nas redes, apaga e marca como feito"
+        },
+        {
+            "name": "A noiva seguinte chega pelo portfólio",
+            "steps": "A maquiadora põe o link do portfólio na bio do Instagram\nA visitante vê só fotos autorizadas e os serviços\nToca em Chamar no WhatsApp e a conversa abre com a maquiadora"
+        }
+    ],
+    "screens": [
+        {
+            "states": [
+                "padrão"
+            ],
+            "panel": "web",
+            "name": "Página inicial",
+            "route": "/",
+            "entityId": "",
+            "purpose": "Levar a maquiadora a criar o portfólio grátis, mostrando a ficha de um trabalho com o que a cliente autorizou",
+            "notes": "Título da Marca; segunda chamada leva ao modelo de autorização grátis do plano de SEO.",
+            "design": "index.png"
+        },
+        {
+            "states": [
+                "escolhendo",
+                "carregando",
+                "enviada",
+                "mudando a resposta",
+                "menor de idade",
+                "erro ao enviar",
+                "link não encontrado"
+            ],
+            "panel": "web",
+            "name": "Autorização da cliente",
+            "route": "/a/:codigo",
+            "entityId": "authorization",
+            "purpose": "A cliente escolhe, foto a foto, o que pode aparecer e onde, ou não autoriza nenhuma",
+            "notes": "Sem conta. Nome e foto da maquiadora à frente da marca. As duas respostas têm o mesmo destaque.",
+            "design": "a-codigo.png"
+        },
+        {
+            "states": [
+                "com fotos",
+                "carregando",
+                "sem fotos autorizadas",
+                "erro",
+                "não encontrado"
+            ],
+            "panel": "web",
+            "name": "Portfólio público",
+            "route": "/p/:endereco",
+            "entityId": "profile",
+            "purpose": "Mostrar só as fotos autorizadas para o portfólio e levar a visitante ao WhatsApp",
+            "notes": "Não mostra o nome da cliente. A marca Retratelia no rodapé só aparece no plano grátis.",
+            "design": "p-endereco.png"
+        },
+        {
+            "states": [
+                "com trabalhos",
+                "carregando",
+                "vazio",
+                "erro",
+                "limite do grátis"
+            ],
+            "panel": "app",
+            "name": "Trabalhos",
+            "route": "/trabalhos",
+            "entityId": "work",
+            "purpose": "Ver o que cada cliente respondeu e o que pede ação",
+            "notes": "Quem mudou de ideia sobe para o topo.",
+            "design": "trabalhos.png"
+        },
+        {
+            "states": [
+                "preenchendo",
+                "enviando fotos",
+                "erro de validação",
+                "foto recusada",
+                "pronto para enviar"
+            ],
+            "panel": "app",
+            "name": "Novo trabalho",
+            "route": "/trabalhos/novo",
+            "entityId": "work",
+            "purpose": "Cadastrar as fotos de um atendimento e abrir o WhatsApp com o link pronto",
+            "notes": "O telefone da cliente não é guardado: o wa.me abre a lista de conversas.",
+            "design": "trabalhos-novo.png"
+        },
+        {
+            "states": [
+                "respondido",
+                "aguardando resposta",
+                "mudou de ideia",
+                "nenhuma autorizada",
+                "carregando",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Trabalho",
+            "route": "/trabalhos/:id",
+            "entityId": "photo",
+            "purpose": "Ver onde cada foto pode aparecer e o que apagar quando a cliente muda de ideia",
+            "notes": "A marca de autorizada é uma moldura e uma palavra, nunca só cor.",
+            "design": "trabalhos-id.png"
+        },
+        {
+            "states": [
+                "respondido",
+                "com resposta substituída",
+                "gerando PDF",
+                "PDF só no plano pago",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Termo da autorização",
+            "route": "/trabalhos/:id/termo",
+            "entityId": "authorization",
+            "purpose": "Mostrar o registro do que a cliente aceitou e baixar o PDF",
+            "notes": "Mesma folha do PDF. O texto do termo é provisório até a revisão de advogado.",
+            "design": "trabalhos-id-termo.png"
+        },
+        {
+            "states": [
+                "preenchido",
+                "salvando",
+                "salvo",
+                "endereço já usado",
+                "carregando",
+                "erro"
+            ],
+            "panel": "app",
+            "name": "Meu portfólio",
+            "route": "/portfolio",
+            "entityId": "profile",
+            "purpose": "Editar o que aparece na página pública e copiar o link para a bio",
+            "notes": "As fotos não se escolhem aqui: vêm das respostas das clientes.",
+            "design": "portfolio.png"
+        }
+    ],
+    "brand": {
+        "primaryColor": "#970d63",
+        "accentColor": "#e5eaef",
+        "radius": "none",
+        "font": "Hanken Grotesk",
+        "style": "minimal",
+        "tone": "Direta e de colega: diz o que acontece com a foto, sem juridiquês e sem usar medo de processo como argumento.",
+        "references": "Tema Almanac da hallmark; provas de contato de fotografia; ficha de arquivo.",
+        "logoUrl": ""
     }
-  ],
-  "rules": "",
-  "entities": [],
-  "flows": [],
-  "screens": [],
-  "brand": {
-    "primaryColor": "#970d63",
-    "accentColor": "#e5eaef",
-    "radius": "none",
-    "font": "Hanken Grotesk",
-    "style": "minimal",
-    "tone": "Direta e de colega: diz o que acontece com a foto, sem juridiquês e sem usar medo de processo como argumento.",
-    "references": "Tema Almanac da hallmark; provas de contato de fotografia; ficha de arquivo.",
-    "logoUrl": ""
-  }
 }
