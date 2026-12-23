@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Eu resolvo tudo no WhatsApp e minha mãe já me manda a lista, que eu copio. Dá trabalho, mas funciona e não me custa nada. Botar nome e idade de criança de cliente num sistema que não conheço me deixa com o pé atrás.",
+  "objection": "Não confio em sistema novo com dados de clientes e crianças, e R$ 79 por mês pesa no meu caixa para trocar algo que hoje é de graça.",
+  "would_change_my_mind": "Ver outro dono de buffet pequeno usando e falando bem, e uma garantia clara de onde ficam os dados das crianças e que eu posso apagar tudo.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 79,
+  "price_too_expensive": 129
+}

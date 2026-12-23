@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago meu sistema de contrato e financeiro e não quero outra mensalidade. A lista chega por WhatsApp, às vezes em print, e minha recepção já se vira assim.",
+  "objection": "Mais uma mensalidade e mais um sistema que não conversa com o meu. Vou ter que lançar tudo duas vezes.",
+  "would_change_my_mind": "Se vier dentro do meu sistema de contrato e financeiro, sem custo extra.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 110
+}
