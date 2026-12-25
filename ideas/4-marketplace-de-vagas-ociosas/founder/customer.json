@@ -1,0 +1,33 @@
+{
+  "business": "Horário Vago: app para publicar horários vazios com desconto e avisar pessoas próximas",
+  "target": "Donos de pequenos negócios com hora marcada (salão, barbearia, estética, massagem, quadra) numa cidade brasileira",
+  "where": "Uma capital do Brasil, bairros residenciais e comerciais",
+  "age": [24, 55],
+  "segments": [
+    {"name": "Autônomo de beleza ou massagem", "share": 0.40, "income": [30000, 70000]},
+    {"name": "Salão ou estética com equipe", "share": 0.35, "income": [60000, 180000]},
+    {"name": "Dono de arena ou quadra", "share": 0.25, "income": [80000, 250000]}
+  ],
+  "behaviours": [
+    {"name": "Posta vaga nos stories", "share": 0.25, "how": "Publica 'horário disponível hoje' no Instagram e no status."},
+    {"name": "Usa Fresha ou Booksy", "share": 0.15, "how": "Já paga ou usa um sistema de agenda com marketplace."},
+    {"name": "Agenda no caderno e WhatsApp", "share": 0.25, "how": "Anota à mão e chama clientes por mensagem."},
+    {"name": "Contra desconto", "share": 0.15, "how": "Acha que desconto ensina o cliente a esperar e desvaloriza o serviço."},
+    {"name": "Desconfiado de app novo", "share": 0.10, "how": "Já pagou por sistema que não trouxe cliente."},
+    {"name": "Testa tudo", "share": 0.10, "how": "Experimenta ferramenta nova se for grátis no começo."}
+  ],
+  "objections": [
+    "Quantas pessoas perto de mim já estão cadastradas?",
+    "Os stories já fazem isso de graça",
+    "Meu cliente fixo vai querer o desconto também",
+    "A agenda que eu uso já tem promoção",
+    "Quem pega desconto de última hora não volta",
+    "E se a pessoa reservar e não aparecer?"
+  ],
+  "habits": [
+    "você tem horários fracos de terça e quarta à tarde",
+    "um cliente cancelou hoje em cima da hora",
+    "você controla os custos do mês numa planilha",
+    "você posta no Instagram quase todo dia"
+  ]
+}

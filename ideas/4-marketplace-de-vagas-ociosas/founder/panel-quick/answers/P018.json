@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Hoje, com o cancelamento, eu posto nos stories e no status de graça. O serviço ainda está formando a base de gente cadastrada, então não sei se vai ter alguém perto de mim pra receber o aviso.",
+  "objection": "Quem pega desconto de última hora não volta, e ainda posso ensinar minha cliente fiel a esperar a vaga mais barata.",
+  "would_change_my_mind": "Me mostrar quantas pessoas perto do meu salão já pediram os meus serviços e que parte delas voltou pagando o preço cheio.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 90
+}

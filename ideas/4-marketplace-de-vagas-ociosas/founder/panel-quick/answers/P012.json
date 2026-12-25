@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já posto 'horário disponível hoje' nos stories e no status de graça, e quem joga aqui me segue. Com o serviço ainda juntando cadastro, não vejo de onde viria gente nova pra quadra numa terça à tarde.",
+  "objection": "Meu cliente fixo vai ver o desconto e querer também, e aí perco no horário cheio o que ganhei no vazio.",
+  "would_change_my_mind": "Saber que já tem um número bom de gente perto de mim esperando quadra em terça e quarta à tarde, e poder mandar o desconto só pra quem não é meu cliente fixo.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 120
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Sou contra desconto: ensina o cliente a esperar furar um horário pra pagar menos e desvaloriza o meu serviço. Um cancelamento em cima da hora eu resolvo chamando alguém da minha lista no WhatsApp, pelo preço cheio.",
+  "objection": "Meu cliente fixo vai ver o horário com desconto e vai querer o mesmo preço, e aí eu perco margem em quem já pagava cheio.",
+  "would_change_my_mind": "Poder avisar só gente nova, sem meu cliente fixo ver, com a oferta aparecendo como um benefício (um serviço extra) em vez de desconto, e já com bastante gente cadastrada perto do salão.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 90
+}

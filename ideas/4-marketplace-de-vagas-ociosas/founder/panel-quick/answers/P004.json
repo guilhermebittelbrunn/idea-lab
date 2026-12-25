@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Hoje eu já posto 'horário disponível' nos stories e no status de graça, para quem já me conhece. Se o serviço ainda está juntando gente na minha cidade, não vejo quem vai receber o aviso, e depois do primeiro horário preenchido viro mensalista sem saber se vem outro.",
+  "objection": "Quantas pessoas perto de mim já estão cadastradas e querendo o meu tipo de serviço? Se for quase ninguém, o link vira só mais um passo para eu postar a mesma coisa.",
+  "would_change_my_mind": "Ver um número real de pessoas perto do meu endereço que já pediram estética, o bastante para encher uma terça ou quarta à tarde com cliente nova.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 69,
+  "price_too_expensive": 100
+}

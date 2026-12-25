@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já paguei por sistema que não me trouxe ninguém, e esse ainda está juntando gente. Se meu cliente cancela em cima da hora, eu posto nos stories ou chamo alguém no zap de graça.",
+  "objection": "Os stories já fazem isso de graça, e se não tem ninguém cadastrado perto de mim, quem vai receber esse aviso?",
+  "would_change_my_mind": "Ver que já tem bastante gente perto de mim pedindo massagem e que um colega conhecido preencheu horário com cliente novo por ali.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

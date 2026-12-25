@@ -1,0 +1,179 @@
+{
+ "business": "Horário Vago: app para publicar horários vazios com desconto e avisar pessoas próximas",
+ "seed": 38989,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 3,
+ "passes": 17,
+ "buy_rate": 0.15,
+ "by_segment": [
+  [
+   "Autônomo de beleza ou massagem",
+   8,
+   0.25
+  ],
+  [
+   "Salão ou estética com equipe",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "Dono de arena ou quadra",
+   5,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Testa tudo",
+   2,
+   1.0
+  ],
+  [
+   "Posta vaga nos stories",
+   5,
+   0.2
+  ],
+  [
+   "Contra desconto",
+   3,
+   0.0
+  ],
+  [
+   "Desconfiado de app novo",
+   2,
+   0.0
+  ],
+  [
+   "Usa Fresha ou Booksy",
+   3,
+   0.0
+  ],
+  [
+   "Agenda no caderno e WhatsApp",
+   5,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $64,000",
+   6,
+   0.3333333333333333
+  ],
+  [
+   "$124,000 and up",
+   7,
+   0.14285714285714285
+  ],
+  [
+   "$64,000 to $124,000",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   6,
+   [
+    "Quando sobra horário eu já posto nos stories e no status de graça, e a agenda que eu uso já tem promoção. Não vou pagar R$ 59 todo mês e cuidar de mais um lugar para publicar vaga.",
+    "A agenda que eu uso já tem promoção e marketplace. Com o cancelamento de hoje eu resolvo ali mesmo ou chamo cliente no WhatsApp, sem mais um lugar para publicar horário e controlar."
+   ],
+   [
+    "P006",
+    "P008"
+   ]
+  ],
+  [
+   "trust",
+   5,
+   [
+    "Hoje eu já posto 'horário disponível' nos stories e no status de graça, para quem já me conhece. Se o serviço ainda está juntando gente na minha cidade, não vejo quem vai receber o aviso, e depois do primeiro horário preenchido viro mensalista sem saber se vem outro.",
+    "Já paguei por sistema que não me trouxe um cliente, e esse aqui ainda está formando a base na minha cidade. Na quarta à tarde, aviso para meia dúzia de cadastrados não enche quadra, e o horário fraco eu já divulgo no grupo do WhatsApp de graça."
+   ],
+   [
+    "P004",
+    "P007"
+   ]
+  ],
+  [
+   "values",
+   3,
+   [
+    "Não dou desconto porque o cliente aprende a esperar e meu serviço perde valor. Hoje cancelaram em cima da hora e doeu, mas anunciar vaga mais barata não é o meu jeito de resolver.",
+    "Sou contra desconto: ensina o cliente a esperar furar um horário pra pagar menos e desvaloriza o meu serviço. Um cancelamento em cima da hora eu resolvo chamando alguém da minha lista no WhatsApp, pelo preço cheio."
+   ],
+   [
+    "P005",
+    "P009"
+   ]
+  ],
+  [
+   "need",
+   3,
+   [
+    "Quando fica um horário vago eu já mando mensagem pras minhas clientes no WhatsApp ou posto no status, de graça. E o serviço ainda está juntando gente, então não sei se alguém ia receber o aviso.",
+    "Quando fura um horário eu mando mensagem pras minhas clientes no WhatsApp, de graça. Um serviço que ainda está juntando gente cadastrada não me garante ninguém perto, e quem pega desconto de última hora não volta."
+   ],
+   [
+    "P011",
+    "P013"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   1,
+   [
+    "Minha terça e quarta à tarde ficam paradas, e como só começo a pagar depois que um horário for preenchido, eu cadastro e testo sem arriscar nada. Mas se só quem vier pelo meu próprio story reservar, eu cancelo, porque isso já faço de graça."
+   ],
+   [
+    "P001"
+   ]
+  ],
+  [
+   "price",
+   1,
+   [
+    "Testo porque só pago depois que o primeiro horário for preenchido, e já posto no Instagram quase todo dia, então o link não me dá trabalho. Se não trouxer cliente novo, cancelo logo."
+   ],
+   [
+    "P002"
+   ]
+  ],
+  [
+   "convenience",
+   1,
+   [
+    "Eu testo porque só começo a pagar depois que um horário for preenchido e não preciso trocar minha agenda. Se os R$ 59 não voltarem na planilha, eu cancelo."
+   ],
+   [
+    "P003"
+   ]
+  ]
+ ],
+ "flip": [
+  "Ver um número real de pessoas perto do meu endereço que já pediram estética, o bastante para encher uma terça ou quarta à tarde com cliente nova.",
+  "Poder preencher a vaga pelo preço cheio, com um sinal pago na reserva que fica comigo se a pessoa faltar.",
+  "Ver que já tem um bom número de pessoas no meu bairro pedindo os serviços do meu salão e que elas preenchem horário com cliente nova, não com quem já é minha.",
+  "Reserva só valer com sinal pago por Pix na hora, para o furo não sair do meu bolso.",
+  "Ver que já tem bastante gente cadastrada no meu bairro, gente nova que não é minha cliente, preenchendo horário no mesmo dia.",
+  "Poder avisar só gente nova, sem meu cliente fixo ver, com a oferta aparecendo como um benefício (um serviço extra) em vez de desconto, e já com bastante gente cadastrada perto do salão.",
+  "Cobrar um sinal por Pix na reserva, que fica comigo se a pessoa faltar.",
+  "A pessoa pagar um sinal por Pix na hora de reservar, que fica comigo se ela faltar.",
+  "Saber que já tem um número bom de gente perto de mim esperando quadra em terça e quarta à tarde, e poder mandar o desconto só pra quem não é meu cliente fixo.",
+  "Ver que já tem bastante gente cadastrada no meu bairro procurando meu tipo de serviço, e que algumas delas voltam pagando o preço normal.",
+  "Ver que já tem bastante gente perto de mim pedindo massagem e que um colega conhecido preencheu horário com cliente novo por ali.",
+  "Ver que já tem bastante gente cadastrada perto da minha quadra querendo jogar, gente que eu não alcanço hoje pelo meu WhatsApp.",
+  "Ver que já tem bastante gente cadastrada no meu bairro e que salões parecidos com o meu preencheram horários com clientes novas que voltaram pagando o preço cheio.",
+  "Poder avisar só gente nova, sem meus clientes verem, e sem precisar baixar o preço, com prova de que já tem pessoas cadastradas perto de mim.",
+  "Me mostrar quantas pessoas perto do meu salão já pediram os meus serviços e que parte delas voltou pagando o preço cheio.",
+  "Ver que já tem bastante gente cadastrada no meu bairro procurando massagem ou estética e que isso traz cliente nova que a minha agenda atual não traz.",
+  "Ver que já tem bastante gente cadastrada perto da minha arena e que outras quadras daqui estão enchendo horário vazio com cliente novo, não com o meu de sempre."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

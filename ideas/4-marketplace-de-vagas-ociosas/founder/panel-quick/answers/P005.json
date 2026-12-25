@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Não dou desconto porque o cliente aprende a esperar e meu serviço perde valor. Hoje cancelaram em cima da hora e doeu, mas anunciar vaga mais barata não é o meu jeito de resolver.",
+  "objection": "E se a pessoa reservar e não aparecer? Pagando direto comigo, não vi nada que me garanta, e ainda é um desconhecido atrás de preço baixo num serviço que está começando, com pouca gente cadastrada.",
+  "would_change_my_mind": "Poder preencher a vaga pelo preço cheio, com um sinal pago na reserva que fica comigo se a pessoa faltar.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 80
+}

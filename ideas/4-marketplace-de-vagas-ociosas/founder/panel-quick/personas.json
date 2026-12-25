@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Maeve",
+  "age": 32,
+  "segment": "Salão ou estética com equipe",
+  "income": 144000,
+  "behaviour": "Posta vaga nos stories",
+  "behaviour_how": "Publica 'horário disponível hoje' no Instagram e no status.",
+  "objection": "Quantas pessoas perto de mim já estão cadastradas?",
+  "habit": "você tem horários fracos de terça e quarta à tarde"
+ },
+ {
+  "id": "P002",
+  "name": "Rhys",
+  "age": 31,
+  "segment": "Autônomo de beleza ou massagem",
+  "income": 53000,
+  "behaviour": "Testa tudo",
+  "behaviour_how": "Experimenta ferramenta nova se for grátis no começo.",
+  "objection": "Quem pega desconto de última hora não volta",
+  "habit": "você posta no Instagram quase todo dia"
+ },
+ {
+  "id": "P003",
+  "name": "Tomas",
+  "age": 47,
+  "segment": "Autônomo de beleza ou massagem",
+  "income": 58000,
+  "behaviour": "Testa tudo",
+  "behaviour_how": "Experimenta ferramenta nova se for grátis no começo.",
+  "objection": "A agenda que eu uso já tem promoção",
+  "habit": "você controla os custos do mês numa planilha"
+ },
+ {
+  "id": "P004",
+  "name": "Min",
+  "age": 31,
+  "segment": "Salão ou estética com equipe",
+  "income": 83000,
+  "behaviour": "Posta vaga nos stories",
+  "behaviour_how": "Publica 'horário disponível hoje' no Instagram e no status.",
+  "objection": "Quantas pessoas perto de mim já estão cadastradas?",
+  "habit": "você tem horários fracos de terça e quarta à tarde"
+ },
+ {
+  "id": "P005",
+  "name": "Maya",
+  "age": 55,
+  "segment": "Autônomo de beleza ou massagem",
+  "income": 64000,
+  "behaviour": "Contra desconto",
+  "behaviour_how": "Acha que desconto ensina o cliente a esperar e desvaloriza o serviço.",
+  "objection": "E se a pessoa reservar e não aparecer?",
+  "habit": "um cliente cancelou hoje em cima da hora"
+ },
+ {
+  "id": "P006",
+  "name": "Daniel",
+  "age": 37,
+  "segment": "Salão ou estética com equipe",
+  "income": 126000,
+  "behaviour": "Posta vaga nos stories",
+  "behaviour_how": "Publica 'horário disponível hoje' no Instagram e no status.",
+  "objection": "A agenda que eu uso já tem promoção",
+  "habit": "você posta no Instagram quase todo dia"
+ },
+ {
+  "id": "P007",
+  "name": "Dev",
+  "age": 40,
+  "segment": "Dono de arena ou quadra",
+  "income": 151000,
+  "behaviour": "Desconfiado de app novo",
+  "behaviour_how": "Já pagou por sistema que não trouxe cliente.",
+  "objection": "E se a pessoa reservar e não aparecer?",
+  "habit": "você tem horários fracos de terça e quarta à tarde"
+ },
+ {
+  "id": "P008",
+  "name": "Noor",
+  "age": 35,
+  "segment": "Salão ou estética com equipe",
+  "income": 101000,
+  "behaviour": "Usa Fresha ou Booksy",
+  "behaviour_how": "Já paga ou usa um sistema de agenda com marketplace.",
+  "objection": "A agenda que eu uso já tem promoção",
+  "habit": "um cliente cancelou hoje em cima da hora"
+ },
+ {
+  "id": "P009",
+  "name": "Raj",
+  "age": 50,
+  "segment": "Salão ou estética com equipe",
+  "income": 104000,
+  "behaviour": "Contra desconto",
+  "behaviour_how": "Acha que desconto ensina o cliente a esperar e desvaloriza o serviço.",
+  "objection": "Meu cliente fixo vai querer o desconto também",
+  "habit": "um cliente cancelou hoje em cima da hora"
+ },
+ {
+  "id": "P010",
+  "name": "Celine",
+  "age": 27,
+  "segment": "Dono de arena ou quadra",
+  "income": 242000,
+  "behaviour": "Usa Fresha ou Booksy",
+  "behaviour_how": "Já paga ou usa um sistema de agenda com marketplace.",
+  "objection": "E se a pessoa reservar e não aparecer?",
+  "habit": "você tem horários fracos de terça e quarta à tarde"
+ },
+ {
+  "id": "P011",
+  "name": "Nora",
+  "age": 30,
+  "segment": "Autônomo de beleza ou massagem",
+  "income": 31000,
+  "behaviour": "Agenda no caderno e WhatsApp",
+  "behaviour_how": "Anota à mão e chama clientes por mensagem.",
+  "objection": "E se a pessoa reservar e não aparecer?",
+  "habit": "você controla os custos do mês numa planilha"
+ },
+ {
+  "id": "P012",
+  "name": "Noah",
+  "age": 49,
+  "segment": "Dono de arena ou quadra",
+  "income": 121000,
+  "behaviour": "Posta vaga nos stories",
+  "behaviour_how": "Publica 'horário disponível hoje' no Instagram e no status.",
+  "objection": "Meu cliente fixo vai querer o desconto também",
+  "habit": "você tem horários fracos de terça e quarta à tarde"
+ },
+ {
+  "id": "P013",
+  "name": "Yara",
+  "age": 27,
+  "segment": "Autônomo de beleza ou massagem",
+  "income": 32000,
+  "behaviour": "Agenda no caderno e WhatsApp",
+  "behaviour_how": "Anota à mão e chama clientes por mensagem.",
+  "objection": "Quem pega desconto de última hora não volta",
+  "habit": "você controla os custos do mês numa planilha"
+ },
+ {
+  "id": "P014",
+  "name": "Seth",
+  "age": 51,
+  "segment": "Autônomo de beleza ou massagem",
+  "income": 30000,
+  "behaviour": "Desconfiado de app novo",
+  "behaviour_how": "Já pagou por sistema que não trouxe cliente.",
+  "objection": "Os stories já fazem isso de graça",
+  "habit": "um cliente cancelou hoje em cima da hora"
+ },
+ {
+  "id": "P015",
+  "name": "Callum",
+  "age": 37,
+  "segment": "Dono de arena ou quadra",
+  "income": 124000,
+  "behaviour": "Agenda no caderno e WhatsApp",
+  "behaviour_how": "Anota à mão e chama clientes por mensagem.",
+  "objection": "Quem pega desconto de última hora não volta",
+  "habit": "um cliente cancelou hoje em cima da hora"
+ },
+ {
+  "id": "P016",
+  "name": "Tess",
+  "age": 36,
+  "segment": "Salão ou estética com equipe",
+  "income": 167000,
+  "behaviour": "Agenda no caderno e WhatsApp",
+  "behaviour_how": "Anota à mão e chama clientes por mensagem.",
+  "objection": "Quem pega desconto de última hora não volta",
+  "habit": "você controla os custos do mês numa planilha"
+ },
+ {
+  "id": "P017",
+  "name": "Zara",
+  "age": 37,
+  "segment": "Autônomo de beleza ou massagem",
+  "income": 41000,
+  "behaviour": "Contra desconto",
+  "behaviour_how": "Acha que desconto ensina o cliente a esperar e desvaloriza o serviço.",
+  "objection": "Meu cliente fixo vai querer o desconto também",
+  "habit": "um cliente cancelou hoje em cima da hora"
+ },
+ {
+  "id": "P018",
+  "name": "Elle",
+  "age": 46,
+  "segment": "Salão ou estética com equipe",
+  "income": 68000,
+  "behaviour": "Posta vaga nos stories",
+  "behaviour_how": "Publica 'horário disponível hoje' no Instagram e no status.",
+  "objection": "Quem pega desconto de última hora não volta",
+  "habit": "um cliente cancelou hoje em cima da hora"
+ },
+ {
+  "id": "P019",
+  "name": "Kira",
+  "age": 31,
+  "segment": "Autônomo de beleza ou massagem",
+  "income": 66000,
+  "behaviour": "Usa Fresha ou Booksy",
+  "behaviour_how": "Já paga ou usa um sistema de agenda com marketplace.",
+  "objection": "A agenda que eu uso já tem promoção",
+  "habit": "você tem horários fracos de terça e quarta à tarde"
+ },
+ {
+  "id": "P020",
+  "name": "Clara",
+  "age": 30,
+  "segment": "Dono de arena ou quadra",
+  "income": 216000,
+  "behaviour": "Agenda no caderno e WhatsApp",
+  "behaviour_how": "Anota à mão e chama clientes por mensagem.",
+  "objection": "Meu cliente fixo vai querer o desconto também",
+  "habit": "um cliente cancelou hoje em cima da hora"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Quando fura um horário eu mando mensagem pras minhas clientes no WhatsApp, de graça. Um serviço que ainda está juntando gente cadastrada não me garante ninguém perto, e quem pega desconto de última hora não volta.",
+  "objection": "Não sei se vai ter alguém cadastrado perto de mim pra receber o aviso, e tenho medo de atrair só caçadora de desconto que some depois.",
+  "would_change_my_mind": "Ver que já tem bastante gente cadastrada no meu bairro procurando meu tipo de serviço, e que algumas delas voltam pagando o preço normal.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 70
+}

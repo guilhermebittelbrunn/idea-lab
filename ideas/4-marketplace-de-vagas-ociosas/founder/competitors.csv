@@ -1,0 +1,13 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+Fresha,direct,https://www.fresha.com/pricing,Brasil e internacional,R$ 39.95/mês por profissional,Agenda + marketplace + oferta de última hora,,,,2026-12-23
+Booksy,direct,https://biz.booksy.com/pt-br/precos,Brasil e internacional,R$ 99.99/mês + impostos,Agenda + marketplace + lista de espera,,,52 mil no app de clientes,2026-12-23
+Boona,direct,https://boona.app/,web em português,US$ 2/mês + US$ 1 por funcionário,Vaga com desconto na página de reservas,,,,2026-12-23
+Noteagenda,direct,https://noteagenda.com.br/detalhes,Brasil,não conferido,Condição especial para horários ociosos com resposta por WhatsApp,,,,2026-12-25
+Lately,direct,https://apps.apple.com/us/app/id6758861104,Los Angeles,grátis para o consumidor,Vagas do mesmo dia com desconto,,,11,2026-12-23
+Partiu Play,indirect,https://www.partiuplay.com.br/software-para-aluguel-de-quadras,Brasil (quadras),R$ 139.90/mês,Sistema de quadras com cupom para horário ocioso,,,,2026-12-23
+Atacante,indirect,https://atacante.app/sistema-para-society/,Brasil (campos),não conferido,Sistema de gestão com campanhas para horário ocioso,,,,2026-12-25
+Treatwell,indirect,https://whito.co.uk/beauty-salons/treatwell-cost-salons-uk/,Europa,35% na primeira reserva de cliente novo (análise de terceiro),Marketplace de beleza com ofertas de última hora,,,,2026-12-23
+Playtomic,indirect,https://cal.com/blog/best-padel-booking-software,Europa e EUA (raquete),de €59 a €279/mês (terceiro),Sistema de clube + marketplace,,,,2026-12-25
+EspelhoPro,indirect,https://espelhopro.com.br/,Brasil,R$ 69.90/mês,Desconto automático por horário,,,,2026-12-23
+wendaa,substitute,https://wendaa.com.br/,Brasil,R$ 30/mês,Imagem com horários vagos + lista de espera,,,,2026-12-23
+Stories e grupos do WhatsApp,substitute,https://www.whatsapp.com/,todos,grátis,Divulgar a vaga para quem já segue,,,,2026-12-25

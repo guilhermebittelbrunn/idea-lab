@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "Testo porque só pago depois que o primeiro horário for preenchido, e já posto no Instagram quase todo dia, então o link não me dá trabalho. Se não trouxer cliente novo, cancelo logo.",
+  "objection": "Quem pega desconto de última hora não volta. E com o serviço começando agora na cidade, acho que quem vai reservar é meu próprio seguidor, pagando menos pelo que pagaria cheio.",
+  "would_change_my_mind": "Se os R$ 59 fossem cobrados mesmo quando quem reserva é cliente que já é meu e veio pelo meu link, eu não entrava.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já tenho sistema de agenda com marketplace, e esse serviço ainda está juntando gente na minha cidade. Como o pagamento é direto comigo, nada impede a pessoa de reservar a quadra com desconto na terça à tarde e não aparecer.",
+  "objection": "E se a pessoa reservar e não aparecer? Sem sinal pago na hora, perco o horário e ainda bloqueio outro cliente.",
+  "would_change_my_mind": "Cobrar um sinal por Pix na reserva, que fica comigo se a pessoa faltar.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 89,
+  "price_too_expensive": 149
+}

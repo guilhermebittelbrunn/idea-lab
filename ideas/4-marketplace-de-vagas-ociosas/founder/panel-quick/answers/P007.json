@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Já paguei por sistema que não me trouxe um cliente, e esse aqui ainda está formando a base na minha cidade. Na quarta à tarde, aviso para meia dúzia de cadastrados não enche quadra, e o horário fraco eu já divulgo no grupo do WhatsApp de graça.",
+  "objection": "E se a pessoa reservar e não aparecer? O pagamento é direto comigo, não vi nada de sinal ou garantia, então perco o horário e ainda dei desconto.",
+  "would_change_my_mind": "Reserva só valer com sinal pago por Pix na hora, para o furo não sair do meu bolso.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 69,
+  "price_too_expensive": 100
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A agenda que eu uso já tem promoção e marketplace. Com o cancelamento de hoje eu resolvo ali mesmo ou chamo cliente no WhatsApp, sem mais um lugar para publicar horário e controlar.",
+  "objection": "A base ainda está se formando, então acho que ninguém perto de mim vai receber o aviso a tempo, e se alguém reservar por fora posso acabar com o horário marcado duas vezes, porque não conversa com a minha agenda.",
+  "would_change_my_mind": "Ver que já tem bastante gente cadastrada no meu bairro, gente nova que não é minha cliente, preenchendo horário no mesmo dia.",
+  "price_too_cheap": 15,
+  "price_cheap": 35,
+  "price_expensive": 70,
+  "price_too_expensive": 110
+}

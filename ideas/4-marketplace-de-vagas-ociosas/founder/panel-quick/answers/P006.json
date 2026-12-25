@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Quando sobra horário eu já posto nos stories e no status de graça, e a agenda que eu uso já tem promoção. Não vou pagar R$ 59 todo mês e cuidar de mais um lugar para publicar vaga.",
+  "objection": "O serviço está começando e ainda não tem gente cadastrada perto de mim, então o aviso pode não chegar em ninguém e quem vai acabar reservando é cliente minha, pelo link que eu mesmo postei, e ainda com desconto.",
+  "would_change_my_mind": "Ver que já tem um bom número de pessoas no meu bairro pedindo os serviços do meu salão e que elas preenchem horário com cliente nova, não com quem já é minha.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 59,
+  "price_too_expensive": 99
+}
