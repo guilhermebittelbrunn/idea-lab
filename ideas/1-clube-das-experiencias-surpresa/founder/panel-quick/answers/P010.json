@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho pouco e cortei lazer este ano; R$ 129 por mês, preso por 3 meses, são quase R$ 390 que não vou comprometer numa coisa que nem sei o que é.",
+  "objection": "Vão me dar vaga ruim em horário vazio, e o clube é novo, sem nenhuma avaliação pra me mostrar o contrário.",
+  "would_change_my_mind": "Um mês avulso, sem permanência, por uns R$ 60, com horário de fim de semana garantido.",
+  "price_too_cheap": 30,
+  "price_cheap": 55,
+  "price_expensive": 80,
+  "price_too_expensive": 110
+}

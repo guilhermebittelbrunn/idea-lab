@@ -1,0 +1,79 @@
+{
+ "n": 20,
+ "seed": 420932,
+ "customer": {
+  "business": "Clube de experiências surpresa por assinatura em São Paulo",
+  "target": "adultos de 25 a 45 anos em São Paulo, com renda para lazer pago todo mês, que querem sair da rotina sem pesquisar nem reservar (idade e renda são hipótese)",
+  "segments": [
+   {
+    "name": "casal sem filhos",
+    "share": 0.4,
+    "income": [
+     7000,
+     20000
+    ]
+   },
+   {
+    "name": "solteiro que sairia sozinho",
+    "share": 0.3,
+    "income": [
+     5000,
+     14000
+    ]
+   },
+   {
+    "name": "duplas de amigos",
+    "share": 0.15,
+    "income": [
+     5000,
+     12000
+    ]
+   },
+   {
+    "name": "casal com filhos pequenos",
+    "share": 0.15,
+    "income": [
+     9000,
+     22000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "cortou lazer este ano",
+    "share": 0.3,
+    "how": "reduziu gasto com lazer nos últimos 12 meses e revisa assinaturas"
+   },
+   {
+    "name": "escolhe na hora",
+    "share": 0.2,
+    "how": "gosta de decidir o que fazer e acha o programa em Sympla, Fever ou Instagram"
+   },
+   {
+    "name": "quer novidade",
+    "share": 0.2,
+    "how": "fica entediado com os mesmos programas e paga por coisa nova"
+   },
+   {
+    "name": "lê avaliações",
+    "share": 0.15,
+    "how": "só compra depois de ver avaliação de quem já usou"
+   },
+   {
+    "name": "agenda imprevisível",
+    "share": 0.15,
+    "how": "trabalha em horário variável e remarca muito"
+   }
+  ],
+  "objections": [
+   "não sei o que vou receber",
+   "o horário pode cair num dia que não posso",
+   "R$ 129 por mês é caro para uma coisa só",
+   "vão me dar vaga ruim em horário vazio",
+   "consigo marcar por conta própria pagando só quando quero",
+   "tenho medo de não conseguir cancelar",
+   "o Sesc tem oficina de graça"
+  ]
+ },
+ "pitch": "Clube de experiências surpresa em São Paulo: todo mês reservamos, já paga, uma experiência que você ainda não fez (cerâmica, escalada, degustação, cozinha, fotografia).\nPlano Individual: R$ 129 por mês. Plano Dupla (casal ou amigos, duas vagas): R$ 249 por mês. Permanência mínima de 3 meses.\nVocê informa bairro, dias livres, alergias e o que não quer. Uma semana antes recebe data, região, como se vestir e uma pista; na véspera, o lugar.\nUma troca grátis por mês antes da revelação. Vaga confirmada pelo parceiro antes de revelar. Cancelamento em um clique depois dos 3 meses.\nClube novo, ainda sem avaliações."
+}

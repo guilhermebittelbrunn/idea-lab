@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho pouco e minha agenda muda toda hora. R$ 249 por mês em dupla, preso por 3 meses, é arriscado demais pra algo que eu posso marcar sozinho e pagar só quando der.",
+  "objection": "Se meu horário mudar depois da revelação, ou em cima da hora, perco o que paguei, e ainda tenho que continuar pagando os 3 meses.",
+  "would_change_my_mind": "Pagar avulso, sem permanência mínima, com remarcação grátis até a véspera.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 90,
+  "price_too_expensive": 130
+}

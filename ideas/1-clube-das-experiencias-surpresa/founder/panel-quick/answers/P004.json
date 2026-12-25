@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Cortei lazer este ano e não vou assumir R$ 129 por mês com três meses amarrados, no mínimo R$ 387. Consigo marcar por conta própria e pagar só quando quero.",
+  "objection": "Fico preso pagando três meses de um clube sem nenhuma avaliação, sem saber o que vou fazer nem se vale o preço, e num mês apertado não posso sair.",
+  "would_change_my_mind": "Poder comprar uma experiência avulsa, sem permanência mínima, por até uns R$ 80.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 90,
+  "price_too_expensive": 120
+}

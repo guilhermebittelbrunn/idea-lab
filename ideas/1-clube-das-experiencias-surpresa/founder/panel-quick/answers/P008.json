@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho pouco e R$ 249 por mês pra nós dois, com três meses presos, não cabe. Se eu quero fazer uma oficina, o Sesc tem de graça ou bem barata.",
+  "objection": "É um clube novo, sem nenhuma avaliação, e eu teria que pagar pelo menos três meses sem saber se as experiências prestam. Não compro sem ver quem já usou.",
+  "would_change_my_mind": "Ver avaliações de gente que já participou e poder testar um mês só, sem fidelidade, por um preço bem menor.",
+  "price_too_cheap": 40,
+  "price_cheap": 79,
+  "price_expensive": 130,
+  "price_too_expensive": 180
+}

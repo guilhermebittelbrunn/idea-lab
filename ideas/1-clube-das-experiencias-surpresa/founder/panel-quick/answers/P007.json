@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Ganho uns 12 mil dólares por ano e R$ 129 todo mês, preso por 3 meses, é muito pra mim num clube que ninguém avaliou ainda. Gosto de novidade, mas não quero pagar pra descobrir que caí num horário que ninguém queria.",
+  "objection": "Vão me dar vaga ruim em horário vazio, numa experiência fraca, e eu já vou estar amarrado por 3 meses.",
+  "would_change_my_mind": "Poder testar um único mês, sem permanência, sabendo que a vaga é em horário bom, tipo sábado.",
+  "price_too_cheap": 39,
+  "price_cheap": 79,
+  "price_expensive": 109,
+  "price_too_expensive": 150
+}

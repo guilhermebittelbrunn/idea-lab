@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Não vi avaliação de ninguém e não sei o que vou receber. Pra mim e meu parceiro são R$ 249 por mês, no mínimo R$ 747 em três meses, e não arrisco isso num clube que acabou de começar.",
+  "objection": "Não sei o que vou receber nem se o lugar é bom, e se a primeira for ruim ainda fico presa mais dois meses pagando.",
+  "would_change_my_mind": "Ver avaliações com foto de quem já participou, mostrando que experiências foram e se valeram o preço.",
+  "price_too_cheap": 50,
+  "price_cheap": 80,
+  "price_expensive": 120,
+  "price_too_expensive": 160
+}

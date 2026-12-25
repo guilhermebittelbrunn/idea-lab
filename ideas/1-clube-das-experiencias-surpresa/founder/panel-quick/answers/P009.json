@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A ideia me anima porque ando enjoada dos mesmos rolês, mas ganho pouco e a dupla seriam R$ 249 por mês, com no mínimo R$ 747 presos num clube sem nenhuma avaliação.",
+  "objection": "Tenho medo de não conseguir cancelar: são 3 meses obrigatórios antes de saber se as experiências valem o que pago.",
+  "would_change_my_mind": "Poder testar um único mês, sem permanência mínima, cancelando quando quiser.",
+  "price_too_cheap": 50,
+  "price_cheap": 79,
+  "price_expensive": 119,
+  "price_too_expensive": 160
+}

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Olivia",
+  "age": 43,
+  "segment": "duplas de amigos",
+  "income": 6000,
+  "behaviour": "escolhe na hora",
+  "behaviour_how": "gosta de decidir o que fazer e acha o programa em Sympla, Fever ou Instagram",
+  "objection": "vão me dar vaga ruim em horário vazio",
+  "habit": ""
+ },
+ {
+  "id": "P002",
+  "name": "Mateo",
+  "age": 28,
+  "segment": "solteiro que sairia sozinho",
+  "income": 9000,
+  "behaviour": "cortou lazer este ano",
+  "behaviour_how": "reduziu gasto com lazer nos últimos 12 meses e revisa assinaturas",
+  "objection": "não sei o que vou receber",
+  "habit": ""
+ },
+ {
+  "id": "P003",
+  "name": "Sofia",
+  "age": 29,
+  "segment": "casal sem filhos",
+  "income": 13000,
+  "behaviour": "lê avaliações",
+  "behaviour_how": "só compra depois de ver avaliação de quem já usou",
+  "objection": "não sei o que vou receber",
+  "habit": ""
+ },
+ {
+  "id": "P004",
+  "name": "Ezra",
+  "age": 37,
+  "segment": "solteiro que sairia sozinho",
+  "income": 6000,
+  "behaviour": "cortou lazer este ano",
+  "behaviour_how": "reduziu gasto com lazer nos últimos 12 meses e revisa assinaturas",
+  "objection": "consigo marcar por conta própria pagando só quando quero",
+  "habit": ""
+ },
+ {
+  "id": "P005",
+  "name": "Alma",
+  "age": 40,
+  "segment": "casal sem filhos",
+  "income": 18000,
+  "behaviour": "quer novidade",
+  "behaviour_how": "fica entediado com os mesmos programas e paga por coisa nova",
+  "objection": "vão me dar vaga ruim em horário vazio",
+  "habit": ""
+ },
+ {
+  "id": "P006",
+  "name": "Tess",
+  "age": 38,
+  "segment": "casal com filhos pequenos",
+  "income": 15000,
+  "behaviour": "agenda imprevisível",
+  "behaviour_how": "trabalha em horário variável e remarca muito",
+  "objection": "vão me dar vaga ruim em horário vazio",
+  "habit": ""
+ },
+ {
+  "id": "P007",
+  "name": "Grace",
+  "age": 33,
+  "segment": "solteiro que sairia sozinho",
+  "income": 12000,
+  "behaviour": "quer novidade",
+  "behaviour_how": "fica entediado com os mesmos programas e paga por coisa nova",
+  "objection": "vão me dar vaga ruim em horário vazio",
+  "habit": ""
+ },
+ {
+  "id": "P008",
+  "name": "Isla",
+  "age": 39,
+  "segment": "casal sem filhos",
+  "income": 19000,
+  "behaviour": "lê avaliações",
+  "behaviour_how": "só compra depois de ver avaliação de quem já usou",
+  "objection": "o Sesc tem oficina de graça",
+  "habit": ""
+ },
+ {
+  "id": "P009",
+  "name": "Selin",
+  "age": 31,
+  "segment": "duplas de amigos",
+  "income": 9000,
+  "behaviour": "quer novidade",
+  "behaviour_how": "fica entediado com os mesmos programas e paga por coisa nova",
+  "objection": "tenho medo de não conseguir cancelar",
+  "habit": ""
+ },
+ {
+  "id": "P010",
+  "name": "Seth",
+  "age": 39,
+  "segment": "solteiro que sairia sozinho",
+  "income": 6000,
+  "behaviour": "cortou lazer este ano",
+  "behaviour_how": "reduziu gasto com lazer nos últimos 12 meses e revisa assinaturas",
+  "objection": "vão me dar vaga ruim em horário vazio",
+  "habit": ""
+ },
+ {
+  "id": "P011",
+  "name": "Theo",
+  "age": 36,
+  "segment": "casal sem filhos",
+  "income": 7000,
+  "behaviour": "agenda imprevisível",
+  "behaviour_how": "trabalha em horário variável e remarca muito",
+  "objection": "consigo marcar por conta própria pagando só quando quero",
+  "habit": ""
+ },
+ {
+  "id": "P012",
+  "name": "Levi",
+  "age": 35,
+  "segment": "casal sem filhos",
+  "income": 8000,
+  "behaviour": "quer novidade",
+  "behaviour_how": "fica entediado com os mesmos programas e paga por coisa nova",
+  "objection": "R$ 129 por mês é caro para uma coisa só",
+  "habit": ""
+ },
+ {
+  "id": "P013",
+  "name": "Darius",
+  "age": 27,
+  "segment": "casal sem filhos",
+  "income": 16000,
+  "behaviour": "lê avaliações",
+  "behaviour_how": "só compra depois de ver avaliação de quem já usou",
+  "objection": "o horário pode cair num dia que não posso",
+  "habit": ""
+ },
+ {
+  "id": "P014",
+  "name": "Maya",
+  "age": 39,
+  "segment": "casal com filhos pequenos",
+  "income": 21000,
+  "behaviour": "escolhe na hora",
+  "behaviour_how": "gosta de decidir o que fazer e acha o programa em Sympla, Fever ou Instagram",
+  "objection": "consigo marcar por conta própria pagando só quando quero",
+  "habit": ""
+ },
+ {
+  "id": "P015",
+  "name": "Tariq",
+  "age": 28,
+  "segment": "casal com filhos pequenos",
+  "income": 18000,
+  "behaviour": "cortou lazer este ano",
+  "behaviour_how": "reduziu gasto com lazer nos últimos 12 meses e revisa assinaturas",
+  "objection": "R$ 129 por mês é caro para uma coisa só",
+  "habit": ""
+ },
+ {
+  "id": "P016",
+  "name": "Beatriz",
+  "age": 33,
+  "segment": "solteiro que sairia sozinho",
+  "income": 8000,
+  "behaviour": "escolhe na hora",
+  "behaviour_how": "gosta de decidir o que fazer e acha o programa em Sympla, Fever ou Instagram",
+  "objection": "o Sesc tem oficina de graça",
+  "habit": ""
+ },
+ {
+  "id": "P017",
+  "name": "Iris",
+  "age": 41,
+  "segment": "casal sem filhos",
+  "income": 18000,
+  "behaviour": "escolhe na hora",
+  "behaviour_how": "gosta de decidir o que fazer e acha o programa em Sympla, Fever ou Instagram",
+  "objection": "não sei o que vou receber",
+  "habit": ""
+ },
+ {
+  "id": "P018",
+  "name": "Andre",
+  "age": 33,
+  "segment": "solteiro que sairia sozinho",
+  "income": 14000,
+  "behaviour": "cortou lazer este ano",
+  "behaviour_how": "reduziu gasto com lazer nos últimos 12 meses e revisa assinaturas",
+  "objection": "não sei o que vou receber",
+  "habit": ""
+ },
+ {
+  "id": "P019",
+  "name": "Harper",
+  "age": 42,
+  "segment": "casal sem filhos",
+  "income": 8000,
+  "behaviour": "cortou lazer este ano",
+  "behaviour_how": "reduziu gasto com lazer nos últimos 12 meses e revisa assinaturas",
+  "objection": "o Sesc tem oficina de graça",
+  "habit": ""
+ },
+ {
+  "id": "P020",
+  "name": "Marco",
+  "age": 31,
+  "segment": "duplas de amigos",
+  "income": 5000,
+  "behaviour": "agenda imprevisível",
+  "behaviour_how": "trabalha em horário variável e remarca muito",
+  "objection": "consigo marcar por conta própria pagando só quando quero",
+  "habit": ""
+ }
+]
