@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Prefiro um álbum impresso, que fica em casa. Quando os parentes pedem pra ver, mostro no celular ou mando umas fotos no grupo, e não vou pagar por um link além do álbum que já mando fazer.",
+  "objection": "É um link que não sei se vai existir daqui a uns anos, e o que eu guardo mesmo é o álbum na estante.",
+  "would_change_my_mind": "Se o mesmo pagamento me desse um fotolivro impresso, ou pelo menos um arquivo pronto pra imprimir, já organizado por dia e com o mapa.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 50
+}

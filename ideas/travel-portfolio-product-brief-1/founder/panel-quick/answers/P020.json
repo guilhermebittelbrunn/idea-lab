@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já registrei a viagem no caminho num app grátis e minha família vê as fotos pelo grupo do WhatsApp. Não vou juntar, escolher e subir tudo de novo para pagar US$ 14,99.",
+  "objection": "Vai dar trabalho juntar e escolher as fotos espalhadas nos dois celulares, e no fim fica parecido com o que o app grátis já me dá.",
+  "would_change_my_mind": "Se a página se montasse quase sozinha, puxando as fotos dos dois celulares e escolhendo as melhores, sem eu ter que fazer a seleção.",
+  "price_too_cheap": 2,
+  "price_cheap": 6,
+  "price_expensive": 12,
+  "price_too_expensive": 20
+}

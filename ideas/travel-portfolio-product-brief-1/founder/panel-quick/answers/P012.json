@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Tenho milhares de fotos misturadas e nunca organizei. Ter que escolher, subir e legendar é justamente a parte que eu largo no meio, e para a família ver eu mostro no celular ou mando um álbum grátis.",
+  "objection": "Vai dar trabalho juntar e escolher as fotos, ainda mais com metade delas no celular da outra pessoa, e o Google Fotos já faz álbum com link de graça.",
+  "would_change_my_mind": "Se eu jogasse todas as fotos de uma vez e o site escolhesse as melhores e montasse a página sozinho, sem eu ter que separar nada.",
+  "price_too_cheap": 3,
+  "price_cheap": 7,
+  "price_expensive": 15,
+  "price_too_expensive": 25
+}

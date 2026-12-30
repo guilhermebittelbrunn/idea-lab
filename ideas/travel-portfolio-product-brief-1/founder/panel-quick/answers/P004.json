@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already logged the trip as we went on a free app and the family sees the pictures on our WhatsApp group. Paying $14.99 to upload them all again doesn't make sense to me.",
+  "objection": "I don't want to upload photos of my kids to a site I've never heard of, and leaving it off Google doesn't tell me who else can see them or how long they're kept.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 2,
+  "price_cheap": 5,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

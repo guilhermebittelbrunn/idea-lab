@@ -1,0 +1,139 @@
+{
+ "business": "Travel Portfolio: página privada de uma viagem, com mapa e linha do tempo, paga por viagem",
+ "seed": 293192,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Brasil: casal pós lua de mel ou primeira viagem internacional",
+   6,
+   0.0
+  ],
+  [
+   "EUA: família com filhos pós férias",
+   3,
+   0.0
+  ],
+  [
+   "Brasil: família com filhos pós férias",
+   4,
+   0.0
+  ],
+  [
+   "México ou Espanha: casal ou família",
+   3,
+   0.0
+  ],
+  [
+   "EUA: casal pós lua de mel ou viagem grande",
+   4,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Posta no Instagram",
+   4,
+   0.0
+  ],
+  [
+   "Deixa as fotos no Google Fotos ou iCloud",
+   6,
+   0.0
+  ],
+  [
+   "Já usa Polarsteps ou diário de viagem grátis",
+   3,
+   0.0
+  ],
+  [
+   "Sempre promete organizar e não organiza",
+   3,
+   0.0
+  ],
+  [
+   "Faz fotolivro impresso",
+   4,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $29,000",
+   6,
+   0.0
+  ],
+  [
+   "$29,000 to $49,000",
+   7,
+   0.0
+  ],
+  [
+   "$49,000 and up",
+   7,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   18,
+   [
+    "Eu já posto carrossel e deixo nos destaques, pra mim a viagem tá registrada. Quando parente pede, mostro no celular ou mando no grupo, e não vou pagar R$ 34,90 pra isso.",
+    "Eu crio o álbum no Google Fotos, mando o link no grupo da família e pronto. Pagar R$ 34,90 por uma página que o pessoal vai abrir uma vez não faz sentido pra mim, e o Polarsteps já faz mapa e linha do tempo de graça."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "convenience",
+   1,
+   [
+    "Tenho milhares de fotos misturadas e nunca organizei. Ter que escolher, subir e legendar é justamente a parte que eu largo no meio, e para a família ver eu mostro no celular ou mando um álbum grátis."
+   ],
+   [
+    "P012"
+   ]
+  ],
+  [
+   "need",
+   1,
+   [
+    "O Google Fotos já me dá álbum com link de graça, e quando quero guardar a viagem de verdade eu mando imprimir o fotolivro. Não vejo motivo para pagar R$ 34,90 por uma página no meio do caminho."
+   ],
+   [
+    "P017"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Ver uma página pronta de alguém que eu conheço, com garantia clara de que as fotos ficam privadas, não são usadas pra nada e que posso apagar tudo quando quiser.",
+  "Juntar sozinho as fotos do meu celular e do meu marido e entregar a página pronta em poucos minutos, com garantia de que ela fica no ar por muitos anos.",
+  "Garantia clara de que a página fica no ar por muitos anos e que dá pra baixar uma cópia dela pra guardar comigo.",
+  "Se eu jogasse todas as fotos da viagem de uma vez e o site escolhesse as boas, tirasse as repetidas e montasse a página pronta, só pra eu conferir e mandar.",
+  "Ver a página da minha própria viagem pronta, puxando o que já tenho sem subir e legendar tudo de novo, e ficar claramente melhor que o álbum grátis, com o link no ar por tempo garantido.",
+  "Se as fotos dos dois celulares e do grupo entrassem sozinhas, já escolhidas, e a página ficasse pronta em poucos minutos.",
+  "Uma empresa conhecida ou indicada por alguém de confiança, deixando claro que as fotos são privadas, não são usadas pra mais nada e que eu apago tudo quando quiser.",
+  "If the same purchase also turned the page into a printed photo book delivered to my house.",
+  "Se o mesmo pagamento me desse um fotolivro impresso, ou pelo menos um arquivo pronto pra imprimir, já organizado por dia e com o mapa.",
+  "If the same purchase also got me a printed photo book of the trip, ready to order with no extra layout work.",
+  "Se eu jogasse todas as fotos de uma vez e o site escolhesse as melhores e montasse a página sozinho, sem eu ter que separar nada.",
+  "O site puxar sozinho as fotos do meu Google Fotos ou iCloud, junto com as do outro celular, já escolher as melhores e montar a página pronta em uns 5 minutos.",
+  "If it pulled the photos from both our phones and picked the best ones for me, so a finished page with the map showed up in a few minutes before I paid anything.",
+  "If it picked the best photos out of my whole camera roll for me, so the page was nearly done without me sorting anything.",
+  "Se os mesmos R$ 34,90 dessem também o fotolivro já montado, com os dias e o mapa, pronto para eu mandar imprimir.",
+  "Se o mesmo pagamento virasse também o fotolivro montado sozinho, por dia e com mapa, pronto para mandar imprimir.",
+  "Ser de uma empresa que eu conheça e confie, com garantia clara de privacidade e de que posso apagar tudo quando quiser.",
+  "Se o mesmo trabalho de escolher as fotos já deixasse pronto o fotolivro impresso, com garantia de que a página continua no ar por muitos anos.",
+  "Se a página se montasse quase sozinha, puxando as fotos dos dois celulares e escolhendo as melhores, sem eu ter que fazer a seleção."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

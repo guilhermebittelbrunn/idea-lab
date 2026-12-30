@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Eu já posto carrossel e deixo nos destaques, pra mim a viagem tá registrada. Quando parente pede, mostro no celular ou mando no grupo, e não vou pagar R$ 34,90 pra isso.",
+  "objection": "Não quero subir foto dos meus filhos num site que eu nunca ouvi falar; nem sei quem guarda essas fotos nem por quanto tempo a página fica no ar.",
+  "would_change_my_mind": "Ver uma página pronta de alguém que eu conheço, com garantia clara de que as fotos ficam privadas, não são usadas pra nada e que posso apagar tudo quando quiser.",
+  "price_too_cheap": 7,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}
