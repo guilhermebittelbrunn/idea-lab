@@ -5,19 +5,18 @@ status: proposed
 etapa: idea
 veredito: continue
 data: 2026-12-30
-resumo: "Rascunho escrito, falta escolher o público: página de viagem com tema, mapa e linha do tempo, paga por viagem. O Polarsteps faz quase tudo de graça para mais de 20 milhões de viajantes, e o MIRA Stories cobra US$ 19 por três viagens."
+resumo: "Rascunho pronto: página de viagem com tema, mapa e linha do tempo, para casais e famílias, paga por viagem. O Polarsteps faz quase tudo de graça para mais de 20 milhões de viajantes, e o MIRA Stories cobra US$ 19 por três viagens."
 ---
 
 # Travel Portfolio
 
-> **Etapa:** Rascunhos (`/idea`) · **Resultado:** Rascunho escrito, com uma pergunta em aberto · 2026-12-30
+> **Etapa:** Rascunhos (`/idea`) · **Resultado:** Rascunho pronto para a Triagem · 2026-12-30
 >
-> Rascunho escrito, falta escolher o público: página de viagem com tema, mapa e linha do tempo, paga por viagem. O
+> Rascunho pronto: página de viagem com tema, mapa e linha do tempo, para casais e famílias, paga por viagem. O
 > Polarsteps faz quase tudo de graça para mais de 20 milhões de viajantes, e o MIRA Stories cobra US$ 19 por três
 > viagens.
 >
-> **Próximo passo:** responder no board quem é o primeiro público. Depois, a Triagem confere se alguém paga por
-> viagem tendo o Polarsteps de graça.
+> **Próximo passo:** a Triagem confere se casais e famílias pagam por viagem tendo o Polarsteps de graça.
 
 > Para casais e famílias que voltaram de uma viagem marcante e deixaram as fotos espalhadas pelo celular: eles sobem
 > as fotos e recebem uma página da viagem, com visual próprio, mapa e linha do tempo, para guardar e mandar por link.
@@ -25,7 +24,8 @@ resumo: "Rascunho escrito, falta escolher o público: página de viagem com tema
 "Travel Portfolio" é nome de trabalho. O nome visível sai do `/brand`.
 
 O pedido chegou cortado: termina em "Estrutura comercial inicial sugerida:", sem os pacotes e os preços do Trip Pass.
-Os valores da seção "Monetização hipotética" são deste rascunho, não de quem pediu.
+Os valores da seção "Monetização hipotética" são deste rascunho, não de quem pediu. Se os pacotes originais aparecerem
+num comentário do card, o `/monetize` parte deles.
 
 ## Problema
 
@@ -48,16 +48,18 @@ que a família abra no navegador.
 
 ## Público
 
-O pedido lista cinco públicos: quem gosta de viajar, casais, famílias, grupos de amigos e quem valoriza organização
-visual. Eles compram por motivos diferentes, e o primeiro público muda o produto. Por isso a escolha virou pergunta no
-board.
+**Casais e famílias que querem guardar uma viagem marcante já feita:** lua de mel, primeira viagem internacional,
+férias com os filhos. Quem pediu a ideia escolheu este público no board em 2026-12-30, entre os cinco que o pedido lista.
+O pagamento único por viagem combina com quem quer guardar uma viagem específica.
 
-Este rascunho segue a leitura recomendada: **casais e famílias que querem guardar uma viagem marcante já feita** (lua
-de mel, primeira viagem internacional, férias com os filhos). O pagamento único por viagem combina com quem quer
-guardar uma viagem específica. Quem viaja o ano todo registra durante o caminho e já tem o Polarsteps de graça.
+Ficam para depois os viajantes frequentes, que registram durante o caminho e já têm o Polarsteps de graça, e os grupos de
+amigos, que precisariam do envio de fotos por vários participantes.
 
 Quem paga é quem organiza as fotos depois da volta. Os outros participantes, os parentes e os amigos só abrem o link,
 sem conta e sem pagar.
+
+Esse público traz uma obrigação: páginas de família têm fotos de crianças. A Triagem precisa conferir as regras de dados
+de menores (LGPD no Brasil, GDPR na Europa) na seção "Área regulada" da política.
 
 ## Mercados-alvo
 
@@ -84,6 +86,7 @@ O menor produto que resolve:
    local, como foto recebida pelo WhatsApp, ela posiciona à mão.
 3. Escreve um título e um texto curto nos momentos que quiser.
 4. Publica a página da viagem: capa, linha do tempo, mapa e galeria, aberta por link ou QR, com senha opcional.
+   A página nasce fora dos buscadores, porque pode ter fotos de crianças.
 5. As viagens aparecem juntas no portfólio pessoal, que também pode ser compartilhado.
 
 **Vídeo:** o pedido inclui vídeos, mas guardar e transmitir vídeo fica fora do core
@@ -130,6 +133,10 @@ O que sobra é hipótese:
 Contra o MIRA Stories, que já faz página bonita por link com pagamento único, sobram o mapa, a linha do tempo por data,
 o portfólio e os idiomas. O site dele não cita mapa e só aparece em inglês.
 
+Contra o álbum impresso, que também disputa esse dinheiro, a página fica pronta sem esperar gráfica nem frete, aceita
+links de vídeo e chega a todos os parentes de uma vez. Perde num ponto: o álbum é um objeto, fica na estante e não
+depende de um site no ar.
+
 Nada disso é difícil de copiar. A Triagem precisa montar a mesma viagem antiga no Polarsteps grátis e no MIRA grátis e
 dizer o que faltou.
 
@@ -167,6 +174,15 @@ para leitura.
 | [Lovezin](https://lovezin.com/pt) e [Eternize](https://eternize.website/) | R$ 14,99 a R$ 24,99 e R$ 14,90 a R$ 39,90 | Páginas de casal com pagamento único |
 | [Trip Storybook](https://www.tripstorybook.co/) | US$ 199 a US$ 299 por saída, para até 16 pessoas | Vende a operadoras e guias, que entregam a história aos viajantes. Só em inglês |
 
+**O álbum impresso**, a forma paga mais conhecida de guardar uma viagem (consulta em 2026-12-30):
+
+- **Brasil:** na [Phooto](https://www.phooto.com.br/fotolivros), a partir de R$ 24,90 com capa de revista e de R$ 59,90
+  com capa dura. No [FotoRegistro](https://www.fotoregistro.com.br/fotolivros), o Fotolivro Premium sai por R$ 149,90.
+- **EUA:** na [Shutterfly](https://www.shutterfly.com/ideas/how-much-do-photo-books-cost-pricing-guide/), a partir de
+  US$ 24,98 por 20 páginas em capa mole, preço de agosto de 2026.
+
+Esses preços são de álbum de fotos em geral, em papel. Não provam que a mesma pessoa pagaria por uma página.
+
 **De graça:**
 
 - **Polarsteps:** diz ter mais de 20 milhões de viajantes e tem nota 4,8 no
@@ -193,6 +209,8 @@ R$ 5,65 por dólar, fechamento de 22/12/2026
 
 O plano grátis daqui é menor que o do MIRA, que dá 500 fotos na primeira história e cobra cerca de US$ 6,33 por história
 no pacote de três. US$ 14,99 por uma viagem só se sustenta se o mapa, a linha do tempo e o idioma valerem a diferença.
+O Trip Pass custa menos que o álbum de capa dura no Brasil e que o de capa mole nos EUA, mas custa mais que o álbum de
+capa de revista da Phooto (R$ 24,90).
 
 **Por que pagar de novo:** a pessoa viaja outra vez e quer a viagem nova no mesmo portfólio, ao lado das antigas. Quem
 tem viagens guardadas de anos anteriores também pode comprar o pacote logo no começo. Não há fonte de recompra.
@@ -220,8 +238,3 @@ só, e o `/monetize` precisa definir por quanto tempo ela fica no ar.
 A única ideia que passou, o SingMyLove, tem a mesma forma: compra única, emocional, com página aberta por quem ainda não
 usa. Ela passou com Potencial de receita 2 porque a demanda paga era forte, com um concorrente de 23.606 avaliações no
 Trustpilot. Aqui, o concorrente com muitas avaliações é grátis.
-
-## Perguntas em aberto
-
-- **Quem é o primeiro público?** Casais e famílias com uma viagem marcante já feita (recomendado), viajantes frequentes
-  ou grupos de amigos. Dependem da resposta: Público, Solução, Diferencial, Primeiros clientes e Monetização hipotética.
