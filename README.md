@@ -116,7 +116,7 @@ flowchart TD
 | 📱 Telas · gate B | `/screens` | Gerador do kickoff, `frontend-design`, Chrome da máquina | `kickoff.json`, `SCREENS.md`, `DESIGN-PROMPT.md`, `screens/`, `screens-review.md` | — (desenha as telas e manda os prints ao card) |
 | 🐟 Simulação | `/simulate` | MiroFish local, pelo `scripts/mirofish/simulate.mjs` | `simulation.md`, `simulation/` | — (pula quando a política manda) |
 | ⚖️ Decisão · gate C | `/decide` | `founder-plan`, `idea-policy.md` | `decision.md` | — |
-| 🎓 Graduação | `/graduate` | `gh`, kit do agent-board | Fork novo, `outcome.md` | Nome e dono do repositório |
+| 🎓 Graduação | `/graduate` | `gh`, kit do agent-board | Fork novo com backlog, `outcome.md` | Nome, dono e modo de uso |
 
 Os três gates esperam aprovação no board. O resto roda sozinho e só pergunta o que é decisão de produto.
 
@@ -237,7 +237,7 @@ git -C ~/next-boilerplate worktree add --detach ~/.worktrees/next-boilerplate-ma
 1. Dê ao GitHub App do agent-board acesso a este repositório.
 2. Importe o repositório pela tela de importação do agent-board. O `.kanban/board.yml` define as colunas.
 3. Crie um card em Rascunhos com a ideia em texto livre e anexos, se tiver.
-4. Aprove os gates A, B e C quando o card parar neles. A Graduação abre a PR do dossiê, e o merge arquiva
+4. Aprove os gates A, B e C quando o card parar neles. A Graduação abre a PR de partida no repositório do produto, e o merge arquiva
    a ideia na `main`.
 
 ### 💻 Sozinho, no terminal
@@ -340,9 +340,10 @@ não entra neste repositório.
 
 ## 🎓 Do idea-lab para o next-boilerplate
 
-Com veredito `graduate` e a Decisão aprovada, o `/graduate` cria o repositório do produto a partir da
-`main` do next-boilerplate, com o core como `upstream`, e copia o dossiê para onde as ferramentas do core
-já procuram:
+Com veredito `graduate` e a Decisão aprovada, a Graduação pergunta nome, dono e modo de uso e mostra um comando
+(`scripts/new-product-repo.sh`). Você roda o comando, que cria o repositório a partir da `main` do next-boilerplate já
+com a `production`, e responde. Esse passo é seu porque o board não deixa nenhum agent dar push em branch protegida.
+Depois, o `/graduate` copia o dossiê para onde as ferramentas do core já procuram:
 
 | No idea-lab (`ideas/<slug>/`) | No fork | Quem usa |
 | --- | --- | --- |
@@ -351,7 +352,18 @@ já procuram:
 | `founder/` | `founder/` | As skills `founder-*` do fork |
 | `idea.md`, `triage.md`, `market.md`, `pricing.md`, `seo.md`, `brand.md`, `simulation.md`, `decision.md` | `docs/product/research/` | `/kickoff` e as specs da landing, do SEO, dos preços e da marca |
 
-No fork, o `/kickoff --specs` gera o backlog do MVP, e o produto entra no agent-board como um board novo.
+O repositório nasce pronto para desenvolver, numa PR de partida:
+
+- **Backlog:** uma spec por módulo do MVP, já aprovadas, e as cinco da etapa de entrega (segurança, infra,
+  qualidade, documentação e políticas legais), que só entram na fila quando o MVP termina.
+- **Publicação:** a branch `production` já existe, e a Vercel só faz deploy a partir dela. PR e merge na `main` não
+  gastam deploy.
+- **Testes:** cada etapa roda só o que a branch mudou (`pnpm test:changed`), e a suíte completa fica com o CI.
+- **Board:** o kit atual do agent-board, com o prazo de etapa ajustado.
+
+Mergear a PR aprova o backlog. Depois disso, o produto entra no agent-board como um board novo, com as specs na
+ordem das dependências.
+
 A cópia do dossiê que fica aqui é o registro do momento da decisão; a do fork muda junto com o produto.
 
 ## 🔁 Sincronizar com o core
@@ -384,7 +396,7 @@ nelas.
 - Não cria repositório fora do `/graduate`, e no `/graduate` só com veredito `graduate` aprovado na
   Decisão.
 - Não usa Firebase, Vercel, domínio registrado nem serviço pago.
-- Não escreve código de produto: isso começa no fork, com o `/kickoff --specs`.
+- Não escreve código de produto: isso começa no fork, a partir das specs que a Graduação deixa prontas.
 
 ## 📚 Documentação
 
