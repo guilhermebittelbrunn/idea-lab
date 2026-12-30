@@ -24,7 +24,8 @@ stages:
   - key: graduate
     column: Graduação
     command: /graduate
-    model: sonnet
+    # Escreve as specs do MVP no fork, que é o trabalho que mais pesa no resultado do produto.
+    model: opus
     # Sem CI: o board libera o merge de PR sem check. Um check que falha continua bloqueando.
     pullRequest: { draft: false, mergeMethod: squash, requireChecks: false }
 

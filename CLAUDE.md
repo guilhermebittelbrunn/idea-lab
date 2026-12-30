@@ -52,7 +52,7 @@ fica neste arquivo:
 - **Conflito trivial:** não há índice compartilhado. Cada etapa só grava em `ideas/<slug>/`, então duas ideias
   nunca disputam um arquivo. Conflito em `ideas/PORTFOLIO.md` ou `ideas/LESSONS.md` vem de uma branch anterior a
   essa regra: fique com a versão da `main`, apague o `PORTFOLIO.md` e passe a linha da ideia para o
-  `ideas/<slug>/outcome.md` (formato no passo 6 do `/graduate`).
+  `ideas/<slug>/outcome.md` (formato no passo 9 do `/graduate`).
 - **Commits por etapa:** no lugar de "Análise, Develop, Review, Test", cada etapa commita os arquivos que grava
   em `ideas/<slug>/` (tabela "Fluxo"), em `docs(ideas): ...`; correção de etapa anterior vai em commit novo. A
   Graduação commita o `ideas/<slug>/outcome.md`; o fork é outro repositório, com a PR dele.
@@ -91,7 +91,7 @@ Cada card é uma ideia, cada coluna é uma etapa, e cada etapa grava um arquivo 
 | Telas (gate B) | `/screens` | `kickoff.json` (domínio e telas), documentos gerados, `screens/` (HTML e print de cada tela), `screens-review.md` | nada; manda os prints ao card |
 | Simulação | `/simulate` | `simulation.md`, `simulation/` (pergunta, relatório e ids do MiroFish) | nada; pula quando a política manda |
 | Decisão (gate C) | `/decide` | `decision.md` | nada |
-| Graduação | `/graduate` | fork novo, `outcome.md` | nome e dono do repositório |
+| Graduação | `/graduate` | fork novo com o backlog do MVP e da entrega, `outcome.md` | nome, dono e modo de uso (um domínio ou dois) |
 
 Todo comando lê primeiro o veredito mais recente do dossiê (política, seção 3). Ideia morta não gasta
 trabalho, com uma exceção: a que reprovou na Triagem com nota de 21 a 24 é lapidada antes de ir para o arquivo
@@ -113,6 +113,7 @@ O que uma pessoa lê no board (resumo da etapa, bloco "Resumo", perguntas) vem e
 | `core/` | Cópia de `ARCHITECTURE.md`, `DESIGN.md` e `PAYMENTS.md` do core, com o commit em `core/COMMIT`; não edite, rode o sync |
 | `scripts/sync-skills.mjs` | Traz skills, o agente, as regras, o `scripts/kickoff/` e os docs de `core/` do core, e as skills de design do agent-board |
 | `scripts/check-ideas.mjs` | Confere links, JSON, lições e resultados; roda à mão, porque o repositório não tem CI (o board mergeia sem check: `requireChecks: false`) |
+| `scripts/new-product-repo.sh` | Cria o repositório do produto com `main` e `production` a partir do core; quem roda é a pessoa, na Graduação |
 | `scripts/ideas-index.mjs` | Junta o portfólio e as lições a partir das pastas das ideias; não grava nada |
 | `scripts/screens/capture.mjs` | Tira o print de cada tela HTML com o Chrome da máquina; o `/screens` usa |
 | `scripts/kickoff/` | Cópia do gerador do `kickoff.json` do core; roda só com Node |
@@ -175,7 +176,8 @@ node scripts/mirofish/simulate.mjs --idea <slug> --rounds 10 # o que o /simulate
 
 ## Proibido aqui
 
-- Criar repositório fora do `/graduate`, ou nele sem veredito `graduate` e aprovação da Decisão.
+- Criar repositório de produto sem veredito `graduate` e aprovação da Decisão. Quem cria é a pessoa, com o
+  `scripts/new-product-repo.sh`, quando a Graduação pede.
 - Firebase, Vercel, domínio registrado ou qualquer serviço pago.
 - Editar as skills, o agente ou as regras copiadas do core: a mudança some no próximo sync. Mude no core,
   ou registre o ajuste neste arquivo.

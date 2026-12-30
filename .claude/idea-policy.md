@@ -158,7 +158,7 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 - A triagem usa `founder-consumer --quick`. O painel completo só roda depois do gate A, no `/market`.
 - **Regra dos 90 dias**, para os apps graduados: se não houver venda 90 dias depois do lançamento, o app
   congela ou sai do ar, e o motivo vira uma regra nova neste arquivo.
-- Repositório só se cria no `/graduate`, só com veredito `graduate` e só depois da aprovação da Decisão.
+- Repositório só se cria na Graduação, pela pessoa, com o `scripts/new-product-repo.sh`, só com veredito `graduate` e só depois da aprovação da Decisão.
 - Nada de Firebase, Vercel, domínio ou serviço pago no idea-lab. Checar se um domínio está livre é
   permitido; registrar não.
 - `founder-ops` e a parte física do `founder-launch` não se aplicam a software.
@@ -175,6 +175,8 @@ motivo: uma linha; obrigatório quando o veredito é kill ou pivot
 | Modelo de cobrança no `/monetize` | Vira pergunta, com a recomendação dos números |
 | Escolha do nome no `/brand` | Vira pergunta, com até 4 nomes que passaram na checagem |
 | Mais de 8 telas propostas | Corte para 8 pelo fluxo principal; o resto vai para "fora do MVP" |
+| Modo de uso do produto (um domínio ou dois) no `/graduate` | Vira pergunta, com a recomendação do core |
+| Corte do MVP em specs no `/graduate` | Uma spec por módulo do `kickoff.json`, já aprovadas; a revisão é o merge da PR de partida |
 | Recurso do core ligado ou desligado | O que o MVP precisa; na dúvida, desligado |
 | Simular ou pular, no `/simulate` | Pela seção 6; quando pula, registra o motivo |
 | MiroFish fora do ar | Pula a simulação e registra o motivo; não falha a etapa (seção 6) |
