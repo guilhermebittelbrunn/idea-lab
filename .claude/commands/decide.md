@@ -113,7 +113,8 @@ Lançamento e ordem de expansão do `market.md`, com a receita por cliente em d�
 Os três maiores, cada um com o que fazer e quando.
 
 ## Se graduar
-Nome do repositório sugerido (kebab-case do nome escolhido) e o que o `/kickoff --specs` do fork vai receber.
+Nome do repositório sugerido (kebab-case do nome escolhido) e os módulos do MVP, na ordem em que devem virar specs:
+a Graduação escreve o backlog do fork a partir desta lista e do `kickoff.json`.
 
 ## Expansão
 Os itens da seção "Expansão" do `pricing.md` que sobreviveram às etapas, em ordem de prioridade. São o começo do
