@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "I already post a carousel and save highlights, and after that the trip feels recorded to me. Paying $14.99 to pick and upload the same photos again, just so family can look at a link, isn't something I'd do in a normal week.",
-  "objection": "It's going to be a lot of work to gather the photos from both our phones and choose them, and then my family might open the link once and never again.",
-  "would_change_my_mind": "If it pulled the photos from both our phones and picked the best ones for me, so a finished page with the map showed up in a few minutes before I paid anything.",
-  "price_too_cheap": 2,
-  "price_cheap": 6,
-  "price_expensive": 12,
-  "price_too_expensive": 20
+  "reason": "Já estou pagando fotógrafo e as fotos oficiais me bastam. Se eu quisesse as dos convidados, ia procurar um app de QR mais barato ou conhecido, ou pedir no grupo.",
+  "objection": "Já tem app de QR mais barato ou conhecido, então por que pagar US$ 39 por um que nunca ouvi falar?",
+  "would_change_my_mind": "Ver no Instagram o meu fotógrafo ou um casamento de destino real usando e mostrando que os convidados mandaram muita foto boa, por uns US$ 19.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
 }

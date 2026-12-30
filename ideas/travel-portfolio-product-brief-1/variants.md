@@ -1,14 +1,53 @@
 ---
-resumo: "Reprovada: nota 23 de 35 (mínimo 25). Cinco versões alternativas testadas; a melhor, página mais arquivo de livro para imprimir, chegou a 24 de 35 e nenhuma passou."
+resumo: "Reprovada: versão ajustada (casamento fora) em 24 de 35 (mínimo 25). Cinco alternativas sobre ela ficaram entre 23 e 24, e nenhuma passou."
 ---
 
 # Variantes: Travel Portfolio
 
 > **Etapa:** Triagem (`/triage`) · **Resultado:** Reprovada · 2026-12-30
 >
-> Reprovada: nota 23 de 35 (mínimo 25). Cinco versões alternativas testadas; a melhor, página mais arquivo de livro para imprimir, chegou a 24 de 35 e nenhuma passou.
+> Reprovada: versão ajustada (casamento fora) em 24 de 35 (mínimo 25). Cinco alternativas sobre ela ficaram entre 23 e 24, e nenhuma passou.
 >
-> **Próximo passo:** uma nova rodada precisa mostrar alguém pagando pela montagem depois da volta, ou um comprador que pague mais de uma vez no ano.
+> **Próximo passo:** uma nova rodada precisa mostrar casais pagando pela organização por dia e lugar.
+
+## Depois do ajuste da ideia (a base agora é o álbum de casamento fora)
+
+| id | Eixo | O que muda | Nota (mínimo 25) | Passa? |
+| --- | --- | --- | --- | --- |
+| casamento | | a ideia como está no idea.md | 24 de 35 | não |
+| assessoria | quem paga | a assessora de casamento assina e usa nos casamentos dos clientes | 23 de 35 | não |
+| casamento-eua | onde vende | só em inglês, primeiro nos EUA | 23 de 35 | não |
+| dois-planos | como cobra | plano de US$ 49 e plano de US$ 99, sem vídeo | 24 de 35 | não |
+| video | o que soma | convidados mandam vídeo direto pelo QR | 23 de 35 | não |
+| video-premium | combinada: o que soma + como cobra | vídeo no plano de US$ 99 ou R$ 249; só fotos a US$ 49 | 24 de 35 | não |
+
+Notas na ordem Demanda, Disposição a pagar, Aquisição, Tamanho do MVP, Encaixe, Receita, Operação. Consultas em 2026-12-30.
+
+## assessoria
+
+3, 3, 3, 3, 4, 4, 3 = 23. Há planos para assessoria: a [WeddingSnap](https://www.weddingsnap.io/vendors/wedding-planners) cobra a partir de US$ 34,99 por mês e a [Poolr](https://mrvltechnologies.com/apps/poolr/wedding-planner-photo-collection-software/) £89,99 por ano, o que sobe a receita para 4. Demanda e canal caem, porque a venda é uma a uma e nada mostra assessora brasileira pagando.
+
+## casamento-eua
+
+4, 3, 3, 3, 4, 3, 3 = 23. O preço é o mesmo US$ 49, sem os diretórios em português e disputando busca com GuestCam, Wedibox e Kululu.
+
+## dois-planos
+
+4, 3, 4, 3, 4, 3, 3 = 24. A [GuestCam](https://guestcam.co/pricing) vende um plano de US$ 97, mas sem vídeo não há o que justifique o plano caro: os compradores simulados dos EUA já achavam caro perto de US$ 39 a 59. A receita não sobe.
+
+## video
+
+4, 3, 4, 2, 4, 3, 3 = 23. Responde à falta de vídeo que 6 compradores citaram, mas guardar vídeo fica fora do core. É paridade com os concorrentes, então Disposição a pagar não sobe.
+
+## video-premium
+
+4, 3, 4, 2, 4, 4, 3 = 24. Receita 4 pelo plano de US$ 99 (R$ 559) no preço que a GuestCam pratica, supondo que o casal o escolha, o que o painel não sustenta. O MVP cai para 2. O conselho gostou menos: média 4,0 contra 4,7 (`founder/variant-video-premium/board.md`).
+
+## Escolha
+
+Nenhuma passou. `video-premium` e `dois-planos` empatam com a base em 24; pelo desempate, `video-premium` é a melhor por causa da receita.
+
+## Primeira rodada (a base era a página de viagem, 23 de 35)
 
 | id | Eixo | O que muda | Nota (mínimo 25) | Passa? |
 | --- | --- | --- | --- | --- |
@@ -76,6 +115,6 @@ As colunas das tabelas abaixo: Dem (Demanda), Pag (Disposição a pagar), Aqu (A
 - Busquei operadoras que incluam um livro por viajante e não achei nenhuma. O que apareceu foi a [Explore com 15% de desconto no Bob Books](https://www.exploreworldwide.com/blog/10-tours-for-capturing-great-travel-photo-book-content), pago pelo viajante.
 - MVP: conta da operadora, envio pelo guia e por viajantes e o PDF passam de 15 dias.
 
-## Escolha
+## Escolha da primeira rodada
 
 Nenhuma passou. `livro` chega mais perto (24 de 35) e continua com a maioria do conselho contra. `agencias` e `agencias-livro` sobem a receita, mas trocam um produto de autoatendimento por venda a empresa. `lua-de-mel-ingles` perde canal sem ganhar preço, e `anual` contraria o pedido sem evidência de renovação.

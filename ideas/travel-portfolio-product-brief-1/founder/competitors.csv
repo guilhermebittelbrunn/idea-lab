@@ -1,11 +1,10 @@
 name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
-MIRA Stories,direct,https://mirastories.app/pricing,online (en),"US$ 19 uma vez por 3 histórias; primeira grátis",página de fotos por link com PDF para impressão,Make an online photo book with AI and share it,n/d,n/d,2026-12-30
-Polarsteps,direct,https://www.polarsteps.com/plus,"app e web (pt, en, es)","grátis; Plus € 29,99/ano; Travel Book cerca de € 36 a 150",diário de viagem com mapa e livro impresso,n/d,4.8,4657,2026-12-30
-Journi,direct,https://www.journiapp.com/p/pb/tpb/,app e web,"livro a partir de US$ 19,99; diário € 53,99/ano",livro de viagem impresso e linha do tempo com mapa,n/d,n/d,5200,2026-12-30
-TripMemo,direct,https://apps.apple.com/us/app/tripmemo/id6752793213,iPhone,"US$ 19,99 a 39,99/ano",livro digital por viagem com link,n/d,n/d,n/d,2026-12-30
-Travel with Memories,direct,https://www.travelwithmemories.com/,web (en),"grátis até 10 fotos por viagem; pacote pago",mapa e linha do tempo das viagens,n/d,n/d,n/d,2026-12-30
-Trip Storybook,indirect,https://www.tripstorybook.co/,operadoras e guias (en),"US$ 199 a 299 por saída, até 16 pessoas",história da viagem em grupo com a marca da operadora,give every guest something better than a photo book,n/d,n/d,2026-12-30
-Popsa,indirect,https://popsa.com/es-es/perspectivas/convertir-viaje-en-fotolibro/,app,"a partir de cerca de £38 capa dura",fotolivro montado automaticamente,n/d,n/d,n/d,2026-12-30
-LoveQR,indirect,https://www.loveqr.com.br/,web (pt),"R$ 19,90 a 34,90 uma vez",página de casal com linha do tempo e QR,n/d,n/d,n/d,2026-12-30
-Google Fotos,substitute,https://blog.google/products/photos/redesigned-google-photos/,app e web,grátis,álbum por link com mapa,n/d,n/d,n/d,2026-12-30
-Álbum impresso (Phooto),substitute,https://www.phooto.com.br/fotolivros,web (pt),"a partir de R$ 24,90",fotolivro,n/d,n/d,n/d,2026-12-30
+GuestCam,direct,https://guestcam.co/pricing,online,"US$ 49 ou US$ 97 por evento",fotos e vídeos de convidados por QR,n/d,n/d,0 no Trustpilot,2026-12-30
+Wedibox,direct,https://www.wedibox.com/,"online (en, fr, de, es)","grátis para começar; US$ 49 uma vez",fotos e vídeos de convidados por QR,n/d,4.8,87,2026-12-30
+Kululu,direct,https://www.kululu.com,online,planos Free/Plus/Pro sem preço legível,fotos de convidados por QR,n/d,"4.7 (site próprio)","500+ (site próprio)",2026-12-30
+Pixelparty,direct,https://www.trustpilot.com/review/pixelparty.site,online,n/d,fotos de convidados por QR,n/d,4.1,82,2026-12-30
+Flock,direct,https://www.flock.cam/,online (pt),"grátis até 5 convidados; R$ 59 a 129",fotos de convidados por QR com retrospectiva,n/d,n/d,n/d,2026-12-30
+Hive,direct,https://hive.camera/,online (pt),"R$ 79,90 por evento",fotos de convidados por QR com linha do tempo do dia,n/d,n/d,n/d,2026-12-30
+Lembraí,direct,https://lembraieventos.com.br/album-casamento,online (pt),"R$ 199 por 12 meses",álbum por QR,n/d,n/d,n/d,2026-12-30
+WedShoots,substitute,https://www.casamentos.com.br/album-casamento-wedshoots,app,grátis,álbum colaborativo,n/d,n/d,n/d,2026-12-30
+Google Fotos,substitute,https://photos.google.com,app e web,grátis,álbum compartilhado com mapa,n/d,n/d,n/d,2026-12-30

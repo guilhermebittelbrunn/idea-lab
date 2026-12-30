@@ -2,12 +2,12 @@
   "id": "P017",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "need",
-  "reason": "O Google Fotos já me dá álbum com link de graça, e quando quero guardar a viagem de verdade eu mando imprimir o fotolivro. Não vejo motivo para pagar R$ 34,90 por uma página no meio do caminho.",
-  "objection": "O Google Fotos já faz álbum com link de graça. E não sei quanto tempo essa página fica no ar depois que eu pago.",
-  "would_change_my_mind": "Se o mesmo pagamento virasse também o fotolivro montado sozinho, por dia e com mapa, pronto para mandar imprimir.",
-  "price_too_cheap": 7,
-  "price_cheap": 15,
-  "price_expensive": 29,
-  "price_too_expensive": 45
+  "reason_code": "habit",
+  "reason": "Eu crio um grupo no WhatsApp e peço as fotos lá, de graça, e todo mundo já sabe usar. A página com mapa e linha do tempo é bonita, mas não vale R$ 129 para mim agora, no meio dos gastos do casamento.",
+  "objection": "Se falhar no dia, não tem segunda chance: se o sinal no litoral ou no campo for ruim ou o site travar, não sei se as fotos sobem, e aí perco o momento.",
+  "would_change_my_mind": "Ver um casamento real em que funcionou com internet fraca, com as fotos subindo depois sem o convidado ter que fazer nada de novo e em qualidade original, melhor que a do WhatsApp.",
+  "price_too_cheap": 25,
+  "price_cheap": 59,
+  "price_expensive": 119,
+  "price_too_expensive": 180
 }

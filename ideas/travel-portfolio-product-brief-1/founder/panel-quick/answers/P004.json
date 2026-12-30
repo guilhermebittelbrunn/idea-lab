@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "I already logged the trip as we went on a free app and the family sees the pictures on our WhatsApp group. Paying $14.99 to upload them all again doesn't make sense to me.",
-  "objection": "I don't want to upload photos of my kids to a site I've never heard of, and leaving it off Google doesn't tell me who else can see them or how long they're kept.",
-  "would_change_my_mind": "",
-  "price_too_cheap": 2,
-  "price_cheap": 5,
-  "price_expensive": 10,
-  "price_too_expensive": 15
+  "reason": "I'd just open a shared Google Photos album or a free wedding app and drop the link in our guest WhatsApp group. A map and timeline is cute, but not $49 cute, and I want video too.",
+  "objection": "Video only as a YouTube or Vimeo link means my guests' clips won't get collected, and no one is going to upload to YouTube just to share a dance floor video.",
+  "would_change_my_mind": "Guests being able to upload videos directly from the same QR, along with their photos, at no extra cost.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 69
 }

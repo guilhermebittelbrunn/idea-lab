@@ -2,12 +2,12 @@
   "id": "P018",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já crio um álbum compartilhado no Google Fotos e mando o link no grupo da família, de graça, e depois nem volto nele. Não vou pagar nem montar uma página para isso.",
-  "objection": "Não quero subir fotos dos meus filhos num site que não conheço, que não sei quem cuida nem por quanto tempo vai existir.",
-  "would_change_my_mind": "Ser de uma empresa que eu conheça e confie, com garantia clara de privacidade e de que posso apagar tudo quando quiser.",
-  "price_too_cheap": 1.99,
-  "price_cheap": 4.99,
-  "price_expensive": 8.99,
-  "price_too_expensive": 14.99
+  "reason_code": "trust",
+  "reason": "Experimentava as 30 fotos grátis, mas não pagava já 39 euros por um serviço sem vídeo da demonstração nem avaliações que eu possa ler. Para os convidados já tenho o grupo de WhatsApp, e ainda quero comparar com outros apps de QR.",
+  "objection": "Se o envio falhar no dia, não há segunda oportunidade, e não sei se aguenta muita gente a carregar fotos numa quinta com rede fraca.",
+  "would_change_my_mind": "Ver avaliações de casais reais e um vídeo que mostre que o envio funciona com rede fraca e volta a tentar sozinho se falhar.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 45,
+  "price_too_expensive": 65
 }

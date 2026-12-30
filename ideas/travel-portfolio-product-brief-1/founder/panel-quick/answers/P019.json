@@ -2,12 +2,12 @@
   "id": "P019",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu já faço meu fotolivro uma vez por ano ou depois das viagens grandes, e pros parentes mando as fotos no grupo da família. Pagar por uma página seria mais uma vez escolhendo e subindo fotos pra mesma viagem.",
-  "objection": "Vai dar trabalho juntar e escolher as fotos, que estão espalhadas nos celulares, e no fim é um link que não sei quanto tempo fica no ar, diferente do álbum que fica na estante.",
-  "would_change_my_mind": "Se o mesmo trabalho de escolher as fotos já deixasse pronto o fotolivro impresso, com garantia de que a página continua no ar por muitos anos.",
-  "price_too_cheap": 2,
-  "price_cheap": 5,
-  "price_expensive": 10,
-  "price_too_expensive": 16
+  "reason_code": "need",
+  "reason": "Quero vídeo também, e aqui só entra link do YouTube ou Vimeo. Testava as 30 fotos grátis, mas não pagava 39 euros sem os convidados poderem mandar os vídeos deles pelo QR.",
+  "objection": "Os vídeos dos convidados ficam de fora, e não vou pedir a cada um para subir no YouTube. Também não vejo avaliações nem um vídeo a mostrar como funciona.",
+  "would_change_my_mind": "Os convidados poderem enviar vídeos pelo mesmo QR, incluídos no preço.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 39,
+  "price_too_expensive": 60
 }

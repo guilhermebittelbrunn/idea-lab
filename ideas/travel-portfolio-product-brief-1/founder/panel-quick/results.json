@@ -1,6 +1,6 @@
 {
- "business": "Travel Portfolio: página privada de uma viagem, com mapa e linha do tempo, paga por viagem",
- "seed": 293192,
+ "business": "Página do fim de semana do casamento fora: convidados mandam fotos por QR, organizadas por dia e lugar",
+ "seed": 903258,
  "dealt": 20,
  "answered": 20,
  "skipped": [],
@@ -9,130 +9,130 @@
  "buy_rate": 0.0,
  "by_segment": [
   [
-   "Brasil: casal pós lua de mel ou primeira viagem internacional",
-   6,
+   "EUA ou Canadá: casamento de destino",
+   7,
    0.0
   ],
   [
-   "EUA: família com filhos pós férias",
-   3,
-   0.0
-  ],
-  [
-   "Brasil: família com filhos pós férias",
+   "México, Espanha ou Colômbia: casamento de destino",
    4,
    0.0
   ],
   [
-   "México ou Espanha: casal ou família",
-   3,
+   "Brasil: casamento no litoral ou no campo, outra cidade",
+   7,
    0.0
   ],
   [
-   "EUA: casal pós lua de mel ou viagem grande",
-   4,
+   "Portugal: casamento em quinta fora da cidade",
+   2,
    0.0
   ]
  ],
  "by_behaviour": [
   [
-   "Posta no Instagram",
+   "Segue a assessoria",
+   3,
+   0.0
+  ],
+  [
+   "Usa álbum grátis",
    4,
    0.0
   ],
   [
-   "Deixa as fotos no Google Fotos ou iCloud",
-   6,
+   "Compara apps de QR",
+   4,
    0.0
   ],
   [
-   "Já usa Polarsteps ou diário de viagem grátis",
-   3,
+   "Pede as fotos no grupo do WhatsApp",
+   5,
    0.0
   ],
   [
-   "Sempre promete organizar e não organiza",
-   3,
-   0.0
-  ],
-  [
-   "Faz fotolivro impresso",
+   "Confia no fotógrafo contratado",
    4,
    0.0
   ]
  ],
  "by_income": [
   [
-   "under $29,000",
+   "$72,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "$30,000 to $72,000",
+   7,
+   0.0
+  ],
+  [
+   "under $30,000",
    6,
-   0.0
-  ],
-  [
-   "$29,000 to $49,000",
-   7,
-   0.0
-  ],
-  [
-   "$49,000 and up",
-   7,
    0.0
   ]
  ],
  "why_not": [
   [
    "habit",
-   18,
+   11,
    [
-    "Eu já posto carrossel e deixo nos destaques, pra mim a viagem tá registrada. Quando parente pede, mostro no celular ou mando no grupo, e não vou pagar R$ 34,90 pra isso.",
-    "Eu crio o álbum no Google Fotos, mando o link no grupo da família e pronto. Pagar R$ 34,90 por uma página que o pessoal vai abrir uma vez não faz sentido pra mim, e o Polarsteps já faz mapa e linha do tempo de graça."
+    "Já abro um álbum compartilhado no Google Fotos de graça e mando o link no grupo de WhatsApp que já tenho com os convidados. Mapa e linha do tempo são legais, mas não valem US$ 49 e mais um site para eles usarem.",
+    "Eu contrato o que a minha assessora indica, e isso não veio dela. Também acho que convidado não vai subir foto, então não pago antes de ver que funciona."
    ],
    [
-    "P001",
-    "P002"
+    "P002",
+    "P003"
    ]
   ],
   [
-   "convenience",
-   1,
+   "trust",
+   5,
    [
-    "Tenho milhares de fotos misturadas e nunca organizei. Ter que escolher, subir e legendar é justamente a parte que eu largo no meio, e para a família ver eu mostro no celular ou mando um álbum grátis."
+    "I go with what our wedding planner tells us to hire, and she hasn't mentioned this. I also don't think my guests will actually upload photos when we already have a WhatsApp group with all of them.",
+    "Não quero as fotos dos convidados e das crianças num site que não conheço, sem avaliações e sem um vídeo que mostre como funciona. Antes de pagar, eu compararia com outros apps de QR e talvez só testasse as 30 fotos grátis."
    ],
    [
-    "P012"
+    "P001",
+    "P006"
    ]
   ],
   [
    "need",
-   1,
+   4,
    [
-    "O Google Fotos já me dá álbum com link de graça, e quando quero guardar a viagem de verdade eu mando imprimir o fotolivro. Não vejo motivo para pagar R$ 34,90 por uma página no meio do caminho."
+    "Quero vídeo também, e aqui o convidado só manda foto; ninguém vai subir vídeo no YouTube pra me mandar o link. Antes de pagar R$ 129 eu compararia com outros apps de QR que aceitem os dois.",
+    "Já estou pagando um fotógrafo em quem confio, e as fotos oficiais me bastam. As dos convidados eu pego no grupo de WhatsApp, de graça."
    ],
    [
-    "P017"
+    "P009",
+    "P010"
    ]
   ]
  ],
  "why_yes": [],
  "flip": [
-  "Ver uma página pronta de alguém que eu conheço, com garantia clara de que as fotos ficam privadas, não são usadas pra nada e que posso apagar tudo quando quiser.",
-  "Juntar sozinho as fotos do meu celular e do meu marido e entregar a página pronta em poucos minutos, com garantia de que ela fica no ar por muitos anos.",
-  "Garantia clara de que a página fica no ar por muitos anos e que dá pra baixar uma cópia dela pra guardar comigo.",
-  "Se eu jogasse todas as fotos da viagem de uma vez e o site escolhesse as boas, tirasse as repetidas e montasse a página pronta, só pra eu conferir e mandar.",
-  "Ver a página da minha própria viagem pronta, puxando o que já tenho sem subir e legendar tudo de novo, e ficar claramente melhor que o álbum grátis, com o link no ar por tempo garantido.",
-  "Se as fotos dos dois celulares e do grupo entrassem sozinhas, já escolhidas, e a página ficasse pronta em poucos minutos.",
-  "Uma empresa conhecida ou indicada por alguém de confiança, deixando claro que as fotos são privadas, não são usadas pra mais nada e que eu apago tudo quando quiser.",
-  "If the same purchase also turned the page into a printed photo book delivered to my house.",
-  "Se o mesmo pagamento me desse um fotolivro impresso, ou pelo menos um arquivo pronto pra imprimir, já organizado por dia e com o mapa.",
-  "If the same purchase also got me a printed photo book of the trip, ready to order with no extra layout work.",
-  "Se eu jogasse todas as fotos de uma vez e o site escolhesse as melhores e montasse a página sozinho, sem eu ter que separar nada.",
-  "O site puxar sozinho as fotos do meu Google Fotos ou iCloud, junto com as do outro celular, já escolher as melhores e montar a página pronta em uns 5 minutos.",
-  "If it pulled the photos from both our phones and picked the best ones for me, so a finished page with the map showed up in a few minutes before I paid anything.",
-  "If it picked the best photos out of my whole camera roll for me, so the page was nearly done without me sorting anything.",
-  "Se os mesmos R$ 34,90 dessem também o fotolivro já montado, com os dias e o mapa, pronto para eu mandar imprimir.",
-  "Se o mesmo pagamento virasse também o fotolivro montado sozinho, por dia e com mapa, pronto para mandar imprimir.",
-  "Ser de uma empresa que eu conheça e confie, com garantia clara de privacidade e de que posso apagar tudo quando quiser.",
-  "Se o mesmo trabalho de escolher as fotos já deixasse pronto o fotolivro impresso, com garantia de que a página continua no ar por muitos anos.",
-  "Se a página se montasse quase sozinha, puxando as fotos dos dois celulares e escolhendo as melhores, sem eu ter que fazer a seleção."
+  "My wedding planner recommending it and showing me a real wedding where most guests actually uploaded.",
+  "Uma empresa conhecida ou recomendação de um casal amigo, com garantia clara de que as fotos são privadas, não são usadas para nada e são apagadas quando eu mandar.",
+  "Minha assessora recomendar e me mostrar um casamento real em que a maioria dos convidados subiu fotos.",
+  "Guests being able to upload videos directly from the same QR, along with their photos, at no extra cost.",
+  "Ver um exemplo real de página de fim de semana de casamento, muito bonita e claramente melhor que um álbum do Google, com preço perto de US$ 25.",
+  "Avaliações reais de outros noivos e um vídeo, junto com uma explicação clara de privacidade: fotos privadas com senha, sem uso para outra finalidade e apagadas de verdade quando eu pedir.",
+  "Guests uploading videos directly from their phones, in full quality, included in the one-time price.",
+  "Proof from real destination weddings that most guests actually uploaded and nothing got lost, with full-quality photos, which WhatsApp compresses.",
+  "Aceitar vídeo enviado direto pelo QR, no navegador, dentro do mesmo preço.",
+  "Ver, num casamento de alguém que eu conheço, que a maioria dos convidados realmente enviou as fotos pelo QR e que a página ficou bonita.",
+  "Ver um casamento de verdade, parecido com o meu, em que a maioria dos convidados mandou foto pelo QR sem ninguém ter que ficar cobrando.",
+  "A assessora indicar e o plano aceitar os vídeos dos convidados direto pelo QR, sem YouTube.",
+  "Ver um casamento real parecido com o meu em que a maioria dos convidados subiu fotos, com qualidade melhor que a do WhatsApp.",
+  "Ver no Instagram o meu fotógrafo ou um casamento de destino real usando e mostrando que os convidados mandaram muita foto boa, por uns US$ 19.",
+  "Ver um casamento real que usou e deu certo, inclusive com internet ruim, e com os convidados mandando as fotos sem dificuldade.",
+  "Uma pessoa próxima ou o próprio fotógrafo ter usado e me recomendar, com garantia clara de que as fotos são privadas e apagadas de verdade quando eu pedir.",
+  "Ver um casamento real em que funcionou com internet fraca, com as fotos subindo depois sem o convidado ter que fazer nada de novo e em qualidade original, melhor que a do WhatsApp.",
+  "Ver avaliações de casais reais e um vídeo que mostre que o envio funciona com rede fraca e volta a tentar sozinho se falhar.",
+  "Os convidados poderem enviar vídeos pelo mesmo QR, incluídos no preço.",
+  "Convidado poder mandar o vídeo direto pelo QR, sem app e sem conta, incluído no mesmo preço."
  ],
  "purchases_first_month_per_buyer": null,
  "price_answers": 20

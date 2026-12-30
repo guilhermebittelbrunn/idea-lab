@@ -1,6 +1,6 @@
-# Buyer panel: Travel Portfolio: página privada de uma viagem, com mapa e linha do tempo, paga por viagem
+# Buyer panel: Página do fim de semana do casamento fora: convidados mandam fotos por QR, organizadas por dia e lugar
 
-**0 buy · 20 pass** (0% buy) out of 20 simulated buyers. Seed 293192, so the same cards can be dealt again.
+**0 buy · 20 pass** (0% buy) out of 20 simulated buyers. Seed 903258, so the same cards can be dealt again.
 
 These are simulated buyers, not customers. Use this to find objections and weak spots, then confirm the big ones with real people before you spend.
 
@@ -8,37 +8,36 @@ These are simulated buyers, not customers. Use this to find objections and weak 
 
 | group | buyers | buy rate |
 | --- | ---: | ---: |
-| Brasil: casal pós lua de mel ou primeira viagem internacional | 6 | 0%  (thin) |
-| EUA: família com filhos pós férias | 3 | 0%  (thin) |
-| Brasil: família com filhos pós férias | 4 | 0%  (thin) |
-| México ou Espanha: casal ou família | 3 | 0%  (thin) |
-| EUA: casal pós lua de mel ou viagem grande | 4 | 0%  (thin) |
+| EUA ou Canadá: casamento de destino | 7 | 0%  (thin) |
+| México, Espanha ou Colômbia: casamento de destino | 4 | 0%  (thin) |
+| Brasil: casamento no litoral ou no campo, outra cidade | 7 | 0%  (thin) |
+| Portugal: casamento em quinta fora da cidade | 2 | 0%  (thin) |
 
 ## By buying behaviour
 
 | group | buyers | buy rate |
 | --- | ---: | ---: |
-| Posta no Instagram | 4 | 0%  (thin) |
-| Deixa as fotos no Google Fotos ou iCloud | 6 | 0%  (thin) |
-| Já usa Polarsteps ou diário de viagem grátis | 3 | 0%  (thin) |
-| Sempre promete organizar e não organiza | 3 | 0%  (thin) |
-| Faz fotolivro impresso | 4 | 0%  (thin) |
+| Segue a assessoria | 3 | 0%  (thin) |
+| Usa álbum grátis | 4 | 0%  (thin) |
+| Compara apps de QR | 4 | 0%  (thin) |
+| Pede as fotos no grupo do WhatsApp | 5 | 0%  (thin) |
+| Confia no fotógrafo contratado | 4 | 0%  (thin) |
 
 ## By income
 
 | group | buyers | buy rate |
 | --- | ---: | ---: |
-| under $29,000 | 6 | 0%  (thin) |
-| $29,000 to $49,000 | 7 | 0%  (thin) |
-| $49,000 and up | 7 | 0%  (thin) |
+| $72,000 and up | 7 | 0%  (thin) |
+| $30,000 to $72,000 | 7 | 0%  (thin) |
+| under $30,000 | 6 | 0%  (thin) |
 
 ## Why they pass
 
 | reason | buyers | in their words |
 | --- | ---: | --- |
-| habit | 18 | "Eu já posto carrossel e deixo nos destaques, pra mim a viagem tá registrada. Quando parente pede, mostro no celular ou mando no grupo, e não vou pagar R$ 34,90 pra isso." (P001) · "Eu crio o álbum no Google Fotos, mando o link no grupo da família e pronto. Pagar R$ 34,90 por uma página que o pessoal vai abrir uma vez não faz sentido pra mim, e o Polarsteps já faz mapa e linha do tempo de graça." (P002) |
-| convenience | 1 | "Tenho milhares de fotos misturadas e nunca organizei. Ter que escolher, subir e legendar é justamente a parte que eu largo no meio, e para a família ver eu mostro no celular ou mando um álbum grátis." (P012) |
-| need | 1 | "O Google Fotos já me dá álbum com link de graça, e quando quero guardar a viagem de verdade eu mando imprimir o fotolivro. Não vejo motivo para pagar R$ 34,90 por uma página no meio do caminho." (P017) |
+| habit | 11 | "Já abro um álbum compartilhado no Google Fotos de graça e mando o link no grupo de WhatsApp que já tenho com os convidados. Mapa e linha do tempo são legais, mas não valem US$ 49 e mais um site para eles usarem." (P002) · "Eu contrato o que a minha assessora indica, e isso não veio dela. Também acho que convidado não vai subir foto, então não pago antes de ver que funciona." (P003) |
+| trust | 5 | "I go with what our wedding planner tells us to hire, and she hasn't mentioned this. I also don't think my guests will actually upload photos when we already have a WhatsApp group with all of them." (P001) · "Não quero as fotos dos convidados e das crianças num site que não conheço, sem avaliações e sem um vídeo que mostre como funciona. Antes de pagar, eu compararia com outros apps de QR e talvez só testasse as 30 fotos grátis." (P006) |
+| need | 4 | "Quero vídeo também, e aqui o convidado só manda foto; ninguém vai subir vídeo no YouTube pra me mandar o link. Antes de pagar R$ 129 eu compararia com outros apps de QR que aceitem os dois." (P009) · "Já estou pagando um fotógrafo em quem confio, e as fotos oficiais me bastam. As dos convidados eu pego no grupo de WhatsApp, de graça." (P010) |
 
 ## Why they buy
 
@@ -47,17 +46,17 @@ These are simulated buyers, not customers. Use this to find objections and weak 
 
 ## What would flip a no
 
-- Ver uma página pronta de alguém que eu conheço, com garantia clara de que as fotos ficam privadas, não são usadas pra nada e que posso apagar tudo quando quiser.
-- Juntar sozinho as fotos do meu celular e do meu marido e entregar a página pronta em poucos minutos, com garantia de que ela fica no ar por muitos anos.
-- Garantia clara de que a página fica no ar por muitos anos e que dá pra baixar uma cópia dela pra guardar comigo.
-- Se eu jogasse todas as fotos da viagem de uma vez e o site escolhesse as boas, tirasse as repetidas e montasse a página pronta, só pra eu conferir e mandar.
-- Ver a página da minha própria viagem pronta, puxando o que já tenho sem subir e legendar tudo de novo, e ficar claramente melhor que o álbum grátis, com o link no ar por tempo garantido.
-- Se as fotos dos dois celulares e do grupo entrassem sozinhas, já escolhidas, e a página ficasse pronta em poucos minutos.
-- Uma empresa conhecida ou indicada por alguém de confiança, deixando claro que as fotos são privadas, não são usadas pra mais nada e que eu apago tudo quando quiser.
-- If the same purchase also turned the page into a printed photo book delivered to my house.
-- Se o mesmo pagamento me desse um fotolivro impresso, ou pelo menos um arquivo pronto pra imprimir, já organizado por dia e com o mapa.
-- If the same purchase also got me a printed photo book of the trip, ready to order with no extra layout work.
-- Se eu jogasse todas as fotos de uma vez e o site escolhesse as melhores e montasse a página sozinho, sem eu ter que separar nada.
-- O site puxar sozinho as fotos do meu Google Fotos ou iCloud, junto com as do outro celular, já escolher as melhores e montar a página pronta em uns 5 minutos.
+- My wedding planner recommending it and showing me a real wedding where most guests actually uploaded.
+- Uma empresa conhecida ou recomendação de um casal amigo, com garantia clara de que as fotos são privadas, não são usadas para nada e são apagadas quando eu mandar.
+- Minha assessora recomendar e me mostrar um casamento real em que a maioria dos convidados subiu fotos.
+- Guests being able to upload videos directly from the same QR, along with their photos, at no extra cost.
+- Ver um exemplo real de página de fim de semana de casamento, muito bonita e claramente melhor que um álbum do Google, com preço perto de US$ 25.
+- Avaliações reais de outros noivos e um vídeo, junto com uma explicação clara de privacidade: fotos privadas com senha, sem uso para outra finalidade e apagadas de verdade quando eu pedir.
+- Guests uploading videos directly from their phones, in full quality, included in the one-time price.
+- Proof from real destination weddings that most guests actually uploaded and nothing got lost, with full-quality photos, which WhatsApp compresses.
+- Aceitar vídeo enviado direto pelo QR, no navegador, dentro do mesmo preço.
+- Ver, num casamento de alguém que eu conheço, que a maioria dos convidados realmente enviou as fotos pelo QR e que a página ficou bonita.
+- Ver um casamento de verdade, parecido com o meu, em que a maioria dos convidados mandou foto pelo QR sem ninguém ter que ficar cobrando.
+- A assessora indicar e o plano aceitar os vídeos dos convidados direto pelo QR, sem YouTube.
 
 20 buyers gave all four price answers. Run founder-pricing's van_westendorp.py on the answers folder.

@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu já faço carrossel e destaques no Instagram e mando fotos no grupo da família; com isso a viagem está registrada. Não vou pagar para juntar e escolher tudo de novo em outro lugar.",
-  "objection": "Vai dar trabalho juntar as fotos dos celulares e escolher, e não sei se a família vai abrir um link a mais quando já vê tudo no WhatsApp.",
-  "would_change_my_mind": "Se as fotos dos dois celulares e do grupo entrassem sozinhas, já escolhidas, e a página ficasse pronta em poucos minutos.",
-  "price_too_cheap": 2,
-  "price_cheap": 4.99,
-  "price_expensive": 9.99,
-  "price_too_expensive": 15
+  "reason": "I'd just make a WhatsApp group for the guests and ask them to drop the pictures there, which is free and everyone already has it. A map and timeline is cute, but I want video too, and a YouTube link doesn't help me when guests have clips sitting on their phones.",
+  "objection": "Guests can't upload their videos, so I'd still be chasing those somewhere else and end up with two places for the same weekend.",
+  "would_change_my_mind": "Guests uploading videos directly from their phones, in full quality, included in the one-time price.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 49,
+  "price_too_expensive": 80
 }

@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Achei bonito, mas eu ia ter que separar as fotos e escolher o que subir, e é aí que eu sempre desisto. Pra família ver, mando no grupo do WhatsApp ou faço um álbum com link no Google Fotos sem pagar nada, ainda mais depois das férias, com a conta apertada.",
-  "objection": "O Google Fotos já faz álbum com link de graça. Pagar R$ 34,90 por viagem pra eu mesma ter o trabalho de subir e arrumar tudo não compensa.",
-  "would_change_my_mind": "Se eu jogasse todas as fotos da viagem de uma vez e o site escolhesse as boas, tirasse as repetidas e montasse a página pronta, só pra eu conferir e mandar.",
-  "price_too_cheap": 5,
-  "price_cheap": 14.9,
-  "price_expensive": 29.9,
-  "price_too_expensive": 45
+  "reason": "Eu já abriria um álbum compartilhado no Google Fotos ou um app grátis de casamento e jogaria o link no grupo do WhatsApp. A página com mapa e linha do tempo é bonitinha, mas não vale US$ 49 para mim.",
+  "objection": "Já tem app de QR mais barato ou conhecido, e de graça eu resolvo. Por que pagar um site que nunca ouvi falar e que só fica no ar 12 meses?",
+  "would_change_my_mind": "Ver um exemplo real de página de fim de semana de casamento, muito bonita e claramente melhor que um álbum do Google, com preço perto de US$ 25.",
+  "price_too_cheap": 8,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 60
 }

@@ -1,25 +1,26 @@
-# Conselho: Travel Portfolio
+# Conselho: Travel Portfolio (álbum de casamento fora)
 
-**Voto:** 2 não investiriam (lentes de Oferta, 4/10, e de Monopólio, 3/10) e 1 investiria com condições (lente de Produto, 6/10). Média 4,3 de 10. A maioria não investiria.
+**Voto:** 2 investiriam com condições (lentes de Oferta, 5/10, e de Produto, 6/10) e 1 não investiria (lente de Monopólio, 3/10). Média 4,7 de 10.
 
 ## Riscos que mais de um membro levantou
 
-1. O Polarsteps, o Google Fotos e a primeira história grátis do MIRA resolvem o bastante; o visual próprio por viagem é melhoria pequena e ainda é hipótese.
-2. O comprador tem trabalho antes de ver resultado: fotos em dois celulares, sem envio conjunto no MVP, e fotos que passaram por mensageiro sem data nem local.
-3. A compra é rara, o pagamento é único e nenhum canal foi provado.
-4. Nada segura um copiador: sem tecnologia própria, rede, escala ou marca.
+1. Data e local podem se perder no envio pelo navegador ou em fotos repassadas; sem eles o mapa sai vazio e sobra um álbum comum.
+2. A organização por dia e lugar é melhoria pequena sobre os apps de QR, e um concorrente copia.
+3. Nenhum canal provado, e cada casal compra uma vez.
+4. Envio que falha no dia do casamento não tem segunda chance.
 
-## Condições levantadas
+## Condições
 
-- [ ] Testar a montagem com fotos reais de pelo menos 10 viagens, com consentimento, e fixar antes o critério de página apresentável.
-- [ ] Foto sem local não trava o fluxo: a linha do tempo por dia funciona sozinha.
-- [ ] O comprador vê a viagem inteira montada antes de pagar; o pagamento libera o compartilhamento sem marca.
-- [ ] Pré-venda ao preço cheio para pelo menos 10 desconhecidos, com páginas montadas à mão.
-- [ ] Testar um canal com custo por comprador medido.
-- [ ] Prometer por quanto tempo a página fica no ar e permitir baixar o conteúdo.
+- [ ] Testar o envio pelo navegador em iPhone e Android com um conjunto real de fotos e fixar antes o mínimo com data e local.
+- [ ] A página precisa ficar boa sem GPS: ordenar por horário e deixar o casal marcar os lugares do fim de semana.
+- [ ] Envio que retoma sozinho, aceita fotos depois do evento e confirma o que subiu.
+- [ ] Pré-venda paga para pelo menos 5 casais.
+- [ ] Pelo menos 2 assessores de casamento de destino dispostos a oferecer o produto.
+- [ ] Avisar o convidado sobre quem verá foto e local; o casal apaga fotos e esconde o local.
+- [ ] Lançar em português antes de inglês e espanhol.
 
 ## A versão mais forte que o conselho enxerga
 
-Um único recorte (lua de mel em um país), envio pelo casal, prévia completa antes de pagar, poucos temas muito bem acabados, sem pacote e sem o portfólio como argumento de venda até alguém voltar para a segunda viagem.
+Só o casamento fora de casa, em português, com envio que não falha e uma página que continua boa mesmo sem local nas fotos.
 
-As notas e os memorandos completos estão em `founder/board/`.
+Os memorandos completos estão em `founder/board/`.

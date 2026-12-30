@@ -1,32 +1,31 @@
 {
- "business": "Travel Portfolio: página privada de uma viagem, com mapa e linha do tempo, paga por viagem",
- "target": "Casal ou pai e mãe de 25 a 50 anos que voltou de uma viagem marcante, ficou com as fotos espalhadas nos celulares e costuma ser quem organiza as fotos",
- "age": [25, 50],
+ "business": "Página do fim de semana do casamento fora: convidados mandam fotos por QR, organizadas por dia e lugar",
+ "target": "Noiva ou noivo de 25 a 45 anos que vai casar em outra cidade ou país, com convidados reunidos por mais de um dia",
+ "age": [25, 45],
  "segments": [
-  {"name": "Brasil: casal pós lua de mel ou primeira viagem internacional", "share": 0.3, "income": [12000, 40000]},
-  {"name": "Brasil: família com filhos pós férias", "share": 0.2, "income": [15000, 50000]},
-  {"name": "EUA: casal pós lua de mel ou viagem grande", "share": 0.2, "income": [45000, 140000]},
-  {"name": "EUA: família com filhos pós férias", "share": 0.15, "income": [60000, 160000]},
-  {"name": "México ou Espanha: casal ou família", "share": 0.15, "income": [12000, 55000]}
+  {"name": "Brasil: casamento no litoral ou no campo, outra cidade", "share": 0.35, "income": [15000, 60000]},
+  {"name": "Portugal: casamento em quinta fora da cidade", "share": 0.1, "income": [18000, 55000]},
+  {"name": "EUA ou Canadá: casamento de destino", "share": 0.35, "income": [60000, 180000]},
+  {"name": "México, Espanha ou Colômbia: casamento de destino", "share": 0.2, "income": [15000, 70000]}
  ],
  "behaviours": [
-  {"name": "Deixa as fotos no Google Fotos ou iCloud", "share": 0.3, "how": "Cria um álbum compartilhado e manda o link no grupo da família; nunca mais mexe."},
-  {"name": "Já usa Polarsteps ou diário de viagem grátis", "share": 0.15, "how": "Registrou a viagem no caminho num app grátis e acha que basta."},
-  {"name": "Faz fotolivro impresso", "share": 0.2, "how": "Uma vez por ano, ou nas viagens grandes, manda imprimir um álbum."},
-  {"name": "Posta no Instagram", "share": 0.2, "how": "Faz carrossel e destaques e considera a viagem registrada."},
-  {"name": "Sempre promete organizar e não organiza", "share": 0.15, "how": "Tem milhares de fotos sem separar e desiste quando dá trabalho."}
+  {"name": "Pede as fotos no grupo do WhatsApp", "share": 0.25, "how": "Cria um grupo dos convidados e pede que mandem as fotos ali."},
+  {"name": "Usa álbum grátis", "share": 0.2, "how": "Abre um álbum compartilhado no Google Fotos ou um app grátis de casamento."},
+  {"name": "Confia no fotógrafo contratado", "share": 0.2, "how": "Já paga fotógrafo e acha que as fotos oficiais bastam."},
+  {"name": "Compara apps de QR", "share": 0.2, "how": "Pesquisa vários serviços e escolhe pelo preço, pelo vídeo e pelas avaliações."},
+  {"name": "Segue a assessoria", "share": 0.15, "how": "Contrata o que a assessora de casamento indicar."}
  ],
  "objections": [
-  "O Google Fotos já faz álbum com link de graça",
-  "O Polarsteps faz mapa e linha do tempo de graça",
-  "Vai dar trabalho juntar e escolher as fotos",
-  "Se o site fechar, perco a página",
-  "Não quero subir foto dos meus filhos num site desconhecido",
-  "Prefiro um álbum impresso, que fica em casa"
+  "O WhatsApp e o Google Fotos já fazem isso de graça",
+  "Já tem app de QR mais barato ou conhecido",
+  "Convidado não vai subir foto",
+  "Se falhar no dia, não tem segunda chance",
+  "Quero vídeo também",
+  "Não quero foto dos convidados e das crianças em site desconhecido"
  ],
  "habits": [
-  "Manda fotos de viagem no grupo de WhatsApp da família",
-  "Vê vídeos de viagem no TikTok e no Instagram",
-  "Parentes pedem para ver as fotos quando você volta"
+  "Organiza o casamento numa planilha",
+  "Pesquisa fornecedores no Instagram",
+  "Tem um grupo de WhatsApp com os convidados"
  ]
 }

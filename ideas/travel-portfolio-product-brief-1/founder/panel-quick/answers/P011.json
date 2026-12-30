@@ -2,12 +2,12 @@
   "id": "P011",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "I already post the carousel and save it to highlights, and for me the trip is recorded. If I were going to pay for something, I'd rather have a printed album that stays in the house.",
-  "objection": "It's one more link that can disappear if the site shuts down, and I'd still have to pick and upload all those photos. A shared phone album already lets my relatives see them for free.",
-  "would_change_my_mind": "If the same purchase also got me a printed photo book of the trip, ready to order with no extra layout work.",
-  "price_too_cheap": 3,
-  "price_cheap": 7,
-  "price_expensive": 15,
-  "price_too_expensive": 25
+  "reason_code": "need",
+  "reason": "Já estou pagando fotógrafo e as fotos dele bastam pra mim. Não vou gastar mais R$ 129 num site pra juntar foto de celular que talvez ninguém mande.",
+  "objection": "Convidado não vai subir foto. No fim de semana a turma tira, deixa no celular ou joga no grupo do WhatsApp e esquece do QR.",
+  "would_change_my_mind": "Ver um casamento de verdade, parecido com o meu, em que a maioria dos convidados mandou foto pelo QR sem ninguém ter que ficar cobrando.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 150
 }

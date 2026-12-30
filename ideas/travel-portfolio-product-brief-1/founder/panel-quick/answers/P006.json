@@ -2,12 +2,12 @@
   "id": "P006",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Já registrei a viagem no caminho num app grátis e mando as fotos no grupo da família; o Google Fotos faz álbum com link de graça. Pagar R$ 34,90 só pra deixar mais bonito não entra no meu mês.",
-  "objection": "O Google Fotos já faz álbum com link de graça, e minha família só quer ver as fotos no WhatsApp.",
-  "would_change_my_mind": "Ver a página da minha própria viagem pronta, puxando o que já tenho sem subir e legendar tudo de novo, e ficar claramente melhor que o álbum grátis, com o link no ar por tempo garantido.",
-  "price_too_cheap": 5,
-  "price_cheap": 12,
-  "price_expensive": 25,
-  "price_too_expensive": 35
+  "reason_code": "trust",
+  "reason": "Não quero as fotos dos convidados e das crianças num site que não conheço, sem avaliações e sem um vídeo que mostre como funciona. Antes de pagar, eu compararia com outros apps de QR e talvez só testasse as 30 fotos grátis.",
+  "objection": "Quem guarda essas fotos, onde ficam, quem consegue ver e o que acontece com as fotos das crianças, inclusive depois dos 12 meses?",
+  "would_change_my_mind": "Avaliações reais de outros noivos e um vídeo, junto com uma explicação clara de privacidade: fotos privadas com senha, sem uso para outra finalidade e apagadas de verdade quando eu pedir.",
+  "price_too_cheap": 10,
+  "price_cheap": 22,
+  "price_expensive": 40,
+  "price_too_expensive": 60
 }

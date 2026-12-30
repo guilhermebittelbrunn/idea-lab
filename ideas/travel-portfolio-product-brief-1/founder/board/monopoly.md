@@ -1,28 +1,29 @@
 # Monopoly lens
+
 Score: 3 | Vote: PASS
 
 ## What is strong
 
-- Existe um recorte pequeno em que dá para começar: casais em lua de mel, em português, com as fotos já tiradas e espalhadas pelos celulares. É um momento claro, com data, e há um canal identificável (as seções de lua de mel dos sites de casamento).
-- A página compartilhada é vista por parentes e amigos. Isso é distribuição que sai junto com o produto, sem verba de anúncio. O tamanho desse efeito ainda não foi medido.
-- Montar a viagem depois, só com as fotos, atende quem não instalou nenhum aplicativo antes de viajar. É uma diferença real de momento de uso em relação a ferramentas que acompanham o trajeto.
-- O custo de construir é baixo: cabe no core que já existe, sem app nativo nem hospedagem de vídeo.
+- O começo pode ser um mercado pequeno: casais que casam em outra cidade ou país e recebem os convidados por mais de um dia. É um recorte mais estreito do que "fotos de casamento por QR".
+- A distribuição vem em parte dentro do produto. Cada convidado que escaneia o QR vê a página, e alguns deles podem casar depois. O briefing trata isso como hipótese.
+- Planejadores de casamento de destino e diretórios (Casamentos.com.br, Casamentos.pt, Bodas.net) são um caminho concreto até os primeiros compradores, sem depender de anúncio.
+- O MVP cabe no core existente (Next.js, Firebase, Stripe), sem app nativo e sem hospedar vídeo. Testar a ideia sai barato.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **Substitutos gratuitos e bons o bastante, sem nada dez vezes melhor.** O Polarsteps é gratuito e já tem mapa, fotos, vídeos, texto e link de compartilhamento. O Google Photos é gratuito, faz álbum por link com mapa e já está no celular do comprador. A MIRA Stories dá a primeira história de graça e cobra US$ 19 por três, abaixo dos US$ 14,99 por viagem pedidos aqui. O que sobra de diferença é o tema visual por viagem, que é melhoria incremental e não justifica sozinho o pagamento.
-2. **Nada segura um copiador no sexto mês.** Não há tecnologia própria: ler data e local da foto e montar mapa é recurso comum. Não há efeito de rede, porque cada página é privada e quem recebe o link não precisa de conta. Não há economia de escala relevante. A marca ainda não existe. Qualquer concorrente da lista, ou um dos sites brasileiros de página para casal, pode acrescentar temas e linha do tempo.
-3. **Compra rara e distribuição não provada.** Lua de mel acontece uma vez e viagem marcante, poucas vezes por ano. O pagamento único por viagem não gera receita recorrente, então cada venda pede quase um cliente novo. Os três canais são hipóteses: não se sabe quantos destinatários criam a própria página, se os sites de casamento aceitam esse tipo de oferta nem quanto custa entrar neles. As buscas de cauda longa tendem a levar a respostas gratuitas. Há ainda a chance de o material com localização não chegar completo, o que empurra o comprador para a marcação manual.
+1. **Mercado lotado e sem vantagem durável.** O briefing lista GuestCam, Kululu, Wedibox, Flock, Hive, Lembraí e Easy Wedding Album, além de opções grátis (WedShoots, WeddingWire for Guests, Google Photos, grupo de WhatsApp). A diferença alegada, organizar por dia e lugar com mapa a partir da data e da localização das fotos, é uma melhoria incremental. Um concorrente que já recebe as fotos pode copiar isso, e nada no briefing impede que o faça em seis meses. Não há tecnologia dez vezes melhor, efeito de rede, escala nem marca.
+2. **Cada cliente compra uma vez.** O casal paga US$ 49 ou R$ 129 por casamento e não volta. A receita depende de achar compradores novos o tempo todo, e o preço deixa pouco espaço para pagar aquisição. O briefing não traz orçamento de anúncio nem custo por cliente em nenhum canal. O ciclo pelo QR é lento, porque o convidado precisa vir a casar em outro lugar para virar comprador.
+3. **Distribuição ainda não demonstrada.** Planejadores, diretórios e busca de cauda longa são hipóteses. Não há volume de busca, custo de listagem em diretório nem indicação de que algum planejador recomendaria o produto. Kululu afirma ter mais de 50.000 eventos, então quem já está no mercado provavelmente disputa esses mesmos canais.
 
 ## The questions I would ask the founder
 
-1. O que você sabe sobre esse comprador que o Polarsteps, o Google Photos e a MIRA não sabem?
-2. Qual é o primeiro mercado pequeno em que este produto pode ser o mais usado: lua de mel no Brasil, casamento em destino, outro? Quantas pessoas há nele por ano e qual o número de onde vem?
-3. Como chegam os 100 primeiros compradores pagantes, por qual canal e a que custo cada um?
-4. Quantas pessoas abrem uma página compartilhada e quantas delas criariam a sua? Qual taxa faria o canal se sustentar?
-5. O que um comprador mostraria para alguém que dissesse "o Google Photos faz isso de graça"?
-6. Das fotos de uma viagem real, depois de passar por WhatsApp e afins, quantas ainda têm data e localização?
+- O que você sabe sobre casamento de destino que GuestCam e Kululu não sabem?
+- Como chegam os primeiros 100 casais pagantes, um canal de cada vez, e quanto custa cada um?
+- Quantos casamentos de destino por ano existem no primeiro mercado que você quer dominar, e que fatia deles é realista alcançar?
+- As fotos enviadas pelo navegador ou repassadas por WhatsApp mantêm data e localização na prática? Se não mantiverem, o que sobra da diferença?
+- Por que um casal pagaria pelo mapa e pela linha do tempo se o Google Photos é grátis?
+- Se um concorrente lançar a visão por dia e lugar em seis meses, por que o casal ainda escolheria você?
 
 ## If FUND IF: the conditions
 
-Não se aplica: o voto é PASS. Para a lente rever o voto, seria preciso mostrar: um recorte único (por exemplo, só lua de mel em um país) com um canal que entregue compradores a custo medido; vendas pagas, antes de construir o produto inteiro, a pessoas que conhecem as alternativas gratuitas; e uma vantagem que um concorrente não copie em poucas semanas, como um acordo de distribuição difícil de repetir.
+Não se aplica: o voto é PASS. Para rever o voto, eu precisaria ver um canal com custo conhecido (por exemplo, planejadores dispostos a recomendar o produto a casais reais), casais pagando pela organização por dia e lugar mesmo conhecendo as opções grátis, e um teste mostrando que os envios dos convidados chegam com data e localização em proporção suficiente para montar o mapa.

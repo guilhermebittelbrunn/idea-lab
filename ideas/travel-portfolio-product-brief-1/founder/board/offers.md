@@ -1,35 +1,49 @@
 # Offers lens
-Score: 4 | Vote: PASS
 
-O mercado é a parte fraca. A dor é real, mas leve: fotos espalhadas no celular incomodam e não custam nada a ninguém. Há dinheiro (quem fez lua de mel ou viagem internacional gastou muito) e o público dá para localizar, só que a compra é esporádica e o brief não mostra que essa demanda esteja crescendo.
+Score: 5 | Vote: FUND IF
 
-Na equação de valor, o resultado desejado é médio (reviver a viagem e mostrar à família). A chance percebida de chegar lá é razoável se houver exemplos publicados, que hoje não existem. O prazo é bom, sem impressão nem envio. O esforço é o pior item: juntar fotos do casal, escolher, subir e posicionar à mão as que vêm sem localização.
+Mercado (as quatro notas saem do que o brief permite inferir; onde falta dado, isso está dito):
+
+- Dor: moderada. Juntar as fotos dos convidados incomoda, mas o WhatsApp e o Google Fotos resolvem de graça.
+- Dinheiro: boa. Quem paga um casamento de destino tende a suportar US$ 49 sem esforço, embora o brief não traga pesquisa sobre isso.
+- Facilidade de alcançar: fraca a média. Os canais são hipóteses, a compra acontece uma vez por casal e não há verba de anúncio declarada.
+- Crescimento: o brief não informa.
+
+Equação de valor:
+
+- Resultado desejado: médio. Um fim de semana contado por dia e lugar vale mais que um álbum solto, mas ainda não se sabe se o casal paga por essa diferença.
+- Probabilidade percebida: baixa. Não há prova, depoimento nem garantia, e algumas avaliações de apps com QR relatam falha de envio no dia.
+- Tempo até o resultado: bom. As fotos aparecem durante o próprio fim de semana.
+- Esforço: baixo para o convidado, que só lê o QR. Para o casal é preciso divulgar o código e lembrar as pessoas de enviar.
 
 ## What is strong
-- O pagamento único por viagem combina com um uso ocasional e evita a resistência a assinatura.
-- A entrega é rápida em comparação com um fotolivro, e os parentes abrem sem conta.
-- A página compartilhada leva o produto a novas pessoas sem verba de anúncio, se o convite no rodapé converter.
-- O comprador é claro (quem organiza as fotos) e as seções de lua de mel em diretórios de casamento são um lugar concreto para testá-lo.
-- O MVP cabe no core existente e deixa de fora os itens caros (app nativo, GPS, vídeo próprio).
+
+- O convidado não cria conta. Cai a principal barreira para a foto chegar.
+- O nicho é delimitado: casamento fora da cidade, com mais de um dia. Nele, organizar por dia e lugar tem uso claro.
+- O pagamento único e o plano grátis de 30 fotos permitem testar antes de pagar, e o preço fica dentro da faixa dos concorrentes pagos.
+- Cada convidado vê o produto pelo QR.
+- O MVP cabe no core existente, sem app nativo nem hospedagem de vídeo.
 
 ## What would kill it (the top 3, most dangerous first)
-1. **Substitutos gratuitos resolvem o suficiente.** Polarsteps já oferece mapa, fotos, vídeos, texto e link sem cobrar, e o Google Photos dá álbum por link com mapa. A diferença declarada, um visual próprio por viagem montado depois, é estética e ainda é hipótese. Para muita gente ela não vale US$ 14,99, e baixar o preço só aproxima o produto dos sites de casal de R$ 15 a R$ 40.
-2. **Muito esforço para uma recompensa morna, na hora errada.** O trabalho de curadoria cai todo no comprador, e a vontade de fazê-lo cai nas semanas seguintes à volta. Fotos enviadas por mensageiro costumam perder data e local, o que aumenta o trabalho manual justamente quando o casal tenta juntar as fotos dos dois celulares, e o MVP não tem upload por mais de uma pessoa.
-3. **Sem canal comprovado e sem recompra.** Cada venda é pequena e a próxima viagem marcante pode levar um ano ou mais. O laço pelo rodapé depende de um parente ter feito há pouco uma viagem própria, o que deve ser raro. Diretórios e busca de cauda longa são hipóteses sem volume nem custo medidos, e não há orçamento de anúncio.
 
-A oferta também não tem garantia, urgência nem bônus, e o plano grátis (uma viagem, 20 fotos) pode bastar para quem só quer mandar um link à família.
+1. A diferença não vale dinheiro. Há opções grátis (WedShoots, WeddingWire for Guests, Google Fotos, WhatsApp) e várias pagas. Se o casal só quer as fotos num lugar, o mapa e a linha do tempo são enfeite, e o produto vira mais um álbum com QR disputando preço. A diferença é fácil de copiar por quem já tem base.
+2. O mapa e a linha do tempo saem vazios ou errados. Eles dependem da data e do local gravados em cada foto. Fotos repassadas por mensageiros costumam perder esses metadados, e o envio pelo navegador pode removê-los, sobretudo o local, conforme o aparelho e a permissão. Não testei isso aqui e o brief não diz que foi testado. Se a maioria chegar sem local, a promessa central não se cumpre.
+3. Não há caminho comprovado até o casal. O convidado que vê o QR raramente vai casar fora nos próximos meses, assessores e diretórios não têm acordo, e a busca de cauda longa é hipótese. Sem verba e com uma compra por cliente, cada venda precisa ser conquistada do zero.
 
 ## The questions I would ask the founder
-- Quem, especificamente, já tentou montar isso depois de uma viagem e com o quê? Quanto tempo levou e por que desistiu?
-- Cinco casais pagariam hoje R$ 34,90 por uma página montada à mão por você, antes de existir o produto?
-- O que o comprador recebe que o Polarsteps gratuito não entrega, dito em uma frase que ele repetiria?
-- Quantos minutos leva do primeiro upload à página publicada com 200 fotos, parte delas sem localização?
-- O que acontece com a página daqui a dois, cinco ou dez anos? Pagamento único cria uma obrigação de hospedagem sem receita nova.
-- Dobrando o preço para lua de mel, o que precisaria vir junto para continuar sendo a escolha óbvia?
+
+- Em um teste com iPhone e Android, enviando pelo navegador, que parcela das fotos chega com data e local?
+- Quantos casais de destino você ouviu, e quantos pagariam US$ 49 havendo o álbum grátis?
+- O que o casal vê se quase nenhuma foto tiver local?
+- Como chegam os 100 primeiros casais, e quanto custa cada um? Algum assessor já topou indicar?
+- O que você promete se o envio falhar no dia do casamento?
+- Quantos casamentos desse tipo acontecem por ano nos três idiomas, e o número cresce?
+- Por que alguém pagaria o dobro? Se não pagaria, o que falta na oferta?
 
 ## If FUND IF: the conditions
-Não se aplica ao voto atual. Para mudar para FUND IF, eu exigiria:
-- Pré-venda paga, ao preço cheio, para pelo menos 10 desconhecidos, com as páginas montadas manualmente.
-- Uma oferta mais estreita, de preferência lua de mel, com promessa de resultado (página pronta em poucos minutos), garantia de reembolso e prazo de hospedagem declarado.
-- Um canal testado com custo por comprador medido, abaixo do que sobra de uma venda.
-- Upload pelos dois membros do casal, ou prova de que a falta dele não derruba a conclusão da página.
+
+- Provar antes de construir que, num envio real pelo navegador em iOS e Android, a maior parte das fotos preserva data e local, ou redesenhar a organização para funcionar só com horário e escolha manual do lugar.
+- Conversar com casais de destino e obter pré-venda paga, não apenas elogio. Sugestão de corte: ao menos 5 pagantes.
+- Conseguir ao menos 2 assessores de casamento de destino dispostos a oferecer o produto a clientes reais.
+- Montar a oferta em torno do medo de perder fotos: envio que retoma sozinho e aceita envio depois do evento, material de QR pronto para imprimir, lembrete aos convidados, download de tudo e reembolso se o álbum falhar.
+- Se os testes mostrarem que o casal não paga pela organização por dia e lugar, parar: sem ela não sobra diferença.

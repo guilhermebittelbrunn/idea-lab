@@ -2,12 +2,12 @@
   "id": "P010",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Prefiro um álbum impresso, que fica em casa. Quando os parentes pedem pra ver, mostro no celular ou mando umas fotos no grupo, e não vou pagar por um link além do álbum que já mando fazer.",
-  "objection": "É um link que não sei se vai existir daqui a uns anos, e o que eu guardo mesmo é o álbum na estante.",
-  "would_change_my_mind": "Se o mesmo pagamento me desse um fotolivro impresso, ou pelo menos um arquivo pronto pra imprimir, já organizado por dia e com o mapa.",
-  "price_too_cheap": 7,
-  "price_cheap": 15,
-  "price_expensive": 30,
-  "price_too_expensive": 50
+  "reason_code": "need",
+  "reason": "Já estou pagando um fotógrafo em quem confio, e as fotos oficiais me bastam. As dos convidados eu pego no grupo de WhatsApp, de graça.",
+  "objection": "Convidado não vai subir foto. Vão mandar no grupo, como sempre, e eu pago R$ 129 por uma página quase vazia.",
+  "would_change_my_mind": "Ver, num casamento de alguém que eu conheço, que a maioria dos convidados realmente enviou as fotos pelo QR e que a página ficou bonita.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 150
 }

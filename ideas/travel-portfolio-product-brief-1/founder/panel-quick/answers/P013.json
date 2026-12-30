@@ -3,11 +3,11 @@
   "buys": false,
   "purchases_first_month": 0,
   "reason_code": "habit",
-  "reason": "Eu já crio um álbum no Google Fotos, mando o link no grupo da família e pronto, de graça. Pagar e ainda ter que juntar, escolher e subir as fotos não vai acontecer numa semana normal.",
-  "objection": "Vai dar trabalho juntar as fotos que estão em vários celulares e escolher, e no fim a família olha uma vez e ninguém volta.",
-  "would_change_my_mind": "O site puxar sozinho as fotos do meu Google Fotos ou iCloud, junto com as do outro celular, já escolher as melhores e montar a página pronta em uns 5 minutos.",
-  "price_too_cheap": 7,
-  "price_cheap": 15,
-  "price_expensive": 30,
-  "price_too_expensive": 45
+  "reason": "Eu crio um grupo no WhatsApp, peço as fotos ali e é de graça. Pagar R$ 129 numa página com mapa que meus convidados talvez nem alimentem não faz sentido para mim agora.",
+  "objection": "Convidado não vai subir foto. Se mal mandam no grupo, ler um QR e abrir um site é mais um passo, e eu fico com uma página vazia depois de pagar.",
+  "would_change_my_mind": "Ver um casamento real parecido com o meu em que a maioria dos convidados subiu fotos, com qualidade melhor que a do WhatsApp.",
+  "price_too_cheap": 20,
+  "price_cheap": 49,
+  "price_expensive": 99,
+  "price_too_expensive": 160
 }

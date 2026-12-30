@@ -1,34 +1,33 @@
 # Product lens
+
 Score: 6 | Vote: FUND IF
 
 ## What is strong
 
-- A ideia cabe em uma frase: as fotos de uma viagem que já passou viram uma página privada, com dias e mapa, que se abre por link. A família recebe e olha sem criar conta.
-- O momento de uso é claro e tem carga afetiva: lua de mel, primeira viagem internacional, férias com os filhos. O problema (fotos espalhadas em vários celulares) é fácil de reconhecer.
-- Os cortes do MVP são bons: sem app nativo, sem rota por GPS, sem hospedagem de vídeo, sem upload por várias pessoas.
-- A página compartilhada é o produto e também o anúncio. Quem recebe vê o resultado pronto antes de ouvir qualquer argumento de venda.
-- A privacidade (página não indexada, senha opcional) já faz parte do desenho, o que importa quando há crianças nas fotos.
+- A ideia cabe em uma frase: os convidados mandam fotos por um QR, sem conta, e o fim de semana do casamento aparece organizado por dia e lugar. A diferença em relação ao álbum plano é visível sem explicação, desde que funcione.
+- O momento de uso é claro. O convidado escaneia, envia e vê a própria foto no lugar certo da linha do tempo. O casal, depois, abre uma página que conta o fim de semana sem ter montado nada.
+- Há cortes já feitos: sem app nativo e sem hospedagem de vídeo.
+- O público é estreito. Casamento em outra cidade ou país, com mais de um dia, é onde a organização por dia e lugar tem mais chance de importar.
 
 ## What would kill it (the top 3, most dangerous first)
 
-1. **O primeiro uso dá trabalho antes de dar resultado.** O comprador precisa juntar as fotos, que o próprio brief descreve como espalhadas em celulares diferentes, e o MVP não aceita upload de mais de uma pessoa. A leitura de data e lugar depende de metadados que muitas vezes se perdem quando a foto passa por aplicativo de mensagem ou é exportada sem localização (é preciso testar com fotos reais de um casal depois de uma viagem). Se o mapa sai vazio e o usuário posiciona dezenas de fotos à mão, a experiência prometida não acontece.
-2. **A diferença é fina diante do que é grátis.** Polarsteps já tem mapa, fotos, vídeos, texto e link; Google Photos tem álbum por link e mapa. "Tema próprio" e "montado depois da viagem" precisam ser visíveis em segundos, ao abrir a página. Se parecer um álbum com capa bonita, não há motivo para pagar.
-3. **A compra é rara e o limite grátis pode entregar o valor inteiro ou nada.** O pagamento é por viagem, e o público faz poucas viagens marcantes. Com 20 fotos, o usuário pode não chegar a ver a página que justificaria o passe, ou pode se contentar com ela. O portfólio de viagens só faz sentido a partir da segunda, que talvez leve um ano ou mais.
+1. **A diferença depende de metadados que talvez não cheguem.** Mapa e linha do tempo saem da data e do local de cada foto. Fotos repassadas por aplicativos de mensagem costumam perder esses dados, e o navegador ou o celular podem remover o local no envio. O brief não mostra nenhum teste disso. Se boa parte das fotos chegar sem local, o produto vira o álbum plano que ele diz superar, e o mapa vazio fica pior que não ter mapa.
+2. **O envio falhar no dia do casamento.** O brief já registra falhas de upload em avaliações de apps de QR. O convidado tenta uma vez, na festa, muitas vezes com sinal ruim e no exterior. Não há segunda chance com o mesmo evento. Sem fila, retomada e confirmação clara do que já subiu, a experiência quebra na passagem entre o celular do convidado e o servidor.
+3. **O resultado não parecer um presente.** O casal paga para ter o fim de semana contado. Fotos sem curadoria, repetidas, tremidas, com horário errado de câmera ou fuso trocado produzem uma linha do tempo confusa. Some a isso o prazo de 12 meses online para uma lembrança de casamento: o casal pode sentir que ela vai sumir se o download não for simples e avisado com antecedência.
 
 ## The questions I would ask the founder
 
-- Qual é a única coisa que precisa ser excelente: a montagem automática ou a página que a família abre?
-- Como são os primeiros cinco minutos no celular? Quantas fotos sobem, em quanto tempo, e o que aparece na tela antes de pedir pagamento?
-- Com as fotos reais de um casal, qual porcentagem chega com data e localização?
-- Quando as fotos do parceiro estão em outro celular, o que o comprador faz?
-- O que a página tem que um álbum do Google Photos não tem, visto por uma tia no celular, sem explicação?
-- O que acontece com a página depois de um ou cinco anos? Quem paga uma vez espera que o link continue abrindo.
-- O que você cortaria: o portfólio, o pacote de 3, os três idiomas no lançamento, o vídeo por link, os vários temas?
+- Você já pegou fotos de um fim de semana real, enviadas por celulares iPhone e Android através de uma página web, e contou quantas mantiveram local e horário?
+- Qual é a única coisa que precisa ser excelente: receber as fotos ou contar o fim de semana? Se for a segunda, o que acontece quando a primeira falha?
+- O que o convidado vê nos primeiros cinco segundos depois de escanear? Quantos toques até a foto estar enviada?
+- O que o casal faz quando uma foto está sem local ou no dia errado? Quem corrige, e quanto trabalho isso dá?
+- Quem pode ver as fotos, quem pode apagar uma foto imprópria, e o convidado sabe que o local onde esteve aparecerá no mapa?
+- O que você tiraria: três idiomas, links de vídeo, senha, plano gratuito? Por que lançar em três línguas antes de um casamento em português ter funcionado?
 
 ## If FUND IF: the conditions
 
-1. Antes de construir o resto, testar a montagem com fotos reais de pelo menos 10 viagens de casais ou famílias, obtidas com consentimento. A página deve sair apresentável, com poucos ajustes manuais, na maioria delas; o critério numérico fica fixado antes do teste.
-2. Foto sem localização não pode travar o fluxo: a linha do tempo por dia precisa funcionar sozinha, com o mapa preenchido por lugar ou por dia, e não foto a foto.
-3. O usuário vê a própria viagem montada, completa em prévia, antes de pagar. O pagamento libera o compartilhamento sem marca, em vez de o limite de 20 fotos esconder o produto.
-4. O MVP foca em um acabamento excelente: poucos temas bem feitos, sem pacote de 3 e sem a visão de portfólio como argumento de venda até haver quem volte para a segunda viagem.
-5. Prometer por escrito por quanto tempo a página fica no ar e permitir baixar o conteúdo.
+1. Antes de construir o mapa, testar o envio pela web com pelo menos um conjunto real de fotos de vários aparelhos e medir quantas chegam com data e local. Definir de antemão o mínimo aceitável e abandonar a promessa do mapa se não for atingido.
+2. A página precisa ficar boa sem GPS: organizar por data e hora e deixar o casal definir os lugares do fim de semana (cerimônia, festa, passeio), com as fotos encaixadas por horário.
+3. O envio deve sobreviver a sinal ruim: fila, retomada automática, envio posterior de fotos da galeria e confirmação visível para o convidado.
+4. MVP com uma única promessa: QR, envio sem conta, fim de semana por dia e lugar, download de tudo. Lançar em português; inglês e espanhol depois do primeiro casamento real. Links de vídeo ficam de fora.
+5. Informar ao convidado, na tela de envio, quem verá a foto e o local, e dar ao casal o controle para ocultar o local ou apagar fotos.

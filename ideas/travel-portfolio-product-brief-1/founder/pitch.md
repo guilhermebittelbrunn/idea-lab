@@ -1,4 +1,4 @@
-Uma página só da sua viagem: você sobe as fotos, o site lê a data e o local de cada uma e monta os dias e o mapa. Você escolhe um tema visual, escreve legendas onde quiser e manda o link ou QR para a família, que abre sem criar conta. Senha opcional; a página não aparece no Google.
-De graça: uma viagem com até 20 fotos, um tema e a marca do site.
-Trip Pass, pago uma vez por viagem: até 300 fotos, todos os temas, mapa, linha do tempo, senha, QR, sem a marca. R$ 34,90 no Brasil; US$ 14,99 nos EUA; US$ 9,99 no México; 9,99 euros na Espanha.
-Pacote de 3 viagens: R$ 79,90 ou US$ 34,99. Vídeos entram como link do YouTube ou Vimeo.
+Seus convidados leem um QR e mandam as fotos pelo navegador, sem baixar app nem criar conta. O site monta uma página do fim de semana do casamento: um dia depois do outro, com mapa e linha do tempo, a partir da data e do local de cada foto. Você apaga o que não quiser, põe senha e baixa tudo.
+Grátis para testar: até 30 fotos.
+Plano Casamento, pago uma vez: fotos e convidados sem limite prático, no ar por 12 meses. R$ 129 no Brasil; 39 euros em Portugal e na Espanha; US$ 49 nos EUA e Canadá; US$ 39 no México e na Colômbia.
+Vídeo entra só como link do YouTube ou Vimeo.

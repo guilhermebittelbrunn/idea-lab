@@ -2,12 +2,12 @@
   "id": "P009",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "I already make a shared album in Google Photos or iCloud, drop the link in the family group and I'm done, for free. I'm not going to spend an evening after a trip picking themes and writing captions for a page; if I pay for anything, it's a printed book that stays in the house.",
-  "objection": "It does pretty much what my shared album already does, and I don't know if the page will still be online in a few years or what happens to my kids' photos.",
-  "would_change_my_mind": "If the same purchase also turned the page into a printed photo book delivered to my house.",
-  "price_too_cheap": 3,
-  "price_cheap": 6,
-  "price_expensive": 14,
-  "price_too_expensive": 22
+  "reason_code": "need",
+  "reason": "Quero vídeo também, e aqui o convidado só manda foto; ninguém vai subir vídeo no YouTube pra me mandar o link. Antes de pagar R$ 129 eu compararia com outros apps de QR que aceitem os dois.",
+  "objection": "Os vídeos da festa e da pista ficam de fora, e eu acabaria tendo que juntar tudo pelo WhatsApp ou num Drive do mesmo jeito. Também não vi avaliação de ninguém nem exemplo de como fica a página.",
+  "would_change_my_mind": "Aceitar vídeo enviado direto pelo QR, no navegador, dentro do mesmo preço.",
+  "price_too_cheap": 29,
+  "price_cheap": 69,
+  "price_expensive": 129,
+  "price_too_expensive": 199
 }

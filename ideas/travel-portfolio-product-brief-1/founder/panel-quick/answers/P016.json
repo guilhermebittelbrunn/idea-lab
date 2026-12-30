@@ -2,12 +2,12 @@
   "id": "P016",
   "buys": false,
   "purchases_first_month": 0,
-  "reason_code": "habit",
-  "reason": "Eu já mando o link do Google Fotos de graça pra família, e quando a viagem é grande prefiro gastar no fotolivro, que fica na estante. Pagar R$ 34,90 por uma página na internet não entra na minha conta.",
-  "objection": "O Google Fotos já faz álbum com link de graça, e não sei quanto tempo essa página vai ficar no ar depois que eu pagar.",
-  "would_change_my_mind": "Se os mesmos R$ 34,90 dessem também o fotolivro já montado, com os dias e o mapa, pronto para eu mandar imprimir.",
-  "price_too_cheap": 7,
-  "price_cheap": 14.9,
-  "price_expensive": 29.9,
-  "price_too_expensive": 45
+  "reason_code": "trust",
+  "reason": "Já pago um fotógrafo em quem confio e acho que as fotos oficiais bastam. Se eu quiser uma foto de um convidado, peço no grupo do WhatsApp.",
+  "objection": "Não quero foto dos convidados e das crianças em um site que não conheço, sem saber quem vê, onde fica guardado e o que acontece depois dos 12 meses.",
+  "would_change_my_mind": "Uma pessoa próxima ou o próprio fotógrafo ter usado e me recomendar, com garantia clara de que as fotos são privadas e apagadas de verdade quando eu pedir.",
+  "price_too_cheap": 10,
+  "price_cheap": 20,
+  "price_expensive": 39,
+  "price_too_expensive": 60
 }
